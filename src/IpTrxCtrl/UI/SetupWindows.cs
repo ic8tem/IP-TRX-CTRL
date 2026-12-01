@@ -1073,6 +1073,14 @@ l'accesso ai client già abbinati.
 INDIRIZZI CIFRATI: l'indirizzo IP del server passa solo cifrato sui broker MQTT (abbinamento e riconnessioni) e
 nei codici di riserva; i nomi dei canali MQTT sono impronte che non rivelano nulla.
 
+NOVITÀ DELLA 0.3.9
+- Decodifica CW con la rete neurale DeepCW (scheda CW › «Decodifica»), cascata in stile SkyRoof con «Contrasto»
+  e «Colori»: vedi MODO CW più sotto.
+- Meno RAM: l'eseguibile non è più compresso (26-40 MB in meno mentre il programma è aperto).
+- Ricerca del router (UPnP): il programma chiede prima al router se risponde e solo dopo usa Open.NAT; prima
+  la ricerca poteva occupare fino a tre core per 30 secondi ogni minuto e mezzo.
+- Linux: niente giri a vuoto se la scheda audio USB si stacca.
+
 SICUREZZA DELLA 0.3.8
 - Broker cifrati: il collegamento ai broker usa TLS (broker.hivemq.com:8883, test.mosquitto.org:8886,
   broker.emqx.io:8883) con il certificato verificato dalle autorità del sistema; se una rete o un PC vecchio non ci
@@ -1296,7 +1304,7 @@ Server e client devono avere versioni dello stesso «protocollo». La versione d
   Versioni          Protocollo   Compatibili con
   0.1.0 – 0.1.3     1            solo 0.1.x
   0.2.0 – 0.2.8     2            tutte le 0.2.x
-  0.3.0 - 0.3.8     3            solo 0.3.x (numero a 10 cifre, codice fisso, più client, sicurezza TX, panadapter; 0.3.1 browser;
+  0.3.0 - 0.3.9     3            solo 0.3.x (numero a 10 cifre, codice fisso, più client, sicurezza TX, panadapter; 0.3.1 browser;
                                  0.3.2 aggiornamenti automatici)
 Dentro la serie 0.2 alcune funzioni servono su tutti e due i PC:
   scelta delle schede audio del server dal client ......... 0.2.1 o successiva
