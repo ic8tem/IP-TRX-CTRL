@@ -25,7 +25,9 @@ namespace IpTrxCtrl.UI
         private int[] _pixels = Array.Empty<int>();
         private int _cols, _head;
         private WriteableBitmap? _bmp;
-        private readonly int[] _palette = BuildPalette();
+        private int[] _palette = WaterfallPalettes.Get(0);
+        /// <summary>Tavolozza (UI.WaterfallPalettes), la stessa della cascata CW.</summary>
+        public int PaletteIndex { set { _palette = WaterfallPalettes.Get(value); InvalidateVisual(); } }
         private byte[] _last = Array.Empty<byte>();
         private double[] _smooth = Array.Empty<double>();
         private long _start, _end;
@@ -47,23 +49,6 @@ namespace IpTrxCtrl.UI
         {
             ClipToBounds = true;
             Cursor = new Cursor(StandardCursorType.Cross);
-        }
-
-        private static int[] BuildPalette()
-        {
-            var stops = new (double p, byte r, byte g, byte b)[] { (0, 4, 14, 40), (0.35, 10, 60, 140), (0.6, 30, 170, 200), (0.8, 250, 220, 60), (1, 255, 60, 30) };
-            var pal = new int[256];
-            for (int i = 0; i < 256; i++)
-            {
-                double x = i / 255.0;
-                int k = 0;
-                while (k < stops.Length - 2 && x > stops[k + 1].p) k++;
-                var a = stops[k]; var b = stops[k + 1];
-                double t = Math.Clamp((x - a.p) / (b.p - a.p), 0, 1);
-                byte r = (byte)(a.r + (b.r - a.r) * t), g = (byte)(a.g + (b.g - a.g) * t), bl = (byte)(a.b + (b.b - a.b) * t);
-                pal[i] = unchecked((int)0xFF000000) | (r << 16) | (g << 8) | bl;
-            }
-            return pal;
         }
 
         /// <summary>Da qualunque thread.</summary>

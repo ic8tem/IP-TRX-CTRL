@@ -399,6 +399,8 @@
                 <TextBlock x:Name="TxtRadioPitch" Classes="sub" FontSize="11" VerticalAlignment="Center" Margin="0,0,12,4" Text="Radio: —" />
                 <TextBlock Classes="lbl" Text="Larghezza" VerticalAlignment="Center" Margin="0,0,4,0" />
                 <ComboBox x:Name="CmbCwWidth" Width="90" MinHeight="28" FontSize="11" Margin="0,0,8,4" />
+                <TextBlock Classes="lbl" Text="Decodifica" VerticalAlignment="Center" Margin="0,0,4,0" />
+                <ComboBox x:Name="CmbCwEngine" Width="170" MinHeight="28" FontSize="11" Margin="0,0,8,4" ToolTip.Tip="DeepCW: rete neurale (modello di deepcw-engine, basato su DeepCW di VE3NEA), legge il CW anche sotto il rumore; la larghezza diventa il campo della sintonia fine automatica. Classico: il decodificatore a soglia delle versioni precedenti (usa velocità e soglia)." />
                 <TextBlock Classes="lbl" Text="Velocità RX" VerticalAlignment="Center" Margin="0,0,4,0" />
                 <ComboBox x:Name="CmbCwRxSpeed" Width="100" MinHeight="28" FontSize="11" Margin="0,0,8,4" />
                 <TextBlock Classes="lbl" Text="Soglia" VerticalAlignment="Center" Margin="0,0,4,0" />
@@ -409,7 +411,11 @@
                 <ComboBox x:Name="CmbCwFilter" Width="96" MinHeight="28" FontSize="11" Margin="0,0,8,4" />
                 <TextBlock x:Name="TxtPassband" Classes="sub" FontSize="11" VerticalAlignment="Center" Margin="0,0,12,4" Text="Filtro radio: —" />
                 <TextBlock Classes="lbl" Text="Intensità cascata" VerticalAlignment="Center" Margin="0,0,4,0" />
-                <Slider x:Name="SldWfIntensity" Width="110" Minimum="0" Maximum="100" Margin="0,0,0,4" />
+                <Slider x:Name="SldWfIntensity" Width="110" Minimum="0" Maximum="100" Margin="0,0,8,4" />
+                <TextBlock Classes="lbl" Text="Contrasto" VerticalAlignment="Center" Margin="0,0,4,0" />
+                <Slider x:Name="SldWfContrast" Width="90" Minimum="10" Maximum="100" Margin="0,0,8,4" />
+                <TextBlock Classes="lbl" Text="Colori" VerticalAlignment="Center" Margin="0,0,4,0" />
+                <ComboBox x:Name="CmbWfPalette" Width="160" MinHeight="28" FontSize="11" Margin="0,0,0,4" ToolTip.Tip="Tavolozze di SkyRoof (VE3NEA) o quella originale; valgono anche per il panadapter." />
               </WrapPanel>
               <Border CornerRadius="8" ClipToBounds="True" BorderBrush="{DynamicResource B.Border}" BorderThickness="1">
                 <ui:Waterfall x:Name="Wf" Height="190" />

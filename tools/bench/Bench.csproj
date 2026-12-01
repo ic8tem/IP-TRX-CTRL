@@ -14,6 +14,9 @@
     <Compile Include="../../src/IpTrxCtrl/Audio/NeuralDenoiser.cs" />
     <Compile Include="../../src/IpTrxCtrl/Audio/VoiceSquelch.cs" />
     <Compile Include="../../src/IpTrxCtrl/Audio/Cw.cs" />
+    <Compile Include="../../src/IpTrxCtrl/Audio/DeepCw.cs" />
+    <EmbeddedResource Include="../../src/IpTrxCtrl/models/deepcw-narrow.bin" LogicalName="deepcw/narrow" />
+    <None Include="deepcw-ref.bin" CopyToOutputDirectory="PreserveNewest" />
     <EmbeddedResource Include="../../src/IpTrxCtrl/models/hamnoise-voice.bin" LogicalName="hamnoise/voice" />
     <EmbeddedResource Include="../../src/IpTrxCtrl/models/hamnoise-cw.bin" LogicalName="hamnoise/cw" />
   </ItemGroup>

@@ -1226,6 +1226,10 @@ Variabili: {MYCALL} {CALL} {NR} {RST}. Ctrl+Alt+F1..F8 funzionano anche da altri
 MODO CW
 Cascata 0-2000 Hz e decodificatore sul pitch (200-1000 Hz, letto dalla radio). Clic su un segnale nella fascia
 del pitch per spostare il pitch; clic fuori dalla fascia per aprire una finestra di decodifica in più.
+Decodifica (dalla 0.3.9): «DeepCW (rete neurale)» o «Classico». DeepCW è la rete di deepcw-engine (e04, MIT)
+riscritta in C#: ascolta 25 Hz attorno al segnale e legge anche segnali sotto il rumore; il testo esce con 2-3
+secondi di ritardo, quando è sicuro. La «Larghezza» diventa il campo in cui la sintonia fine automatica
+cerca il segnale (±25-100 Hz). Il Classico usa soglia e velocità RX come prima.
 
 CAT VIA TCI (ExpertSDR, Thetis e altri SDR)
 Impostazioni › Radio (server) › Collegamento CAT: «TCI», con indirizzo e porta del programma della radio (di serie
@@ -1265,7 +1269,9 @@ Sempre 8 kHz, 16 bit mono, cifrato AES-256-GCM.
 MODO CW: FILTRO E CASCATA
 Entrando in CW il programma chiede alla radio il filtro largo (3000 Hz di serie, scelta 1200-3600 Hz) così la
 cascata mostra tutta la banda 0-2000 Hz; togli «Filtro largo» per tornare al filtro stretto. Il cursore
-«Intensità» abbassa il colore del rumore e fa risaltare i segnali. Dalla 0.2.5 la cascata scorre 3 volte più
+«Intensità» abbassa il colore del rumore e fa risaltare i segnali; dalla 0.3.9, come in SkyRoof di VE3NEA, ci
+sono anche «Contrasto» e «Colori» (le tavolozze di SkyRoof, valide anche per il panadapter), ogni riga è riferita
+al suo rumore e i segnali stretti non spariscono quando la cascata è bassa. Dalla 0.2.5 la cascata scorre 3 volte più
 veloce (una colonna ogni 21 ms circa, circa 14 secondi visibili). A destra lo scostamento dal pitch (000 sul
 pitch), a sinistra la QRG reale dei segnali; col mouse sulla cascata si legge la QRG precisa del punto.
 

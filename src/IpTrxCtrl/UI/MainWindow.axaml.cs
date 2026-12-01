@@ -79,7 +79,7 @@ namespace IpTrxCtrl.UI
             InitializeComponent();
             _s = s;
             _node = new Node(s);
-            _decoder = new CwDecoder(s.CwPitch, s.CwDecodeWidth) { ThresholdFactor = ThresholdOf(s.CwThreshold), FixedWpm = s.CwRxWpm };
+            _decoder = new CwDecoder(s.CwPitch, s.CwDecodeWidth) { ThresholdFactor = ThresholdOf(s.CwThreshold), FixedWpm = s.CwRxWpm, Neural = s.CwNeural };
             _decoder.Text += t => { lock (_decLock) { _decoded.Append(t); if (_decoded.Length > 400) _decoded.Remove(0, _decoded.Length - 400); } };
             _spectrum.Row += row => Wf.Push(row);
 
@@ -203,6 +203,8 @@ namespace IpTrxCtrl.UI
             CmbFilter.ItemsSource = Dsp.FilterNames;
             CmbComp.ItemsSource = new[] { "Compressore off" }.Concat(Enumerable.Range(3, 11).Select(d => $"Compressore {d} dB")).ToList();
             CmbCwWidth.ItemsSource = CwWidths.Select(w => $"{w} Hz").ToList();
+            CmbCwEngine.ItemsSource = new[] { "DeepCW (rete neurale)", "Classico" };
+            CmbWfPalette.ItemsSource = WaterfallPalettes.Names;
             CmbCwRxSpeed.ItemsSource = new[] { "Auto" }.Concat(Enumerable.Range(1, 12).Select(i => $"{i * 5} WPM")).ToList();
             CmbCwTxSpeed.ItemsSource = Enumerable.Range(5, 56).Select(w => $"{w} WPM").ToList();
             CmbCwFilter.ItemsSource = CwFilters.Select(w => $"{w} Hz").ToList();
@@ -262,6 +264,12 @@ namespace IpTrxCtrl.UI
             CmbCwFilter.SelectedIndex = Math.Max(0, Array.IndexOf(CwFilters, _s.CwFilterHz));
             SldWfIntensity.Value = _s.WfIntensity;
             Wf.Intensity = _s.WfIntensity;
+            SldWfContrast.Value = Math.Clamp(_s.WfContrast, 10, 100);
+            Wf.Contrast = SldWfContrast.Value;
+            CmbWfPalette.SelectedIndex = Math.Clamp(_s.WfPalette, 0, WaterfallPalettes.Names.Length - 1);
+            Wf.PaletteIndex = _s.WfPalette;
+            PanView.PaletteIndex = _s.WfPalette;
+            CmbCwEngine.SelectedIndex = _s.CwNeural ? 0 : 1;
             TxtMyCall.Text = _s.Callsign;
             TxtCwCall.Text = _s.CwCall;
             TxtCwNr.Text = _s.CwNr.ToString("D3");
@@ -460,6 +468,36 @@ namespace IpTrxCtrl.UI
             };
             Wf.FrequencyClicked += OnWaterfallClick;
             SldWfIntensity.ValueChanged += (_, e) => { if (!_loading) { _s.WfIntensity = (int)e.NewValue; Wf.Intensity = e.NewValue; _s.Save(); } };
+            SldWfContrast.ValueChanged += (_, e) => { if (!_loading) { _s.WfContrast = (int)e.NewValue; Wf.Contrast = e.NewValue; _s.Save(); } };
+            CmbWfPalette.SelectionChanged += (_, _) =>
+            {
+                if (_loading || CmbWfPalette.SelectedIndex < 0) return;
+                _s.WfPalette = CmbWfPalette.SelectedIndex;
+                Wf.PaletteIndex = _s.WfPalette;
+                PanView.PaletteIndex = _s.WfPalette;
+                _s.Save();
+            };
+            CmbCwEngine.SelectionChanged += (_, _) =>
+            {
+                if (_loading || CmbCwEngine.SelectedIndex < 0) return;
+                bool neural = CmbCwEngine.SelectedIndex == 0;
+                lock (_decLock)
+                {
+                    _decoder.Neural = neural;
+                    foreach (var d in _extraDecoders) d.Neural = neural;
+                }
+                if (neural && !_decoder.Neural)
+                {
+                    // modello non caricato: si resta sul classico e lo si dice
+                    Program.LogError("DeepCW: " + _decoder.NeuralError);
+                    TxtNotice.Text = "DeepCW non disponibile: " + _decoder.NeuralError;
+                    TxtNotice.IsVisible = true;
+                    neural = false;
+                    _loading = true; CmbCwEngine.SelectedIndex = 1; _loading = false;
+                }
+                _s.CwNeural = neural;
+                _s.Save();
+            };
             ChkWideFilter.IsCheckedChanged += (_, _) => { if (_loading) return; _s.CwWideFilter = ChkWideFilter.IsChecked == true; _s.Save(); ApplyCwFilter(); };
             CmbCwFilter.SelectionChanged += (_, _) =>
             {

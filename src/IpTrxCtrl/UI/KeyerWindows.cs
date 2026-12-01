@@ -198,7 +198,7 @@ namespace IpTrxCtrl.UI
             SizeToContent = SizeToContent.Height;
             WindowStartupLocation = WindowStartupLocation.CenterOwner;
 
-            _decoder = new CwDecoder(hz, s.CwDecodeWidth) { FixedWpm = s.CwRxWpm };
+            _decoder = new CwDecoder(hz, s.CwDecodeWidth) { FixedWpm = s.CwRxWpm, Neural = s.CwNeural };
             _decoder.Text += t => { lock (_lock) { _text.Append(t); if (_text.Length > 2000) _text.Remove(0, 1000); } };
             _main.AddDecoder(_decoder, hz);
 

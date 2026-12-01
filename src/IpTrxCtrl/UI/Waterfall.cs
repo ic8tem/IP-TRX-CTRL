@@ -17,48 +17,39 @@ namespace IpTrxCtrl.UI
     /// Cascata 0-2000 Hz: tempo in orizzontale (scorre verso sinistra), frequenza in verticale.
     /// A sinistra la QRG reale di sintonia, a destra lo scostamento dal pitch (000 sul pitch).
     /// Evidenzia la fascia del pitch (200-1000 Hz), la linea del pitch e i segnali aperti in altre finestre.
+    /// 0.3.9, come in SkyRoof di VE3NEA: ogni riga è riferita alla propria mediana (il fondo non «respira» con l'AGC),
+    /// luminosità e contrasto separati, tavolozze di SkyRoof e, quando le righe dello spettro sono più dei pixel,
+    /// il pixel prende il massimo delle righe che copre (i segnali deboli e stretti non spariscono).
     /// </summary>
     public sealed class Waterfall : Control
     {
         private const int Cols = 640;
         private static readonly int Rows = Spectrum.Bins;
         private const double AxisL = 84, AxisR = 48;   // a sinistra la QRG, a destra lo scostamento dal pitch
-        private readonly int[] _pixels = new int[Cols * Rows];
+        private readonly float[] _levels = new float[Cols * Rows];   // [riga dello spettro, colonna]: neper sopra la mediana
+        private int[] _pixels = Array.Empty<int>();                   // [pixel verticale, colonna]
+        private int _pixH;
         private int _head;   // colonna più vecchia: la prossima riga dello spettro si scrive qui (buffer circolare)
         private WriteableBitmap? _bmp;
         private readonly ConcurrentQueue<float[]> _queue = new();
-        private readonly int[] _palette = BuildPalette();
-        private double _floor = -100;
+        private int[] _palette = WaterfallPalettes.Get(0);
+        private bool _repaint = true;
+        private double _intensity = 50, _contrast = 50;
 
         public double PitchHz { get; set; } = 600;
-        /// <summary>Intensità 0..100: valori bassi scuriscono il rumore e fanno risaltare i segnali.</summary>
-        public double Intensity { get; set; } = 50;
+        /// <summary>Luminosità 0..100: valori bassi scuriscono il rumore e fanno risaltare i segnali.</summary>
+        public double Intensity { get => _intensity; set { _intensity = value; _repaint = true; InvalidateVisual(); } }
+        /// <summary>Contrasto 10..100: quanti colori per ogni dB sopra il rumore.</summary>
+        public double Contrast { get => _contrast; set { _contrast = value; _repaint = true; InvalidateVisual(); } }
+        public int PaletteIndex { set { _palette = WaterfallPalettes.Get(value); _repaint = true; InvalidateVisual(); } }
         public List<(double hz, IBrush brush)> Markers { get; } = new();
         public event Action<double>? FrequencyClicked;
 
         public Waterfall()
         {
-            Array.Fill(_pixels, _palette[0]);
+            Array.Fill(_levels, -10f);
             ClipToBounds = true;
             Cursor = new Cursor(StandardCursorType.Cross);
-        }
-
-        private static int[] BuildPalette()
-        {
-            // blu notte -> verde acqua -> azzurro -> bianco
-            var stops = new (double p, byte r, byte g, byte b)[] { (0, 6, 41, 58), (0.45, 18, 92, 110), (0.7, 70, 190, 210), (0.88, 142, 235, 245), (1, 255, 255, 255) };
-            var pal = new int[256];
-            for (int i = 0; i < 256; i++)
-            {
-                double x = i / 255.0;
-                int k = 0;
-                while (k < stops.Length - 2 && x > stops[k + 1].p) k++;
-                var a = stops[k]; var b = stops[k + 1];
-                double t = Math.Clamp((x - a.p) / (b.p - a.p), 0, 1);
-                byte r = (byte)(a.r + (b.r - a.r) * t), g = (byte)(a.g + (b.g - a.g) * t), bl = (byte)(a.b + (b.b - a.b) * t);
-                pal[i] = unchecked((int)0xFF000000) | (r << 16) | (g << 8) | bl;
-            }
-            return pal;
         }
 
         /// <summary>Chiamato dal thread audio.</summary>
@@ -67,6 +58,8 @@ namespace IpTrxCtrl.UI
             if (_queue.Count < 256) _queue.Enqueue(row);
         }
 
+        private float[] _sortBuf = new float[Spectrum.Bins];
+
         /// <summary>Chiamato dal timer dell'interfaccia: aggiunge le righe arrivate e ridisegna.</summary>
         public void Flush()
         {
@@ -74,23 +67,50 @@ namespace IpTrxCtrl.UI
             while (_queue.TryDequeue(out var row))
             {
                 any = true;
-                // livello del rumore: mediana della riga, seguita lentamente
-                var copy = (float[])row.Clone();
-                Array.Sort(copy);
-                double med = copy[copy.Length / 2];
-                // righe più frequenti: passo più piccolo, stessa velocità di adattamento al rumore di prima
-                _floor += (med - _floor) * 0.05 * Spectrum.Hop / 512.0;
-                double offset = 15 - Intensity * 0.3;              // da +15 dB (scura) a -15 dB (chiara) sopra il rumore
-                for (int y = 0; y < Rows; y++)
-                {
-                    int bin = Rows - 1 - y;   // in alto le frequenze alte
-                    double v = (row[bin] - _floor - offset) / 30.0;
-                    int idx = (int)Math.Clamp(v * 255, 0, 255);
-                    _pixels[y * Cols + _head] = _palette[idx];
-                }
+                // riferimento della riga: la sua mediana (in SkyRoof: log naturale della potenza meno quello della mediana)
+                Array.Copy(row, _sortBuf, Rows);
+                Array.Sort(_sortBuf);
+                float med = _sortBuf[Rows / 2];
+                for (int bin = 0; bin < Rows; bin++) _levels[bin * Cols + _head] = (row[bin] - med) / 4.3429448f;   // dB → neper
+                if (!_repaint) PaintColumn(_head);
                 _head = (_head + 1) % Cols;
             }
             if (any) InvalidateVisual();
+        }
+
+        private int ColorOf(float neper)
+        {
+            // come AudioWaterfallWidget di SkyRoof: indice = −40 + luminosità + livello × contrasto
+            int v = (int)(-40 + _intensity + neper * _contrast);
+            return _palette[v < 0 ? 0 : v > 255 ? 255 : v];
+        }
+
+        private void PaintColumn(int col)
+        {
+            int h = _pixH;
+            if (h <= 0) return;
+            double scale = (double)Rows / h;   // righe dello spettro per pixel
+            for (int y = 0; y < h; y++)
+            {
+                float v;
+                if (scale > 1)
+                {
+                    // riduzione: il massimo delle righe coperte dal pixel (in alto le frequenze alte)
+                    int lo = (int)Math.Floor((1 - (y + 1.0) / h) * Rows), hi = (int)Math.Ceiling((1 - (double)y / h) * Rows);
+                    lo = Math.Clamp(lo, 0, Rows - 1); hi = Math.Clamp(hi, lo + 1, Rows);
+                    v = float.NegativeInfinity;
+                    for (int bin = lo; bin < hi; bin++) v = Math.Max(v, _levels[bin * Cols + col]);
+                }
+                else
+                {
+                    // ingrandimento: interpolazione fra due righe
+                    double pos = (1 - (y + 0.5) / h) * Rows - 0.5;
+                    int b0 = Math.Clamp((int)Math.Floor(pos), 0, Rows - 1), b1 = Math.Min(b0 + 1, Rows - 1);
+                    float a = (float)Math.Clamp(pos - b0, 0, 1);
+                    v = _levels[b0 * Cols + col] * (1 - a) + _levels[b1 * Cols + col] * a;
+                }
+                _pixels[y * Cols + col] = ColorOf(v);
+            }
         }
 
         private static double Y(double hz, double h) => (1 - hz / Spectrum.MaxHz) * h;
@@ -162,19 +182,33 @@ namespace IpTrxCtrl.UI
             double w = x1 - x0;
             _x0 = x0; _x1 = x1;
 
-            _bmp ??= new WriteableBitmap(new PixelSize(Cols, Rows), new Vector(96, 96), PixelFormat.Bgra8888, AlphaFormat.Premul);
+            // altezza dell'immagine = pixel veri del controllo (niente ricampionamento verticale)
+            double scaling = TopLevel.GetTopLevel(this)?.RenderScaling ?? 1;
+            int pixH = Math.Clamp((int)Math.Round(h * scaling), 16, 2048);
+            if (pixH != _pixH || _bmp == null)
+            {
+                _pixH = pixH;
+                _pixels = new int[Cols * pixH];
+                _bmp = new WriteableBitmap(new PixelSize(Cols, pixH), new Vector(96, 96), PixelFormat.Bgra8888, AlphaFormat.Premul);
+                _repaint = true;
+            }
+            if (_repaint)
+            {
+                _repaint = false;
+                for (int c = 0; c < Cols; c++) PaintColumn(c);
+            }
             using (var fb = _bmp.Lock())
             {
                 // dalla colonna più vecchia (a sinistra) alla più nuova (a destra)
                 int older = Cols - _head;
-                for (int y = 0; y < Rows; y++)
+                for (int y = 0; y < _pixH; y++)
                 {
                     IntPtr line = fb.Address + y * fb.RowBytes;
                     Marshal.Copy(_pixels, y * Cols + _head, line, older);
                     if (_head > 0) Marshal.Copy(_pixels, y * Cols, line + older * 4, _head);
                 }
             }
-            context.DrawImage(_bmp, new Rect(0, 0, Cols, Rows), new Rect(x0, 0, w, h));
+            context.DrawImage(_bmp, new Rect(0, 0, Cols, _pixH), new Rect(x0, 0, w, h));
 
             // fascia del pitch (senza linea sul pitch: lo indicano la freccia e lo 000 a destra) e decodificatori in più
             double y1000 = Y(1000, h), y200 = Y(200, h), yp = Y(PitchHz, h);

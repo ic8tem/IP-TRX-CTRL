@@ -1,5 +1,6 @@
 using System;
 using System.Diagnostics;
+using System.IO;
 using IpTrxCtrl.Audio;
 
 namespace IpTrxCtrl.Audio
@@ -79,6 +80,104 @@ public static class Bench
         var sp = new Spectrum(); int rows = 0; sp.Row += _ => rows++;
         Measure("Spettro della cascata CW", f => { ToShort(f); sp.Process(shorts, 320); }, frames);
         Console.WriteLine($"memoria gestita dopo le prove: {GC.GetTotalMemory(true) / 1024.0 / 1024:F1} MB");
+        int fails = DeepCwTests();
+        if (fails > 0) { Console.WriteLine($"DeepCW: {fails} prove fallite"); Environment.Exit(1); }
+    }
+
+    // ------------------------------------------------------------------ DeepCW
+    static int DeepCwTests()
+    {
+        int fails = 0;
+        var model = DeepCwModel.Shared;
+        // 1) uscita della rete identica a onnxruntime (deepcw-ref.bin: spettrogramma e log-probabilità di riferimento)
+        string refPath = Path.Combine(AppContext.BaseDirectory, "deepcw-ref.bin");
+        using (var r = new BinaryReader(File.OpenRead(refPath)))
+        {
+            int T = r.ReadInt32(), To = r.ReadInt32();
+            var spec = new float[T * 3]; for (int i = 0; i < spec.Length; i++) spec[i] = r.ReadSingle();
+            var refOut = new float[To * 42]; for (int i = 0; i < refOut.Length; i++) refOut[i] = r.ReadSingle();
+            var outp = new float[To * 42];
+            var scr = new DeepCwModel.Scratch();
+            model.Forward(spec, T, outp, scr);
+            double maxErr = 0; for (int i = 0; i < outp.Length; i++) maxErr = Math.Max(maxErr, Math.Abs(outp[i] - refOut[i]));
+            bool ok = maxErr < 2e-3;
+            Console.WriteLine($"DeepCW rete contro onnxruntime: errore massimo {maxErr:E2} {(ok ? "OK" : "SBAGLIATO")}");
+            if (!ok) fails++;
+            foreach (int frames in new[] { 401, 801 })
+            {
+                var sp = new float[frames * 3]; Array.Copy(spec, sp, Math.Min(spec.Length, sp.Length));
+                for (int i = spec.Length; i < sp.Length; i++) sp[i] = spec[i % spec.Length];
+                var o = new float[DeepCwModel.OutputFrames(frames) * 42];
+                model.Forward(sp, frames, o, scr);
+                var sw = Stopwatch.StartNew();
+                for (int k = 0; k < 5; k++) model.Forward(sp, frames, o, scr);
+                Console.WriteLine($"DeepCW una finestra di {frames * 15 / 1000.0:F0} s: {sw.Elapsed.TotalMilliseconds / 5:F1} ms");
+            }
+        }
+        // 2) decodifica in flusso di CW sintetico
+        var tests = new (string text, double wpm, double tone, double tuned, double snr, string expect)[]
+        {
+            ("CQ CQ DE IC8TEM IC8TEM K", 22, 650, 650, 0, "IC8TEM"),
+            ("TEST DE IK0ABC 5NN 599 TU", 28, 650, 650, -8, "IK0ABC"),
+            ("CQ TEST DE IC8TEM", 18, 712, 700, -3, "IC8TEM"),
+            ("VVV DE IC8TEM 73", 35, 810, 800, 0, "IC8TEM"),
+        };
+        foreach (var t in tests)
+        {
+            var audio = SynthCw(t.text, t.wpm, t.tone, t.snr);
+            var ch = new DeepCwChannel(model, t.tuned, 100) { Synchronous = true };
+            var sb = new System.Text.StringBuilder();
+            ch.Text += x => sb.Append(x);
+            var blk = new short[320];
+            var p0 = Process.GetCurrentProcess().TotalProcessorTime;
+            for (int i = 0; i + 320 <= audio.Length; i += 320) { Array.Copy(audio, i, blk, 0, 320); ch.Process(blk, 320); }
+            double cpu = (Process.GetCurrentProcess().TotalProcessorTime - p0).TotalSeconds / (audio.Length / 8000.0) * 100;
+            bool ok = sb.ToString().Contains(t.expect);
+            Console.WriteLine($"DeepCW {t.wpm} WPM, tono {t.tone} Hz su {t.tuned} Hz, SNR {t.snr} dB: «{sb.ToString().Trim()}» ({t.text}) · {cpu:F2} % di un core · AFC {ch.CenterHz:F0} Hz {(ok ? "OK" : "SBAGLIATO")}");
+            if (!ok) fails++;
+        }
+        return fails;
+    }
+
+    static readonly System.Collections.Generic.Dictionary<char, string> Morse = new()
+    {
+        ['A'] = ".-", ['B'] = "-...", ['C'] = "-.-.", ['D'] = "-..", ['E'] = ".", ['F'] = "..-.", ['G'] = "--.", ['H'] = "....", ['I'] = "..", ['J'] = ".---",
+        ['K'] = "-.-", ['L'] = ".-..", ['M'] = "--", ['N'] = "-.", ['O'] = "---", ['P'] = ".--.", ['Q'] = "--.-", ['R'] = ".-.", ['S'] = "...", ['T'] = "-",
+        ['U'] = "..-", ['V'] = "...-", ['W'] = ".--", ['X'] = "-..-", ['Y'] = "-.--", ['Z'] = "--..", ['0'] = "-----", ['1'] = ".----", ['2'] = "..---",
+        ['3'] = "...--", ['4'] = "....-", ['5'] = ".....", ['6'] = "-....", ['7'] = "--...", ['8'] = "---..", ['9'] = "----.", ['/'] = "-..-.", ['?'] = "..--..",
+    };
+
+    /// <summary>CW a 8 kHz con fronti morbidi da 5 ms e rumore bianco; SNR riferito a 2500 Hz.</summary>
+    static short[] SynthCw(string text, double wpm, double tone, double snrDb)
+    {
+        double dot = 1.2 / wpm;
+        var env = new System.Collections.Generic.List<float>();
+        void Add(float v, double units) { int n = (int)Math.Round(units * dot * 8000); for (int i = 0; i < n; i++) env.Add(v); }
+        Add(0, 7);
+        foreach (var w in text.Split(' '))
+        {
+            foreach (char c in w)
+            {
+                foreach (char s in Morse[c]) { Add(1, s == '.' ? 1 : 3); Add(0, 1); }
+                Add(0, 2);
+            }
+            Add(0, 4);
+        }
+        Add(0, 7);
+        Add(0, 4.0 / dot);   // 4 s di coda: il testo esce quando la finestra è passata
+        int k = 40;
+        var sm = new float[env.Count];
+        for (int i = 0; i < env.Count; i++) { double a = 0; int c = 0; for (int j = -k; j <= k; j++) { int q = i + j; if (q >= 0 && q < env.Count) { a += env[q]; c++; } } sm[i] = (float)(a / c); }
+        var rnd = new Random(3);
+        double ps = 0.3 * 0.3 / 2, pn = ps / Math.Pow(10, snrDb / 10) * (4000.0 / 2500.0), sd = Math.Sqrt(pn);
+        var o = new short[env.Count];
+        for (int i = 0; i < o.Length; i++)
+        {
+            double g = Math.Sqrt(-2 * Math.Log(1 - rnd.NextDouble())) * Math.Cos(2 * Math.PI * rnd.NextDouble());
+            double v = 0.3 * sm[i] * Math.Sin(2 * Math.PI * tone * i / 8000) + sd * g;
+            o[i] = (short)Math.Clamp(v * 32767, -32768, 32767);
+        }
+        return o;
     }
 
     static string RuntimeInfo() => $".NET {Environment.Version} · {System.Runtime.InteropServices.RuntimeInformation.OSDescription} · {System.Runtime.InteropServices.RuntimeInformation.ProcessArchitecture} · {Environment.ProcessorCount} core";

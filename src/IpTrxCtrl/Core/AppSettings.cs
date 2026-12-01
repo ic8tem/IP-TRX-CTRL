@@ -206,7 +206,10 @@ namespace IpTrxCtrl.Core
         public int CwDecodeWidth { get; set; } = 100;
         public int CwThreshold { get; set; } = 40;
         public int CwRxWpm { get; set; }               // 0 = automatico
-        public int WfIntensity { get; set; } = 50;     // cursore intensità della cascata 0..100
+        public int WfIntensity { get; set; } = 50;     // cursore intensità della cascata 0..100 (luminosità, come in SkyRoof)
+        public int WfContrast { get; set; } = 50;      // contrasto della cascata 10..100
+        public int WfPalette { get; set; }             // colori della cascata e del panadapter (UI.WaterfallPalettes)
+        public bool CwNeural { get; set; } = true;     // decodifica CW con la rete DeepCW (false = decodificatore classico)
         public bool CwWideFilter { get; set; } = true; // in CW apri il filtro della radio per vedere la cascata
         public int CwFilterHz { get; set; } = 3000;
 

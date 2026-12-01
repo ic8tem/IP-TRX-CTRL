@@ -86,6 +86,40 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ---------------------------------------------------------
+deepcw-engine (decodifica CW con rete neurale DeepCW, dalla 0.3.9) - licenza MIT
+Copyright (c) 2026 e04 - https://github.com/e04/deepcw-engine
+Il modello «stretto» (model_narrow.onnx) e' riscritto in C# in
+src/IpTrxCtrl/Audio/DeepCw.cs insieme allo spettrogramma, alla normalizzazione,
+alla cucitura delle finestre e alla decodifica CTC dell'esempio
+examples/python/decode_morse.py; i pesi sono convertiti senza modifiche in
+src/IpTrxCtrl/models/deepcw-narrow.bin.
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---------------------------------------------------------
+SkyRoof - GNU AGPL 3.0 - Copyright (c) Alex Shovkoplyas VE3NEA
+https://github.com/VE3NEA/SkyRoof
+Dalla 0.3.9 la cascata CW (src/IpTrxCtrl/UI/Waterfall.cs, WaterfallPalettes.cs,
+Audio/Cw.cs) riprende da SkyRoof la finestra di Blackman, il riferimento di
+ogni riga alla sua mediana, la scala luminosita'/contrasto, il massimo delle
+righe quando l'immagine e' piu' bassa dello spettro e le tavolozze di
+Resources/DefaultPalettes.txt. La AGPL 3.0 di SkyRoof e' la stessa licenza di
+IP-TRX-CTRL.
+
+---------------------------------------------------------
 wfview - GNU GPL 3.0 - Copyright (C) Elliott H. Liggett W6EL, Phil Taylor M0VSE
 e collaboratori - https://gitlab.com/eliggett/wfview
 Il collegamento alle radio Icom in rete (src/IpTrxCtrl/Rig/IcomLan.cs, dalla

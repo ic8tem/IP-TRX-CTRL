@@ -49,8 +49,47 @@ namespace IpTrxCtrl.Audio
 
         public CwDecoder(double freqHz, double widthHz) { Configure(freqHz, widthHz); }
 
+        private DeepCwChannel? _deep;
+        private bool _neural;
+        private double _width = 100;
+
+        /// <summary>
+        /// Testo dalla rete neurale DeepCW invece che dal decodificatore classico. Il classico continua a girare
+        /// per il livello e la stima della velocità. Se il modello non si carica resta il classico (vedi NeuralError).
+        /// </summary>
+        public bool Neural
+        {
+            get => _neural;
+            set
+            {
+                if (value == _neural) return;
+                if (value)
+                {
+                    try
+                    {
+                        _deep ??= CreateDeep();
+                        _deep.Configure(_freq, _width);
+                        _deep.Reset();
+                    }
+                    catch (Exception ex) { NeuralError = ex.Message; _deep = null; return; }
+                }
+                _neural = value;
+                _sym.Clear();
+            }
+        }
+
+        public string NeuralError { get; private set; } = "";
+
+        private DeepCwChannel CreateDeep()
+        {
+            var d = new DeepCwChannel(DeepCwModel.Shared, _freq, _width);
+            d.Text += t => { if (_neural) Emit(t); };
+            return d;
+        }
+
         public void Configure(double freqHz, double widthHz)
         {
+            _width = widthHz;
             _freq = Math.Clamp(freqHz, 50, 3500);
             _dphase = 2 * Math.PI * _freq / Fs;
             int len = Math.Clamp((int)Math.Round(Fs / Math.Clamp(widthHz, 25, 400)), 10, 400);
@@ -60,10 +99,12 @@ namespace IpTrxCtrl.Audio
                 _iBuf = new double[len]; _qBuf = new double[len];
                 _pos = 0; _iSum = 0; _qSum = 0;
             }
+            if (_neural) _deep?.Configure(_freq, widthHz);
         }
 
         public void Process(short[] x, int count)
         {
+            if (_neural) _deep?.Process(x, count);
             for (int n = 0; n < count; n++)
             {
                 double v = x[n] / 32768.0;
@@ -130,7 +171,7 @@ namespace IpTrxCtrl.Audio
                 _dotMs += (est - _dotMs) * (_marks < 8 ? 0.5 : dash ? 0.15 : 0.25);
                 _dotMs = Math.Clamp(_dotMs, 20, 240);
             }
-            if (_sym.Length > 7) { _sym.Clear(); Emit("*"); }
+            if (_sym.Length > 7) { _sym.Clear(); EmitClassic("*"); }
         }
 
         private void CheckSpace(double ms)
@@ -141,21 +182,22 @@ namespace IpTrxCtrl.Audio
                 _charDone = true;
                 if (_sym.Length > 0)
                 {
-                    Emit(Table.TryGetValue(_sym.ToString(), out char c) ? c.ToString() : "*");
+                    EmitClassic(Table.TryGetValue(_sym.ToString(), out char c) ? c.ToString() : "*");
                     _sym.Clear();
                 }
             }
             if (!_wordDone && ms > 5.5 * dot)
             {
                 _wordDone = true;
-                Emit(" ");
+                EmitClassic(" ");
             }
         }
 
         private void Emit(string s) => Text?.Invoke(s);
+        private void EmitClassic(string s) { if (!_neural) Text?.Invoke(s); }
     }
 
-    /// <summary>Spettro per la cascata: finestra di Hann di 512 campioni con zeri fino a 1024 punti, passo 171 campioni (21 ms), 0-2000 Hz.</summary>
+    /// <summary>Spettro per la cascata: finestra di Blackman di 512 campioni con zeri fino a 1024 punti, passo 171 campioni (21 ms), 0-2000 Hz.</summary>
     public sealed class Spectrum
     {
         // 0.2.5: una riga ogni 171 campioni, circa 21 ms (prima 512, 64 ms), cioè 3 volte più veloce. La finestra
@@ -174,11 +216,13 @@ namespace IpTrxCtrl.Audio
 
         public Spectrum()
         {
-            for (int i = 0; i < W; i++) _win[i] = 0.5 - 0.5 * Math.Cos(2 * Math.PI * i / (W - 1));
+            // 0.3.9: finestra di Blackman come in SkyRoof (VE3NEA): lobi laterali più bassi, segnali forti senza «ali»
+            for (int i = 0; i < W; i++) _win[i] = 0.42 - 0.5 * Math.Cos(2 * Math.PI * i / (W - 1)) + 0.08 * Math.Cos(4 * Math.PI * i / (W - 1));
         }
 
         public void Process(short[] x, int count)
         {
+            if (_neural) _deep?.Process(x, count);
             for (int n = 0; n < count; n++)
             {
                 _buf[_fill++] = x[n] / 32768.0;
