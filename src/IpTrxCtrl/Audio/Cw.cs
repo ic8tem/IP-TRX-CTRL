@@ -222,7 +222,6 @@ namespace IpTrxCtrl.Audio
 
         public void Process(short[] x, int count)
         {
-            if (_neural) _deep?.Process(x, count);
             for (int n = 0; n < count; n++)
             {
                 _buf[_fill++] = x[n] / 32768.0;
