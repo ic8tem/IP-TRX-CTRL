@@ -99,9 +99,23 @@ public static class Bench
             var outp = new float[To * 42];
             var scr = new DeepCwModel.Scratch();
             model.Forward(spec, T, outp, scr);
-            double maxErr = 0; for (int i = 0; i < outp.Length; i++) maxErr = Math.Max(maxErr, Math.Abs(outp[i] - refOut[i]));
-            bool ok = maxErr < 2e-3;
-            Console.WriteLine($"DeepCW rete contro onnxruntime: errore massimo {maxErr:E2} {(ok ? "OK" : "SBAGLIATO")}");
+            // confronto sulle probabilità (le log-probabilità vicine a −30 non contano) e sul carattere più probabile
+            double maxErr = 0, maxLogErr = 0; int argDiff = 0;
+            for (int t = 0; t < To; t++)
+            {
+                int am = 0, ar = 0;
+                for (int k = 0; k < 42; k++)
+                {
+                    int i = t * 42 + k;
+                    maxErr = Math.Max(maxErr, Math.Abs(Math.Exp(outp[i]) - Math.Exp(refOut[i])));
+                    if (refOut[i] > -10) maxLogErr = Math.Max(maxLogErr, Math.Abs(outp[i] - refOut[i]));
+                    if (outp[i] > outp[t * 42 + am]) am = k;
+                    if (refOut[i] > refOut[t * 42 + ar]) ar = k;
+                }
+                if (am != ar) argDiff++;
+            }
+            bool ok = maxErr < 5e-3 && argDiff == 0;
+            Console.WriteLine($"DeepCW rete contro onnxruntime: probabilità ±{maxErr:E2}, log-prob. (> −10) ±{maxLogErr:E2}, caratteri diversi {argDiff}/{To} {(ok ? "OK" : "SBAGLIATO")}");
             if (!ok) fails++;
             foreach (int frames in new[] { 401, 801 })
             {
@@ -168,12 +182,15 @@ public static class Bench
         int k = 40;
         var sm = new float[env.Count];
         for (int i = 0; i < env.Count; i++) { double a = 0; int c = 0; for (int j = -k; j <= k; j++) { int q = i + j; if (q >= 0 && q < env.Count) { a += env[q]; c++; } } sm[i] = (float)(a / c); }
-        var rnd = new Random(3);
+        // rumore con un generatore congruenziale a 64 bit: lo stesso audio si rifà in Python (tools/bench/deepcw_ref.py)
+        ulong st = 12345;
+        double U() { st = st * 6364136223846793005UL + 1442695040888963407UL; return ((st >> 11) + 0.5) / 9007199254740992.0; }
         double ps = 0.3 * 0.3 / 2, pn = ps / Math.Pow(10, snrDb / 10) * (4000.0 / 2500.0), sd = Math.Sqrt(pn);
         var o = new short[env.Count];
         for (int i = 0; i < o.Length; i++)
         {
-            double g = Math.Sqrt(-2 * Math.Log(1 - rnd.NextDouble())) * Math.Cos(2 * Math.PI * rnd.NextDouble());
+            double u1 = U(), u2 = U();
+            double g = Math.Sqrt(-2 * Math.Log(u1)) * Math.Cos(2 * Math.PI * u2);
             double v = 0.3 * sm[i] * Math.Sin(2 * Math.PI * tone * i / 8000) + sd * g;
             o[i] = (short)Math.Clamp(v * 32767, -32768, 32767);
         }
