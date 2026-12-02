@@ -1,6 +1,6 @@
 # Modello del manifest Flatpak di IP-TRX-CTRL. I segnaposto @…@ li riempie .github/workflows/pacchetti.yml
 # (versioni del runtime, impronte delle sorgenti, sorgente del programma).
-id: io.github.ic8tem.IP_TRX_CTRL
+id: io.github.ic8tem.IP-TRX-CTRL
 runtime: org.freedesktop.Platform
 runtime-version: '@FDO@'
 sdk: org.freedesktop.Sdk
@@ -126,14 +126,14 @@ modules:
       # il programma non si aggiorna da solo: lo aggiorna Flatpak
       - echo flatpak > /app/lib/ip-trx-ctrl/PACCHETTO
       - mkdir -p /app/bin && ln -s /app/lib/ip-trx-ctrl/IP-TRX-CTRL /app/bin/ip-trx-ctrl
-      - install -Dm644 src/IpTrxCtrl/Assets/icon.png /app/share/icons/hicolor/256x256/apps/io.github.ic8tem.IP_TRX_CTRL.png
-      - install -Dm644 io.github.ic8tem.IP_TRX_CTRL.desktop -t /app/share/applications
-      - install -Dm644 io.github.ic8tem.IP_TRX_CTRL.metainfo.xml -t /app/share/metainfo
-      - install -Dm644 LICENSE -t /app/share/licenses/io.github.ic8tem.IP_TRX_CTRL
+      - install -Dm644 src/IpTrxCtrl/Assets/icon.png /app/share/icons/hicolor/256x256/apps/io.github.ic8tem.IP-TRX-CTRL.png
+      - install -Dm644 io.github.ic8tem.IP-TRX-CTRL.desktop -t /app/share/applications
+      - install -Dm644 io.github.ic8tem.IP-TRX-CTRL.metainfo.xml -t /app/share/metainfo
+      - install -Dm644 LICENSE -t /app/share/licenses/io.github.ic8tem.IP-TRX-CTRL
     sources:
 @APPSRC@
       - nuget-sources.json
       - type: file
-        path: io.github.ic8tem.IP_TRX_CTRL.desktop
+        path: io.github.ic8tem.IP-TRX-CTRL.desktop
       - type: file
-        path: io.github.ic8tem.IP_TRX_CTRL.metainfo.xml
+        path: io.github.ic8tem.IP-TRX-CTRL.metainfo.xml
