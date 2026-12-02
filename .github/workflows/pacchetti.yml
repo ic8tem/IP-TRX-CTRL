@@ -1,0 +1,202 @@
+# Prove per i cataloghi: Flatpak (Flathub) su x86_64 e aarch64, installazione silenziosa per winget,
+# schermata vera del programma su Linux. Non pubblica niente: produce gli artefatti da inviare ai cataloghi.
+name: Pacchetti per i cataloghi
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: 'Versione da impacchettare (tag)'
+        default: 'v0.3.9'
+  push:
+    branches: [ pacchetti ]
+
+env:
+  TAG: ${{ github.event.inputs.tag || 'v0.3.9' }}
+
+permissions:
+  contents: write
+
+jobs:
+  flatpak:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { os: ubuntu-24.04, arch: x86_64 }
+          - { os: ubuntu-24.04-arm, arch: aarch64 }
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - name: Strumenti Flatpak
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq flatpak flatpak-builder appstream desktop-file-utils dbus-daemon >/dev/null
+          flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
+      - name: Sceglie runtime e .NET disponibili su Flathub
+        run: |
+          set -e
+          for combo in "26.08 dotnet10" "25.08 dotnet10" "25.08 dotnet8" "24.08 dotnet8"; do
+            set -- $combo
+            if flatpak remote-info --user flathub org.freedesktop.Sdk.Extension.$2//$1 >/dev/null 2>&1; then
+              echo "FDO=$1" >> $GITHUB_ENV; echo "DOTNETEXT=$2" >> $GITHUB_ENV; echo "scelto: $1 $2"; break
+            fi
+          done
+      - name: Installa SDK e strumenti di Flathub
+        run: |
+          flatpak install --user -y --noninteractive flathub org.freedesktop.Sdk//$FDO org.freedesktop.Platform//$FDO org.freedesktop.Sdk.Extension.$DOTNETEXT//$FDO org.flatpak.Builder
+      - name: Sorgenti al tag e versioni delle dipendenze
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -e
+          git worktree add "$GITHUB_WORKSPACE/packaging/flatpak/_app" "$TAG"
+          echo "VERSION=${TAG#v}" >> $GITHUB_ENV
+          echo "COMMIT=$(git rev-parse "$TAG^{commit}")" >> $GITHUB_ENV
+          HAMLIB=$(gh api repos/Hamlib/Hamlib/releases/latest --jq .tag_name)
+          echo "HAMLIB=$HAMLIB" >> $GITHUB_ENV
+          echo "HAMLIB_SHA=$(curl -fsSL "https://github.com/Hamlib/Hamlib/releases/download/$HAMLIB/hamlib-$HAMLIB.tar.gz" | sha256sum | cut -d' ' -f1)" >> $GITHUB_ENV
+          PULSE=17.0
+          echo "PULSE=$PULSE" >> $GITHUB_ENV
+          echo "PULSE_SHA=$(curl -fsSL "https://www.freedesktop.org/software/pulseaudio/releases/pulseaudio-$PULSE.tar.xz" | sha256sum | cut -d' ' -f1)" >> $GITHUB_ENV
+      - name: Pacchetti NuGet per la compilazione senza rete (linux-x64 e linux-arm64)
+        run: |
+          git clone -q --depth 1 https://github.com/flatpak/flatpak-builder-tools /tmp/fbt
+          N=${DOTNETEXT#dotnet}
+          python3 /tmp/fbt/dotnet/flatpak-dotnet-generator.py --freedesktop $FDO --dotnet $N \
+            packaging/flatpak/nuget-sources.json $GITHUB_WORKSPACE/packaging/flatpak/_app/src/IpTrxCtrl/IpTrxCtrl.csproj --runtime linux-x64 linux-arm64 --dotnet-args -p:_IsPublishing=true -p:PublishTrimmed=true
+          python3 -c "import json;print(len(json.load(open('packaging/flatpak/nuget-sources.json'))),'pacchetti NuGet')"
+      - name: Scrive i manifest (prova locale e Flathub)
+        run: |
+          set -e
+          cd packaging/flatpak
+          sub() {
+            sed -e "s|@FDO@|$FDO|g" -e "s|@DOTNETEXT@|$DOTNETEXT|g" -e "s|@HAMLIB@|$HAMLIB|g" -e "s|@HAMLIB_SHA@|$HAMLIB_SHA|g" \
+                -e "s|@PULSE@|$PULSE|g" -e "s|@PULSE_SHA@|$PULSE_SHA|g" -e "s|@VERSION@|$VERSION|g" io.github.ic8tem.IP-TRX-CTRL.yml.in
+          }
+          sub | python3 -c "import sys,os;print(sys.stdin.read().replace('@APPSRC@','      - type: dir\n        path: _app'),end='')" > prova.yml
+          sub | python3 -c "import sys,os;print(sys.stdin.read().replace('@APPSRC@','      - type: git\n        url: https://github.com/ic8tem/IP-TRX-CTRL.git\n        tag: '+os.environ['TAG']+'\n        commit: '+os.environ['COMMIT']),end='')" > io.github.ic8tem.IP-TRX-CTRL.yml
+          sed -i "s|@SHOT1@|https://ic8tem.github.io/assets/shots/ip-trx-ctrl-linux.png|" io.github.ic8tem.IP-TRX-CTRL.metainfo.xml
+          desktop-file-validate io.github.ic8tem.IP-TRX-CTRL.desktop
+          appstreamcli validate --no-net --explain io.github.ic8tem.IP-TRX-CTRL.metainfo.xml || true
+      - name: Controllo del manifest (linter di Flathub)
+        run: |
+          cd packaging/flatpak
+          flatpak run --command=flatpak-builder-lint org.flatpak.Builder manifest io.github.ic8tem.IP-TRX-CTRL.yml | tee lint-manifest.txt || true
+      - name: Compila il Flatpak
+        run: |
+          cd packaging/flatpak
+          dbus-run-session -- flatpak-builder --user --force-clean --sandbox --disable-rofiles-fuse \
+            --repo=repo --default-branch=stable --mirror-screenshots-url=https://dl.flathub.org/media builddir prova.yml 2>&1 | tee /tmp/log-build.txt
+          exit ${PIPESTATUS[0]}
+      - name: Controlla il risultato (linter di Flathub sul repo)
+        run: |
+          cd packaging/flatpak
+          flatpak run --command=flatpak-builder-lint org.flatpak.Builder repo repo | tee lint-repo.txt || true
+          flatpak build-bundle repo IP-TRX-CTRL-$VERSION-${{ matrix.arch }}.flatpak io.github.ic8tem.IP-TRX-CTRL stable
+          flatpak install --user -y --noninteractive IP-TRX-CTRL-$VERSION-${{ matrix.arch }}.flatpak
+          flatpak run --command=sh io.github.ic8tem.IP-TRX-CTRL -c 'ls -l /app/bin /app/lib/ip-trx-ctrl | head -30; rigctld --version; pactl --version; cat /app/lib/ip-trx-ctrl/PACCHETTO'
+      - name: Avvia il Flatpak installato e lo fotografa
+        run: |
+          sudo apt-get install -y -qq xvfb imagemagick xdotool >/dev/null
+          mkdir -p ~/.var/app/io.github.ic8tem.IP-TRX-CTRL/config/IP-TRX-CTRL
+          echo '{"Role":0,"Callsign":"IC8TEM","DeclarationAccepted":true,"FirstRunDone":true,"CheckUpdates":false,"AutoUpdate":false}' > ~/.var/app/io.github.ic8tem.IP-TRX-CTRL/config/IP-TRX-CTRL/settings.json
+          Xvfb :99 -screen 0 1600x1000x24 & sleep 2
+          export DISPLAY=:99
+          dbus-run-session -- flatpak run io.github.ic8tem.IP-TRX-CTRL > /tmp/log-avvio.txt 2>&1 & sleep 40
+          xwininfo -root -tree | grep -i '"IP-TRX\|Abbinamento' | tee -a /tmp/log-avvio.txt || true
+          import -window root packaging/flatpak/avvio-${{ matrix.arch }}.png
+          pgrep -f IP-TRX-CTRL >/dev/null && echo "IL PROGRAMMA È IN ESECUZIONE" | tee -a /tmp/log-avvio.txt
+      - name: Pubblica i risultati su un ramo «out-flatpak-${{ matrix.arch }}» (gli artefatti non si possono scaricare da fuori)
+        if: always()
+        run: |
+          mkdir -p /tmp/out && cd /tmp/out
+          cp $GITHUB_WORKSPACE/packaging/flatpak/io.github.ic8tem.IP-TRX-CTRL.* $GITHUB_WORKSPACE/packaging/flatpak/nuget-sources.json $GITHUB_WORKSPACE/packaging/flatpak/lint-*.txt $GITHUB_WORKSPACE/packaging/flatpak/avvio-*.png . 2>/dev/null || true; cp /tmp/log-*.txt . 2>/dev/null || true
+          git init -q -b out-flatpak-${{ matrix.arch }} && git add -A
+          git -c user.name=github-actions -c user.email=actions@github.com commit -qm "out-flatpak-${{ matrix.arch }}" || exit 0
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" HEAD:refs/heads/out-flatpak-${{ matrix.arch }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: flatpak-${{ matrix.arch }}
+          path: |
+            packaging/flatpak/io.github.ic8tem.IP-TRX-CTRL.yml
+            packaging/flatpak/io.github.ic8tem.IP-TRX-CTRL.metainfo.xml
+            packaging/flatpak/io.github.ic8tem.IP-TRX-CTRL.desktop
+            packaging/flatpak/nuget-sources.json
+            packaging/flatpak/lint-*.txt
+            packaging/flatpak/*.flatpak
+
+  schermata:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Programma Linux x64 della release e schermo virtuale
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq xvfb imagemagick x11-utils xdotool fonts-dejavu >/dev/null
+          gh release download "$TAG" -R ${{ github.repository }} -p "*-linux-x64-portatile.tar.gz"
+          mkdir app && tar -xzf *-linux-x64-portatile.tar.gz -C app
+          ls app
+      - name: Avvia e fotografa
+        run: |
+          EXE=$(find app -name IP-TRX-CTRL -type f | head -1)
+          chmod +x "$EXE"
+          Xvfb :99 -screen 0 1600x1000x24 & sleep 2
+          export DISPLAY=:99
+          mkdir -p ~/.config/IP-TRX-CTRL
+          # programma già configurato come server, senza finestra di benvenuto né aggiornamenti
+          echo '{"Role":0,"Callsign":"IC8TEM","DeclarationAccepted":true,"FirstRunDone":true,"CheckUpdates":false,"AutoUpdate":false}' > ~/.config/IP-TRX-CTRL/settings.json
+          "$EXE" > out.txt 2>&1 & sleep 25
+          xwininfo -root -tree | grep -i "IP-TRX" | head || true
+          import -window root shot-root.png
+          # chiude la finestra di abbinamento (pulsante «Chiudi») e allarga la finestra principale
+          xdotool mousemove 1052 849 click 1; sleep 3
+          W=$(xdotool search --name '^IP-TRX-CTRL' | head -1)
+          xdotool windowmove "$W" 0 0 windowsize "$W" 1440 900; sleep 4
+          import -window root main-root.png
+          import -window "$W" main.png || true
+          for w in $(xwininfo -root -tree | grep -i '"IP-TRX-CTRL' | awk '{print $1}'); do import -window "$w" "shot-$w.png" || true; done
+          ls -l *.png; tail -20 out.txt || true
+      - name: Pubblica i risultati su un ramo «out-schermate» (gli artefatti non si possono scaricare da fuori)
+        if: always()
+        run: |
+          mkdir -p /tmp/out && cd /tmp/out
+          cp $GITHUB_WORKSPACE/*.png $GITHUB_WORKSPACE/out.txt . 2>/dev/null || true
+          git init -q -b out-schermate && git add -A
+          git -c user.name=github-actions -c user.email=actions@github.com commit -qm "out-schermate" || exit 0
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" HEAD:refs/heads/out-schermate
+      - uses: actions/upload-artifact@v4
+        with:
+          name: schermate
+          path: |
+            *.png
+            out.txt
+
+  winget:
+    runs-on: windows-latest
+    steps:
+      - name: Installazione silenziosa come la fa winget
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $v = "$env:TAG".TrimStart('v')
+          gh release download "$env:TAG" -R ${{ github.repository }} -p "IP-TRX-CTRL-$v-win-x64-setup.exe"
+          $p = Start-Process ".\IP-TRX-CTRL-$v-win-x64-setup.exe" -ArgumentList '/SP- /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /MERGETASKS="!vbcable"' -Wait -PassThru
+          "codice di uscita: $($p.ExitCode)"
+          if ($p.ExitCode -ne 0) { exit 1 }
+          $k = Get-ItemProperty 'HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\{7C1E4A2B-5D33-4F0E-9B6A-1A2B3C4D5E6F}_is1'
+          "DisplayName: $($k.DisplayName)  DisplayVersion: $($k.DisplayVersion)  Publisher: $($k.Publisher)"
+          if (-not (Test-Path "$env:ProgramFiles\IP-TRX-CTRL\IP-TRX-CTRL.exe")) { "manca l'eseguibile"; exit 1 }
+          if (Get-PnpDevice -FriendlyName '*VB-Audio*' -ErrorAction SilentlyContinue) { "VB-CABLE installato: non doveva"; exit 1 }
+          $u = Start-Process "$env:ProgramFiles\IP-TRX-CTRL\unins000.exe" -ArgumentList '/VERYSILENT /SUPPRESSMSGBOXES /NORESTART' -Wait -PassThru
+          "disinstallazione: $($u.ExitCode)"
+      - name: winget validate (se winget c'è)
+        shell: pwsh
+        run: |
+          if (Get-Command winget -ErrorAction SilentlyContinue) {
+            git clone -q --depth 1 --filter=blob:none --sparse -b ic8tem.IP-TRX-CTRL-0.3.9 https://github.com/ic8tem/winget-pkgs w
+            cd w; git sparse-checkout set manifests/i/ic8tem/IP-TRX-CTRL
+            winget validate --manifest manifests/i/ic8tem/IP-TRX-CTRL/0.3.9
+          } else { "winget non presente su questa macchina" }

@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=IP-TRX-CTRL
+GenericName=Remote radio control
+GenericName[it]=Comando a distanza della radio
+Comment=Remote control of an amateur radio transceiver over the internet
+Comment[it]=Comando a distanza della radio via internet per radioamatori
+Exec=ip-trx-ctrl
+Icon=io.github.ic8tem.IP-TRX-CTRL
+Terminal=false
+Categories=Network;HamRadio;
+Keywords=ham;radio;amateur;transceiver;remote;CAT;Hamlib;CW;radioamatori;
+StartupWMClass=IP-TRX-CTRL
