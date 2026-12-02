@@ -8,8 +8,6 @@ on:
       tag:
         description: 'Versione da impacchettare (tag)'
         default: 'v0.3.9'
-  push:
-    branches: [ pacchetti ]
 
 env:
   TAG: ${{ github.event.inputs.tag || 'v0.3.9' }}

@@ -136,10 +136,96 @@ jobs:
           name: IP-TRX-CTRL-${{ matrix.label || matrix.rid }}
           path: out/*
 
-  # Pubblica (o aggiorna) la release della versione scritta nel file VERSION a ogni push su main.
+
+  # Flatpak da installare con un doppio clic (fuori da Flathub): x86_64 e aarch64, runtime scaricato da Flathub.
+  flatpak:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { os: ubuntu-24.04, arch: x86_64 }
+          - { os: ubuntu-24.04-arm, arch: aarch64 }
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Versione
+        shell: bash
+        run: |
+          if [[ "$GITHUB_REF" == refs/tags/v* ]]; then V="${GITHUB_REF#refs/tags/v}"; else V="$(tr -d '[:space:]' < VERSION)"; fi
+          echo "VERSION=$V" >> "$GITHUB_ENV"
+      - name: Strumenti Flatpak, runtime e .NET da Flathub
+        run: |
+          set -e
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq flatpak flatpak-builder dbus-daemon >/dev/null
+          flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
+          for combo in "26.08 dotnet10" "25.08 dotnet10"; do
+            set -- $combo
+            if flatpak remote-info --user flathub org.freedesktop.Sdk.Extension.$2//$1 >/dev/null 2>&1; then
+              echo "FDO=$1" >> $GITHUB_ENV; echo "DOTNETEXT=$2" >> $GITHUB_ENV; FDO=$1; EXT=$2; break
+            fi
+          done
+          flatpak install --user -y --noninteractive flathub org.freedesktop.Sdk//$FDO org.freedesktop.Platform//$FDO org.freedesktop.Sdk.Extension.$EXT//$FDO
+      - name: Sorgenti, Hamlib e PulseAudio
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -e
+          mkdir -p packaging/flatpak/_app
+          git ls-files -z | xargs -0 cp --parents -t packaging/flatpak/_app 2>/dev/null || true
+          HAMLIB=$(gh api repos/Hamlib/Hamlib/releases/latest --jq .tag_name)
+          echo "HAMLIB=$HAMLIB" >> $GITHUB_ENV
+          echo "HAMLIB_SHA=$(curl -fsSL "https://github.com/Hamlib/Hamlib/releases/download/$HAMLIB/hamlib-$HAMLIB.tar.gz" | sha256sum | cut -d' ' -f1)" >> $GITHUB_ENV
+          echo "PULSE=17.0" >> $GITHUB_ENV
+          echo "PULSE_SHA=$(curl -fsSL "https://www.freedesktop.org/software/pulseaudio/releases/pulseaudio-17.0.tar.xz" | sha256sum | cut -d' ' -f1)" >> $GITHUB_ENV
+      - name: Pacchetti NuGet per la compilazione senza rete
+        run: |
+          git clone -q --depth 1 https://github.com/flatpak/flatpak-builder-tools /tmp/fbt
+          python3 /tmp/fbt/dotnet/flatpak-dotnet-generator.py --freedesktop $FDO --dotnet ${DOTNETEXT#dotnet} \
+            packaging/flatpak/nuget-sources.json $GITHUB_WORKSPACE/packaging/flatpak/_app/src/IpTrxCtrl/IpTrxCtrl.csproj \
+            --runtime linux-x64 linux-arm64 --dotnet-args -p:_IsPublishing=true -p:PublishTrimmed=true
+      - name: Manifest e scheda della versione
+        run: |
+          set -e
+          cd packaging/flatpak
+          sed -e "s|@FDO@|$FDO|g" -e "s|@DOTNETEXT@|$DOTNETEXT|g" -e "s|@HAMLIB@|$HAMLIB|g" -e "s|@HAMLIB_SHA@|$HAMLIB_SHA|g" \
+              -e "s|@PULSE@|$PULSE|g" -e "s|@PULSE_SHA@|$PULSE_SHA|g" -e "s|@VERSION@|$VERSION|g" io.github.ic8tem.IP-TRX-CTRL.yml.in \
+            | python3 -c "import sys;print(sys.stdin.read().replace('@APPSRC@','      - type: dir\n        path: _app'),end='')" > app.yml
+          sed -i "s|@SHOT1@|https://ic8tem.github.io/assets/shots/ip-trx-ctrl-linux.png|" io.github.ic8tem.IP-TRX-CTRL.metainfo.xml
+          python3 - <<'PY'
+          import os, datetime
+          p='io.github.ic8tem.IP-TRX-CTRL.metainfo.xml'; s=open(p).read(); v=os.environ['VERSION']
+          if f'version="{v}"' not in s:
+              s=s.replace('<releases>', f'<releases>\n    <release version="{v}" date="{datetime.date.today()}"><url type="details">https://github.com/ic8tem/IP-TRX-CTRL/releases/tag/v{v}</url></release>',1)
+              open(p,'w').write(s)
+          PY
+      - name: Compila il Flatpak
+        run: |
+          cd packaging/flatpak
+          dbus-run-session -- flatpak-builder --user --force-clean --sandbox --disable-rofiles-fuse --repo=repo --default-branch=stable builddir app.yml
+      - name: Pacchetto .flatpak e prova
+        run: |
+          set -e
+          cd packaging/flatpak
+          F=IP-TRX-CTRL-$VERSION-linux-${{ matrix.arch }}.flatpak
+          flatpak build-bundle --runtime-repo=https://dl.flathub.org/repo/flathub.flatpakrepo repo "$F" io.github.ic8tem.IP-TRX-CTRL stable
+          flatpak install --user -y --noninteractive "$F"
+          flatpak run --command=sh io.github.ic8tem.IP-TRX-CTRL -c 'rigctld --version && pactl --version && cat /app/lib/ip-trx-ctrl/PACCHETTO'
+          mkdir -p ../../out && mv "$F" ../../out/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: IP-TRX-CTRL-flatpak-${{ matrix.arch }}
+          path: out/*.flatpak
+
+  # Pubblica la release della versione scritta nel file VERSION a ogni push su main, una volta sola:
+  # se la release esiste già non si tocca (i file pubblicati sono controllati per impronta da Homebrew, winget e
+  # dall'aggiornamento automatico; per pubblicare di nuovo si alza il numero di versione).
   release:
     if: github.event_name == 'push' && (github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/tags/v'))
-    needs: build
+    needs: [build, flatpak]
+    outputs:
+      pubblicata: ${{ steps.esiste.outputs.pubblicata }}
+      version: ${{ steps.esiste.outputs.version }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -148,11 +234,25 @@ jobs:
         run: |
           if [[ "$GITHUB_REF" == refs/tags/v* ]]; then V="${GITHUB_REF#refs/tags/v}"; else V="$(tr -d '[:space:]' < VERSION)"; fi
           echo "VERSION=$V" >> "$GITHUB_ENV"
+      - name: Esiste già?
+        id: esiste
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+          if gh release view "v$VERSION" -R "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo "::notice::la release v$VERSION esiste già: non la ripubblico (per una nuova release alza VERSION)"
+            echo "SALTA=1" >> "$GITHUB_ENV"; echo "pubblicata=no" >> "$GITHUB_OUTPUT"
+          else
+            echo "pubblicata=si" >> "$GITHUB_OUTPUT"
+          fi
       - uses: actions/download-artifact@v4
+        if: env.SALTA != '1'
         with:
           path: artifacts
           merge-multiple: true
       - name: Sorgenti di Hamlib (obbligo GPL per i rigctld inclusi negli installatori Windows)
+        if: env.SALTA != '1'
         shell: bash
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -175,6 +275,7 @@ jobs:
           done
 
       - name: Note della release (tabella dei pacchetti con la versione)
+        if: env.SALTA != '1'
         shell: bash
         run: |
           sed "s/@VER@/$VERSION/g" .github/note-release.md > note-release.md
@@ -186,11 +287,53 @@ jobs:
           grep -o 'https://[^)/]*' note-release.md | sort -u | grep -v '^https://github.com$' && { echo "::error::collegamento fuori da github.com"; bad=1; }
           exit $bad
 
+      - name: Impronte di tutti i file, firmate dall'autore (SHA256SUMS e SHA256SUMS.sig)
+        if: env.SALTA != '1'
+        shell: bash
+        env:
+          CHIAVE: ${{ secrets.UPDATE_SIGNING_KEY }}
+        run: |
+          set -e
+          if [ -z "$CHIAVE" ]; then echo "::error::manca il segreto UPDATE_SIGNING_KEY: senza firma la release non si pubblica"; exit 1; fi
+          cd artifacts
+          rm -f SHA256SUMS SHA256SUMS.sig
+          sha256sum -- * > ../SHA256SUMS && mv ../SHA256SUMS .
+          umask 077; printf '%s\n' "$CHIAVE" > /tmp/chiave.pem
+          openssl dgst -sha256 -sign /tmp/chiave.pem -out SHA256SUMS.sig SHA256SUMS
+          rm -f /tmp/chiave.pem
+          # la firma deve verificarsi con la chiave pubblica scritta nel programma
+          openssl dgst -sha256 -verify ../packaging/firma-aggiornamenti.pub.pem -signature SHA256SUMS.sig SHA256SUMS
+          wc -l SHA256SUMS
       - uses: softprops/action-gh-release@v2
+        if: env.SALTA != '1'
         with:
           tag_name: v${{ env.VERSION }}
           target_commitish: ${{ github.sha }}
           name: IP-TRX-CTRL ${{ env.VERSION }}
-          overwrite_files: true
+          overwrite_files: false
           files: artifacts/*
           body_path: note-release.md
+
+  # Propone la versione nuova a winget (catalogo di Microsoft) con komac, dal fork ic8tem/winget-pkgs.
+  # Serve il segreto WINGET_TOKEN (token classico con il solo permesso public_repo); senza, si salta.
+  winget:
+    needs: release
+    if: needs.release.outputs.pubblicata == 'si'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Proposta a winget
+        env:
+          WINGET_TOKEN: ${{ secrets.WINGET_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
+          V: ${{ needs.release.outputs.version }}
+        run: |
+          set -e
+          if [ -z "$WINGET_TOKEN" ]; then echo "::warning::manca il segreto WINGET_TOKEN: la versione $V non è proposta a winget"; exit 0; fi
+          gh release download -R russellbanks/Komac -p '*x86_64-unknown-linux-gnu.tar.gz' || \
+            { echo "::warning::komac non scaricato: la versione $V non è proposta a winget"; exit 0; }
+          tar -xzf *.tar.gz
+          K=$(find . -name komac -type f | head -1); chmod +x "$K"
+          U=https://github.com/${{ github.repository }}/releases/download/v$V
+          "$K" update ic8tem.IP-TRX-CTRL --version "$V" \
+            --urls "$U/IP-TRX-CTRL-$V-win-x64-setup.exe" "$U/IP-TRX-CTRL-$V-win-x86-setup.exe" "$U/IP-TRX-CTRL-$V-win-arm64-setup.exe" \
+            --submit --token "$WINGET_TOKEN"
