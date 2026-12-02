@@ -49,7 +49,7 @@ jobs:
       - name: Sorgenti al tag e versioni delle dipendenze
         run: |
           set -e
-          git worktree add /tmp/app "$TAG"
+          git worktree add "$GITHUB_WORKSPACE/_app" "$TAG"
           echo "VERSION=${TAG#v}" >> $GITHUB_ENV
           echo "COMMIT=$(git rev-parse "$TAG^{commit}")" >> $GITHUB_ENV
           HAMLIB=$(curl -fsSL https://api.github.com/repos/Hamlib/Hamlib/releases/latest | python3 -c "import sys,json;print(json.load(sys.stdin)['tag_name'])")
@@ -63,7 +63,7 @@ jobs:
           git clone -q --depth 1 https://github.com/flatpak/flatpak-builder-tools /tmp/fbt
           N=${DOTNETEXT#dotnet}
           python3 /tmp/fbt/dotnet/flatpak-dotnet-generator.py --freedesktop $FDO --dotnet $N \
-            packaging/flatpak/nuget-sources.json /tmp/app/src/IpTrxCtrl/IpTrxCtrl.csproj --runtime linux-x64 linux-arm64
+            packaging/flatpak/nuget-sources.json $GITHUB_WORKSPACE/_app/src/IpTrxCtrl/IpTrxCtrl.csproj --runtime linux-x64 linux-arm64
           python3 -c "import json;print(len(json.load(open('packaging/flatpak/nuget-sources.json'))),'pacchetti NuGet')"
       - name: Scrive i manifest (prova locale e Flathub)
         run: |
@@ -73,7 +73,7 @@ jobs:
             sed -e "s|@FDO@|$FDO|g" -e "s|@DOTNETEXT@|$DOTNETEXT|g" -e "s|@HAMLIB@|$HAMLIB|g" -e "s|@HAMLIB_SHA@|$HAMLIB_SHA|g" \
                 -e "s|@PULSE@|$PULSE|g" -e "s|@PULSE_SHA@|$PULSE_SHA|g" -e "s|@VERSION@|$VERSION|g" io.github.ic8tem.IpTrxCtrl.yml.in
           }
-          sub | python3 -c "import sys;print(sys.stdin.read().replace('@APPSRC@','      - type: dir\n        path: /tmp/app'),end='')" > prova.yml
+          sub | python3 -c "import sys,os;print(sys.stdin.read().replace('@APPSRC@','      - type: dir\n        path: '+os.environ['GITHUB_WORKSPACE']+'/_app'),end='')" > prova.yml
           sub | python3 -c "import sys,os;print(sys.stdin.read().replace('@APPSRC@','      - type: git\n        url: https://github.com/ic8tem/IP-TRX-CTRL.git\n        tag: '+os.environ['TAG']+'\n        commit: '+os.environ['COMMIT']),end='')" > io.github.ic8tem.IpTrxCtrl.yml
           sed -i "s|@SHOT1@|https://ic8tem.github.io/assets/shots/ip-trx-ctrl-linux.png|" io.github.ic8tem.IpTrxCtrl.metainfo.xml
           desktop-file-validate io.github.ic8tem.IpTrxCtrl.desktop
@@ -85,7 +85,7 @@ jobs:
       - name: Compila il Flatpak
         run: |
           cd packaging/flatpak
-          flatpak run --command=flatpak-builder org.flatpak.Builder --user --force-clean --sandbox --disable-rofiles-fuse \
+          flatpak run --command=flatpak-builder org.flatpak.Builder --user --install-deps-from=flathub --force-clean --sandbox --disable-rofiles-fuse \
             --repo=repo --default-branch=stable --mirror-screenshots-url=https://dl.flathub.org/media builddir prova.yml 2>&1 | tee /tmp/log-build.txt
           exit ${PIPESTATUS[0]}
       - name: Controlla il risultato (linter di Flathub sul repo)
@@ -131,6 +131,9 @@ jobs:
           chmod +x "$EXE"
           Xvfb :99 -screen 0 1600x1000x24 & sleep 2
           export DISPLAY=:99
+          mkdir -p ~/.config/IP-TRX-CTRL
+          # programma già configurato come client, senza finestra di benvenuto né aggiornamenti
+          echo '{"Role":1,"Callsign":"IC8TEM","PeerCallsign":"IZ0ABC","DeclarationAccepted":true,"FirstRunDone":true,"CheckUpdates":false,"AutoUpdate":false}' > ~/.config/IP-TRX-CTRL/settings.json
           "$EXE" > out.txt 2>&1 & sleep 25
           xwininfo -root -tree | grep -i "IP-TRX" | head || true
           import -window root shot-root.png
