@@ -134,8 +134,8 @@ jobs:
           Xvfb :99 -screen 0 1600x1000x24 & sleep 2
           export DISPLAY=:99
           mkdir -p ~/.config/IP-TRX-CTRL
-          # programma già configurato come client, senza finestra di benvenuto né aggiornamenti
-          echo '{"Role":1,"Callsign":"IC8TEM","PeerCallsign":"IZ0ABC","DeclarationAccepted":true,"FirstRunDone":true,"CheckUpdates":false,"AutoUpdate":false}' > ~/.config/IP-TRX-CTRL/settings.json
+          # programma già configurato come server, senza finestra di benvenuto né aggiornamenti
+          echo '{"Role":0,"Callsign":"IC8TEM","DeclarationAccepted":true,"FirstRunDone":true,"CheckUpdates":false,"AutoUpdate":false}' > ~/.config/IP-TRX-CTRL/settings.json
           "$EXE" > out.txt 2>&1 & sleep 25
           xwininfo -root -tree | grep -i "IP-TRX" | head || true
           import -window root shot-root.png
