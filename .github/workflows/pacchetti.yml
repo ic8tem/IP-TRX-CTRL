@@ -47,12 +47,14 @@ jobs:
         run: |
           flatpak install --user -y --noninteractive flathub org.freedesktop.Sdk//$FDO org.freedesktop.Platform//$FDO org.freedesktop.Sdk.Extension.$DOTNETEXT//$FDO org.flatpak.Builder
       - name: Sorgenti al tag e versioni delle dipendenze
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           set -e
           git worktree add "$GITHUB_WORKSPACE/_app" "$TAG"
           echo "VERSION=${TAG#v}" >> $GITHUB_ENV
           echo "COMMIT=$(git rev-parse "$TAG^{commit}")" >> $GITHUB_ENV
-          HAMLIB=$(curl -fsSL https://api.github.com/repos/Hamlib/Hamlib/releases/latest | python3 -c "import sys,json;print(json.load(sys.stdin)['tag_name'])")
+          HAMLIB=$(gh api repos/Hamlib/Hamlib/releases/latest --jq .tag_name)
           echo "HAMLIB=$HAMLIB" >> $GITHUB_ENV
           echo "HAMLIB_SHA=$(curl -fsSL "https://github.com/Hamlib/Hamlib/releases/download/$HAMLIB/hamlib-$HAMLIB.tar.gz" | sha256sum | cut -d' ' -f1)" >> $GITHUB_ENV
           PULSE=17.0
