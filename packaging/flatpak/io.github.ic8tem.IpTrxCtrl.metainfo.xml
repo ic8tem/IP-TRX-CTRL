@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.ic8tem.IpTrxCtrl</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>AGPL-3.0-or-later</project_license>
+  <name>IP-TRX-CTRL</name>
+  <summary>Remote control of an amateur radio transceiver</summary>
+  <summary xml:lang="it">Comando a distanza della radio per radioamatori</summary>
+  <developer id="io.github.ic8tem">
+    <name>Costantino Cerrotta IC8TEM</name>
+  </developer>
+  <description>
+    <p>
+      IP-TRX-CTRL lets a radio amateur operate a transceiver over the internet: the server runs on the PC next to the
+      radio, the client on the operator's PC. Both are found through a fixed 10-digit number, with no port to open by hand.
+    </p>
+    <ul>
+      <li>Encrypted two-way audio (Opus, AES-256) with neural noise reduction and voice squelch</li>
+      <li>CAT control with Hamlib or TCI, and network-connected Icom radios without USB cables</li>
+      <li>PTT, keyer with WAV and text macros, USB and MIDI CW keys</li>
+      <li>CW waterfall in SkyRoof style and CW decoding with the DeepCW neural network</li>
+      <li>Panadapter, VFO B with split, bands and memories, SWR protection</li>
+      <li>Local rigctld and virtual audio cables for WSJT-X, JTDX and fldigi; QSO log with ADIF export</li>
+      <li>Several listeners at once, and access from a web browser</li>
+    </ul>
+    <p xml:lang="it">
+      IP-TRX-CTRL permette a un radioamatore di usare la radio via internet: il server gira sul PC vicino alla radio,
+      il client sul PC dell'operatore. Si trovano con un numero fisso di 10 cifre, senza aprire porte a mano.
+    </p>
+  </description>
+  <launchable type="desktop-id">io.github.ic8tem.IpTrxCtrl.desktop</launchable>
+  <url type="homepage">https://github.com/ic8tem/IP-TRX-CTRL</url>
+  <url type="bugtracker">https://github.com/ic8tem/IP-TRX-CTRL/issues</url>
+  <url type="help">https://github.com/ic8tem/IP-TRX-CTRL/wiki</url>
+  <url type="donation">https://ko-fi.com/ic8tem</url>
+  <url type="vcs-browser">https://github.com/ic8tem/IP-TRX-CTRL</url>
+  <screenshots>
+    <screenshot type="default">
+      <image>@SHOT1@</image>
+      <caption>Main window</caption>
+    </screenshot>
+  </screenshots>
+  <branding>
+    <color type="primary" scheme_preference="light">#9fd3ff</color>
+    <color type="primary" scheme_preference="dark">#0b2540</color>
+  </branding>
+  <content_rating type="oars-1.1">
+    <content_attribute id="social-chat">intense</content_attribute>
+    <content_attribute id="social-audio">intense</content_attribute>
+  </content_rating>
+  <supports>
+    <control>pointing</control>
+    <control>keyboard</control>
+  </supports>
+  <requires>
+    <display_length compare="ge">1024</display_length>
+  </requires>
+  <keywords>
+    <keyword>ham radio</keyword>
+    <keyword>amateur radio</keyword>
+    <keyword>transceiver</keyword>
+    <keyword>remote</keyword>
+    <keyword>CAT</keyword>
+    <keyword>CW</keyword>
+  </keywords>
+  <releases>
+    <release version="0.3.9" date="2026-12-01">
+      <url type="details">https://github.com/ic8tem/IP-TRX-CTRL/releases/tag/v0.3.9</url>
+      <description>
+        <p>CW decoding with the DeepCW neural network, SkyRoof-style CW waterfall with contrast and palettes, less memory and no CPU wasted searching for the router.</p>
+      </description>
+    </release>
+  </releases>
+</component>

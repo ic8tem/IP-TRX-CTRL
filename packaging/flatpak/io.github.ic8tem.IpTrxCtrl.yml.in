@@ -1,0 +1,139 @@
+# Modello del manifest Flatpak di IP-TRX-CTRL. I segnaposto @…@ li riempie .github/workflows/pacchetti.yml
+# (versioni del runtime, impronte delle sorgenti, sorgente del programma).
+id: io.github.ic8tem.IpTrxCtrl
+runtime: org.freedesktop.Platform
+runtime-version: '@FDO@'
+sdk: org.freedesktop.Sdk
+sdk-extensions:
+  - org.freedesktop.Sdk.Extension.@DOTNETEXT@
+command: ip-trx-ctrl
+finish-args:
+  - --share=network
+  - --share=ipc
+  - --socket=x11
+  - --socket=pulseaudio
+  # porte seriali (CAT, PTT, tasto CW), tasti USB e MIDI, schede audio ALSA delle radio
+  - --device=all
+  - --env=DOTNET_CLI_TELEMETRY_OPTOUT=1
+
+cleanup:
+  - /include
+  - /lib/pkgconfig
+  - /lib/cmake
+  - '*.la'
+  - '*.a'
+  - /share/man
+  - /share/doc
+  - /share/info
+
+modules:
+  # rigctld e rigctl: controllo CAT con Hamlib
+  - name: hamlib
+    config-opts:
+      - --disable-static
+      - --without-cxx-binding
+      - --without-libusb
+      - --without-readline
+      - --without-perl-binding
+      - --without-python-binding
+      - --without-tcl-binding
+      - --without-lua-binding
+    cleanup:
+      - /bin/ampctl*
+      - /bin/rotctl*
+      - /bin/rigmem
+      - /bin/rigsmtr
+      - /bin/rigswr
+      - /bin/rigtestlibusb
+      - /share/hamlib
+    sources:
+      - type: archive
+        url: https://github.com/Hamlib/Hamlib/releases/download/@HAMLIB@/hamlib-@HAMLIB@.tar.gz
+        sha256: @HAMLIB_SHA@
+        x-checker-data:
+          type: json
+          url: https://api.github.com/repos/Hamlib/Hamlib/releases/latest
+          version-query: .tag_name
+          url-query: '"https://github.com/Hamlib/Hamlib/releases/download/" + $version + "/hamlib-" + $version + ".tar.gz"'
+
+  # pactl e pacat: i cavi audio virtuali per WSJT-X, JTDX, fldigi (solo gli strumenti client, niente demone)
+  - name: pulseaudio-utils
+    buildsystem: meson
+    config-opts:
+      - -Ddaemon=false
+      - -Ddoxygen=false
+      - -Dman=false
+      - -Dtests=false
+      - -Ddatabase=simple
+      - -Dbashcompletiondir=no
+      - -Dzshcompletiondir=no
+      - -Dalsa=disabled
+      - -Dasyncns=disabled
+      - -Davahi=disabled
+      - -Dbluez5=disabled
+      - -Ddbus=disabled
+      - -Delogind=disabled
+      - -Dfftw=disabled
+      - -Dglib=disabled
+      - -Dgsettings=disabled
+      - -Dgstreamer=disabled
+      - -Dgtk=disabled
+      - -Djack=disabled
+      - -Dlirc=disabled
+      - -Dopenssl=disabled
+      - -Dorc=disabled
+      - -Dsamplerate=disabled
+      - -Dsoxr=disabled
+      - -Dspeex=disabled
+      - -Dsystemd=disabled
+      - -Dtcpwrap=disabled
+      - -Dudev=disabled
+      - -Dvalgrind=disabled
+      - -Dwebrtc-aec=disabled
+      - -Dx11=disabled
+    cleanup:
+      - /bin/padsp
+      - /bin/pa-info
+      - /bin/pasuspender
+      - /lib/pulseaudio/libpulsedsp.so
+      - /share/locale
+      - /share/vala
+      - /etc
+    sources:
+      - type: archive
+        url: https://www.freedesktop.org/software/pulseaudio/releases/pulseaudio-@PULSE@.tar.xz
+        sha256: @PULSE_SHA@
+
+  - name: ip-trx-ctrl
+    buildsystem: simple
+    build-options:
+      prepend-path: /usr/lib/sdk/@DOTNETEXT@/bin
+      append-ld-library-path: /usr/lib/sdk/@DOTNETEXT@/lib
+      env:
+        DOTNET_CLI_TELEMETRY_OPTOUT: 'true'
+        DOTNET_NOLOGO: 'true'
+        DOTNET_SKIP_FIRST_TIME_EXPERIENCE: 'true'
+      arch:
+        x86_64:
+          env:
+            RID: linux-x64
+        aarch64:
+          env:
+            RID: linux-arm64
+    build-commands:
+      - dotnet publish src/IpTrxCtrl/IpTrxCtrl.csproj -c Release -r $RID --source ./nuget-sources
+        -p:Version=@VERSION@ -p:EnableCompressionInSingleFile=false -o /app/lib/ip-trx-ctrl
+      # il programma non si aggiorna da solo: lo aggiorna Flatpak
+      - echo flatpak > /app/lib/ip-trx-ctrl/PACCHETTO
+      - mkdir -p /app/bin && ln -s /app/lib/ip-trx-ctrl/IP-TRX-CTRL /app/bin/ip-trx-ctrl
+      - install -Dm644 src/IpTrxCtrl/Assets/icon.png /app/share/icons/hicolor/256x256/apps/io.github.ic8tem.IpTrxCtrl.png
+      - install -Dm644 io.github.ic8tem.IpTrxCtrl.desktop -t /app/share/applications
+      - install -Dm644 io.github.ic8tem.IpTrxCtrl.metainfo.xml -t /app/share/metainfo
+      - install -Dm644 LICENSE -t /app/share/licenses/io.github.ic8tem.IpTrxCtrl
+    sources:
+@APPSRC@
+      - nuget-sources.json
+      - type: file
+        path: io.github.ic8tem.IpTrxCtrl.desktop
+      - type: file
+        path: io.github.ic8tem.IpTrxCtrl.metainfo.xml
