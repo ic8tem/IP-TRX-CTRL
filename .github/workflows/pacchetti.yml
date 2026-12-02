@@ -123,7 +123,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq xvfb imagemagick x11-utils fonts-dejavu >/dev/null
+          sudo apt-get update -qq && sudo apt-get install -y -qq xvfb imagemagick x11-utils xdotool fonts-dejavu >/dev/null
           gh release download "$TAG" -R ${{ github.repository }} -p "*-linux-x64-portatile.tar.gz"
           mkdir app && tar -xzf *-linux-x64-portatile.tar.gz -C app
           ls app
@@ -139,6 +139,12 @@ jobs:
           "$EXE" > out.txt 2>&1 & sleep 25
           xwininfo -root -tree | grep -i "IP-TRX" | head || true
           import -window root shot-root.png
+          # chiude la finestra di abbinamento (pulsante «Chiudi») e allarga la finestra principale
+          xdotool mousemove 1052 849 click 1; sleep 3
+          W=$(xdotool search --name '^IP-TRX-CTRL' | head -1)
+          xdotool windowmove "$W" 0 0 windowsize "$W" 1440 900; sleep 4
+          import -window root main-root.png
+          import -window "$W" main.png || true
           for w in $(xwininfo -root -tree | grep -i '"IP-TRX-CTRL' | awk '{print $1}'); do import -window "$w" "shot-$w.png" || true; done
           ls -l *.png; tail -20 out.txt || true
       - name: Pubblica i risultati su un ramo «out-schermate» (gli artefatti non si possono scaricare da fuori)
