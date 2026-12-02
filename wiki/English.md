@@ -7,7 +7,7 @@ IP-TRX-CTRL lets you use an HF radio remotely, over the internet, as if it were 
 
 The roles are chosen at the first start and can be swapped at any time.
 
-> **Current version: 0.3.9.** The pictures are real screenshots of the program (a client connected to a server with a radio simulated by Hamlib). The program's interface is in Italian: these pages give the English meaning of each label.
+> **Current version: 0.4.0.** The pictures are real screenshots of the program (a client connected to a server with a radio simulated by Hamlib). The program's interface is in Italian: these pages give the English meaning of each label.
 
 ## In short
 
@@ -22,6 +22,7 @@ The roles are chosen at the first start and can be swapped at any time.
 - Since 0.3.0: transmit safety (maximum time, no frequency changes while transmitting, priority to whoever is at the radio, receive-only clients), radio controls (NR, NB, Notch, ATT, preamp, AGC, compressor, squelch, ALC), bands, step and memories, the [radio panadapter](EN-Panadapter), a problem report and new-version notice. See [Radio, split and power](EN-Radio-split-and-power) and [Main window](EN-Main-window).
 - Since 0.3.1: [browser access](EN-Browser-access) from phones, tablets and PCs, with the «Trova il server» (find the server) page.
 - Since 0.3.2: automatic updates (not for the .deb, .rpm, Arch and Slackware packages) and packages for Windows ARM, Fedora/openSUSE, Arch, Slackware, AppImage and Alpine: see [Logs and troubleshooting](EN-Logs-and-troubleshooting).
+- Since 0.4.0: .NET 10, updates signed by the author, Flatpak for Linux, Homebrew (Mac) and winget (Windows).
 - Since 0.3.9: CW decoding with the DeepCW neural network, SkyRoof-style CW waterfall (VE3NEA) with contrast and palettes, less RAM and no CPU wasted searching for the router.
 - Since 0.3.8: encrypted (TLS) connection to the MQTT brokers with automatic fallback to port 1883, ephemeral keys for every session (forward secrecy) and a limit on all code attempts.
 - Since 0.3.7: HamNoise neural noise reduction, VOX with the button next to PTT, voice squelch, notes between operator and listeners, QSO recording, direct IPv6 with PCP, server without a window and WinKeyer emulation: see [New in 0.3.7](EN-New-in-0.3.7).
@@ -39,6 +40,7 @@ Before updating one of the two PCs, check the [Compatible versions](EN-Compatibl
 ## Pages
 
 - [Video course](EN-Video-course)
+- [New in 0.4.0](EN-New-in-0.4.0)
 - [New in 0.3.9](EN-New-in-0.3.9)
 - [New in 0.3.7](EN-New-in-0.3.7)
 - [New in 0.3.6](EN-New-in-0.3.6)

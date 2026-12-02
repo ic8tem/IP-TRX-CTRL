@@ -7,7 +7,7 @@ IP-TRX-CTRL serve a usare una radio HF a distanza, via internet, come se fosse s
 
 I ruoli si scelgono al primo avvio e si possono invertire in qualsiasi momento.
 
-> **Versione attuale: 0.3.9.** Le immagini sono schermate vere del programma (client collegato a un server con una radio simulata da Hamlib).
+> **Versione attuale: 0.4.0.** Le immagini sono schermate vere del programma (client collegato a un server con una radio simulata da Hamlib).
 
 ## In breve
 
@@ -22,6 +22,7 @@ I ruoli si scelgono al primo avvio e si possono invertire in qualsiasi momento.
 - Dalla 0.3.0: sicurezza in trasmissione (tempo massimo, niente cambi di frequenza in trasmissione, precedenza a chi è alla radio, client in solo ascolto), comandi della radio (NR, NB, Notch, ATT, preamplificatore, AGC, compressore, squelch, ALC), bande, passo e memorie, [panadapter della radio](IT-Panadapter), rapporto per segnalare un problema e avviso di versione nuova. Vedi [Radio, split e potenza](IT-Radio-split-e-potenza) e [Finestra principale](IT-Finestra-principale).
 - Dalla 0.3.1: [accesso dal browser](IT-Accesso-dal-browser) di telefono, tablet e PC, con la pagina «Trova il server».
 - Dalla 0.3.2: aggiornamenti automatici (non per i pacchetti .deb, .rpm, Arch e Slackware) e pacchetti per Windows ARM, Fedora/openSUSE, Arch, Slackware, AppImage e Alpine: vedi [Registri e risoluzione dei problemi](IT-Registri-e-risoluzione-dei-problemi).
+- Dalla 0.4.0: .NET 10, aggiornamenti firmati dall'autore, Flatpak per Linux, Homebrew (Mac) e winget (Windows).
 - Dalla 0.3.9: decodifica CW con la rete neurale DeepCW, cascata CW in stile SkyRoof (VE3NEA) con contrasto e tavolozze, meno RAM e niente CPU sprecata nella ricerca del router.
 - Dalla 0.3.8: collegamento cifrato (TLS) ai broker MQTT con ritorno automatico alla porta 1883, chiavi effimere per ogni sessione (segretezza futura) e limite su tutti i tentativi di codice.
 - Dalla 0.3.7: riduzione del rumore neurale HamNoise, VOX con il pulsante accanto al PTT, squelch vocale, note tra operatore e ascoltatori, registrazione dei QSO, IPv6 diretto con PCP, server senza finestra ed emulazione WinKeyer: vedi [Funzioni nuove della 0.3.7](IT-Funzioni-nuove-della-0.3.7).
@@ -39,6 +40,7 @@ Prima di aggiornare uno dei due PC guarda le [Versioni compatibili](IT-Versioni-
 ## Pagine
 
 - [Video corso](IT-Video-corso)
+- [Funzioni nuove della 0.4.0](IT-Funzioni-nuove-della-0.4.0)
 - [Funzioni nuove della 0.3.9](IT-Funzioni-nuove-della-0.3.9)
 - [Funzioni nuove della 0.3.7](IT-Funzioni-nuove-della-0.3.7)
 - [Funzioni nuove della 0.3.6](IT-Funzioni-nuove-della-0.3.6)
