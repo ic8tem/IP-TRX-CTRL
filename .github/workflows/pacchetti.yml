@@ -14,6 +14,9 @@ on:
 env:
   TAG: ${{ github.event.inputs.tag || 'v0.3.9' }}
 
+permissions:
+  contents: write
+
 jobs:
   flatpak:
     strategy:
@@ -83,7 +86,8 @@ jobs:
         run: |
           cd packaging/flatpak
           flatpak run --command=flatpak-builder org.flatpak.Builder --user --force-clean --sandbox --disable-rofiles-fuse \
-            --repo=repo --default-branch=stable --mirror-screenshots-url=https://dl.flathub.org/media builddir prova.yml
+            --repo=repo --default-branch=stable --mirror-screenshots-url=https://dl.flathub.org/media builddir prova.yml 2>&1 | tee /tmp/log-build.txt
+          exit ${PIPESTATUS[0]}
       - name: Controlla il risultato (linter di Flathub sul repo)
         run: |
           cd packaging/flatpak
@@ -91,6 +95,14 @@ jobs:
           flatpak build-bundle repo IP-TRX-CTRL-$VERSION-${{ matrix.arch }}.flatpak io.github.ic8tem.IpTrxCtrl stable
           flatpak install --user -y --noninteractive IP-TRX-CTRL-$VERSION-${{ matrix.arch }}.flatpak
           flatpak run --command=sh io.github.ic8tem.IpTrxCtrl -c 'ls -l /app/bin /app/lib/ip-trx-ctrl | head -30; rigctld --version; pactl --version; cat /app/lib/ip-trx-ctrl/PACCHETTO'
+      - name: Pubblica i risultati su un ramo «out-flatpak-${{ matrix.arch }}» (gli artefatti non si possono scaricare da fuori)
+        if: always()
+        run: |
+          mkdir -p /tmp/out && cd /tmp/out
+          cp $GITHUB_WORKSPACE/packaging/flatpak/io.github.ic8tem.IpTrxCtrl.* $GITHUB_WORKSPACE/packaging/flatpak/nuget-sources.json $GITHUB_WORKSPACE/packaging/flatpak/lint-*.txt . 2>/dev/null || true; cp /tmp/log-*.txt . 2>/dev/null || true
+          git init -q -b out-flatpak-${{ matrix.arch }} && git add -A
+          git -c user.name=github-actions -c user.email=actions@github.com commit -qm "out-flatpak-${{ matrix.arch }}" || exit 0
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" HEAD:refs/heads/out-flatpak-${{ matrix.arch }}
       - uses: actions/upload-artifact@v4
         with:
           name: flatpak-${{ matrix.arch }}
@@ -124,6 +136,14 @@ jobs:
           import -window root shot-root.png
           for w in $(xwininfo -root -tree | grep -i '"IP-TRX-CTRL' | awk '{print $1}'); do import -window "$w" "shot-$w.png" || true; done
           ls -l *.png; tail -20 out.txt || true
+      - name: Pubblica i risultati su un ramo «out-schermate» (gli artefatti non si possono scaricare da fuori)
+        if: always()
+        run: |
+          mkdir -p /tmp/out && cd /tmp/out
+          cp $GITHUB_WORKSPACE/*.png $GITHUB_WORKSPACE/out.txt . 2>/dev/null || true
+          git init -q -b out-schermate && git add -A
+          git -c user.name=github-actions -c user.email=actions@github.com commit -qm "out-schermate" || exit 0
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" HEAD:refs/heads/out-schermate
       - uses: actions/upload-artifact@v4
         with:
           name: schermate
