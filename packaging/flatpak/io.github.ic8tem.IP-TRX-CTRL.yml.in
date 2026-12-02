@@ -122,7 +122,7 @@ modules:
             RID: linux-arm64
     build-commands:
       - dotnet publish src/IpTrxCtrl/IpTrxCtrl.csproj -c Release -r $RID --source ./nuget-sources
-        -p:Version=@VERSION@ -p:EnableCompressionInSingleFile=false -o /app/lib/ip-trx-ctrl
+        -p:Version=@VERSION@ -p:EnableCompressionInSingleFile=false -p:EnableSingleFileAnalyzer=false -o /app/lib/ip-trx-ctrl
       # il programma non si aggiorna da solo: lo aggiorna Flatpak
       - echo flatpak > /app/lib/ip-trx-ctrl/PACCHETTO
       - mkdir -p /app/bin && ln -s /app/lib/ip-trx-ctrl/IP-TRX-CTRL /app/bin/ip-trx-ctrl
