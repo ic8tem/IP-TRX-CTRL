@@ -32,12 +32,12 @@ jobs:
       - name: Strumenti Flatpak
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq flatpak flatpak-builder appstream desktop-file-utils >/dev/null
+          sudo apt-get install -y -qq flatpak flatpak-builder appstream desktop-file-utils dbus-daemon >/dev/null
           flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
       - name: Sceglie runtime e .NET disponibili su Flathub
         run: |
           set -e
-          for combo in "25.08 dotnet10" "25.08 dotnet8" "24.08 dotnet10" "24.08 dotnet8"; do
+          for combo in "26.08 dotnet10" "25.08 dotnet10" "25.08 dotnet8" "24.08 dotnet8"; do
             set -- $combo
             if flatpak remote-info --user flathub org.freedesktop.Sdk.Extension.$2//$1 >/dev/null 2>&1; then
               echo "FDO=$1" >> $GITHUB_ENV; echo "DOTNETEXT=$2" >> $GITHUB_ENV; echo "scelto: $1 $2"; break
@@ -73,35 +73,35 @@ jobs:
           cd packaging/flatpak
           sub() {
             sed -e "s|@FDO@|$FDO|g" -e "s|@DOTNETEXT@|$DOTNETEXT|g" -e "s|@HAMLIB@|$HAMLIB|g" -e "s|@HAMLIB_SHA@|$HAMLIB_SHA|g" \
-                -e "s|@PULSE@|$PULSE|g" -e "s|@PULSE_SHA@|$PULSE_SHA|g" -e "s|@VERSION@|$VERSION|g" io.github.ic8tem.IpTrxCtrl.yml.in
+                -e "s|@PULSE@|$PULSE|g" -e "s|@PULSE_SHA@|$PULSE_SHA|g" -e "s|@VERSION@|$VERSION|g" io.github.ic8tem.IP_TRX_CTRL.yml.in
           }
           sub | python3 -c "import sys,os;print(sys.stdin.read().replace('@APPSRC@','      - type: dir\n        path: '+os.environ['GITHUB_WORKSPACE']+'/_app'),end='')" > prova.yml
-          sub | python3 -c "import sys,os;print(sys.stdin.read().replace('@APPSRC@','      - type: git\n        url: https://github.com/ic8tem/IP-TRX-CTRL.git\n        tag: '+os.environ['TAG']+'\n        commit: '+os.environ['COMMIT']),end='')" > io.github.ic8tem.IpTrxCtrl.yml
-          sed -i "s|@SHOT1@|https://ic8tem.github.io/assets/shots/ip-trx-ctrl-linux.png|" io.github.ic8tem.IpTrxCtrl.metainfo.xml
-          desktop-file-validate io.github.ic8tem.IpTrxCtrl.desktop
-          appstreamcli validate --no-net --explain io.github.ic8tem.IpTrxCtrl.metainfo.xml || true
+          sub | python3 -c "import sys,os;print(sys.stdin.read().replace('@APPSRC@','      - type: git\n        url: https://github.com/ic8tem/IP-TRX-CTRL.git\n        tag: '+os.environ['TAG']+'\n        commit: '+os.environ['COMMIT']),end='')" > io.github.ic8tem.IP_TRX_CTRL.yml
+          sed -i "s|@SHOT1@|https://ic8tem.github.io/assets/shots/ip-trx-ctrl-linux.png|" io.github.ic8tem.IP_TRX_CTRL.metainfo.xml
+          desktop-file-validate io.github.ic8tem.IP_TRX_CTRL.desktop
+          appstreamcli validate --no-net --explain io.github.ic8tem.IP_TRX_CTRL.metainfo.xml || true
       - name: Controllo del manifest (linter di Flathub)
         run: |
           cd packaging/flatpak
-          flatpak run --command=flatpak-builder-lint org.flatpak.Builder manifest io.github.ic8tem.IpTrxCtrl.yml | tee lint-manifest.txt || true
+          flatpak run --command=flatpak-builder-lint org.flatpak.Builder manifest io.github.ic8tem.IP_TRX_CTRL.yml | tee lint-manifest.txt || true
       - name: Compila il Flatpak
         run: |
           cd packaging/flatpak
-          flatpak run --command=flatpak-builder org.flatpak.Builder --user --install-deps-from=flathub --force-clean --sandbox --disable-rofiles-fuse \
+          dbus-run-session -- flatpak-builder --user --force-clean --sandbox --disable-rofiles-fuse \
             --repo=repo --default-branch=stable --mirror-screenshots-url=https://dl.flathub.org/media builddir prova.yml 2>&1 | tee /tmp/log-build.txt
           exit ${PIPESTATUS[0]}
       - name: Controlla il risultato (linter di Flathub sul repo)
         run: |
           cd packaging/flatpak
           flatpak run --command=flatpak-builder-lint org.flatpak.Builder repo repo | tee lint-repo.txt || true
-          flatpak build-bundle repo IP-TRX-CTRL-$VERSION-${{ matrix.arch }}.flatpak io.github.ic8tem.IpTrxCtrl stable
+          flatpak build-bundle repo IP-TRX-CTRL-$VERSION-${{ matrix.arch }}.flatpak io.github.ic8tem.IP_TRX_CTRL stable
           flatpak install --user -y --noninteractive IP-TRX-CTRL-$VERSION-${{ matrix.arch }}.flatpak
-          flatpak run --command=sh io.github.ic8tem.IpTrxCtrl -c 'ls -l /app/bin /app/lib/ip-trx-ctrl | head -30; rigctld --version; pactl --version; cat /app/lib/ip-trx-ctrl/PACCHETTO'
+          flatpak run --command=sh io.github.ic8tem.IP_TRX_CTRL -c 'ls -l /app/bin /app/lib/ip-trx-ctrl | head -30; rigctld --version; pactl --version; cat /app/lib/ip-trx-ctrl/PACCHETTO'
       - name: Pubblica i risultati su un ramo «out-flatpak-${{ matrix.arch }}» (gli artefatti non si possono scaricare da fuori)
         if: always()
         run: |
           mkdir -p /tmp/out && cd /tmp/out
-          cp $GITHUB_WORKSPACE/packaging/flatpak/io.github.ic8tem.IpTrxCtrl.* $GITHUB_WORKSPACE/packaging/flatpak/nuget-sources.json $GITHUB_WORKSPACE/packaging/flatpak/lint-*.txt . 2>/dev/null || true; cp /tmp/log-*.txt . 2>/dev/null || true
+          cp $GITHUB_WORKSPACE/packaging/flatpak/io.github.ic8tem.IP_TRX_CTRL.* $GITHUB_WORKSPACE/packaging/flatpak/nuget-sources.json $GITHUB_WORKSPACE/packaging/flatpak/lint-*.txt . 2>/dev/null || true; cp /tmp/log-*.txt . 2>/dev/null || true
           git init -q -b out-flatpak-${{ matrix.arch }} && git add -A
           git -c user.name=github-actions -c user.email=actions@github.com commit -qm "out-flatpak-${{ matrix.arch }}" || exit 0
           git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" HEAD:refs/heads/out-flatpak-${{ matrix.arch }}
@@ -109,9 +109,9 @@ jobs:
         with:
           name: flatpak-${{ matrix.arch }}
           path: |
-            packaging/flatpak/io.github.ic8tem.IpTrxCtrl.yml
-            packaging/flatpak/io.github.ic8tem.IpTrxCtrl.metainfo.xml
-            packaging/flatpak/io.github.ic8tem.IpTrxCtrl.desktop
+            packaging/flatpak/io.github.ic8tem.IP_TRX_CTRL.yml
+            packaging/flatpak/io.github.ic8tem.IP_TRX_CTRL.metainfo.xml
+            packaging/flatpak/io.github.ic8tem.IP_TRX_CTRL.desktop
             packaging/flatpak/nuget-sources.json
             packaging/flatpak/lint-*.txt
             packaging/flatpak/*.flatpak

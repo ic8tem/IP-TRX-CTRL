@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <component type="desktop-application">
-  <id>io.github.ic8tem.IpTrxCtrl</id>
+  <id>io.github.ic8tem.IP_TRX_CTRL</id>
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>AGPL-3.0-or-later</project_license>
   <name>IP-TRX-CTRL</name>
@@ -28,7 +28,7 @@
       il client sul PC dell'operatore. Si trovano con un numero fisso di 10 cifre, senza aprire porte a mano.
     </p>
   </description>
-  <launchable type="desktop-id">io.github.ic8tem.IpTrxCtrl.desktop</launchable>
+  <launchable type="desktop-id">io.github.ic8tem.IP_TRX_CTRL.desktop</launchable>
   <url type="homepage">https://github.com/ic8tem/IP-TRX-CTRL</url>
   <url type="bugtracker">https://github.com/ic8tem/IP-TRX-CTRL/issues</url>
   <url type="help">https://github.com/ic8tem/IP-TRX-CTRL/wiki</url>
