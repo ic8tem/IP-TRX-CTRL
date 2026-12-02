@@ -16,7 +16,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-dotnet@v4
-        with: { dotnet-version: 8.0.x }
+        with: { dotnet-version: 10.0.x }
       - name: Banco di prova dei motori audio e prove DeepCW
         run: dotnet run -c Release --project tools/bench/Bench.csproj
       - name: Compila tre varianti

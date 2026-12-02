@@ -2,7 +2,8 @@
 
   <PropertyGroup>
     <OutputType>WinExe</OutputType>
-    <TargetFramework>net8.0</TargetFramework>
+    <!-- dalla 0.4.0 .NET 10 (LTS fino a novembre 2028): .NET 8 non riceve più correzioni di sicurezza dal 10/11/2026 -->
+    <TargetFramework>net10.0</TargetFramework>
     <!-- pacchetti per Windows 7 SP1, 8 e 8.1: .NET 6 (dotnet publish -p:Windows7=true), come YA-MS -->
     <TargetFramework Condition="'$(Windows7)' == 'true'">net6.0</TargetFramework>
     <Nullable>enable</Nullable>
@@ -40,8 +41,14 @@
     <PackageReference Include="Avalonia.Themes.Fluent" Version="11.2.3" />
     <PackageReference Include="Avalonia.Fonts.Inter" Version="11.2.3" />
     <PackageReference Include="MQTTnet" Version="4.3.7.1207" />
-    <PackageReference Include="Concentus" Version="1.1.7" />
+    <PackageReference Include="Concentus" Version="2.2.2" />
     <PackageReference Include="Open.NAT" Version="2.1.0" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(Windows7)' != 'true'">
+    <PackageReference Include="System.IO.Ports" Version="10.0.0" />
+    <PackageReference Include="System.Security.Cryptography.ProtectedData" Version="10.0.0" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(Windows7)' == 'true'">
     <PackageReference Include="System.IO.Ports" Version="8.0.0" />
     <PackageReference Include="System.Security.Cryptography.ProtectedData" Version="8.0.0" />
   </ItemGroup>

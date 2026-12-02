@@ -1,6 +1,6 @@
 # Piattaforme e compilazione
 
-IP-TRX-CTRL è scritto in **C# (.NET 8)** con interfaccia **Avalonia**, per avere un unico codice sorgente su tutti i sistemi.
+IP-TRX-CTRL è scritto in **C# (.NET 10; .NET 6 per Windows 7)** con interfaccia **Avalonia**, per avere un unico codice sorgente su tutti i sistemi.
 
 ## Eseguibili previsti
 

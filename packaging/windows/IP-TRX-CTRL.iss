@@ -7,7 +7,7 @@
 #ifndef Arch
   #define Arch "x64"
 #endif
-; «win» (Windows 10/11, .NET 8) o «win7» (Windows 7 SP1, 8, 8.1, .NET 6)
+; «win» (Windows 10/11, .NET 10) o «win7» (Windows 7 SP1, 8, 8.1, .NET 6)
 #ifndef Nome
   #define Nome "win"
 #endif
@@ -25,7 +25,7 @@ DefaultGroupName=IP-TRX-CTRL
 DisableProgramGroupPage=yes
 OutputDir={#OutDir}
 OutputBaseFilename=IP-TRX-CTRL-{#AppVersion}-{#Nome}-{#Arch}-setup
-; .NET 8 richiede Windows 10: l'installatore lo dice subito; per Windows 7 SP1, 8 e 8.1 c'è il pacchetto win7 (.NET 6)
+; .NET 10 richiede Windows 10: l'installatore lo dice subito; per Windows 7 SP1, 8 e 8.1 c'è il pacchetto win7 (.NET 6)
 #if Nome == "win7"
 MinVersion=6.1sp1
 #else

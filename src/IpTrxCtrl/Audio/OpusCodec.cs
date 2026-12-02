@@ -2,6 +2,11 @@ using System;
 using Concentus.Enums;
 using Concentus.Structs;
 
+// Dalla 0.4.0 Concentus 2.x: codifica e decodifica su Span, senza i ~140 KB di memoria temporanea per blocco della 1.1.
+// Si usano direttamente le classi in C# (non OpusCodecFactory, che cercherebbe una libopus nativa nel sistema):
+// stesso suono su tutte le piattaforme.
+#pragma warning disable CS0618
+
 namespace IpTrxCtrl.Audio
 {
     /// <summary>
@@ -20,7 +25,7 @@ namespace IpTrxCtrl.Audio
 
         public OpusTx(int bitrate = 16000)
         {
-            _enc = OpusEncoder.Create(AudioEngine.SampleRate, 1, OpusApplication.OPUS_APPLICATION_VOIP);
+            _enc = new OpusEncoder(AudioEngine.SampleRate, 1, OpusApplication.OPUS_APPLICATION_VOIP);
             _enc.Bitrate = bitrate;
             _enc.UseInbandFEC = true;
             _enc.PacketLossPercent = 10;
@@ -39,7 +44,7 @@ namespace IpTrxCtrl.Audio
                 int n = Math.Min(len / 2, _pcm.Length);
                 for (int i = 0; i < n; i++) _pcm[i] = (short)(pcm[2 * i] | pcm[2 * i + 1] << 8);
                 for (int i = n; i < _pcm.Length; i++) _pcm[i] = 0;
-                int bytes = _enc.Encode(_pcm, 0, _pcm.Length, _out, 0, _out.Length);
+                int bytes = _enc.Encode(_pcm.AsSpan(), _pcm.Length, _out.AsSpan(), _out.Length);
                 var res = new byte[Math.Max(0, bytes)];
                 Array.Copy(_out, res, res.Length);
                 return res;
@@ -49,7 +54,7 @@ namespace IpTrxCtrl.Audio
 
     public sealed class OpusRx
     {
-        private readonly OpusDecoder _dec = OpusDecoder.Create(AudioEngine.SampleRate, 1);
+        private readonly OpusDecoder _dec = new OpusDecoder(AudioEngine.SampleRate, 1);
         private readonly short[] _pcm = new short[AudioEngine.FrameSamples];
         private uint _lastSeq;
         private readonly object _lock = new();
@@ -73,13 +78,13 @@ namespace IpTrxCtrl.Audio
                     {
                         bool fec = g == gap - 1;   // l'ultimo perso si recupera dalla copia ridotta dentro questo pacchetto
                         int n;
-                        try { n = fec ? _dec.Decode(packet, 0, packet.Length, _pcm, 0, _pcm.Length, true) : _dec.Decode(null, 0, 0, _pcm, 0, _pcm.Length, false); }
+                        try { n = fec ? _dec.Decode(packet.AsSpan(), _pcm.AsSpan(), _pcm.Length, true) : _dec.Decode(ReadOnlySpan<byte>.Empty, _pcm.AsSpan(), _pcm.Length, false); }
                         catch { n = 0; }
                         res.Add(((uint)(seq - gap + g), ToBytes(n)));
                     }
                 }
                 int m;
-                try { m = _dec.Decode(packet, 0, packet.Length, _pcm, 0, _pcm.Length, false); }
+                try { m = _dec.Decode(packet.AsSpan(), _pcm.AsSpan(), _pcm.Length, false); }
                 catch { m = 0; }
                 res.Add((seq, ToBytes(m)));
                 _lastSeq = seq;

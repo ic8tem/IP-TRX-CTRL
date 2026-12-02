@@ -22,12 +22,12 @@ I file sono nella pagina **Releases**; in cima a ogni release c'è la tabella «
 | **Slackware** (x86_64 e ARM64) | `ip-trx-ctrl-…-x86_64-1_ic8tem.txz` (o `-aarch64-`) | no, avvisa | da root `installpkg <file>.txz` (versioni successive: `upgradepkg`); Hamlib da SlackBuilds |
 | **Qualsiasi Linux** (x86_64 e ARM64) | `IP-TRX-CTRL-…-x86_64.AppImage` (o `-aarch64`) | sì | un solo file: rendilo eseguibile e avvialo; Hamlib e ALSA quelli del sistema |
 | **Linux x86_64 portatile** | `IP-TRX-CTRL-…-linux-x64-portatile.tar.gz` | sì | si scompatta e si avvia; Hamlib dal gestore di pacchetti |
-| **Linux i686** (32 bit) | — | — | non disponibile: .NET 8, su cui è costruito il programma, non esiste per Linux a 32 bit su PC |
+| **Linux i686** (32 bit) | — | — | non disponibile: .NET, su cui è costruito il programma, non esiste per Linux a 32 bit su PC |
 | **Alpine Linux** (musl, x86_64 e ARM64) | `IP-TRX-CTRL-…-linux-musl-x64-portatile.tar.gz` (o `-linux-musl-arm64-`) | sì | `apk add libstdc++ fontconfig libx11 libice libsm alsa-lib hamlib` |
 | **Raspberry Pi (ARM)** | `ip-trx-ctrl_…_arm64.deb` (Raspberry Pi OS 64 bit) o `…_armhf.deb` (32 bit) | no, avvisa | `sudo apt install ./<file>.deb` installa anche Hamlib; per l'aggiornamento automatico c'è il portatile `…-linux-arm64-` / `…-linux-arm-portatile.tar.gz` |
 | **Raspberry Pi Slackware ARM64** | `ip-trx-ctrl-…-aarch64-1_ic8tem.txz` o `IP-TRX-CTRL-…-linux-arm64-portatile.tar.gz` | il portatile sì | Hamlib da SlackBuilds (`hamlib`) |
 | **Linux armv7l** | `ip-trx-ctrl_…_armhf.deb`, `ip-trx-ctrl-….armv7hl.rpm` o `IP-TRX-CTRL-…-linux-arm-portatile.tar.gz` | il portatile sì | ARM a 32 bit; Hamlib dal gestore di pacchetti |
-| **FreeBSD amd64** | — | — | non disponibile: .NET 8 non ha una versione ufficiale per FreeBSD (solo prove della comunità, non adatte a un programma che comanda un trasmettitore) |
+| **FreeBSD amd64** | — | — | non disponibile: .NET non ha una versione ufficiale per FreeBSD (solo prove della comunità, non adatte a un programma che comanda un trasmettitore) |
 | **macOS** | `…-osx-arm64.dmg` (Apple Silicon) o `…-osx-x64.dmg` (Intel); app sola: `…-app.zip` | sì, se l'app è in Applicazioni o in un'altra cartella scrivibile | Hamlib con `brew install hamlib`; al primo avvio clic destro sull'app › Apri |
 
 ## Aggiornamenti automatici

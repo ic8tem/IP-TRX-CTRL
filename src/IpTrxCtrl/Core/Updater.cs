@@ -25,7 +25,11 @@ namespace IpTrxCtrl.Core
     ///    sostituisce l'intero IP-TRX-CTRL.app, per non rompere la firma);
     ///  - i pacchetti dei gestori di sistema (.deb, .rpm, Arch, Slackware) stanno in /opt e appartengono a root:
     ///    lì il programma non si sostituisce da solo e si limita ad avvisare;
-    ///  - impostazioni, chiavi, abbinamenti e registri stanno nella cartella dell'utente e non si toccano.
+    ///  - impostazioni, chiavi, abbinamenti e registri stanno nella cartella dell'utente e non si toccano;
+    ///  - dalla 0.4.0 ogni release porta SHA256SUMS (impronte di tutti i file) firmato con la chiave privata
+    ///    dell'autore (ECDSA P-256, SHA256SUMS.sig): il programma installa solo pacchetti la cui impronta compare in
+    ///    un SHA256SUMS con firma valida per la chiave pubblica scritta qui sotto. Un file sostituito su GitHub, o una
+    ///    release senza firma, non si installa da solo.
     /// </summary>
     public static class Updater
     {
@@ -39,6 +43,7 @@ namespace IpTrxCtrl.Core
             public string Version = "";
             public string PageUrl = Support.ReleasesUrl;
             public string? AssetName, AssetUrl, Sha256;
+            public string? SumsUrl, SigUrl;
             public long AssetSize;
         }
 
@@ -162,6 +167,7 @@ namespace IpTrxCtrl.Core
                     "rpm" => "installato con il pacchetto .rpm: per aggiornarlo scarica il .rpm nuovo e installalo con «sudo dnf install ./ip-trx-ctrl-…rpm» (o zypper)",
                     "arch" => "installato con il pacchetto di Arch: per aggiornarlo scarica il pacchetto nuovo e installalo con «sudo pacman -U ./ip-trx-ctrl-…pkg.tar.zst»",
                     "slackware" => "installato con il pacchetto di Slackware: per aggiornarlo scarica il .txz nuovo e installalo da root con «upgradepkg ip-trx-ctrl-…txz»",
+                    "flatpak" => "installato come Flatpak: per aggiornarlo scarica il file .flatpak nuovo dalla pagina delle versioni e installalo con «flatpak install --user ./IP-TRX-CTRL-…flatpak» (o aprilo con un doppio clic)",
                     _ => "installato con il gestore dei pacchetti del sistema: per aggiornarlo installa il pacchetto nuovo allo stesso modo"
                 };
                 return false;
@@ -205,13 +211,15 @@ namespace IpTrxCtrl.Core
                     foreach (var a in assets.EnumerateArray())
                     {
                         string n = a.TryGetProperty("name", out var nn) ? nn.GetString() ?? "" : "";
+                        if (n == "SHA256SUMS") { r.SumsUrl = a.TryGetProperty("browser_download_url", out var su) ? su.GetString() : null; continue; }
+                        if (n == "SHA256SUMS.sig") { r.SigUrl = a.TryGetProperty("browser_download_url", out var sg) ? sg.GetString() : null; continue; }
+                        if (r.AssetName != null) continue;
                         if (!n.StartsWith("IP-TRX-CTRL-", StringComparison.Ordinal) || !n.EndsWith(suf, StringComparison.Ordinal)) continue;
                         r.AssetName = n;
                         r.AssetUrl = a.TryGetProperty("browser_download_url", out var u) ? u.GetString() : null;
                         r.AssetSize = a.TryGetProperty("size", out var sz) && sz.ValueKind == JsonValueKind.Number ? sz.GetInt64() : 0;
                         if (a.TryGetProperty("digest", out var d) && d.ValueKind == JsonValueKind.String && (d.GetString() ?? "").StartsWith("sha256:"))
                             r.Sha256 = d.GetString()!.Substring(7).ToLowerInvariant();
-                        break;
                     }
                 return r;
             }
@@ -220,6 +228,49 @@ namespace IpTrxCtrl.Core
                 SessionLog.Write("AGGIORNAMENTI controllo non riuscito: " + ex.Message);
                 return null;
             }
+        }
+
+        // ================================================================ firma
+
+        /// <summary>Chiave pubblica di Costantino Cerrotta IC8TEM per le release (ECDSA P-256, SubjectPublicKeyInfo).</summary>
+        private const string SigningKey =
+            "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE4XO0jaadDB7UuJdSYU1Mc1niBNhNCA1x7I5k1uFyEnsfQl8hF5SCa3uNCgbF4YGjsaS9G50+2bazPcTsMW9B0g==";
+
+        /// <summary>Firma (DER) valida per il testo dato con la chiave dell'autore?</summary>
+        public static bool SignatureValid(byte[] data, byte[] signature)
+        {
+            try
+            {
+                using var ec = ECDsa.Create();
+                ec.ImportSubjectPublicKeyInfo(Convert.FromBase64String(SigningKey), out _);
+                return ec.VerifyData(data, signature, HashAlgorithmName.SHA256, DSASignatureFormat.Rfc3279DerSequence);
+            }
+            catch { return false; }
+        }
+
+        /// <summary>
+        /// Scarica SHA256SUMS e SHA256SUMS.sig della release, controlla la firma e che l'impronta del pacchetto ci sia.
+        /// Senza firma valida il pacchetto non si installa: lo si può sempre scaricare a mano dalla pagina della release.
+        /// </summary>
+        private static async Task VerifySignedAsync(Release r, string hash, CancellationToken ct)
+        {
+            if (r.SumsUrl == null || r.SigUrl == null)
+                throw new IOException("la versione nuova non è firmata dall'autore: per sicurezza non si installa da sola (scaricala a mano dalla pagina della release)");
+            using var http = Http(TimeSpan.FromMinutes(1));
+            byte[] sums = await http.GetByteArrayAsync(r.SumsUrl, ct);
+            byte[] sig = await http.GetByteArrayAsync(r.SigUrl, ct);
+            if (!SignatureValid(sums, sig))
+                throw new IOException("la firma della versione nuova non è valida: il pacchetto non si installa");
+            foreach (var line in System.Text.Encoding.UTF8.GetString(sums).Split('\n'))
+            {
+                var parts = line.Trim().Split(new[] { ' ', '*' }, 2, StringSplitOptions.RemoveEmptyEntries);
+                if (parts.Length == 2 && parts[1].Trim().TrimStart('*') == r.AssetName && parts[0].Trim().ToLowerInvariant() == hash)
+                {
+                    SessionLog.Write($"AGGIORNAMENTI firma dell'autore verificata per {r.AssetName}");
+                    return;
+                }
+            }
+            throw new IOException("il pacchetto scaricato non è tra quelli firmati dall'autore: non si installa");
         }
 
         // ================================================================ scaricamento
@@ -257,12 +308,10 @@ namespace IpTrxCtrl.Core
 
             long len = new FileInfo(file).Length;
             if (r.AssetSize > 0 && len != r.AssetSize) throw new IOException($"pacchetto incompleto ({len} byte invece di {r.AssetSize})");
-            if (r.Sha256 != null)
-            {
-                string h;
-                using (var f = File.OpenRead(file)) h = Convert.ToHexString(SHA256.Create().ComputeHash(f)).ToLowerInvariant();
-                if (h != r.Sha256) throw new IOException("l'impronta SHA-256 del pacchetto non corrisponde a quella pubblicata su GitHub");
-            }
+            string hash;
+            using (var f = File.OpenRead(file)) hash = Convert.ToHexString(SHA256.Create().ComputeHash(f)).ToLowerInvariant();
+            if (r.Sha256 != null && hash != r.Sha256) throw new IOException("l'impronta SHA-256 del pacchetto non corrisponde a quella pubblicata su GitHub");
+            await VerifySignedAsync(r, hash, ct);
 
             var st = new Staged { Release = r };
             if (InstallKind == Kind.AppImage)
