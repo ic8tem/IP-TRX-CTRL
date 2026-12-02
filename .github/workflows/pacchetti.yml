@@ -60,7 +60,7 @@ jobs:
           git clone -q --depth 1 https://github.com/flatpak/flatpak-builder-tools /tmp/fbt
           N=${DOTNETEXT#dotnet}
           python3 /tmp/fbt/dotnet/flatpak-dotnet-generator.py --freedesktop $FDO --dotnet $N \
-            --runtime linux-x64 linux-arm64 packaging/flatpak/nuget-sources.json /tmp/app/src/IpTrxCtrl/IpTrxCtrl.csproj
+            packaging/flatpak/nuget-sources.json /tmp/app/src/IpTrxCtrl/IpTrxCtrl.csproj --runtime linux-x64 linux-arm64
           python3 -c "import json;print(len(json.load(open('packaging/flatpak/nuget-sources.json'))),'pacchetti NuGet')"
       - name: Scrive i manifest (prova locale e Flathub)
         run: |
