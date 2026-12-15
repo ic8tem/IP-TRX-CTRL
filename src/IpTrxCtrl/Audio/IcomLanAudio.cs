@@ -13,12 +13,12 @@ namespace IpTrxCtrl.Audio
     /// </summary>
     public sealed class IcomLanAudioBackend : IAudioBackend
     {
-        public const string DeviceName = "Icom LAN · audio della radio";
+        public const string DeviceName = "Icom LAN · audio della radio";   // anche Kenwood KNS dalla 0.5.0 (nome invariato: è salvato nelle impostazioni)
 
         private readonly object _lock = new();
         private Action<short[]>? _onCapture, _fill;
         private CancellationTokenSource? _cts;
-        private IcomLanLink? _link;
+        private LanRadioLink? _link;
         private readonly short[] _rxFrame = new short[AudioEngine.FrameSamples];
         private int _rxFill;
 
@@ -32,13 +32,13 @@ namespace IpTrxCtrl.Audio
             lock (_lock) { _onCapture = onCapture; _fill = fill; _rxFill = 0; }
             // 0.5.0: il collegamento alla radio può nascere dopo la scheda audio (o cambiare): lo si aggancia appena c'è
             LastError = "";
-            Attach(IcomLanLink.Current);
+            Attach(LanRadioLink.Current);
             _cts = new CancellationTokenSource();
             var ct = _cts.Token;
             _ = Task.Run(() => PaceAsync(ct));
         }
 
-        private void Attach(IcomLanLink? link)
+        private void Attach(LanRadioLink? link)
         {
             if (ReferenceEquals(link, _link)) return;
             if (_link != null) _link.AudioReceived -= OnRx;
@@ -68,13 +68,13 @@ namespace IpTrxCtrl.Audio
                 long wait = next - sw.ElapsedMilliseconds;
                 if (wait > 0) { try { await Task.Delay((int)wait, ct); } catch { break; } }
                 else if (wait < -500) next = sw.ElapsedMilliseconds;
-                var cur = IcomLanLink.Current;
+                var cur = LanRadioLink.Current;
                 if (!ReferenceEquals(cur, _link)) Attach(cur);
                 Action<short[]>? fill;
                 lock (_lock) fill = _fill;
                 if (fill == null) continue;
                 try { fill(frame); } catch { continue; }
-                (IcomLanLink.Current ?? _link)?.SendAudio((short[])frame.Clone());
+                (LanRadioLink.Current ?? _link)?.SendAudio((short[])frame.Clone());
             }
         }
 

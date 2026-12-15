@@ -571,11 +571,11 @@ namespace IpTrxCtrl.UI
             string radio = prof?.Key ?? (_tel.RigName.Length > 0 ? _tel.RigName : "Icom");
             TxtRoleBadge.Text = "DIRETTO";
             TxtRoleLine.Text = $"{_s.Callsign} · client diretto alla radio {radio} in rete ({_s.IcomLanHost}) · senza server";
-            TxtRadioTitle.Text = "RADIO ICOM IN RETE · " + radio.ToUpperInvariant() + " · COLLEGAMENTO DIRETTO";
-            TxtPeerTitle.Text = "RADIO (LAN ICOM, UDP 50001)";
+            TxtRadioTitle.Text = "RADIO IN RETE · " + radio.ToUpperInvariant() + " · COLLEGAMENTO DIRETTO";
+            TxtPeerTitle.Text = prof?.Kns == true ? "RADIO (KENWOOD KNS, TCP 60000 · UDP 60001)" : "RADIO (LAN ICOM, UDP 50001)";
             PanelServerPick.IsVisible = false;
             TxtPeerLevelLabel.Text = "Livello audio ricevuto dalla radio";
-            TxtRadioModel.Text = "Radio: " + radio + (prof != null ? $" · CI-V {prof.CivAddr:X2}h · Hamlib {prof.HamlibModel}" : "") + " · " + _node.DirectRadioStatus;
+            TxtRadioModel.Text = "Radio: " + radio + (prof != null ? (prof.Kns ? " · KNS" : $" · CI-V {prof.CivAddr:X2}h") + $" · Hamlib {prof.HamlibModel}" : "") + " · " + _node.DirectRadioStatus;
         }
 
         private async void OnRoleChanged()

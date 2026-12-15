@@ -1,6 +1,6 @@
-# Client diretto alla radio Icom in rete (dalla 0.5.0)
+# Client diretto alla radio in rete: Icom e Kenwood TS-890S (dalla 0.5.0)
 
-Con il **client diretto** un PC solo comanda una radio Icom che ha la presa di rete, **senza un PC server** e senza abbinamento: il programma si collega alla radio con il suo protocollo di rete, lo stesso di RS-BA1, wfview e Hamlib.
+Con il **client diretto** un PC solo comanda una radio che ha la presa di rete, **senza un PC server** e senza abbinamento: il programma si collega alla radio con il suo protocollo di rete. Per le Icom è quello di RS-BA1, wfview e Hamlib; per il Kenwood TS-890S è KNS, quello di ARCP-890 e open890.
 
 | Radio | Indirizzo CI-V | Modello Hamlib (CAT) | Modello Hamlib 5 «Network» | Scopio (livello massimo) | Note |
 |---|---|---|---|---|---|
@@ -9,6 +9,10 @@ Con il **client diretto** un PC solo comanda una radio Icom che ha la presa di r
 | IC-7760 | B2h | 3092 | 3099 | 200 | la presa [LAN] porta l'audio (niente I/Q) |
 | IC-7300MK2 | B6h | 3094 | 3100 | 160 | accetta solo l'audio a 48 kHz |
 | IC-705 | A4h | 3085 | 3097 | 160 | anche via Wi-Fi |
+| IC-905 | ACh | 3090 | 3098 | — | panadapter non ancora (frequenze dello scopio a 6 byte) |
+| Kenwood TS-890S | — | 2041 | — (Hamlib non fa l'accesso KNS) | — | KNS: CAT TCP 60000, audio UDP 60001; panadapter non ancora |
+
+I numeri e le scale dello scopio vengono da Hamlib (`include/hamlib/riglist.h`, `rigs/icom/icom.c`, `data_level_max` nei file dei modelli, modelli «Network» 3095-3100 di Hamlib 5).
 
 «Automatico» riconosce la radio dall'indirizzo CI-V che annuncia al collegamento; se la radio è un'altra da quella scelta, vince quella riconosciuta (lo scrive `sessioni.log`).
 
@@ -27,9 +31,17 @@ Con il **client diretto** un PC solo comanda una radio Icom che ha la presa di r
 - **Panadapter**: dallo scopio della radio, con i comandi CI-V 27 10 e 27 11 sul flusso di rete; non serve una seconda porta. Si spegne nelle Impostazioni.
 - Non servono abbinamento, router, UPnP, broker MQTT né lo scambio dei ruoli: i relativi pulsanti spariscono.
 
+## Kenwood TS-890S (KNS)
+
+1. Menu della radio: **KNS** acceso, un utente (amministratore o normale, nome e password fino a 32 caratteri), indirizzo IP della radio.
+2. Ingresso audio di trasmissione: **LAN** (menu dell'audio di trasmissione per i modi in uso), altrimenti in trasmissione la radio prende il microfono.
+3. Nel programma scegli **TS-890S**: la porta diventa 60000.
+
+Come funziona: il programma apre il TCP 60000, manda `##CN;`, poi `##ID` con il tipo di utente e le lunghezze di nome e password (se la radio rifiuta riprova con l'altro tipo di utente); dopo `##ID1` accende il VoIP con `##VP1;` (PCM 16 bit a 16 kHz in RTP, 320 campioni ogni 20 ms) e manda `PS;` se per 5 secondi nessuno ha scritto (la radio chiude dopo 10 s di silenzio). Le risposte `##…` e quelle ai `PS;` del collegamento restano nel programma; tutto il resto va a rigctld (Hamlib TS-890S, 2041). L'audio arriva sulla porta UDP **60001** di questo PC (deve essere libera: chiudi ARCP-890) e parte dalla 60002, come fa ARCP-890, attenuato a 0,09 come misurato da open890rc.
+
 ## Da fuori casa
 
-Il protocollo della radio non è cifrato. Da fuori casa usa una **VPN** verso la rete della radio (Tailscale, WireGuard, la VPN del router). Aprire sul router le porte UDP 50001-50003 verso la radio funziona, ma espone la radio a internet con la sola password della radio.
+Il protocollo della radio non è cifrato. Da fuori casa usa una **VPN** verso la rete della radio (Tailscale, WireGuard, la VPN del router). Aprire sul router le porte verso la radio (Icom UDP 50001-50003, Kenwood TCP 60000 e UDP 60001) funziona, ma espone la radio a internet con la sola password della radio (KNS la manda in chiaro).
 
 ## Come funziona
 
@@ -63,4 +75,7 @@ Scelte prese dalle fonti (vedi `THIRD-PARTY-NOTICES.txt`):
 | collegamento rifiutato dalla radio | la radio tiene ancora la sessione precedente per qualche decina di secondi: aspetta e riprova |
 | radio Icom in rete non riconosciuta | scegli il modello nelle Impostazioni |
 
-I dettagli sono in `sessioni.log` con i prefissi `ICOM LAN`, `DIRETTO` e `PANADAPTER`.
+| la radio rifiuta il collegamento (TS-890S) | ARCP-890 o un altro programma KNS è collegato, oppure KNS è spento |
+| porta UDP 60001 occupata (TS-890S) | chiudi ARCP-890: il CAT funziona, l'audio no |
+
+I dettagli sono in `sessioni.log` con i prefissi `ICOM LAN`, `KENWOOD KNS`, `DIRETTO` e `PANADAPTER`.

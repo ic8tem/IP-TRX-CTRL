@@ -35,7 +35,8 @@ namespace IpTrxCtrl.Rig
         public bool Available => _s.PanEnabled && (_s.CatViaTci || _s.PanCom.Length > 0 || LanSource);
 
         /// <summary>0.5.0: radio Icom in rete, lo scopio arriva sul flusso CI-V della rete senza porte in più.</summary>
-        private bool LanSource => _s.IcomLan && !_s.CatViaTci && !_s.UseExternalRigctld;
+        private bool LanSource => _s.IcomLan && !_s.CatViaTci && !_s.UseExternalRigctld
+                                  && IcomRadioProfiles.ByKey(_s.IcomLanModel) is not { ScopeAmpMax: 0 } && _s.IcomLanPort != KenwoodKnsLink.DefaultTcpPort;
         private IcomLanLink? _lan;
 
         public void Start()
@@ -122,6 +123,12 @@ namespace IpTrxCtrl.Rig
                 {
                     if (_lan != null && !ReferenceEquals(link, _lan)) DetachLan(false);
                     try { await Task.Delay(1000, ct); } catch { break; }
+                    continue;
+                }
+                if (link.Profile is { ScopeAmpMax: 0 } np)
+                {
+                    Status = $"{np.Key}: panadapter in rete non ancora disponibile";
+                    try { await Task.Delay(5000, ct); } catch { break; }
                     continue;
                 }
                 if (!ReferenceEquals(link, _lan))

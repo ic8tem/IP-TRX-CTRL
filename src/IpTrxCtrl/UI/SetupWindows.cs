@@ -24,7 +24,21 @@ namespace IpTrxCtrl.UI
             + "IC-705: anche Wi-Fi o rete LAN attiva e collegata). Il programma parla con la radio come RS-BA1, wfview e Hamlib: tre porte UDP "
             + "(controllo 50001, poi CI-V e audio sulle porte che la radio assegna), audio LPCM 16 bit a 48 kHz ricampionato a 8 kHz. "
             + "Radio previste: IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705 («Automatico» la riconosce dall'indirizzo CI-V). "
-            + "Da fuori casa: VPN (Tailscale, WireGuard) verso la rete della radio, oppure le porte UDP 50001-50003 aperte sul router verso la radio.";
+            + "Kenwood TS-890S: menu KNS acceso con un utente (fino a 32 caratteri), porta 60000; il programma accede con KNS (CAT su TCP 60000, audio VoIP RTP a 16 kHz su UDP 60001) "
+            + "e nel menu della radio l'ingresso audio di trasmissione va messo su LAN. "
+            + "Da fuori casa: VPN (Tailscale, WireGuard) verso la rete della radio, oppure le porte aperte sul router (Icom UDP 50001-50003, Kenwood TCP 60000 e UDP 60001).";
+
+        /// <summary>Porta predefinita della radio scelta: scrive 60000 per il TS-890S e 50001 per le Icom, se c'era l'altra.</summary>
+        internal static void FixPort(ComboBox model, TextBox port)
+        {
+            var p = IcomRadioProfiles.ByKey(model.SelectedItem as string);
+            string t = (port.Text ?? "").Trim();
+            if (p?.Kns == true && (t == "50001" || t.Length == 0)) port.Text = "60000";
+            else if (p != null && !p.Kns && (t == "60000" || t.Length == 0)) port.Text = "50001";
+        }
+
+        /// <summary>Nome utente e password: Icom al massimo 16 caratteri, Kenwood KNS 32.</summary>
+        internal static int MaxCredential(ComboBox model) => IcomRadioProfiles.ByKey(model.SelectedItem as string)?.MaxCredential ?? 16;
         public readonly ComboBox Model = new() { ItemsSource = IcomRadioProfiles.Choices, Width = 170 };
         public readonly TextBox Host = new() { Watermark = "es. 192.168.1.50", Width = 180 };
         public readonly TextBox Port = new() { Width = 80 };
@@ -40,6 +54,7 @@ namespace IpTrxCtrl.UI
             Port.Text = (s.IcomLanPort > 0 ? s.IcomLanPort : 50001).ToString(CultureInfo.InvariantCulture);
             User.Text = s.IcomLanUser;
             Pass.Text = IcomLanLink.LoadPassword();
+            Model.SelectionChanged += (_, _) => FixPort(Model, Port);
         }
 
         public Control Build(bool withHelp)
@@ -58,7 +73,8 @@ namespace IpTrxCtrl.UI
             if (string.IsNullOrWhiteSpace(Host.Text)) return "Scrivi l'indirizzo della radio (quello che mostra il menu Network della radio).";
             if (!int.TryParse(Port.Text, out int p) || p <= 0 || p > 65535) return "Porta di controllo della radio non valida (di solito 50001).";
             if (string.IsNullOrWhiteSpace(User.Text)) return "Scrivi il nome utente impostato nella radio (Network User1).";
-            if ((User.Text ?? "").Trim().Length > 16 || (Pass.Text ?? "").Length > 16) return "Nome utente e password della radio: al massimo 16 caratteri.";
+            int max = MaxCredential(Model);
+            if ((User.Text ?? "").Trim().Length > max || (Pass.Text ?? "").Length > max) return $"Nome utente e password della radio: al massimo {max} caratteri.";
             return null;
         }
 
@@ -219,14 +235,14 @@ namespace IpTrxCtrl.UI
             bool direct = s.Role == NodeRole.Client && s.DirectLan;
             var bServer = Ui.Btn("SERVER\nla radio è collegata a questo PC");
             var bClient = Ui.Btn("CLIENT\ncomando la radio da remoto");
-            var bDirect = Ui.Btn("CLIENT DIRETTO\nradio Icom in rete, senza server");
+            var bDirect = Ui.Btn("CLIENT DIRETTO\nradio in rete (Icom, Kenwood), senza server");
             foreach (var b in new[] { bServer, bClient, bDirect }) { b.Height = 80; b.HorizontalAlignment = HorizontalAlignment.Stretch; }
             var roles = new Grid { ColumnDefinitions = new ColumnDefinitions("*,12,*,12,*") };
             Grid.SetColumn(bClient, 2);
             Grid.SetColumn(bDirect, 4);
             roles.Children.Add(bServer); roles.Children.Add(bClient); roles.Children.Add(bDirect);
             var lan = new IcomLanFields(s);
-            var lanPanel = Ui.Col(6, Ui.H2("RADIO ICOM IN RETE (CLIENT DIRETTO)"), lan.Build(true));
+            var lanPanel = Ui.Col(6, Ui.H2("RADIO IN RETE (CLIENT DIRETTO)"), lan.Build(true));
             var call = new TextBox { Text = s.Callsign };
             var radio = new RadioFields(s);
             var radioPanel = Ui.Col(6, Ui.H2("RADIO (SOLO SERVER)"), radio.Build());
@@ -277,7 +293,7 @@ namespace IpTrxCtrl.UI
                 {
                     Ui.H1("Benvenuto in IP-TRX-CTRL"),
                     Ui.Sub("Scegli il ruolo di questo PC. I ruoli si possono invertire in seguito con «Inverti ruoli». "
-                        + "Client diretto: questo PC comanda da solo una radio Icom con la presa di rete (IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705), senza un server in mezzo.", 14),
+                        + "Client diretto: questo PC comanda da solo una radio con la presa di rete (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705; Kenwood TS-890S), senza un server in mezzo.", 14),
                     roles,
                     Ui.Col(0, Ui.Lbl("Nominativo"), call),
                     radioPanel,
@@ -339,7 +355,7 @@ namespace IpTrxCtrl.UI
             bool directRole = s.Role == NodeRole.Client && s.DirectLan;
             var role = new ComboBox
             {
-                ItemsSource = new[] { "Server (la radio è collegata qui)", "Client (operatore remoto)", "Client diretto (radio Icom in rete, senza server)" },
+                ItemsSource = new[] { "Server (la radio è collegata qui)", "Client (operatore remoto)", "Client diretto (radio Icom o Kenwood in rete, senza server)" },
                 SelectedIndex = s.Role == NodeRole.Server ? 0 : directRole ? 2 : 1
             };
             var radio = new RadioFields(s);
@@ -688,13 +704,14 @@ namespace IpTrxCtrl.UI
             report.Click += async (_, _) => await ReportAsync(s);
 
             // ---- 0.3.6: radio Icom in rete (server)
-            var icOn = new CheckBox { Content = "La radio è una Icom collegata in rete (IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705…): niente cavi USB al PC", IsChecked = s.IcomLan };
+            var icOn = new CheckBox { Content = "La radio è collegata in rete (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705…; Kenwood TS-890S): niente cavi USB al PC", IsChecked = s.IcomLan };
             var icModel = new ComboBox { ItemsSource = IcomRadioProfiles.Choices, Width = 170 };
             icModel.SelectedItem = IcomRadioProfiles.ByKey(s.IcomLanModel)?.Key ?? IcomRadioProfiles.Auto;
             var icHost = new TextBox { Text = s.IcomLanHost, Watermark = "es. 192.168.1.50", Width = 180 };
             var icPort = new TextBox { Text = s.IcomLanPort.ToString(CultureInfo.InvariantCulture), Width = 80 };
             var icUser = new TextBox { Text = s.IcomLanUser, Width = 150 };
             var icPass = new TextBox { Text = IcomLanLink.LoadPassword(), PasswordChar = '•', Width = 150 };
+            icModel.SelectionChanged += (_, _) => IcomLanFields.FixPort(icModel, icPort);
             var icNote = Ui.Sub(directRole
                 ? IcomLanFields.Help + " Il CAT passa da rigctld con il modello Hamlib della radio (scelto qui o riconosciuto dall'indirizzo CI-V), l'audio della radio arriva al microfono e all'altoparlante di questo PC, PTT e CW via CAT, panadapter dallo scopio della radio. La password resta cifrata su questo PC."
                 : IcomLanFields.Help + " CAT tramite rigctld con il modello Hamlib scelto sopra (vuoto: quello della radio riconosciuta). "
@@ -763,9 +780,10 @@ namespace IpTrxCtrl.UI
             save.Click += async (_, _) =>
             {
                 if (string.IsNullOrWhiteSpace(call.Text)) { await Dialogs.Info(this, "Inserisci il nominativo."); return; }
-                if ((icUser.Text ?? "").Trim().Length > 16 || (icPass.Text ?? "").Length > 16)
+                int icMax = IcomLanFields.MaxCredential(icModel);
+                if ((icUser.Text ?? "").Trim().Length > icMax || (icPass.Text ?? "").Length > icMax)
                 {
-                    await Dialogs.Info(this, "Radio Icom in rete: nome utente e password al massimo 16 caratteri, come nel menu Network User della radio.");
+                    await Dialogs.Info(this, $"Radio in rete: nome utente e password al massimo {icMax} caratteri, come nel menu della radio (Icom Network User 16, Kenwood KNS 32).");
                     return;
                 }
                 if (swrEditable)
@@ -926,7 +944,7 @@ namespace IpTrxCtrl.UI
                             Ui.Row(10, Ui.Col(0, Ui.Lbl("Utente"), icUser), Ui.Col(0, Ui.Lbl("Password"), icPass)),
                             icNote, icState))
                         : directRole
-                        ? Ui.Panel(Ui.Col(10, Ui.H2("RADIO ICOM IN RETE (COLLEGAMENTO DIRETTO)"),
+                        ? Ui.Panel(Ui.Col(10, Ui.H2("RADIO IN RETE (COLLEGAMENTO DIRETTO)"),
                             Ui.Row(10, Ui.Col(0, Ui.Lbl("Radio"), icModel), Ui.Col(0, Ui.Lbl("Indirizzo della radio"), icHost), Ui.Col(0, Ui.Lbl("Porta"), icPort)),
                             Ui.Row(10, Ui.Col(0, Ui.Lbl("Utente"), icUser), Ui.Col(0, Ui.Lbl("Password"), icPass)),
                             dPanOn, icNote, icState))

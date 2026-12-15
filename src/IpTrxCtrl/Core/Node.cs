@@ -197,7 +197,7 @@ namespace IpTrxCtrl.Core
         public string DirectRadioStatus => (_inner?.Rig ?? Rig).IcomLanStatus;
 
         /// <summary>Profilo della radio Icom collegata in rete, se riconosciuta.</summary>
-        public IcomRadioProfile? DirectProfile => IcomLanLink.Current?.Profile;
+        public IcomRadioProfile? DirectProfile => LanRadioLink.Current?.Profile;
 
         /// <summary>Impostazioni del server interno: copiate da quelle del client, mai scritte su file.</summary>
         private AppSettings BuildDirectServerSettings()
@@ -291,9 +291,9 @@ namespace IpTrxCtrl.Core
                 _control = cCtl;
                 _audio = cAud;
                 ResetAudioStats();
-                Stats.ServerEndpoint = $"radio {_s.IcomLanHost}:{_s.IcomLanPort} · collegamento diretto LAN Icom";
+                Stats.ServerEndpoint = $"radio {_s.IcomLanHost}:{_s.IcomLanPort} · collegamento diretto";
                 Stats.ClientEndpoint = "questo PC";
-                Stats.AudioPath = "LAN Icom";
+                Stats.AudioPath = IcomRadioProfiles.ByKey(_s.IcomLanModel)?.Kns == true ? "KNS (RTP)" : "LAN Icom";
                 OnConnected();
                 SetStatus("Collegato alla radio (diretto)", true);
                 await SendHelloAsync(cCtl);

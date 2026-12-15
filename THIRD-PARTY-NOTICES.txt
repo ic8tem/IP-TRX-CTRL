@@ -142,6 +142,13 @@ copiarne il codice:
   https://github.com/s53zo/IC7300MK2_Lan_Splitter
 - icom-remote-cli (DG7NDV) - licenza MIT - https://github.com/dg7ndv/icom-remote-cli
 - MSHV-IC8TEM (icomlan) - GNU GPL 3.0 - https://github.com/ic8tem/MSHV-IC8TEM
+Kenwood TS-890S con KNS (src/IpTrxCtrl/Rig/KenwoodKns.cs): protocollo scritto
+seguendo queste descrizioni, senza copiarne il codice:
+- open890 kenwood-ts890 (LAN-HOWTO, VOIP-HOWTO) - https://github.com/open890/kenwood-ts890
+- open890rc (HB9INA) - licenza MIT - https://github.com/aneitzel/open890rc
+- KenwoodTCPServer (VU3ESV) - https://github.com/VU3ESV/KenwoodTCPServer
+- mini890 - https://github.com/tonyc/mini890
+- ts890-n1mm-spectrum (licenza MIT) - https://github.com/JonathanPerkins/ts890-n1mm-spectrum
 
 .NET Runtime, System.IO.Ports, System.Security.Cryptography.ProtectedData
 licenza MIT - Copyright (c) .NET Foundation e collaboratori

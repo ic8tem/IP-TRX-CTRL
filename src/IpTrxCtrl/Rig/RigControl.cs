@@ -119,7 +119,7 @@ namespace IpTrxCtrl.Rig
                                     || (_s.RigModel > 0 && !string.IsNullOrEmpty(_s.RigCom));
 
         // radio Icom in rete (0.3.6): collegamento LAN e ponte CI-V per rigctld
-        private IcomLanLink? _icom;
+        private LanRadioLink? _icom;
         private IcomCivBridge? _icomBridge;
         public string IcomLanStatus => _icom?.Status ?? "";
 
@@ -137,10 +137,14 @@ namespace IpTrxCtrl.Rig
             else if (_s.PttMethod == PttMethod.Tci) _tci = new TciClient(_s.TciHost, _s.TciPort);
             if (_s.IcomLan && !_s.CatViaTci && !_s.UseExternalRigctld && _s.IcomLanHost.Length > 0)
             {
-                _icom = new IcomLanLink(_s.IcomLanHost, _s.IcomLanPort, _s.IcomLanUser, IcomLanLink.LoadPassword(), _s.IcomLanModel);
+                // 0.5.0: Kenwood TS-890S con KNS (scelto nel menu, o porta 60000), altrimenti Icom (RS-BA1)
+                var want = IcomRadioProfiles.ByKey(_s.IcomLanModel);
+                _icom = want?.Kns == true || (want == null && _s.IcomLanPort == KenwoodKnsLink.DefaultTcpPort)
+                    ? (LanRadioLink)new KenwoodKnsLink(_s.IcomLanHost, _s.IcomLanPort, _s.IcomLanUser, IcomLanLink.LoadPassword())
+                    : new IcomLanLink(_s.IcomLanHost, _s.IcomLanPort, _s.IcomLanUser, IcomLanLink.LoadPassword(), _s.IcomLanModel);
                 _icomBridge = new IcomCivBridge(_icom);
-                _icom.StatusChanged += st => SetStatus("Icom LAN: " + st);
-                SessionLog.Write($"RADIO Icom in rete {_s.IcomLanHost}:{_s.IcomLanPort} (utente {_s.IcomLanUser}), CI-V per rigctld su 127.0.0.1:{_icomBridge.Port}");
+                _icom.StatusChanged += st => SetStatus("Radio in rete: " + st);
+                SessionLog.Write($"RADIO in rete ({_icom.GetType().Name}) {_s.IcomLanHost}:{_s.IcomLanPort} (utente {_s.IcomLanUser}), CI-V per rigctld su 127.0.0.1:{_icomBridge.Port}");
             }
             OpenKeyingPorts();
             _cts = new CancellationTokenSource();

@@ -22,13 +22,10 @@ namespace IpTrxCtrl.Rig
     /// che la radio comunica dopo l'accesso). Il CI-V va a rigctld tramite un ponte TCP locale; l'audio (PCM 16 bit
     /// a 8 kHz) diventa la «scheda audio» del server.
     /// </summary>
-    public sealed class IcomLanLink : IDisposable
+    public sealed class IcomLanLink : LanRadioLink
     {
-        public static IcomLanLink? Current { get; private set; }
-
-        /// <summary>Frequenza di lavoro del programma (8 kHz). Sul cavo di rete la radio usa la sua (di solito 48 kHz):
-        /// dalla 0.5.0 il collegamento ricampiona nei due versi.</summary>
-        public const int Rate = 8000;
+        /// <summary>Il collegamento Icom attivo (null se in rete c'è un'altra marca).</summary>
+        public static new IcomLanLink? Current => LanRadioLink.Current as IcomLanLink;
         private readonly string _host, _user, _pass, _preferredModel;
         private IntResampler _rxDec = new(1), _txInt = new(1);
         private readonly object _rsLock = new();
@@ -38,33 +35,18 @@ namespace IpTrxCtrl.Rig
         private IcomDataStream? _civ, _audio;
         private IPAddress? _radioIp, _localIp;
 
-        public string Status { get; private set; } = "Icom LAN: avvio…";
-        public bool CivReady => _civ?.Ready == true;
-        public bool AudioReady => _audio?.Ready == true;
-        public string RadioName { get; private set; } = "";
-        /// <summary>Indirizzo CI-V annunciato dalla radio nel pacchetto delle capacità.</summary>
-        public byte RadioCivAddr { get; private set; }
-        /// <summary>Profilo della radio collegata (riconosciuta da indirizzo CI-V o nome), o quello scelto a mano.</summary>
-        public IcomRadioProfile? Profile { get; private set; }
+        public override bool CivReady => _civ?.Ready == true;
+        public override bool AudioReady => _audio?.Ready == true;
         /// <summary>Frequenza di campionamento concordata con la radio sul cavo di rete.</summary>
         public int WireRate { get; private set; } = 48000;
-        public event Action<IcomRadioProfile?>? ProfileDetected;
-        /// <summary>Righe dello scopio (CI-V 27 00): vanno al panadapter e non a rigctld, che non le aspetta.</summary>
-        public event Action<byte[]>? ScopeReceived;
         public string PreferredModel => _preferredModel;
 
-        /// <summary>Byte CI-V arrivati dalla radio (risposte e dati non richiesti).</summary>
-        public event Action<byte[]>? CivReceived;
-        /// <summary>Audio ricevuto dalla radio: campioni a 8 kHz.</summary>
-        public event Action<short[]>? AudioReceived;
-        public event Action<string>? StatusChanged;
-
-        public IcomLanLink(string host, int port, string user, string pass, string preferredModel = "")
+        public IcomLanLink(string host, int port, string user, string pass, string preferredModel = "") : base("ICOM LAN")
         {
             _host = host.Trim(); _port = port > 0 ? port : 50001; _user = user ?? ""; _pass = pass ?? "";
             _preferredModel = preferredModel ?? "";
             Profile = IcomRadioProfiles.ByKey(_preferredModel);
-            Current = this;
+            LanRadioLink.Current = this;
             // il campo del protocollo porta al massimo 16 caratteri: oltre, l'accesso fallirebbe come «password sbagliata»
             if (_user.Length > 16 || _pass.Length > 16)
             {
@@ -72,14 +54,6 @@ namespace IpTrxCtrl.Rig
                 return;
             }
             _ = Task.Run(() => RunAsync(_cts.Token));
-        }
-
-        private void SetStatus(string s)
-        {
-            if (s == Status) return;
-            Status = s;
-            SessionLog.Write("ICOM LAN " + s);
-            StatusChanged?.Invoke(s);
         }
 
         private async Task RunAsync(CancellationToken ct)
@@ -128,7 +102,7 @@ namespace IpTrxCtrl.Rig
             SessionLog.Write($"ICOM LAN radio {name} · CI-V {civ:X2}h · profilo {(Profile?.Key ?? "sconosciuto")}"
                 + (Profile != null ? $" (Hamlib {Profile.HamlibModel}, in Hamlib 5 «Network» {Profile.HamlibNetModel})" : "")
                 + $" · audio LPCM 16 bit a {wireRate} Hz, ricampionato a {Rate} Hz");
-            try { ProfileDetected?.Invoke(Profile); } catch { }
+            RaiseProfile();
         }
         /// <summary>La radio ha dato le porte di CI-V e audio: apre i due flussi.</summary>
         internal void OpenStreams(UdpClient civSock, UdpClient audioSock, int civPort, int audioPort)
@@ -153,8 +127,7 @@ namespace IpTrxCtrl.Rig
         /// </summary>
         internal void OnCiv(byte[] data)
         {
-            var scope = ScopeReceived;
-            if (scope == null) { try { CivReceived?.Invoke(data); } catch { } return; }
+            if (!HasScopeListener) { RaiseCiv(data); return; }
             var rest = new List<byte>(data.Length);
             int i = 0;
             while (i < data.Length)
@@ -166,11 +139,11 @@ namespace IpTrxCtrl.Rig
                 int s0 = 0;
                 while (s0 < f.Length && f[s0] == 0xFE) s0++;
                 bool isScope = end >= 0 && s0 >= 2 && f.Length >= s0 + 4 && f[s0 + 2] == 0x27 && f[s0 + 3] == 0x00;
-                if (isScope) { try { scope(f.ToArray()); } catch { } }
+                if (isScope) RaiseScope(f.ToArray());
                 else rest.AddRange(f.ToArray());
                 i = stop;
             }
-            if (rest.Count > 0) { try { CivReceived?.Invoke(rest.ToArray()); } catch { } }
+            if (rest.Count > 0) RaiseCiv(rest.ToArray());
         }
 
         /// <summary>Audio dalla radio alla frequenza del cavo: si porta a 8 kHz.</summary>
@@ -179,13 +152,13 @@ namespace IpTrxCtrl.Rig
             short[] pcm;
             lock (_rsLock) pcm = _rxDec.Decimate(wire);
             if (pcm.Length == 0) return;
-            try { AudioReceived?.Invoke(pcm); } catch { }
+            RaiseAudio(pcm);
         }
 
-        public void SendCiv(byte[] data) => _civ?.SendCiv(data);
+        public override void SendCiv(byte[] data) => _civ?.SendCiv(data);
 
         /// <summary>Audio da trasmettere: campioni a 8 kHz, portati alla frequenza del cavo e spediti a trame da 20 ms.</summary>
-        public void SendAudio(short[] pcm)
+        public override void SendAudio(short[] pcm)
         {
             var a = _audio;
             if (a == null) return;
@@ -205,12 +178,12 @@ namespace IpTrxCtrl.Rig
             catch { return IPAddress.Loopback; }
         }
 
-        public void Dispose()
+        public override void Dispose()
         {
             _ctl?.Shutdown();
             CloseStreams();
             _cts.Cancel();
-            if (ReferenceEquals(Current, this)) Current = null;
+            ClearCurrent();
         }
 
         /// <summary>Codifica di nome utente e password del protocollo Icom (tabella di sostituzione di wfview).</summary>
@@ -949,13 +922,13 @@ namespace IpTrxCtrl.Rig
     /// </summary>
     public sealed class IcomCivBridge : IDisposable
     {
-        private readonly IcomLanLink _link;
+        private readonly LanRadioLink _link;
         private readonly TcpListener _listener = new(IPAddress.Loopback, 0);
         private readonly CancellationTokenSource _cts = new();
         private NetworkStream? _client;
         public int Port { get; }
 
-        public IcomCivBridge(IcomLanLink link)
+        public IcomCivBridge(LanRadioLink link)
         {
             _link = link;
             _listener.Start();
