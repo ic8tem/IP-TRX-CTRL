@@ -141,6 +141,12 @@ namespace IpTrxCtrl.Core
         public string IcomLanHost { get; set; } = "";
         public int IcomLanPort { get; set; } = 50001;
         public string IcomLanUser { get; set; } = "";
+        // 0.5.0: modello della radio in rete («Automatico» o IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705)
+        public string IcomLanModel { get; set; } = "";
+        // il modello Hamlib è stato preso dal profilo della radio (si aggiorna se cambia la radio)
+        public bool IcomLanAutoModel { get; set; }
+        // 0.5.0: client diretto: questo PC comanda la radio Icom in rete senza un server IP-TRX-CTRL in mezzo
+        public bool DirectLan { get; set; }
         // 0.3.7 (soluzioni adottate da remoteAudio, PiRO, rustyrig, rigcontrol, CAESAR)
         [System.Text.Json.Serialization.JsonIgnore]
         public bool VoxEnabled { get; set; }                 // client: PTT automatico quando si parla (remoteAudio); solo dal pulsante, non si salva
@@ -329,8 +335,16 @@ namespace IpTrxCtrl.Core
 
         private readonly object _saveLock = new();
 
+        /// <summary>
+        /// 0.5.0: impostazioni del server interno del client diretto. Non si scrivono su file: al salvataggio
+        /// passano a <see cref="SaveTo"/> (il client copia nelle sue le scelte da conservare, per esempio il ROS).
+        /// </summary>
+        [JsonIgnore] public bool Transient { get; set; }
+        [JsonIgnore] public Action<AppSettings>? SaveTo { get; set; }
+
         public void Save()
         {
+            if (Transient) { try { SaveTo?.Invoke(this); } catch { } return; }
             lock (_saveLock)
             {
                 try { File.WriteAllText(FilePath, JsonSerializer.Serialize(this, JsonOpts)); } catch { }

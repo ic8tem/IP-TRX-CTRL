@@ -54,7 +54,7 @@ namespace IpTrxCtrl.Core
         public RigTelemetry LastTelemetry { get; private set; } = new();
         public DeviceStateInfo DeviceState { get; private set; } = new();
         public NodeRole Role => _s.Role;
-        public bool IsPaired => IsServer ? ClientCount > 0 || _s.WebEnabled : _master != null;   // col browser attivo non serve un abbinamento
+        public bool IsPaired => IsServer ? ClientCount > 0 || _s.WebEnabled : _master != null || IsDirect;   // col browser attivo non serve un abbinamento
         public string Fingerprint => _master != null ? Crypto.Fingerprint(_master)
             : IsServer && ClientCount > 0 ? $"{ClientCount} client abbinati" : "";
 
@@ -157,9 +157,16 @@ namespace IpTrxCtrl.Core
         public string DigitalStatus { get; private set; } = "spento";
         public bool DigitalPtt => _digitalPtt;
 
-        public Node(AppSettings s)
+        public Node(AppSettings s) : this(s, false) { }
+
+        /// <summary>
+        /// embedded = server interno del client diretto (0.5.0): comanda la radio Icom in rete come un server normale
+        /// ma senza porte, router, broker MQTT, pagina web né aggiornamenti; parla solo con il client dello stesso programma.
+        /// </summary>
+        private Node(AppSettings s, bool embedded)
         {
             _s = s;
+            _embedded = embedded;
             LoadKeyForRole();
             Rig = new RigControl(s);
             Rig.Updated += OnRigUpdated;
@@ -172,8 +179,153 @@ namespace IpTrxCtrl.Core
             Audio.RxSamples += (f, n) => _digital?.PushRx(f, n);
             _tunnelSrv = new RigTunnelServer(() => Rig.RigctldEndpoint, Send);
             Upnp.Log = SessionLog.Write;
-            _ = Task.Run(() => Upnp.RunAsync(_life.Token));
+            if (!embedded && !IsDirect) _ = Task.Run(() => Upnp.RunAsync(_life.Token));
             _ = Task.Run(() => HousekeepingAsync(_life.Token));
+        }
+
+        // =================================================================== client diretto alla radio Icom (0.5.0)
+
+        private readonly bool _embedded;
+        private Node? _inner;
+        private CancellationTokenSource? _directCts;
+        public const string DirectClientId = "diretto";
+
+        /// <summary>Client che comanda direttamente una radio Icom in rete (IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705).</summary>
+        public bool IsDirect => _s.Role == NodeRole.Client && _s.DirectLan;
+
+        /// <summary>Stato del collegamento alla radio (client diretto) o della radio Icom in rete (server).</summary>
+        public string DirectRadioStatus => (_inner?.Rig ?? Rig).IcomLanStatus;
+
+        /// <summary>Profilo della radio Icom collegata in rete, se riconosciuta.</summary>
+        public IcomRadioProfile? DirectProfile => IcomLanLink.Current?.Profile;
+
+        /// <summary>Impostazioni del server interno: copiate da quelle del client, mai scritte su file.</summary>
+        private AppSettings BuildDirectServerSettings()
+        {
+            var ss = new AppSettings
+            {
+                Transient = true,
+                KeysMigratedV3 = true,                // nessuna migrazione di chiavi: il server interno non ne ha
+                FirstRunDone = true,
+                DeclarationAccepted = true,
+                Role = NodeRole.Server,
+                Callsign = _s.Callsign,
+                Theme = _s.Theme,
+                // radio Icom in rete: CAT con rigctld sul ponte CI-V locale, audio della radio, PTT e CW via CAT
+                IcomLan = true,
+                IcomLanHost = _s.IcomLanHost,
+                IcomLanPort = _s.IcomLanPort,
+                IcomLanUser = _s.IcomLanUser,
+                IcomLanModel = _s.IcomLanModel,
+                RigModel = IcomRadioProfiles.ByKey(_s.IcomLanModel)?.HamlibModel ?? 0,
+                IcomLanAutoModel = true,
+                RigctldPath = _s.RigctldPath,
+                TxGainLevel = _s.TxGainLevel,
+                PttMethod = PttMethod.Cat,
+                CwMethod = CwMethod.Cat,
+                InputDeviceServer = IcomLanAudioBackend.DeviceName,
+                OutputDeviceServer = IcomLanAudioBackend.DeviceName,
+                RxVolume = 100, TxVolume = 100, RxBoost = 0, TxBoost = 0,
+                PrefillMs = 60,                       // in memoria non c'è rete da assorbire
+                // sicurezza in trasmissione: le scelte del client (si salvano nelle sue impostazioni)
+                SwrProtection = _s.SwrProtection, SwrWarn = _s.SwrWarn, SwrTrip = _s.SwrTrip,
+                TxTimeoutEnabled = _s.TxTimeoutEnabled, TxTimeoutSec = _s.TxTimeoutSec, QsyLockInTx = _s.QsyLockInTx,
+                LocalPriority = false,                // l'operatore è uno solo: chi è al PC è anche «alla radio»
+                CwKeyDelayMs = _s.CwKeyDelayMs,
+                ServerMemories = _s.ServerMemories,
+                PanEnabled = _s.PanEnabled,
+                AllowListeners = false,
+                WebEnabled = false,
+                CheckUpdates = false,
+                AutoUpdate = false,
+                MqttBrokers = new List<string>(),
+                Clients = new List<ClientEntry> { new() { Id = DirectClientId, Name = "questo PC", Callsign = _s.Callsign, How = "collegamento diretto", CanTransmit = true, PairedAt = DateTime.Now, LastUsed = DateTime.Now } },
+            };
+            ss.SaveTo = x =>
+            {
+                // ciò che il client cambia a distanza (protezione ROS, memorie) resta nelle impostazioni del client
+                _s.SwrProtection = x.SwrProtection; _s.SwrWarn = x.SwrWarn; _s.SwrTrip = x.SwrTrip;
+                _s.ServerMemories = x.ServerMemories;
+                _s.Save();
+            };
+            return ss;
+        }
+
+        private void StartDirect()
+        {
+            StopDirect();
+            if (_s.IcomLanHost.Trim().Length == 0)
+            {
+                SetStatus("Radio Icom in rete: indirizzo non impostato (Impostazioni › Radio Icom in rete)", false);
+                return;
+            }
+            _inner = new Node(BuildDirectServerSettings(), true);
+            _inner.Notice += t => Notice?.Invoke(t);
+            _inner.Start();
+            _directCts = new CancellationTokenSource();
+            var ct = _directCts.Token;
+            SessionLog.Write($"DIRETTO client collegato direttamente alla radio Icom {_s.IcomLanHost}:{_s.IcomLanPort} (modello {(_s.IcomLanModel.Length > 0 ? _s.IcomLanModel : IcomRadioProfiles.Auto)}), senza server IP-TRX-CTRL");
+            _ = Task.Run(() => DirectLoopAsync(ct));
+        }
+
+        private void StopDirect()
+        {
+            _directCts?.Cancel();
+            _directCts = null;
+            CloseChannels();
+            var inner = Interlocked.Exchange(ref _inner, null);
+            try { inner?.Dispose(); } catch { }
+        }
+
+        /// <summary>Client diretto: la sessione con il server interno, in memoria. Si riapre se si chiude.</summary>
+        private async Task DirectLoopAsync(CancellationToken ct)
+        {
+            while (!ct.IsCancellationRequested)
+            {
+                var inner = _inner;
+                if (inner == null) break;
+                var (cCtl, sCtl) = LocalChannel.Pair(ChannelKind.Control);
+                var (cAud, sAud) = LocalChannel.Pair(ChannelKind.Audio);
+                _ = Task.Run(() => inner.ServeLocalAsync(sCtl, sAud, ct));
+                _peerOpus = false; ListenOnly = false; ListenOnlyOperator = "";
+                _control = cCtl;
+                _audio = cAud;
+                ResetAudioStats();
+                Stats.ServerEndpoint = $"radio {_s.IcomLanHost}:{_s.IcomLanPort} · collegamento diretto LAN Icom";
+                Stats.ClientEndpoint = "questo PC";
+                Stats.AudioPath = "LAN Icom";
+                OnConnected();
+                SetStatus("Collegato alla radio (diretto)", true);
+                await SendHelloAsync(cCtl);
+                _ = Task.Run(() => ReceiveLoopAsync(cAud, ct));
+                await ReceiveLoopAsync(cCtl, ct);
+                if (ct.IsCancellationRequested) break;
+                CloseChannels();
+                SetStatus("Sessione con la radio interrotta, riapro…", false);
+                try { await Task.Delay(1000, ct); } catch { break; }
+            }
+        }
+
+        /// <summary>Server interno: sessione con il client dello stesso programma (canali in memoria).</summary>
+        internal async Task ServeLocalAsync(IMsgChannel ctl, IMsgChannel aud, CancellationToken ct)
+        {
+            StopUdp();
+            _peerOpus = false;
+            _master = null;
+            _sessionClientId = DirectClientId;
+            Interlocked.Exchange(ref _control, ctl)?.Dispose();
+            Interlocked.Exchange(ref _audio, aud)?.Dispose();
+            ResetAudioStats();
+            OnConnected();
+            await SendHelloAsync(ctl);
+            try { await ctl.SendAsync(new MsgWriter(Msg.PeerInfo).Str("questo PC").Build(), ct); } catch { }
+            Stats.ClientEndpoint = "questo PC";
+            _ = SendDeviceStateAsync();
+            SendServerMemories();
+            _spectrumWanted = false;
+            _remotePttRefusedNotified = false;
+            _ = Task.Run(() => ReceiveLoopAsync(aud, ct));
+            await ReceiveLoopAsync(ctl, ct);
         }
 
         private void Log(char sym, string text)
@@ -187,6 +339,15 @@ namespace IpTrxCtrl.Core
         public void Start()
         {
             ApplyAudioSettings();
+            if (_embedded)
+            {
+                // server interno del client diretto: prima la radio (crea il collegamento LAN), poi la sua «scheda audio»
+                Rig.Start();
+                Audio.Start(_s.InputDevice, _s.OutputDevice);
+                Pan.Start();
+                SetStatus("In attesa del client", false);
+                return;
+            }
             Audio.Start(_s.InputDevice, _s.OutputDevice);
             if (_s.Role == NodeRole.Server)
             {
@@ -196,9 +357,16 @@ namespace IpTrxCtrl.Core
             }
             else
             {
-                StartClient();
+                if (IsDirect) StartDirect(); else StartClient();
                 StartDigital();
             }
+        }
+
+        /// <summary>Client diretto: riapre il collegamento alla radio con le impostazioni nuove.</summary>
+        public void RestartDirect()
+        {
+            if (!IsDirect) { StopDirect(); return; }
+            StartDirect();
         }
 
         // =================================================================== programmi digitali (client)
@@ -279,6 +447,7 @@ namespace IpTrxCtrl.Core
             _life.Cancel();
             Audio.Keyer.Stop();
             SetPttLocal(false);
+            StopDirect();
             StopClient();
             _pairListenCts?.Cancel();
             StopDigital();
@@ -1913,7 +2082,7 @@ namespace IpTrxCtrl.Core
                                 Stats.PeerNet = r.AtEnd ? "" : r.Str();
                                 var (pp, pv) = AppVersion.Parse(r.AtEnd ? "" : r.Str());
                                 Stats.PeerVersion = AppVersion.Show(pv);
-                                _peerOpus = AppVersion.HasOpus(pv) && Stats.PeerNet != "browser" && ch is not WebChannel;
+                                _peerOpus = AppVersion.HasOpus(pv) && Stats.PeerNet != "browser" && ch is not WebChannel && ch is not LocalChannel;
                                 if (_peerOpus) SessionLog.Write("AUDIO Opus con l'altro PC (16 kbit/s invece di 128)");
                                 string note = AppVersion.Notes(pp, pv, !IsServer);
                                 SessionLog.Write($"VERSIONE questo PC {AppVersion.Text} · altro PC {Stats.PeerVersion} (protocollo {pp})" + (note.Length > 0 ? " · " + note : " · compatibili"));

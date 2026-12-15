@@ -398,7 +398,22 @@ namespace IpTrxCtrl.UI
         private DateTime _updateLastCheck = DateTime.MinValue;
         private bool _updateBusy;
 
-        private bool UpdateSessionBusy => _node.Connected || _node.LocalPtt || _tel.Transmitting || _manualPtt;
+        private DateTime _lastTxSeen = DateTime.MinValue;
+
+        /// <summary>
+        /// Niente aggiornamento durante una sessione o una trasmissione. 0.5.0: il client diretto è sempre «collegato»
+        /// alla radio, quindi per lui conta solo la trasmissione: si aggiorna dopo 10 minuti senza trasmettere.
+        /// </summary>
+        private bool UpdateSessionBusy
+        {
+            get
+            {
+                bool tx = _node.LocalPtt || _tel.Transmitting || _manualPtt;
+                if (tx) _lastTxSeen = DateTime.UtcNow;
+                if (_node.IsDirect) return tx || DateTime.UtcNow - _lastTxSeen < TimeSpan.FromMinutes(10);
+                return _node.Connected || tx;
+            }
+        }
 
         private void CheckUpdatesAsync()
         {

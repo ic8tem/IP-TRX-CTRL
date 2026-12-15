@@ -22,6 +22,7 @@ I ruoli si scelgono al primo avvio e si possono invertire in qualsiasi momento.
 - Dalla 0.3.0: sicurezza in trasmissione (tempo massimo, niente cambi di frequenza in trasmissione, precedenza a chi è alla radio, client in solo ascolto), comandi della radio (NR, NB, Notch, ATT, preamplificatore, AGC, compressore, squelch, ALC), bande, passo e memorie, [panadapter della radio](Panadapter.md), rapporto per segnalare un problema e avviso di versione nuova. Vedi [Radio, split e potenza](Radio-split-e-potenza.md) e [Finestra principale](Finestra-principale.md).
 - Dalla 0.3.1: [accesso dal browser](Accesso-dal-browser.md) di telefono, tablet e PC, con la pagina «Trova il server».
 - Dalla 0.3.2: aggiornamenti automatici (non per i pacchetti .deb, .rpm, Arch e Slackware) e pacchetti per Windows ARM, Fedora/openSUSE, Arch, Slackware, AppImage e Alpine: vedi [Registri e risoluzione dei problemi](Registri-e-risoluzione-problemi.md).
+- Dalla 0.5.0: [client diretto alla radio Icom in rete](Client-diretto-Icom-LAN.md) (IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705), senza PC server, con un profilo LAN per ogni radio e il panadapter dallo scopio.
 - Sei temi di colore: Chiaro, Notte, Nero, Blu, Viola, Verde.
 
 Prima di aggiornare uno dei due PC guarda le [Versioni compatibili](Versioni-compatibili.md).

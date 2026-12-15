@@ -9,7 +9,7 @@ namespace IpTrxCtrl.Audio
 {
     /// <summary>
     /// «Scheda audio» di una radio Icom in rete (0.3.6): l'audio ricevuto arriva dal flusso audio del protocollo
-    /// LAN Icom (PCM 16 bit a 8 kHz) e quello da trasmettere ci ritorna, senza cavi né schede audio sul server.
+    /// LAN Icom (dalla 0.5.0 a 48 kHz sul cavo, portato a 8 kHz) e quello da trasmettere ci ritorna, senza cavi né schede audio.
     /// </summary>
     public sealed class IcomLanAudioBackend : IAudioBackend
     {
@@ -30,21 +30,27 @@ namespace IpTrxCtrl.Audio
         {
             Stop();
             lock (_lock) { _onCapture = onCapture; _fill = fill; _rxFill = 0; }
-            _link = IcomLanLink.Current;
-            if (_link == null) { LastError = "radio Icom in rete non collegata"; return; }
+            // 0.5.0: il collegamento alla radio può nascere dopo la scheda audio (o cambiare): lo si aggancia appena c'è
             LastError = "";
-            _link.AudioReceived += OnRx;
+            Attach(IcomLanLink.Current);
             _cts = new CancellationTokenSource();
             var ct = _cts.Token;
             _ = Task.Run(() => PaceAsync(ct));
+        }
+
+        private void Attach(IcomLanLink? link)
+        {
+            if (ReferenceEquals(link, _link)) return;
+            if (_link != null) _link.AudioReceived -= OnRx;
+            _link = link;
+            if (_link != null) _link.AudioReceived += OnRx;
         }
 
         public void Stop()
         {
             _cts?.Cancel();
             _cts = null;
-            if (_link != null) _link.AudioReceived -= OnRx;
-            _link = null;
+            Attach(null);
             lock (_lock) { _onCapture = null; _fill = null; }
         }
 
@@ -62,6 +68,8 @@ namespace IpTrxCtrl.Audio
                 long wait = next - sw.ElapsedMilliseconds;
                 if (wait > 0) { try { await Task.Delay((int)wait, ct); } catch { break; } }
                 else if (wait < -500) next = sw.ElapsedMilliseconds;
+                var cur = IcomLanLink.Current;
+                if (!ReferenceEquals(cur, _link)) Attach(cur);
                 Action<short[]>? fill;
                 lock (_lock) fill = _fill;
                 if (fill == null) continue;

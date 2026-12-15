@@ -114,7 +114,9 @@ namespace IpTrxCtrl.Rig
             return true;
         }
 
-        public bool IsConfigured => _s.CatViaTci || _s.UseExternalRigctld || (_s.RigModel > 0 && (_s.IcomLan || !string.IsNullOrEmpty(_s.RigCom)));
+        // 0.5.0: con la radio Icom in rete il modello Hamlib si ricava dalla radio (indirizzo CI-V annunciato) se non è scelto
+        public bool IsConfigured => _s.CatViaTci || _s.UseExternalRigctld || (_s.IcomLan && _s.IcomLanHost.Length > 0)
+                                    || (_s.RigModel > 0 && !string.IsNullOrEmpty(_s.RigCom));
 
         // radio Icom in rete (0.3.6): collegamento LAN e ponte CI-V per rigctld
         private IcomLanLink? _icom;
@@ -135,7 +137,7 @@ namespace IpTrxCtrl.Rig
             else if (_s.PttMethod == PttMethod.Tci) _tci = new TciClient(_s.TciHost, _s.TciPort);
             if (_s.IcomLan && !_s.CatViaTci && !_s.UseExternalRigctld && _s.IcomLanHost.Length > 0)
             {
-                _icom = new IcomLanLink(_s.IcomLanHost, _s.IcomLanPort, _s.IcomLanUser, IcomLanLink.LoadPassword());
+                _icom = new IcomLanLink(_s.IcomLanHost, _s.IcomLanPort, _s.IcomLanUser, IcomLanLink.LoadPassword(), _s.IcomLanModel);
                 _icomBridge = new IcomCivBridge(_icom);
                 _icom.StatusChanged += st => SetStatus("Icom LAN: " + st);
                 SessionLog.Write($"RADIO Icom in rete {_s.IcomLanHost}:{_s.IcomLanPort} (utente {_s.IcomLanUser}), CI-V per rigctld su 127.0.0.1:{_icomBridge.Port}");
@@ -300,6 +302,16 @@ namespace IpTrxCtrl.Rig
                     int p = FreeLocalPort();
                     _proc?.Dispose();
                     if (_icom != null && !_icom.CivReady) throw new IOException(_icom.Status);
+                    if (_icom?.Profile is { } prof && (_s.RigModel <= 0 || _s.IcomLanAutoModel))
+                    {
+                        // modello Hamlib dal profilo della radio riconosciuta (IC-9700 3081, IC-7610 3078, IC-7760 3092,
+                        // IC-7300MK2 3094, IC-705 3085): CI-V puro sul ponte locale, come una porta seriale
+                        if (_s.RigModel != prof.HamlibModel) SessionLog.Write($"RADIO modello Hamlib {prof.HamlibModel} ({prof.Key}) dal profilo della radio in rete");
+                        _s.RigModel = prof.HamlibModel;
+                        _s.RigModelName = "Icom " + prof.Key;
+                        _s.IcomLanAutoModel = true;
+                    }
+                    if (_s.RigModel <= 0) throw new IOException("radio Icom in rete non riconosciuta: scegli il modello nelle Impostazioni");
                     _proc = Hamlib.StartRigctld(_s, p, _icomBridge != null ? $"127.0.0.1:{_icomBridge.Port}" : null);
                     if (_proc == null) throw new IOException(Hamlib.InstallHint);
                     _procPort = p;

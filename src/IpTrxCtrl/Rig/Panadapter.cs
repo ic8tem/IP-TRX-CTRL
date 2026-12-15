@@ -32,7 +32,11 @@ namespace IpTrxCtrl.Rig
         public Panadapter(AppSettings s) { _s = s; }
 
         /// <summary>Il server può fornire il panadapter (opzione attiva e una sorgente configurata).</summary>
-        public bool Available => _s.PanEnabled && (_s.CatViaTci || _s.PanCom.Length > 0);
+        public bool Available => _s.PanEnabled && (_s.CatViaTci || _s.PanCom.Length > 0 || LanSource);
+
+        /// <summary>0.5.0: radio Icom in rete, lo scopio arriva sul flusso CI-V della rete senza porte in più.</summary>
+        private bool LanSource => _s.IcomLan && !_s.CatViaTci && !_s.UseExternalRigctld;
+        private IcomLanLink? _lan;
 
         public void Start()
         {
@@ -47,6 +51,12 @@ namespace IpTrxCtrl.Rig
                 TciLink.SetIq(TciIqSpectrum.SampleRate);
                 Status = "TCI · flusso IQ";
                 SessionLog.Write("PANADAPTER avviato: TCI, flusso IQ del ricevitore 0");
+                return;
+            }
+            if (LanSource)
+            {
+                var lct = _cts.Token;
+                _ = Task.Run(() => LanLoopAsync(lct));
                 return;
             }
             if (_s.PanCom.Length == 0) { Status = "porta CI-V non scelta"; Running = false; return; }
@@ -64,6 +74,7 @@ namespace IpTrxCtrl.Rig
                 _tci.Dispose();
                 _tci = null;
             }
+            DetachLan(true);
             try { if (_port?.IsOpen == true) SendCiv(0x27, 0x11, 0x00); } catch { }
             try { _port?.Dispose(); } catch { }
             _port = null;
@@ -82,15 +93,78 @@ namespace IpTrxCtrl.Rig
 
         // ================================================================ Icom CI-V
 
-        private byte RigAddr => byte.TryParse(_s.PanCivAddr.Trim().Replace("0x", "").Replace("h", ""), NumberStyles.HexNumber, CultureInfo.InvariantCulture, out byte a) ? a : (byte)0x94;
+        private byte RigAddr => _lan != null && _lan.RadioCivAddr != 0 ? _lan.RadioCivAddr
+            : byte.TryParse(_s.PanCivAddr.Trim().Replace("0x", "").Replace("h", ""), NumberStyles.HexNumber, CultureInfo.InvariantCulture, out byte a) ? a : (byte)0x94;
         private const byte Controller = 0xE0;
+        /// <summary>Livello massimo dello scopio: 160 (IC-9700, IC-705, IC-7300MK2), 200 (IC-7610, IC-7760); cresce se arriva di più.</summary>
+        private int _ampMax = 160;
 
         private void SendCiv(params byte[] body)
         {
             var f = new List<byte> { 0xFE, 0xFE, RigAddr, Controller };
             f.AddRange(body);
             f.Add(0xFD);
+            if (_lan != null) { _lan.SendCiv(f.ToArray()); return; }
             _port?.Write(f.ToArray(), 0, f.Count);
+        }
+
+        // ================================================================ Icom in rete (0.5.0)
+
+        private string _lanWhere = "";
+
+        private async Task LanLoopAsync(CancellationToken ct)
+        {
+            Status = "Icom in rete: attendo il collegamento alla radio";
+            while (!ct.IsCancellationRequested)
+            {
+                var link = IcomLanLink.Current;
+                if (link == null || !link.CivReady)
+                {
+                    if (_lan != null && !ReferenceEquals(link, _lan)) DetachLan(false);
+                    try { await Task.Delay(1000, ct); } catch { break; }
+                    continue;
+                }
+                if (!ReferenceEquals(link, _lan))
+                {
+                    DetachLan(false);
+                    _lan = link;
+                    _ampMax = link.Profile?.ScopeAmpMax ?? 160;
+                    _lanWhere = $"Icom in rete · {(link.RadioName.Length > 0 ? link.RadioName : "radio")} · CI-V {RigAddr:X2}h";
+                    link.ScopeReceived += OnLanScope;
+                    SendCiv(0x27, 0x10, 0x01);
+                    await Task.Delay(100, ct);
+                    SendCiv(0x27, 0x11, 0x01);
+                    _lastWave = DateTime.UtcNow;
+                    Status = _lanWhere;
+                    SessionLog.Write("PANADAPTER avviato: " + _lanWhere + ", scopio sul flusso CI-V della rete");
+                }
+                else if (DateTime.UtcNow - _lastWave > TimeSpan.FromSeconds(5))
+                {
+                    // la radio spegne l'uscita della cascata se cambiano le impostazioni dello scopio: si riaccende
+                    Status = _lanWhere + ": nessun dato della cascata, la riaccendo";
+                    SendCiv(0x27, 0x10, 0x01);
+                    SendCiv(0x27, 0x11, 0x01);
+                    _lastWave = DateTime.UtcNow;
+                }
+                try { await Task.Delay(1000, ct); } catch { break; }
+            }
+        }
+
+        private void OnLanScope(byte[] frame)
+        {
+            var f = new List<byte>(frame);
+            if (f.Count > 0 && f[^1] == 0xFD) f.RemoveAt(f.Count - 1);
+            while (f.Count > 2 && f[0] == 0xFE && f[1] == 0xFE && f[2] == 0xFE) f.RemoveAt(0);
+            OnCivFrame(f);
+        }
+
+        private void DetachLan(bool stopOutput)
+        {
+            var l = _lan;
+            if (l == null) return;
+            l.ScopeReceived -= OnLanScope;
+            if (stopOutput) { try { SendCiv(0x27, 0x11, 0x00); } catch { } }
+            _lan = null;
         }
 
         private async Task IcomLoopAsync(CancellationToken ct)
@@ -207,8 +281,9 @@ namespace IpTrxCtrl.Rig
             _lastWave = DateTime.UtcNow;
             if (_scopeHi <= _scopeLo) return;
             var bins = new byte[_wave.Count];
-            for (int i = 0; i < bins.Length; i++) bins[i] = (byte)Math.Clamp(_wave[i] * 255 / 160, 0, 255);
-            Status = $"Icom CI-V {_s.PanCom} · {_scopeLo / 1000.0:0.0}–{_scopeHi / 1000.0:0.0} kHz";
+            foreach (byte w in _wave) if (w > _ampMax && w <= 255) _ampMax = w;
+            for (int i = 0; i < bins.Length; i++) bins[i] = (byte)Math.Clamp(_wave[i] * 255 / _ampMax, 0, 255);
+            Status = (_lan != null ? _lanWhere : $"Icom CI-V {_s.PanCom}") + $" · {_scopeLo / 1000.0:0.0}–{_scopeHi / 1000.0:0.0} kHz";
             Emit(new SpectrumLine { StartHz = _scopeLo, EndHz = _scopeHi, OutOfRange = _scopeOut, Bins = _scopeOut ? Array.Empty<byte>() : bins });
         }
     }

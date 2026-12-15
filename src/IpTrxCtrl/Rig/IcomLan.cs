@@ -26,8 +26,12 @@ namespace IpTrxCtrl.Rig
     {
         public static IcomLanLink? Current { get; private set; }
 
+        /// <summary>Frequenza di lavoro del programma (8 kHz). Sul cavo di rete la radio usa la sua (di solito 48 kHz):
+        /// dalla 0.5.0 il collegamento ricampiona nei due versi.</summary>
         public const int Rate = 8000;
-        private readonly string _host, _user, _pass;
+        private readonly string _host, _user, _pass, _preferredModel;
+        private IntResampler _rxDec = new(1), _txInt = new(1);
+        private readonly object _rsLock = new();
         private readonly int _port;
         private readonly CancellationTokenSource _cts = new();
         private IcomControlStream? _ctl;
@@ -38,6 +42,16 @@ namespace IpTrxCtrl.Rig
         public bool CivReady => _civ?.Ready == true;
         public bool AudioReady => _audio?.Ready == true;
         public string RadioName { get; private set; } = "";
+        /// <summary>Indirizzo CI-V annunciato dalla radio nel pacchetto delle capacità.</summary>
+        public byte RadioCivAddr { get; private set; }
+        /// <summary>Profilo della radio collegata (riconosciuta da indirizzo CI-V o nome), o quello scelto a mano.</summary>
+        public IcomRadioProfile? Profile { get; private set; }
+        /// <summary>Frequenza di campionamento concordata con la radio sul cavo di rete.</summary>
+        public int WireRate { get; private set; } = 48000;
+        public event Action<IcomRadioProfile?>? ProfileDetected;
+        /// <summary>Righe dello scopio (CI-V 27 00): vanno al panadapter e non a rigctld, che non le aspetta.</summary>
+        public event Action<byte[]>? ScopeReceived;
+        public string PreferredModel => _preferredModel;
 
         /// <summary>Byte CI-V arrivati dalla radio (risposte e dati non richiesti).</summary>
         public event Action<byte[]>? CivReceived;
@@ -45,10 +59,18 @@ namespace IpTrxCtrl.Rig
         public event Action<short[]>? AudioReceived;
         public event Action<string>? StatusChanged;
 
-        public IcomLanLink(string host, int port, string user, string pass)
+        public IcomLanLink(string host, int port, string user, string pass, string preferredModel = "")
         {
-            _host = host.Trim(); _port = port > 0 ? port : 50001; _user = user; _pass = pass;
+            _host = host.Trim(); _port = port > 0 ? port : 50001; _user = user ?? ""; _pass = pass ?? "";
+            _preferredModel = preferredModel ?? "";
+            Profile = IcomRadioProfiles.ByKey(_preferredModel);
             Current = this;
+            // il campo del protocollo porta al massimo 16 caratteri: oltre, l'accesso fallirebbe come «password sbagliata»
+            if (_user.Length > 16 || _pass.Length > 16)
+            {
+                SetStatus("nome utente e password della radio: al massimo 16 caratteri (come nel menu Network User della radio)");
+                return;
+            }
             _ = Task.Run(() => RunAsync(_cts.Token));
         }
 
@@ -85,6 +107,29 @@ namespace IpTrxCtrl.Rig
         internal void OnStatus(string s) => SetStatus(s);
         internal void OnRadioName(string name) => RadioName = name;
 
+        /// <summary>Radio scelta tra quelle annunciate: profilo e frequenza di campionamento sul cavo.</summary>
+        internal void OnRadioChosen(string name, byte civ, int wireRate)
+        {
+            if (civ == RadioCivAddr && wireRate == WireRate && name == RadioName && Profile != null) return;   // stessa radio, già pronta
+            RadioName = name;
+            RadioCivAddr = civ;
+            var detected = IcomRadioProfiles.ByCiv(civ) ?? IcomRadioProfiles.ByRadioName(name);
+            var wanted = IcomRadioProfiles.ByKey(_preferredModel);
+            if (wanted != null && detected != null && wanted != detected)
+                SessionLog.Write($"ICOM LAN scelto {wanted.Key} nelle impostazioni, ma la radio si presenta come {detected.Key} (CI-V {civ:X2}h): uso {detected.Key}");
+            Profile = detected ?? wanted;
+            WireRate = wireRate;
+            lock (_rsLock)
+            {
+                int f = Math.Max(1, wireRate / Rate);
+                _rxDec = new IntResampler(f);
+                _txInt = new IntResampler(f);
+            }
+            SessionLog.Write($"ICOM LAN radio {name} · CI-V {civ:X2}h · profilo {(Profile?.Key ?? "sconosciuto")}"
+                + (Profile != null ? $" (Hamlib {Profile.HamlibModel}, in Hamlib 5 «Network» {Profile.HamlibNetModel})" : "")
+                + $" · audio LPCM 16 bit a {wireRate} Hz, ricampionato a {Rate} Hz");
+            try { ProfileDetected?.Invoke(Profile); } catch { }
+        }
         /// <summary>La radio ha dato le porte di CI-V e audio: apre i due flussi.</summary>
         internal void OpenStreams(UdpClient civSock, UdpClient audioSock, int civPort, int audioPort)
         {
@@ -102,13 +147,52 @@ namespace IpTrxCtrl.Rig
             _civ = null; _audio = null;
         }
 
-        internal void OnCiv(byte[] data) { try { CivReceived?.Invoke(data); } catch { } }
-        internal void OnAudio(short[] pcm) { try { AudioReceived?.Invoke(pcm); } catch { } }
+        /// <summary>
+        /// Byte CI-V dalla radio. Le righe dello scopio (27 00) vanno solo al panadapter: sono molte e lunghe,
+        /// e rigctld le prenderebbe per risposte ai suoi comandi. Il resto va a rigctld come prima.
+        /// </summary>
+        internal void OnCiv(byte[] data)
+        {
+            var scope = ScopeReceived;
+            if (scope == null) { try { CivReceived?.Invoke(data); } catch { } return; }
+            var rest = new List<byte>(data.Length);
+            int i = 0;
+            while (i < data.Length)
+            {
+                int end = Array.IndexOf(data, (byte)0xFD, i);
+                int stop = end < 0 ? data.Length : end + 1;
+                var f = data.AsSpan(i, stop - i);
+                // FE FE [destinatario] [mittente] 27 00 …
+                int s0 = 0;
+                while (s0 < f.Length && f[s0] == 0xFE) s0++;
+                bool isScope = end >= 0 && s0 >= 2 && f.Length >= s0 + 4 && f[s0 + 2] == 0x27 && f[s0 + 3] == 0x00;
+                if (isScope) { try { scope(f.ToArray()); } catch { } }
+                else rest.AddRange(f.ToArray());
+                i = stop;
+            }
+            if (rest.Count > 0) { try { CivReceived?.Invoke(rest.ToArray()); } catch { } }
+        }
+
+        /// <summary>Audio dalla radio alla frequenza del cavo: si porta a 8 kHz.</summary>
+        internal void OnAudio(short[] wire)
+        {
+            short[] pcm;
+            lock (_rsLock) pcm = _rxDec.Decimate(wire);
+            if (pcm.Length == 0) return;
+            try { AudioReceived?.Invoke(pcm); } catch { }
+        }
 
         public void SendCiv(byte[] data) => _civ?.SendCiv(data);
 
-        /// <summary>Audio da trasmettere: campioni a 8 kHz (si spediscono a pacchetti da 20 ms).</summary>
-        public void SendAudio(short[] pcm) => _audio?.SendAudio(pcm);
+        /// <summary>Audio da trasmettere: campioni a 8 kHz, portati alla frequenza del cavo e spediti a trame da 20 ms.</summary>
+        public void SendAudio(short[] pcm)
+        {
+            var a = _audio;
+            if (a == null) return;
+            short[] wire;
+            lock (_rsLock) wire = _txInt.Interpolate(pcm);
+            a.SendAudio(wire, WireRate);
+        }
 
         private static IPAddress LocalIpFor(IPAddress remote)
         {
@@ -313,6 +397,7 @@ namespace IpTrxCtrl.Rig
         private ushort _authSeq = 0x30, _tokRequest;
         private uint _token;
         private readonly List<byte[]> _radios = new();
+        private int _sel = -1;
         private byte[] _radioCap = Array.Empty<byte>();
         private UdpClient? _civSock, _audioSock;
         private long _lastToken;
@@ -443,14 +528,14 @@ namespace IpTrxCtrl.Rig
                         uint busy = BinaryPrimitives.ReadUInt32LittleEndian(r.AsSpan(0x60));
                         string computer = CStr(r, 0x64, 16);
                         uint ip = BinaryPrimitives.ReadUInt32LittleEndian(r.AsSpan(0x84));
-                        if (!_streamOpen && _radios.Count == 1)
+                        if (!_streamOpen && _radios.Count >= 1)
                         {
                             if (busy != 0 && ip != 0 && computer.Length > 0 && !computer.StartsWith(CompName(), StringComparison.Ordinal))
                             {
                                 _link.OnStatus($"la radio è in uso da {computer}");
                                 SendControl(false, 0x00, BinaryPrimitives.ReadUInt16LittleEndian(r.AsSpan(6)));
                             }
-                            else SelectRadio(0);
+                            else SelectRadio(PickRadio());
                         }
                     }
                     break;
@@ -458,12 +543,15 @@ namespace IpTrxCtrl.Rig
                     if (type == 0x01 || r.Length < CapabilitiesSize || (r.Length - CapabilitiesSize) % RadioCapSize != 0) break;
                     _radios.Clear();
                     for (int f = CapabilitiesSize; f + RadioCapSize <= r.Length; f += RadioCapSize) _radios.Add(r.AsSpan(f, RadioCapSize).ToArray());
+                    foreach (var cap in _radios)
+                        SessionLog.Write($"ICOM LAN radio annunciata: {CStr(cap, 0x10, 32)} · audio {CStr(cap, 0x30, 32)} · CI-V {cap[0x52]:X2}"
+                            + $" · frequenze RX {BinaryPrimitives.ReadUInt16LittleEndian(cap.AsSpan(0x53)):X4}h TX {BinaryPrimitives.ReadUInt16LittleEndian(cap.AsSpan(0x55)):X4}h");
                     if (_radios.Count > 0)
                     {
-                        _link.OnRadioName(CStr(_radios[0], 0x10, 32));
-                        SessionLog.Write($"ICOM LAN radio: {CStr(_radios[0], 0x10, 32)} · audio {CStr(_radios[0], 0x30, 32)} · CI-V {_radios[0][0x52]:X2}");
+                        int pick = PickRadio();
+                        _link.OnRadioName(CStr(_radios[pick], 0x10, 32));
+                        SelectRadio(pick);
                     }
-                    if (_radios.Count == 1) SelectRadio(0);
                     break;
             }
         }
@@ -510,13 +598,37 @@ namespace IpTrxCtrl.Rig
         private void RequestStreamIfReady()
         {
             if (_radioSelected) SendRequestStream();
-            else if (_radios.Count == 1) SelectRadio(0);
+            else if (_radios.Count >= 1) SelectRadio(PickRadio());
+        }
+
+        /// <summary>
+        /// Con più radio annunciate (un server RS-BA1 o uno «splitter» con più apparati) si sceglie quella del
+        /// profilo impostato, per nome o indirizzo CI-V; altrimenti la prima, come fa Hamlib (net_radio_index -1).
+        /// </summary>
+        private int PickRadio()
+        {
+            if (_sel >= 0 && _sel < _radios.Count) return _sel;
+            var want = IcomRadioProfiles.ByKey(_link.PreferredModel);
+            if (want != null)
+            {
+                for (int i = 0; i < _radios.Count; i++)
+                    if (_radios[i][0x52] == want.CivAddr || IcomRadioProfiles.ByRadioName(CStr(_radios[i], 0x10, 32)) == want) return _sel = i;
+                if (_radios.Count > 1) SessionLog.Write($"ICOM LAN nessuna delle {_radios.Count} radio annunciate è un {want.Key}: uso la prima");
+            }
+            return _sel = 0;
         }
 
         private void SelectRadio(int i)
         {
             if (i >= _radios.Count || _streamOpen) return;
             _radioCap = _radios[i];
+            {
+                byte civ = _radioCap[0x52];
+                string name = CStr(_radioCap, 0x10, 32);
+                var prof = IcomRadioProfiles.ByCiv(civ) ?? IcomRadioProfiles.ByRadioName(name) ?? IcomRadioProfiles.ByKey(_link.PreferredModel);
+                ushort rxBits = BinaryPrimitives.ReadUInt16LittleEndian(_radioCap.AsSpan(0x53));
+                _link.OnRadioChosen(name, civ, IcomRadioProfiles.RateFromBitmap(rxBits, prof?.PreferredRate ?? 48000));
+            }
             _civSock ??= new UdpClient(new IPEndPoint(IPAddress.Any, 0));
             _audioSock ??= new UdpClient(new IPEndPoint(IPAddress.Any, 0));
             _radioSelected = true;
@@ -541,13 +653,16 @@ namespace IpTrxCtrl.Rig
             BinaryPrimitives.WriteUInt32LittleEndian(p.AsSpan(0x1c), _token);
             Array.Copy(_radioCap, 0x10, p, 0x40, 32);                       // nome della radio
             var u = IcomLanLink.Passcode(_user); Array.Copy(u, 0, p, 0x60, Math.Min(16, u.Length));
+            // 0x55: frequenze ammesse in trasmissione (0 = la radio non riceve audio dalla rete)
             ushort txRates = BinaryPrimitives.ReadUInt16LittleEndian(_radioCap.AsSpan(0x55));
+            bool tx = txRates != 0;
+            int rate = _link.WireRate;
             p[0x70] = 1;                                                     // ricezione
-            p[0x71] = (byte)(txRates > 1 ? 1 : 0);                           // trasmissione
+            p[0x71] = (byte)(tx ? 1 : 0);                                    // trasmissione
             p[0x72] = 0x04;                                                  // LPCM 16 bit mono in ricezione
-            p[0x73] = (byte)(txRates > 1 ? 0x04 : 0);                        // e in trasmissione
-            BinaryPrimitives.WriteUInt32BigEndian(p.AsSpan(0x74), IcomLanLink.Rate);
-            BinaryPrimitives.WriteUInt32BigEndian(p.AsSpan(0x78), (uint)(txRates > 1 ? IcomLanLink.Rate : 0));
+            p[0x73] = (byte)(tx ? 0x04 : 0);                                 // e in trasmissione
+            BinaryPrimitives.WriteUInt32BigEndian(p.AsSpan(0x74), (uint)rate);
+            BinaryPrimitives.WriteUInt32BigEndian(p.AsSpan(0x78), (uint)(tx ? rate : 0));
             BinaryPrimitives.WriteUInt32BigEndian(p.AsSpan(0x7c), (uint)((IPEndPoint)_civSock.Client.LocalEndPoint!).Port);
             BinaryPrimitives.WriteUInt32BigEndian(p.AsSpan(0x80), (uint)((IPEndPoint)_audioSock.Client.LocalEndPoint!).Port);
             BinaryPrimitives.WriteUInt32BigEndian(p.AsSpan(0x84), 150);    // buffer di trasmissione della radio (ms)
@@ -573,6 +688,12 @@ namespace IpTrxCtrl.Rig
         public bool Ready { get; private set; }
         private readonly List<short> _txPending = new();
         private readonly object _txLock = new();
+        // 0.5.0: pacchetti già visti (la radio ripete i pacchetti; una risposta CI-V doppia sembrerebbe la risposta
+        // al comando successivo) e ordine dell'audio (un pacchetto arrivato in ritardo non si suona fuori posto)
+        private readonly HashSet<ushort> _seen = new();
+        private readonly Queue<ushort> _seenOrder = new();
+        private int _lastAudioSeq = -1;
+        public long Duplicates, Late, Foreign;
 
         public IcomDataStream(IcomStreamKind kind, IPAddress local, IPAddress radio, int port, UdpClient sock, IcomLanLink link)
             : base(local, radio, port, sock)
@@ -622,6 +743,12 @@ namespace IpTrxCtrl.Rig
 
         private void Handle(byte[] r)
         {
+            // pacchetto per un altro programma (la radio può ancora servire la sessione precedente): si ignora
+            if (r.Length >= ControlSize && RemoteId != 0)
+            {
+                uint to = BinaryPrimitives.ReadUInt32LittleEndian(r.AsSpan(12));
+                if (to != 0 && to != MyId) { Foreign++; return; }
+            }
             if (!HandleBase(r)) return;
             ushort type = BinaryPrimitives.ReadUInt16LittleEndian(r.AsSpan(4));
             if (r.Length == ControlSize)
@@ -643,6 +770,7 @@ namespace IpTrxCtrl.Rig
                 uint len = BinaryPrimitives.ReadUInt32LittleEndian(r.AsSpan(0));
                 if ((ushort)(datalen + 0x15) != (ushort)len) return;
                 Ready = true;
+                if (!FirstTime(BinaryPrimitives.ReadUInt16LittleEndian(r.AsSpan(6)))) { Duplicates++; return; }
                 _link.OnCiv(r.AsSpan(0x15).ToArray());
             }
             else
@@ -650,6 +778,15 @@ namespace IpTrxCtrl.Rig
                 uint len = BinaryPrimitives.ReadUInt32LittleEndian(r.AsSpan(0));
                 if (len < 0x20 || r.Length <= 0x18) return;
                 Ready = true;
+                // in ordine: un doppione o un pacchetto più vecchio dell'ultimo suonato si scarta (come Hamlib con net_rx_latency=0)
+                ushort aseq = BinaryPrimitives.ReadUInt16LittleEndian(r.AsSpan(6));
+                if (_lastAudioSeq >= 0)
+                {
+                    int gap = (aseq - _lastAudioSeq) & 0xFFFF;
+                    if (gap == 0) { Duplicates++; return; }
+                    if (gap > 0x8000) { Late++; return; }
+                }
+                _lastAudioSeq = aseq;
                 int n = (r.Length - 0x18) / 2;
                 var pcm = new short[n];
                 for (int i = 0; i < n; i++) pcm[i] = BinaryPrimitives.ReadInt16LittleEndian(r.AsSpan(0x18 + 2 * i));
@@ -677,24 +814,45 @@ namespace IpTrxCtrl.Rig
             SendTracked(p);
         }
 
-        /// <summary>Audio verso la radio a pacchetti da 20 ms (160 campioni, 320 byte) come fa RS-BA1.</summary>
-        public void SendAudio(short[] pcm)
+        private bool FirstTime(ushort seq)
+        {
+            if (!_seen.Add(seq)) return false;
+            _seenOrder.Enqueue(seq);
+            while (_seenOrder.Count > 256) _seen.Remove(_seenOrder.Dequeue());
+            return true;
+        }
+
+        /// <summary>Byte massimi di audio in un pacchetto: la radio e RS-BA1 dividono la trama da 20 ms in pezzi da 1364.</summary>
+        private const int MaxAudioPayload = 1364;
+
+        /// <summary>
+        /// Audio verso la radio a trame da 20 ms come fa RS-BA1: a 48 kHz 960 campioni (1920 byte) in due pacchetti
+        /// da 1364 e 556 byte; a 8 kHz 160 campioni in un pacchetto solo.
+        /// </summary>
+        public void SendAudio(short[] pcm, int rate)
         {
             if (_kind != IcomStreamKind.Audio || Closed || !_here) return;
-            const int per = IcomLanLink.Rate / 50;
+            int per = Math.Max(1, rate / 50);
             lock (_txLock)
             {
                 _txPending.AddRange(pcm);
                 while (_txPending.Count >= per)
                 {
-                    var p = Header(0x18 + per * 2, 0, 0, MyId, RemoteId);
-                    BinaryPrimitives.WriteUInt16LittleEndian(p.AsSpan(0x10), (ushort)(per * 2 == 0xa0 ? 0x9781 : 0x0080));
-                    BinaryPrimitives.WriteUInt16BigEndian(p.AsSpan(0x12), _seqB++);
-                    BinaryPrimitives.WriteUInt16BigEndian(p.AsSpan(0x16), (ushort)(per * 2));
-                    for (int i = 0; i < per; i++) BinaryPrimitives.WriteInt16LittleEndian(p.AsSpan(0x18 + 2 * i), _txPending[i]);
+                    int bytes = per * 2;
+                    for (int off = 0; off < bytes; off += MaxAudioPayload)
+                    {
+                        int n = Math.Min(MaxAudioPayload, bytes - off);
+                        var p = Header(0x18 + n, 0, 0, MyId, RemoteId);
+                        BinaryPrimitives.WriteUInt16LittleEndian(p.AsSpan(0x10), 0x0080);
+                        BinaryPrimitives.WriteUInt16BigEndian(p.AsSpan(0x12), _seqB++);
+                        BinaryPrimitives.WriteUInt16BigEndian(p.AsSpan(0x16), (ushort)n);
+                        for (int i = 0; i < n / 2; i++) BinaryPrimitives.WriteInt16LittleEndian(p.AsSpan(0x18 + 2 * i), _txPending[off / 2 + i]);
+                        SendTracked(p);
+                    }
                     _txPending.RemoveRange(0, per);
-                    SendTracked(p);
                 }
+                // mai più di mezzo secondo in coda (se la radio si ferma non si accumula ritardo)
+                if (_txPending.Count > rate / 2) _txPending.RemoveRange(0, _txPending.Count - rate / 2);
             }
         }
 
@@ -704,6 +862,85 @@ namespace IpTrxCtrl.Rig
             if (_kind == IcomStreamKind.Civ && _civStarted) { try { SendOpenClose(true); } catch { } }
             base.Close();
         }
+    }
+
+    /// <summary>
+    /// Ricampionatore a fattore intero (0.5.0) tra la frequenza del cavo di rete (48 kHz) e quella del programma
+    /// (8 kHz): filtro FIR a fase lineare (seno cardinale con finestra di Blackman, taglio a 3,5 kHz, 24 prese
+    /// per ogni passo del fattore), in decimazione e, a fasi separate, in interpolazione.
+    /// </summary>
+    internal sealed class IntResampler
+    {
+        private readonly int _f, _n, _l;
+        private readonly float[] _h, _dBuf, _iBuf;
+        private int _dPos, _dCount, _iPos;
+
+        public IntResampler(int factor)
+        {
+            _f = Math.Max(1, factor);
+            if (_f == 1) { _h = _dBuf = _iBuf = Array.Empty<float>(); return; }
+            _n = 24 * _f + 1;
+            _h = new float[_n];
+            double fc = 3500.0 / (_f * (double)IcomLanLink.Rate);
+            double sum = 0;
+            for (int i = 0; i < _n; i++)
+            {
+                double x = i - (_n - 1) / 2.0;
+                double sinc = x == 0 ? 2 * fc : Math.Sin(2 * Math.PI * fc * x) / (Math.PI * x);
+                double w = 0.42 - 0.5 * Math.Cos(2 * Math.PI * i / (_n - 1)) + 0.08 * Math.Cos(4 * Math.PI * i / (_n - 1));
+                _h[i] = (float)(sinc * w);
+                sum += _h[i];
+            }
+            for (int i = 0; i < _n; i++) _h[i] = (float)(_h[i] / sum);   // guadagno 1 in continua
+            _dBuf = new float[2 * _n];
+            _l = (_n + _f - 1) / _f;
+            _iBuf = new float[2 * _l];
+        }
+
+        /// <summary>Dalla frequenza alta a quella bassa: un campione ogni «fattore».</summary>
+        public short[] Decimate(short[] input)
+        {
+            if (_f == 1) return input;
+            var o = new List<short>(input.Length / _f + 1);
+            foreach (short v in input)
+            {
+                _dBuf[_dPos] = v; _dBuf[_dPos + _n] = v;
+                _dPos = (_dPos + 1) % _n;
+                if (++_dCount < _f) continue;
+                _dCount = 0;
+                float acc = 0;
+                for (int i = 0; i < _n; i++) acc += _h[i] * _dBuf[_dPos + i];
+                o.Add(Clip(acc));
+            }
+            return o.ToArray();
+        }
+
+        /// <summary>Dalla frequenza bassa a quella alta: «fattore» campioni per ognuno in ingresso.</summary>
+        public short[] Interpolate(short[] input)
+        {
+            if (_f == 1) return input;
+            var o = new short[input.Length * _f];
+            int k = 0;
+            foreach (short v in input)
+            {
+                _iBuf[_iPos] = v; _iBuf[_iPos + _l] = v;
+                _iPos = (_iPos + 1) % _l;
+                for (int p = 0; p < _f; p++)
+                {
+                    float acc = 0;
+                    for (int m = 0; m < _l; m++)
+                    {
+                        int t = p + m * _f;
+                        if (t >= _n) break;
+                        acc += _h[t] * _iBuf[_iPos + _l - 1 - m];
+                    }
+                    o[k++] = Clip(acc * _f);
+                }
+            }
+            return o;
+        }
+
+        private static short Clip(float v) => (short)Math.Clamp((int)MathF.Round(v), short.MinValue, short.MaxValue);
     }
 
     /// <summary>

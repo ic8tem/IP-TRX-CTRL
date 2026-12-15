@@ -2,7 +2,8 @@ name: Compilazione
 
 on:
   push:
-    branches: [ main ]
+    # «prova/…»: compila tutte le piattaforme senza pubblicare (la release parte solo da main e dai tag)
+    branches: [ main, 'prova/**' ]
     tags: [ 'v*' ]
   pull_request:
   workflow_dispatch:

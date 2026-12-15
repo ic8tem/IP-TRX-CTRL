@@ -555,7 +555,27 @@ namespace IpTrxCtrl.UI
             PanelFallbackClient.IsVisible = false;
             TxtRadioModel.Text = "Radio: " + (server ? (string.IsNullOrEmpty(_s.RigModelName) ? "non configurata" : $"{_s.RigModelName} su {_s.RigCom}") : (_tel.RigName.Length > 0 ? _tel.RigName : "del server"));
             TxtMyCall.Text = _s.Callsign;
+            ApplyDirectTexts();
             UpdateModeLayout();
+        }
+
+        /// <summary>0.5.0: client diretto alla radio Icom in rete: niente server, abbinamenti, router né scambio dei ruoli.</summary>
+        private void ApplyDirectTexts()
+        {
+            bool direct = _node.IsDirect;
+            BtnSwap.IsVisible = !direct;
+            ChipUpnp.IsVisible = !direct;
+            BtnNewServer.IsVisible = !direct;
+            if (!direct) return;
+            var prof = _node.DirectProfile ?? IcomRadioProfiles.ByKey(_s.IcomLanModel);
+            string radio = prof?.Key ?? (_tel.RigName.Length > 0 ? _tel.RigName : "Icom");
+            TxtRoleBadge.Text = "DIRETTO";
+            TxtRoleLine.Text = $"{_s.Callsign} · client diretto alla radio {radio} in rete ({_s.IcomLanHost}) · senza server";
+            TxtRadioTitle.Text = "RADIO ICOM IN RETE · " + radio.ToUpperInvariant() + " · COLLEGAMENTO DIRETTO";
+            TxtPeerTitle.Text = "RADIO (LAN ICOM, UDP 50001)";
+            PanelServerPick.IsVisible = false;
+            TxtPeerLevelLabel.Text = "Livello audio ricevuto dalla radio";
+            TxtRadioModel.Text = "Radio: " + radio + (prof != null ? $" · CI-V {prof.CivAddr:X2}h · Hamlib {prof.HamlibModel}" : "") + " · " + _node.DirectRadioStatus;
         }
 
         private async void OnRoleChanged()
@@ -594,6 +614,7 @@ namespace IpTrxCtrl.UI
                 if (w.RigChanged && _s.Role == NodeRole.Server) _node.Rig.Start();
                 if (w.AudioChanged && _s.Role == NodeRole.Server) _node.RestartAudio();
                 if (w.DigitalChanged) _node.StartDigital();
+                if (w.DirectChanged && _node.IsDirect) _node.RestartDirect();
                 if (w.SerialInputChanged) StartSerialInput();
                 StartPaddle();
                 StartWinKeyer();
@@ -948,6 +969,7 @@ namespace IpTrxCtrl.UI
 
         private void OnUiTick()
         {
+            if (_node.LocalPtt || _tel.Transmitting || _manualPtt) _lastTxSeen = DateTime.UtcNow;
             TickExtras();
             TickAdopted();
             var st = _node.Stats;
@@ -1169,8 +1191,12 @@ namespace IpTrxCtrl.UI
                 {
                     TxtPttInfo.Text = t.PttInfo.Length > 0 ? t.PttInfo : "—";
                     TxtPttDelayInfo.Text = $"ritardo {t.PttDelayMs} ms";
-                    TxtRadioModel.Text = "Radio: " + (t.RigName.Length > 0 ? t.RigName : "del server");
-                    TxtRadioTitle.Text = "RADIO REMOTA" + (t.RigName.Length > 0 ? " · " + t.RigName.ToUpperInvariant() : "");
+                    if (_node.IsDirect) ApplyDirectTexts();
+                    else
+                    {
+                        TxtRadioModel.Text = "Radio: " + (t.RigName.Length > 0 ? t.RigName : "del server");
+                        TxtRadioTitle.Text = "RADIO REMOTA" + (t.RigName.Length > 0 ? " · " + t.RigName.ToUpperInvariant() : "");
+                    }
                 }
             }
             finally { _loading = false; }

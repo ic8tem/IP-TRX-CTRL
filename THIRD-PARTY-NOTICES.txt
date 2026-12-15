@@ -128,6 +128,21 @@ udpcivdata, udpaudio, packettypes) e la documentazione di kappanhang
 (Norbert Varga HA2NON, MIT). La GPL 3.0 e' compatibile con la AGPL 3.0 di
 IP-TRX-CTRL (sezione 13 di entrambe).
 
+---------------------------------------------------------
+Profili LAN delle radio Icom e collegamento diretto (dalla 0.5.0)
+src/IpTrxCtrl/Rig/IcomRadioProfiles.cs raccoglie dati di fatto (indirizzi CI-V,
+numeri dei modelli Hamlib, frequenze di campionamento, dimensioni dei
+pacchetti audio, scala dello scopio) verificati su queste fonti, senza
+copiarne il codice:
+- Hamlib - GNU LGPL 2.1 o successiva - https://github.com/Hamlib/Hamlib
+  (rigs/icom/icom.c, include/hamlib/riglist.h, rigs/icom/ic*net.c,
+  rigs/icom/network_*.c, rigs/icom/ICOM.md)
+- IC7760 Control - GNU GPL 3.0 - https://github.com/zl1kfm-ham/IC7760-Control
+- IC7300MK2 LAN Splitter (S53ZO) - GNU AGPL 3.0 -
+  https://github.com/s53zo/IC7300MK2_Lan_Splitter
+- icom-remote-cli (DG7NDV) - licenza MIT - https://github.com/dg7ndv/icom-remote-cli
+- MSHV-IC8TEM (icomlan) - GNU GPL 3.0 - https://github.com/ic8tem/MSHV-IC8TEM
+
 .NET Runtime, System.IO.Ports, System.Security.Cryptography.ProtectedData
 licenza MIT - Copyright (c) .NET Foundation e collaboratori
 https://github.com/dotnet/runtime
