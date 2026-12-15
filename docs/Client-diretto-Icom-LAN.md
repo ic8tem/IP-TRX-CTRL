@@ -31,6 +31,23 @@ I numeri e le scale dello scopio vengono da Hamlib (`include/hamlib/riglist.h`, 
 - **Panadapter**: dallo scopio della radio, con i comandi CI-V 27 10 e 27 11 sul flusso di rete; non serve una seconda porta. Si spegne nelle Impostazioni.
 - Non servono abbinamento, router, UPnP, broker MQTT né lo scambio dei ruoli: i relativi pulsanti spariscono.
 
+## JTDX e gli altri programmi digitali: server TCI
+
+Il client (diretto o normale) può fare da **server TCI**, come una radio SDR: **Impostazioni › Server TCI per JTDX** (acceso di serie quando si sceglie il client diretto), porta **40001**, solo su questo PC.
+
+In JTDX: **Impostazioni › Radio › Rig: TCI Client**, indirizzo `127.0.0.1:40001`; nella scheda Audio JTDX prende l'audio dal TCI, senza cavi virtuali. Lo stesso per WSJT-X improved, MSHV e gli altri programmi con TCI.
+
+Cosa passa:
+- frequenza (VFO A e B), modo (DIGU = PKTUSB di Hamlib, DIGL = PKTLSB), split, PTT (`trx`), S-meter;
+- audio ricevuto: dal client a 8 kHz, portato alla frequenza chiesta dal programma (48 kHz di serie), float32 o interi, mono o stereo;
+- audio da trasmettere: il server manda `TX_CHRONO` ogni 40 ms mentre il PTT è acceso, il programma risponde con l'audio, che va alla radio al posto del microfono.
+
+Cambi di frequenza e modo fatti dalla finestra principale o dalla radio arrivano al programma entro 100 ms. I programmi che usano Hamlib possono sempre usare il rigctld locale dei «Programmi digitali».
+
+## Registro verboso per il debug
+
+Dalla 0.5.0 il programma scrive anche **`debug.log`** (cartella dei dati: Impostazioni › Apri cartella dati), acceso di serie e spegnibile in **Impostazioni › Abbinamento e registri**. Contiene, con l'ora al millisecondo: i pacchetti di controllo Icom (accesso, token, capacità, richiesta dei flussi, in esadecimale), ogni comando CI-V nei due versi (non le righe dello scopio), i messaggi KNS del TS-890S (senza la password), i comandi TCI nei due versi, e ogni 10 secondi le statistiche di CI-V e audio (pacchetti, doppioni, in ritardo, di altre sessioni). Ci sono anche tutte le righe di `sessioni.log`. Due file da 10 MB a rotazione (`debug.log`, `debug.1.log`). Per segnalare un problema allega `debug.log`.
+
 ## Kenwood TS-890S (KNS)
 
 1. Menu della radio: **KNS** acceso, un utente (amministratore o normale, nome e password fino a 32 caratteri), indirizzo IP della radio.

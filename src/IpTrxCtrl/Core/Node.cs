@@ -42,7 +42,7 @@ namespace IpTrxCtrl.Core
     /// <summary>
     /// Il cuore del programma: rete, cifratura, ruoli server/client, audio, CAT, PTT, punto d'incontro.
     /// </summary>
-    public sealed class Node : IDisposable
+    public sealed class Node : IDisposable, ITciHost
     {
         private readonly AppSettings _s;
         private byte[]? _master;
@@ -177,6 +177,8 @@ namespace IpTrxCtrl.Core
             Audio.Captured += OnCaptured;
             Audio.Keyer.PttRequest += on => SetPttLocal(on);
             Audio.RxSamples += (f, n) => _digital?.PushRx(f, n);
+            Audio.RxSamples += (f, n) => _tciSrv?.PushRx(f, n);
+            if (!embedded) DebugLog.Enabled = s.VerboseLog;
             _tunnelSrv = new RigTunnelServer(() => Rig.RigctldEndpoint, Send);
             Upnp.Log = SessionLog.Write;
             if (!embedded && !IsDirect) _ = Task.Run(() => Upnp.RunAsync(_life.Token));
@@ -359,7 +361,52 @@ namespace IpTrxCtrl.Core
             {
                 if (IsDirect) StartDirect(); else StartClient();
                 StartDigital();
+                StartTciServer();
             }
+        }
+
+        // =================================================================== server TCI del client (0.5.0)
+
+        private TciServer? _tciSrv;
+        private volatile bool _tciPtt;
+
+        /// <summary>Stato del server TCI per JTDX e gli altri programmi TCI.</summary>
+        public string TciServerStatus => _tciSrv?.Status ?? "spento";
+
+        /// <summary>Client: server TCI su ws://127.0.0.1:porta (CAT e audio per JTDX, WSJT-X improved, MSHV).</summary>
+        public void StartTciServer()
+        {
+            StopTciServer();
+            if (_s.Role != NodeRole.Client || !_s.TciServerEnabled) return;
+            _tciSrv = new TciServer(this, _s.TciServerPort);
+        }
+
+        private void StopTciServer()
+        {
+            if (_tciPtt) SetTciPtt(false);
+            var t = Interlocked.Exchange(ref _tciSrv, null);
+            try { t?.Dispose(); } catch { }
+        }
+
+        private void SetTciPtt(bool on)
+        {
+            if (_tciPtt == on) return;
+            _tciPtt = on;
+            SessionLog.Write("TCI PTT " + (on ? "acceso" : "spento") + " dal programma TCI");
+            SetPttLocal(on);
+        }
+
+        RigTelemetry ITciHost.Telemetry => LastTelemetry;
+        void ITciHost.TciSetFreqMode(long hz, string mode) { if (hz > 0 || mode.Length > 0) SetFreqMode(hz, mode); }
+        void ITciHost.TciSetVfoB(long hz) => SetVfoB(hz);
+        void ITciHost.TciSetSplit(bool on) => SetSplit(on);
+        void ITciHost.TciPtt(bool on) => SetTciPtt(on);
+        bool ITciHost.TciPttOn => _tciPtt;
+        void ITciHost.TciTxAudio(byte[] pcm, int len)
+        {
+            if (!_localPtt || !_tciPtt) return;
+            Recorder.Write(pcm, len);
+            SendAudioFrame(pcm, len);
         }
 
         /// <summary>Client diretto: riapre il collegamento alla radio con le impostazioni nuove.</summary>
@@ -448,6 +495,7 @@ namespace IpTrxCtrl.Core
             Audio.Keyer.Stop();
             SetPttLocal(false);
             StopDirect();
+            StopTciServer();
             StopClient();
             _pairListenCts?.Cancel();
             StopDigital();
@@ -2618,7 +2666,7 @@ namespace IpTrxCtrl.Core
                 else if (_voxKeyed) VoxRelease();
             }
             // Server: invia sempre l'audio ricevuto dalla radio (non durante la trasmissione). Client: solo con PTT.
-            bool send = IsServer ? !Stats.PeerTx : _localPtt && !_digitalPtt;
+            bool send = IsServer ? !Stats.PeerTx : _localPtt && !_digitalPtt && !_tciPtt;
             if (!send) return;
             Recorder.Write(pcm, len);
             SendAudioFrame(pcm, len);
@@ -3653,6 +3701,7 @@ namespace IpTrxCtrl.Core
             _tunnelCli?.DropAll();
             _tunnelSrv.Dispose();
             if (_digitalPtt) SetDigitalPtt(false);
+            if (_tciPtt) SetTciPtt(false);
             Stats.Connected = false;
             Stats.LatencyMs = double.NaN;
             if (IsServer)

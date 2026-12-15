@@ -319,6 +319,7 @@ namespace IpTrxCtrl.Rig
                 var seqs = new List<ushort>();
                 if (r.Length == ControlSize) seqs.Add(seq);
                 else for (int i = ControlSize; i + 1 < r.Length; i += 2) seqs.Add(BinaryPrimitives.ReadUInt16LittleEndian(r.AsSpan(i)));
+                DebugLog.Write("ICOM", $"{GetType().Name[4..]} la radio chiede di nuovo {seqs.Count} pacchetti: {string.Join(",", seqs.Distinct().Take(12))}");
                 foreach (var s in seqs.Distinct())
                 {
                     byte[]? d;
@@ -434,6 +435,10 @@ namespace IpTrxCtrl.Rig
 
         private void Handle(byte[] r)
         {
+            if (r.Length != ControlSize && r.Length != PingSize)
+                DebugLog.Write("ICOM", $"controllo ← {r.Length} byte tipo {BinaryPrimitives.ReadUInt16LittleEndian(r.AsSpan(4)):X2}: {DebugLog.Hex(r, 160)}");
+            else if (r.Length == ControlSize && r[4] != 0x00)
+                DebugLog.Write("ICOM", $"controllo ← tipo {r[4]:X2} (3 ci sei, 4 eccomi, 5 chiudo, 6 pronto) seq {BinaryPrimitives.ReadUInt16LittleEndian(r.AsSpan(6))}");
             if (!HandleBase(r)) return;
             ushort type = BinaryPrimitives.ReadUInt16LittleEndian(r.AsSpan(4));
             switch (r.Length)
@@ -544,6 +549,7 @@ namespace IpTrxCtrl.Rig
 
         private void SendLogin()
         {
+            DebugLog.Write("ICOM", $"controllo → accesso utente «{_user}» ({_user.Length} caratteri), password di {_pass.Length} caratteri, computer «{CompName()}»");
             _tokRequest = (ushort)Random.Shared.Next(1, 65535);
             var p = Header(LoginSize, 0, 0, MyId, RemoteId);
             BinaryPrimitives.WriteUInt32BigEndian(p.AsSpan(0x10), LoginSize - 0x10);
@@ -558,6 +564,7 @@ namespace IpTrxCtrl.Rig
 
         private void SendToken(byte magic)
         {
+            DebugLog.Write("ICOM", $"controllo → token tipo {magic:X2} (2 conferma, 5 rinnovo, 1 rilascio) gettone {_token:X8}");
             var p = Header(TokenSize, 0, 0, MyId, RemoteId);
             BinaryPrimitives.WriteUInt32BigEndian(p.AsSpan(0x10), TokenSize - 0x10);
             p[0x14] = 0x01; p[0x15] = magic;
@@ -640,6 +647,7 @@ namespace IpTrxCtrl.Rig
             BinaryPrimitives.WriteUInt32BigEndian(p.AsSpan(0x80), (uint)((IPEndPoint)_audioSock.Client.LocalEndPoint!).Port);
             BinaryPrimitives.WriteUInt32BigEndian(p.AsSpan(0x84), 150);    // buffer di trasmissione della radio (ms)
             p[0x88] = 1;
+            DebugLog.Write("ICOM", $"controllo → richiesta flussi: RX LPCM16 {rate} Hz, TX {(tx ? rate + " Hz" : "no")}, porte locali CI-V {((IPEndPoint)_civSock.Client.LocalEndPoint!).Port} audio {((IPEndPoint)_audioSock.Client.LocalEndPoint!).Port}: {DebugLog.Hex(p, 160)}");
             SendTracked(p);
         }
 
@@ -666,7 +674,7 @@ namespace IpTrxCtrl.Rig
         private readonly HashSet<ushort> _seen = new();
         private readonly Queue<ushort> _seenOrder = new();
         private int _lastAudioSeq = -1;
-        public long Duplicates, Late, Foreign;
+        public long Duplicates, Late, Foreign, CivIn, CivOut, AudioIn, AudioOut;
 
         public IcomDataStream(IcomStreamKind kind, IPAddress local, IPAddress radio, int port, UdpClient sock, IcomLanLink link)
             : base(local, radio, port, sock)
@@ -684,10 +692,17 @@ namespace IpTrxCtrl.Rig
 
         private async Task TimerLoopAsync(CancellationToken ct)
         {
-            long lastAyt = -1000, lastPing = 0, lastOpen = 0;
+            long lastAyt = -1000, lastPing = 0, lastOpen = 0, lastStats = 0;
             while (!ct.IsCancellationRequested && !Closed)
             {
                 long now = Clock.ElapsedMilliseconds;
+                if (now - lastStats >= 10000)
+                {
+                    lastStats = now;
+                    DebugLog.Write("ICOM", _kind == IcomStreamKind.Civ
+                        ? $"statistiche CI-V: ricevuti {CivIn}, inviati {CivOut}, doppioni {Duplicates}, di altre sessioni {Foreign}, pronto {Ready}"
+                        : $"statistiche audio: pacchetti ricevuti {AudioIn}, inviati {AudioOut}, doppioni {Duplicates}, in ritardo {Late}, di altre sessioni {Foreign}, pronto {Ready}");
+                }
                 if (!_here) { if (now - lastAyt >= 500) { SendControl(false, 0x03, 0); lastAyt = now; } }
                 else
                 {
@@ -744,6 +759,9 @@ namespace IpTrxCtrl.Rig
                 if ((ushort)(datalen + 0x15) != (ushort)len) return;
                 Ready = true;
                 if (!FirstTime(BinaryPrimitives.ReadUInt16LittleEndian(r.AsSpan(6)))) { Duplicates++; return; }
+                CivIn++;
+                if (DebugLog.Enabled && !(datalen > 6 && r[0x15 + 4] == 0x27 && r[0x15 + 5] == 0x00))
+                    DebugLog.Write("ICOM", "CI-V ← " + DebugLog.Hex(r.AsSpan(0x15), 64));
                 _link.OnCiv(r.AsSpan(0x15).ToArray());
             }
             else
@@ -760,6 +778,7 @@ namespace IpTrxCtrl.Rig
                     if (gap > 0x8000) { Late++; return; }
                 }
                 _lastAudioSeq = aseq;
+                AudioIn++;
                 int n = (r.Length - 0x18) / 2;
                 var pcm = new short[n];
                 for (int i = 0; i < n; i++) pcm[i] = BinaryPrimitives.ReadInt16LittleEndian(r.AsSpan(0x18 + 2 * i));
@@ -779,6 +798,8 @@ namespace IpTrxCtrl.Rig
         public void SendCiv(byte[] d)
         {
             if (_kind != IcomStreamKind.Civ || Closed || d.Length == 0) return;
+            CivOut++;
+            DebugLog.Write("ICOM", "CI-V → " + DebugLog.Hex(d, 64));
             var p = Header(0x15 + d.Length, 0, 0, MyId, RemoteId);
             p[0x10] = 0xc1;
             BinaryPrimitives.WriteUInt16LittleEndian(p.AsSpan(0x11), (ushort)d.Length);
@@ -821,6 +842,7 @@ namespace IpTrxCtrl.Rig
                         BinaryPrimitives.WriteUInt16BigEndian(p.AsSpan(0x16), (ushort)n);
                         for (int i = 0; i < n / 2; i++) BinaryPrimitives.WriteInt16LittleEndian(p.AsSpan(0x18 + 2 * i), _txPending[off / 2 + i]);
                         SendTracked(p);
+                        AudioOut++;
                     }
                     _txPending.RemoveRange(0, per);
                 }

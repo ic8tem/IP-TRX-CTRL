@@ -147,6 +147,11 @@ namespace IpTrxCtrl.Core
         public bool IcomLanAutoModel { get; set; }
         // 0.5.0: client diretto: questo PC comanda la radio Icom in rete senza un server IP-TRX-CTRL in mezzo
         public bool DirectLan { get; set; }
+        // 0.5.0: registro verboso per il debug (debug.log), acceso di serie
+        public bool VerboseLog { get; set; } = true;
+        // 0.5.0: server TCI sul client (JTDX, WSJT-X improved, MSHV con TCI): CAT e audio senza cavi virtuali
+        public bool TciServerEnabled { get; set; }
+        public int TciServerPort { get; set; } = 40001;
         // 0.3.7 (soluzioni adottate da remoteAudio, PiRO, rustyrig, rigcontrol, CAESAR)
         [System.Text.Json.Serialization.JsonIgnore]
         public bool VoxEnabled { get; set; }                 // client: PTT automatico quando si parla (remoteAudio); solo dal pulsante, non si salva
@@ -376,6 +381,7 @@ namespace IpTrxCtrl.Core
             lock (Lock)
             {
                 try { File.AppendAllText(FilePath, $"{DateTime.UtcNow:yyyy-MM-dd HH:mm:ss}Z | {line}{Environment.NewLine}"); } catch { }
+                DebugLog.Write("SESSIONE", line);
                 if (Echo) { try { Console.WriteLine(line); } catch { } }
             }
         }

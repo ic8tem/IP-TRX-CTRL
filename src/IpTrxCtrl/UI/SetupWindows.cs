@@ -272,7 +272,7 @@ namespace IpTrxCtrl.UI
                 if (direct && lan.Validate() is { } bad) { msg.Text = bad; return; }
                 s.Role = role;
                 s.DirectLan = role == NodeRole.Client && direct;
-                if (s.DirectLan) { lan.Save(); s.PanEnabled = true; }
+                if (s.DirectLan) { lan.Save(); s.PanEnabled = true; s.TciServerEnabled = true; }
                 s.Callsign = call.Text.Trim().ToUpperInvariant();
                 s.DeclarationAccepted = true;
                 if (role == NodeRole.Server) radio.Save();
@@ -343,6 +343,8 @@ namespace IpTrxCtrl.UI
         public bool WebChanged { get; private set; }
         /// <summary>0.5.0: cambiate le impostazioni del collegamento diretto alla radio Icom (si riapre).</summary>
         public bool DirectChanged { get; private set; }
+        /// <summary>0.5.0: cambiato il server TCI del client (si riavvia).</summary>
+        public bool TciChanged { get; private set; }
 
         public SettingsWindow(AppSettings s, Node node)
         {
@@ -720,6 +722,14 @@ namespace IpTrxCtrl.UI
             var icState = Ui.Sub(node.DirectRadioStatus.Length > 0 ? "Stato: " + node.DirectRadioStatus + (node.DirectProfile is { } dp ? $" · profilo {dp.Key} (CI-V {dp.CivAddr:X2}h, Hamlib {dp.HamlibModel})" : "") : "", 12);
             var listen = new CheckBox { Content = "Altri client e pagine web possono collegarsi in solo ascolto mentre un operatore usa la radio (fino a 8)", IsChecked = s.AllowListeners };
             var dPanOn = new CheckBox { Content = "Panadapter dallo scopio della radio (comandi CI-V 27 10 e 27 11 sul flusso di rete)", IsChecked = s.PanEnabled };
+            // ---- 0.5.0: server TCI del client e registro verboso
+            var tciOn = new CheckBox { Content = "Server TCI per JTDX, WSJT-X improved, MSHV e gli altri programmi TCI (CAT e audio senza cavi virtuali)", IsChecked = s.TciServerEnabled };
+            var tciPort = new TextBox { Text = s.TciServerPort.ToString(CultureInfo.InvariantCulture), Width = 80 };
+            var tciNote = Ui.Sub("Nel programma digitale scegli la radio «TCI Client» (JTDX: Impostazioni › Radio › TCI) con indirizzo 127.0.0.1 e questa porta (di serie 40001): "
+                + "frequenza, modo, split e PTT passano alla radio, l'audio ricevuto arriva al programma e quello che trasmette va alla radio, come per una radio SDR con TCI. "
+                + "Il server ascolta solo su questo PC. Stato: " + node.TciServerStatus + ".", 12);
+            tciNote.TextWrapping = TextWrapping.Wrap;
+            var verbose = new CheckBox { Content = "Registro verboso per il debug (debug.log nella cartella dei dati: pacchetti delle radio in rete, CAT, TCI, statistiche dell'audio)", IsChecked = s.VerboseLog };
 
             // ---- 0.3.6: tasto CW USB e MIDI
             var ukOn = new CheckBox { Content = "Tasto USB in modo tastiera (VBand, Vail): Ctrl sinistro = punto, Ctrl destro = linea", IsChecked = s.UsbKeyEnabled };
@@ -821,6 +831,11 @@ namespace IpTrxCtrl.UI
                 int newRp = int.TryParse(rigctlPort.Text, out int rp) && rp > 1023 && rp < 65536 ? rp : s.RigctlPort;
                 DigitalChanged = newDig != s.DigitalEnabled || newTo != s.DigitalToProgram || newFrom != s.DigitalFromProgram || newRp != s.RigctlPort;
                 s.DigitalEnabled = newDig; s.DigitalToProgram = newTo; s.DigitalFromProgram = newFrom; s.RigctlPort = newRp;
+                int tp = int.TryParse(tciPort.Text, out int tpp) && tpp > 1023 && tpp < 65536 ? tpp : s.TciServerPort;
+                TciChanged = (tciOn.IsChecked == true) != s.TciServerEnabled || tp != s.TciServerPort;
+                s.TciServerEnabled = tciOn.IsChecked == true; s.TciServerPort = tp;
+                s.VerboseLog = verbose.IsChecked == true;
+                DebugLog.Enabled = s.VerboseLog;
                 // finestra principale
                 s.ShowBands = optBands.IsChecked == true; s.ShowRadioControls = optCtl.IsChecked == true; s.ShowMemories = optMem.IsChecked == true;
                 s.ShowAlc = optAlc.IsChecked == true; s.ShowPanadapter = optPan.IsChecked == true; s.CheckUpdates = optUpd.IsChecked == true; if (selfUpd) s.AutoUpdate = optAuto.IsChecked == true;
@@ -907,7 +922,7 @@ namespace IpTrxCtrl.UI
                     await Dialogs.Info(this, "Client diretto: dopo il riavvio apri le Impostazioni e scrivi indirizzo, utente e password della radio Icom nel riquadro «Radio Icom in rete».");
                 s.Role = newRole;
                 s.DirectLan = newRole == NodeRole.Client && newDirect;
-                if (newDirect && !directRole) s.PanEnabled = true;
+                if (newDirect && !directRole) { s.PanEnabled = true; s.TciServerEnabled = true; }
                 s.Save();
                 if (roleChanged)
                 {
@@ -970,6 +985,9 @@ namespace IpTrxCtrl.UI
                             Ui.Col(0, Ui.Lbl("Porta del rigctld locale: nel programma scegli la radio Hamlib «NET rigctl» su 127.0.0.1 e questa porta"), rigctlPort),
                             digState))
                         : Ui.Panel(Ui.Col(10, Ui.H2("PROGRAMMI DIGITALI (CLIENT)"), Ui.Sub("Non disponibili nella versione per Windows 32 bit.", 13))),
+                    clientRole
+                        ? Ui.Panel(Ui.Col(10, Ui.H2("SERVER TCI PER JTDX (CLIENT)"), tciOn, Ui.Row(8, Ui.Sub("Porta", 13), tciPort), tciNote))
+                        : new Control(),
                     Ui.Panel(Ui.Col(8, Ui.H2("FINESTRA PRINCIPALE"),
                         Ui.Sub("Le parti nuove si possono nascondere per tenere la finestra più piccola.", 12),
                         optBands, optCtl, optMem, optAlc, optPan, optUpd, optAuto, optUpdNote)),
@@ -996,6 +1014,7 @@ namespace IpTrxCtrl.UI
                         Ui.Sub("Impronta dell'abbinamento" + (clientRole ? " in uso" : "") + ": " + (node.IsPaired ? node.Fingerprint : "nessun abbinamento"), 13),
                         srvPanel, srvSidePanel,
                         Ui.Row(8, newPair, export, folder),
+                        verbose,
                         Ui.Row(8, report, lic))),
                     bottom
                 }

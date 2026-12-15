@@ -615,6 +615,7 @@ namespace IpTrxCtrl.UI
                 if (w.AudioChanged && _s.Role == NodeRole.Server) _node.RestartAudio();
                 if (w.DigitalChanged) _node.StartDigital();
                 if (w.DirectChanged && _node.IsDirect) _node.RestartDirect();
+                if (w.TciChanged && _s.Role == NodeRole.Client) _node.StartTciServer();
                 if (w.SerialInputChanged) StartSerialInput();
                 StartPaddle();
                 StartWinKeyer();

@@ -52,6 +52,7 @@ namespace IpTrxCtrl.Rig
         private readonly List<short> _txPending = new();
         private ushort _txSeq;
         private int _lastRxSeq = -1;
+        private long _rxPackets, _txPackets;
 
         public override bool CivReady => _loggedIn;
         public override bool AudioReady => _clock.ElapsedMilliseconds - Interlocked.Read(ref _lastAudio) < 2000;
@@ -126,6 +127,7 @@ namespace IpTrxCtrl.Rig
         /// <summary>Messaggi dell'accesso e del VoIP (##…) e risposte ai «PS;» del collegamento: restano qui.</summary>
         private bool HandleKns(string msg)
         {
+            if (!(msg is "PS1" or "PS0" && _pendingPs > 0)) DebugLog.Write("KNS", "← " + (msg.StartsWith("##ID", StringComparison.Ordinal) && msg.Length > 5 ? "##ID…" : msg) + ";");
             if (msg.StartsWith("##", StringComparison.Ordinal))
             {
                 switch (msg)
@@ -180,6 +182,11 @@ namespace IpTrxCtrl.Rig
         {
             var s = _stream;
             if (s == null) return false;
+            if (DebugLog.Enabled)
+            {
+                string t = Encoding.ASCII.GetString(data);
+                if (t != "PS;") DebugLog.Write("KNS", "→ " + (t.StartsWith("##ID", StringComparison.Ordinal) ? $"##ID{_userType} (utente {_user.Length} caratteri, password {_pass.Length})" : t));
+            }
             try
             {
                 lock (_sendLock) s.Write(data, 0, data.Length);
@@ -251,6 +258,7 @@ namespace IpTrxCtrl.Rig
                 var pcm = new short[n];
                 for (int i = 0; i < n; i++) pcm[i] = BinaryPrimitives.ReadInt16LittleEndian(b.AsSpan(head + 2 * i));
                 Interlocked.Exchange(ref _lastAudio, _clock.ElapsedMilliseconds);
+                if (++_rxPackets % 500 == 1) DebugLog.Write("KNS", $"audio RTP ← pacchetti {_rxPackets}, seq {seq}, {n} campioni a 16 kHz, inviati {_txPackets}");
                 short[] out8;
                 lock (_rsLock) out8 = _rxDec.Decimate(pcm);
                 if (out8.Length > 0) RaiseAudio(out8);
@@ -280,7 +288,7 @@ namespace IpTrxCtrl.Rig
                         BinaryPrimitives.WriteInt16LittleEndian(p.AsSpan(12 + 2 * i),
                             (short)Math.Clamp((int)MathF.Round(_txPending[i] * TxAttenuation), short.MinValue, short.MaxValue));
                     _txPending.RemoveRange(0, FrameSamples);
-                    try { tx.Send(p, p.Length, ep); } catch { }
+                    try { tx.Send(p, p.Length, ep); _txPackets++; } catch (Exception ex) { DebugLog.Write("KNS", "audio RTP → errore " + ex.Message); }
                 }
                 if (_txPending.Count > WireRate / 2) _txPending.RemoveRange(0, _txPending.Count - WireRate / 2);
             }

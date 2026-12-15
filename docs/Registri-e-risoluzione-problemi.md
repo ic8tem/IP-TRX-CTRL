@@ -18,6 +18,7 @@ Su Windows: Win+R, scrivi `%APPDATA%\IP-TRX-CTRL` e premi Invio.
 |---|---|
 | `errori.log` | errori imprevisti, con data, ora e punto del programma in cui sono avvenuti. Il file compare solo dopo il primo errore |
 | `sessioni.log` | registro dei collegamenti: ogni passaggio sulle porte (righe `PORTE`: ricerca del router UPnP, porte aperte o rifiutate, IP pubblico, chiusura), tipo di rete (righe `RETE`: IPv4 / IPv6), abbinamento con il dialogo MQTT, connessioni, cambi di ruolo, rilasci del PTT di sicurezza. Ora in UTC |
+| `debug.log` (dalla 0.5.0) | registro verboso per il debug, acceso di serie (Impostazioni › Abbinamento e registri): pacchetti Icom LAN, CI-V nei due versi, messaggi KNS del TS-890S, comandi TCI, statistiche dell'audio ogni 10 s, più tutte le righe di `sessioni.log`. Ora UTC al millisecondo; due file da 10 MB a rotazione (`debug.log`, `debug.1.log`). Le password non ci finiscono |
 | `settings.json` | impostazioni |
 | `pairing.key` | chiave dell'abbinamento, cifrata (Windows: con l'utente di Windows; Linux/Raspberry: legata a macchina e utente). Su macOS la chiave è nel Portachiavi, voce «IP-TRX-CTRL» |
 | `WAV/` | i file dei messaggi del keyer |
