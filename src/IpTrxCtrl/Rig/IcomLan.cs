@@ -243,7 +243,9 @@ namespace IpTrxCtrl.Rig
         protected readonly IPEndPoint Remote;
         protected readonly uint MyId;
         protected uint RemoteId;
-        private ushort _sendSeq, _pingSeq;
+        // 0.5.2: i pacchetti numerati partono da 1 (come MSHV-IC8TEM e lo splitter dell'IC-7300MK2). Con 0 la radio
+        // crede che il contatore abbia fatto il giro, chiede di nuovo i pacchetti 65409-65535 e non risponde all'accesso.
+        private ushort _sendSeq = 1, _pingSeq;
         private readonly Dictionary<ushort, byte[]> _txBuf = new();
         private readonly Queue<ushort> _txOrder = new();
         private readonly object _sendLock = new();
