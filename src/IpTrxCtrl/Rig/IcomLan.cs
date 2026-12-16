@@ -318,7 +318,14 @@ namespace IpTrxCtrl.Rig
                 // la radio chiede di nuovo uno o più pacchetti
                 var seqs = new List<ushort>();
                 if (r.Length == ControlSize) seqs.Add(seq);
-                else for (int i = ControlSize; i + 1 < r.Length; i += 2) seqs.Add(BinaryPrimitives.ReadUInt16LittleEndian(r.AsSpan(i)));
+                else
+                    // coppie «da, a» di 4 byte (MSHV-IC8TEM, lo splitter dell'IC-7300MK2); al massimo 10 pacchetti
+                    for (int i = ControlSize; i + 3 < r.Length && seqs.Count < 10; i += 4)
+                    {
+                        ushort a = BinaryPrimitives.ReadUInt16LittleEndian(r.AsSpan(i)), b = BinaryPrimitives.ReadUInt16LittleEndian(r.AsSpan(i + 2));
+                        if (a == 0 && b == 0) continue;
+                        for (int n = 0; n <= ((b - a) & 0xFFFF) && seqs.Count < 10; n++) seqs.Add((ushort)(a + n));
+                    }
                 DebugLog.Write("ICOM", $"{GetType().Name[4..]} la radio chiede di nuovo {seqs.Count} pacchetti: {string.Join(",", seqs.Distinct().Take(12))}");
                 foreach (var s in seqs.Distinct())
                 {
@@ -368,7 +375,13 @@ namespace IpTrxCtrl.Rig
         private readonly IcomLanLink _link;
         private readonly string _user, _pass;
         private bool _hereReceived, _authenticated, _streamOpen, _radioSelected, _loginSent;
-        private ushort _authSeq = 0x30, _tokRequest;
+        // 0.5.1: sequenza di MSHV-IC8TEM (provata sull'IC-7300MK2): conferma e rinnovo del gettone subito dopo
+        // l'accesso, richiesta dei flussi solo dopo la risposta al rinnovo, flussi aperti alla concessione (144 byte)
+        private bool _renewAcked, _requested, _granted;
+        private int _statusCivPort, _statusAudioPort;
+        private long _requestedAt;
+        private volatile string? _fatal;
+        private ushort _authSeq = 0, _tokRequest;   // 0.5.1: da 0 come MSHV-IC8TEM
         private uint _token;
         private readonly List<byte[]> _radios = new();
         private int _sel = -1;
@@ -402,6 +415,13 @@ namespace IpTrxCtrl.Rig
                     if (now - LastTracked >= 100) SendControl(true, 0x00, 0);   // pacchetto «idle»
                     if (_authenticated && now - _lastToken >= 60000) { SendToken(0x05); _lastToken = now; }
                     if (now - LastReceived > 15000) throw new Exception("la radio non risponde più");
+                    if (_fatal != null) throw new Exception(_fatal);
+                    if (_requested && !_granted && now - _requestedAt > 3000)
+                    {
+                        DebugLog.Write("ICOM", "nessuna concessione dei flussi in 3 s: ripeto la richiesta");
+                        _requestedAt = now;
+                        SendRequestStream();
+                    }
                 }
                 try { await Task.Delay(50, ct); } catch { break; }
             }
@@ -451,15 +471,18 @@ namespace IpTrxCtrl.Rig
                     if (r[0x15] == 0x05 && r[0x14] == 0x02 && type != 0x01)
                     {
                         uint resp = BinaryPrimitives.ReadUInt32LittleEndian(r.AsSpan(0x30));
-                        if (resp == 0) { if (!_streamOpen) RequestStreamIfReady(); }
-                        else if (resp == 0xffffffff)
+                        bool initial = !_renewAcked;
+                        DebugLog.Write("ICOM", $"risposta al rinnovo del gettone: {resp:X8}{(initial ? " (primo rinnovo)" : "")}");
+                        if (resp == 0 || (initial && resp == 0xffffffff))
                         {
-                            RemoteId = BinaryPrimitives.ReadUInt32LittleEndian(r.AsSpan(8));
+                            // al primo rinnovo la radio può dare un gettone nuovo: si adotta (come MSHV)
                             _tokRequest = BinaryPrimitives.ReadUInt16LittleEndian(r.AsSpan(0x1a));
                             _token = BinaryPrimitives.ReadUInt32LittleEndian(r.AsSpan(0x1c));
-                            _streamOpen = false;
+                            _renewAcked = true;
+                            _authenticated = true;
                             RequestStreamIfReady();
                         }
+                        else _fatal = "la radio ha rifiutato il rinnovo dell'accesso: mi ricollego";
                     }
                     break;
                 case StatusSize:
@@ -469,51 +492,56 @@ namespace IpTrxCtrl.Rig
                         byte disc = r[0x40];
                         int civPort = BinaryPrimitives.ReadUInt16BigEndian(r.AsSpan(0x42));
                         int audioPort = BinaryPrimitives.ReadUInt16BigEndian(r.AsSpan(0x46));
-                        if (err == 0xffffffff && !_streamOpen) _link.OnStatus("collegamento rifiutato dalla radio: riprova tra qualche minuto o riaccendila");
+                        DebugLog.Write("ICOM", $"stato: errore {err:X8}, chiusura {disc}, porte CI-V {civPort} audio {audioPort}");
+                        if (civPort > 0 && audioPort > 0) { _statusCivPort = civPort; _statusAudioPort = audioPort; }
+                        if (err == 0xffffffff && !_granted) _fatal = "accesso rifiutato dalla radio (sessione precedente ancora aperta?): mi ricollego";
                         else if (err == 0 && disc == 0x01)
                         {
                             _link.OnStatus("la radio ha chiuso i flussi di CI-V e audio");
                             _link.CloseStreams();
                             _streamOpen = false;
+                            _fatal = "la radio ha chiuso la sessione: mi ricollego";
                         }
-                        else if (!_streamOpen && (err != 0 || civPort == 0 || audioPort == 0))
-                            _link.OnStatus("la radio è occupata da un'altra sessione: riprovo al prossimo rinnovo");
-                        else if (!_streamOpen && _civSock != null && _audioSock != null)
-                        {
-                            _streamOpen = true;
-                            _link.OpenStreams(_civSock, _audioSock, civPort, audioPort);
-                            _link.OnStatus($"collegato a {_link.RadioName} (CI-V {civPort}, audio {audioPort})");
-                        }
+                        else if (_granted && !_streamOpen) OpenStreamsNow();
                     }
                     break;
                 case LoginResponseSize:
                     if (type == 0x01) break;
                     {
-                        uint err = BinaryPrimitives.ReadUInt32LittleEndian(r.AsSpan(0x30));
-                        if (err == 0xfeffffff) { _link.OnStatus("nome utente o password della radio sbagliati"); break; }
-                        if (!_authenticated && BinaryPrimitives.ReadUInt16LittleEndian(r.AsSpan(0x1a)) == _tokRequest)
-                        {
-                            _token = BinaryPrimitives.ReadUInt32LittleEndian(r.AsSpan(0x1c));
-                            SendToken(0x02);
-                            _lastToken = Clock.ElapsedMilliseconds;
-                            _authenticated = true;
-                            _link.OnStatus("accesso riuscito");
-                        }
+                        if (_authenticated || _renewAcked) break;
+                        if (BinaryPrimitives.ReadUInt16LittleEndian(r.AsSpan(0x1a)) != _tokRequest) { DebugLog.Write("ICOM", "risposta all'accesso con un altro identificativo: ignorata"); break; }
+                        uint err = BinaryPrimitives.ReadUInt32BigEndian(r.AsSpan(0x30));
+                        DebugLog.Write("ICOM", $"risposta all'accesso: errore {err:X8}");
+                        if (err != 0) { _link.OnStatus("nome utente o password della radio sbagliati"); _fatal = "accesso rifiutato (nome utente o password): riprovo"; break; }
+                        _token = BinaryPrimitives.ReadUInt32LittleEndian(r.AsSpan(0x1c));
+                        // conferma e subito il primo rinnovo, come MSHV-IC8TEM: i flussi si chiedono alla risposta al rinnovo
+                        SendToken(0x02);
+                        SendToken(0x05);
+                        _lastToken = Clock.ElapsedMilliseconds;
+                        _link.OnStatus("accesso riuscito");
                     }
                     break;
                 case ConnInfoSize:
                     {
-                        uint busy = BinaryPrimitives.ReadUInt32LittleEndian(r.AsSpan(0x60));
-                        string computer = CStr(r, 0x64, 16);
-                        uint ip = BinaryPrimitives.ReadUInt32LittleEndian(r.AsSpan(0x84));
-                        if (!_streamOpen && _radios.Count >= 1)
+                        if (type == 0x01) break;
+                        // 144 byte: risposta alla richiesta dei flussi. 0x14=3, 0x15=0, identificativo della radio a 0x20,
+                        // 0x60=1 concessi (MSHV-IC8TEM, IC7300MK2 LAN Splitter)
+                        bool same = _radioCap.Length >= 16 && r.AsSpan(0x20, 16).SequenceEqual(_radioCap.AsSpan(0, 16));
+                        DebugLog.Write("ICOM", $"risposta ai flussi: {r[0x14]:X2}/{r[0x15]:X2}, stessa radio {same}, concessi {r[0x60]}, computer «{CStr(r, 0x64, 16)}»");
+                        if (r[0x14] == 0x03 && r[0x15] == 0x00 && same && r[0x60] == 1 && !_granted)
                         {
-                            if (busy != 0 && ip != 0 && computer.Length > 0 && !computer.StartsWith(CompName(), StringComparison.Ordinal))
-                            {
-                                _link.OnStatus($"la radio è in uso da {computer}");
-                                SendControl(false, 0x00, BinaryPrimitives.ReadUInt16LittleEndian(r.AsSpan(6)));
-                            }
-                            else SelectRadio(PickRadio());
+                            _granted = true;
+                            _tokRequest = BinaryPrimitives.ReadUInt16LittleEndian(r.AsSpan(0x1a));
+                            _token = BinaryPrimitives.ReadUInt32LittleEndian(r.AsSpan(0x1c));
+                            _link.OnStatus("la radio concede CI-V e audio, apertura dei flussi…");
+                            OpenStreamsNow();
+                        }
+                        else if (_streamOpen && r[0x14] == 0x03 && r[0x15] == 0x00 && same && r[0x60] == 0)
+                            _fatal = "la radio ha tolto CI-V e audio (un altro programma?): mi ricollego";
+                        else if (!_granted && r[0x60] != 0 && !same)
+                        {
+                            string computer = CStr(r, 0x64, 16);
+                            if (computer.Length > 0) _link.OnStatus($"la radio è in uso da {computer}");
                         }
                     }
                     break;
@@ -529,6 +557,7 @@ namespace IpTrxCtrl.Rig
                         int pick = PickRadio();
                         _link.OnRadioName(CStr(_radios[pick], 0x10, 32));
                         SelectRadio(pick);
+                        RequestStreamIfReady();
                     }
                     break;
             }
@@ -577,8 +606,22 @@ namespace IpTrxCtrl.Rig
 
         private void RequestStreamIfReady()
         {
-            if (_radioSelected) SendRequestStream();
-            else if (_radios.Count >= 1) SelectRadio(PickRadio());
+            if (!_radioSelected && _radios.Count >= 1) SelectRadio(PickRadio());
+            if (!_radioSelected || !_renewAcked || _requested || _streamOpen) return;
+            _requested = true;
+            _requestedAt = Clock.ElapsedMilliseconds;
+            SendRequestStream();
+        }
+
+        /// <summary>Flussi concessi: CI-V e audio sulle porte dello stato, o su quelle dopo la porta di controllo (50002, 50003).</summary>
+        private void OpenStreamsNow()
+        {
+            if (_streamOpen || _civSock == null || _audioSock == null) return;
+            int civPort = _statusCivPort > 0 ? _statusCivPort : Remote.Port + 1;
+            int audioPort = _statusAudioPort > 0 ? _statusAudioPort : Remote.Port + 2;
+            _streamOpen = true;
+            _link.OpenStreams(_civSock, _audioSock, civPort, audioPort);
+            _link.OnStatus($"collegato a {_link.RadioName} (CI-V {civPort}, audio {audioPort})");
         }
 
         /// <summary>
@@ -612,7 +655,6 @@ namespace IpTrxCtrl.Rig
             _civSock ??= new UdpClient(new IPEndPoint(IPAddress.Any, 0));
             _audioSock ??= new UdpClient(new IPEndPoint(IPAddress.Any, 0));
             _radioSelected = true;
-            SendRequestStream();
         }
 
         private void SendRequestStream()
@@ -621,13 +663,9 @@ namespace IpTrxCtrl.Rig
             var p = Header(ConnInfoSize, 0, 0, MyId, RemoteId);
             BinaryPrimitives.WriteUInt32BigEndian(p.AsSpan(0x10), ConnInfoSize - 0x10);
             p[0x14] = 0x01; p[0x15] = 0x03;
-            ushort commoncap = BinaryPrimitives.ReadUInt16LittleEndian(_radioCap.AsSpan(0x07));
-            if (commoncap == 0x8010)
-            {
-                BinaryPrimitives.WriteUInt16LittleEndian(p.AsSpan(0x27), 0x8010);
-                Array.Copy(_radioCap, 0x0a, p, 0x2a, 6);
-            }
-            else Array.Copy(_radioCap, 0x00, p, 0x20, 16);
+            // identificativo della radio: sempre tutti i 16 byte (MSHV-IC8TEM e lo splitter dell'IC-7300MK2;
+            // la variante di wfview con 0x8010 a 0x27 non va con l'MK2)
+            Array.Copy(_radioCap, 0x00, p, 0x20, 16);
             BinaryPrimitives.WriteUInt16BigEndian(p.AsSpan(0x16), _authSeq++);
             BinaryPrimitives.WriteUInt16LittleEndian(p.AsSpan(0x1a), _tokRequest);
             BinaryPrimitives.WriteUInt32LittleEndian(p.AsSpan(0x1c), _token);
@@ -791,7 +829,7 @@ namespace IpTrxCtrl.Rig
             var p = Header(OpenCloseSize, 0, 0, MyId, RemoteId);
             BinaryPrimitives.WriteUInt16LittleEndian(p.AsSpan(0x10), 0x01c0);
             BinaryPrimitives.WriteUInt16BigEndian(p.AsSpan(0x13), _seqB++);
-            p[0x15] = (byte)(close ? 0x00 : 0x04);
+            p[0x15] = (byte)(close ? 0x00 : 0x05);   // 5 come MSHV-IC8TEM e lo splitter dell'IC-7300MK2
             SendTracked(p);
         }
 
