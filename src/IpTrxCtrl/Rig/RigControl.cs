@@ -316,7 +316,10 @@ namespace IpTrxCtrl.Rig
                         _s.IcomLanAutoModel = true;
                     }
                     if (_s.RigModel <= 0) throw new IOException("radio Icom in rete non riconosciuta: scegli il modello nelle Impostazioni");
-                    _proc = Hamlib.StartRigctld(_s, p, _icomBridge != null ? $"127.0.0.1:{_icomBridge.Port}" : null);
+                    // indirizzo CI-V vero della radio Icom in rete (può non essere quello di fabbrica del modello)
+                    byte civ = _icom is IcomLanLink il && il.RadioCivAddr != 0 && il.Profile != null && il.RadioCivAddr != il.Profile.CivAddr ? il.RadioCivAddr : (byte)0;
+                    if (civ != 0) SessionLog.Write($"RADIO indirizzo CI-V della radio {civ:X2}h (di fabbrica {((IcomLanLink)_icom!).Profile!.CivAddr:X2}h): lo passo a rigctld");
+                    _proc = Hamlib.StartRigctld(_s, p, _icomBridge != null ? $"127.0.0.1:{_icomBridge.Port}" : null, civ);
                     if (_proc == null) throw new IOException(Hamlib.InstallHint);
                     _procPort = p;
                     await Task.Delay(1200, ct);

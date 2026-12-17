@@ -781,11 +781,16 @@ namespace IpTrxCtrl.Rig
             ushort type = BinaryPrimitives.ReadUInt16LittleEndian(r.AsSpan(4));
             if (r.Length == ControlSize)
             {
+                if (type == 0x04 || type == 0x06) DebugLog.Write("ICOM", $"flusso {_kind}: ← tipo {type:X2} (4 eccomi, 6 pronto)");
                 if (type == 0x06 && _kind == IcomStreamKind.Civ)
                 {
                     RemoteId = BinaryPrimitives.ReadUInt32LittleEndian(r.AsSpan(8));
                     _civStarted = true;
                     SendOpenClose(false);
+                    // 0.5.3: pronto appena la radio risponde «pronto», come MSHV-IC8TEM. Prima si aspettavano dati CI-V,
+                    // ma la radio non ne manda finché non riceve un comando, e rigctld (che i comandi li manda) partiva
+                    // solo a flusso pronto: un'attesa reciproca, CAT mai partito.
+                    if (!Ready) { Ready = true; DebugLog.Write("ICOM", "flusso CI-V pronto (seriale aperta)"); }
                 }
                 else if (type == 0x06 && _kind == IcomStreamKind.Audio) Ready = true;
                 return;
@@ -831,7 +836,8 @@ namespace IpTrxCtrl.Rig
             var p = Header(OpenCloseSize, 0, 0, MyId, RemoteId);
             BinaryPrimitives.WriteUInt16LittleEndian(p.AsSpan(0x10), 0x01c0);
             BinaryPrimitives.WriteUInt16BigEndian(p.AsSpan(0x13), _seqB++);
-            p[0x15] = (byte)(close ? 0x00 : 0x05);   // 5 come MSHV-IC8TEM e lo splitter dell'IC-7300MK2
+            p[0x15] = (byte)(close ? 0x00 : 0x05);
+            DebugLog.Write("ICOM", "CI-V → " + (close ? "chiusura" : "apertura") + " della seriale");   // 5 come MSHV-IC8TEM e lo splitter dell'IC-7300MK2
             SendTracked(p);
         }
 

@@ -33,6 +33,8 @@ I collegamenti portano solo ai file di questa release su github.com; gli stessi 
 
 ## Novità
 
+Novità della 0.5.3: **CAT con le radio Icom in rete**. Il flusso CI-V è pronto appena la radio risponde all'apertura (prima si aspettavano dati che la radio manda solo dopo un comando, e rigctld non partiva mai). Se la radio usa un indirizzo CI-V diverso da quello di fabbrica del modello (per esempio un IC-7300MK2 lasciato a 94h), rigctld lo riceve con «-C civaddr». I messaggi di rigctld e la sua riga di avvio finiscono in `debug.log`.
+
 Novità della 0.5.2: **le radio Icom in rete rispondono all'accesso** (dal registro di un IC-7300MK2): i pacchetti numerati partono da 1 e non da 0. Con 0 la radio credeva che il contatore avesse fatto il giro, chiedeva di nuovo centinaia di pacchetti mai spediti e non rispondeva a nome utente e password.
 
 Novità della 0.5.1: **accesso alle radio Icom in rete rifatto sulla sequenza di MSHV-IC8TEM**, provata sull'IC-7300MK2. Dopo l'accesso il gettone si conferma e si rinnova subito, i flussi di CI-V e audio si chiedono solo dopo la risposta al rinnovo e si aprono quando la radio li concede (pacchetto da 144 byte), sulle porte indicate dalla radio o su 50002 e 50003. Nella richiesta dei flussi l'identificativo della radio va sempre per intero, l'apertura della seriale CI-V usa il valore 5, le richieste di ritrasmissione si leggono a coppie «da, a». In `debug.log` ogni passo dell'accesso (risposta all'accesso, al rinnovo, alla richiesta dei flussi, stato con le porte).

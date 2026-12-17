@@ -186,7 +186,9 @@ namespace IpTrxCtrl.Rig
             catch { return null; }
         }
 
-        public static Process? StartRigctld(AppSettings s, int localPort, string? pathOverride = null)
+        /// <param name="civAddr">0.5.3: indirizzo CI-V vero della radio in rete (annunciato dalla radio), se diverso da
+        /// quello di fabbrica del modello Hamlib: «-C civaddr=0x94» (per esempio un IC-7300MK2 lasciato a 94h).</param>
+        public static Process? StartRigctld(AppSettings s, int localPort, string? pathOverride = null, byte civAddr = 0)
         {
             string? exe = Find("rigctld", s);
             if (exe == null) return null;
@@ -198,6 +200,8 @@ namespace IpTrxCtrl.Rig
             if (s.PttMethod == PttMethod.Cat) args.Append(" -P RIG");
             else if (plan.PttViaRigctld) args.Append($" -P {KeyingPlan.Name(plan.PttLine)} -p {plan.PttPort}");
             else args.Append(" -P NONE");
+            if (civAddr != 0) args.Append($" -C civaddr=0x{civAddr:X2}");
+            SessionLog.Write("RIGCTLD avvio: " + Path.GetFileName(exe) + " " + args);
             var psi = new ProcessStartInfo(exe, args.ToString())
             {
                 UseShellExecute = false,
@@ -208,8 +212,9 @@ namespace IpTrxCtrl.Rig
             };
             var p = Process.Start(psi);
             if (p == null) return null;
-            p.OutputDataReceived += (_, _) => { };
-            p.ErrorDataReceived += (_, _) => { };
+            // 0.5.3: i messaggi di rigctld finiscono in debug.log (prima si perdevano)
+            p.OutputDataReceived += (_, e) => { if (!string.IsNullOrWhiteSpace(e.Data)) DebugLog.Write("RIGCTLD", e.Data); };
+            p.ErrorDataReceived += (_, e) => { if (!string.IsNullOrWhiteSpace(e.Data)) DebugLog.Write("RIGCTLD", e.Data); };
             p.BeginOutputReadLine();
             p.BeginErrorReadLine();
             return p;
