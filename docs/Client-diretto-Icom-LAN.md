@@ -14,7 +14,7 @@ Con il **client diretto** un PC solo comanda una radio che ha la presa di rete, 
 
 I numeri e le scale dello scopio vengono da Hamlib (`include/hamlib/riglist.h`, `rigs/icom/icom.c`, `data_level_max` nei file dei modelli, modelli «Network» 3095-3100 di Hamlib 5).
 
-«Automatico» (dalla 0.6.0 non serve scegliere la radio) la riconosce in quest'ordine: dal nome con cui si presenta in rete, dall'identificativo che dà al comando CI-V 19 00 (l'indirizzo di fabbrica del modello, anche se nel menu è stato cambiato; 94h in rete è sempre un IC-7300MK2) e per ultimo dall'indirizzo CI-V annunciato. Prima di avviare rigctld il programma prova gli indirizzi possibili e usa quello che risponde. Se la radio è un'altra da quella scelta, vince quella riconosciuta (lo scrive `sessioni.log`).
+«Automatico» (dalla 0.5.4 non serve scegliere la radio) la riconosce in quest'ordine: dal nome con cui si presenta in rete, dall'identificativo che dà al comando CI-V 19 00 (l'indirizzo di fabbrica del modello, anche se nel menu è stato cambiato; 94h in rete è sempre un IC-7300MK2) e per ultimo dall'indirizzo CI-V annunciato. Prima di avviare rigctld il programma prova gli indirizzi possibili e usa quello che risponde. Se la radio è un'altra da quella scelta, vince quella riconosciuta (lo scrive `sessioni.log`).
 
 ## Sulla radio
 
