@@ -33,8 +33,10 @@ jobs:
           # Alpine e altri Linux con musl
           - { os: ubuntu-latest,    rid: linux-musl-x64 }
           - { os: ubuntu-24.04-arm, rid: linux-musl-arm64 }
-          - { os: macos-latest,     rid: osx-arm64 }
-          - { os: macos-latest,     rid: osx-x64 }
+          # macOS sospeso (dicembre 2026): solo Windows e Linux. Le macchine macOS di GitHub restavano in coda e
+          # annullavano il lavoro, e senza tutte le compilazioni la release non parte. Per riattivarlo togliere il «#».
+          # - { os: macos-latest,     rid: osx-arm64 }
+          # - { os: macos-latest,     rid: osx-x64 }
 
     steps:
       - uses: actions/checkout@v4
