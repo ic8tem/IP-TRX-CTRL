@@ -23,7 +23,8 @@ namespace IpTrxCtrl.UI
         public const string Help = "Nel menu della radio: Set › Network › Network Control ON, e un utente in Network User1 (nome e password, al massimo 16 caratteri; "
             + "IC-705: anche Wi-Fi o rete LAN attiva e collegata). Il programma parla con la radio come RS-BA1, wfview e Hamlib: tre porte UDP "
             + "(controllo 50001, poi CI-V e audio sulle porte che la radio assegna), audio LPCM 16 bit a 48 kHz ricampionato a 8 kHz. "
-            + "Radio previste: IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705 («Automatico» la riconosce dall'indirizzo CI-V). "
+            + "Radio previste: IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705, IC-905. Lascia il modello su «Automatico»: il programma riconosce da solo la radio "
+            + "(dal nome con cui si presenta in rete e dall'identificativo che dà al comando CI-V 19 00) e trova l'indirizzo CI-V che risponde, anche se cambiato nel menu. "
             + "Kenwood TS-890S: menu KNS acceso con un utente (fino a 32 caratteri), porta 60000; il programma accede con KNS (CAT su TCP 60000, audio VoIP RTP a 16 kHz su UDP 60001) "
             + "e nel menu della radio l'ingresso audio di trasmissione va messo su LAN. "
             + "Da fuori casa: VPN (Tailscale, WireGuard) verso la rete della radio, oppure le porte aperte sul router (Icom UDP 50001-50003, Kenwood TCP 60000 e UDP 60001).";

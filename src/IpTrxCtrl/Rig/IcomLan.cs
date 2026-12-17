@@ -87,7 +87,7 @@ namespace IpTrxCtrl.Rig
             if (civ == RadioCivAddr && wireRate == WireRate && name == RadioName && Profile != null) return;   // stessa radio, già pronta
             RadioName = name;
             RadioCivAddr = civ;
-            var detected = IcomRadioProfiles.ByCiv(civ) ?? IcomRadioProfiles.ByRadioName(name);
+            var detected = IcomRadioProfiles.Detect(name, 0, civ);
             var wanted = IcomRadioProfiles.ByKey(_preferredModel);
             if (wanted != null && detected != null && wanted != detected)
                 SessionLog.Write($"ICOM LAN scelto {wanted.Key} nelle impostazioni, ma la radio si presenta come {detected.Key} (CI-V {civ:X2}h): uso {detected.Key}");
@@ -158,16 +158,22 @@ namespace IpTrxCtrl.Rig
         public override void SendCiv(byte[] data) => _civ?.SendCiv(data);
 
         /// <summary>
-        /// 0.5.4: c'è una radio a questo indirizzo CI-V? Si chiede l'identificativo (19 00) e si aspetta una risposta
-        /// qualsiasi che arrivi da quell'indirizzo (FE FE E0|00 indirizzo …). Due richieste, «timeoutMs» in tutto.
+        /// 0.6.0: c'è una radio a questo indirizzo CI-V e che modello è? Si chiede l'identificativo (FE FE addr E0 19 00 FD)
+        /// e si aspetta la risposta FE FE E0 addr 19 00 id FD. Risultato: l'identificativo; 0 se da quell'indirizzo arriva
+        /// qualcosa ma non l'identificativo; -1 se non arriva niente. Due richieste, «timeoutMs» in tutto.
         /// </summary>
-        public async Task<bool> ProbeCivAsync(byte addr, int timeoutMs, CancellationToken ct)
+        public async Task<int> ProbeCivAsync(byte addr, int timeoutMs, CancellationToken ct)
         {
-            var tcs = new TaskCompletionSource<bool>(TaskCreationOptions.RunContinuationsAsynchronously);
+            var tcs = new TaskCompletionSource<int>(TaskCreationOptions.RunContinuationsAsynchronously);
+            bool heard = false;
             void On(byte[] d)
             {
                 for (int i = 0; i + 3 < d.Length; i++)
-                    if (d[i] == 0xFE && d[i + 1] == 0xFE && (d[i + 2] == 0xE0 || d[i + 2] == 0x00) && d[i + 3] == addr) { tcs.TrySetResult(true); return; }
+                {
+                    if (d[i] != 0xFE || d[i + 1] != 0xFE || (d[i + 2] != 0xE0 && d[i + 2] != 0x00) || d[i + 3] != addr) continue;
+                    heard = true;
+                    if (i + 7 < d.Length && d[i + 4] == 0x19 && d[i + 5] == 0x00 && d[i + 7] == 0xFD) { tcs.TrySetResult(d[i + 6]); return; }
+                }
             }
             CivReceived += On;
             try
@@ -177,11 +183,31 @@ namespace IpTrxCtrl.Rig
                     SendCiv(new byte[] { 0xFE, 0xFE, addr, 0xE0, 0x19, 0x00, 0xFD });
                     await Task.WhenAny(tcs.Task, Task.Delay(timeoutMs / 2, ct));
                 }
-                bool ok = tcs.Task.IsCompleted;
-                DebugLog.Write("ICOM", $"prova CI-V all'indirizzo {addr:X2}h: {(ok ? "la radio risponde" : "nessuna risposta")}");
-                return ok;
+                int r = tcs.Task.IsCompleted ? tcs.Task.Result : heard ? 0 : -1;
+                DebugLog.Write("ICOM", $"prova CI-V all'indirizzo {addr:X2}h: " + (r > 0 ? $"la radio risponde, identificativo {r:X2}h"
+                    : r == 0 ? "la radio risponde ma non dà l'identificativo" : "nessuna risposta"));
+                return r;
             }
             finally { CivReceived -= On; }
+        }
+
+        /// <summary>
+        /// 0.6.0: la radio ha risposto alla prova CI-V. L'indirizzo che risponde diventa quello in uso (CAT e panadapter)
+        /// e, se serve, il profilo si corregge con l'identificativo del modello.
+        /// </summary>
+        public void OnTransceiverId(byte addr, int id)
+        {
+            RadioCivAddr = addr;
+            var p = IcomRadioProfiles.Detect(RadioName, id, addr);
+            string msg = $"ICOM LAN la radio risponde all'indirizzo CI-V {addr:X2}h" + (id > 0 ? $", identificativo {id:X2}h" : "");
+            if (p != null && p != Profile)
+            {
+                msg += $": riconosciuta come {p.Key}" + (Profile != null ? $" (prima {Profile.Key})" : "");
+                Profile = p;
+                SessionLog.Write(msg);
+                RaiseProfile();
+            }
+            else SessionLog.Write(msg + (Profile != null ? $" · {Profile.Key}" : " · modello non riconosciuto"));
         }
 
         /// <summary>Audio da trasmettere: campioni a 8 kHz, portati alla frequenza del cavo e spediti a trame da 20 ms.</summary>
@@ -677,7 +703,7 @@ namespace IpTrxCtrl.Rig
             {
                 byte civ = _radioCap[0x52];
                 string name = CStr(_radioCap, 0x10, 32);
-                var prof = IcomRadioProfiles.ByCiv(civ) ?? IcomRadioProfiles.ByRadioName(name) ?? IcomRadioProfiles.ByKey(_link.PreferredModel);
+                var prof = IcomRadioProfiles.Detect(name, 0, civ) ?? IcomRadioProfiles.ByKey(_link.PreferredModel);
                 ushort rxBits = BinaryPrimitives.ReadUInt16LittleEndian(_radioCap.AsSpan(0x53));
                 _link.OnRadioChosen(name, civ, IcomRadioProfiles.RateFromBitmap(rxBits, prof?.PreferredRate ?? 48000));
             }

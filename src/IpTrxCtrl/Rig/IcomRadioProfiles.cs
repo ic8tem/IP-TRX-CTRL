@@ -72,6 +72,21 @@ namespace IpTrxCtrl.Rig
 
         public static IcomRadioProfile? ByCiv(byte addr) => addr == 0 ? null : All.FirstOrDefault(p => p.CivAddr == addr);
 
+        /// <summary>
+        /// 0.6.0: dall'identificativo che la radio dà al comando CI-V 19 00 (è l'indirizzo di fabbrica del modello,
+        /// anche se nel menu l'indirizzo è stato cambiato). 94h è l'IC-7300: in rete può essere solo un IC-7300MK2,
+        /// perché l'IC-7300 non ha la presa LAN.
+        /// </summary>
+        public static IcomRadioProfile? ByTransceiverId(int id) => id == 0x94 ? IC7300MK2 : id is > 0 and < 0x100 ? ByCiv((byte)id) : null;
+
+        /// <summary>
+        /// 0.6.0: riconoscimento della radio senza sceglierla nelle impostazioni. Prima il nome con cui si presenta in rete
+        /// («IC-7300MK2»), poi l'identificativo del comando 19 00, per ultimo l'indirizzo CI-V annunciato
+        /// (che l'utente può aver cambiato nel menu, quindi è il dato meno sicuro).
+        /// </summary>
+        public static IcomRadioProfile? Detect(string? name, int transceiverId, byte announcedCiv)
+            => ByRadioName(name) ?? ByTransceiverId(transceiverId) ?? ByTransceiverId(announcedCiv);
+
         /// <summary>Dal nome con cui la radio si presenta in rete («IC-7300MK2», «IC-9700»…).</summary>
         public static IcomRadioProfile? ByRadioName(string? name)
         {

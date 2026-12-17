@@ -14,7 +14,7 @@ Con il **client diretto** un PC solo comanda una radio che ha la presa di rete, 
 
 I numeri e le scale dello scopio vengono da Hamlib (`include/hamlib/riglist.h`, `rigs/icom/icom.c`, `data_level_max` nei file dei modelli, modelli «Network» 3095-3100 di Hamlib 5).
 
-«Automatico» riconosce la radio dall'indirizzo CI-V che annuncia al collegamento; se la radio è un'altra da quella scelta, vince quella riconosciuta (lo scrive `sessioni.log`).
+«Automatico» (dalla 0.6.0 non serve scegliere la radio) la riconosce in quest'ordine: dal nome con cui si presenta in rete, dall'identificativo che dà al comando CI-V 19 00 (l'indirizzo di fabbrica del modello, anche se nel menu è stato cambiato; 94h in rete è sempre un IC-7300MK2) e per ultimo dall'indirizzo CI-V annunciato. Prima di avviare rigctld il programma prova gli indirizzi possibili e usa quello che risponde. Se la radio è un'altra da quella scelta, vince quella riconosciuta (lo scrive `sessioni.log`).
 
 ## Sulla radio
 
@@ -90,7 +90,7 @@ Scelte prese dalle fonti (vedi `THIRD-PARTY-NOTICES.txt`):
 | nome utente o password della radio sbagliati | controlla Network User1 nel menu della radio |
 | la radio è in uso da … | un altro programma (RS-BA1, wfview, un server) ha la radio: chiudilo |
 | collegamento rifiutato dalla radio | la radio tiene ancora la sessione precedente per qualche decina di secondi: aspetta e riprova |
-| radio Icom in rete non riconosciuta | scegli il modello nelle Impostazioni |
+| radio Icom in rete non riconosciuta | nessun indirizzo ha risposto alla prova CI-V (vedi `debug.log`): controlla CI-V nel menu della radio, oppure scegli il modello nelle Impostazioni |
 
 | la radio rifiuta il collegamento (TS-890S) | ARCP-890 o un altro programma KNS è collegato, oppure KNS è spento |
 | porta UDP 60001 occupata (TS-890S) | chiudi ARCP-890: il CAT funziona, l'audio no |

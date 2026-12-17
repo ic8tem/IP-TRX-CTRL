@@ -130,7 +130,7 @@ namespace IpTrxCtrl.Rig
         public void Start()
         {
             Stop();
-            _lanOk = false; _lanTry = 0; _lanStartedTry = -1; _lanProbed = false;
+            _lanOk = false; _lanTry = 0; _lanStartedTry = -1; _lanProbed = false; _lanProbeCiv = 0;
             if (_s.CatViaTci)
             {
                 _tciLink = new TciLink(_s.TciHost, _s.TciPort);
@@ -310,6 +310,13 @@ namespace IpTrxCtrl.Rig
                     int p = FreeLocalPort();
                     _proc?.Dispose();
                     if (_icom != null && !_icom.CivReady) throw new IOException(_icom.Status);
+                    // 0.6.0: radio Icom in rete riconosciuta da sola (nome, identificativo 19 00, indirizzo che risponde):
+                    // non serve più sceglierla nelle impostazioni
+                    if (_icom is IcomLanLink il0 && !_lanProbed && (_s.IcomLanAutoModel || _s.RigModel <= 0))
+                    {
+                        _lanProbed = true;
+                        await ProbeLanAsync(il0, ct);
+                    }
                     if (_icom?.Profile is { } prof && (_s.RigModel <= 0 || _s.IcomLanAutoModel))
                     {
                         // modello Hamlib dal profilo della radio riconosciuta (IC-9700 3081, IC-7610 3078, IC-7760 3092,
@@ -325,21 +332,11 @@ namespace IpTrxCtrl.Rig
                     if (_icom is IcomLanLink il && il.Profile is { } pf && _s.IcomLanAutoModel)
                     {
                         var list = LanAttempts(il, pf);
-                        // 0.5.4: prima di rigctld si chiede alla radio a quale indirizzo risponde, nell'ordine dei tentativi
-                        // (IC-7300MK2: B6h, poi 94h). Si parte dal primo tentativo con un indirizzo che risponde.
-                        if (!_lanProbed)
+                        // si parte dal primo tentativo con l'indirizzo che ha risposto alla prova
+                        if (_lanProbeCiv != 0 && _lanStartedTry < 0)
                         {
-                            _lanProbed = true;
-                            foreach (byte c in list.Select(x => x.Civ).Distinct())
-                            {
-                                if (await il.ProbeCivAsync(c, 1500, ct))
-                                {
-                                    _lanTry = list.FindIndex(x => x.Civ == c);
-                                    SessionLog.Write($"RADIO la radio risponde all'indirizzo CI-V {c:X2}h");
-                                    break;
-                                }
-                                SessionLog.Write($"RADIO all'indirizzo CI-V {c:X2}h la radio non risponde");
-                            }
+                            int ix = list.FindIndex(x => x.Civ == _lanProbeCiv);
+                            if (ix >= 0) _lanTry = ix;
                         }
                         var a = list[_lanTry % list.Count];
                         _s.RigModel = a.Model;
@@ -450,6 +447,37 @@ namespace IpTrxCtrl.Rig
         private int _lanTry, _lanStartedTry = -1;
         private long _lanAttemptAt;
         private bool _lanOk, _lastFreqOk, _lanProbed;
+        private byte _lanProbeCiv;
+
+        /// <summary>
+        /// 0.6.0: prima di rigctld si chiede alla radio l'identificativo (CI-V 19 00) agli indirizzi possibili, in ordine:
+        /// con il modello già noto quelli dei suoi tentativi (IC-7300MK2: B6h, poi 94h), altrimenti l'indirizzo annunciato
+        /// e quelli di fabbrica di tutte le radio previste. Il primo che risponde decide indirizzo e, se serve, modello.
+        /// </summary>
+        private async Task ProbeLanAsync(IcomLanLink il, CancellationToken ct)
+        {
+            var cands = new List<byte>();
+            void Add(byte c) { if (c != 0 && !cands.Contains(c)) cands.Add(c); }
+            if (il.Profile is { } pf) foreach (var x in LanAttempts(il, pf)) Add(x.Civ);
+            else
+            {
+                Add(il.RadioCivAddr);
+                foreach (var p in IcomRadioProfiles.All) Add(p.CivAddr);
+                Add(0x94);
+            }
+            foreach (byte c in cands)
+            {
+                int id = await il.ProbeCivAsync(c, 1500, ct);
+                if (id >= 0)
+                {
+                    _lanProbeCiv = c;
+                    il.OnTransceiverId(c, id);
+                    return;
+                }
+                SessionLog.Write($"RADIO all'indirizzo CI-V {c:X2}h la radio non risponde");
+            }
+            SessionLog.Write("RADIO nessun indirizzo CI-V risponde alla prova: provo comunque il CAT con le combinazioni previste");
+        }
 
         private readonly record struct LanAttempt(int Model, string Name, byte Civ, string Why);
 
