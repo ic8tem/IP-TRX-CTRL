@@ -33,7 +33,7 @@ I collegamenti portano solo ai file di questa release su github.com; gli stessi 
 
 ## Novità
 
-Novità della 0.5.3: **CAT con le radio Icom in rete**. Il flusso CI-V è pronto appena la radio risponde all'apertura (prima si aspettavano dati che la radio manda solo dopo un comando, e rigctld non partiva mai). Se la radio usa un indirizzo CI-V diverso da quello di fabbrica del modello (per esempio un IC-7300MK2 lasciato a 94h), rigctld lo riceve con «-C civaddr». I messaggi di rigctld e la sua riga di avvio finiscono in `debug.log`.
+Novità della 0.5.3: **CAT con le radio Icom in rete**. Il flusso CI-V è pronto appena la radio risponde all'apertura (prima si aspettavano dati che la radio manda solo dopo un comando, e rigctld non partiva mai). Se la radio usa un indirizzo CI-V diverso da quello di fabbrica del modello (per esempio un IC-7300MK2 lasciato a 94h), rigctld lo riceve con «-C civaddr». I messaggi di rigctld e la sua riga di avvio finiscono in `debug.log`. Se il CAT non risponde, il programma prova da solo altre combinazioni di modello Hamlib e indirizzo CI-V: per l'IC-7300MK2 prima l'indirizzo dell'MK2 (B6h), poi quello dell'IC-7300 (94h), poi il modello IC-7300 (3073). Il panadapter in rete, che aspettava lo stesso flusso CI-V, ora parte.
 
 Novità della 0.5.2: **le radio Icom in rete rispondono all'accesso** (dal registro di un IC-7300MK2): i pacchetti numerati partono da 1 e non da 0. Con 0 la radio credeva che il contatore avesse fatto il giro, chiedeva di nuovo centinaia di pacchetti mai spediti e non rispondeva a nome utente e password.
 

@@ -129,6 +129,7 @@ namespace IpTrxCtrl.Rig
         public void Start()
         {
             Stop();
+            _lanOk = false; _lanTry = 0; _lanFails = 0;
             if (_s.CatViaTci)
             {
                 _tciLink = new TciLink(_s.TciHost, _s.TciPort);
@@ -260,6 +261,7 @@ namespace IpTrxCtrl.Rig
                     }
                     await EnsureConnectedAsync(ct);
                     await PollAsync(ct);
+                    CheckLanAttempt(_lastFreqOk);
                     await Task.Delay(500, ct);
                 }
                 catch (OperationCanceledException) when (ct.IsCancellationRequested) { break; }
@@ -270,6 +272,7 @@ namespace IpTrxCtrl.Rig
                     Telemetry = t;
                     SetStatus("CAT non risponde: " + ex.Message);
                     Disconnect();
+                    CheckLanAttempt(false);
                     try { await Task.Delay(3000, ct); } catch { break; }
                 }
             }
@@ -316,9 +319,18 @@ namespace IpTrxCtrl.Rig
                         _s.IcomLanAutoModel = true;
                     }
                     if (_s.RigModel <= 0) throw new IOException("radio Icom in rete non riconosciuta: scegli il modello nelle Impostazioni");
-                    // indirizzo CI-V vero della radio Icom in rete (può non essere quello di fabbrica del modello)
-                    byte civ = _icom is IcomLanLink il && il.RadioCivAddr != 0 && il.Profile != null && il.RadioCivAddr != il.Profile.CivAddr ? il.RadioCivAddr : (byte)0;
-                    if (civ != 0) SessionLog.Write($"RADIO indirizzo CI-V della radio {civ:X2}h (di fabbrica {((IcomLanLink)_icom!).Profile!.CivAddr:X2}h): lo passo a rigctld");
+                    // 0.5.3: radio Icom in rete, modello e indirizzo CI-V a tentativi (se il CAT non risponde si passa al successivo)
+                    byte civ = 0;
+                    if (_icom is IcomLanLink il && il.Profile is { } pf && _s.IcomLanAutoModel)
+                    {
+                        var list = LanAttempts(il, pf);
+                        var a = list[_lanTry % list.Count];
+                        _s.RigModel = a.Model;
+                        _s.RigModelName = "Icom " + a.Name;
+                        civ = a.Civ;
+                        _lanFails = 0;
+                        SessionLog.Write($"RADIO tentativo CAT {_lanTry % list.Count + 1} di {list.Count}: Hamlib {a.Model} ({a.Name}), CI-V {a.Civ:X2}h · {a.Why}");
+                    }
                     _proc = Hamlib.StartRigctld(_s, p, _icomBridge != null ? $"127.0.0.1:{_icomBridge.Port}" : null, civ);
                     if (_proc == null) throw new IOException(Hamlib.InstallHint);
                     _procPort = p;
@@ -412,12 +424,65 @@ namespace IpTrxCtrl.Rig
 
         private static string Inv(double v) => v.ToString(CultureInfo.InvariantCulture);
 
+        // ================================================================ tentativi CAT per le radio Icom in rete (0.5.3)
+
+        private int _lanTry, _lanFails;
+        private bool _lanOk, _lastFreqOk;
+
+        private readonly record struct LanAttempt(int Model, string Name, byte Civ, string Why);
+
+        /// <summary>
+        /// Combinazioni modello Hamlib / indirizzo CI-V da provare in ordine. IC-7300MK2: prima l'indirizzo dell'MK2
+        /// (B6h), poi quello dell'IC-7300 (94h), poi il modello IC-7300 (3073) con 94h: molti MK2 restano a 94h
+        /// per compatibilità con i programmi dell'IC-7300. Le altre radio: prima l'indirizzo annunciato, poi quello di fabbrica.
+        /// </summary>
+        private static List<LanAttempt> LanAttempts(IcomLanLink il, IcomRadioProfile pf)
+        {
+            var l = new List<LanAttempt>();
+            void Add(int m, string n, byte c, string w) { if (c != 0 && !l.Exists(x => x.Model == m && x.Civ == c)) l.Add(new LanAttempt(m, n, c, w)); }
+            if (pf == IcomRadioProfiles.IC7300MK2)
+            {
+                Add(3094, "IC-7300MK2", 0xB6, "indirizzo dell'IC-7300MK2");
+                Add(3094, "IC-7300MK2", 0x94, "indirizzo dell'IC-7300");
+                Add(3073, "IC-7300", 0x94, "modello e indirizzo dell'IC-7300");
+                Add(3094, "IC-7300MK2", il.RadioCivAddr, "indirizzo annunciato dalla radio");
+            }
+            else
+            {
+                Add(pf.HamlibModel, pf.Key, il.RadioCivAddr, "indirizzo annunciato dalla radio");
+                Add(pf.HamlibModel, pf.Key, pf.CivAddr, "indirizzo di fabbrica");
+            }
+            if (l.Count == 0) l.Add(new LanAttempt(pf.HamlibModel, pf.Key, pf.CivAddr, "indirizzo di fabbrica"));
+            return l;
+        }
+
+        /// <summary>Dopo ogni giro: se il CAT non ha mai risposto con questa combinazione, dopo 3 giri si passa alla successiva.</summary>
+        private void CheckLanAttempt(bool ok)
+        {
+            if (_lanOk || _icom is not IcomLanLink || !_s.IcomLanAutoModel || _proc == null) return;
+            if (ok)
+            {
+                _lanOk = true;
+                SessionLog.Write($"RADIO CAT OK con Hamlib {_s.RigModel} ({_s.RigModelName})");
+                return;
+            }
+            if (++_lanFails < 3) return;
+            _lanFails = 0;
+            _lanTry++;
+            SessionLog.Write("RADIO la radio non risponde al CAT con questa combinazione: provo la successiva");
+            try { _proc.Kill(true); } catch { }
+            try { _proc.Dispose(); } catch { }
+            _proc = null;
+            Disconnect();
+        }
+
         private async Task PollAsync(CancellationToken ct)
         {
             if (_tciLink != null && !_tciLink.Ready) throw new IOException(_tciLink.Status);
             var t = Telemetry.Clone();
             bool slow = _cycle++ % 4 == 0;
             var f = await CommandAsync("f", 1, ct);
+            _lastFreqOk = f != null && f.Count > 0 && long.TryParse(f[0], out long fOk) && fOk > 0;
             if (f != null && f.Count > 0 && long.TryParse(f[0], out long hz)) t.FreqHz = hz;
             var m = await CommandAsync("m", 2, ct);
             if (m != null && m.Count > 0) t.Mode = m[0];
