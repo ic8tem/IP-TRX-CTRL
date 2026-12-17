@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Diagnostics;
 using System.Globalization;
 using System.IO;
+using System.Linq;
 using System.Net;
 using System.Net.Sockets;
 using System.Text;
@@ -129,7 +130,7 @@ namespace IpTrxCtrl.Rig
         public void Start()
         {
             Stop();
-            _lanOk = false; _lanTry = 0; _lanFails = 0;
+            _lanOk = false; _lanTry = 0; _lanStartedTry = -1; _lanProbed = false;
             if (_s.CatViaTci)
             {
                 _tciLink = new TciLink(_s.TciHost, _s.TciPort);
@@ -324,11 +325,31 @@ namespace IpTrxCtrl.Rig
                     if (_icom is IcomLanLink il && il.Profile is { } pf && _s.IcomLanAutoModel)
                     {
                         var list = LanAttempts(il, pf);
+                        // 0.5.4: prima di rigctld si chiede alla radio a quale indirizzo risponde, nell'ordine dei tentativi
+                        // (IC-7300MK2: B6h, poi 94h). Si parte dal primo tentativo con un indirizzo che risponde.
+                        if (!_lanProbed)
+                        {
+                            _lanProbed = true;
+                            foreach (byte c in list.Select(x => x.Civ).Distinct())
+                            {
+                                if (await il.ProbeCivAsync(c, 1500, ct))
+                                {
+                                    _lanTry = list.FindIndex(x => x.Civ == c);
+                                    SessionLog.Write($"RADIO la radio risponde all'indirizzo CI-V {c:X2}h");
+                                    break;
+                                }
+                                SessionLog.Write($"RADIO all'indirizzo CI-V {c:X2}h la radio non risponde");
+                            }
+                        }
                         var a = list[_lanTry % list.Count];
                         _s.RigModel = a.Model;
                         _s.RigModelName = "Icom " + a.Name;
                         civ = a.Civ;
-                        _lanFails = 0;
+                        if (_lanStartedTry != _lanTry)
+                        {
+                            _lanStartedTry = _lanTry;
+                            _lanAttemptAt = Environment.TickCount64;
+                        }
                         SessionLog.Write($"RADIO tentativo CAT {_lanTry % list.Count + 1} di {list.Count}: Hamlib {a.Model} ({a.Name}), CI-V {a.Civ:X2}h · {a.Why}");
                     }
                     _proc = Hamlib.StartRigctld(_s, p, _icomBridge != null ? $"127.0.0.1:{_icomBridge.Port}" : null, civ);
@@ -426,8 +447,9 @@ namespace IpTrxCtrl.Rig
 
         // ================================================================ tentativi CAT per le radio Icom in rete (0.5.3)
 
-        private int _lanTry, _lanFails;
-        private bool _lanOk, _lastFreqOk;
+        private int _lanTry, _lanStartedTry = -1;
+        private long _lanAttemptAt;
+        private bool _lanOk, _lastFreqOk, _lanProbed;
 
         private readonly record struct LanAttempt(int Model, string Name, byte Civ, string Why);
 
@@ -456,22 +478,26 @@ namespace IpTrxCtrl.Rig
             return l;
         }
 
-        /// <summary>Dopo ogni giro: se il CAT non ha mai risposto con questa combinazione, dopo 3 giri si passa alla successiva.</summary>
+        /// <summary>
+        /// Dopo ogni giro. 0.5.4: a tempo e non a giri (i tempi di Hamlib con una radio muta sono lunghi e variabili):
+        /// se in 15 s dall'avvio di questa combinazione il CAT non ha mai letto la frequenza, si passa alla successiva.
+        /// </summary>
         private void CheckLanAttempt(bool ok)
         {
-            if (_lanOk || _icom is not IcomLanLink || !_s.IcomLanAutoModel || _proc == null) return;
+            if (_lanOk || _icom is not IcomLanLink || !_s.IcomLanAutoModel || _lanStartedTry != _lanTry) return;
             if (ok)
             {
                 _lanOk = true;
                 SessionLog.Write($"RADIO CAT OK con Hamlib {_s.RigModel} ({_s.RigModelName})");
                 return;
             }
-            if (++_lanFails < 3) return;
-            _lanFails = 0;
+            long waited = Environment.TickCount64 - _lanAttemptAt;
+            DebugLog.Write("RADIO", $"CAT ancora muto con Hamlib {_s.RigModel}, da {waited / 1000} s");
+            if (waited < 15000) return;
             _lanTry++;
-            SessionLog.Write("RADIO la radio non risponde al CAT con questa combinazione: provo la successiva");
-            try { _proc.Kill(true); } catch { }
-            try { _proc.Dispose(); } catch { }
+            SessionLog.Write("RADIO la radio non risponde al CAT con questa combinazione da 15 s: provo la successiva");
+            try { _proc?.Kill(true); } catch { }
+            try { _proc?.Dispose(); } catch { }
             _proc = null;
             Disconnect();
         }

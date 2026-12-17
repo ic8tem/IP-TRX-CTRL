@@ -157,6 +157,33 @@ namespace IpTrxCtrl.Rig
 
         public override void SendCiv(byte[] data) => _civ?.SendCiv(data);
 
+        /// <summary>
+        /// 0.5.4: c'è una radio a questo indirizzo CI-V? Si chiede l'identificativo (19 00) e si aspetta una risposta
+        /// qualsiasi che arrivi da quell'indirizzo (FE FE E0|00 indirizzo …). Due richieste, «timeoutMs» in tutto.
+        /// </summary>
+        public async Task<bool> ProbeCivAsync(byte addr, int timeoutMs, CancellationToken ct)
+        {
+            var tcs = new TaskCompletionSource<bool>(TaskCreationOptions.RunContinuationsAsynchronously);
+            void On(byte[] d)
+            {
+                for (int i = 0; i + 3 < d.Length; i++)
+                    if (d[i] == 0xFE && d[i + 1] == 0xFE && (d[i + 2] == 0xE0 || d[i + 2] == 0x00) && d[i + 3] == addr) { tcs.TrySetResult(true); return; }
+            }
+            CivReceived += On;
+            try
+            {
+                for (int k = 0; k < 2 && !tcs.Task.IsCompleted; k++)
+                {
+                    SendCiv(new byte[] { 0xFE, 0xFE, addr, 0xE0, 0x19, 0x00, 0xFD });
+                    await Task.WhenAny(tcs.Task, Task.Delay(timeoutMs / 2, ct));
+                }
+                bool ok = tcs.Task.IsCompleted;
+                DebugLog.Write("ICOM", $"prova CI-V all'indirizzo {addr:X2}h: {(ok ? "la radio risponde" : "nessuna risposta")}");
+                return ok;
+            }
+            finally { CivReceived -= On; }
+        }
+
         /// <summary>Audio da trasmettere: campioni a 8 kHz, portati alla frequenza del cavo e spediti a trame da 20 ms.</summary>
         public override void SendAudio(short[] pcm)
         {
