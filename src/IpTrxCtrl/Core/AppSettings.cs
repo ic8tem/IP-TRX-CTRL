@@ -314,18 +314,40 @@ namespace IpTrxCtrl.Core
         }
 
         private static string FilePath => Path.Combine(Folder, "settings.json");
+        private static string BackupPath => FilePath + ".bak";
+
+        /// <summary>0.6.0: legge un file di impostazioni; null se manca, è vuoto o non è JSON valido.</summary>
+        private static AppSettings? TryRead(string path)
+        {
+            try
+            {
+                if (!File.Exists(path)) return null;
+                string text = File.ReadAllText(path);
+                if (string.IsNullOrWhiteSpace(text)) return null;
+                return JsonSerializer.Deserialize<AppSettings>(text);
+            }
+            catch { return null; }
+        }
         private static readonly JsonSerializerOptions JsonOpts = new() { WriteIndented = true };
 
         public static AppSettings Load()
         {
-            AppSettings s;
-            try
+            // 0.6.0: se settings.json si è rovinato (crash o corrente mancata durante il salvataggio) si riparte
+            // dalla copia di sicurezza settings.json.bak; il file rovinato si conserva a parte e non si sovrascrive
+            AppSettings s = TryRead(FilePath) ?? new AppSettings();
+            if (File.Exists(FilePath) && TryRead(FilePath) == null)
             {
-                s = File.Exists(FilePath)
-                    ? JsonSerializer.Deserialize<AppSettings>(File.ReadAllText(FilePath)) ?? new AppSettings()
-                    : new AppSettings();
+                string broken = Path.Combine(Folder, $"settings.rovinato-{DateTime.Now:yyyyMMdd-HHmmss}.json");
+                try { File.Copy(FilePath, broken, true); } catch { }
+                var bak = TryRead(BackupPath);
+                if (bak != null)
+                {
+                    s = bak;
+                    try { File.Copy(BackupPath, FilePath, true); } catch { }
+                    SessionLog.Write($"IMPOSTAZIONI settings.json rovinato: riprese dalla copia di sicurezza (il file rovinato è in {Path.GetFileName(broken)})");
+                }
+                else SessionLog.Write($"IMPOSTAZIONI settings.json rovinato e nessuna copia di sicurezza leggibile: si riparte dalle impostazioni iniziali (il file rovinato è in {Path.GetFileName(broken)})");
             }
-            catch { s = new AppSettings(); }
             while (s.WavMemories.Count < 8) s.WavMemories.Add("");
             var def = DefaultMacros();
             while (s.CwMacros.Count < 8) s.CwMacros.Add(def[s.CwMacros.Count]);
@@ -352,7 +374,27 @@ namespace IpTrxCtrl.Core
             if (Transient) { try { SaveTo?.Invoke(this); } catch { } return; }
             lock (_saveLock)
             {
-                try { File.WriteAllText(FilePath, JsonSerializer.Serialize(this, JsonOpts)); } catch { }
+                // 0.6.0: prima su un file temporaneo scritto fino in fondo sul disco, poi lo scambio: il vecchio
+                // settings.json diventa la copia di sicurezza settings.json.bak. Un crash o la corrente che manca
+                // a metà salvataggio lasciano intatto il file buono.
+                string tmp = FilePath + ".tmp";
+                try
+                {
+                    using (var fs = new FileStream(tmp, FileMode.Create, FileAccess.Write, FileShare.None))
+                    using (var w = new StreamWriter(fs))
+                    {
+                        w.Write(JsonSerializer.Serialize(this, JsonOpts));
+                        w.Flush();
+                        fs.Flush(true);
+                    }
+                    if (File.Exists(FilePath) && TryRead(FilePath) != null) File.Replace(tmp, FilePath, BackupPath, true);
+                    else File.Move(tmp, FilePath, true);
+                }
+                catch
+                {
+                    try { File.WriteAllText(FilePath, JsonSerializer.Serialize(this, JsonOpts)); } catch { }
+                    try { File.Delete(tmp); } catch { }
+                }
             }
         }
 

@@ -32,3 +32,4 @@ Una sola uscita, la 0.6.0, con tutto quanto segue.
 - **Due modalità CW nuove**: **CQ-pileup** (sei tu il DX che chiama: la funzione 599 non fa nulla) e **risposta in split** (stai chiamando un DX: la funzione 599 ti avvisa dove ascolta il DX, cioè dove andare).
 - **Spegnimento automatico**: senza client collegati per 2 ore il lato radio spegne la radio (CI-V 18); si riaccende dal client.
 - **Finestra CW con due righe**: una per il decoder classico (subito) e una per DeepCW (circa 2 s dopo).
+- **Impostazioni protette** (scritto, da compilare): `settings.json` si salva prima su un file temporaneo scritto fino in fondo sul disco e poi si scambia; il vecchio diventa la copia di sicurezza `settings.json.bak`. Se all'avvio `settings.json` è rovinato si riprende la copia e il file rovinato si conserva a parte (`settings.rovinato-…json`), con una riga in sessioni.log.
