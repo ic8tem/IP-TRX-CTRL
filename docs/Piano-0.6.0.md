@@ -23,3 +23,4 @@ Una sola uscita, la 0.6.0, con tutto quanto segue.
 - **Pagina web del Raspberry Pi**: si apre solo attraverso il collegamento cifrato di IP-TRX-CTRL, nessuna porta aperta su internet (sostituisce «apribile anche da internet»).
 - **Manuale completo, pieno di descrizioni, in tutte le 37 lingue di IP-DESK-CTRL**: ogni funzione nuova e vecchia spiegata (anche quelle della 0.6.0), con le immagini.
 - **Interfaccia tradotta nelle stesse 37 lingue**, come IP-DESK-CTRL: italiano nel codice (`L.T("…")`), le altre in file JSON; lingua presa dal sistema o scelta nelle impostazioni.
+- **Termini tecnici nelle traduzioni**: per le lingue che non hanno un radioamatore tra i tester, i termini tecnici restano in inglese (split, SWR, keying, PTT, CAT, skimmer…), il resto del testo nella lingua.
