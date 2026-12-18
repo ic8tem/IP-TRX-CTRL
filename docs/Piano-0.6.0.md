@@ -21,3 +21,5 @@ Una sola uscita, la 0.6.0, con tutto quanto segue.
 - **Testo del decoder CW e dello skimmer** in una finestra separata, come in FT991A-CTRL.
 - **Collegamento perso in trasmissione**: il lato radio toglie il PTT da solo dopo 1 secondo.
 - **Pagina web del Raspberry Pi**: si apre solo attraverso il collegamento cifrato di IP-TRX-CTRL, nessuna porta aperta su internet (sostituisce «apribile anche da internet»).
+- **Manuale completo, pieno di descrizioni, in tutte le 37 lingue di IP-DESK-CTRL**: ogni funzione nuova e vecchia spiegata (anche quelle della 0.6.0), con le immagini.
+- **Interfaccia tradotta nelle stesse 37 lingue**, come IP-DESK-CTRL: italiano nel codice (`L.T("…")`), le altre in file JSON; lingua presa dal sistema o scelta nelle impostazioni.
