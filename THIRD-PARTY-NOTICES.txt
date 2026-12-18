@@ -93,6 +93,7 @@ punto-linea adattivi, lo skimmer dentro la banda passante e la funzione 599
 (dove ascolta il DX), adattati da IQ ad audio. La GPL 3 è compatibile con la AGPL 3
 di IP-TRX-CTRL; il codice adattato porta nei file il nome di IZ0JNY.
 
+---------------------------------------------------------
 deepcw-engine (decodifica CW con rete neurale DeepCW, dalla 0.3.9) - licenza MIT
 Copyright (c) 2026 e04 - https://github.com/e04/deepcw-engine
 Il modello «stretto» (model_narrow.onnx) e' riscritto in C# in
