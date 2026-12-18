@@ -33,3 +33,7 @@ Una sola uscita, la 0.6.0, con tutto quanto segue.
 - **Spegnimento automatico**: senza client collegati per 2 ore il lato radio spegne la radio (CI-V 18); si riaccende dal client.
 - **Finestra CW con due righe**: una per il decoder classico (subito) e una per DeepCW (circa 2 s dopo).
 - **Impostazioni protette** (scritto, da compilare): `settings.json` si salva prima su un file temporaneo scritto fino in fondo sul disco e poi si scambia; il vecchio diventa la copia di sicurezza `settings.json.bak`. Se all'avvio `settings.json` è rovinato si riprende la copia e il file rovinato si conserva a parte (`settings.rovinato-…json`), con una riga in sessioni.log.
+- **Modalità CQ-pileup**: lo skimmer mette chi ti chiama in un elenco con frequenza e forza; un clic porta il VFO su quella stazione e prepara il nominativo per le macro.
+- **Log**: spot dei nominativi decodificati e QSO verso N1MM+ e Log4OM via UDP, come WSJT-X.
+- **Registrazione audio sul client**: pulsante REC, file WAV con ricezione e trasmissione insieme.
+- **Accessi sbagliati al lato radio**: dopo 5 errori quell'indirizzo IP è rifiutato per 1 ora, con una riga nel registro.
