@@ -86,6 +86,13 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ---------------------------------------------------------
+CWKey (dalla 0.6.0) - GNU GPL 3 - Copyright (c) IZ0JNY
+https://github.com/IZ0JNY/CWKey
+Grazie a IZ0JNY: dal suo CWKey vengono il decoder CW classico con peso e rapporto
+punto-linea adattivi, lo skimmer dentro la banda passante e la funzione 599
+(dove ascolta il DX), adattati da IQ ad audio. La GPL 3 è compatibile con la AGPL 3
+di IP-TRX-CTRL; il codice adattato porta nei file il nome di IZ0JNY.
+
 deepcw-engine (decodifica CW con rete neurale DeepCW, dalla 0.3.9) - licenza MIT
 Copyright (c) 2026 e04 - https://github.com/e04/deepcw-engine
 Il modello «stretto» (model_narrow.onnx) e' riscritto in C# in

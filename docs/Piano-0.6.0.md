@@ -37,3 +37,4 @@ Una sola uscita, la 0.6.0, con tutto quanto segue.
 - **Log**: spot dei nominativi decodificati e QSO verso N1MM+ e Log4OM via UDP, come WSJT-X.
 - **Registrazione audio sul client**: pulsante REC, file WAV con ricezione e trasmissione insieme.
 - **Accessi sbagliati al lato radio**: dopo 5 errori quell'indirizzo IP è rifiutato per 1 ora, con una riga nel registro.
+- **Crediti a IZ0JNY per CWKey** ovunque: THIRD-PARTY-NOTICES (già scritto), intestazione dei file adattati, finestra «Informazioni», finestra CW, manuale in tutte le lingue e note della release 0.6.0.
