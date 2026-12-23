@@ -1,5 +1,5 @@
 // IP-TRX-CTRL 0.6.0 - traduzione dell'interfaccia con il metodo di YA-NEC (stesso sistema di YA-MS, E-LAYER ANALYZER, LIVETROPOVHF e
-// YAEC, le stesse 37 lingue). Richiesta di KR4RLU nella segnalazione #2, decisione di IC8TEM del 23/12/2026: «la traduzione inglese la
+// YAEC, le stesse 38 lingue). Richiesta di KR4RLU nella segnalazione #2, decisione di IC8TEM del 23/12/2026: «la traduzione inglese la
 // facciamo noi con il metodo di YA-NEC», tutte le 37 lingue subito.
 //  - L'italiano è la lingua di partenza: le chiavi sono i testi italiani, scritti nel codice come sempre (per chi usa l'italiano non cambia nulla).
 //  - File di traduzione <codice>.txt (UTF-8), una voce per riga: <chiave italiana><TAB><traduzione>. Le righe che iniziano con # sono
@@ -51,6 +51,7 @@ namespace IpTrxCtrl.UI
             new[] { "pl", "Polski" },
             new[] { "cs", "Čeština" },
             new[] { "sk", "Slovenčina" },
+            new[] { "sl", "Slovenščina" },
             new[] { "hu", "Magyar" },
             new[] { "ro", "Română" },
             new[] { "el", "Ελληνικά" },
@@ -98,7 +99,7 @@ namespace IpTrxCtrl.UI
         static ConcurrentDictionary<string, string?> cacheFr = new(StringComparer.Ordinal);
 
         /// <summary>
-        /// Lingua all'avvio: quella salvata nelle impostazioni; se non è mai stata scelta, quella del sistema se è tra le 37.
+        /// Lingua all'avvio: quella salvata nelle impostazioni; se non è mai stata scelta, quella del sistema se è tra le 38.
         /// Altrimenti l'inglese per una installazione nuova (come YA-NEC) e l'italiano per chi aggiorna da una versione precedente.
         /// </summary>
         public static void Init(string? saved, bool existingInstall)

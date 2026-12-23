@@ -1,0 +1,1133 @@
+# IP-TRX-CTRL - Slovenščina (sl) translation of the user interface. UTF-8. Same method as YA-NEC.
+# One entry per line: <Italian key><TAB><translation>. Keys are listed in chiavi.txt (same folder).
+# In both columns the two characters \n mean a line break. Keep the placeholders {MYCALL}, {CALL}, {NR}, {RST}.
+# Keys that start or end with a space or punctuation are pieces of longer sentences: keep those spaces.
+# Lines starting with # are comments. Missing entries are shown in English.
+\n\nIn alternativa: attivare UPnP sul router principale, mettere in DMZ il PC 	\n\nDruga možnost: vklopi UPnP na glavnem usmerjevalniku, daj v DMZ ta PC 
+\n\nPorte da aprire sul router principale verso questo PC (	\n\nVrata, ki jih je treba na glavnem usmerjevalniku posredovati temu PC-ju (
+\n\nQueste porte cambiano a ogni avvio: per inoltrarle a mano scegline due fisse in Impostazioni › PORTE APERTE SUL ROUTER.	\n\nTa vrata se spremenijo ob vsakem zagonu: za ročno posredovanje izberi dvoje stalnih v Nastavitve › VRATA, ODPRTA NA USMERJEVALNIKU.
+\n\nSono le porte che hai scelto: controlla che l'inoltro sul router punti a questo PC.	\n\nTo so tvoja izbrana vrata: preveri, ali posredovanje na usmerjevalniku kaže na ta PC.
+\nIP pubblico 	\nJavni IP 
+\nRete di questo PC: 	\nOmrežje tega PC-ja: 
+  (si gestisce nelle Impostazioni)	  (ureja se v Nastavitvah)
+  HELLO cifrato	  šifriran HELLO
+  · in coda: 	  · v čakalni vrsti: 
+ (aperte anche con UPnP)	 (odprta tudi z UPnP)
+ (atteso: il server ha verificato che da internet non si entra)	 (pričakovano: strežnik je preveril, da se z interneta ne da vstopiti)
+ (funziona con DMZ, inoltro manuale sul router o sulla stessa rete locale)	 (deluje z DMZ, ročnim posredovanjem na usmerjevalniku ali v istem lokalnem omrežju)
+ (inoltro manuale sul router)	 (ročno posredovanje na usmerjevalniku)
+ (molti router non permettono di rientrare dal proprio IP pubblico)	 (mnogi usmerjevalniki ne dovolijo povratka prek lastnega javnega IP-ja)
+ (normale se questo PC non è sulla rete di casa del server)	 (običajno, če ta PC ni v domačem omrežju strežnika)
+ (pedale / tasto) non apribile: 	 (pedal / tipka) ni mogoče odpreti: 
+ (porta del PC 	 (vrata PC-ja 
+ (prima 	 (prej 
+ (protocollo 	 (protokol 
+ (questa è la 	 (ta je 
+ (serve DMZ o inoltro manuale)	 (potrebna je DMZ ali ročno posredovanje)
+ (soglia di blocco 	 (prag blokade 
+ (sorgente 	 (vir 
+ (spesso è l'IP condiviso dell'operatore, CGNAT).	 (pogosto je to skupni IP operaterja, CGNAT).
+ (tentativo 	 (poskus 
+ (una porta nuova per lato a ogni giro)…	 (nova vrata na vsaki strani v vsakem krogu)…
+ (vale in rete locale, con DMZ o inoltro manuale)	 (velja v lokalnem omrežju, z DMZ ali ročnim posredovanjem)
+ (vale in rete locale, con DMZ o inoltro manuale; da fuori serve il collegamento inverso)	 (velja v lokalnem omrežju, z DMZ ali ročnim posredovanjem; od zunaj je potrebna obratna povezava)
+ aperta sul router	 odprta na usmerjevalniku
+ aperta sul router con 	 odprta na usmerjevalniku z 
+ aperta sul router verso la porta 	 odprta na usmerjevalniku proti vratom 
+ broker ok	 posrednik OK
+ broker. Impronta del certificato: 	 posrednik. Prstni odtis potrdila: 
+ caratteri, come nel menu della radio (Icom Network User 16, Kenwood KNS 32).	 znakov, kot v meniju radia (Icom Network User 16, Kenwood KNS 32).
+ CAT tramite rigctld con il modello Hamlib scelto sopra (vuoto: quello della radio riconosciuta). Salva, riapri le Impostazioni e come scheda audio del server scegli «	 CAT prek rigctld z zgoraj izbranim modelom Hamlib (prazno: model prepoznanega radia). Shrani, znova odpri Nastavitve in kot zvočno kartico strežnika izberi »
+ cavi virtuali: usa un cavo per direzione.	 virtualni kabli: uporabi en kabel za vsako smer.
+ chiede di invertire i ruoli. Accetti?	 prosi za zamenjavo vlog. Sprejmeš?
+ chiusa sul router	 zaprta na usmerjevalniku
+ cifre, o 	 števk, ali 
+ client abbinati	 seznanjenih odjemalcev
+ collegato	 povezano
+ collegato con TLS (certificato verificato)	 povezano s TLS (potrdilo preverjeno)
+ collegato, attendo lo stato della radio	 povezano, čakam na stanje radia
+ con 	 z 
+ con il protocollo UDP di WSJT-X (GridTracker, JTAlert, Log4OM, N1MM…). Si cambia in Impostazioni › REGISTRO DEI QSO.	 s protokolom UDP programa WSJT-X (GridTracker, JTAlert, Log4OM, N1MM…). Spremeniš ga v Nastavitve › DNEVNIK ZVEZ.
+ con passo 	 s korakom 
+ dal server (sparisce per tutti i client)?	 s strežnika (izgine za vse odjemalce)?
+ del client	 odjemalca
+ del PC	 PC-ja
+ del server precedente, salto	 prejšnjega strežnika, preskočim
+ diverso da quello visto da internet: CGNAT o doppio NAT	 drugačen od tistega, ki ga vidi internet: CGNAT ali dvojni NAT
+ e altri 	 in še 
+ e fermato messaggi WAV e CW: la radio non trasmette finché non sblocchi.\n\n	 ter ustavil sporočila WAV in CW: radio ne oddaja, dokler ga ne odblokiraš.\n\n
+ e viene scollegato subito	 in se takoj odklopi
+ giri né il server né il client hanno aperto una porta raggiungibile	 krogih niti strežnik niti odjemalec nista odprla dosegljivih vrat
+ Hz, ricampionato a 	 Hz, prevzorčeno na 
+ Il CAT passa da rigctld con il modello Hamlib della radio (scelto qui o riconosciuto dall'indirizzo CI-V), l'audio della radio arriva al microfono e all'altoparlante di questo PC, PTT e CW via CAT, panadapter dallo scopio della radio. La password resta cifrata su questo PC.	 CAT gre prek rigctld z modelom Hamlib radia (izbranim tukaj ali prepoznanim po naslovu CI-V), zvok radia pride do mikrofona in zvočnika tega PC-ja, PTT in CW prek CAT, panadapter iz spektroskopa radia. Geslo ostane šifrirano na tem PC-ju.
+ in 10 minuti, ultimo: 	 v 10 minutah, zadnji: 
+ in rete (	 v omrežju (
+ in uso	 v uporabi
+ kHz (torna all'ultima frequenza usata sulla banda)	 kHz (vrne se na zadnjo uporabljeno frekvenco v pasu)
+ NON aperta sul router	 NISO odprta na usmerjevalniku
+ non apribile o chiusa: 	 ni mogoče odpreti ali je zaprto: 
+ non apribile: 	 ni mogoče odpreti: 
+ non raggiungibile da internet: provo la successiva	 niso dosegljiva z interneta: poskušam naslednja
+ non raggiungibile: 	 ni dosegljivo: 
+ non riuscita: 	 ni uspelo: 
+ non riuscito: 	 ni uspelo: 
+ non è raggiungibile da internet; la tengo per la rete locale	 niso dosegljiva z interneta; obdržim jih za lokalno omrežje
+ occupata (	 zasedena (
+ per il codice fisso del server.	 za stalno kodo strežnika.
+ perso dopo 12 tentativi	 izgubljen po 12 poskusih
+ programma/i collegato/i	 povezanih programov
+ pronta	 pripravljena
+ QSO. Il file ADIF va bene per LoTW (TQSL), QRZ, Club Log e gli altri programmi di log.	 zvez. Datoteka ADIF je primerna za LoTW (TQSL), QRZ, Club Log in druge programe za dnevnik.
+ Ricorda di aggiornare anche l'altro PC.	 Ne pozabi posodobiti tudi drugega PC-ja.
+ rifiutata dal router (	 je zavrnil usmerjevalnik (
+ s): ho tolto il PTT. Rilascialo e premilo di nuovo per trasmettere ancora.	 s): izklopil sem PTT. Spusti ga in ga znova pritisni za nadaljnjo oddajo.
+ sulla porta del CAT: lo comanda rigctld	 na vratih CAT: upravlja ga rigctld
+ tasti già usati da altri programmi	 tipke že uporabljajo drugi programi
+ tasti non registrati	 tipke niso registrirane
+ TCP (controllo)	 TCP (nadzor)
+ TCP (controllo)\n• 	 TCP (nadzor)\n• 
+ TCP e UDP (audio)	 TCP in UDP (zvok)
+ tentativi	 poskusov
+ usa la 	 uporablja 
+ usa la versione 	 uporablja različico 
+ usa una versione precedente alla 0.2.3: funziona, ma non dice la sua versione. 	 uporablja različico, starejšo od 0.2.3: deluje, vendar ne sporoči svoje različice. 
+ · abbinato il 	 · seznanjen 
+ · aperte con PCP	 · odprta s PCP
+ · ascoltano 	 · poslušajo: 
+ · audio cifrato AES-256	 · zvok, šifriran z AES-256
+ · audio LPCM 16 bit a 	 · zvok LPCM 16 bitov pri 
+ · client del server di 	 · odjemalec strežnika 
+ · client diretto alla radio 	 · neposredni odjemalec radia 
+ · Codice di accesso: 	 · Koda za dostop: 
+ · coincide	 · se ujema
+ · COLLEGAMENTO DIRETTO	 · NEPOSREDNA POVEZAVA
+ · collegamento diretto	 · neposredna povezava
+ · collegamento inverso sulla porta 	 · obratna povezava na vratih 
+ · collegamento inverso sulle porte del client 	 · obratna povezava na vratih odjemalca 
+ · COLLEGATO ORA	 · POVEZAN ZDAJ
+ · compatibili	 · združljivi
+ · controllato ogni 60 s	 · preverjanje vsakih 60 s
+ · da internet NON raggiungibili: controlla l'inoltro sul router verso 	 · z interneta NISO dosegljiva: preveri posredovanje na usmerjevalniku proti 
+ · dal programma: 	 · iz programa: 
+ · dalla sua rete escono solo le porte 	 · iz njegovega omrežja gredo ven samo vrata 
+ · Esc interrompe	 · Esc prekine
+ · frequenze RX 	 · frekvenc RX 
+ · in ascolto: 	 · poslušam na: 
+ · IN USO	 · V UPORABI
+ · indirizzo 	 · naslov 
+ · IP esterno 	 · zunanji IP 
+ · IP esterno dichiarato dal router: 	 · zunanji IP, ki ga navaja usmerjevalnik: 
+ · la sua rete fa uscire solo le porte 	 · njegovo omrežje prepušča ven samo vrata 
+ · le comunico al broker MQTT	 · sporočam jih posredniku MQTT
+ · massimo 	 · največ 
+ · modello non riconosciuto	 · model ni prepoznan
+ · NON coincide con quello del router: probabile CGNAT o doppio NAT	 · se NE ujema z naslovom usmerjevalnika: verjetno CGNAT ali dvojni NAT
+ · offset: passo 	 · odmik: korak 
+ · PCP non riuscito: firewall IPv6 da aprire a mano	 · PCP ni uspel: požarni zid IPv6 je treba odpreti ročno
+ · porte 	 · vrata 
+ · porte NON raggiungibili da internet	 · vrata NISO dosegljiva z interneta
+ · profilo 	 · profil 
+ · QSO iniziato alle 	 · zveza začeta ob 
+ · raggiungibili da internet	 · dosegljiva z interneta
+ · rete locale 	 · lokalno omrežje 
+ · server: la radio è collegata qui · audio cifrato AES-256	 · strežnik: radio je priključen tukaj · zvok, šifriran z AES-256
+ · SOLO ASCOLTO	 · SAMO POSLUŠANJE
+ · tu sei in solo ascolto	 · ti samo poslušaš
+ · uguale a quello del server: siete sulla stessa rete, provo prima la rete locale	 · enak kot pri strežniku: sta v istem omrežju, najprej poskusim lokalno omrežje
+ · ultimo uso 	 · zadnja uporaba 
+ · verifica da internet: 	 · preverjanje z interneta: 
+ · versione 	 · različica 
+ è aperta sul router ma non è raggiungibile da internet: la chiudo e ne provo un'altra (	 so odprta na usmerjevalniku, vendar niso dosegljiva z interneta: zaprem jih in poskusim druga (
+ è chiusa)	 so zaprta)
+ è pronta: si installa da sola e il programma si riavvia appena finisce la sessione.	 je pripravljena: namesti se sama in program se znova zažene takoj, ko se seja konča.
+ è raggiungibile da internet	 so dosegljiva z interneta
+ è raggiungibile: ora è la porta di controllo del server (la 	 so dosegljiva: zdaj so to nadzorna vrata strežnika ( 
+ → il PC server scarta le connessioni: quasi certamente il firewall di Windows sul server (Impostazioni › Rete › «Consenti nel firewall»)	 → PC strežnika zavrača povezave: skoraj zagotovo požarni zid sistema Windows na strežniku (Nastavitve › Omrežje › »Dovoli v požarnem zidu«)
+(file assente)\n	(datoteke ni)\n
+(nessuna radio)	(brez radia)
+(nessuna)	(nobena)
+(non leggibile: 	(ni berljivo: 
+(protezione disattivata 	(zaščita izklopljena 
+(stessa porta del CAT)	(ista vrata kot CAT)
+(stessa porta del PTT)	(ista vrata kot PTT)
+(… solo l'ultima parte: 	(… samo zadnji del: 
+) al tentativo 	) v poskusu 
+) non è scrivibile con il tuo utente: installa la versione nuova a mano	) s tvojim uporabnikom ni zapisljiva: novo različico namesti ročno
+) · Ctrl+Alt+F1..F8 da altri programmi · Esc interrompe	) · Ctrl+Alt+F1..F8 iz drugih programov · Esc prekine
+) · IP esterno 	) · zunanji IP 
+) · le comunico al broker MQTT	) · sporočam jih posredniku MQTT
+) · senza server	) · brez strežnika
+), non dal router principale: non lo considero	), ne od glavnega usmerjevalnika: tega ne upoštevam
+), non il router che porta a internet: le porte aperte lì non arrivano da fuori. Cerco un altro router UPnP…	), ne usmerjevalnik, ki vodi v internet: tam odprta vrata od zunaj niso dosegljiva. Iščem drug usmerjevalnik UPnP…
+), non sul router principale	), ne na glavnem usmerjevalniku
+), questo PC la 	), ta PC pa 
+): abbinamenti e accessi dal browser sospesi per 15 minuti. I client già abbinati si collegano normalmente.	): seznanjanje in dostop iz brskalnika sta ustavljena za 15 minut. Že seznanjeni odjemalci se povezujejo normalno.
+): chiudi ARCP-890 o un altro programma KNS; il CAT funziona, l'audio no	): zapri ARCP-890 ali drug program KNS; CAT deluje, zvok ne
+): chiudi l'altro programma TCI o cambia porta	): zapri drugi program TCI ali spremeni vrata
+): chiudi l'altro rigctld o cambia porta	): zapri drugi rigctld ali spremeni vrata
+): la trasmissione remota è bloccata per 	): oddaja na daljavo je blokirana še 
+): le chiedo al router come porte esterne	): od usmerjevalnika jih zahtevam kot zunanja vrata
+): nessuna risposta	): ni odgovora
+): restano quelle di prima.	): ostanejo prejšnja.
+): se è una VPN, spegnila e riavvia il programma.	): če je to VPN, ga izklopi in znova zaženi program.
+): visto come 	): viden kot 
+, audio TCP e UDP 	, zvok TCP in UDP 
+, audio TCP/UDP 	, zvok TCP/UDP 
+, audio UDP 	, zvok UDP 
+, da −50 a +50 kHz, rotella del mouse = un passo	, od −50 do +50 kHz, kolesce miške = en korak
+, di altre sessioni 	, iz drugih sej 
+, doppioni 	, dvojnikov 
+, identificativo 	, identifikator 
+, in ritardo 	, z zamudo 
+, internet non raggiungibile)	, internet ni dosegljiv)
+, inviati 	, poslanih 
+, oppure attivare UPnP sul router del client (allora apre le porte il client).\n\nDalla stessa rete locale il collegamento funziona comunque.	, ali vklopi UPnP na usmerjevalniku odjemalca (takrat vrata odpre odjemalec).\n\nIz istega lokalnega omrežja povezava vseeno deluje.
+, pronto 	, pripravljenih 
+, PTT spostato su 	, PTT prestavljen na 
+, verso questo PC 	, proti temu PC-ju 
+. Attiva l'UPnP sul router principale (di solito 192.168.1.1 o 192.168.0.1), oppure scegli due porte in Impostazioni › PORTE APERTE SUL ROUTER e inoltrale a mano	. Vklopi UPnP na glavnem usmerjevalniku (običajno 192.168.1.1 ali 192.168.0.1) ali izberi dvoje vrat v Nastavitve › VRATA, ODPRTA NA USMERJEVALNIKU in jih posreduj ročno
+. Clic sulla barra del ROS per sbloccare.	. Za odblokiranje klikni vrstico SWR.
+. Indirizzi: 	. Naslovi: 
+. Per farlo rientrare servirà un nuovo abbinamento.	. Za ponovni vstop bo potrebno novo seznanjanje.
+. Pubblicati su 	. Objavljeno na 
+. Quando si scollega, il primo che si ricollega prende la radio.	. Ko prekine povezavo, radio prevzame prvi, ki se znova poveže.
+. Riprovo da solo tra 30 secondi.	. Sam znova poskusim čez 30 sekund.
+. Riprovo più tardi, oppure scaricalo dalla pagina.	. Poskusim pozneje ali pa ga prenesi s strani.
+. Scaricala dalla pagina delle release.	. Prenesi jo s strani z izdajami.
+. Tabella delle versioni compatibili: Aiuto › Versioni compatibili.	. Tabela združljivih različic: Pomoč › Združljive različice.
+/2 senza risposta, riprovo	/2 brez odgovora, poskušam znova
+/3: router non trovato (	/3: usmerjevalnik ni najden (
+0,1 kHz in CW	0,1 kHz v CW
+0.2.2 o precedente	0.2.2 ali starejša
+1 kHz in fonia	1 kHz v foniji
+: aggiunto ai candidati	: dodan med kandidate
+: avvio…	: zagon…
+: c'è un operatore alla radio. Clic qui per togliere il blocco.	: ob radiu je operater. Klikni tukaj za odstranitev blokade.
+: chiusura non riuscita (	: zapiranje ni uspelo (
+: doppio NAT (davanti c'è un altro router)	: dvojni NAT (pred njim je še en usmerjevalnik)
+: funziona, ma mancano alcune funzioni nuove. Conviene aggiornarlo alla 	: deluje, vendar manjka nekaj novih funkcij. Priporočljivo ga je posodobiti na 
+: già usata da un altro programma di questo PC, torno alle porte automatiche	: že jih uporablja drug program na tem PC-ju, vračam se na samodejna vrata
+: il programma può aprire da solo le porte. IP esterno dichiarato dal router: 	: program lahko sam odpre vrata. Zunanji IP, ki ga navaja usmerjevalnik: 
+: il router non apre porte, uso la porta del PC 	: usmerjevalnik ne odpira vrat, uporabljam vrata PC-ja 
+: il router non risponde	: usmerjevalnik ne odgovarja
+: il router rifiuta tutte le porte	: usmerjevalnik zavrača vsa vrata
+: IP condiviso dell'operatore (CGNAT)	: skupni IP operaterja (CGNAT)
+: la porta 	: vrata 
+: macro vuota (usa il pulsante Macro…)	: prazen makro (uporabi gumb Makro…)
+: nessun dato della cascata (controlla porta, velocità, indirizzo e che la porta sia impostata come CI-V)	: ni podatkov slapa (preveri vrata, hitrost, naslov in da so vrata nastavljena kot CI-V)
+: nessun dato della cascata, la riaccendo	: ni podatkov slapa, znova ga vklapljam
+: nessun file assegnato (usa il pulsante File WAV…)	: datoteka ni dodeljena (uporabi gumb Datoteke WAV…)
+: nessun router UPnP, porta non aperta	: ni usmerjevalnika UPnP, vrata niso odprta
+: nessuna in questo momento. Scegli due porte qui sopra (per esempio 47001 e 47002) e inoltrale sul router verso 	: trenutno nobena. Zgoraj izberi dvoje vrat (na primer 47001 in 47002) in jih na usmerjevalniku posreduj proti 
+: nessuna porta aperta dopo 	: nobena vrata niso odprta po 
+: nome non risolto	: ime ni razrešeno
+: non disponibile con questa radio (o non ancora letto)	: ni na voljo pri tem radiu (ali še ni prebrano)
+: panadapter in rete non ancora disponibile	: omrežni panadapter še ni na voljo
+: porta 	: vrata 
+: porta esterna 	: zunanja vrata 
+: porta TCP 	: vrata TCP 
+: porta UDP 	: vrata UDP 
+: propongo le mie porte	: predlagam svoja vrata
+: provo con 	: poskušam z 
+: provo una sola porta (le altre sarebbero bloccate allo stesso modo)	: poskusim samo ena vrata (druga bi bila blokirana na enak način)
+: riconosciuta come 	: prepoznan kot 
+: rilascia il PTT e riprova.	: spusti PTT in poskusi znova.
+: ripetitore o nodo mesh in modo router, decoder, router in cascata), 	: ojačevalnik signala ali vozlišče mesh v načinu usmerjevalnika, dekoder, zaporedni usmerjevalnik), 
+: ripetitore, nodo mesh, decoder o router in cascata), quindi le porte non sono state aperte sul router giusto.	: ojačevalnik signala, vozlišče mesh, dekoder ali zaporedni usmerjevalnik), zato vrata niso bila odprta na pravem usmerjevalniku.
+: riprovo le porte	: znova poskušam vrata
+: router senza UPnP, provo la porta locale 	: usmerjevalnik brez UPnP, poskušam lokalna vrata 
+: router senza UPnP, uso la porta del PC 	: usmerjevalnik brez UPnP, uporabljam vrata PC-ja 
+: se il client non entra, si passa al ciclo delle porte con il collegamento inverso	: če odjemalec ne more vstopiti, se začne cikel vrat z obratno povezavo
+: serve UPnP, DMZ o un inoltro manuale sul router di questo PC, oppure i due PC sulla stessa rete	: potreben je UPnP, DMZ ali ročno posredovanje na usmerjevalniku tega PC-ja, ali pa oba PC-ja v istem omrežju
+: stesso indirizzo 	: isti naslov 
+; le porte IPv6 vanno aperte a mano nel router (firewall IPv6)	; vrata IPv6 je treba v usmerjevalniku odpreti ročno (požarni zid IPv6)
+a cono (mappatura stabile)	stožčasti (stabilna preslikava)
+Abbina	Seznani
+Abbina un altro server	Seznani drug strežnik
+Abbina un altro server; quelli già abbinati restano nell'elenco	Seznani drug strežnik; že seznanjeni ostanejo na seznamu
+Abbina un nuovo client	Seznani novega odjemalca
+Abbinamento	Seznanjanje
+ABBINAMENTO (una sola volta per server)\nIl server mostra un NUMERO DI 10 CIFRE (es. 482 913 0571), valido 10 minuti e una sola volta: il client lo scrive\ne preme «Abbina». Il numero non contiene l'indirizzo del server: il client lo riceve cifrato (AES-256-GCM) dal\nbroker MQTT, quindi per abbinare serve almeno un broker raggiungibile. Il calcolo della chiave dal numero è\nvolutamente lento (qualche secondo sul client) e cambia ogni 10 minuti: provare tutti i numeri non serve.\nLa finestra mostra il dialogo con i broker MQTT e con il server: ▶ inviato, ◀ ricevuto, ✗ errore, ✓ completato.\n«Copia registro» mette il testo negli appunti.\nSERVER ABBINATI (client): ogni server abbinato resta in un elenco con la sua chiave. Nel riquadro del server della\nfinestra principale si sceglie a quale collegarsi (uno solo per volta: scegliendone un altro il collegamento in\ncorso si chiude); «Abbina nuovo…» aggiunge un server. In Impostazioni › Abbinamento si rinomina o si toglie un\nserver.\nCLIENT ABBINATI (server): anche il server tiene un elenco di client, ognuno con la sua chiave; un abbinamento nuovo\nnon toglie gli altri. Si collega un client per volta: un secondo client trova «server occupato» con il nominativo\ndi chi opera e riprova da solo ogni 30 secondi. In Impostazioni › Abbinamento si rinomina un client o gli si\ntoglie l'accesso (chiave cancellata, scollegato subito se è collegato).\nCODICE FISSO DEL SERVER: opzione delle Impostazioni (disattivata all'installazione). Un codice di 12 cifre che vale\nfinché non lo cambi: chi lo riceve si abbina quando vuole, scrivendolo al posto del numero. Comodo ma meno sicuro\ndel numero temporaneo: dallo solo a persone fidate e cambialo se è circolato troppo. Cambiarlo non toglie\nl'accesso ai client già abbinati.\nINDIRIZZI CIFRATI: l'indirizzo IP del server passa solo cifrato sui broker MQTT (abbinamento e riconnessioni) e\nnei codici di riserva; i nomi dei canali MQTT sono impronte che non rivelano nulla.	SEZNANJANJE (samo enkrat za vsak strežnik)\nStrežnik prikaže 10-MESTNO ŠTEVILKO (npr. 482 913 0571), ki velja 10 minut in samo enkrat: odjemalec jo vpiše\nin pritisne »Seznani«. Številka ne vsebuje naslova strežnika: odjemalec ga prejme šifriranega (AES-256-GCM) od\nposrednika MQTT, zato je za seznanjanje potreben vsaj en dosegljiv posrednik. Izračun ključa iz številke je\nnamenoma počasen (nekaj sekund na odjemalcu) in se spremeni vsakih 10 minut: poskušanje vseh številk ne pomaga.\nOkno prikazuje pogovor s posredniki MQTT in s strežnikom: ▶ poslano, ◀ prejeto, ✗ napaka, ✓ končano.\n»Kopiraj dnevnik« prenese besedilo na odložišče.\nSEZNANJENI STREŽNIKI (odjemalec): vsak seznanjeni strežnik ostane na seznamu s svojim ključem. V okvirju strežnika v\nglavnem oknu izbereš, s katerim se povežeš (samo z enim naenkrat: če izbereš drugega, se trenutna povezava\nzapre); »Seznani novega…« doda strežnik. V Nastavitve › Seznanjanje strežnik preimenuješ ali\nodstraniš.\nSEZNANJENI ODJEMALCI (strežnik): tudi strežnik ima seznam odjemalcev, vsak ima svoj ključ; novo seznanjanje\nne odstrani drugih. Naenkrat se poveže en odjemalec: drugi odjemalec dobi »strežnik zaseden« s klicnim znakom\noperaterja in sam poskuša znova vsakih 30 sekund. V Nastavitve › Seznanjanje odjemalca preimenuješ ali mu\nodvzameš dostop (ključ izbrisan, takoj odklopljen, če je povezan).\nSTALNA KODA STREŽNIKA: možnost v Nastavitvah (ob namestitvi izklopljena). 12-mestna koda, ki velja,\ndokler je ne spremeniš: kdor jo prejme, se seznani, kadar želi, tako da jo vpiše namesto številke. Priročna, a manj varna\nod začasne številke: daj jo samo zaupanja vrednim osebam in jo spremeni, če je preveč zaokrožila. Sprememba ne odvzame\ndostopa že seznanjenim odjemalcem.\nŠIFRIRANI NASLOVI: naslov IP strežnika potuje prek posrednikov MQTT samo šifriran (seznanjanje in ponovne povezave), prav tako\nv rezervnih kodah; imena kanalov MQTT so prstni odtisi, ki ne razkrijejo ničesar.
+Abbinamento completato. Da ora il collegamento è automatico.	Seznanjanje končano. Od zdaj je povezava samodejna.
+Abbinamento completato: il client è stato aggiunto all'elenco. Da ora il collegamento è automatico.	Seznanjanje končano: odjemalec je dodan na seznam. Od zdaj je povezava samodejna.
+Abbinamento con l'altro PC	Seznanjanje z drugim PC-jem
+abbinamento da 	seznanjanje od 
+ABBINAMENTO E REGISTRI	SEZNANJANJE IN DNEVNIKI
+Abbinamento in corso…	Seznanjanje poteka…
+Abbinamento non riuscito dopo il ciclo delle porte (vedi il registro).	Seznanjanje po ciklu vrat ni uspelo (glej dnevnik).
+abbinamento precedente	prejšnje seznanjanje
+Abbina…	Seznani…
+ACCESSO DAL BROWSER	DOSTOP IZ BRSKALNIKA
+ACCESSO DAL BROWSER (SERVER)	DOSTOP IZ BRSKALNIKA (STREŽNIK)
+ACCESSO DAL BROWSER (server, dalla 0.3.1)\nImpostazioni › Accesso dal browser: il server serve una pagina HTTPS (porta 8443) per telefono, tablet e PC, senza\ninstallare niente. Si entra con il codice fisso del server: il codice non passa in rete (sfida e risposta).\nLa pagina «Trova il server» (Impostazioni › «Salva la pagina…», da tenere come file sul telefono o sul PC) chiede\nl'indirizzo ai broker MQTT con il codice fisso: arriva cifrato insieme all'impronta del certificato. Prova prima\nla VPN, poi la rete di casa, poi l'IP pubblico. Da fuori casa serve una VPN (Tailscale, WireGuard…) o la porta\naperta sul router; dietro CGNAT solo la VPN. La prima volta il browser avvisa del certificato fatto dal server:\nsi confronta l'impronta e si accetta (iPhone: si installa il certificato come profilo). Il browser compare\nnell'elenco dei client come «Browser»: lì si sceglie se può trasmettere. Un operatore per volta, come sempre.	DOSTOP IZ BRSKALNIKA (strežnik, od 0.3.1)\nNastavitve › Dostop iz brskalnika: strežnik ponuja stran HTTPS (vrata 8443) za telefon, tablico in PC, brez\nnameščanja. Vstopiš s stalno kodo strežnika: koda ne potuje po omrežju (izziv in odgovor).\nStran »Najdi strežnik« (Nastavitve › »Shrani stran…«, hrani jo kot datoteko na telefonu ali PC-ju) s stalno kodo vpraša\nposrednike MQTT za naslov: ta prispe šifriran skupaj s prstnim odtisom potrdila. Najprej poskusi\nVPN, nato domače omrežje, nato javni IP. Zunaj doma je potreben VPN (Tailscale, WireGuard…) ali vrata,\nodprta na usmerjevalniku; za CGNAT samo VPN. Prvič brskalnik opozori na potrdilo, ki ga je izdelal strežnik:\nprimerjaj prstni odtis in ga sprejmi (iPhone: potrdilo se namesti kot profil). Brskalnik se pojavi\nna seznamu odjemalcev kot »Brskalnik«: tam izbereš, ali sme oddajati. En operater naenkrat, kot vedno.
+Accesso dal browser: pagina web HTTPS della stazione (si entra con il codice fisso)	Dostop iz brskalnika: spletna stran postaje HTTPS (vstop s stalno kodo)
+accesso rifiutato (nome utente o password): riprovo	dostop zavrnjen (uporabniško ime ali geslo): poskušam znova
+accesso rifiutato dalla radio (sessione precedente ancora aperta?): mi ricollego	radio je zavrnil dostop (prejšnja seja še odprta?): znova se povezujem
+accesso rifiutato, riprovo come 	dostop zavrnjen, poskušam znova kot 
+accesso riuscito	dostop uspel
+Accetta nuovi client con il codice fisso del server	Sprejmi nove odjemalce s stalno kodo strežnika
+AGC: veloce, medio, lento	AGC: hiter, srednji, počasen
+Aggiorna adesso	Posodobi zdaj
+AGGIORNAMENTI AUTOMATICI (dalla 0.3.2)\nSe la release è più nuova, il programma scarica il pacchetto adatto a questo PC, ne controlla dimensione e impronta\nSHA-256 e si riavvia nella versione nuova, solo quando non c'è una sessione in corso e non si trasmette: con la\nsessione aperta la versione nuova resta pronta e si installa appena finisce. Il server riparte da solo con le stesse\nimpostazioni; impostazioni, chiavi, abbinamenti e registri non si toccano.\nSi aggiornano da soli: Setup e zip di Windows, tar.gz portatili (Linux, Raspberry Pi, Alpine), AppImage,\nIP-TRX-CTRL.app sul Mac (in Applicazioni o in un'altra cartella scrivibile).\nNON si aggiornano da soli i pacchetti di sistema .deb, .rpm, Arch e Slackware (installati da root in /opt): compare\nsolo la riga della versione nuova; si installa il pacchetto nuovo con lo stesso comando della prima volta.\nCon gli aggiornamenti automatici spenti (Impostazioni › Finestra principale) resta la riga in alto con «Aggiorna\nadesso». La 0.3.0 e la 0.3.1 non si aggiornano da sole: la 0.3.2 si installa a mano una volta.	SAMODEJNE POSODOBITVE (od 0.3.2)\nČe je izdaja novejša, program prenese paket, primeren za ta PC, preveri njegovo velikost in prstni odtis\nSHA-256 ter se znova zažene v novi različici, samo ko ni seje v teku in ne oddajaš: med\nodprto sejo nova različica počaka in se namesti takoj, ko se seja konča. Strežnik se sam znova zažene z istimi\nnastavitvami; nastavitve, ključi, seznanitve in dnevniki ostanejo nedotaknjeni.\nSami se posodobijo: Setup in zip za Windows, prenosni tar.gz (Linux, Raspberry Pi, Alpine), AppImage,\nIP-TRX-CTRL.app na Macu (v mapi Aplikacije ali v drugi zapisljivi mapi).\nSistemski paketi .deb, .rpm, Arch in Slackware (ki jih root namesti v /opt) se NE posodobijo sami: prikaže se\nsamo vrstica z novo različico; novi paket namestiš z istim ukazom kot prvič.\nPri izklopljenih samodejnih posodobitvah (Nastavitve › Glavno okno) ostane zgoraj vrstica s »Posodobi\nzdaj«. 0.3.0 in 0.3.1 se ne posodobita sami: 0.3.2 enkrat namestiš ročno.
+Aggiornamenti automatici non disponibili su questo PC: 	Samodejne posodobitve na tem PC-ju niso na voljo: 
+Aggiornamenti automatici: scarica e installa da solo la versione nuova e riavvia il programma, solo quando non c'è una sessione in corso e non si trasmette	Samodejne posodobitve: program sam prenese in namesti novo različico ter se znova zažene, samo ko ni seje v teku in ne oddajaš
+aggiornamento	posodobitev
+Aggiornamento a 	Posodobitev na 
+alcune porte risultavano raggiungibili ma la connessione non è riuscita: controlla il firewall di Windows su entrambi i PC	nekatera vrata so bila dosegljiva, vendar povezava ni uspela: preveri požarni zid sistema Windows na obeh PC-jih
+All'UPnP non risponde il router che porta a internet ma un altro apparecchio della rete (	Na UPnP ne odgovarja usmerjevalnik, ki vodi v internet, temveč druga naprava v omrežju (
+All'UPnP risponde un altro apparecchio della rete (	Na UPnP odgovarja druga naprava v omrežju (
+ALSA non disponibile: 	ALSA ni na voljo: 
+ALSA: formato 8 kHz non accettato da 	ALSA: formata 8 kHz ne sprejme 
+ALSA: impossibile aprire 	ALSA: ni mogoče odpreti 
+Altoparlante (dalla radio)	Zvočnik (iz radia)
+Altri client e pagine web possono collegarsi in solo ascolto mentre un operatore usa la radio (fino a 8)	Drugi odjemalci in spletne strani se lahko povežejo samo za poslušanje, medtem ko operater uporablja radio (do 8)
+amministratore	skrbnik
+Anche con la barra spaziatrice	Tudi s preslednico
+Annulla	Prekliči
+Apertura porte sul router…	Odpiranje vrat na usmerjevalniku…
+Apri cartella dati	Odpri mapo s podatki
+Apri il filtro della radio in CW	Odpri filter radia v CW
+Apri la pagina	Odpri stran
+Apri la pagina delle segnalazioni	Odpri stran za prijavo težav
+Apri la porta anche sul router (UPnP): accesso da internet senza VPN	Odpri vrata tudi na usmerjevalniku (UPnP): dostop z interneta brez VPN
+Ascolto F	Predvajaj F
+Attenuatore: ogni clic passa al valore successivo che la radio accetta, poi spento	Slabilnik: vsak klik preklopi na naslednjo vrednost, ki jo radio sprejme, nato izklop
+Attiva il TCI nel programma della radio (ExpertSDR: Opzioni › TCI, porta 40001 di serie; Thetis: Setup › Network › TCI). Dal TCI arrivano frequenze, modo, split, potenza, S-meter, potenza in uscita e ROS; il PTT «CAT» diventa il PTT TCI. Con l'audio TCI l'audio di ricezione e trasmissione passa dal WebSocket, senza schede né cavi.	Vklopi TCI v programu radia (ExpertSDR: Možnosti › TCI, privzeta vrata 40001; Thetis: Setup › Network › TCI). Iz TCI pridejo frekvence, način, split, moč, S-meter, izhodna moč in SWR; PTT »CAT« postane PTT TCI. Z zvokom TCI gre sprejemni in oddajni zvok prek WebSocketa, brez zvočnih kartic in kablov.
+Attiva il VOX: il PTT parte da solo quando parli e si rilascia dopo la tenuta. Resta attivo finché non lo spegni; alla riapertura del programma è spento. Usa la cuffia. Soglia e tenuta in Impostazioni.	Vklopi VOX: PTT se sproži sam, ko govoriš, in se sprosti po času zadrževanja. Ostane vklopljen, dokler ga ne izklopiš; ob ponovnem odprtju programa je izklopljen. Uporabi slušalke. Prag in zadrževanje v Nastavitvah.
+Attiva UPnP almeno su uno dei due router (meglio su tutti e due), controlla che il server sia acceso, poi riavvia il programma. Ogni giro è scritto nel registro sessioni.log (Impostazioni › Apri cartella dati). Guida: Aiuto › Porte e collegamento.	Vklopi UPnP vsaj na enem od obeh usmerjevalnikov (najbolje na obeh), preveri, da strežnik deluje, nato znova zaženi program. Vsak krog je zapisan v dnevniku sessioni.log (Nastavitve › Odpri mapo s podatki). Vodnik: Pomoč › Vrata in povezava.
+attivo	vklopljeno
+Attivo sulla porta 	Dejaven na vratih 
+AUDIO\nSempre 8 kHz, 16 bit mono, cifrato AES-256-GCM.	ZVOK\nVedno 8 kHz, 16-bitni mono, šifriran z AES-256-GCM.
+Audio (TCP e UDP)	Zvok (TCP in UDP)
+Audio dal client · verso la radio	Zvok od odjemalca · proti radiu
+Audio dal programma (il programma lo usa come USCITA)	Zvok iz programa (program ga uporablja kot IZHOD)
+Audio della radio via TCI (niente schede audio né cavi virtuali sul server)	Zvok radia prek TCI (brez zvočnih kartic in virtualnih kablov na strežniku)
+Audio della radio · verso il client	Zvok radia · proti odjemalcu
+AUDIO OPUS (dalla 0.3.6)\nTra due programmi 0.3.6 o successivi l'audio viaggia compresso con Opus (16 kbit/s, voce a 8 kHz) invece che PCM:\nmeno banda, correzione degli errori (FEC) e riempimento dei buchi quando un pacchetto si perde. Con versioni\nprecedenti e con la pagina web resta PCM a 8 kHz; non c'è niente da impostare.	ZVOK OPUS (od 0.3.6)\nMed dvema programoma 0.3.6 ali novejšima zvok potuje stisnjen z Opusom (16 kbit/s, govor pri 8 kHz) namesto PCM:\nmanj pasovne širine, popravljanje napak (FEC) in zapolnjevanje vrzeli ob izgubi paketa. S starejšimi\nrazličicami in s spletno stranjo ostane PCM pri 8 kHz; ni treba ničesar nastavljati.
+Audio verso il programma (il programma lo usa come INGRESSO)	Zvok proti programu (program ga uporablja kot VHOD)
+AUDIO · 8 kHz, 16 bit mono · modalità condivisa	ZVOK · 8 kHz, 16-bitni mono · skupni način
+automatico	samodejno
+Avvio…	Zagon…
+Avviso da ROS	Opozorilo SWR
+BANDE, PASSO E MEMORIE (dalla 0.3.0)\nBande da 160 m a 70 cm: un clic porta all'ultima frequenza usata su quella banda. Passo di sintonia da 1 Hz a\n25 kHz con ◀ ▶ (anche la rotella sopra i pulsanti). Memorie: «Salva…» le mette in questo PC oppure sul server,\ncomuni a tutti i client; «Vai» (o doppio clic) le richiama.	PASOVI, KORAK IN POMNILNIKI (od 0.3.0)\nPasovi od 160 m do 70 cm: en klik te postavi na zadnjo frekvenco, uporabljeno v tem pasu. Korak uglaševanja od 1 Hz do\n25 kHz z ◀ ▶ (tudi s kolescem nad gumboma). Pomnilniki: »Shrani…« jih shrani na ta PC ali na strežnik,\nskupne vsem odjemalcem; »Pojdi« (ali dvojni klik) jih prikliče.
+Benvenuto in IP-TRX-CTRL	Dobrodošli v IP-TRX-CTRL
+Blocco da ROS	Blokada SWR
+Blu	Modra
+blu	modra
+Boost oltre soglia %	Boost nad pragom %
+Brevi note tra chi opera e chi ascolta (anche dalla pagina web): «sono sui 40 m in FT8 fino alle 16:30», «dopo il net posso prenderla io?». Restano sul server per un'ora.	Kratka sporočila med operaterjem in poslušalci (tudi s spletne strani): »sem na 40 m v FT8 do 16:30«, »ga lahko po netu prevzamem jaz?«. Na strežniku ostanejo eno uro.
+Broker MQTT (uno per riga, host:porta)	Posredniki MQTT (eden na vrstico, gostitelj:vrata)
+c'è un operatore alla radio (trasmissione remota bloccata ancora 	ob radiu je operater (oddaja na daljavo blokirana še 
+C'è una sessione in corso: aggiornando, il programma si riavvia e il collegamento si interrompe per qualche secondo. Aggiorno adesso?	Seja je v teku: ob posodobitvi se program znova zažene in povezava se prekine za nekaj sekund. Posodobim zdaj?
+Cambia codice	Spremeni kodo
+cambio scheda…	menjava kartice…
+Cartella	Mapa
+CAT (keyer della radio, send_morse)	CAT (tipkalnik radia, send_morse)
+CAT del server non disponibile	CAT strežnika ni na voljo
+CAT non risponde: 	CAT ne odgovarja: 
+CAT ok · rigctld	CAT OK · rigctld
+CAT ok · TCI	CAT OK · TCI
+CAT VIA TCI (ExpertSDR, Thetis e altri SDR)\nImpostazioni › Radio (server) › Collegamento CAT: «TCI», con indirizzo e porta del programma della radio (di serie\n127.0.0.1 e 40001). Frequenze, modo, split, potenza, S-meter, potenza in uscita e ROS arrivano dal TCI; il PTT\n«CAT» diventa il PTT TCI e il testo CW parte con il keyer del programma della radio. Con «Audio della radio via\nTCI» anche l'audio di ricezione e trasmissione passa dal TCI: niente schede audio né cavi virtuali sul server.\nI programmi digitali del client funzionano come con Hamlib. Il pitch CW non arriva dal TCI: va regolato uguale\nnel programma e nella radio.\nFonti usate per il protocollo (confrontate tra loro; dove non concordano il programma legge i dati di ogni blocco):\n- Hamlib TCI Audio Sidechannel Protocol: intestazione audio di 64 byte, formati, TX_CHRONO\n  https://raw.githubusercontent.com/jfrancis42/hamlib-tci-sidecar/HEAD/PROTOCOL.md\n- JTDX, interfaccia TCI: tipi di flusso e comandi vfo, modulation, trx, split_enable, drive\n  https://deepwiki.com/jtdx-project/jtdx/4.1-tci-transceiver-interface\n- PE5JW, panoramica del protocollo TCI: comandi audio, sensori (rx_smeter, tx_sensors) e differenze tra programmi\n  https://github.com/pe5jw/tci-protocol-overview	CAT PREK TCI (ExpertSDR, Thetis in drugi SDR-ji)\nNastavitve › Radio (strežnik) › Povezava CAT: »TCI«, z naslovom in vrati programa radia (privzeto\n127.0.0.1 in 40001). Frekvence, način, split, moč, S-meter, izhodna moč in SWR pridejo iz TCI; PTT\n»CAT« postane PTT TCI, besedilo CW pa odda tipkalnik programa radia. Z možnostjo »Zvok radia prek\nTCI« gre tudi sprejemni in oddajni zvok prek TCI: brez zvočnih kartic in virtualnih kablov na strežniku.\nDigitalni programi odjemalca delujejo kot s Hamlibom. Višina tona CW ne pride iz TCI: enako jo nastavi\nv programu in v radiu.\nViri, uporabljeni za protokol (primerjani med seboj; kjer se ne ujemajo, program bere podatke vsakega bloka):\n- Hamlib TCI Audio Sidechannel Protocol: 64-bajtna glava zvoka, formati, TX_CHRONO\n  https://raw.githubusercontent.com/jfrancis42/hamlib-tci-sidecar/HEAD/PROTOCOL.md\n- JTDX, vmesnik TCI: vrste tokov in ukazi vfo, modulation, trx, split_enable, drive\n  https://deepwiki.com/jtdx-project/jtdx/4.1-tci-transceiver-interface\n- PE5JW, pregled protokola TCI: zvočni ukazi, senzorji (rx_smeter, tx_sensors) in razlike med programi\n  https://github.com/pe5jw/tci-protocol-overview
+CAVI creato il cavo virtuale 	KABLI ustvarjen virtualni kabel 
+cavi IP-TRX-CTRL RX (il programma ascolta da «Monitor of IP-TRX-CTRL RX») e TX (il programma trasmette su «IP-TRX-CTRL TX»)	kabla IP-TRX-CTRL RX (program posluša z »Monitor of IP-TRX-CTRL RX«) in TX (program oddaja na »IP-TRX-CTRL TX«)
+CAVI pactl non disponibile: 	KABLI pactl ni na voljo: 
+Cerco il server…	Iščem strežnik…
+CGNAT o doppio NAT	CGNAT ali dvojni NAT
+Chi ascolta sente anche l'operatore che trasmette (utile per i net; non nei modi dati e in CW)	Poslušalci slišijo tudi operaterja, ko oddaja (uporabno za nete; ne v podatkovnih načinih in v CW)
+Chiaro	Svetla
+chiaro	svetla
+Chiedi al router di aprire le porte IPv6 con PCP (RFC 6887)	Od usmerjevalnika zahtevaj odprtje vrat IPv6 s PCP (RFC 6887)
+Chiudi	Zapri
+Chiudi le Impostazioni: si apre la finestra con il numero di abbinamento per il nuovo client. I client già abbinati restano.	Zapri Nastavitve: odpre se okno s številko za seznanjanje novega odjemalca. Že seznanjeni odjemalci ostanejo.
+Chiudi le Impostazioni: si apre la finestra per il numero del nuovo server.	Zapri Nastavitve: odpre se okno za številko novega strežnika.
+Ci sono altre schede di rete attive (	Dejavne so še druge omrežne kartice (
+Ciclo delle porte: giro 	Cikel vrat: krog 
+Classico	Klasični
+Clic = sintonia sul punto · rotella = un passo di sintonia · linea rossa = frequenza di ricezione, fascia chiara = filtro	Klik = uglasitev na to točko · kolesce = en korak uglaševanja · rdeča črta = sprejemna frekvenca, svetli pas = filter
+Clic su un segnale nel campo del pitch = pitch su quel segnale · fuori dal pitch = finestra di decodifica in più · F1..F8 mandano le macro CW anche da questa scheda	Klik na signal v območju tona = ton na ta signal · zunaj območja = dodatno okno za dekodiranje · F1..F8 pošiljajo makre CW tudi s tega zavihka
+CLIENT\ncomando la radio da remoto	ODJEMALEC\nradio upravljam na daljavo
+CLIENT (OPERATORE REMOTO)	ODJEMALEC (ODDALJENI OPERATER)
+Client (operatore remoto)	Odjemalec (oddaljeni operater)
+Client abbinati (ognuno con la sua chiave; si collega uno per volta, gli altri trovano il server occupato)	Seznanjeni odjemalci (vsak s svojim ključem; povezuje se eden naenkrat, za druge je strežnik zaseden)
+CLIENT DIRETTO\nradio in rete (Icom, Kenwood), senza server	NEPOSREDNI ODJEMALEC\nomrežni radio (Icom, Kenwood), brez strežnika
+Client diretto (radio Icom o Kenwood in rete, senza server)	Neposredni odjemalec (omrežni radio Icom ali Kenwood, brez strežnika)
+Client diretto: dopo il riavvio apri le Impostazioni e scrivi indirizzo, utente e password della radio Icom nel riquadro «Radio Icom in rete».	Neposredni odjemalec: po ponovnem zagonu odpri Nastavitve in vpiši naslov, uporabnika in geslo radia Icom v okvir »Omrežni radio Icom«.
+codice 	koda 
+Codice accettato, mi collego…	Koda sprejeta, povezujem se…
+Codice di abbinamento errato.	Napačna koda za seznanjanje.
+Codice di riserva: il punto d'incontro non risponde, dettalo al client	Rezervna koda: zbirno mesto ne odgovarja, narekuj jo odjemalcu
+codice fisso	stalna koda
+Codice fisso del server, sempre valido: 	Stalna koda strežnika, vedno veljavna: 
+Codice non valido: controlla di averlo scritto bene.	Neveljavna koda: preveri, ali je pravilno vpisana.
+Codice sbagliato.	Napačna koda.
+Collegamento	Povezava
+collegamento a 	povezava z 
+Collegamento CAT	Povezava CAT
+collegamento chiuso durante lo scambio	povezava zaprta med izmenjavo
+collegamento diretto	neposredna povezava
+Collegamento diretto IPv6 quando entrambi i PC hanno IPv6 (passa anche il CGNAT)	Neposredna povezava IPv6, kadar imata oba PC-ja IPv6 (prehaja tudi CGNAT)
+Collegamento interrotto, riconnessione…	Povezava prekinjena, znova se povezujem…
+Collegato	Povezano
+collegato a 	povezano z 
+collegato al TS-890S 	povezano s TS-890S 
+Collegato alla radio (diretto)	Povezano z radiem (neposredno)
+Collegato da	Povezan od
+Colori	Barve
+COMANDI DELLA RADIO (dalla 0.3.0)\nNR, NB, NOTCH (notch automatico ANF), COMP (compressore della radio): acceso/spento. ATT e PRE: ogni clic passa al\nvalore successivo che la radio accetta, poi spento. AGC: veloce, medio, lento. SQL: squelch 0-100 %. Strumenti\nALC e Po accanto al ROS. Sono comandi standard di Hamlib: un pulsante grigio = la radio non lo fornisce.\nCon il CAT via TCI funzionano NR, NB, NOTCH e SQL.	UKAZI RADIA (od 0.3.0)\nNR, NB, NOTCH (samodejni notch ANF), COMP (kompresor radia): vklop/izklop. ATT in PRE: vsak klik preklopi na\nnaslednjo vrednost, ki jo radio sprejme, nato izklop. AGC: hiter, srednji, počasen. SQL: zapora šuma 0-100 %. Merilnika\nALC in Po ob SWR. To so standardni ukazi Hamlib: siv gumb = radio tega ne ponuja.\nS CAT prek TCI delujejo NR, NB, NOTCH in SQL.
+Comandi della radio (NR, NB, Notch, ATT, preamplificatore, AGC, compressore, squelch)	Ukazi radia (NR, NB, Notch, ATT, predojačevalnik, AGC, kompresor, zapora šuma)
+Comando non riuscito: 	Ukaz ni uspel: 
+Compressore 	Kompresor 
+Compressore del microfono della radio (COMP)	Kompresor mikrofona radia (COMP)
+Compressore del microfono della radio (Hamlib COMP)	Kompresor mikrofona radia (Hamlib COMP)
+Compressore off	Kompresor izklopljen
+Con IPv6 non c'è NAT: il server ascolta anche sul suo indirizzo IPv6 con le stesse porte e il client prova prima quello. Se il router non ha PCP, le due porte vanno permesse nel firewall IPv6 del router per questo PC; altrimenti si resta su IPv4 senza perdere tempo.	Pri IPv6 ni NAT: strežnik posluša tudi na svojem naslovu IPv6 z istimi vrati in odjemalec najprej poskusi tega. Če usmerjevalnik nima PCP, je treba ti vrati za ta PC dovoliti v požarnem zidu IPv6 usmerjevalnika; sicer se brez izgube časa ostane na IPv4.
+Conferma di amministratore annullata: la regola del firewall non è stata aggiunta.	Skrbniška potrditev preklicana: pravilo požarnega zidu ni bilo dodano.
+connessione rifiutata (nessun programma in ascolto su quella porta)	povezava zavrnjena (na teh vratih ne posluša noben program)
+Connetti	Poveži
+Consenti nel firewall di Windows	Dovoli v požarnem zidu sistema Windows
+Continua	Nadaljuj
+Contrasto	Kontrast
+Controlla se su GitHub c'è una versione nuova (all'avvio e ogni 6 ore)	Preveri, ali je na GitHubu nova različica (ob zagonu in vsakih 6 ur)
+Controllo (TCP)	Nadzor (TCP)
+Copia codice	Kopiraj kodo
+Copia l'elenco	Kopiraj seznam
+Copia nominativo	Kopiraj klicni znak
+Copia numero	Kopiraj številko
+Copia registro	Kopiraj dnevnik
+Corrispondente	Korespondent
+Cosa è successo, quando, cosa ti aspettavi (facoltativo)	Kaj se je zgodilo, kdaj, kaj si pričakoval (neobvezno)
+CTS (contatto con RTS)	CTS (stik z RTS)
+CW KEYER · 8 macro di testo	TIPKALNIK CW · 8 besedilnih makrov
+CW non trasmesso: 	CW ni oddan: 
+CW · cascata e decodifica	CW · slap in dekodiranje
+Da fuori casa questo server non è raggiungibile	Ta strežnik zunaj doma ni dosegljiv
+Dal browser di telefono, tablet o PC, senza installare niente. La pagina «Trova il server» (si salva qui sotto e si tiene come file) chiede l'indirizzo ai broker MQTT con il codice fisso: arriva cifrato. Da fuori casa il browser raggiunge il server con una VPN (Tailscale, WireGuard…) o con la porta aperta sul router; dietro CGNAT solo con la VPN. La prima volta il browser avvisa del certificato: si confronta l'impronta e si accetta. Sulla rete di casa la pagina si scarica anche da https://<indirizzo del server>:<porta>/trova-server.html.	Iz brskalnika telefona, tablice ali PC-ja, brez nameščanja. Stran »Najdi strežnik« (shraniš jo spodaj in hraniš kot datoteko) s stalno kodo vpraša posrednike MQTT za naslov: ta prispe šifriran. Zunaj doma brskalnik doseže strežnik prek VPN (Tailscale, WireGuard…) ali z vrati, odprtimi na usmerjevalniku; za CGNAT samo prek VPN. Prvič brskalnik opozori na potrdilo: primerjaj prstni odtis in ga sprejmi. V domačem omrežju lahko stran preneseš tudi s https://<naslov strežnika>:<vrata>/trova-server.html.
+dal client	od odjemalca
+dal server	od strežnika
+Dalla pagina web non si scambiano i ruoli.	S spletne strani vlog ni mogoče zamenjati.
+dBFS · tenuta	dBFS · zadrževanje
+DCD (contatto con DTR)	DCD (stik z DTR)
+Decodifica	Dekodiranje
+Decodifica · 	Dekodiranje · 
+DeepCW (rete neurale)	DeepCW (nevronska mreža)
+DeepCW non disponibile: 	DeepCW ni na voljo: 
+DeepCW: rete neurale (modello di deepcw-engine, basato su DeepCW di VE3NEA), legge il CW anche sotto il rumore; la larghezza diventa il campo della sintonia fine automatica. Classico: il decodificatore a soglia delle versioni precedenti (usa velocità e soglia).	DeepCW: nevronska mreža (model deepcw-engine, osnovan na DeepCW avtorja VE3NEA), bere CW tudi pod šumom; širina postane območje samodejne fine uglasitve. Klasični: pragovni dekodirnik prejšnjih različic (uporablja hitrost in prag).
+del server	strežnika
+Destinazione: radio remota, tramite il server (come in locale)	Cilj: oddaljeni radio, prek strežnika (kot lokalno)
+Detta questo numero a chi usa il client. Vale 10 minuti e una sola volta; non contiene l'indirizzo del server, che il client riceve cifrato. Dopo l'abbinamento chiavi, porte e riconnessioni sono automatiche.	Narekuj to številko uporabniku odjemalca. Velja 10 minut in samo enkrat; ne vsebuje naslova strežnika, ki ga odjemalec prejme šifriranega. Po seznanjanju so ključi, vrata in ponovne povezave samodejni.
+DIALOGO CON IL SERVER MQTT	POGOVOR S STREŽNIKOM MQTT
+Dichiaro che userò il programma per attività radioamatoriale, nel rispetto della mia licenza.	Izjavljam, da bom program uporabljal za radioamatersko dejavnost, v skladu s svojim dovoljenjem.
+DIGITALE 	DIGITALNO 
+DIGITALE audio avviato con pacat/parec	DIGITALNO zvok zagnan s pacat/parec
+DIGITALE audio avviato: 	DIGITALNO zvok zagnan: 
+DIRETTO	NEPOSREDNO
+disattivato	izklopljeno
+Disattivi la protezione ROS? Con il ROS alto la radio continuerà a trasmettere e lo stadio finale potrebbe danneggiarsi.	Izklopim zaščito SWR? Pri visokem SWR bo radio še naprej oddajal in končna stopnja se lahko poškoduje.
+Display X11 non raggiungibile	Zaslon X11 ni dosegljiv
+Dispositivo MIDI	Naprava MIDI
+dopo 	po 
+dove	kje
+DSR (contatto con DTR)	DSR (stik z DTR)
+Elimina	Izbriši
+Elimino la memoria «	Izbrišem pomnilnik »
+errore di rete 	omrežna napaka 
+Errore di rete: 	Omrežna napaka: 
+ERRORI E REGISTRI\nImpostazioni › «Apri cartella dati»: errori.log (errori imprevisti) e sessioni.log (collegamenti e abbinamento).\nWindows: %APPDATA%\IP-TRX-CTRL · Linux, Raspberry Pi e macOS: ~/.config/IP-TRX-CTRL	NAPAKE IN DNEVNIKI\nNastavitve › »Odpri mapo s podatki«: errori.log (nepričakovane napake) in sessioni.log (povezave in seznanjanje).\nWindows: %APPDATA%\IP-TRX-CTRL · Linux, Raspberry Pi in macOS: ~/.config/IP-TRX-CTRL
+es. 482 913 0571  oppure  4829 1305 7712	npr. 482 913 0571  ali  4829 1305 7712
+Esporta ADIF…	Izvozi ADIF…
+Esporta chiavi e registro per le autorità	Izvozi ključe in dnevnik za organe
+Esporta chiavi per le autorità	Izvozi ključe za organe
+Esporta il registro (ADIF)	Izvozi dnevnik (ADIF)
+Fatto: il firewall di Windows ora consente le connessioni in arrivo a IP-TRX-CTRL su tutte le reti.	Končano: požarni zid sistema Windows zdaj dovoljuje dohodne povezave za IP-TRX-CTRL v vseh omrežjih.
+File esportato. Conservalo in un luogo sicuro: chi lo possiede può decifrare il traffico.	Datoteka izvožena. Shrani jo na varno mesto: kdor jo ima, lahko dešifrira promet.
+File WAV	Datoteke WAV
+File WAV…	Datoteke WAV…
+filtrata: escono solo le porte 	filtrirano: ven gredo samo vrata 
+filtrata: non esce nessuna delle porte provate	filtrirano: nobena od preizkušenih vrat ne gredo ven
+filtro	filter
+Filtro radio: 	Filter radia: 
+Filtro radio: —	Filter radia: —
+FINESTRA PRINCIPALE	GLAVNO OKNO
+FINESTRA PRINCIPALE (dalla 0.3.0)\nPiù piccola: tre colonne in alto (radio · strumenti e PTT · l'altro PC), panadapter se attivo, schede in basso\n(Keyer, CW in modo CW, Audio, Collegamento). Reti, metodo PTT e schede audio del server sono riquadri richiudibili.\nBande, passo, comandi della radio, memorie, ALC, panadapter e controllo della versione nuova si nascondono da\nImpostazioni › Finestra principale.	GLAVNO OKNO (od 0.3.0)\nManjše: trije stolpci zgoraj (radio · merilniki in PTT · drugi PC), panadapter, če je vklopljen, zavihki spodaj\n(Tipkalnik, CW v načinu CW, Zvok, Povezava). Omrežja, način PTT in zvočne kartice strežnika so zložljivi okvirji.\nPasove, korak, ukaze radia, pomnilnike, ALC, panadapter in preverjanje nove različice skriješ v\nNastavitve › Glavno okno.
+FIREWALL regola non aggiunta (codice 	POŽARNI ZID pravilo ni dodano (koda 
+frequenza	frekvenca
+Frequenza della radio non disponibile: la memoria si salva con la radio collegata.	Frekvenca radia ni na voljo: pomnilnik se shrani, ko je radio povezan.
+Frequenza fuori dal campo dello scopio della radio	Frekvenca zunaj območja spektroskopa radia
+FUNZIONI DELLA 0.3.7 (prese da remoteAudio, PiRO, rustyrig, rigcontrol e CAESAR)\n- VOX (client): pulsante «VOX» accanto al PTT. Il PTT parte da solo quando parli e si rilascia dopo la tenuta.\n  Si accende solo con il pulsante ed è spento a ogni avvio. Soglia e tenuta in Impostazioni › VOX, squelch\n  vocale e registrazione. Serve la cuffia.\n- NR neurale (client): scheda Audio › «NR neurale». Rete neurale HamNoise (di e04, la stessa di PiRO) addestrata\n  su segnali HF, con un modello per la fonia (SSB, AM, FM) e uno per il CW; nei modi dati non agisce. Il valore\n  25-100 % dice quanto filtrare: con segnali deboli un valore più basso lascia passare più segnale. ~60 ms di ritardo.\n- Squelch vocale (client): scheda Audio › «Squelch vocale». In SSB, AM e FM toglie il fruscio tra un intervento e\n  l'altro: apre quando riconosce una voce, non con portanti, toni CW o scariche. Nessuna soglia da regolare.\n- Registrazione: scheda Audio › «● Registra» salva un WAV (8 kHz) con ricezione e trasmissione nella cartella\n  «registrazioni»; con l'opzione «Registra l'audio di ogni QSO» parte da sola quando scrivi un nominativo nel\n  Registro e si chiude con «Registra», con il nominativo nel nome del file.\n- Note: scheda «Note». Brevi messaggi tra chi opera e chi ascolta, anche dalla pagina web; restano un'ora.\n- Ascolto della trasmissione: chi è in solo ascolto sente anche l'operatore quando trasmette (net); si toglie in\n  Impostazioni › Sicurezza in trasmissione (server). Non nei modi dati e in CW.\n- Bitrate Opus: da 8 a 32 kbit/s in Impostazioni (16 di serie).\n- IPv6 diretto: se server e client hanno IPv6 pubblico il client prova prima IPv6 (niente NAT, passa il CGNAT).\n  Il server chiede al router con PCP di lasciar passare le sue porte; senza PCP vanno permesse a mano nel firewall\n  IPv6 del router. Se IPv6 non risponde si resta su IPv4.\n- Server senza finestra: «IP-TRX-CTRL --senza-finestra» avvia il server con le impostazioni salvate (Raspberry Pi\n  senza schermo). Con il pacchetto .deb: sudo systemctl enable --now ip-trx-ctrl-server@NOMEUTENTE\n- WinKeyer per i programmi di log (client): Impostazioni › WinKeyer. N1MM, DXLog, TR4W, Win-Test, QLog vedono un\n  WinKeyer e il loro CW parte dalla radio. Windows: coppia di porte com0com; Linux e Mac: porta «virtuale».	FUNKCIJE RAZLIČICE 0.3.7 (povzete po remoteAudio, PiRO, rustyrig, rigcontrol in CAESAR)\n- VOX (odjemalec): gumb »VOX« ob PTT. PTT se sproži sam, ko govoriš, in se sprosti po času zadrževanja.\n  Vklopi se samo z gumbom in je ob vsakem zagonu izklopljen. Prag in zadrževanje v Nastavitve › VOX, govorna\n  zapora šuma in snemanje. Potrebne so slušalke.\n- Nevronski NR (odjemalec): zavihek Zvok › »Nevronski NR«. Nevronska mreža HamNoise (avtor e04, ista kot v PiRO), naučena\n  na signalih HF, z enim modelom za fonijo (SSB, AM, FM) in enim za CW; v podatkovnih načinih ne deluje. Vrednost\n  25-100 % pove, koliko filtrirati: pri šibkih signalih nižja vrednost prepusti več signala. ~60 ms zakasnitve.\n- Govorna zapora šuma (odjemalec): zavihek Zvok › »Govorna zapora šuma«. V SSB, AM in FM odstrani šumenje med eno oddajo in\n  naslednjo: odpre se, ko prepozna glas, ne pa pri nosilcih, tonih CW ali praskih. Praga ni treba nastavljati.\n- Snemanje: zavihek Zvok › »● Snemaj« shrani WAV (8 kHz) s sprejemom in oddajo v mapo\n  »registrazioni«; z možnostjo »Posnemi zvok vsake zveze« se začne samo, ko vpišeš klicni znak v\n  Dnevnik, in se konča z »Vpiši«, s klicnim znakom v imenu datoteke.\n- Zapiski: zavihek »Zapiski«. Kratka sporočila med operaterjem in poslušalci, tudi s spletne strani; ostanejo eno uro.\n- Poslušanje oddaje: kdor samo posluša, sliši tudi operaterja, ko oddaja (net); izklopiš v\n  Nastavitve › Varnost pri oddaji (strežnik). Ne v podatkovnih načinih in v CW.\n- Bitna hitrost Opus: od 8 do 32 kbit/s v Nastavitvah (privzeto 16).\n- Neposredni IPv6: če imata strežnik in odjemalec javni IPv6, odjemalec najprej poskusi IPv6 (brez NAT, prehaja CGNAT).\n  Strežnik s PCP prosi usmerjevalnik, naj prepusti njegova vrata; brez PCP jih je treba ročno dovoliti v požarnem zidu\n  IPv6 usmerjevalnika. Če IPv6 ne odgovori, se ostane na IPv4.\n- Strežnik brez okna: »IP-TRX-CTRL --senza-finestra« zažene strežnik s shranjenimi nastavitvami (Raspberry Pi\n  brez zaslona). S paketom .deb: sudo systemctl enable --now ip-trx-ctrl-server@UPORABNIK\n- WinKeyer za programe za dnevnik (odjemalec): Nastavitve › WinKeyer. N1MM, DXLog, TR4W, Win-Test, QLog vidijo\n  WinKeyer in njihov CW odda radio. Windows: par vrat com0com; Linux in Mac: »virtualna« vrata.
+Genero un codice fisso nuovo? Quello attuale smette subito di valere; i client già abbinati restano.	Ustvarim novo stalno kodo? Trenutna takoj preneha veljati; že seznanjeni odjemalci ostanejo.
+Giù di un passo (anche la rotella sul pulsante)	Korak navzdol (tudi s kolescem na gumbu)
+Guadagno TX della radio	Ojačenje TX radia
+Hamlib (porta seriale o rete)	Hamlib (serijska vrata ali omrežje)
+Hamlib non incluso: imposta il percorso di rigctld.exe nelle Impostazioni.	Hamlib ni priložen: v Nastavitvah nastavi pot do rigctld.exe.
+Hamlib non trovato: installalo con «brew install hamlib» oppure imposta il percorso di rigctld.	Hamlib ni najden: namesti ga z »brew install hamlib« ali nastavi pot do rigctld.
+Ho capito	Razumem
+I client che si abbinano con il codice fisso partono in solo ascolto	Odjemalci, ki se seznanijo s stalno kodo, začnejo samo s poslušanjem
+i VFO	VFO-jev
+Icom in rete · 	Omrežni Icom · 
+Icom in rete: attendo il collegamento alla radio	Omrežni Icom: čakam na povezavo z radiem
+ICOM LAN la radio risponde all'indirizzo CI-V 	ICOM LAN radio odgovarja na naslovu CI-V 
+Icom LAN · audio della radio	Icom LAN · zvok radia
+Il browser parte in solo ascolto (poi si abilita nell'elenco dei client)	Brskalnik začne samo s poslušanjem (potem ga omogočiš na seznamu odjemalcev)
+Il CAT passa dal TCI: il panadapter usa il flusso IQ del programma della radio (ExpertSDR, Thetis…), senza altre impostazioni.	CAT gre prek TCI: panadapter uporablja tok IQ programa radia (ExpertSDR, Thetis…), brez drugih nastavitev.
+il client	odjemalec
+Il client funziona lo stesso se il server ha le porte aperte; senza UPnP però non può proporre le sue porte quando quelle del server non bastano.\n\n	Odjemalec vseeno deluje, če ima strežnik odprta vrata; brez UPnP pa ne more ponuditi svojih vrat, kadar vrata strežnika ne zadoščajo.\n\n
+Il client ha cambiato le schede audio: ingresso «	Odjemalec je zamenjal zvočne kartice: vhod »
+Il client le propone al server per il collegamento inverso (il server si collega a questo PC).	Odjemalec jih ponudi strežniku za obratno povezavo (strežnik se poveže s tem PC-jem).
+il codice di abbinamento non corrisponde	koda za seznanjanje se ne ujema
+Il codice fisso (12 cifre) vale finché non lo cambi o non disattivi l'opzione: chi lo riceve si abbina quando vuole, anche dopo giorni, e poi entra nell'elenco dei client. È comodo ma meno sicuro del numero temporaneo: chi lo scopre può abbinarsi. Dallo solo a persone fidate, cambialo se è circolato troppo e togli dall'elenco i client che non devono più entrare. Cambiare il codice non toglie l'accesso ai client già abbinati.	Stalna koda (12 števk) velja, dokler je ne spremeniš ali ne izklopiš možnosti: kdor jo prejme, se seznani, kadar želi, tudi čez več dni, in se nato pojavi na seznamu odjemalcev. Je priročna, a manj varna od začasne številke: kdor jo odkrije, se lahko seznani. Daj jo samo zaupanja vrednim osebam, spremeni jo, če je preveč zaokrožila, in s seznama odstrani odjemalce, ki ne smejo več vstopati. Sprememba kode ne odvzame dostopa že seznanjenim odjemalcem.
+Il comando non è partito.	Ukaz se ni zagnal.
+Il controllo legge la pagina pubblica delle release (api.github.com) e scarica il pacchetto da GitHub, senza account: GitHub vede l'indirizzo IP di chi chiede, come per qualunque pagina web. Nient'altro viene mandato. Impostazioni, chiavi e abbinamenti non si toccano.	Preverjanje prebere javno stran z izdajami (api.github.com) in prenese paket z GitHuba, brez računa: GitHub vidi naslov IP tistega, ki sprašuje, kot pri vsaki spletni strani. Nič drugega se ne pošlje. Nastavitve, ključi in seznanitve ostanejo nedotaknjeni.
+Il dettaglio è nel registro sessioni.log (Impostazioni › Apri cartella dati). Guida: Aiuto › Porte e collegamento.	Podrobnosti so v dnevniku sessioni.log (Nastavitve › Odpri mapo s podatki). Vodnik: Pomoč › Vrata in povezava.
+Il firewall non ha accettato la regola: prova da Sicurezza di Windows › Firewall e protezione rete › Consenti app attraverso il firewall.	Požarni zid ni sprejel pravila: poskusi v Varnost sistema Windows › Požarni zid in zaščita omrežja › Dovoli aplikaciji skozi požarni zid.
+Il LED verde «UPnP» in alto lampeggia finché il router continua a rispondere (controllo ogni 60 secondi).	Zelena lučka LED »UPnP« zgoraj utripa, dokler usmerjevalnik odgovarja (preverjanje vsakih 60 sekund).
+Il manipolatore è su questo PC e manda al server i tempi del tasto, come il tasto verticale sulla seriale: il server li ripete con il ritardo fisso impostato qui sopra. Con il tasto in modo tastiera i tasti Ctrl non servono ad altro in questa finestra. Anche nella pagina web funzionano il modo tastiera e il MIDI (Chrome, Edge).	Tipkalo je na tem PC-ju in strežniku pošilja čase tipkanja, kot ročni taster na serijskih vratih: strežnik jih ponovi s stalno zakasnitvijo, nastavljeno zgoraj. S tasterjem v načinu tipkovnice tipke Ctrl v tem oknu nimajo druge funkcije. Način tipkovnice in MIDI delujeta tudi na spletni strani (Chrome, Edge).
+Il mio locatore	Moj lokator
+Il numero è scaduto (vale 10 minuti): premi Riprova per averne uno nuovo.	Številka je potekla (velja 10 minut): pritisni Poskusi znova za novo.
+Il peer ha rifiutato lo scambio dei ruoli.	Druga stran je zavrnila zamenjavo vlog.
+Il programma continua a riprovare da solo. Intanto puoi chiedere a chi sta al server il codice di riserva.	Program sam poskuša naprej. Medtem lahko osebo ob strežniku prosiš za rezervno kodo.
+Il programma ha tolto il PTT	Program je izklopil PTT
+Il programma si riavvia con il nuovo ruolo.	Program se znova zažene z novo vlogo.
+Il rapporto raccoglie versione, sistema, impostazioni principali (senza chiavi né codici) e gli ultimi registri errori.log e sessioni.log. Gli indirizzi IP pubblici diventano [IP-1], [IP-2]…; restano solo gli indirizzi di rete locale. Prima di allegarlo puoi aprirlo e leggerlo.	Poročilo zbere različico, sistem, glavne nastavitve (brez ključev in kod) ter zadnja dnevnika errori.log in sessioni.log. Javni naslovi IP postanejo [IP-1], [IP-2]…; ostanejo samo naslovi lokalnega omrežja. Preden ga priložiš, ga lahko odpreš in prebereš.
+Il registro si apre con il pulsante «Registro» in alto. Frequenza, banda, modo e orari si prendono dalla radio; il file ADIF esportato va bene per LoTW, QRZ e Club Log. Porta 2237 = quella di WSJT-X: se WSJT-X è aperto sullo stesso PC, nel programma di log aggiungi una seconda porta o usa l'inoltro (multicast 224.0.0.1).	Dnevnik se odpre z gumbom »Dnevnik« zgoraj. Frekvenca, pas, način in časi se vzamejo iz radia; izvožena datoteka ADIF je primerna za LoTW, QRZ in Club Log. Vrata 2237 = vrata programa WSJT-X: če je WSJT-X odprt na istem PC-ju, v programu za dnevnik dodaj druga vrata ali uporabi posredovanje (multicast 224.0.0.1).
+Il registro viene salvato anche nel log delle sessioni.	Dnevnik se shrani tudi v dnevnik sej.
+Il registro è il file registro.adi nella cartella dei dati del programma.	Dnevnik je datoteka registro.adi v mapi s podatki programa.
+Il ROS ha raggiunto 	SWR je dosegel 
+il router del server non accetta altre porte	usmerjevalnik strežnika ne sprejme drugih vrat
+Il router di questo PC non risponde con UPnP, quindi le porte non sono state aperte.	Usmerjevalnik tega PC-ja ne odgovarja na UPnP, zato vrata niso bila odprta.
+il router di questo PC non risponde con UPnP: uso porte del PC, che funzionano solo con DMZ o inoltro manuale. Per inoltrarle a mano scegli due porte fisse in Impostazioni › PORTE APERTE SUL ROUTER	usmerjevalnik tega PC-ja ne odgovarja na UPnP: uporabljam vrata PC-ja, ki delujejo samo z DMZ ali ročnim posredovanjem. Za ročno posredovanje izberi dvoje stalnih vrat v Nastavitve › VRATA, ODPRTA NA USMERJEVALNIKU
+Il router ha accettato le porte con UPnP, ma da internet non si entra	Usmerjevalnik je sprejel vrata z UPnP, vendar z interneta ni mogoče vstopiti
+il router non ha aperto la nuova porta audio (	usmerjevalnik ni odprl novih zvočnih vrat (
+il router non ha aperto porte raggiungibili da internet (	usmerjevalnik ni odprl vrat, dosegljivih z interneta (
+il router non può aprire la porta (in uso o politica)	usmerjevalnik ne more odpreti vrat (v uporabi ali pravilnik)
+il router non risponde a PCP	usmerjevalnik ne odgovarja na PCP
+il router non risponde con UPnP (	usmerjevalnik ne odgovarja na UPnP (
+il router non risponde più a UPnP: ricomincio la ricerca	usmerjevalnik ne odgovarja več na UPnP: znova začenjam iskanje
+il router rifiuta le porte con 	usmerjevalnik zavrača vrata z 
+Il router risponde con 	Usmerjevalnik odgovarja z 
+il server	strežnik
+Il server ha tolto il PTT	Strežnik je izklopil PTT
+Il server le usa al posto delle porte automatiche, che cambiano a ogni avvio.	Strežnik jih uporablja namesto samodejnih vrat, ki se spremenijo ob vsakem zagonu.
+Il server sta preparando l'accesso: riprova tra qualche secondo.	Strežnik pripravlja dostop: poskusi znova čez nekaj sekund.
+il server ti ha impostato in solo ascolto	strežnik ti je nastavil samo poslušanje
+Il server userà porte locali: vanno bene dalla stessa rete locale, oppure da fuori con una DMZ o un inoltro manuale sul router.\n\n	Strežnik bo uporabljal lokalna vrata: primerna so iz istega lokalnega omrežja ali od zunaj z DMZ ali ročnim posredovanjem na usmerjevalniku.\n\n
+il server è dietro CGNAT o un firewall e il router di questo PC non apre porte con UPnP	strežnik je za CGNAT ali požarnim zidom, usmerjevalnik tega PC-ja pa ne odpira vrat z UPnP
+il server è dietro CGNAT o un firewall e nemmeno le porte di questo PC sono raggiungibili da internet (anche qui CGNAT o firewall)	strežnik je za CGNAT ali požarnim zidom in tudi vrata tega PC-ja niso dosegljiva z interneta (tudi tukaj CGNAT ali požarni zid)
+Il server è occupato: è collegato 	Strežnik je zaseden, povezan je 
+Il tuo operatore sembra usare il CGNAT: il server potrebbe non essere raggiungibile da internet.	Tvoj operater verjetno uporablja CGNAT: strežnik morda ne bo dosegljiv z interneta.
+Impossibile aprire l'ingresso audio	Zvočnega vhoda ni mogoče odpreti
+Impossibile aprire l'uscita audio	Zvočnega izhoda ni mogoče odpreti
+Imposta	Nastavi
+Impostazioni	Nastavitve
+Impronta dell'abbinamento	Prstni odtis seznanitve
+in ascolto su HTTPS porta 	poslušam na HTTPS, vrata 
+in ascolto su ws://127.0.0.1:	poslušam na ws://127.0.0.1:
+In attesa dei dati del panadapter…	Čakam na podatke panadapterja…
+In attesa del client	Čakam na odjemalca
+In attesa del client…	Čakam na odjemalca…
+In attesa dell'abbinamento	Čakam na seznanjanje
+In avvio…	Zagon…
+In questo PC	Na tem PC-ju
+In SSB gli stessi tasti tornano messaggi WAV	V SSB iste tipke spet pošiljajo sporočila WAV
+In SSB, AM e FM toglie il fruscio tra un intervento e l'altro: apre solo quando sente una voce, non con portanti o scariche.	V SSB, AM in FM odstrani šumenje med eno oddajo in naslednjo: odpre se samo, ko zazna glas, ne pa pri nosilcih ali praskih.
+IN TRASMISSIONE	ODDAJA
+In trasmissione da 	Oddaja traja 
+In trasmissione non cambio 	Med oddajo ne spreminjam 
+Indirizzo	Naslov
+indirizzo annunciato dalla radio	naslov, ki ga sporoča radio
+Indirizzo del programma della radio (TCI)	Naslov programa radia (TCI)
+indirizzo dell'IC-7300	naslov IC-7300
+indirizzo dell'IC-7300MK2	naslov IC-7300MK2
+Indirizzo della radio	Naslov radia
+indirizzo di fabbrica	tovarniški naslov
+indirizzo pubblico	javni naslov
+Informazioni e licenze	Informacije in licence
+Ingresso del PTT	Vhod PTT
+Ingresso del tasto CW	Vhod tasterja CW
+ingresso seriale	serijski vhod
+Ingresso: audio RX della radio (va al client)	Vhod: zvok RX radia (gre k odjemalcu)
+Inserisci il nominativo.	Vpiši klicni znak.
+installato come Flatpak: per aggiornarlo scarica il file .flatpak nuovo dalla pagina delle versioni e installalo con «flatpak install --user ./IP-TRX-CTRL-…flatpak» (o aprilo con un doppio clic)	nameščeno kot Flatpak: za posodobitev prenesi novo datoteko .flatpak s strani z različicami in jo namesti s »flatpak install --user ./IP-TRX-CTRL-…flatpak« (ali jo odpri z dvojnim klikom)
+installato con il gestore dei pacchetti del sistema: per aggiornarlo installa il pacchetto nuovo allo stesso modo	nameščeno z upraviteljem paketov sistema: za posodobitev na enak način namesti novi paket
+installato con il pacchetto di Slackware: per aggiornarlo scarica il .txz nuovo e installalo da root con «upgradepkg ip-trx-ctrl-…txz»	nameščeno s paketom Slackware: za posodobitev prenesi novi .txz in ga kot root namesti z »upgradepkg ip-trx-ctrl-…txz«
+Installazione di IP-TRX-CTRL 	Namestitev IP-TRX-CTRL 
+Intensità	Intenzivnost
+Intensità cascata	Intenzivnost slapa
+Interrotto	Prekinjeno
+Inverti ruoli	Zamenjaj vlogi
+Invia	Pošlji
+Invio ai programmi di log spento: si accende in Impostazioni › REGISTRO DEI QSO.	Pošiljanje programom za dnevnik je izklopljeno: vklopiš ga v Nastavitve › DNEVNIK ZVEZ.
+Invio CW (testo delle macro dal client)	Pošiljanje CW (besedilo makrov od odjemalca)
+IP pubblico non verificabile dai servizi esterni	Javnega IP-ja zunanje storitve ne morejo preveriti
+IP pubblico visto da internet: 	Javni IP, viden z interneta: 
+IP server	IP strežnika
+IP-TRX-CTRL abbinamento	IP-TRX-CTRL seznanjanje
+IP-TRX-CTRL abbinamento client	IP-TRX-CTRL seznanjanje odjemalca
+IP-TRX-CTRL azzurra	IP-TRX-CTRL svetlo modra
+IP-TRX-CTRL pagina web	IP-TRX-CTRL spletna stran
+IP-TRX-CTRL · prima configurazione	IP-TRX-CTRL · prva nastavitev
+IP-TRX-CTRL · protezione ROS	IP-TRX-CTRL · zaščita SWR
+IP-TRX-CTRL · versioni	IP-TRX-CTRL · različice
+IP-TRX-CTRL – GUIDA RAPIDA	IP-TRX-CTRL – HITRI VODNIK
+IP-TRX-CTRL.app è in una cartella in cui non puoi scrivere (o è ancora dentro il .dmg): spostalo in Applicazioni	IP-TRX-CTRL.app je v mapi, v katero ne moreš pisati (ali še vedno v .dmg): premakni ga v Aplikacije
+IPv4 sì (	IPv4 da (
+IPv6 solo locale (	IPv6 samo lokalno (
+IPv6 sì (	IPv6 da (
+Jitter buffer (pre-riempimento): 	Medpomnilnik jitter (predpolnjenje): 
+KEYER (solo client)\nSSB: F1..F8 trasmettono messaggi WAV (pulsante «File WAV…»). Filtro, compressore e volume come in WavPTT.\nCW: F1..F8 trasmettono testi in CW con il keyer interno della radio (pulsante «Macro…»).\nVariabili: {MYCALL} {CALL} {NR} {RST}. Ctrl+Alt+F1..F8 funzionano anche da altri programmi. Esc interrompe.	TIPKALNIK (samo odjemalec)\nSSB: F1..F8 oddajajo sporočila WAV (gumb »Datoteke WAV…«). Filter, kompresor in glasnost kot v WavPTT.\nCW: F1..F8 oddajajo besedila v CW z notranjim tipkalnikom radia (gumb »Makro…«).\nSpremenljivke: {MYCALL} {CALL} {NR} {RST}. Ctrl+Alt+F1..F8 delujejo tudi iz drugih programov. Esc prekine.
+keyer della radio via CAT	tipkalnik radia prek CAT
+l'altro PC chiede di tornare a TCP	drugi PC prosi za vrnitev na TCP
+L'altro PC ha una versione più vecchia	Drugi PC ima starejšo različico
+l'altro PC riceve su UDP	drugi PC sprejema prek UDP
+l'operatore si è scollegato: il primo che si ricollega trasmette	operater je prekinil povezavo: oddaja prvi, ki se znova poveže
+l'UPnP l'ha dato un altro apparecchio della rete (	UPnP je dala druga naprava v omrežju (
+la cartella del programma (	mapa programa (
+La chiave del server «	Ključa strežnika »
+la frequenza del VFO B	frekvence VFO B
+la porta CW coincide con quella del CAT (aperta da rigctld): il CW viene inviato via CAT; scegli la seconda porta seriale della radio o un adattatore	vrata CW so ista kot vrata CAT (odprl jih je rigctld): CW se pošilja prek CAT; izberi druga serijska vrata radia ali adapter
+la radio accetta il collegamento, accesso in corso…	radio sprejema povezavo, prijava poteka…
+la radio concede CI-V e audio, apertura dei flussi…	radio dovoljuje CI-V in zvok, odpiram tokova…
+la radio ha chiuso i flussi di CI-V e audio	radio je zaprl tokova CI-V in zvoka
+la radio ha chiuso il collegamento	radio je zaprl povezavo
+la radio ha chiuso la sessione: mi ricollego	radio je zaprl sejo: znova se povezujem
+la radio ha rifiutato il rinnovo dell'accesso: mi ricollego	radio je zavrnil podaljšanje dostopa: znova se povezujem
+la radio ha tolto CI-V e audio (un altro programma?): mi ricollego	radio je odvzel CI-V in zvok (drug program?): znova se povezujem
+La radio non accetta testo CW via CAT (send_morse)	Radio ne sprejema besedila CW prek CAT (send_morse)
+La radio non risponde su nessuna porta: controlla cavo, alimentazione e impostazioni CI-V/CAT.	Radio ne odgovarja na nobenih vratih: preveri kabel, napajanje in nastavitve CI-V/CAT.
+la radio rifiuta il collegamento: un altro programma (ARCP-890, wfview…) è già collegato, o KNS è spento nel menu	radio zavrača povezavo: drug program (ARCP-890, wfview…) je že povezan ali pa je KNS v meniju izklopljen
+la radio risponde ma non dà l'identificativo	radio odgovarja, vendar ne sporoči identifikatorja
+la radio risponde, accesso in corso…	radio odgovarja, prijava poteka…
+la radio risponde, identificativo 	radio odgovarja, identifikator 
+La radio è collegata in rete (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705…; Kenwood TS-890S): niente cavi USB al PC	Radio je povezan v omrežje (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705…; Kenwood TS-890S): brez kablov USB do PC-ja
+la radio è in uso da 	radio uporablja 
+La rete di Windows è impostata come «Pubblica»: Windows blocca le risposte del router. Impostazioni › Rete e Internet › proprietà della rete › scegli «Privata», poi riavvia il programma.	Omrežje Windows je nastavljeno kot »Javno«: Windows blokira odgovore usmerjevalnika. Nastavitve › Omrežje in internet › lastnosti omrežja › izberi »Zasebno«, nato znova zaženi program.
+LAN Icom	Icom LAN
+Larghezza	Širina
+Lascia bloccata	Pusti blokirano
+Latenza	Zakasnitev
+Le impostazioni valgono sul server (è lui che misura il ROS e blocca la trasmissione): vengono mandate al server al salvataggio.	Nastavitve veljajo na strežniku (ta meri SWR in blokira oddajo): ob shranjevanju se pošljejo strežniku.
+Le impostazioni valgono sul server. Per cambiarle da qui collega il client a un server 0.2.4 o successivo con la radio in funzione.	Nastavitve veljajo na strežniku. Če jih želiš spremeniti od tukaj, poveži odjemalca s strežnikom 0.2.4 ali novejšim, pri katerem radio deluje.
+Le memorie del server le cambia solo un client che può trasmettere (	Pomnilnike strežnika lahko spreminja samo odjemalec, ki sme oddajati (
+Le parti nuove si possono nascondere per tenere la finestra più piccola.	Nove dele lahko skriješ, da je okno manjše.
+Leggi dalla radio	Preberi iz radia
+Leggo l'elenco delle radio da Hamlib…	Berem seznam radiev iz Hamliba…
+libX11 non disponibile: 	libX11 ni na voljo: 
+Linux / Raspberry: il programma crea da solo due cavi (IP-TRX-CTRL RX e TX) con pactl.	Linux / Raspberry: program sam ustvari dva kabla (IP-TRX-CTRL RX in TX) s pactl.
+Livello	Raven
+Livello audio ricevuto dal client	Raven zvoka, prejetega od odjemalca
+Livello audio ricevuto dal server	Raven zvoka, prejetega od strežnika
+Livello audio ricevuto dalla radio	Raven zvoka, prejetega iz radia
+Livello Hamlib per il guadagno TX (es. MICGAIN)	Raven Hamlib za ojačenje TX (npr. MICGAIN)
+lo split	splita
+Locatore	Lokator
+Macro CW (F1 – F8)	Makri CW (F1 – F8)
+Manda ogni QSO ai programmi di log con il protocollo UDP di WSJT-X (GridTracker, JTAlert, Log4OM, N1MM…)	Pošlji vsako zvezo programom za dnevnik s protokolom UDP programa WSJT-X (GridTracker, JTAlert, Log4OM, N1MM…)
+manipolatore CW	tipkalo CW
+Manipolatore iambico, modo A	Iambično tipkalo, način A
+Manipolatore iambico, modo B	Iambično tipkalo, način B
+Memorie	Pomnilniki
+Memorie (di questo PC e del server)	Pomnilniki (tega PC-ja in strežnika)
+Memorie WAV (F1 – F8)	Pomnilniki WAV (F1 – F8)
+messaggio di controllo 	nadzorno sporočilo 
+metodo non permesso	metoda ni dovoljena
+Metodo PTT e CW	Način PTT in CW
+Metti mute	Utišaj
+Mi scollego da «	Prekinem povezavo z »
+Microfono (verso la radio)	Mikrofon (proti radiu)
+Microfono non disponibile (permesso negato?)	Mikrofon ni na voljo (dovoljenje zavrnjeno?)
+MIDI non disponibile sul Mac: usa il modo tastiera. 	MIDI na Macu ni na voljo: uporabi način tipkovnice. 
+minuti	minut
+Mio IP	Moj IP
+Mio IP (client)	Moj IP (odjemalec)
+Mio nominativo	Moj klicni znak
+Modello (Hamlib)	Model (Hamlib)
+modello e indirizzo dell'IC-7300	model in naslov IC-7300
+modo	način
+MODO CW\nCascata 0-2000 Hz e decodificatore sul pitch (200-1000 Hz, letto dalla radio). Clic su un segnale nella fascia\ndel pitch per spostare il pitch; clic fuori dalla fascia per aprire una finestra di decodifica in più.\nDecodifica (dalla 0.3.9): «DeepCW (rete neurale)» o «Classico». DeepCW è la rete di deepcw-engine (e04, MIT)\nriscritta in C#: ascolta 25 Hz attorno al segnale e legge anche segnali sotto il rumore; il testo esce con 2-3\nsecondi di ritardo, quando è sicuro. La «Larghezza» diventa il campo in cui la sintonia fine automatica\ncerca il segnale (±25-100 Hz). Il Classico usa soglia e velocità RX come prima.	NAČIN CW\nSlap 0-2000 Hz in dekodirnik na tonu (200-1000 Hz, prebranem iz radia). Klikni signal v pasu\ntona, da premakneš ton; klikni zunaj pasu, da odpreš dodatno okno za dekodiranje.\nDekodiranje (od 0.3.9): »DeepCW (nevronska mreža)« ali »Klasični«. DeepCW je mreža deepcw-engine (e04, MIT),\nna novo napisana v C#: posluša 25 Hz okoli signala in bere tudi signale pod šumom; besedilo se izpiše z 2-3\nsekundami zamude, ko je zanesljivo. »Širina« postane območje, v katerem samodejna fina uglasitev\nišče signal (±25-100 Hz). Klasični uporablja prag in hitrost RX kot prej.
+MODO CW: FILTRO E CASCATA\nEntrando in CW il programma chiede alla radio il filtro largo (3000 Hz di serie, scelta 1200-3600 Hz) così la\ncascata mostra tutta la banda 0-2000 Hz; togli «Filtro largo» per tornare al filtro stretto. Il cursore\n«Intensità» abbassa il colore del rumore e fa risaltare i segnali; dalla 0.3.9, come in SkyRoof di VE3NEA, ci\nsono anche «Contrasto» e «Colori» (le tavolozze di SkyRoof, valide anche per il panadapter), ogni riga è riferita\nal suo rumore e i segnali stretti non spariscono quando la cascata è bassa. Dalla 0.2.5 la cascata scorre 3 volte più\nveloce (una colonna ogni 21 ms circa, circa 14 secondi visibili). A destra lo scostamento dal pitch (000 sul\npitch), a sinistra la QRG reale dei segnali; col mouse sulla cascata si legge la QRG precisa del punto.	NAČIN CW: FILTER IN SLAP\nOb vstopu v CW program od radia zahteva širok filter (privzeto 3000 Hz, izbira 1200-3600 Hz), tako da\nslap prikaže ves pas 0-2000 Hz; počisti »Širok filter« za vrnitev na ozki filter. Drsnik\n»Intenzivnost« zniža barvo šuma in poudari signale; od 0.3.9 sta, kot v SkyRoof avtorja VE3NEA, na voljo\ntudi »Kontrast« in »Barve« (palete SkyRoof, veljajo tudi za panadapter), vsaka vrstica se nanaša\nna svoj šum in ozki signali ne izginejo, ko je slap nizek. Od 0.2.5 slap teče 3-krat\nhitreje (en stolpec na približno 21 ms, vidnih je približno 14 sekund). Desno odmik od tona (000 na\ntonu), levo dejanska QRG signalov; z miško na slapu prebereš natančno QRG točke.
+Mute / inibizione: 	Utišanje / blokada: 
+Mute / inibizione: —	Utišanje / blokada: —
+Mute dell'ingresso audio del server tolto in automatico.	Utišanje zvočnega vhoda strežnika samodejno odstranjeno.
+Mute dell'uscita audio del server tolto in automatico.	Utišanje zvočnega izhoda strežnika samodejno odstranjeno.
+Nel menu della radio: Set › Network › Network Control ON, e un utente in Network User1 (nome e password, al massimo 16 caratteri; IC-705: anche Wi-Fi o rete LAN attiva e collegata). Il programma parla con la radio come RS-BA1, wfview e Hamlib: tre porte UDP (controllo 50001, poi CI-V e audio sulle porte che la radio assegna), audio LPCM 16 bit a 48 kHz ricampionato a 8 kHz. Radio previste: IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705, IC-905. Lascia il modello su «Automatico»: il programma riconosce da solo la radio (dal nome con cui si presenta in rete e dall'identificativo che dà al comando CI-V 19 00) e trova l'indirizzo CI-V che risponde, anche se cambiato nel menu. Kenwood TS-890S: menu KNS acceso con un utente (fino a 32 caratteri), porta 60000; il programma accede con KNS (CAT su TCP 60000, audio VoIP RTP a 16 kHz su UDP 60001) e nel menu della radio l'ingresso audio di trasmissione va messo su LAN. Da fuori casa: VPN (Tailscale, WireGuard) verso la rete della radio, oppure le porte aperte sul router (Icom UDP 50001-50003, Kenwood TCP 60000 e UDP 60001).	V meniju radia: Set › Network › Network Control ON in uporabnik v Network User1 (ime in geslo, največ 16 znakov; IC-705: tudi Wi-Fi ali LAN vklopljen in povezan). Program se z radiem pogovarja kot RS-BA1, wfview in Hamlib: troje vrat UDP (nadzor 50001, nato CI-V in zvok na vratih, ki jih dodeli radio), zvok LPCM 16 bitov pri 48 kHz, prevzorčen na 8 kHz. Predvideni radii: IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705, IC-905. Model pusti na »Samodejno«: program sam prepozna radio (po imenu, s katerim se predstavi v omrežju, in po identifikatorju, ki ga vrne na ukaz CI-V 19 00) in najde naslov CI-V, ki odgovarja, tudi če je v meniju spremenjen. Kenwood TS-890S: meni KNS vklopljen z uporabnikom (do 32 znakov), vrata 60000; program vstopi s KNS (CAT prek TCP 60000, zvok VoIP RTP pri 16 kHz prek UDP 60001), v meniju radia pa je treba vhod oddajnega zvoka nastaviti na LAN. Zunaj doma: VPN (Tailscale, WireGuard) do omrežja radia ali vrata, odprta na usmerjevalniku (Icom UDP 50001-50003, Kenwood TCP 60000 in UDP 60001).
+Nel programma digitale scegli la radio «TCI Client» (JTDX: Impostazioni › Radio › TCI) con indirizzo 127.0.0.1 e questa porta (di serie 40001): frequenza, modo, split e PTT passano alla radio, l'audio ricevuto arriva al programma e quello che trasmette va alla radio, come per una radio SDR con TCI. Il server ascolta solo su questo PC. Stato: 	V digitalnem programu izberi radio »TCI Client« (JTDX: Nastavitve › Radio › TCI) z naslovom 127.0.0.1 in temi vrati (privzeto 40001): frekvenca, način, split in PTT gredo v radio, sprejeti zvok pride v program, tisto, kar program oddaja, pa gre v radio, kot pri radiu SDR s TCI. Strežnik posluša samo na tem PC-ju. Stanje: 
+Nero	Črna
+nero	črna
+nessun abbinamento	ni seznanitve
+nessun altro router UPnP: non uso l'apparecchio 	ni drugega usmerjevalnika UPnP: ne uporabljam naprave 
+nessun broker	ni posrednika
+Nessun cavo trovato: installa BlackHole 2ch (brew install blackhole-2ch) e riavvia il programma.	Kabel ni najden: namesti BlackHole 2ch (brew install blackhole-2ch) in znova zaženi program.
+Nessun cavo trovato: installa VB-CABLE (lo propone l'installatore) e riavvia il PC.	Kabel ni najden: namesti VB-CABLE (ponudi ga namestitveni program) in znova zaženi PC.
+Nessun client abbinato.	Ni seznanjenih odjemalcev.
+Nessun dispositivo MIDI trovato. 	Naprava MIDI ni najdena. 
+Nessun filtro	Brez filtra
+nessun filtro: escono anche le porte alte	brez filtra: ven gredo tudi visoka vrata
+nessun indirizzo del server sul broker	na posredniku ni naslova strežnika
+nessun indirizzo IPv6 pubblico su questo PC	na tem PC-ju ni javnega naslova IPv6
+nessun pacchetto UDP da 4 s	4 s brez paketov UDP
+nessun server abbinato	ni seznanjenega strežnika
+Nessun server abbinato.	Ni seznanjenih strežnikov.
+Nessun server ha risposto a questo codice fisso (cifre sbagliate, codice fisso disattivato o cambiato, server spento).	Na to stalno kodo ni odgovoril noben strežnik (napačne števke, stalna koda izklopljena ali spremenjena, strežnik ugasnjen).
+Nessun server ha risposto a questo numero (cifre sbagliate, numero scaduto o broker MQTT irraggiungibili).	Na to številko ni odgovoril noben strežnik (napačne števke, številka potekla ali posredniki MQTT nedosegljivi).
+nessuna memoria	ni pomnilnikov
+Nessuna porta aperta sul router: aspetto le porte del client	Na usmerjevalniku ni odprtih vrat: čakam na vrata odjemalca
+Nessuna porta apribile	Nobenih vrat ni mogoče odpreti
+nessuna porta per il CW: il CW viene inviato via CAT	ni vrat za CW: CW se pošilja prek CAT
+Nessuna porta è apribile: io mi spengo perché non riesco a funzionare.	Nobenih vrat ni mogoče odpreti: izklapljam se, ker ne morem delovati.
+nessuna porta è risultata raggiungibile da internet su nessuno dei due lati	nobena vrata na nobeni od obeh strani niso dosegljiva z interneta
+nessuna risorsa libera	ni prostih virov
+nessuna risposta	ni odgovora
+nessuna risposta (i pacchetti vengono scartati: firewall, router senza inoltro o CGNAT)	ni odgovora (paketi se zavržejo: požarni zid, usmerjevalnik brez posredovanja ali CGNAT)
+Niente cambi di frequenza, modo, filtro e split durante la trasmissione	Brez sprememb frekvence, načina, filtra in splita med oddajo
+Nome	Ime
+nome del client	ime odjemalca
+nome del server	ime strežnika
+Nome sul tasto	Ime na tipki
+nome utente (da 1 a 32 caratteri) e password (al massimo 32) dell'utente KNS della radio	uporabniško ime (od 1 do 32 znakov) in geslo (največ 32) uporabnika KNS v radiu
+Nome utente e password della radio: al massimo 	Uporabniško ime in geslo radia: največ 
+nome utente e password della radio: al massimo 16 caratteri (come nel menu Network User della radio)	uporabniško ime in geslo radia: največ 16 znakov (kot v meniju Network User radia)
+nome utente o password della radio sbagliati	napačno uporabniško ime ali geslo radia
+nome utente o password KNS sbagliati (provati amministratore e utente): controlla il menu KNS della radio	napačno uporabniško ime ali geslo KNS (preizkušena skrbnik in uporabnik): preveri meni KNS radia
+Nominativo	Klicni znak
+nominativo	klicni znak
+non autorizzato (PCP disattivato o vietato per questo PC nel router)	ni dovoljeno (PCP je v usmerjevalniku izklopljen ali za ta PC prepovedan)
+non avviata: 	ni zagnano: 
+Non c'è ancora un abbinamento da esportare.	Ni še seznanitve za izvoz.
+Non collegato al server	Ni povezave s strežnikom
+non configurata	ni nastavljeno
+non disponibile su Windows 32 bit	ni na voljo v 32-bitnem sistemu Windows
+Non disponibile su Windows 32 bit.	Ni na voljo v 32-bitnem sistemu Windows.
+non disponibile: 	ni na voljo: 
+Non disponibili nella versione per Windows 32 bit.	Ni na voljo v različici za 32-bitni Windows.
+non il router che porta a internet: le porte aperte lì non arrivano da fuori.\nAttiva l'UPnP sul router principale (di solito 192.168.1.1 o 192.168.0.1) e, se puoi, spegnilo sull'altro apparecchio. Oppure scegli due porte in Impostazioni › PORTE APERTE SUL ROUTER e inoltrale a mano verso questo PC.	ne usmerjevalnik, ki vodi v internet: tam odprta vrata od zunaj niso dosegljiva.\nVklopi UPnP na glavnem usmerjevalniku (običajno 192.168.1.1 ali 192.168.0.1) in ga, če lahko, izklopi na drugi napravi. Ali pa izberi dvoje vrat v Nastavitve › VRATA, ODPRTA NA USMERJEVALNIKU in jih ročno posreduj temu PC-ju.
+NON raggiungibile	NI dosegljivo
+Non riesco a preparare l'abbinamento: il motivo è nell'ultima riga del registro qui sotto. Poi premi Riprova.	Seznanjanja ni mogoče pripraviti: razlog je v zadnji vrstici dnevnika spodaj. Nato pritisni Poskusi znova.
+Non riesco a salvare: 	Ni mogoče shraniti: 
+Non riesco a salvarla: 	Ni je mogoče shraniti: 
+Non riesco a salvarlo: 	Ni ga mogoče shraniti: 
+Non riesco a scrivere il registro: 	Dnevnika ni mogoče zapisati: 
+non risponde	ne odgovarja
+non sono compatibili. Aggiorna tutti e due i PC alla stessa versione.	nista združljivi. Oba PC-ja posodobi na isto različico.
+non verificabile	ni preverljivo
+non verificabile (portquiz.net non risponde)	ni preverljivo (portquiz.net ne odgovarja)
+non verificabile (servizi esterni non disponibili): la considero buona	ni preverljivo (zunanje storitve niso na voljo): štejem, da je v redu
+Notch automatico (ANF)	Samodejni notch (ANF)
+Notch automatico (Hamlib ANF)	Samodejni notch (Hamlib ANF)
+Note	Opombe
+Note (	Zapiski (
+Notte	Nočna
+notte	noč
+NOVITÀ DELLA 0.3.9\n- Decodifica CW con la rete neurale DeepCW (scheda CW › «Decodifica»), cascata in stile SkyRoof con «Contrasto»\n  e «Colori»: vedi MODO CW più sotto.\n- Meno RAM: l'eseguibile non è più compresso (26-40 MB in meno mentre il programma è aperto).\n- Ricerca del router (UPnP): il programma chiede prima al router se risponde e solo dopo usa Open.NAT; prima\n  la ricerca poteva occupare fino a tre core per 30 secondi ogni minuto e mezzo.\n- Linux: niente giri a vuoto se la scheda audio USB si stacca.	NOVOSTI RAZLIČICE 0.3.9\n- Dekodiranje CW z nevronsko mrežo DeepCW (zavihek CW › »Dekodiranje«), slap v slogu SkyRoof s »Kontrast«\n  in »Barve«: glej NAČIN CW spodaj.\n- Manj RAM-a: izvedljiva datoteka ni več stisnjena (26-40 MB manj, ko je program odprt).\n- Iskanje usmerjevalnika (UPnP): program najprej vpraša usmerjevalnik, ali odgovarja, in šele nato uporabi Open.NAT; prej\n  je iskanje lahko zasedlo do tri jedra za 30 sekund vsako minuto in pol.\n- Linux: brez praznega teka, če se zvočna kartica USB odklopi.
+NOVITÀ DELLA 0.4.0\n- .NET 10: .NET 8 non riceve più correzioni di sicurezza dal 10 novembre 2026 (Windows 7 resta su .NET 6).\n- Aggiornamenti firmati: l'aggiornamento automatico installa solo versioni firmate dall'autore (SHA256SUMS\n  firmato); un file sostituito su GitHub o una versione senza firma non si installano da soli.\n- Flatpak per Linux (x86_64 e ARM64) con Hamlib e i cavi audio virtuali; Homebrew sui Mac; winget su Windows.\n- Audio Opus con meno memoria temporanea (Concentus 2.2).	NOVOSTI RAZLIČICE 0.4.0\n- .NET 10: .NET 8 od 10. novembra 2026 ne prejema več varnostnih popravkov (Windows 7 ostane na .NET 6).\n- Podpisane posodobitve: samodejna posodobitev namesti samo različice, ki jih je podpisal avtor (podpisan\n  SHA256SUMS); na GitHubu zamenjana datoteka ali različica brez podpisa se ne namesti sama.\n- Flatpak za Linux (x86_64 in ARM64) s Hamlibom in virtualnimi zvočnimi kabli; Homebrew na Macih; winget v Windows.\n- Zvok Opus z manj začasnega pomnilnika (Concentus 2.2).
+NR neurale	Nevronski NR
+NR neurale spento: 	Nevronski NR izklopljen: 
+Numero	Številka
+Numero di abbinamento (10 cifre) mostrato dal server, o codice fisso del server (12 cifre)	Številka za seznanjanje (10 števk), prikazana na strežniku, ali stalna koda strežnika (12 števk)
+Numero di abbinamento da dettare al client (10 minuti, una sola volta)	Številka za seznanjanje, ki jo narekuješ odjemalcu (10 minut, samo enkrat)
+Numero non valido: servono 	Neveljavna številka: potrebnih je 
+numero temporaneo	začasna številka
+nuova	nova
+Nuova QRG (Hz)	Nova QRG (Hz)
+Ogni QSO va anche a 	Vsaka zveza gre tudi na 
+Operatore alla radio (	Operater ob radiu (
+pacat/parec non disponibili: 	pacat/parec nista na voljo: 
+Pacchetti persi	Izgubljeni paketi
+PACCHETTO	PAKET
+pactl non disponibile (installa pulseaudio-utils o pipewire-pulse)	pactl ni na voljo (namesti pulseaudio-utils ali pipewire-pulse)
+pagina non trovata	strani ni mogoče najti
+pagina web	spletna stran
+pagina web da 	spletna stran z naslova 
+Panadapter dallo scopio della radio (comandi CI-V 27 10 e 27 11 sul flusso di rete)	Panadapter iz spektroskopa radia (ukaza CI-V 27 10 in 27 11 v omrežnem toku)
+PANADAPTER DELLA RADIO	PANADAPTER RADIA
+PANADAPTER DELLA RADIO (dalla 0.3.0)\nLo spettro della radio, a scelta: sul server Impostazioni › Panadapter (spento all'installazione), su ogni PC\nImpostazioni › Finestra principale. SDR con CAT via TCI: flusso IQ, niente altro da impostare. Icom con scopio:\nuna porta CI-V che Hamlib non usa (per esempio la seconda porta USB impostata come CI-V), velocità e indirizzo\nCI-V della radio. Clic sullo spettro = sintonia lì, rotella = un passo. Funzione nuova: se resta in attesa dei\ndati, la riga di stato e sessioni.log (righe PANADAPTER) dicono cosa manca.\nFonti: Icom CI-V Reference Guide IC-9700 e IC-7300MK2 (comandi 27 00, 27 10, 27 11)\n  https://www.icomfrance.com/uploads/files/produit/not-IC-9700_ENG_CI-V_1-en.pdf\n  https://icomuk.co.uk/files/icom/PDF/productAdditionalFile/IC-7300MK2_ENG_CI-V_0.pdf\n  Libreria TCI github.com/ftl/tci (iq_start, iq_samplerate, dds, rx_nr_enable, rx_nb_enable, rx_anf_enable, sql_enable)\n  https://pkg.go.dev/github.com/ftl/tci/client\n  Manuale di rigctl (funzioni NR, NB, ANF, COMP; livelli ATT, PREAMP, AGC, SQL, ALC)\n  https://hamlib.sourceforge.net/html/rigctl.1.html	PANADAPTER RADIA (od 0.3.0)\nSpekter radia, po izbiri: na strežniku Nastavitve › Panadapter (ob namestitvi izklopljen), na vsakem PC-ju\nNastavitve › Glavno okno. SDR s CAT prek TCI: tok IQ, ničesar drugega ni treba nastaviti. Icom s spektroskopom:\nvrata CI-V, ki jih Hamlib ne uporablja (na primer druga vrata USB, nastavljena kot CI-V), hitrost in naslov\nCI-V radia. Klik na spekter = uglasitev na to mesto, kolesce = en korak. Nova funkcija: če ostane v čakanju na\npodatke, vrstica stanja in sessioni.log (vrstice PANADAPTER) povesta, kaj manjka.\nViri: Icom CI-V Reference Guide IC-9700 in IC-7300MK2 (ukazi 27 00, 27 10, 27 11)\n  https://www.icomfrance.com/uploads/files/produit/not-IC-9700_ENG_CI-V_1-en.pdf\n  https://icomuk.co.uk/files/icom/PDF/productAdditionalFile/IC-7300MK2_ENG_CI-V_0.pdf\n  Knjižnica TCI github.com/ftl/tci (iq_start, iq_samplerate, dds, rx_nr_enable, rx_nb_enable, rx_anf_enable, sql_enable)\n  https://pkg.go.dev/github.com/ftl/tci/client\n  Priročnik rigctl (funkcije NR, NB, ANF, COMP; ravni ATT, PREAMP, AGC, SQL, ALC)\n  https://hamlib.sourceforge.net/html/rigctl.1.html
+Panadapter della radio (se il server lo fornisce)	Panadapter radia (če ga strežnik ponuja)
+PANADAPTER DELLA RADIO (SERVER)	PANADAPTER RADIA (STREŽNIK)
+Panadapter della radio per i client e per questa finestra	Panadapter radia za odjemalce in za to okno
+Passo di sintonia	Korak uglaševanja
+PEDALE PTT E TASTO CW (CLIENT)	PEDAL PTT IN TASTER CW (ODJEMALEC)
+PEDALE PTT E TASTO CW (client)\nImpostazioni › «Pedale PTT e tasto CW». Collega un pedale tra RTS e CTS e un tasto verticale tra DTR e DSR di una\nporta seriale (anche adattatore USB): il programma alza RTS e DTR e legge CTS/DSR/DCD ogni millisecondo.\nIl tasto viene ripetuto sul server con un ritardo fisso (250 ms di serie) che assorbe i ritardi di internet.\nVa bene anche la porta virtuale di un altro programma: su Windows una coppia com0com (RTS→CTS, DTR→DSR).	PEDAL PTT IN TASTER CW (odjemalec)\nNastavitve › »Pedal PTT in taster CW«. Priključi pedal med RTS in CTS ter ročni taster med DTR in DSR\nserijskih vrat (tudi adapter USB): program dvigne RTS in DTR ter vsako milisekundo bere CTS/DSR/DCD.\nTipkanje se na strežniku ponovi s stalno zakasnitvijo (privzeto 250 ms), ki izravna zakasnitve interneta.\nPrimerna so tudi virtualna vrata drugega programa: v Windows par com0com (RTS→CTS, DTR→DSR).
+Per 20 giri il server e il client si sono scambiati sul broker MQTT le porte aperte con UPnP e hanno provato a collegarsi in tutti e due i versi, senza riuscirci.	V 20 krogih sta si strežnik in odjemalec prek posrednika MQTT izmenjevala vrata, odprta z UPnP, in se poskušala povezati v obe smeri, vendar brez uspeha.
+Per invertire i ruoli i due programmi devono essere collegati.	Za zamenjavo vlog morata biti programa povezana.
+Per mandare una nota il client dev'essere collegato al server.	Za pošiljanje zapiska mora biti odjemalec povezan s strežnikom.
+per questo sistema non c'è un pacchetto che si aggiorna da solo	za ta sistem ni paketa, ki bi se posodabljal sam
+Per usare il programma serve la dichiarazione d'uso radioamatoriale.	Za uporabo programa je potrebna izjava o radioamaterski uporabi.
+Percorso del programma non disponibile.	Pot programa ni na voljo.
+Percorso di rigctld	Pot do rigctld
+Percorso di rigctld (vuoto = automatico)	Pot do rigctld (prazno = samodejno)
+perforazione non riuscita dopo 	prebijanje NAT ni uspelo po 
+perforazione non riuscita: l'audio resta su TCP	prebijanje NAT ni uspelo: zvok ostane prek TCP
+perforazione riuscita in 	prebijanje NAT uspelo v 
+perforazione riuscita verso 	prebijanje NAT uspelo proti 
+PIÙ ASCOLTATORI (server, dalla 0.3.6)\nImpostazioni › Sicurezza in trasmissione (server) › «Altri client e pagine web possono collegarsi in solo ascolto»\n(attiva di serie). Mentre un operatore usa la radio, fino a 8 altri client abbinati o pagine web si collegano lo\nstesso: sentono l'audio della radio e vedono frequenza e strumenti, ma non trasmettono né cambiano nulla. In alto\ncompare «tu sei in solo ascolto: trasmette X»; sul server il riquadro dell'altro PC mostra gli ascoltatori.\nQuando l'operatore si scollega gli ascoltatori vengono scollegati e il primo che si ricollega diventa operatore.	VEČ POSLUŠALCEV (strežnik, od 0.3.6)\nNastavitve › Varnost pri oddaji (strežnik) › »Drugi odjemalci in spletne strani se lahko povežejo samo za poslušanje«\n(privzeto vklopljeno). Medtem ko operater uporablja radio, se vseeno lahko poveže do 8 drugih seznanjenih odjemalcev ali\nspletnih strani: slišijo zvok radia ter vidijo frekvenco in merilnike, vendar ne oddajajo in ničesar ne spreminjajo. Zgoraj\nse prikaže »ti samo poslušaš: oddaja X«; na strežniku okvir drugega PC-ja prikazuje poslušalce.\nKo operater prekine povezavo, se poslušalci odklopijo in prvi, ki se znova poveže, postane operater.
+Play: ascolto sull'uscita audio locale, senza PTT.	Predvajaj: poslušanje na lokalnem zvočnem izhodu, brez PTT.
+Porta	Vrata
+porta 	vhod 
+Porta al pitch (QSY)	Premakni na ton (QSY)
+Porta CI-V	Vrata CI-V
+porta CI-V non scelta	vrata CI-V niso izbrana
+Porta CW 	Vrata CW 
+porta del PC occupata	vrata PC-ja so zasedena
+Porta di controllo della radio non valida (di solito 50001).	Neveljavna nadzorna vrata radia (običajno 50001).
+Porta HTTPS	Vrata HTTPS
+porta nuova del server	nova vrata strežnika
+porta nuova in rete locale	nova vrata v lokalnem omrežju
+Porta PTT 	Vrata PTT 
+Porta seriale	Serijska vrata
+Porta seriale 	Serijska vrata 
+Porta seriale del client letta come ingresso: un pedale tra RTS e CTS, un tasto verticale tra DTR e DSR. Va bene anche la porta virtuale di un altro programma (su Windows una coppia com0com).	Serijska vrata odjemalca, ki se berejo kot vhod: pedal med RTS in CTS, ročni taster med DTR in DSR. Primerna so tudi virtualna vrata drugega programa (v Windows par com0com).
+Porta seriale per il CW	Serijska vrata za CW
+Porta seriale per RTS/DTR	Serijska vrata za RTS/DTR
+Porta seriale – DTR	Serijska vrata – DTR
+Porta seriale – RTS	Serijska vrata – RTS
+Porta TCI	Vrata TCI
+Porta UDP	Vrata UDP
+porta UDP 	vrata UDP 
+PORTE 	VRATA 
+Porte 8883 e 8886: collegamento cifrato (TLS) con il certificato verificato; se non riesce il programma usa la 1883 da solo. I messaggi sono comunque cifrati con la chiave dell'abbinamento. Di serie: 	Vrata 8883 in 8886: šifrirana povezava (TLS) s preverjenim potrdilom; če ne uspe, program sam uporabi 1883. Sporočila so v vsakem primeru šifrirana s ključem seznanitve. Privzeto: 
+PORTE APERTE SUL ROUTER	VRATA, ODPRTA NA USMERJEVALNIKU
+Porte automatiche	Samodejna vrata
+Porte automatiche in uso adesso (cambiano a ogni avvio)	Samodejna vrata, ki so zdaj v uporabi (spremenijo se ob vsakem zagonu)
+PORTE con le porte del client non sono riuscito ad aprirne due: torno alle porte casuali	VRATA z vrati odjemalca ni uspelo odpreti dveh: vračam se na naključna vrata
+porte del server non pronte	vrata strežnika niso pripravljena
+PORTE E COLLEGAMENTO\nIl server apre due porte con UPnP (controllo TCP, audio TCP+UDP) e chiede a un server esterno se sono davvero\nraggiungibili da internet; le prime due porte utili vanno sul broker MQTT. Il client le prova; se non riesce apre\nle sue porte, le verifica e le manda al server sul broker MQTT: il server si collega al client (collegamento\ninverso) oppure cambia le sue porte. Il ciclo si ripete per 20 giri; dopo il ventesimo compare «Nessuna porta è\napribile» e il client si chiude con «Exit». Attiva UPnP su almeno uno dei due router.\nRouter senza UPnP: il server usa comunque due porte locali (vanno bene con DMZ o inoltro manuale, e sempre dalla\nstessa rete locale). Se i due PC sono nella stessa casa il client prova anche l'indirizzo locale del server.\nSe le porte del server non sono raggiungibili da internet compare un avviso con le porte da inoltrare.\nA collegamento fatto l'audio prova anche UDP (STUN e perforazione del NAT); se UDP non passa resta su TCP.\nIl percorso in uso compare nella riga della rete dell'altro PC («audio UDP» o «audio TCP»).\nRETI FILTRATE (dalla 0.2.4): all'avvio il client prova quali porte escono dalla sua rete (443, 80, 8443, 8080…).\nSe la rete le filtra (aziende, alberghi, Wi-Fi pubblici) manda l'elenco al server sul broker MQTT e il server\nchiede al router proprio quelle come porte esterne, inoltrate verso porte libere del PC.\nABBINAMENTO CON IL CICLO DELLE PORTE (dalla 0.2.7): il server dice al client se le sue porte sono raggiungibili da\ninternet (e se è dietro CGNAT). Se i due PC escono con lo stesso IP pubblico il client prova prima la rete locale.\nSe il collegamento diretto non riesce partono fino a 20 giri: in ognuno il client apre una porta NUOVA (a giri\nalterni una comune come 443, 80, 8080 o una a caso), la verifica e la propone al server sul broker; il server\nprova a collegarsi a lei (collegamento inverso), poi apre anche lui una porta nuova, la verifica e la comunica;\nil client la prova subito. Nessuna porta viene provata due volte. Una porta del server raggiungibile da internet\ndiventa la sua porta di controllo. Tutto lo scambio compare riga per riga nella finestra di abbinamento.\nROUTER (dalla 0.2.8): il router si cerca prima con UPnP e solo se non risponde con NAT-PMP. Se rifiuta le porte\nil programma prova l'altro protocollo; se le rifiuta comunque usa una porta del PC (rete locale, DMZ, inoltro\nmanuale) e l'abbinamento continua con il ciclo delle porte e il collegamento inverso.\nPORTE APERTE SUL ROUTER (dalla 0.3.4): in Impostazioni si scrivono due porte, controllo (TCP) e audio\n(TCP e UDP), da inoltrare a mano sul router principale verso il PC con lo stesso numero dentro e fuori. Il server\nle usa al posto di quelle casuali; il client le propone per il collegamento inverso. Sotto c'è l'elenco delle due\nporte da aprire, con «Copia l'elenco». Se all'UPnP risponde un altro apparecchio della rete (ripetitore, nodo\nmesh, router in cascata: il suo IP esterno è nella stessa rete del PC) il programma non lo usa e lo scrive nel\nregistro; con doppio NAT o CGNAT prova una sola porta invece di 6.\nFIREWALL DI WINDOWS: l'installatore consente il programma su tutte le reti; con le versioni portatili usa\nImpostazioni › Rete e audio › «Consenti nel firewall di Windows» (serve soprattutto sul server).	VRATA IN POVEZAVA\nStrežnik z UPnP odpre dvoje vrat (nadzor TCP, zvok TCP+UDP) in zunanji strežnik vpraša, ali so res\ndosegljiva z interneta; prvi uporabni par vrat objavi na posredniku MQTT. Odjemalec jih poskusi; če ne uspe, odpre\nsvoja vrata, jih preveri in prek posrednika MQTT pošlje strežniku: strežnik se poveže z odjemalcem (obratna\npovezava) ali pa zamenja svoja vrata. Cikel se ponovi v 20 krogih; po dvajsetem se prikaže »Nobenih vrat ni mogoče\nodpreti« in odjemalec se zapre z »Izhod«. Vklopi UPnP na vsaj enem od obeh usmerjevalnikov.\nUsmerjevalnik brez UPnP: strežnik vseeno uporabi dvoje lokalnih vrat (primerna z DMZ ali ročnim posredovanjem in vedno iz\nistega lokalnega omrežja). Če sta PC-ja v isti hiši, odjemalec poskusi tudi lokalni naslov strežnika.\nČe vrata strežnika niso dosegljiva z interneta, se prikaže opozorilo z vrati, ki jih je treba posredovati.\nKo je povezava vzpostavljena, zvok poskusi tudi UDP (STUN in prebijanje NAT); če UDP ne prehaja, ostane na TCP.\nPot v uporabi je prikazana v vrstici omrežja drugega PC-ja (»zvok UDP« ali »zvok TCP«).\nFILTRIRANA OMREŽJA (od 0.2.4): ob zagonu odjemalec preizkusi, katera vrata gredo ven iz njegovega omrežja (443, 80, 8443, 8080…).\nČe jih omrežje filtrira (podjetja, hoteli, javni Wi-Fi), pošlje seznam strežniku prek posrednika MQTT, strežnik pa\nod usmerjevalnika zahteva prav ta kot zunanja vrata, posredovana na prosta vrata PC-ja.\nSEZNANJANJE S CIKLOM VRAT (od 0.2.7): strežnik odjemalcu sporoči, ali so njegova vrata dosegljiva z\ninterneta (in ali je za CGNAT). Če gresta PC-ja ven z istim javnim IP-jem, odjemalec najprej poskusi lokalno omrežje.\nČe neposredna povezava ne uspe, se začne do 20 krogov: v vsakem odjemalec odpre NOVA vrata (izmenično\npogosta, kot so 443, 80, 8080, ali naključna), jih preveri in prek posrednika ponudi strežniku; strežnik\nse poskusi povezati nanje (obratna povezava), nato tudi sam odpre nova vrata, jih preveri in sporoči;\nodjemalec jih takoj poskusi. Nobena vrata se ne poskusijo dvakrat. Vrata strežnika, dosegljiva z interneta,\npostanejo njegova nadzorna vrata. Celotna izmenjava je vrstico za vrstico prikazana v oknu za seznanjanje.\nUSMERJEVALNIK (od 0.2.8): usmerjevalnik se najprej išče z UPnP in šele, če ne odgovori, z NAT-PMP. Če zavrne vrata,\nprogram poskusi drugi protokol; če jih kljub temu zavrne, uporabi vrata PC-ja (lokalno omrežje, DMZ, ročno\nposredovanje) in seznanjanje se nadaljuje s ciklom vrat in obratno povezavo.\nVRATA, ODPRTA NA USMERJEVALNIKU (od 0.3.4): v Nastavitvah vpišeš dvoje vrat, nadzor (TCP) in zvok\n(TCP in UDP), ki jih na glavnem usmerjevalniku ročno posreduješ PC-ju z isto številko znotraj in zunaj. Strežnik\njih uporablja namesto naključnih; odjemalec jih ponudi za obratno povezavo. Spodaj je seznam obojih\nvrat, ki jih je treba odpreti, z gumbom »Kopiraj seznam«. Če na UPnP odgovori druga naprava v omrežju (ojačevalnik signala, vozlišče\nmesh, zaporedni usmerjevalnik: njen zunanji IP je v istem omrežju kot PC), je program ne uporabi in to zapiše v\ndnevnik; pri dvojnem NAT ali CGNAT poskusi samo ena vrata namesto 6.\nPOŽARNI ZID SISTEMA WINDOWS: namestitveni program dovoli program v vseh omrežjih; pri prenosnih različicah uporabi\nNastavitve › Omrežje in zvok › »Dovoli v požarnem zidu sistema Windows« (potrebno predvsem na strežniku).
+PORTE ifconfig.co ha provato 	VRATA ifconfig.co je preizkusil 
+PORTE ifconfig.co non disponibile: 	VRATA ifconfig.co ni na voljo: 
+PORTE ifconfig.co: risposta 	VRATA ifconfig.co: odgovor 
+PORTE il client esce solo da alcune porte (	VRATA odjemalec gre ven samo skozi nekatera vrata (
+PORTE la porta 	VRATA vrata 
+PORTE porta esterna 	VRATA zunanja vrata 
+PORTE porta scelta 	VRATA izbrana vrata 
+PORTE portchecker.io ha provato la porta 	VRATA portchecker.io je preizkusil vrata 
+PORTE portchecker.io non disponibile: 	VRATA portchecker.io ni na voljo: 
+PORTE portchecker.io: risposta 	VRATA portchecker.io: odgovor 
+PORTE porte scelte dall'utente tolte: si torna alle porte automatiche	VRATA vrata, ki jih je izbral uporabnik, odstranjena: vrnitev na samodejna vrata
+PORTE porte scelte per il client: controllo 	VRATA vrata, izbrana za odjemalca: nadzor 
+PORTE prime due porte utili del server: controllo TCP 	VRATA prvi uporabni par vrat strežnika: nadzor TCP 
+Porte scelte da aprire sul router	Izbrana vrata, ki jih je treba odpreti na usmerjevalniku
+PORTE uscita del client: 	VRATA izhod odjemalca: 
+PORTE uso le porte scelte: controllo TCP 	VRATA uporabljam izbrana vrata: nadzor TCP 
+PORTE verifica esterna TCP 	VRATA zunanje preverjanje TCP 
+Porte, chiavi e riconnessione sono gestite in automatico.	Vrata, ključi in ponovna povezava se upravljajo samodejno.
+Potenza	Moč
+POTENZA\nCursore da 1 a 100 W se la radio converte in watt, altrimenti da 1 a 100 %.	MOČ\nDrsnik od 1 do 100 W, če radio pretvarja v vate, sicer od 1 do 100 %.
+Preamplificatore: ogni clic passa al valore successivo, poi spento	Predojačevalnik: vsak klik preklopi na naslednjo vrednost, nato izklop
+Precedenza a chi è alla radio: dopo una trasmissione locale il client non trasmette per	Prednost ima, kdor je ob radiu: po lokalni oddaji je oddaja odjemalca blokirana za
+predefinito	privzeto
+Preparo il numero…	Pripravljam številko…
+previsione porta: provo 32 porte da 	napoved vrat: poskušam 32 vrat od 
+Prima di sbloccare controlla antenna, cavo e connettori, l'accordatore e che la frequenza sia nella banda dell'antenna.	Pred odblokiranjem preveri anteno, kabel in konektorje, antenski uglaševalnik in ali je frekvenca v pasu antene.
+PROBE ricevuto da 	PROBE prejet od 
+PROGRAMMI DIGITALI (CLIENT)	DIGITALNI PROGRAMI (ODJEMALEC)
+PROGRAMMI DIGITALI (client, non su Windows 32 bit)\nImpostazioni › «Programmi digitali». Nel programma (WSJT-X, JTDX, JS8Call, fldigi…) scegli la radio Hamlib\n«NET rigctl», indirizzo 127.0.0.1:4532, PTT «CAT». Audio:\n- Windows 64 bit: VB-CABLE (lo propone l'installatore). Con un cavo il programma usa «CABLE Output» come ingresso\n  e «CABLE Input» come uscita; IP-TRX-CTRL fa il contrario e lavora in semi-duplex. Con due cavi uno per direzione.\n- macOS: BlackHole 2ch (brew install blackhole-2ch).\n- Linux / Raspberry: il programma crea da solo i cavi IPTRX_RX e IPTRX_TX con pactl. Nel programma digitale:\n  ingresso «Monitor of IP-TRX-CTRL_RX», uscita «IP-TRX-CTRL_TX».\nQuando il programma chiede il PTT, IP-TRX-CTRL trasmette con l'audio del programma invece del microfono.	DIGITALNI PROGRAMI (odjemalec, ne v 32-bitnem sistemu Windows)\nNastavitve › »Digitalni programi«. V programu (WSJT-X, JTDX, JS8Call, fldigi…) izberi radio Hamlib\n»NET rigctl«, naslov 127.0.0.1:4532, PTT »CAT«. Zvok:\n- Windows 64-bitni: VB-CABLE (ponudi ga namestitveni program). Z enim kablom program uporablja »CABLE Output« kot vhod\n  in »CABLE Input« kot izhod; IP-TRX-CTRL dela obratno in deluje polovično dupleksno. Z dvema kabloma po eden za vsako smer.\n- macOS: BlackHole 2ch (brew install blackhole-2ch).\n- Linux / Raspberry: program sam ustvari kabla IPTRX_RX in IPTRX_TX s pactl. V digitalnem programu:\n  vhod »Monitor of IP-TRX-CTRL_RX«, izhod »IP-TRX-CTRL_TX«.\nKo program zahteva PTT, IP-TRX-CTRL oddaja z zvokom programa namesto mikrofona.
+Programmi digitali: 	Digitalni programi: 
+Programmi digitali: audio non avviato (	Digitalni programi: zvok ni zagnan (
+Pronto	Pripravljeno
+Pronto · F1..F8 (Ctrl+Alt+F1..F8 da altri programmi), Esc interrompe · il microfono è escluso mentre parte un messaggio	Pripravljen · F1..F8 (Ctrl+Alt+F1..F8 iz drugih programov), Esc prekine · mikrofon je izključen, medtem ko se predvaja sporočilo
+Pronto · F1..F8 mandano il testo della macro al server, che lo trasmette in CW (	Pripravljen · F1..F8 pošljejo besedilo makra strežniku, ki ga odda v CW (
+PROTEZIONE ROS\nIl server legge il ROS (SWR) della radio mentre trasmette. Con ROS da 1.9 in su la barra del ROS lampeggia in\nrosso (avviso). Con ROS da 2.5 in su per due letture di fila (circa un secondo) il server toglie il PTT, ferma\nmessaggi WAV, CW e audio verso la radio e blocca la trasmissione; sul client (e sul server) compare una finestra.\nLa trasmissione resta bloccata finché non premi «Sblocca la trasmissione»: se hai chiuso la finestra, clic sulla\nbarra del ROS per riaprirla. Controlla antenna, cavi, accordatore e banda prima di sbloccare.\nLa protezione è attiva dall'installazione; si disattiva o si cambiano le soglie in Impostazioni › Radio (server),\nanche dal client quando è collegato. Funziona se la radio fornisce il ROS a Hamlib (livello SWR).	ZAŠČITA SWR\nStrežnik bere SWR radia med oddajo. Pri SWR od 1.9 navzgor vrstica SWR utripa\nrdeče (opozorilo). Pri SWR od 2.5 navzgor v dveh zaporednih odčitkih (približno sekunda) strežnik izklopi PTT, ustavi\nsporočila WAV, CW in zvok proti radiu ter blokira oddajo; na odjemalcu (in na strežniku) se prikaže okno.\nOddaja ostane blokirana, dokler ne pritisneš »Odblokiraj oddajo«: če si okno zaprl, ga s klikom na\nvrstico SWR znova odpreš. Pred odblokiranjem preveri anteno, kable, antenski uglaševalnik in pas.\nZaščita je vklopljena od namestitve; izklopiš jo ali spremeniš pragova v Nastavitve › Radio (strežnik),\ntudi z odjemalca, ko je povezan. Deluje, če radio Hamlibu sporoča SWR (raven SWR).
+Protezione ROS (consigliata, attiva dall'installazione)	Zaščita SWR (priporočena, vklopljena od namestitve)
+Prova	Preizkus
+Provo 	Poskušam 
+PTT\nPulsante «premi e tieni» o barra spaziatrice. Il server manda in trasmissione la radio con il metodo scelto:\nCAT, RTS, DTR, VOX o TCI. Per sicurezza il PTT si rilascia se il collegamento cade o la finestra perde il fuoco.\nLa spia RX/TX lampeggia di rosso quando la radio trasmette. Sotto il PTT una riga dice da quanto dura la\ntrasmissione e il tempo massimo, oppure perché la trasmissione non è permessa.	PTT\nGumb »pritisni in drži« ali preslednica. Strežnik preklopi radio na oddajo z izbranim načinom:\nCAT, RTS, DTR, VOX ali TCI. Zaradi varnosti se PTT sprosti, če povezava pade ali okno izgubi fokus.\nLučka RX/TX utripa rdeče, ko radio oddaja. Pod PTT vrstica pove, koliko časa traja\noddaja in kolikšen je najdaljši čas, ali zakaj oddaja ni dovoljena.
+PTT (PREMI E TIENI)	PTT (PRITISNI IN DRŽI)
+PTT attivo, attendo 	PTT vklopljen, čakam 
+PTT del programma sul server	PTT programa na strežniku
+PTT NON PERMESSO	PTT NI DOVOLJEN
+PTT non riuscito: 	PTT ni uspel: 
+PTT verso la radio	PTT proti radiu
+Pulisci	Počisti
+Pulsanti delle bande e passo di sintonia	Gumbi za pasove in korak uglaševanja
+PUNCH da indirizzo nuovo 	PUNCH z novega naslova 
+PUNCH ricevuto	PUNCH prejet
+PUNCH_ACK ricevuto	PUNCH_ACK prejet
+Punto d'incontro MQTT	Zbirno mesto MQTT
+può trasmettere	sme oddajati
+Può trasmettere (altrimenti solo ascolto)	Sme oddajati (sicer samo poslušanje)
+Quanto filtrare: con i segnali deboli un valore più basso lascia passare più segnale	Koliko filtrirati: pri šibkih signalih nižja vrednost prepusti več signala
+questo PC	ta PC
+Questo PC: IP-TRX-CTRL 	Ta PC: IP-TRX-CTRL 
+RADIO (SOLO SERVER)	RADIO (SAMO STREŽNIK)
+RADIO ICOM IN RETE (SERVER)	OMREŽNI RADIO ICOM (STREŽNIK)
+RADIO ICOM IN RETE (server, dalla 0.3.6)\nPer IC-7610, IC-9700, IC-705, IC-7300MK2, IC-905 e altre Icom con la rete: il server parla con la radio come\nRS-BA1 e wfview, senza cavi USB e senza un PC accanto alla radio. Sulla radio: Set › Network › Network Control ON\ne un utente in Network User1. Impostazioni › Radio Icom in rete (server): indirizzo della radio, porta 50001,\nutente e password (cifrata su questo PC). Poi: modello Hamlib della radio, PTT «CAT», scheda audio del server\n«Icom LAN · audio della radio» (ricezione e trasmissione a 8 kHz). Il CAT passa da rigctld collegato a un ponte\ninterno verso il flusso CI-V della radio. Protocollo dalle fonti di wfview (GPL 3) e kappanhang.\n  https://gitlab.com/eliggett/wfview   https://github.com/nonoo/kappanhang	OMREŽNI RADIO ICOM (strežnik, od 0.3.6)\nZa IC-7610, IC-9700, IC-705, IC-7300MK2, IC-905 in druge Icome z omrežjem: strežnik se z radiem pogovarja kot\nRS-BA1 in wfview, brez kablov USB in brez PC-ja ob radiu. Na radiu: Set › Network › Network Control ON\nin uporabnik v Network User1. Nastavitve › Omrežni radio Icom (strežnik): naslov radia, vrata 50001,\nuporabnik in geslo (šifrirano na tem PC-ju). Nato: model Hamlib radia, PTT »CAT«, zvočna kartica strežnika\n»Icom LAN · zvok radia« (sprejem in oddaja pri 8 kHz). CAT gre prek rigctld, povezanega z notranjim\nmostom do toka CI-V radia. Protokol iz izvorne kode wfview (GPL 3) in kappanhang.\n  https://gitlab.com/eliggett/wfview   https://github.com/nonoo/kappanhang
+Radio Icom in rete: indirizzo non impostato (Impostazioni › Radio Icom in rete)	Omrežni radio Icom: naslov ni nastavljen (Nastavitve › Omrežni radio Icom)
+Radio Icom: serve una porta CI-V che Hamlib non usa, per esempio la seconda porta USB delle radio che la offrono come CI-V, impostata nel menu della radio. Indirizzo CI-V della radio in esadecimale (IC-7300 94, IC-705 A4, IC-9700 A2, IC-7610 98: controlla nel menu della radio). Il programma accende lo scopio e l'uscita dei dati della cascata (comandi CI-V 27 10 e 27 11). Con altre marche, per ora, il panadapter c'è solo via TCI.	Radio Icom: potrebna so vrata CI-V, ki jih Hamlib ne uporablja, na primer druga vrata USB pri radiih, ki jih ponujajo kot CI-V, nastavljena v meniju radia. Naslov CI-V radia v šestnajstiškem zapisu (IC-7300 94, IC-705 A4, IC-9700 A2, IC-7610 98: preveri v meniju radia). Program vklopi spektroskop in izhod podatkov slapa (ukaza CI-V 27 10 in 27 11). Pri drugih znamkah je panadapter za zdaj na voljo samo prek TCI.
+RADIO IN RETE (CLIENT DIRETTO)	OMREŽNI RADIO (NEPOSREDNI ODJEMALEC)
+RADIO IN RETE (COLLEGAMENTO DIRETTO)	OMREŽNI RADIO (NEPOSREDNA POVEZAVA)
+RADIO IN RETE · 	OMREŽNI RADIO · 
+Radio in rete: 	Omrežni radio: 
+Radio in rete: nome utente e password al massimo 	Omrežni radio: uporabniško ime in geslo največ 
+Radio non configurata	Radio ni nastavljen
+Radio non configurata (Impostazioni)	Radio ni nastavljen (Nastavitve)
+RADIO REMOTA	ODDALJENI RADIO
+RADIO · IN LOCALE · 	RADIO · LOKALNO · 
+Radio: frequenza non ancora nota (la prende dal CAT)	Radio: frekvenca še ni znana (vzame jo iz CAT)
+Radio: — (pitch non letto)	Radio: — (ton ni prebran)
+RAGGIUNGIBILE	DOSEGLJIVO
+raggiungibile	dosegljivo
+Rapporto per segnalare un problema	Poročilo za prijavo težave
+RAPPORTO PER UN PROBLEMA E VERSIONE NUOVA (dalla 0.3.0)\nImpostazioni › Abbinamento e registri › «Rapporto per un problema…»: salva un file con versione, sistema,\nimpostazioni principali e gli ultimi registri, con gli indirizzi IP pubblici sostituiti da [IP-1], [IP-2]…; poi\n«Apri la pagina delle segnalazioni» apre le Issue su GitHub, dove si allega il file.\nAll'avvio e ogni 6 ore il programma chiede a GitHub l'ultima release (api.github.com, senza account).	POROČILO O TEŽAVI IN NOVA RAZLIČICA (od 0.3.0)\nNastavitve › Seznanjanje in dnevniki › »Poročilo o težavi…«: shrani datoteko z različico, sistemom,\nglavnimi nastavitvami in zadnjimi dnevniki, z javnimi naslovi IP, zamenjanimi z [IP-1], [IP-2]…; nato\n»Odpri stran za prijavo težav« odpre Issues na GitHubu, kjer priložiš datoteko.\nOb zagonu in vsakih 6 ur program GitHub vpraša za zadnjo izdajo (api.github.com, brez računa).
+Rapporto per un problema…	Poročilo o težavi…
+Registra	Vpiši
+Registra l'audio di ogni QSO aperto nel «Registro» (dal nominativo scritto fino a «Registra»)	Posnemi zvok vsake zveze, odprte v »Dnevnik« (od vpisa klicnega znaka do »Vpiši«)
+Registrazione non avviata: 	Snemanje se ni začelo: 
+registrazioni WAV nella cartella «registrazioni»	posnetki WAV v mapi »registrazioni«
+Registro	Dnevnik
+REGISTRO DEI QSO	DNEVNIK ZVEZ
+Registro dei QSO (ADIF e invio a GridTracker, JTAlert, Log4OM)	Dnevnik zvez (ADIF in pošiljanje v GridTracker, JTAlert, Log4OM)
+REGISTRO DEI QSO (dalla 0.3.6)\nPulsante «Registro» in alto: nominativo, RST, locatore, nome, QTH e note; frequenza, banda, modo e orari arrivano\ndalla radio. «Registra» salva in registro.adi nella cartella delle impostazioni e, se attivo, manda il QSO ai\nprogrammi di log con il protocollo UDP di WSJT-X (messaggi «QSO Logged» e «Logged ADIF», porta 2237 di serie):\nGridTracker, JTAlert, Log4OM, N1MM, HRD e altri lo registrano come un QSO di WSJT-X. «Esporta ADIF…» salva un file\nper LoTW (TQSL), QRZ e Club Log. Impostazioni › Registro dei QSO: indirizzo, porta, il mio locatore.	DNEVNIK ZVEZ (od 0.3.6)\nGumb »Dnevnik« zgoraj: klicni znak, RST, lokator, ime, QTH in opombe; frekvenca, pas, način in časi pridejo\niz radia. »Vpiši« shrani v registro.adi v mapi z nastavitvami in, če je vklopljeno, pošlje zvezo\nprogramom za dnevnik s protokolom UDP programa WSJT-X (sporočili »QSO Logged« in »Logged ADIF«, privzeta vrata 2237):\nGridTracker, JTAlert, Log4OM, N1MM, HRD in drugi jo zabeležijo kot zvezo iz WSJT-X. »Izvozi ADIF…« shrani datoteko\nza LoTW (TQSL), QRZ in Club Log. Nastavitve › Dnevnik zvez: naslov, vrata, moj lokator.
+Registro esportato: 	Dnevnik izvožen: 
+Registro QSO	Dnevnik zvez
+registro verboso acceso	podrobni dnevnik vklopljen
+Registro verboso per il debug (debug.log nella cartella dei dati: pacchetti delle radio in rete, CAT, TCI, statistiche dell'audio)	Podrobni dnevnik za razhroščevanje (debug.log v mapi s podatki: paketi omrežnih radiev, CAT, TCI, statistika zvoka)
+registro verboso spento	podrobni dnevnik izklopljen
+registro… 	dnevnik… 
+Rete client	Omrežje odjemalca
+RETE E AUDIO	OMREŽJE IN ZVOK
+Rete filtrata: chiedo al server porte 	Filtrirano omrežje: od strežnika zahtevam vrata 
+rete locale	lokalno omrežje
+rete locale 	lokalno omrežje 
+rete locale —	lokalno omrežje —
+Rete server	Omrežje strežnika
+Reti dei due PC	Omrežji obeh PC-jev
+ricerca del router: prima UPnP (2 tentativi da 8 s), poi NAT-PMP…	iskanje usmerjevalnika: najprej UPnP (2 poskusa po 8 s), nato NAT-PMP…
+richiesta non valida	neveljavna zahteva
+Riduzione del rumore (Hamlib NR)	Zmanjševanje šuma (Hamlib NR)
+Riduzione del rumore (NR)	Zmanjševanje šuma (NR)
+Riduzione del rumore con la rete neurale HamNoise, addestrata su segnali HF: modello per la fonia in SSB/AM/FM e per il CW. Non agisce nei modi dati. Aggiunge circa 60 ms di ritardo.	Zmanjševanje šuma z nevronsko mrežo HamNoise, naučeno na signalih HF: model za fonijo v SSB/AM/FM in model za CW. V podatkovnih načinih ne deluje. Doda približno 60 ms zakasnitve.
+RIGCTL programma digitale collegato (#	RIGCTL digitalni program povezan (#
+RIGCTL programma digitale scollegato (#	RIGCTL digitalni program odklopljen (#
+rigctld esterno: indirizzo e porta	zunanji rigctld: naslov in vrata
+Rileva	Zaznaj
+Rinomina	Preimenuj
+Riprova	Poskusi znova
+risorse esaurite sul router	viri na usmerjevalniku so izčrpani
+ritardo 	zakasnitev 
+Ritardo fisso del tasto sul server (ms): assorbe i ritardi di internet	Stalna zakasnitev tasterja na strežniku (ms): izravna zakasnitve interneta
+Ritardo PTT (ms)	Zakasnitev PTT (ms)
+ROS	SWR
+Rotella del mouse su una cifra: cambia quella cifra	Kolesce miške na števki: spremeni to števko
+router con IP 	usmerjevalnik z IP 
+router trovato (	usmerjevalnik najden (
+router trovato anche con 	usmerjevalnik najden tudi z 
+router trovato con 	usmerjevalnik najden z 
+router UPnP non trovato: 	usmerjevalnik UPnP ni najden: 
+RST dato	Dani RST
+RST ricevuto	Prejeti RST
+RUOLI\nServer = il PC collegato alla radio (audio, CAT con Hamlib o TCI, PTT).\nClient = il PC dell'operatore. «Inverti ruoli» scambia i ruoli tra i due PC collegati.	VLOGE\nStrežnik = PC, povezan z radiem (zvok, CAT s Hamlibom ali TCI, PTT).\nOdjemalec = PC operaterja. »Zamenjaj vlogi« zamenja vlogi med povezanima PC-jema.
+Ruoli invertiti: questo PC ora è il CLIENT.	Vlogi zamenjani: ta PC je zdaj ODJEMALEC.
+Ruoli invertiti: questo PC ora è il SERVER.	Vlogi zamenjani: ta PC je zdaj STREŽNIK.
+Ruolo di questo PC	Vloga tega PC-ja
+RX · audio ricevuto	RX · prejeti zvok
+Salva	Shrani
+Salva copia i file scelti nella cartella WAV del programma.	Shrani kopira izbrane datoteke v mapo WAV programa.
+Salva il rapporto	Shrani poročilo
+Salva il rapporto…	Shrani poročilo…
+Salva la frequenza e il modo attuali (in questo PC o sul server, comuni a tutti i client)	Shrani trenutno frekvenco in način (na ta PC ali na strežnik, skupno vsem odjemalcem)
+Salva la pagina «Trova il server»	Shrani stran »Najdi strežnik«
+Salva la pagina «Trova il server»…	Shrani stran »Najdi strežnik«…
+Salva memoria	Shrani pomnilnik
+Salvata. Copiala sul telefono o sul PC e aprila con il browser: chiede il codice fisso del server e trova l'indirizzo.	Shranjeno. Kopiraj jo na telefon ali PC in jo odpri z brskalnikom: vpraša za stalno kodo strežnika in najde naslov.
+Salvato. Apri una segnalazione (Issue) su GitHub e allega il file.	Shranjeno. Odpri prijavo (Issue) na GitHubu in priloži datoteko.
+Salva…	Shrani…
+Sblocca la trasmissione	Odblokiraj oddajo
+scaduto	poteklo
+Scambia punto e linea	Zamenjaj piko in črto
+scambio dei ruoli	zamenjava vlog
+Scarico IP-TRX-CTRL 	Prenašam IP-TRX-CTRL 
+Scegli i cavi in automatico	Izberi kable samodejno
+scegli i due cavi nelle impostazioni	izberi oba kabla v nastavitvah
+Scegli il file WAV per F	Izberi datoteko WAV za F
+Scegli il ruolo di questo PC. I ruoli si possono invertire in seguito con «Inverti ruoli». Client diretto: questo PC comanda da solo una radio con la presa di rete (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705; Kenwood TS-890S), senza un server in mezzo.	Izberi vlogo tega PC-ja. Vlogi lahko pozneje zamenjaš z »Zamenjaj vlogi«. Neposredni odjemalec: ta PC sam upravlja radio z omrežnim priključkom (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705; Kenwood TS-890S), brez vmesnega strežnika.
+Scegli prima il modello di radio.	Najprej izberi model radia.
+Scheda d'ingresso del server (audio della radio)	Vhodna kartica strežnika (zvok radia)
+Scheda d'uscita del server (audio verso la radio)	Izhodna kartica strežnika (zvok proti radiu)
+Schede audio del server	Zvočne kartice strežnika
+SCHEDE AUDIO DEL SERVER\nIl client vede se le schede del server sono silenziate dal sistema operativo e può togliere il mute.\nDal riquadro «Schede audio del server» il client sceglie anche quali schede usa il server (ingresso = audio della\nradio, uscita = audio verso la radio): il server riavvia l'audio sulle schede nuove e, se non si aprono, torna a\nquelle di prima e lo segnala. La scelta resta salvata sul server.	ZVOČNE KARTICE STREŽNIKA\nOdjemalec vidi, ali je kartice strežnika utišal operacijski sistem, in lahko utišanje odstrani.\nV okvirju »Zvočne kartice strežnika« odjemalec tudi izbere, katere kartice uporablja strežnik (vhod = zvok\nradia, izhod = zvok proti radiu): strežnik znova zažene zvok na novih karticah in se, če se ne odprejo, vrne na\nprejšnje ter to sporoči. Izbira ostane shranjena na strežniku.
+Schede audio del server non apribili (	Zvočnih kartic strežnika ni mogoče odpreti (
+sconosciuto (un solo server STUN)	neznano (samo en strežnik STUN)
+Scrivi due porte diverse tra 1024 e 65535: la prima per il controllo (TCP), la seconda per l'audio (TCP e UDP).	Vpiši dvoje različnih vrat med 1024 in 65535: prva za nadzor (TCP), druga za zvok (TCP in UDP).
+Scrivi il nome utente impostato nella radio (Network User1).	Vpiši uporabniško ime, nastavljeno v radiu (Network User1).
+Scrivi il nominativo del corrispondente.	Vpiši klicni znak korespondenta.
+Scrivi il numero di 10 cifre che compare sul server (vale 10 minuti) oppure il codice fisso del server (12 cifre). Ogni server abbinato resta nell'elenco del client: dopo si sceglie da lì, senza numero.	Vpiši 10-mestno številko, ki je prikazana na strežniku (velja 10 minut), ali stalno kodo strežnika (12 števk). Vsak seznanjeni strežnik ostane na seznamu odjemalca: pozneje ga izbereš tam, brez številke.
+Scrivi l'indirizzo della radio (quello che mostra il menu Network della radio).	Vpiši naslov radia (tistega, ki ga prikazuje meni Network radia).
+Scrivi la frequenza in Hz, per esempio 14025000.	Vpiši frekvenco v Hz, na primer 14025000.
+Scrivi una nota e premi Invio	Napiši zapisek in pritisni Enter
+Se non è questo, UPnP è spento sul router: entra nella pagina del router (di solito 192.168.1.1 o 192.168.0.1), cerca la voce «UPnP» (spesso in Rete, NAT, Avanzate o Servizi) e attivala. Sul FRITZ!Box va abilitata anche per il singolo PC (Internet › Abilitazioni, «abilitazione porte automatica»).	Če ni to, je UPnP na usmerjevalniku izklopljen: odpri stran usmerjevalnika (običajno 192.168.1.1 ali 192.168.0.1), poišči postavko »UPnP« (pogosto pod Omrežje, NAT, Napredno ali Storitve) in jo vklopi. Na FRITZ!Boxu jo je treba omogočiti tudi za posamezni PC (Internet › Dovoljenja, »samodejno odpiranje vrat«).
+Se è la 0.2.0 mancano la scelta delle schede audio del server (0.2.1) e il collegamento sulla rete locale (0.2.2). Conviene aggiornarlo.	Če je to 0.2.0, manjkata izbira zvočnih kartic strežnika (0.2.1) in povezava v lokalnem omrežju (0.2.2). Priporočljivo ga je posodobiti.
+secondi	sekund
+Sei in solo ascolto: trasmette 	Samo poslušaš: oddaja 
+sei in solo ascolto: trasmette 	samo poslušaš: oddaja 
+SERVER\nla radio è collegata a questo PC	STREŽNIK\nradio je priključen na ta PC
+Server (la radio è collegata qui)	Strežnik (radio je priključen tukaj)
+SERVER (STAZIONE RADIO)	STREŽNIK (RADIJSKA POSTAJA)
+Server abbinati (il client si collega a uno per volta: si sceglie nella finestra principale)	Seznanjeni strežniki (odjemalec se povezuje z enim naenkrat: izbereš ga v glavnem oknu)
+Server abbinati: scegliendone un altro, il collegamento in corso si chiude	Seznanjeni strežniki: če izbereš drugega, se trenutna povezava zapre
+Server non raggiungibile	Strežnik ni dosegljiv
+Server non raggiungibile · giro 	Strežnik ni dosegljiv · krog 
+Server non raggiungibile, riprovo…	Strežnik ni dosegljiv, poskušam znova…
+Server TCI	Strežnik TCI
+SERVER TCI PER JTDX (CLIENT)	STREŽNIK TCI ZA JTDX (ODJEMALEC)
+Server TCI per JTDX, WSJT-X improved, MSHV e gli altri programmi TCI (CAT e audio senza cavi virtuali)	Strežnik TCI za JTDX, WSJT-X improved, MSHV in druge programe TCI (CAT in zvok brez virtualnih kablov)
+Servono quando il router non apre le porte da solo (UPnP spento, doppio NAT, ripetitore o nodo mesh che risponde al posto del router): inoltra sul router principale queste due porte verso questo PC, stesso numero dentro e fuori, poi premi «Usa queste porte». 	Potrebna so, kadar usmerjevalnik ne odpre vrat sam (UPnP izklopljen, dvojni NAT, ojačevalnik signala ali vozlišče mesh, ki odgovarja namesto usmerjevalnika): na glavnem usmerjevalniku posreduj ti vrati temu PC-ju, z isto številko znotraj in zunaj, nato pritisni »Uporabi ta vrata«. 
+Sessione con la radio interrotta, riapro…	Seja z radiem prekinjena, znova jo odpiram…
+Si attiva sul server. Da qui puoi salvare la pagina «Trova il server» da tenere sul telefono o su un altro PC.	Vklopi se na strežniku. Od tukaj lahko shraniš stran »Najdi strežnik« in jo hraniš na telefonu ali na drugem PC-ju.
+SICUREZZA DELLA 0.3.8\n- Broker cifrati: il collegamento ai broker usa TLS (broker.hivemq.com:8883, test.mosquitto.org:8886,\n  broker.emqx.io:8883) con il certificato verificato dalle autorità del sistema; se una rete o un PC vecchio non ci\n  riescono si torna da soli alla 1883. I programmi in chiaro e quelli cifrati si trovano lo stesso.\n- Segretezza futura: tra due programmi 0.3.8 ogni sessione ha chiavi effimere (ECDH P-256) oltre alla chiave\n  dell'abbinamento; chi la rubasse un giorno non potrebbe decifrare il traffico registrato prima. Con le versioni\n  precedenti resta l'handshake di prima.\n- Codici: oltre al blocco per indirizzo, dopo 30 codici sbagliati in 10 minuti da qualunque indirizzo abbinamenti\n  e accessi dal browser si sospendono per 15 minuti; i client già abbinati si collegano normalmente.	VARNOST RAZLIČICE 0.3.8\n- Šifrirani posredniki: povezava s posredniki uporablja TLS (broker.hivemq.com:8883, test.mosquitto.org:8886,\n  broker.emqx.io:8883) s potrdilom, ki ga preverijo overitelji sistema; če omrežje ali star PC tega ne\n  zmore, se samodejno vrne na 1883. Nešifrirani in šifrirani programi se vseeno najdejo.\n- Vnaprejšnja tajnost: med dvema programoma 0.3.8 ima vsaka seja poleg ključa seznanitve še začasne ključe\n  (ECDH P-256); kdor bi ključ nekoč ukradel, ne bi mogel dešifrirati prej posnetega prometa. S prejšnjimi\n  različicami ostane dosedanje rokovanje.\n- Kode: poleg blokade po naslovu se po 30 napačnih kodah v 10 minutah s kateregakoli naslova seznanjanje\n  in dostop iz brskalnika ustavita za 15 minut; že seznanjeni odjemalci se povezujejo normalno.
+SICUREZZA IN TRASMISSIONE	VARNOST PRI ODDAJI
+SICUREZZA IN TRASMISSIONE (SERVER)	VARNOST PRI ODDAJI (STREŽNIK)
+SICUREZZA IN TRASMISSIONE (server, dalla 0.3.0)\nImpostazioni › Sicurezza in trasmissione (server), valgono per tutti i client:\n- Tempo massimo di una trasmissione (attivo, 180 s; da 30 a 600): allo scadere il PTT si toglie e resta tolto\n  finché non lo rilasci. 15 secondi prima la riga sotto il PTT diventa rossa.\n- Niente cambi di frequenza, modo, filtro, VFO B e split mentre la radio trasmette (attivo).\n- Precedenza a chi è alla radio (attiva, 3 minuti; da 1 a 30): se la radio trasmette senza che il programma l'abbia\n  comandata, o se si preme il PTT del programma sul server, il client non trasmette per quei minuti. Sul server un\n  clic sulla riga sotto il PTT toglie il blocco. Serve una radio che dica via CAT quando trasmette.\n- Solo ascolto: in Impostazioni › Abbinamento il server sceglie per ogni client «Può trasmettere» o no. Chi si\n  abbina con il codice fisso parte in solo ascolto (opzione attiva di serie).	VARNOST PRI ODDAJI (strežnik, od 0.3.0)\nNastavitve › Varnost pri oddaji (strežnik), veljajo za vse odjemalce:\n- Najdaljši čas ene oddaje (vklopljeno, 180 s; od 30 do 600): ob izteku se PTT izklopi in ostane izklopljen,\n  dokler ga ne spustiš. 15 sekund prej vrstica pod PTT postane rdeča.\n- Brez sprememb frekvence, načina, filtra, VFO B in splita, medtem ko radio oddaja (vklopljeno).\n- Prednost za tistega ob radiu (vklopljeno, 3 minute; od 1 do 30): če radio oddaja, ne da bi mu to ukazal\n  program, ali če se na strežniku pritisne PTT programa, odjemalec toliko minut ne oddaja. Na strežniku\n  klik na vrstico pod PTT odstrani blokado. Potreben je radio, ki prek CAT sporoča, kdaj oddaja.\n- Samo poslušanje: v Nastavitve › Seznanjanje strežnik za vsakega odjemalca izbere »Sme oddajati« ali ne. Kdor se\n  seznani s stalno kodo, začne samo s poslušanjem (možnost privzeto vklopljena).
+simmetrico (porte 	simetrični (vrata 
+SINTONIA CON LA ROTELLA\nMouse su una cifra della QRG (VFO A o VFO B) e rotella: quella cifra sale o scende di uno, con riporto sulle\ncifre a sinistra (sulle centinaia di Hz un passo = 100 Hz, sui kHz = 1 kHz…). La radio riceve la frequenza\nmentre giri; il numero mostrato è quello scelto finché la radio non conferma.	UGLAŠEVANJE S KOLESCEM\nMiška na števki QRG (VFO A ali VFO B) in kolesce: ta števka se poveča ali zmanjša za ena, s prenosom na\nštevke na levi (pri stoticah Hz je korak = 100 Hz, pri kHz = 1 kHz…). Radio prejema frekvenco,\nmedtem ko vrtiš; prikazana je izbrana številka, dokler je radio ne potrdi.
+SkyRoof chiara	SkyRoof svetla
+SkyRoof classica	SkyRoof klasična
+SkyRoof fuoco	SkyRoof ogenj
+SkyRoof spettro	SkyRoof spekter
+SkyRoof verde	SkyRoof zelena
+SkyRoof viola	SkyRoof vijolična
+Soglia	Prag
+Soglie e attivazione: Impostazioni › Radio (server) › Protezione ROS. Ogni blocco è scritto in sessioni.log.	Pragova in vklop: Nastavitve › Radio (strežnik) › Zaščita SWR. Vsaka blokada je zapisana v sessioni.log.
+solo ascolto	samo poslušanje
+Sopra la soglia di avviso la barra del ROS lampeggia; sopra la soglia di blocco, per due letture di fila, il PTT si toglie, i messaggi e il CW si fermano e la trasmissione resta bloccata finché l'operatore non la sblocca dalla finestra che compare sul client (e qui).	Nad pragom opozorila vrstica SWR utripa; nad pragom blokade se v dveh zaporednih odčitkih PTT izklopi, sporočila in CW se ustavijo, oddaja pa ostane blokirana, dokler je operater ne odblokira v oknu, ki se prikaže na odjemalcu (in tukaj).
+spento	izklopljeno
+spento (Impostazioni › Panadapter)	izklopljeno (Nastavitve › Panadapter)
+spento nelle Impostazioni	izklopljeno v Nastavitvah
+SPLIT\nVFO B = VFO A + offset, da −50 a +50 kHz; passo 1 kHz in fonia, 0,1 kHz in CW.	SPLIT\nVFO B = VFO A + odmik, od −50 do +50 kHz; korak 1 kHz v foniji, 0,1 kHz v CW.
+SPLIT attivo · RX su VFO A, TX su VFO B	SPLIT vklopljen · RX na VFO A, TX na VFO B
+Squelch vocale	Govorna zapora šuma
+Squelch vocale in SSB, AM e FM: apre solo con la voce, non con portanti o scariche	Govorna zapora šuma v SSB, AM in FM: odpre se samo ob glasu, ne pa pri nosilcih ali praskih
+statistiche audio: pacchetti ricevuti 	statistika zvoka: prejetih paketov 
+Stato	Stanje
+stato sconosciuto	neznano stanje
+STAZIONE	POSTAJA
+stessa porta per PTT e CW: CW su 	ista vrata za PTT in CW: CW na 
+Sto cercando il router: attendi qualche secondo.	Iščem usmerjevalnik: počakaj nekaj sekund.
+STRUMENTI	ORODJA
+Strumento ALC	Merilnik ALC
+Su di un passo	Korak navzgor
+Su Windows serve una coppia di porte virtuali com0com (per esempio COM10 e COM11): qui scegli una delle due, nel programma di log l'altra come porta del WinKeyer.	V Windows je potreben par virtualnih vrat com0com (na primer COM10 in COM11): tukaj izberi ena, v programu za dnevnik pa druga kot vrata WinKeyerja.
+Sul server (comune a tutti i client)	Na strežniku (skupno vsem odjemalcem)
+Tasti globali non disponibili senza X11 (Wayland)	Globalne tipke niso na voljo brez X11 (Wayland)
+Tasti globali non disponibili: 	Globalne tipke niso na voljo: 
+tasto CW manuale	ročni taster CW
+Tasto CW manuale: sul server imposta l'invio CW su una linea DTR o RTS	Ročni taster CW: na strežniku nastavi pošiljanje CW na linijo DTR ali RTS
+TASTO CW USB E MIDI	TASTER CW USB IN MIDI
+TASTO CW USB E MIDI (client, dalla 0.3.6)\nImpostazioni › Tasto CW USB e MIDI. Modo tastiera (VBand, Vail e simili): Ctrl sinistro = punto, Ctrl destro =\nlinea. Manipolatore iambico modo A o B, oppure tasto verticale; velocità 5-60 WPM, scambio punto/linea, tono di\nascolto sul PC al pitch CW. MIDI (Vail in modo MIDI, TinyMIDI): Do = verticale, Do# = punto, Re = linea; Windows\ne Linux (gruppo «audio»), non sul Mac. Il manipolatore è sul client e manda i tempi del tasto al server, che li\nripete con il ritardo fisso del tasto CW. Nella pagina web: Impostazioni › Tasto CW (tastiera; MIDI con Chrome/Edge).	TASTER CW USB IN MIDI (odjemalec, od 0.3.6)\nNastavitve › Taster CW USB in MIDI. Način tipkovnice (VBand, Vail in podobni): levi Ctrl = pika, desni Ctrl =\nčrta. Iambično tipkalo, način A ali B, ali ročni taster; hitrost 5-60 WPM, zamenjava pike/črte, prisluškovalni\nton na PC-ju v višini tona CW. MIDI (Vail v načinu MIDI, TinyMIDI): C = ročni, C# = pika, D = črta; Windows\nin Linux (skupina »audio«), ne na Macu. Tipkalo je na odjemalcu in pošilja čase tipkanja strežniku, ki jih\nponovi s stalno zakasnitvijo tasterja CW. Na spletni strani: Nastavitve › Taster CW (tipkovnica; MIDI s Chrome/Edge).
+Tasto MIDI (Vail in modo MIDI, TinyMIDI): nota Do = verticale, Do# = punto, Re = linea	Taster MIDI (Vail v načinu MIDI, TinyMIDI): nota C = ročni, C# = pika, D = črta
+Tasto MIDI non disponibile: 	Taster MIDI ni na voljo: 
+Tasto su linea DTR	Taster na liniji DTR
+Tasto su linea RTS	Taster na liniji RTS
+tasto su porta seriale	taster na serijskih vratih
+Tasto USB in modo tastiera (VBand, Vail): Ctrl sinistro = punto, Ctrl destro = linea	Taster USB v načinu tipkovnice (VBand, Vail): levi Ctrl = pika, desni Ctrl = črta
+Tasto verticale	Ročni taster
+Tavolozze di SkyRoof (VE3NEA) o quella originale; valgono anche per il panadapter.	Palete SkyRoof (VE3NEA) ali izvirna; veljajo tudi za panadapter.
+TCI (ExpertSDR, Thetis e altri SDR)	TCI (ExpertSDR, Thetis in drugi SDR-ji)
+TCI non collegato	TCI ni povezan
+TCI · audio della radio	TCI · zvok radia
+TCI · flusso IQ	TCI · tok IQ
+TCI: collegamento in corso	TCI: povezovanje poteka
+Tempo massimo (da 30 a 600 s): conta le trasmissioni comandate dal programma (PTT, messaggi, tasto CW su linea seriale, programmi digitali); allo scadere il PTT si toglie e resta tolto finché l'operatore non lo rilascia. Precedenza: se la radio trasmette senza che il programma l'abbia comandata (microfono o PTT della radio), o se si preme il PTT di questo programma sul server, la trasmissione del client si blocca per i minuti scelti (da 1 a 30); funziona con le radio che dicono via CAT quando sono in trasmissione. Il blocco si toglie prima con un clic sulla riga sotto il PTT.	Najdaljši čas (od 30 do 600 s): šteje oddaje, ki jih sproži program (PTT, sporočila, taster CW na serijski liniji, digitalni programi); ob izteku se PTT izklopi in ostane izklopljen, dokler ga operater ne spusti. Prednost: če radio oddaja, ne da bi mu to ukazal program (mikrofon ali PTT radia), ali če se na strežniku pritisne PTT tega programa, se oddaja odjemalca blokira za izbrano število minut (od 1 do 30); deluje pri radiih, ki prek CAT sporočajo, kdaj oddajajo. Blokado prej odstraniš s klikom na vrstico pod PTT.
+Tempo massimo di trasmissione (	Najdaljši čas oddaje (
+Tempo massimo di trasmissione raggiunto: rilascia il PTT per trasmettere di nuovo.	Najdaljši čas oddaje dosežen: spusti PTT za ponovno oddajo.
+Tempo massimo di trasmissione, blocco dei cambi di frequenza in trasmissione, precedenza a chi è alla radio e solo ascolto si impostano sul server: valgono per tutti i client.	Najdaljši čas oddaje, blokada sprememb frekvence med oddajo, prednost za tistega ob radiu in samo poslušanje se nastavijo na strežniku: veljajo za vse odjemalce.
+Tempo massimo di una trasmissione	Najdaljši čas ene oddaje
+tentativo 	poskus 
+tenuta dello squelch	zadrževanje zapore šuma
+Testo da trasmettere	Besedilo za oddajo
+Togli accesso	Odvzemi dostop
+Togli dall'elenco	Odstrani s seznama
+Togli il mute da solo	Samodejno odstrani utišanje
+Togli mute	Odstrani utišanje
+Toglie i blocchi del firewall di Windows per questo programma (anche quelli creati premendo «Annulla» alla prima richiesta di Windows) e consente le connessioni in arrivo su tutte le reti. Chiede la conferma di amministratore.	Odstrani blokade požarnega zidu sistema Windows za ta program (tudi tiste, ustvarjene s pritiskom na »Prekliči« ob prvem vprašanju sistema Windows) in dovoli dohodne povezave v vseh omrežjih. Zahteva skrbniško potrditev.
+Tolgo il blocco della trasmissione remota? Il client potrà trasmettere subito.	Odstranim blokado oddaje na daljavo? Odjemalec bo lahko takoj oddajal.
+Tolgo l'accesso a «	Odvzamem dostop za »
+Tolgo «	Odstranim »
+Tono di ascolto qui (al pitch CW del programma)	Prisluškovalni ton tukaj (v višini tona CW programa)
+Trasmissione bloccata per ROS alto: testo CW non inviato	Oddaja blokirana zaradi visokega SWR: besedilo CW ni poslano
+Trasmissione bloccata: ROS 	Oddaja blokirana: SWR 
+trasmissione dalla radio	oddaja z radia
+Trasmissione del client bloccata per 	Oddaja odjemalca blokirana še 
+Trasmissione non permessa: 	Oddaja ni dovoljena: 
+Trasmissione sbloccata.	Oddaja odblokirana.
+Trasmissione sbloccata: controlla antenna e cavi prima di trasmettere	Oddaja odblokirana: pred oddajanjem preveri anteno in kable
+Troppi codici sbagliati (	Preveč napačnih kod (
+Troppi tentativi sbagliati: riprova tra qualche minuto.	Preveč napačnih poskusov: poskusi znova čez nekaj minut.
+Trovata su 	Najdeno na 
+Trovati 	Najdeno: 
+trovato il router giusto con UPnP · IP esterno dichiarato: 	najden pravi usmerjevalnik z UPnP · navedeni zunanji IP: 
+Trovato un cavo virtuale: funziona in semi-duplex (ricezione e trasmissione si alternano sullo stesso cavo).	Najden en virtualni kabel: deluje polovično dupleksno (sprejem in oddaja se izmenjujeta na istem kablu).
+TX e RX su VFO A	TX in RX na VFO A
+TX · audio inviato	TX · poslani zvok
+TX · MESSAGGIO	TX · SPOROČILO
+UDP bloccato o STUN non raggiungibile	UDP blokiran ali STUN nedosegljiv
+ULTIMI QSO	ZADNJE ZVEZE
+Un client in solo ascolto non può cambiare la protezione ROS.	Odjemalec, ki samo posluša, ne more spremeniti zaščite SWR.
+Un client in solo ascolto non può chiedere lo scambio dei ruoli.	Odjemalec, ki samo posluša, ne more zahtevati zamenjave vlog.
+Un client in solo ascolto non può sbloccare la trasmissione.	Odjemalec, ki samo posluša, ne more odblokirati oddaje.
+UPnP attivo (	UPnP vklopljen (
+UPnP attivo sul router (	UPnP vklopljen na usmerjevalniku (
+UPnP da un apparecchio della rete (	UPnP iz naprave v omrežju (
+UPNP E LED\nAll'avvio (server e client) una finestra dice se il router ha UPnP attivo e, se manca, la causa probabile e cosa\nfare. Il LED «UPnP» in alto è verde lampeggiante finché il router risponde (controllo ogni 60 s), rosso se manca,\ngrigio durante la ricerca. Clic sul LED per riaprire la finestra.	UPNP IN LED\nOb zagonu (strežnik in odjemalec) okno pove, ali ima usmerjevalnik vklopljen UPnP, in če ga ni, navede verjetni vzrok in kaj\nstoriti. Lučka LED »UPnP« zgoraj utripa zeleno, dokler usmerjevalnik odgovarja (preverjanje vsakih 60 s), rdeča je, če UPnP manjka,\nsiva pa med iskanjem. Klikni LED, da znova odpreš okno.
+UPnP era attivo ma il router ha smesso di rispondere.\n\n	UPnP je bil vklopljen, vendar je usmerjevalnik prenehal odgovarjati.\n\n
+UPnP non disponibile · 	UPnP ni na voljo · 
+UPnP non disponibile: 	UPnP ni na voljo: 
+UPnP non risponde: provo NAT-PMP	UPnP ne odgovarja: poskušam NAT-PMP
+UPnP non trovato sul router (	UPnP na usmerjevalniku ni najden (
+UPnP non trovato sul router: clic per i dettagli	UPnP na usmerjevalniku ni najden: klikni za podrobnosti
+UPnP solo su un altro apparecchio della rete (	UPnP samo na drugi napravi v omrežju (
+UPnP sul router: ricerca in corso	UPnP na usmerjevalniku: iskanje poteka
+UPnP: ricerca in corso	UPnP: iskanje poteka
+UPnP: tentativo 	UPnP: poskus 
+Usa programmi digitali (WSJT-X, JTDX, JS8Call, fldigi…) con questo client	Uporabi digitalne programe (WSJT-X, JTDX, JS8Call, fldigi…) s tem odjemalcem
+Usa queste porte	Uporabi ta vrata
+Usa un rigctld esterno già avviato	Uporabi zunanji, že zagnani rigctld
+Uscita: verso l'ingresso TX della radio	Izhod: proti vhodu TX radia
+Utente	Uporabnik
+utente	uporabnik
+Vai	Pojdi
+Variabili: {MYCALL} mio nominativo · {CALL} corrispondente · {NR} numero progressivo · {RST} rapporto. Prova = ascolto in sidetone locale, senza trasmettere. In trasmissione il testo è inviato con il keyer interno della radio (send_morse).	Spremenljivke: {MYCALL} moj klicni znak · {CALL} korespondent · {NR} zaporedna številka · {RST} raport. Preizkus = poslušanje z lokalnim prisluškovalnim tonom, brez oddaje. Pri oddaji se besedilo pošlje z notranjim tipkalnikom radia (send_morse).
+Velocità	Hitrost
+velocità	hitrost
+Velocità RX	Hitrost RX
+Velocità TX	Hitrost TX
+Verde	Zelena
+verde	zelena
+verifico IPv4 / IPv6…	preverjam IPv4 / IPv6…
+versione non supportata	nepodprta različica
+VERSIONI COMPATIBILI\nServer e client devono avere versioni dello stesso «protocollo». La versione di questo PC è nella finestra «Informazioni e licenze».\n  Versioni          Protocollo   Compatibili con\n  0.1.0 – 0.1.3     1            solo 0.1.x\n  0.2.0 – 0.2.8     2            tutte le 0.2.x\n  0.3.0 - 0.6.0     3            solo 0.3.x (numero a 10 cifre, codice fisso, più client, sicurezza TX, panadapter; 0.3.1 browser;\n                                 0.3.2 aggiornamenti automatici)\nDentro la serie 0.2 alcune funzioni servono su tutti e due i PC:\n  scelta delle schede audio del server dal client ......... 0.2.1 o successiva\n  server senza UPnP e collegamento sulla rete locale ...... 0.2.2 o successiva\n  scambio della versione e controllo automatico ........... 0.2.3 o successiva\n  porte in uscita del client comunicate al server ......... 0.2.4 o successiva\n  protezione ROS (avviso e blocco della trasmissione) ..... 0.2.4 o successiva\n  CAT e audio del server via TCI ......................... 0.2.5 sul server\n  ciclo delle porte anche nell'abbinamento ............... 0.2.7 su entrambi i PC\n  numero a 10 cifre ed elenco dei server sul client ....... 0.3.0 su entrambi i PC\n  più client sul server e codice fisso del server ......... 0.3.0 su entrambi i PC\n  sicurezza in trasmissione, comandi radio, panadapter .... 0.3.0 su entrambi i PC\n  accesso dal browser (pagina web HTTPS) .................. 0.3.1 sul server\n  aggiornamenti automatici ............................... 0.3.2 su ciascun PC (ognuno si aggiorna per sé)\nDalla 0.2.3 i due PC si scambiano la versione (sul broker MQTT durante l'abbinamento e all'inizio di ogni\ncollegamento). Se il protocollo è diverso l'abbinamento si ferma e compare una finestra; se l'altro PC è\npiù vecchio compare un avviso. La versione dell'altro PC si vede nella riga della sua rete.	ZDRUŽLJIVE RAZLIČICE\nStrežnik in odjemalec morata imeti različici istega »protokola«. Različica tega PC-ja je v oknu »Informacije in licence«.\n  Različice         Protokol     Združljive z\n  0.1.0 – 0.1.3     1            samo 0.1.x\n  0.2.0 – 0.2.8     2            vse 0.2.x\n  0.3.0 - 0.6.0     3            samo 0.3.x (10-mestna številka, stalna koda, več odjemalcev, varnost TX, panadapter; 0.3.1 brskalnik;\n                                 0.3.2 samodejne posodobitve)\nZnotraj serije 0.2 so nekatere funkcije potrebne na obeh PC-jih:\n  izbira zvočnih kartic strežnika z odjemalca ............. 0.2.1 ali novejša\n  strežnik brez UPnP in povezava v lokalnem omrežju ....... 0.2.2 ali novejša\n  izmenjava različice in samodejno preverjanje ............ 0.2.3 ali novejša\n  izhodna vrata odjemalca, sporočena strežniku ............ 0.2.4 ali novejša\n  zaščita SWR (opozorilo in blokada oddaje) ............... 0.2.4 ali novejša\n  CAT in zvok strežnika prek TCI .......................... 0.2.5 na strežniku\n  cikel vrat tudi pri seznanjanju ......................... 0.2.7 na obeh PC-jih\n  10-mestna številka in seznam strežnikov na odjemalcu .... 0.3.0 na obeh PC-jih\n  več odjemalcev na strežniku in stalna koda strežnika .... 0.3.0 na obeh PC-jih\n  varnost pri oddaji, ukazi radia, panadapter ............. 0.3.0 na obeh PC-jih\n  dostop iz brskalnika (spletna stran HTTPS) .............. 0.3.1 na strežniku\n  samodejne posodobitve ................................... 0.3.2 na vsakem PC-ju (vsak se posodobi zase)\nOd 0.2.3 si PC-ja izmenjata različico (prek posrednika MQTT med seznanjanjem in na začetku vsake\npovezave). Če se protokol razlikuje, se seznanjanje ustavi in prikaže se okno; če je drugi PC\nstarejši, se prikaže opozorilo. Različica drugega PC-ja je vidna v vrstici njegovega omrežja.
+Versioni non compatibili	Nezdružljivi različici
+verso il programma: 	proti programu: 
+Viola	Vijolična
+viola	vijolična
+virtuale	virtualna
+VOICE KEYER · 8 messaggi WAV	GOVORNI TIPKALNIK · 8 sporočil WAV
+Vol. ingr.	Glasn. vh.
+Vol. usc.	Glasn. izh.
+VOX (nessun comando)	VOX (brez ukaza)
+VOX (si accende solo con il pulsante «VOX» accanto al PTT del client, ed è spento a ogni avvio): soglia in dBFS sul microfono (più bassa = più sensibile, di solito tra -40 e -25) e tenuta in millisecondi dopo l'ultima parola. Serve la cuffia: con l'altoparlante il VOX si accenderebbe con l'audio della radio (il programma prova a riconoscerlo e lo ignora). Opus: banda dell'audio compresso in ciascun verso; 16 kbit/s va bene quasi sempre, 8 kbit/s per il telefono in giro, 24-32 per la musica dei net.	VOX (vklopi se samo z gumbom »VOX« ob PTT odjemalca in je ob vsakem zagonu izklopljen): prag v dBFS na mikrofonu (nižji = občutljivejši, običajno med -40 in -25) in zadrževanje v milisekundah po zadnji besedi. Potrebne so slušalke: z zvočnikom bi se VOX sprožil ob zvoku radia (program ga poskuša prepoznati in ga prezre). Opus: pasovna širina stisnjenega zvoka v vsako smer; 16 kbit/s je skoraj vedno dovolj, 8 kbit/s za telefon na poti, 24-32 za glasbo v netih.
+VOX, SQUELCH VOCALE E REGISTRAZIONE	VOX, GOVORNA ZAPORA ŠUMA IN SNEMANJE
+VOX: soglia	VOX: prag
+Vuoi chiedere al peer di invertire i ruoli? Il server diventerà client e viceversa.	Želiš drugo stran prositi za zamenjavo vlog? Strežnik bo postal odjemalec in obratno.
+WEB porta 	WEB vrata 
+Windows nega l'accesso al microfono: sbloccalo in Impostazioni › Privacy › Microfono sul server.	Windows zavrača dostop do mikrofona: odblokiraj ga v Nastavitve › Zasebnost › Mikrofon na strežniku.
+WinKeyer non avviato: 	WinKeyer ni zagnan: 
+WINKEYER PER I PROGRAMMI DI LOG (CLIENT)	WINKEYER ZA PROGRAME ZA DNEVNIK (ODJEMALEC)
+WinKeyer per i programmi di log (N1MM, DXLog, TR4W, Win-Test, QLog…): il CW che mandano parte dalla radio	WinKeyer za programe za dnevnik (N1MM, DXLog, TR4W, Win-Test, QLog…): CW, ki ga pošljejo, odda radio
+«Aggiorna adesso» la installa e riavvia il programma.	»Posodobi zdaj« jo namesti in znova zažene program.
+«Porta al pitch» sposta il VFO A perché questo segnale cada sul pitch del decodificatore principale.	»Premakni na ton« premakne VFO A tako, da ta signal pade na ton glavnega dekodirnika.
+«virtuale» crea una porta seriale finta: nel programma di log indica come porta del WinKeyer il percorso «winkeyer» nella cartella delle impostazioni (	»virtualna« ustvari navidezna serijska vrata: v programu za dnevnik kot vrata WinKeyerja navedi pot »winkeyer« v mapi z nastavitvami (
+»  · Esc interrompe	«  · Esc prekine
+» dall'elenco e cancello la sua chiave? Per usarlo di nuovo servirà un nuovo numero di abbinamento.	« s seznama in izbrišem njegov ključ? Za ponovno uporabo bo potrebna nova številka za seznanjanje.
+» e come PTT «CAT». Non serve la porta seriale. La password resta cifrata su questo PC.	« in kot PTT »CAT«. Serijska vrata niso potrebna. Geslo ostane šifrirano na tem PC-ju.
+» e mi collego a «	« in se povežem z »
+» non si legge: abbinalo di nuovo.	« ni mogoče prebrati: znova ga seznani.
+», uscita «	«, izhod »
+»? Cancello la sua chiave: non potrà più collegarsi	«? Izbrišem njegov ključ: ne bo se mogel več povezati
+È disponibile IP-TRX-CTRL 	Na voljo je IP-TRX-CTRL 
+■ Ferma	■ Ustavi
+▶ inviato · ◀ ricevuto	▶ poslano · ◀ prejeto
+● Registra	● Snemaj
+Lingua dell'interfaccia. Le scritte non ancora tradotte si vedono in inglese (in italiano per l'inglese). Cambia al riavvio del programma.	Jezik vmesnika. Še neprevedeni napisi so prikazani v angleščini (pri angleščini v italijanščini). Sprememba velja po ponovnem zagonu programa.
+Ingr.	Vh.
+Porta 	Vrata 
+Motivo: 	Razlog: 
+Stato: 	Stanje: 
+Nominativo: 	Klicni znak: 
+Memoria: 	Pomnilnik: 
