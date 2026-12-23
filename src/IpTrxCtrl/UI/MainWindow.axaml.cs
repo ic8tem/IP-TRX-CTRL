@@ -77,6 +77,8 @@ namespace IpTrxCtrl.UI
         public MainWindow(AppSettings s)
         {
             InitializeComponent();
+            // 0.6.0: testo decodificato e nominativi non si traducono mai
+            Lang.NonTradurre(TxtDecoded); Lang.NonTradurre(TxtPeerCall);
             _s = s;
             _node = new Node(s);
             _decoder = new CwDecoder(s.CwPitch, s.CwDecodeWidth) { ThresholdFactor = ThresholdOf(s.CwThreshold), FixedWpm = s.CwRxWpm, Neural = s.CwNeural };

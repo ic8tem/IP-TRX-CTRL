@@ -361,6 +361,10 @@ namespace IpTrxCtrl.UI
                 ItemsSource = new[] { "Server (la radio è collegata qui)", "Client (operatore remoto)", "Client diretto (radio Icom o Kenwood in rete, senza server)" },
                 SelectedIndex = s.Role == NodeRole.Server ? 0 : directRole ? 2 : 1
             };
+            // 0.6.0: lingua dell'interfaccia (37 lingue, metodo di YA-NEC; segnalazione #2 di KR4RLU). Il nome di ogni lingua è scritto
+            // nella lingua stessa e non si traduce.
+            var lang = new ComboBox { ItemsSource = Lang.Names, SelectedIndex = Math.Max(0, Lang.IndexOf(Lang.Code)), MaxDropDownHeight = 520, MinWidth = 220 };
+            ToolTip.SetTip(lang, "Lingua dell'interfaccia. Le scritte non ancora tradotte si vedono in inglese (in italiano per l'inglese). Cambia al riavvio del programma.");
             var radio = new RadioFields(s);
             var rigPath = new TextBox { Text = s.RigctldPath, Watermark = "automatico" };
             var browse = Ui.Btn("…");
@@ -924,11 +928,22 @@ namespace IpTrxCtrl.UI
                 s.Role = newRole;
                 s.DirectLan = newRole == NodeRole.Client && newDirect;
                 if (newDirect && !directRole) { s.PanEnabled = true; s.TciServerEnabled = true; }
+                string newLang = Lang.Languages[Math.Max(0, lang.SelectedIndex)][0];
+                bool langChanged = newLang != Lang.Code;
+                s.Language = newLang;
                 s.Save();
+                if (langChanged) SessionLog.Write($"LINGUA scelta: {newLang} (dal prossimo avvio)");
+                bool realRoleChange = roleChanged;
+                if (langChanged && !roleChanged
+                    && await Dialogs.YesNo(this, "La lingua cambia al riavvio del programma. Riavvio adesso? / The language changes when the program restarts. Restart now?"))
+                    roleChanged = true;   // stesso riavvio del cambio di ruolo
                 if (roleChanged)
                 {
-                    SessionLog.Write($"RUOLO cambiato a mano: ora {newRole}");
-                    await Dialogs.Info(this, "Il programma si riavvia con il nuovo ruolo.");
+                    if (realRoleChange)
+                    {
+                        SessionLog.Write($"RUOLO cambiato a mano: ora {newRole}");
+                        await Dialogs.Info(this, "Il programma si riavvia con il nuovo ruolo.");
+                    }
                     string? exe = Environment.ProcessPath;
                     if (exe != null) Process.Start(new ProcessStartInfo(exe) { UseShellExecute = false });
                     Environment.Exit(0);
@@ -946,7 +961,8 @@ namespace IpTrxCtrl.UI
                 Children =
                 {
                     Ui.H1("Impostazioni"),
-                    Ui.Panel(Ui.Col(10, Ui.H2("STAZIONE"), Ui.Col(0, Ui.Lbl("Nominativo"), call), Ui.Col(0, Ui.Lbl("Ruolo di questo PC"), role))),
+                    Ui.Panel(Ui.Col(10, Ui.H2("STAZIONE"), Ui.Col(0, Ui.Lbl("Nominativo"), call), Ui.Col(0, Ui.Lbl("Ruolo di questo PC"), role),
+                        Ui.Col(0, Ui.Lbl("Lingua · Language"), lang))),
                     Ui.Panel(Ui.Col(10, Ui.H2("RADIO (SERVER)"), radio.Build(),
                         Ui.Col(0, Ui.Lbl("Percorso di rigctld (vuoto = automatico)"), hamlibRow),
                         Ui.Col(0, Ui.Lbl("Livello Hamlib per il guadagno TX (es. MICGAIN)"), gain),
@@ -1522,6 +1538,14 @@ ERRORI E REGISTRI
 Impostazioni › «Apri cartella dati»: errori.log (errori imprevisti) e sessioni.log (collegamenti e abbinamento).
 Windows: %APPDATA%\IP-TRX-CTRL · Linux, Raspberry Pi e macOS: ~/.config/IP-TRX-CTRL";
 
+        /// <summary>0.6.0: la guida si traduce un paragrafo alla volta (paragrafi separati da una riga vuota; ogni paragrafo è una chiave).</summary>
+        private static string Translated()
+        {
+            string[] paras = Text.Replace("\r\n", "\n").Split("\n\n");
+            for (int i = 0; i < paras.Length; i++) paras[i] = Lang.T(paras[i]);
+            return string.Join("\n\n", paras);
+        }
+
         public HelpWindow()
         {
             Title = "Help";
@@ -1530,7 +1554,7 @@ Windows: %APPDATA%\IP-TRX-CTRL · Linux, Raspberry Pi e macOS: ~/.config/IP-TRX-
             WindowStartupLocation = WindowStartupLocation.CenterOwner;
             Content = new ScrollViewer
             {
-                Content = new SelectableTextBlock { Text = Text, Margin = new Thickness(24), FontSize = 14, TextWrapping = TextWrapping.Wrap }
+                Content = new SelectableTextBlock { Text = Translated(), Margin = new Thickness(24), FontSize = 14, TextWrapping = TextWrapping.Wrap }
             };
         }
     }

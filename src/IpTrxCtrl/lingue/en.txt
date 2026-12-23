@@ -1,0 +1,1128 @@
+# IP-TRX-CTRL - English (en) translation of the user interface. UTF-8. Same method as YA-NEC.
+# One entry per line: <Italian key><TAB><translation>. Keys are listed in chiavi.txt (same folder).
+# In both columns the two characters \n mean a line break. Keep the placeholders {0}, {MYCALL}, {CALL}, {NR}, {RST}.
+# Keys that start or end with a space or punctuation are pieces of longer sentences: keep those spaces.
+# Lines starting with # are comments. Missing entries are shown in English (in en.txt: in Italian).
+\n\nIn alternativa: attivare UPnP sul router principale, mettere in DMZ il PC 	\n\nAlternatively: enable UPnP on the main router, put this PC in the DMZ 
+\n\nPorte da aprire sul router principale verso questo PC (	\n\nPorts to forward on the main router to this PC (
+\n\nQueste porte cambiano a ogni avvio: per inoltrarle a mano scegline due fisse in Impostazioni › PORTE APERTE SUL ROUTER.	\n\nThese ports change at every start: to forward them by hand, choose two fixed ones in Settings › PORTS OPENED ON THE ROUTER.
+\n\nSono le porte che hai scelto: controlla che l'inoltro sul router punti a questo PC.	\n\nThese are the ports you chose: check that the forwarding on the router points to this PC.
+\nIP pubblico 	\nPublic IP 
+\nRete di questo PC: 	\nThis PC's network: 
+  (si gestisce nelle Impostazioni)	  (managed in Settings)
+  HELLO cifrato	  encrypted HELLO
+  · in coda: 	  · queued: 
+ (aperte anche con UPnP)	 (also opened with UPnP)
+ (atteso: il server ha verificato che da internet non si entra)	 (expected: the server has checked that nothing can get in from the internet)
+ (funziona con DMZ, inoltro manuale sul router o sulla stessa rete locale)	 (works with DMZ, manual forwarding on the router or on the same local network)
+ (inoltro manuale sul router)	 (manual forwarding on the router)
+ (molti router non permettono di rientrare dal proprio IP pubblico)	 (many routers do not let you come back in through your own public IP)
+ (normale se questo PC non è sulla rete di casa del server)	 (normal if this PC is not on the server's home network)
+ (pedale / tasto) non apribile: 	 (pedal / key) cannot be opened: 
+ (porta del PC 	 (PC port 
+ (prima 	 (was 
+ (protocollo 	 (protocol 
+ (questa è la 	 (this is the 
+ (serve DMZ o inoltro manuale)	 (needs DMZ or manual forwarding)
+ (soglia di blocco 	 (trip threshold 
+ (sorgente 	 (source 
+ (spesso è l'IP condiviso dell'operatore, CGNAT).	 (often the carrier's shared IP, CGNAT).
+ (tentativo 	 (attempt 
+ (una porta nuova per lato a ogni giro)…	 (a new port on each side every round)…
+ (vale in rete locale, con DMZ o inoltro manuale)	 (valid on the local network, with DMZ or manual forwarding)
+ (vale in rete locale, con DMZ o inoltro manuale; da fuori serve il collegamento inverso)	 (valid on the local network, with DMZ or manual forwarding; from outside you need the reverse connection)
+ aperta sul router	 open on the router
+ aperta sul router con 	 open on the router with 
+ aperta sul router verso la porta 	 open on the router to port 
+ broker ok	 broker OK
+ broker. Impronta del certificato: 	 broker. Certificate fingerprint: 
+ caratteri, come nel menu della radio (Icom Network User 16, Kenwood KNS 32).	 characters, as in the radio's menu (Icom Network User 16, Kenwood KNS 32).
+ CAT tramite rigctld con il modello Hamlib scelto sopra (vuoto: quello della radio riconosciuta). Salva, riapri le Impostazioni e come scheda audio del server scegli «	 CAT through rigctld with the Hamlib model chosen above (empty: the one of the detected radio). Save, reopen Settings and as the server's sound card choose «
+ cavi virtuali: usa un cavo per direzione.	 virtual cables: use one cable per direction.
+ chiede di invertire i ruoli. Accetti?	 asks to swap roles. Do you accept?
+ chiusa sul router	 closed on the router
+ cifre, o 	 digits, or 
+ client abbinati	 paired clients
+ collegato	 connected
+ collegato con TLS (certificato verificato)	 connected with TLS (certificate verified)
+ collegato, attendo lo stato della radio	 connected, waiting for the radio status
+ con 	 with 
+ con il protocollo UDP di WSJT-X (GridTracker, JTAlert, Log4OM, N1MM…). Si cambia in Impostazioni › REGISTRO DEI QSO.	 with the WSJT-X UDP protocol (GridTracker, JTAlert, Log4OM, N1MM…). Change it in Settings › QSO LOG.
+ con passo 	 with step 
+ dal server (sparisce per tutti i client)?	 from the server (it disappears for all clients)?
+ del client	 of the client
+ del PC	 of the PC
+ del server precedente, salto	 of the previous server, skipping
+ diverso da quello visto da internet: CGNAT o doppio NAT	 different from the one seen from the internet: CGNAT or double NAT
+ e altri 	 and other 
+ e fermato messaggi WAV e CW: la radio non trasmette finché non sblocchi.\n\n	 and stopped WAV messages and CW: the radio will not transmit until you unlock it.\n\n
+ e viene scollegato subito	 and is disconnected immediately
+ giri né il server né il client hanno aperto una porta raggiungibile	 rounds neither the server nor the client opened a reachable port
+ Hz, ricampionato a 	 Hz, resampled to 
+ Il CAT passa da rigctld con il modello Hamlib della radio (scelto qui o riconosciuto dall'indirizzo CI-V), l'audio della radio arriva al microfono e all'altoparlante di questo PC, PTT e CW via CAT, panadapter dallo scopio della radio. La password resta cifrata su questo PC.	 CAT goes through rigctld with the radio's Hamlib model (chosen here or detected from the CI-V address), the radio's audio reaches this PC's microphone and speaker, PTT and CW via CAT, panadapter from the radio's scope. The password stays encrypted on this PC.
+ in 10 minuti, ultimo: 	 in 10 minutes, last: 
+ in rete (	 on the network (
+ in uso	 in use
+ kHz (torna all'ultima frequenza usata sulla banda)	 kHz (goes back to the last frequency used on the band)
+ NON aperta sul router	 NOT open on the router
+ non apribile o chiusa: 	 cannot be opened or closed: 
+ non apribile: 	 cannot be opened: 
+ non raggiungibile da internet: provo la successiva	 not reachable from the internet: trying the next one
+ non raggiungibile: 	 not reachable: 
+ non riuscita: 	 failed: 
+ non riuscito: 	 failed: 
+ non è raggiungibile da internet; la tengo per la rete locale	 is not reachable from the internet; I keep it for the local network
+ occupata (	 busy (
+ per il codice fisso del server.	 for the server's fixed code.
+ perso dopo 12 tentativi	 lost after 12 attempts
+ programma/i collegato/i	 program(s) connected
+ pronta	 ready
+ QSO. Il file ADIF va bene per LoTW (TQSL), QRZ, Club Log e gli altri programmi di log.	 QSOs. The ADIF file is fine for LoTW (TQSL), QRZ, Club Log and the other logging programs.
+ Ricorda di aggiornare anche l'altro PC.	 Remember to update the other PC too.
+ rifiutata dal router (	 refused by the router (
+ s): ho tolto il PTT. Rilascialo e premilo di nuovo per trasmettere ancora.	 s): I released the PTT. Release it and press it again to transmit again.
+ sulla porta del CAT: lo comanda rigctld	 on the CAT port: rigctld controls it
+ tasti già usati da altri programmi	 keys already used by other programs
+ tasti non registrati	 keys not registered
+ TCP (controllo)	 TCP (control)
+ TCP (controllo)\n• 	 TCP (control)\n• 
+ TCP e UDP (audio)	 TCP and UDP (audio)
+ tentativi	 attempts
+ usa la 	 uses the 
+ usa la versione 	 uses version 
+ usa una versione precedente alla 0.2.3: funziona, ma non dice la sua versione. 	 uses a version older than 0.2.3: it works, but does not report its version. 
+ · abbinato il 	 · paired on 
+ · aperte con PCP	 · opened with PCP
+ · ascoltano 	 · listening: 
+ · audio cifrato AES-256	 · AES-256 encrypted audio
+ · audio LPCM 16 bit a 	 · LPCM 16-bit audio at 
+ · client del server di 	 · client of the server of 
+ · client diretto alla radio 	 · direct client to the radio 
+ · Codice di accesso: 	 · Access code: 
+ · coincide	 · matches
+ · COLLEGAMENTO DIRETTO	 · DIRECT CONNECTION
+ · collegamento diretto	 · direct connection
+ · collegamento inverso sulla porta 	 · reverse connection on port 
+ · collegamento inverso sulle porte del client 	 · reverse connection on the client's ports 
+ · COLLEGATO ORA	 · CONNECTED NOW
+ · compatibili	 · compatible
+ · controllato ogni 60 s	 · checked every 60 s
+ · da internet NON raggiungibili: controlla l'inoltro sul router verso 	 · NOT reachable from the internet: check the forwarding on the router to 
+ · dal programma: 	 · from the program: 
+ · dalla sua rete escono solo le porte 	 · only these ports go out from its network: 
+ · Esc interrompe	 · Esc stops
+ · frequenze RX 	 · RX frequencies 
+ · in ascolto: 	 · listening on: 
+ · IN USO	 · IN USE
+ · indirizzo 	 · address 
+ · IP esterno 	 · external IP 
+ · IP esterno dichiarato dal router: 	 · external IP declared by the router: 
+ · la sua rete fa uscire solo le porte 	 · its network lets out only these ports: 
+ · le comunico al broker MQTT	 · I tell them to the MQTT broker
+ · massimo 	 · maximum 
+ · modello non riconosciuto	 · model not recognized
+ · NON coincide con quello del router: probabile CGNAT o doppio NAT	 · does NOT match the router's: probably CGNAT or double NAT
+ · offset: passo 	 · offset: step 
+ · PCP non riuscito: firewall IPv6 da aprire a mano	 · PCP failed: IPv6 firewall to open by hand
+ · porte 	 · ports 
+ · porte NON raggiungibili da internet	 · ports NOT reachable from the internet
+ · profilo 	 · profile 
+ · QSO iniziato alle 	 · QSO started at 
+ · raggiungibili da internet	 · reachable from the internet
+ · rete locale 	 · local network 
+ · server: la radio è collegata qui · audio cifrato AES-256	 · server: the radio is connected here · AES-256 encrypted audio
+ · SOLO ASCOLTO	 · LISTEN ONLY
+ · tu sei in solo ascolto	 · you are listen-only
+ · uguale a quello del server: siete sulla stessa rete, provo prima la rete locale	 · same as the server's: you are on the same network, trying the local network first
+ · ultimo uso 	 · last used 
+ · verifica da internet: 	 · check from the internet: 
+ · versione 	 · version 
+ è aperta sul router ma non è raggiungibile da internet: la chiudo e ne provo un'altra (	 is open on the router but not reachable from the internet: closing it and trying another one (
+ è chiusa)	 is closed)
+ è pronta: si installa da sola e il programma si riavvia appena finisce la sessione.	 is ready: it installs itself and the program restarts as soon as the session ends.
+ è raggiungibile da internet	 is reachable from the internet
+ è raggiungibile: ora è la porta di controllo del server (la 	 is reachable: it is now the server's control port (the 
+ → il PC server scarta le connessioni: quasi certamente il firewall di Windows sul server (Impostazioni › Rete › «Consenti nel firewall»)	 → the server PC drops the connections: almost certainly the Windows firewall on the server (Settings › Network › «Allow in firewall»)
+(file assente)\n	(file missing)\n
+(nessuna radio)	(no radio)
+(nessuna)	(none)
+(non leggibile: 	(unreadable: 
+(protezione disattivata 	(protection off 
+(stessa porta del CAT)	(same port as the CAT)
+(stessa porta del PTT)	(same port as the PTT)
+(… solo l'ultima parte: 	(… only the last part: 
+) al tentativo 	) at attempt 
+) non è scrivibile con il tuo utente: installa la versione nuova a mano	) is not writable by your user: install the new version by hand
+) · Ctrl+Alt+F1..F8 da altri programmi · Esc interrompe	) · Ctrl+Alt+F1..F8 from other programs · Esc stops
+) · IP esterno 	) · external IP 
+) · le comunico al broker MQTT	) · I tell them to the MQTT broker
+) · senza server	) · no server
+), non dal router principale: non lo considero	), not from the main router: I ignore it
+), non il router che porta a internet: le porte aperte lì non arrivano da fuori. Cerco un altro router UPnP…	), not the router that leads to the internet: ports opened there do not arrive from outside. Looking for another UPnP router…
+), non sul router principale	), not on the main router
+), questo PC la 	), this PC the 
+): abbinamenti e accessi dal browser sospesi per 15 minuti. I client già abbinati si collegano normalmente.	): pairing and browser access suspended for 15 minutes. Clients already paired connect normally.
+): chiudi ARCP-890 o un altro programma KNS; il CAT funziona, l'audio no	): close ARCP-890 or another KNS program; CAT works, audio does not
+): chiudi l'altro programma TCI o cambia porta	): close the other TCI program or change port
+): chiudi l'altro rigctld o cambia porta	): close the other rigctld or change port
+): la trasmissione remota è bloccata per 	): remote transmission is locked for 
+): le chiedo al router come porte esterne	): I ask the router for them as external ports
+): nessuna risposta	): no answer
+): restano quelle di prima.	): the previous ones stay.
+): se è una VPN, spegnila e riavvia il programma.	): if it is a VPN, turn it off and restart the program.
+): visto come 	): seen as 
+, audio TCP e UDP 	, TCP and UDP audio 
+, audio TCP/UDP 	, TCP/UDP audio 
+, audio UDP 	, UDP audio 
+, da −50 a +50 kHz, rotella del mouse = un passo	, from −50 to +50 kHz, mouse wheel = one step
+, di altre sessioni 	, from other sessions 
+, doppioni 	, duplicates 
+, identificativo 	, ID 
+, in ritardo 	, late 
+, internet non raggiungibile)	, internet not reachable)
+, inviati 	, sent 
+, oppure attivare UPnP sul router del client (allora apre le porte il client).\n\nDalla stessa rete locale il collegamento funziona comunque.	, or enable UPnP on the client's router (then the client opens the ports).\n\nFrom the same local network the connection works anyway.
+, pronto 	, ready 
+, PTT spostato su 	, PTT moved to 
+, verso questo PC 	, to this PC 
+. Attiva l'UPnP sul router principale (di solito 192.168.1.1 o 192.168.0.1), oppure scegli due porte in Impostazioni › PORTE APERTE SUL ROUTER e inoltrale a mano	. Enable UPnP on the main router (usually 192.168.1.1 or 192.168.0.1), or choose two ports in Settings › PORTS OPENED ON THE ROUTER and forward them by hand
+. Clic sulla barra del ROS per sbloccare.	. Click the SWR bar to unlock.
+. Indirizzi: 	. Addresses: 
+. Per farlo rientrare servirà un nuovo abbinamento.	. To let it back in, a new pairing will be needed.
+. Pubblicati su 	. Published on 
+. Quando si scollega, il primo che si ricollega prende la radio.	. When they disconnect, the first one to reconnect takes the radio.
+. Riprovo da solo tra 30 secondi.	. I will try again by myself in 30 seconds.
+. Riprovo più tardi, oppure scaricalo dalla pagina.	. I will try again later, or download it from the page.
+. Scaricala dalla pagina delle release.	. Download it from the releases page.
+. Tabella delle versioni compatibili: Aiuto › Versioni compatibili.	. Table of compatible versions: Help › Compatible versions.
+/2 senza risposta, riprovo	/2 no answer, retrying
+/3: router non trovato (	/3: router not found (
+0,1 kHz in CW	0.1 kHz in CW
+0.2.2 o precedente	0.2.2 or older
+1 kHz in fonia	1 kHz in phone
+: aggiunto ai candidati	: added to the candidates
+: avvio…	: starting…
+: c'è un operatore alla radio. Clic qui per togliere il blocco.	: there is an operator at the radio. Click here to remove the lock.
+: chiusura non riuscita (	: closing failed (
+: doppio NAT (davanti c'è un altro router)	: double NAT (there is another router in front)
+: funziona, ma mancano alcune funzioni nuove. Conviene aggiornarlo alla 	: it works, but some new functions are missing. Better update it to 
+: già usata da un altro programma di questo PC, torno alle porte automatiche	: already used by another program on this PC, going back to automatic ports
+: il programma può aprire da solo le porte. IP esterno dichiarato dal router: 	: the program can open the ports by itself. External IP declared by the router: 
+: il router non apre porte, uso la porta del PC 	: the router does not open ports, using the PC port 
+: il router non risponde	: the router does not answer
+: il router rifiuta tutte le porte	: the router refuses all ports
+: IP condiviso dell'operatore (CGNAT)	: carrier's shared IP (CGNAT)
+: la porta 	: port 
+: macro vuota (usa il pulsante Macro…)	: empty macro (use the Macro… button)
+: nessun dato della cascata (controlla porta, velocità, indirizzo e che la porta sia impostata come CI-V)	: no waterfall data (check port, speed, address and that the port is set as CI-V)
+: nessun dato della cascata, la riaccendo	: no waterfall data, turning it on again
+: nessun file assegnato (usa il pulsante File WAV…)	: no file assigned (use the WAV files… button)
+: nessun router UPnP, porta non aperta	: no UPnP router, port not opened
+: nessuna in questo momento. Scegli due porte qui sopra (per esempio 47001 e 47002) e inoltrale sul router verso 	: none at the moment. Choose two ports above (for example 47001 and 47002) and forward them on the router to 
+: nessuna porta aperta dopo 	: no port opened after 
+: nome non risolto	: name not resolved
+: non disponibile con questa radio (o non ancora letto)	: not available with this radio (or not read yet)
+: panadapter in rete non ancora disponibile	: network panadapter not available yet
+: porta 	: port 
+: porta esterna 	: external port 
+: porta TCP 	: TCP port 
+: porta UDP 	: UDP port 
+: propongo le mie porte	: I propose my ports
+: provo con 	: trying 
+: provo una sola porta (le altre sarebbero bloccate allo stesso modo)	: I try only one port (the others would be blocked the same way)
+: riconosciuta come 	: recognized as 
+: rilascia il PTT e riprova.	: release the PTT and try again.
+: ripetitore o nodo mesh in modo router, decoder, router in cascata), 	: repeater or mesh node in router mode, decoder, cascaded routers), 
+: ripetitore, nodo mesh, decoder o router in cascata), quindi le porte non sono state aperte sul router giusto.	: repeater, mesh node, decoder or cascaded router), so the ports were not opened on the right router.
+: riprovo le porte	: retrying the ports
+: router senza UPnP, provo la porta locale 	: router without UPnP, trying the local port 
+: router senza UPnP, uso la porta del PC 	: router without UPnP, using the PC port 
+: se il client non entra, si passa al ciclo delle porte con il collegamento inverso	: if the client cannot get in, the port cycle with the reverse connection starts
+: serve UPnP, DMZ o un inoltro manuale sul router di questo PC, oppure i due PC sulla stessa rete	: UPnP, DMZ or manual forwarding on this PC's router is needed, or the two PCs on the same network
+: stesso indirizzo 	: same address 
+; le porte IPv6 vanno aperte a mano nel router (firewall IPv6)	; IPv6 ports must be opened by hand in the router (IPv6 firewall)
+a cono (mappatura stabile)	cone (stable mapping)
+Abbina	Pair
+Abbina un altro server	Pair another server
+Abbina un altro server; quelli già abbinati restano nell'elenco	Pair another server; the ones already paired stay in the list
+Abbina un nuovo client	Pair a new client
+Abbinamento	Pairing
+ABBINAMENTO (una sola volta per server)\nIl server mostra un NUMERO DI 10 CIFRE (es. 482 913 0571), valido 10 minuti e una sola volta: il client lo scrive\ne preme «Abbina». Il numero non contiene l'indirizzo del server: il client lo riceve cifrato (AES-256-GCM) dal\nbroker MQTT, quindi per abbinare serve almeno un broker raggiungibile. Il calcolo della chiave dal numero è\nvolutamente lento (qualche secondo sul client) e cambia ogni 10 minuti: provare tutti i numeri non serve.\nLa finestra mostra il dialogo con i broker MQTT e con il server: ▶ inviato, ◀ ricevuto, ✗ errore, ✓ completato.\n«Copia registro» mette il testo negli appunti.\nSERVER ABBINATI (client): ogni server abbinato resta in un elenco con la sua chiave. Nel riquadro del server della\nfinestra principale si sceglie a quale collegarsi (uno solo per volta: scegliendone un altro il collegamento in\ncorso si chiude); «Abbina nuovo…» aggiunge un server. In Impostazioni › Abbinamento si rinomina o si toglie un\nserver.\nCLIENT ABBINATI (server): anche il server tiene un elenco di client, ognuno con la sua chiave; un abbinamento nuovo\nnon toglie gli altri. Si collega un client per volta: un secondo client trova «server occupato» con il nominativo\ndi chi opera e riprova da solo ogni 30 secondi. In Impostazioni › Abbinamento si rinomina un client o gli si\ntoglie l'accesso (chiave cancellata, scollegato subito se è collegato).\nCODICE FISSO DEL SERVER: opzione delle Impostazioni (disattivata all'installazione). Un codice di 12 cifre che vale\nfinché non lo cambi: chi lo riceve si abbina quando vuole, scrivendolo al posto del numero. Comodo ma meno sicuro\ndel numero temporaneo: dallo solo a persone fidate e cambialo se è circolato troppo. Cambiarlo non toglie\nl'accesso ai client già abbinati.\nINDIRIZZI CIFRATI: l'indirizzo IP del server passa solo cifrato sui broker MQTT (abbinamento e riconnessioni) e\nnei codici di riserva; i nomi dei canali MQTT sono impronte che non rivelano nulla.	PAIRING (only once per server)\nThe server shows a 10-DIGIT NUMBER (e.g. 482 913 0571), valid for 10 minutes and only once: the client types it\nand presses «Pair». The number does not contain the server's address: the client receives it encrypted (AES-256-GCM) from the\nMQTT broker, so at least one reachable broker is needed to pair. Computing the key from the number is\ndeliberately slow (a few seconds on the client) and changes every 10 minutes: trying all numbers is useless.\nThe window shows the dialogue with the MQTT brokers and with the server: ▶ sent, ◀ received, ✗ error, ✓ done.\n«Copy log» puts the text on the clipboard.\nPAIRED SERVERS (client): each paired server stays in a list with its own key. In the server box of the\nmain window you choose which one to connect to (one at a time: choosing another one closes the\ncurrent connection); «Pair new…» adds a server. In Settings › Pairing you rename or remove a\nserver.\nPAIRED CLIENTS (server): the server also keeps a list of clients, each with its own key; a new pairing\ndoes not remove the others. One client at a time connects: a second client finds «server busy» with the callsign\nof the operator and retries by itself every 30 seconds. In Settings › Pairing you rename a client or\nremove its access (key deleted, disconnected at once if it is connected).\nSERVER FIXED CODE: option in Settings (off at installation). A 12-digit code that stays valid\nuntil you change it: whoever receives it can pair whenever they want, typing it instead of the number. Handy but less safe\nthan the temporary number: give it only to people you trust and change it if it has gone around too much. Changing it does not remove\naccess from clients already paired.\nENCRYPTED ADDRESSES: the server's IP address travels only encrypted on the MQTT brokers (pairing and reconnections) and\nin the backup codes; the names of the MQTT channels are fingerprints that reveal nothing.
+Abbinamento completato. Da ora il collegamento è automatico.	Pairing completed. From now on the connection is automatic.
+Abbinamento completato: il client è stato aggiunto all'elenco. Da ora il collegamento è automatico.	Pairing completed: the client has been added to the list. From now on the connection is automatic.
+Abbinamento con l'altro PC	Pairing with the other PC
+abbinamento da 	pairing from 
+ABBINAMENTO E REGISTRI	PAIRING AND LOGS
+Abbinamento in corso…	Pairing in progress…
+Abbinamento non riuscito dopo il ciclo delle porte (vedi il registro).	Pairing failed after the port cycle (see the log).
+abbinamento precedente	previous pairing
+Abbina…	Pair…
+ACCESSO DAL BROWSER	BROWSER ACCESS
+ACCESSO DAL BROWSER (SERVER)	BROWSER ACCESS (SERVER)
+ACCESSO DAL BROWSER (server, dalla 0.3.1)\nImpostazioni › Accesso dal browser: il server serve una pagina HTTPS (porta 8443) per telefono, tablet e PC, senza\ninstallare niente. Si entra con il codice fisso del server: il codice non passa in rete (sfida e risposta).\nLa pagina «Trova il server» (Impostazioni › «Salva la pagina…», da tenere come file sul telefono o sul PC) chiede\nl'indirizzo ai broker MQTT con il codice fisso: arriva cifrato insieme all'impronta del certificato. Prova prima\nla VPN, poi la rete di casa, poi l'IP pubblico. Da fuori casa serve una VPN (Tailscale, WireGuard…) o la porta\naperta sul router; dietro CGNAT solo la VPN. La prima volta il browser avvisa del certificato fatto dal server:\nsi confronta l'impronta e si accetta (iPhone: si installa il certificato come profilo). Il browser compare\nnell'elenco dei client come «Browser»: lì si sceglie se può trasmettere. Un operatore per volta, come sempre.	BROWSER ACCESS (server, since 0.3.1)\nSettings › Browser access: the server serves an HTTPS page (port 8443) for phone, tablet and PC, without\ninstalling anything. You log in with the server's fixed code: the code does not travel on the network (challenge and response).\nThe «Find the server» page (Settings › «Save the page…», to keep as a file on the phone or PC) asks\nthe MQTT brokers for the address with the fixed code: it arrives encrypted together with the certificate fingerprint. It tries first\nthe VPN, then the home network, then the public IP. From outside the home you need a VPN (Tailscale, WireGuard…) or the port\nopen on the router; behind CGNAT only the VPN. The first time the browser warns about the certificate made by the server:\ncompare the fingerprint and accept (iPhone: install the certificate as a profile). The browser appears\nin the list of clients as «Browser»: there you choose whether it may transmit. One operator at a time, as always.
+Accesso dal browser: pagina web HTTPS della stazione (si entra con il codice fisso)	Browser access: HTTPS web page of the station (log in with the fixed code)
+accesso rifiutato (nome utente o password): riprovo	access refused (user name or password): retrying
+accesso rifiutato dalla radio (sessione precedente ancora aperta?): mi ricollego	access refused by the radio (previous session still open?): reconnecting
+accesso rifiutato, riprovo come 	access refused, retrying as 
+accesso riuscito	access granted
+Accetta nuovi client con il codice fisso del server	Accept new clients with the server's fixed code
+AGC: veloce, medio, lento	AGC: fast, medium, slow
+Aggiorna adesso	Update now
+AGGIORNAMENTI AUTOMATICI (dalla 0.3.2)\nSe la release è più nuova, il programma scarica il pacchetto adatto a questo PC, ne controlla dimensione e impronta\nSHA-256 e si riavvia nella versione nuova, solo quando non c'è una sessione in corso e non si trasmette: con la\nsessione aperta la versione nuova resta pronta e si installa appena finisce. Il server riparte da solo con le stesse\nimpostazioni; impostazioni, chiavi, abbinamenti e registri non si toccano.\nSi aggiornano da soli: Setup e zip di Windows, tar.gz portatili (Linux, Raspberry Pi, Alpine), AppImage,\nIP-TRX-CTRL.app sul Mac (in Applicazioni o in un'altra cartella scrivibile).\nNON si aggiornano da soli i pacchetti di sistema .deb, .rpm, Arch e Slackware (installati da root in /opt): compare\nsolo la riga della versione nuova; si installa il pacchetto nuovo con lo stesso comando della prima volta.\nCon gli aggiornamenti automatici spenti (Impostazioni › Finestra principale) resta la riga in alto con «Aggiorna\nadesso». La 0.3.0 e la 0.3.1 non si aggiornano da sole: la 0.3.2 si installa a mano una volta.	AUTOMATIC UPDATES (since 0.3.2)\nIf the release is newer, the program downloads the package suited to this PC, checks its size and SHA-256\nfingerprint and restarts in the new version, only when there is no session in progress and no transmission: with the\nsession open the new version stays ready and installs as soon as it ends. The server restarts by itself with the same\nsettings; settings, keys, pairings and logs are not touched.\nThese update themselves: Windows Setup and zip, portable tar.gz (Linux, Raspberry Pi, Alpine), AppImage,\nIP-TRX-CTRL.app on the Mac (in Applications or in another writable folder).\nThe system packages .deb, .rpm, Arch and Slackware (installed by root in /opt) do NOT update themselves: only\nthe new-version line appears; install the new package with the same command as the first time.\nWith automatic updates off (Settings › Main window) the line at the top with «Update\nnow» stays. 0.3.0 and 0.3.1 do not update themselves: 0.3.2 is installed by hand once.
+Aggiornamenti automatici non disponibili su questo PC: 	Automatic updates not available on this PC: 
+Aggiornamenti automatici: scarica e installa da solo la versione nuova e riavvia il programma, solo quando non c'è una sessione in corso e non si trasmette	Automatic updates: downloads and installs the new version by itself and restarts the program, only when there is no session in progress and no transmission
+aggiornamento	update
+Aggiornamento a 	Update to 
+alcune porte risultavano raggiungibili ma la connessione non è riuscita: controlla il firewall di Windows su entrambi i PC	some ports were reachable but the connection failed: check the Windows firewall on both PCs
+All'UPnP non risponde il router che porta a internet ma un altro apparecchio della rete (	The UPnP answer does not come from the router that leads to the internet but from another device on the network (
+All'UPnP risponde un altro apparecchio della rete (	Another device on the network answers UPnP (
+ALSA non disponibile: 	ALSA not available: 
+ALSA: formato 8 kHz non accettato da 	ALSA: 8 kHz format not accepted by 
+ALSA: impossibile aprire 	ALSA: cannot open 
+Altoparlante (dalla radio)	Speaker (from the radio)
+Altri client e pagine web possono collegarsi in solo ascolto mentre un operatore usa la radio (fino a 8)	Other clients and web pages can connect listen-only while an operator uses the radio (up to 8)
+amministratore	administrator
+Anche con la barra spaziatrice	Also with the space bar
+Annulla	Cancel
+Apertura porte sul router…	Opening ports on the router…
+Apri cartella dati	Open data folder
+Apri il filtro della radio in CW	Open the radio's filter in CW
+Apri la pagina	Open the page
+Apri la pagina delle segnalazioni	Open the issues page
+Apri la porta anche sul router (UPnP): accesso da internet senza VPN	Also open the port on the router (UPnP): access from the internet without VPN
+Ascolto F	Listen F
+Attenuatore: ogni clic passa al valore successivo che la radio accetta, poi spento	Attenuator: each click goes to the next value the radio accepts, then off
+Attiva il TCI nel programma della radio (ExpertSDR: Opzioni › TCI, porta 40001 di serie; Thetis: Setup › Network › TCI). Dal TCI arrivano frequenze, modo, split, potenza, S-meter, potenza in uscita e ROS; il PTT «CAT» diventa il PTT TCI. Con l'audio TCI l'audio di ricezione e trasmissione passa dal WebSocket, senza schede né cavi.	Enable TCI in the radio's program (ExpertSDR: Options › TCI, port 40001 by default; Thetis: Setup › Network › TCI). TCI provides frequency, mode, split, power, S-meter, output power and SWR; the «CAT» PTT becomes the TCI PTT. With TCI audio, receive and transmit audio go through the WebSocket, with no sound cards or cables.
+Attiva il VOX: il PTT parte da solo quando parli e si rilascia dopo la tenuta. Resta attivo finché non lo spegni; alla riapertura del programma è spento. Usa la cuffia. Soglia e tenuta in Impostazioni.	Turn on VOX: the PTT keys by itself when you speak and releases after the hang time. It stays on until you turn it off; when the program is reopened it is off. Use headphones. Threshold and hang time in Settings.
+Attiva UPnP almeno su uno dei due router (meglio su tutti e due), controlla che il server sia acceso, poi riavvia il programma. Ogni giro è scritto nel registro sessioni.log (Impostazioni › Apri cartella dati). Guida: Aiuto › Porte e collegamento.	Enable UPnP on at least one of the two routers (better on both), check that the server is on, then restart the program. Every round is written in the sessioni.log log (Settings › Open data folder). Guide: Help › Ports and connection.
+attivo	active
+Attivo sulla porta 	Active on port 
+AUDIO\nSempre 8 kHz, 16 bit mono, cifrato AES-256-GCM.	AUDIO\nAlways 8 kHz, 16-bit mono, encrypted with AES-256-GCM.
+Audio (TCP e UDP)	Audio (TCP and UDP)
+Audio dal client · verso la radio	Audio from the client · to the radio
+Audio dal programma (il programma lo usa come USCITA)	Audio from the program (the program uses it as OUTPUT)
+Audio della radio via TCI (niente schede audio né cavi virtuali sul server)	Radio audio via TCI (no sound cards or virtual cables on the server)
+Audio della radio · verso il client	Radio audio · to the client
+AUDIO OPUS (dalla 0.3.6)\nTra due programmi 0.3.6 o successivi l'audio viaggia compresso con Opus (16 kbit/s, voce a 8 kHz) invece che PCM:\nmeno banda, correzione degli errori (FEC) e riempimento dei buchi quando un pacchetto si perde. Con versioni\nprecedenti e con la pagina web resta PCM a 8 kHz; non c'è niente da impostare.	OPUS AUDIO (since 0.3.6)\nBetween two programs 0.3.6 or later the audio travels compressed with Opus (16 kbit/s, voice at 8 kHz) instead of PCM:\nless bandwidth, error correction (FEC) and gap filling when a packet is lost. With older\nversions and with the web page it stays PCM at 8 kHz; there is nothing to set.
+Audio verso il programma (il programma lo usa come INGRESSO)	Audio to the program (the program uses it as INPUT)
+AUDIO · 8 kHz, 16 bit mono · modalità condivisa	AUDIO · 8 kHz, 16-bit mono · shared mode
+automatico	automatic
+Avvio…	Starting…
+Avviso da ROS	SWR warning
+BANDE, PASSO E MEMORIE (dalla 0.3.0)\nBande da 160 m a 70 cm: un clic porta all'ultima frequenza usata su quella banda. Passo di sintonia da 1 Hz a\n25 kHz con ◀ ▶ (anche la rotella sopra i pulsanti). Memorie: «Salva…» le mette in questo PC oppure sul server,\ncomuni a tutti i client; «Vai» (o doppio clic) le richiama.	BANDS, STEP AND MEMORIES (since 0.3.0)\nBands from 160 m to 70 cm: one click takes you to the last frequency used on that band. Tuning step from 1 Hz to\n25 kHz with ◀ ▶ (also the wheel over the buttons). Memories: «Save…» stores them on this PC or on the server,\nshared by all clients; «Go» (or double click) recalls them.
+Benvenuto in IP-TRX-CTRL	Welcome to IP-TRX-CTRL
+Blocco da ROS	SWR lock
+Blu	Blue
+blu	blue
+Boost oltre soglia %	Boost above threshold %
+Brevi note tra chi opera e chi ascolta (anche dalla pagina web): «sono sui 40 m in FT8 fino alle 16:30», «dopo il net posso prenderla io?». Restano sul server per un'ora.	Short notes between the operator and the listeners (also from the web page): «I'm on 40 m FT8 until 16:30», «after the net can I take it?». They stay on the server for one hour.
+Broker MQTT (uno per riga, host:porta)	MQTT brokers (one per line, host:port)
+c'è un operatore alla radio (trasmissione remota bloccata ancora 	there is an operator at the radio (remote transmission still locked for 
+C'è una sessione in corso: aggiornando, il programma si riavvia e il collegamento si interrompe per qualche secondo. Aggiorno adesso?	A session is in progress: if you update, the program restarts and the connection drops for a few seconds. Update now?
+Cambia codice	Change code
+cambio scheda…	changing sound card…
+Cartella	Folder
+CAT (keyer della radio, send_morse)	CAT (radio keyer, send_morse)
+CAT del server non disponibile	Server CAT not available
+CAT non risponde: 	CAT does not answer: 
+CAT ok · rigctld	CAT OK · rigctld
+CAT ok · TCI	CAT OK · TCI
+CAT VIA TCI (ExpertSDR, Thetis e altri SDR)\nImpostazioni › Radio (server) › Collegamento CAT: «TCI», con indirizzo e porta del programma della radio (di serie\n127.0.0.1 e 40001). Frequenze, modo, split, potenza, S-meter, potenza in uscita e ROS arrivano dal TCI; il PTT\n«CAT» diventa il PTT TCI e il testo CW parte con il keyer del programma della radio. Con «Audio della radio via\nTCI» anche l'audio di ricezione e trasmissione passa dal TCI: niente schede audio né cavi virtuali sul server.\nI programmi digitali del client funzionano come con Hamlib. Il pitch CW non arriva dal TCI: va regolato uguale\nnel programma e nella radio.\nFonti usate per il protocollo (confrontate tra loro; dove non concordano il programma legge i dati di ogni blocco):\n- Hamlib TCI Audio Sidechannel Protocol: intestazione audio di 64 byte, formati, TX_CHRONO\n  https://raw.githubusercontent.com/jfrancis42/hamlib-tci-sidecar/HEAD/PROTOCOL.md\n- JTDX, interfaccia TCI: tipi di flusso e comandi vfo, modulation, trx, split_enable, drive\n  https://deepwiki.com/jtdx-project/jtdx/4.1-tci-transceiver-interface\n- PE5JW, panoramica del protocollo TCI: comandi audio, sensori (rx_smeter, tx_sensors) e differenze tra programmi\n  https://github.com/pe5jw/tci-protocol-overview	CAT VIA TCI (ExpertSDR, Thetis and other SDRs)\nSettings › Radio (server) › CAT connection: «TCI», with the address and port of the radio's program (by default\n127.0.0.1 and 40001). Frequency, mode, split, power, S-meter, output power and SWR come from TCI; the «CAT»\nPTT becomes the TCI PTT and CW text goes out with the keyer of the radio's program. With «Radio audio via\nTCI» receive and transmit audio also go through TCI: no sound cards or virtual cables on the server.\nThe client's digital programs work as with Hamlib. The CW pitch does not come from TCI: set it the same\nin the program and in the radio.\nSources used for the protocol (compared with each other; where they disagree the program reads the data of each block):\n- Hamlib TCI Audio Sidechannel Protocol: 64-byte audio header, formats, TX_CHRONO\n  https://raw.githubusercontent.com/jfrancis42/hamlib-tci-sidecar/HEAD/PROTOCOL.md\n- JTDX, TCI interface: stream types and the vfo, modulation, trx, split_enable, drive commands\n  https://deepwiki.com/jtdx-project/jtdx/4.1-tci-transceiver-interface\n- PE5JW, overview of the TCI protocol: audio commands, sensors (rx_smeter, tx_sensors) and differences between programs\n  https://github.com/pe5jw/tci-protocol-overview
+CAVI creato il cavo virtuale 	CABLES created the virtual cable 
+cavi IP-TRX-CTRL RX (il programma ascolta da «Monitor of IP-TRX-CTRL RX») e TX (il programma trasmette su «IP-TRX-CTRL TX»)	IP-TRX-CTRL RX cables (the program listens from «Monitor of IP-TRX-CTRL RX») and TX (the program transmits on «IP-TRX-CTRL TX»)
+CAVI pactl non disponibile: 	CABLES pactl not available: 
+Cerco il server…	Looking for the server…
+CGNAT o doppio NAT	CGNAT or double NAT
+Chi ascolta sente anche l'operatore che trasmette (utile per i net; non nei modi dati e in CW)	Listeners also hear the operator transmitting (useful for nets; not in data modes and CW)
+Chiaro	Light
+chiaro	light
+Chiedi al router di aprire le porte IPv6 con PCP (RFC 6887)	Ask the router to open the IPv6 ports with PCP (RFC 6887)
+Chiudi	Close
+Chiudi le Impostazioni: si apre la finestra con il numero di abbinamento per il nuovo client. I client già abbinati restano.	Close Settings: the window with the pairing number for the new client opens. Clients already paired stay.
+Chiudi le Impostazioni: si apre la finestra per il numero del nuovo server.	Close Settings: the window for the new server's number opens.
+Ci sono altre schede di rete attive (	There are other active network adapters (
+Ciclo delle porte: giro 	Port cycle: round 
+Classico	Classic
+Clic = sintonia sul punto · rotella = un passo di sintonia · linea rossa = frequenza di ricezione, fascia chiara = filtro	Click = tune to that point · wheel = one tuning step · red line = receive frequency, light band = filter
+Clic su un segnale nel campo del pitch = pitch su quel segnale · fuori dal pitch = finestra di decodifica in più · F1..F8 mandano le macro CW anche da questa scheda	Click on a signal in the pitch area = pitch on that signal · outside the pitch = extra decode window · F1..F8 send the CW macros from this tab too
+CLIENT\ncomando la radio da remoto	CLIENT\nI control the radio remotely
+CLIENT (OPERATORE REMOTO)	CLIENT (REMOTE OPERATOR)
+Client (operatore remoto)	Client (remote operator)
+Client abbinati (ognuno con la sua chiave; si collega uno per volta, gli altri trovano il server occupato)	Paired clients (each with its own key; one connects at a time, the others find the server busy)
+CLIENT DIRETTO\nradio in rete (Icom, Kenwood), senza server	DIRECT CLIENT\nnetworked radio (Icom, Kenwood), no server
+Client diretto (radio Icom o Kenwood in rete, senza server)	Direct client (networked Icom or Kenwood radio, no server)
+Client diretto: dopo il riavvio apri le Impostazioni e scrivi indirizzo, utente e password della radio Icom nel riquadro «Radio Icom in rete».	Direct client: after the restart open Settings and enter the address, user and password of the Icom radio in the «Networked Icom radio» box.
+codice 	code 
+Codice accettato, mi collego…	Code accepted, connecting…
+Codice di abbinamento errato.	Wrong pairing code.
+Codice di riserva: il punto d'incontro non risponde, dettalo al client	Backup code: the meeting point does not answer, read it out to the client
+codice fisso	fixed code
+Codice fisso del server, sempre valido: 	Server fixed code, always valid: 
+Codice non valido: controlla di averlo scritto bene.	Invalid code: check that you typed it correctly.
+Codice sbagliato.	Wrong code.
+Collegamento	Connection
+collegamento a 	connection to 
+Collegamento CAT	CAT connection
+collegamento chiuso durante lo scambio	connection closed during the exchange
+collegamento diretto	direct connection
+Collegamento diretto IPv6 quando entrambi i PC hanno IPv6 (passa anche il CGNAT)	Direct IPv6 connection when both PCs have IPv6 (also gets through CGNAT)
+Collegamento interrotto, riconnessione…	Connection lost, reconnecting…
+Collegato	Connected
+collegato a 	connected to 
+collegato al TS-890S 	connected to the TS-890S 
+Collegato alla radio (diretto)	Connected to the radio (direct)
+Collegato da	Connected from
+Colori	Colors
+COMANDI DELLA RADIO (dalla 0.3.0)\nNR, NB, NOTCH (notch automatico ANF), COMP (compressore della radio): acceso/spento. ATT e PRE: ogni clic passa al\nvalore successivo che la radio accetta, poi spento. AGC: veloce, medio, lento. SQL: squelch 0-100 %. Strumenti\nALC e Po accanto al ROS. Sono comandi standard di Hamlib: un pulsante grigio = la radio non lo fornisce.\nCon il CAT via TCI funzionano NR, NB, NOTCH e SQL.	RADIO CONTROLS (since 0.3.0)\nNR, NB, NOTCH (automatic notch ANF), COMP (radio's compressor): on/off. ATT and PRE: each click goes to the\nnext value the radio accepts, then off. AGC: fast, medium, slow. SQL: squelch 0-100 %. ALC and Po\nmeters next to SWR. They are standard Hamlib commands: a gray button = the radio does not provide it.\nWith CAT via TCI, NR, NB, NOTCH and SQL work.
+Comandi della radio (NR, NB, Notch, ATT, preamplificatore, AGC, compressore, squelch)	Radio controls (NR, NB, Notch, ATT, preamp, AGC, compressor, squelch)
+Comando non riuscito: 	Command failed: 
+Compressore 	Compressor 
+Compressore del microfono della radio (COMP)	Radio's microphone compressor (COMP)
+Compressore del microfono della radio (Hamlib COMP)	Radio's microphone compressor (Hamlib COMP)
+Compressore off	Compressor off
+Con IPv6 non c'è NAT: il server ascolta anche sul suo indirizzo IPv6 con le stesse porte e il client prova prima quello. Se il router non ha PCP, le due porte vanno permesse nel firewall IPv6 del router per questo PC; altrimenti si resta su IPv4 senza perdere tempo.	With IPv6 there is no NAT: the server also listens on its IPv6 address with the same ports and the client tries that first. If the router has no PCP, the two ports must be allowed in the router's IPv6 firewall for this PC; otherwise it stays on IPv4 without wasting time.
+Conferma di amministratore annullata: la regola del firewall non è stata aggiunta.	Administrator confirmation canceled: the firewall rule was not added.
+connessione rifiutata (nessun programma in ascolto su quella porta)	connection refused (no program listening on that port)
+Connetti	Connect
+Consenti nel firewall di Windows	Allow in the Windows firewall
+Continua	Continue
+Contrasto	Contrast
+Controlla se su GitHub c'è una versione nuova (all'avvio e ogni 6 ore)	Check on GitHub whether there is a new version (at start and every 6 hours)
+Controllo (TCP)	Control (TCP)
+Copia codice	Copy code
+Copia l'elenco	Copy the list
+Copia nominativo	Copy callsign
+Copia numero	Copy number
+Copia registro	Copy log
+Corrispondente	Other station
+Cosa è successo, quando, cosa ti aspettavi (facoltativo)	What happened, when, what you expected (optional)
+CTS (contatto con RTS)	CTS (contact with RTS)
+CW KEYER · 8 macro di testo	CW KEYER · 8 text macros
+CW non trasmesso: 	CW not transmitted: 
+CW · cascata e decodifica	CW · waterfall and decoding
+Da fuori casa questo server non è raggiungibile	This server cannot be reached from outside the home
+Dal browser di telefono, tablet o PC, senza installare niente. La pagina «Trova il server» (si salva qui sotto e si tiene come file) chiede l'indirizzo ai broker MQTT con il codice fisso: arriva cifrato. Da fuori casa il browser raggiunge il server con una VPN (Tailscale, WireGuard…) o con la porta aperta sul router; dietro CGNAT solo con la VPN. La prima volta il browser avvisa del certificato: si confronta l'impronta e si accetta. Sulla rete di casa la pagina si scarica anche da https://<indirizzo del server>:<porta>/trova-server.html.	From the browser of a phone, tablet or PC, without installing anything. The «Find the server» page (saved below and kept as a file) asks the MQTT brokers for the address with the fixed code: it arrives encrypted. From outside the home the browser reaches the server through a VPN (Tailscale, WireGuard…) or with the port open on the router; behind CGNAT only with the VPN. The first time the browser warns about the certificate: compare the fingerprint and accept. On the home network the page can also be downloaded from https://<server address>:<port>/trova-server.html.
+dal client	from the client
+dal server	from the server
+Dalla pagina web non si scambiano i ruoli.	Roles cannot be swapped from the web page.
+dBFS · tenuta	dBFS · hang
+DCD (contatto con DTR)	DCD (contact with DTR)
+Decodifica	Decode
+Decodifica · 	Decode · 
+DeepCW (rete neurale)	DeepCW (neural network)
+DeepCW non disponibile: 	DeepCW not available: 
+DeepCW: rete neurale (modello di deepcw-engine, basato su DeepCW di VE3NEA), legge il CW anche sotto il rumore; la larghezza diventa il campo della sintonia fine automatica. Classico: il decodificatore a soglia delle versioni precedenti (usa velocità e soglia).	DeepCW: neural network (deepcw-engine model, based on DeepCW by VE3NEA), reads CW even below the noise; the width becomes the range of the automatic fine tuning. Classic: the threshold decoder of earlier versions (uses speed and threshold).
+del server	of the server
+Destinazione: radio remota, tramite il server (come in locale)	Destination: remote radio, through the server (as if local)
+Detta questo numero a chi usa il client. Vale 10 minuti e una sola volta; non contiene l'indirizzo del server, che il client riceve cifrato. Dopo l'abbinamento chiavi, porte e riconnessioni sono automatiche.	Read this number out to the client user. It is valid for 10 minutes and only once; it does not contain the server's address, which the client receives encrypted. After pairing, keys, ports and reconnections are automatic.
+DIALOGO CON IL SERVER MQTT	DIALOGUE WITH THE MQTT SERVER
+Dichiaro che userò il programma per attività radioamatoriale, nel rispetto della mia licenza.	I declare that I will use the program for amateur radio activity, in compliance with my license.
+DIGITALE 	DIGITAL 
+DIGITALE audio avviato con pacat/parec	DIGITAL audio started with pacat/parec
+DIGITALE audio avviato: 	DIGITAL audio started: 
+DIRETTO	DIRECT
+disattivato	off
+Disattivi la protezione ROS? Con il ROS alto la radio continuerà a trasmettere e lo stadio finale potrebbe danneggiarsi.	Turn off SWR protection? With high SWR the radio will keep transmitting and the final stage could be damaged.
+Display X11 non raggiungibile	X11 display not reachable
+Dispositivo MIDI	MIDI device
+dopo 	after 
+dove	where
+DSR (contatto con DTR)	DSR (contact with DTR)
+Elimina	Delete
+Elimino la memoria «	I delete the memory «
+errore di rete 	network error 
+Errore di rete: 	Network error: 
+ERRORI E REGISTRI\nImpostazioni › «Apri cartella dati»: errori.log (errori imprevisti) e sessioni.log (collegamenti e abbinamento).\nWindows: %APPDATA%\IP-TRX-CTRL · Linux, Raspberry Pi e macOS: ~/.config/IP-TRX-CTRL	ERRORS AND LOGS\nSettings › «Open data folder»: errori.log (unexpected errors) and sessioni.log (connections and pairing).\nWindows: %APPDATA%\IP-TRX-CTRL · Linux, Raspberry Pi and macOS: ~/.config/IP-TRX-CTRL
+es. 482 913 0571  oppure  4829 1305 7712	e.g. 482 913 0571  or  4829 1305 7712
+Esporta ADIF…	Export ADIF…
+Esporta chiavi e registro per le autorità	Export keys and log for the authorities
+Esporta chiavi per le autorità	Export keys for the authorities
+Esporta il registro (ADIF)	Export the log (ADIF)
+Fatto: il firewall di Windows ora consente le connessioni in arrivo a IP-TRX-CTRL su tutte le reti.	Done: the Windows firewall now allows incoming connections to IP-TRX-CTRL on all networks.
+File esportato. Conservalo in un luogo sicuro: chi lo possiede può decifrare il traffico.	File exported. Keep it in a safe place: whoever has it can decrypt the traffic.
+File WAV	WAV files
+File WAV…	WAV files…
+filtrata: escono solo le porte 	filtered: only these ports go out: 
+filtrata: non esce nessuna delle porte provate	filtered: none of the tried ports goes out
+filtro	filter
+Filtro radio: 	Radio filter: 
+Filtro radio: —	Radio filter: —
+FINESTRA PRINCIPALE	MAIN WINDOW
+FINESTRA PRINCIPALE (dalla 0.3.0)\nPiù piccola: tre colonne in alto (radio · strumenti e PTT · l'altro PC), panadapter se attivo, schede in basso\n(Keyer, CW in modo CW, Audio, Collegamento). Reti, metodo PTT e schede audio del server sono riquadri richiudibili.\nBande, passo, comandi della radio, memorie, ALC, panadapter e controllo della versione nuova si nascondono da\nImpostazioni › Finestra principale.	MAIN WINDOW (since 0.3.0)\nSmaller: three columns at the top (radio · meters and PTT · the other PC), panadapter if on, tabs at the bottom\n(Keyer, CW in CW mode, Audio, Connection). Networks, PTT method and the server's sound cards are collapsible boxes.\nBands, step, radio controls, memories, ALC, panadapter and the new-version check can be hidden from\nSettings › Main window.
+FIREWALL regola non aggiunta (codice 	FIREWALL rule not added (code 
+frequenza	frequency
+Frequenza della radio non disponibile: la memoria si salva con la radio collegata.	Radio frequency not available: the memory is saved with the radio connected.
+Frequenza fuori dal campo dello scopio della radio	Frequency outside the range of the radio's scope
+FUNZIONI DELLA 0.3.7 (prese da remoteAudio, PiRO, rustyrig, rigcontrol e CAESAR)\n- VOX (client): pulsante «VOX» accanto al PTT. Il PTT parte da solo quando parli e si rilascia dopo la tenuta.\n  Si accende solo con il pulsante ed è spento a ogni avvio. Soglia e tenuta in Impostazioni › VOX, squelch\n  vocale e registrazione. Serve la cuffia.\n- NR neurale (client): scheda Audio › «NR neurale». Rete neurale HamNoise (di e04, la stessa di PiRO) addestrata\n  su segnali HF, con un modello per la fonia (SSB, AM, FM) e uno per il CW; nei modi dati non agisce. Il valore\n  25-100 % dice quanto filtrare: con segnali deboli un valore più basso lascia passare più segnale. ~60 ms di ritardo.\n- Squelch vocale (client): scheda Audio › «Squelch vocale». In SSB, AM e FM toglie il fruscio tra un intervento e\n  l'altro: apre quando riconosce una voce, non con portanti, toni CW o scariche. Nessuna soglia da regolare.\n- Registrazione: scheda Audio › «● Registra» salva un WAV (8 kHz) con ricezione e trasmissione nella cartella\n  «registrazioni»; con l'opzione «Registra l'audio di ogni QSO» parte da sola quando scrivi un nominativo nel\n  Registro e si chiude con «Registra», con il nominativo nel nome del file.\n- Note: scheda «Note». Brevi messaggi tra chi opera e chi ascolta, anche dalla pagina web; restano un'ora.\n- Ascolto della trasmissione: chi è in solo ascolto sente anche l'operatore quando trasmette (net); si toglie in\n  Impostazioni › Sicurezza in trasmissione (server). Non nei modi dati e in CW.\n- Bitrate Opus: da 8 a 32 kbit/s in Impostazioni (16 di serie).\n- IPv6 diretto: se server e client hanno IPv6 pubblico il client prova prima IPv6 (niente NAT, passa il CGNAT).\n  Il server chiede al router con PCP di lasciar passare le sue porte; senza PCP vanno permesse a mano nel firewall\n  IPv6 del router. Se IPv6 non risponde si resta su IPv4.\n- Server senza finestra: «IP-TRX-CTRL --senza-finestra» avvia il server con le impostazioni salvate (Raspberry Pi\n  senza schermo). Con il pacchetto .deb: sudo systemctl enable --now ip-trx-ctrl-server@NOMEUTENTE\n- WinKeyer per i programmi di log (client): Impostazioni › WinKeyer. N1MM, DXLog, TR4W, Win-Test, QLog vedono un\n  WinKeyer e il loro CW parte dalla radio. Windows: coppia di porte com0com; Linux e Mac: porta «virtuale».	FUNCTIONS OF 0.3.7 (taken from remoteAudio, PiRO, rustyrig, rigcontrol and CAESAR)\n- VOX (client): «VOX» button next to the PTT. The PTT keys by itself when you speak and releases after the hang time.\n  It turns on only with the button and is off at every start. Threshold and hang time in Settings › VOX, voice\n  squelch and recording. Headphones are needed.\n- Neural NR (client): Audio tab › «Neural NR». HamNoise neural network (by e04, the same as PiRO) trained\n  on HF signals, with one model for phone (SSB, AM, FM) and one for CW; it does nothing in data modes. The value\n  25-100 % says how much to filter: with weak signals a lower value lets more signal through. ~60 ms delay.\n- Voice squelch (client): Audio tab › «Voice squelch». In SSB, AM and FM it removes the hiss between one transmission and\n  the next: it opens when it recognizes a voice, not with carriers, CW tones or static. No threshold to set.\n- Recording: Audio tab › «● Record» saves a WAV (8 kHz) with receive and transmit in the\n  «registrazioni» folder; with the option «Record the audio of every QSO» it starts by itself when you type a callsign in the\n  Log and closes with «Log it», with the callsign in the file name.\n- Notes: «Notes» tab. Short messages between the operator and the listeners, also from the web page; they stay one hour.\n- Hearing the transmission: listen-only users also hear the operator when transmitting (nets); turn it off in\n  Settings › Transmit safety (server). Not in data modes and CW.\n- Opus bitrate: from 8 to 32 kbit/s in Settings (16 by default).\n- Direct IPv6: if server and client have public IPv6 the client tries IPv6 first (no NAT, gets through CGNAT).\n  The server asks the router with PCP to let its ports through; without PCP they must be allowed by hand in the router's\n  IPv6 firewall. If IPv6 does not answer it stays on IPv4.\n- Server without window: «IP-TRX-CTRL --senza-finestra» starts the server with the saved settings (headless Raspberry Pi).\n  With the .deb package: sudo systemctl enable --now ip-trx-ctrl-server@USERNAME\n- WinKeyer for logging programs (client): Settings › WinKeyer. N1MM, DXLog, TR4W, Win-Test, QLog see a\n  WinKeyer and their CW goes out from the radio. Windows: com0com port pair; Linux and Mac: «virtual» port.
+Genero un codice fisso nuovo? Quello attuale smette subito di valere; i client già abbinati restano.	Generate a new fixed code? The current one stops working immediately; clients already paired stay.
+Giù di un passo (anche la rotella sul pulsante)	Down one step (also the wheel on the button)
+Guadagno TX della radio	Radio TX gain
+Hamlib (porta seriale o rete)	Hamlib (serial port or network)
+Hamlib non incluso: imposta il percorso di rigctld.exe nelle Impostazioni.	Hamlib not included: set the path of rigctld.exe in Settings.
+Hamlib non trovato: installalo con «brew install hamlib» oppure imposta il percorso di rigctld.	Hamlib not found: install it with «brew install hamlib» or set the path of rigctld.
+Ho capito	Got it
+I client che si abbinano con il codice fisso partono in solo ascolto	Clients that pair with the fixed code start listen-only
+i VFO	the VFOs
+Icom in rete · 	Networked Icom · 
+Icom in rete: attendo il collegamento alla radio	Networked Icom: waiting for the connection to the radio
+ICOM LAN la radio risponde all'indirizzo CI-V 	ICOM LAN the radio answers at CI-V address 
+Icom LAN · audio della radio	Icom LAN · radio audio
+Il browser parte in solo ascolto (poi si abilita nell'elenco dei client)	The browser starts listen-only (then it is enabled in the list of clients)
+Il CAT passa dal TCI: il panadapter usa il flusso IQ del programma della radio (ExpertSDR, Thetis…), senza altre impostazioni.	CAT goes through TCI: the panadapter uses the IQ stream of the radio's program (ExpertSDR, Thetis…), with no other settings.
+il client	the client
+Il client funziona lo stesso se il server ha le porte aperte; senza UPnP però non può proporre le sue porte quando quelle del server non bastano.\n\n	The client works anyway if the server has open ports; without UPnP, though, it cannot propose its own ports when the server's are not enough.\n\n
+Il client ha cambiato le schede audio: ingresso «	The client changed the sound cards: input «
+Il client le propone al server per il collegamento inverso (il server si collega a questo PC).	The client proposes them to the server for the reverse connection (the server connects to this PC).
+il codice di abbinamento non corrisponde	the pairing code does not match
+Il codice fisso (12 cifre) vale finché non lo cambi o non disattivi l'opzione: chi lo riceve si abbina quando vuole, anche dopo giorni, e poi entra nell'elenco dei client. È comodo ma meno sicuro del numero temporaneo: chi lo scopre può abbinarsi. Dallo solo a persone fidate, cambialo se è circolato troppo e togli dall'elenco i client che non devono più entrare. Cambiare il codice non toglie l'accesso ai client già abbinati.	The fixed code (12 digits) stays valid until you change it or turn the option off: whoever receives it can pair whenever they want, even days later, and then joins the list of clients. It is handy but less safe than the temporary number: whoever finds it out can pair. Give it only to people you trust, change it if it has gone around too much and remove from the list the clients that should no longer get in. Changing the code does not remove access from clients already paired.
+Il comando non è partito.	The command did not start.
+Il controllo legge la pagina pubblica delle release (api.github.com) e scarica il pacchetto da GitHub, senza account: GitHub vede l'indirizzo IP di chi chiede, come per qualunque pagina web. Nient'altro viene mandato. Impostazioni, chiavi e abbinamenti non si toccano.	The check reads the public releases page (api.github.com) and downloads the package from GitHub, without an account: GitHub sees the IP address of whoever asks, as for any web page. Nothing else is sent. Settings, keys and pairings are not touched.
+Il dettaglio è nel registro sessioni.log (Impostazioni › Apri cartella dati). Guida: Aiuto › Porte e collegamento.	The details are in the sessioni.log log (Settings › Open data folder). Guide: Help › Ports and connection.
+Il firewall non ha accettato la regola: prova da Sicurezza di Windows › Firewall e protezione rete › Consenti app attraverso il firewall.	The firewall did not accept the rule: try from Windows Security › Firewall & network protection › Allow an app through firewall.
+Il LED verde «UPnP» in alto lampeggia finché il router continua a rispondere (controllo ogni 60 secondi).	The green «UPnP» LED at the top blinks as long as the router keeps answering (checked every 60 seconds).
+Il manipolatore è su questo PC e manda al server i tempi del tasto, come il tasto verticale sulla seriale: il server li ripete con il ritardo fisso impostato qui sopra. Con il tasto in modo tastiera i tasti Ctrl non servono ad altro in questa finestra. Anche nella pagina web funzionano il modo tastiera e il MIDI (Chrome, Edge).	The paddle is on this PC and sends the key timing to the server, like the straight key on the serial port: the server repeats it with the fixed delay set above. With the key in keyboard mode the Ctrl keys do nothing else in this window. Keyboard mode and MIDI also work in the web page (Chrome, Edge).
+Il mio locatore	My locator
+Il numero è scaduto (vale 10 minuti): premi Riprova per averne uno nuovo.	The number has expired (it is valid for 10 minutes): press Retry to get a new one.
+Il peer ha rifiutato lo scambio dei ruoli.	The peer refused to swap roles.
+Il programma continua a riprovare da solo. Intanto puoi chiedere a chi sta al server il codice di riserva.	The program keeps retrying by itself. Meanwhile you can ask the person at the server for the backup code.
+Il programma ha tolto il PTT	The program released the PTT
+Il programma si riavvia con il nuovo ruolo.	The program restarts with the new role.
+Il rapporto raccoglie versione, sistema, impostazioni principali (senza chiavi né codici) e gli ultimi registri errori.log e sessioni.log. Gli indirizzi IP pubblici diventano [IP-1], [IP-2]…; restano solo gli indirizzi di rete locale. Prima di allegarlo puoi aprirlo e leggerlo.	The report collects version, system, main settings (without keys or codes) and the latest errori.log and sessioni.log logs. Public IP addresses become [IP-1], [IP-2]…; only local network addresses remain. You can open and read it before attaching it.
+Il registro si apre con il pulsante «Registro» in alto. Frequenza, banda, modo e orari si prendono dalla radio; il file ADIF esportato va bene per LoTW, QRZ e Club Log. Porta 2237 = quella di WSJT-X: se WSJT-X è aperto sullo stesso PC, nel programma di log aggiungi una seconda porta o usa l'inoltro (multicast 224.0.0.1).	The log opens with the «Log» button at the top. Frequency, band, mode and times are taken from the radio; the exported ADIF file is fine for LoTW, QRZ and Club Log. Port 2237 = the WSJT-X one: if WSJT-X is open on the same PC, add a second port in the logging program or use forwarding (multicast 224.0.0.1).
+Il registro viene salvato anche nel log delle sessioni.	The log is also saved in the sessions log.
+Il registro è il file registro.adi nella cartella dei dati del programma.	The log is the registro.adi file in the program's data folder.
+Il ROS ha raggiunto 	SWR reached 
+il router del server non accetta altre porte	the server's router does not accept other ports
+Il router di questo PC non risponde con UPnP, quindi le porte non sono state aperte.	This PC's router does not answer UPnP, so the ports were not opened.
+il router di questo PC non risponde con UPnP: uso porte del PC, che funzionano solo con DMZ o inoltro manuale. Per inoltrarle a mano scegli due porte fisse in Impostazioni › PORTE APERTE SUL ROUTER	this PC's router does not answer UPnP: using PC ports, which work only with DMZ or manual forwarding. To forward them by hand choose two fixed ports in Settings › PORTS OPENED ON THE ROUTER
+Il router ha accettato le porte con UPnP, ma da internet non si entra	The router accepted the ports with UPnP, but nothing gets in from the internet
+il router non ha aperto la nuova porta audio (	the router did not open the new audio port (
+il router non ha aperto porte raggiungibili da internet (	the router did not open ports reachable from the internet (
+il router non può aprire la porta (in uso o politica)	the router cannot open the port (in use or policy)
+il router non risponde a PCP	the router does not answer PCP
+il router non risponde con UPnP (	the router does not answer UPnP (
+il router non risponde più a UPnP: ricomincio la ricerca	the router no longer answers UPnP: starting the search again
+il router rifiuta le porte con 	the router refuses the ports with 
+Il router risponde con 	The router answers with 
+il server	the server
+Il server ha tolto il PTT	The server released the PTT
+Il server le usa al posto delle porte automatiche, che cambiano a ogni avvio.	The server uses them instead of the automatic ports, which change at every start.
+Il server sta preparando l'accesso: riprova tra qualche secondo.	The server is preparing access: try again in a few seconds.
+il server ti ha impostato in solo ascolto	the server set you to listen-only
+Il server userà porte locali: vanno bene dalla stessa rete locale, oppure da fuori con una DMZ o un inoltro manuale sul router.\n\n	The server will use local ports: they are fine from the same local network, or from outside with a DMZ or manual forwarding on the router.\n\n
+il server è dietro CGNAT o un firewall e il router di questo PC non apre porte con UPnP	the server is behind CGNAT or a firewall and this PC's router does not open ports with UPnP
+il server è dietro CGNAT o un firewall e nemmeno le porte di questo PC sono raggiungibili da internet (anche qui CGNAT o firewall)	the server is behind CGNAT or a firewall and this PC's ports are not reachable from the internet either (CGNAT or firewall here too)
+Il server è occupato: è collegato 	The server is busy, operator connected: 
+Il tuo operatore sembra usare il CGNAT: il server potrebbe non essere raggiungibile da internet.	Your carrier seems to use CGNAT: the server may not be reachable from the internet.
+Impossibile aprire l'ingresso audio	Cannot open the audio input
+Impossibile aprire l'uscita audio	Cannot open the audio output
+Imposta	Set
+Impostazioni	Settings
+Impronta dell'abbinamento	Pairing fingerprint
+in ascolto su HTTPS porta 	listening on HTTPS port 
+in ascolto su ws://127.0.0.1:	listening on ws://127.0.0.1:
+In attesa dei dati del panadapter…	Waiting for panadapter data…
+In attesa del client	Waiting for the client
+In attesa del client…	Waiting for the client…
+In attesa dell'abbinamento	Waiting for pairing
+In avvio…	Starting…
+In questo PC	On this PC
+In SSB gli stessi tasti tornano messaggi WAV	In SSB the same keys go back to WAV messages
+In SSB, AM e FM toglie il fruscio tra un intervento e l'altro: apre solo quando sente una voce, non con portanti o scariche.	In SSB, AM and FM it removes the hiss between one transmission and the next: it opens only when it hears a voice, not with carriers or static.
+IN TRASMISSIONE	TRANSMITTING
+In trasmissione da 	Transmitting for 
+In trasmissione non cambio 	While transmitting I do not change 
+Indirizzo	Address
+indirizzo annunciato dalla radio	address announced by the radio
+Indirizzo del programma della radio (TCI)	Address of the radio's program (TCI)
+indirizzo dell'IC-7300	IC-7300 address
+indirizzo dell'IC-7300MK2	IC-7300MK2 address
+Indirizzo della radio	Radio address
+indirizzo di fabbrica	factory address
+indirizzo pubblico	public address
+Informazioni e licenze	About and licenses
+Ingresso del PTT	PTT input
+Ingresso del tasto CW	CW key input
+ingresso seriale	serial input
+Ingresso: audio RX della radio (va al client)	Input: radio RX audio (goes to the client)
+Inserisci il nominativo.	Enter the callsign.
+installato come Flatpak: per aggiornarlo scarica il file .flatpak nuovo dalla pagina delle versioni e installalo con «flatpak install --user ./IP-TRX-CTRL-…flatpak» (o aprilo con un doppio clic)	installed as a Flatpak: to update it download the new .flatpak file from the releases page and install it with «flatpak install --user ./IP-TRX-CTRL-…flatpak» (or open it with a double click)
+installato con il gestore dei pacchetti del sistema: per aggiornarlo installa il pacchetto nuovo allo stesso modo	installed with the system's package manager: to update it install the new package the same way
+installato con il pacchetto di Slackware: per aggiornarlo scarica il .txz nuovo e installalo da root con «upgradepkg ip-trx-ctrl-…txz»	installed with the Slackware package: to update it download the new .txz and install it as root with «upgradepkg ip-trx-ctrl-…txz»
+Installazione di IP-TRX-CTRL 	IP-TRX-CTRL installation 
+Intensità	Intensity
+Intensità cascata	Waterfall intensity
+Interrotto	Interrupted
+Inverti ruoli	Swap roles
+Invia	Send
+Invio ai programmi di log spento: si accende in Impostazioni › REGISTRO DEI QSO.	Sending to logging programs is off: turn it on in Settings › QSO LOG.
+Invio CW (testo delle macro dal client)	CW sending (macro text from the client)
+IP pubblico non verificabile dai servizi esterni	Public IP not verifiable by external services
+IP pubblico visto da internet: 	Public IP not verifiable by external services 
+IP server	Public IP seen from the internet:
+IP-TRX-CTRL abbinamento	IP-TRX-CTRL pairing
+IP-TRX-CTRL abbinamento client	IP-TRX-CTRL client pairing
+IP-TRX-CTRL azzurra	IP-TRX-CTRL light blue
+IP-TRX-CTRL pagina web	IP-TRX-CTRL web page
+IP-TRX-CTRL · prima configurazione	IP-TRX-CTRL · first setup
+IP-TRX-CTRL · protezione ROS	IP-TRX-CTRL · SWR protection
+IP-TRX-CTRL · versioni	IP-TRX-CTRL · versions
+IP-TRX-CTRL – GUIDA RAPIDA	IP-TRX-CTRL – QUICK GUIDE
+IP-TRX-CTRL.app è in una cartella in cui non puoi scrivere (o è ancora dentro il .dmg): spostalo in Applicazioni	IP-TRX-CTRL.app is in a folder you cannot write to (or is still inside the .dmg): move it to Applications
+IPv4 sì (	IPv4 yes (
+IPv6 solo locale (	IPv6 local only (
+IPv6 sì (	IPv6 yes (
+Jitter buffer (pre-riempimento): 	Jitter buffer (prefill): 
+KEYER (solo client)\nSSB: F1..F8 trasmettono messaggi WAV (pulsante «File WAV…»). Filtro, compressore e volume come in WavPTT.\nCW: F1..F8 trasmettono testi in CW con il keyer interno della radio (pulsante «Macro…»).\nVariabili: {MYCALL} {CALL} {NR} {RST}. Ctrl+Alt+F1..F8 funzionano anche da altri programmi. Esc interrompe.	KEYER (client only)\nSSB: F1..F8 transmit WAV messages («WAV files…» button). Filter, compressor and volume as in WavPTT.\nCW: F1..F8 transmit CW texts with the radio's internal keyer («Macro…» button).\nVariables: {MYCALL} {CALL} {NR} {RST}. Ctrl+Alt+F1..F8 also work from other programs. Esc stops.
+keyer della radio via CAT	radio keyer via CAT
+l'altro PC chiede di tornare a TCP	the other PC asks to go back to TCP
+L'altro PC ha una versione più vecchia	The other PC has an older version
+l'altro PC riceve su UDP	the other PC receives on UDP
+l'operatore si è scollegato: il primo che si ricollega trasmette	the operator disconnected: the first one to reconnect transmits
+l'UPnP l'ha dato un altro apparecchio della rete (	UPnP was given by another device on the network (
+la cartella del programma (	the program folder (
+La chiave del server «	The server key «
+la frequenza del VFO B	the VFO B frequency
+la porta CW coincide con quella del CAT (aperta da rigctld): il CW viene inviato via CAT; scegli la seconda porta seriale della radio o un adattatore	the CW port is the same as the CAT one (opened by rigctld): CW is sent via CAT; choose the radio's second serial port or an adapter
+la radio accetta il collegamento, accesso in corso…	the radio accepts the connection, logging in…
+la radio concede CI-V e audio, apertura dei flussi…	the radio grants CI-V and audio, opening the streams…
+la radio ha chiuso i flussi di CI-V e audio	the radio closed the CI-V and audio streams
+la radio ha chiuso il collegamento	the radio closed the connection
+la radio ha chiuso la sessione: mi ricollego	the radio closed the session: reconnecting
+la radio ha rifiutato il rinnovo dell'accesso: mi ricollego	the radio refused to renew the login: reconnecting
+la radio ha tolto CI-V e audio (un altro programma?): mi ricollego	the radio dropped CI-V and audio (another program?): reconnecting
+La radio non accetta testo CW via CAT (send_morse)	The radio does not accept CW text via CAT (send_morse)
+La radio non risponde su nessuna porta: controlla cavo, alimentazione e impostazioni CI-V/CAT.	The radio does not answer on any port: check cable, power and CI-V/CAT settings.
+la radio rifiuta il collegamento: un altro programma (ARCP-890, wfview…) è già collegato, o KNS è spento nel menu	the radio refuses the connection: another program (ARCP-890, wfview…) is already connected, or KNS is off in the menu
+la radio risponde ma non dà l'identificativo	the radio answers but gives no ID
+la radio risponde, accesso in corso…	the radio answers, logging in…
+la radio risponde, identificativo 	the radio answers, ID 
+La radio è collegata in rete (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705…; Kenwood TS-890S): niente cavi USB al PC	The radio is connected to the network (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705…; Kenwood TS-890S): no USB cables to the PC
+la radio è in uso da 	the radio is in use by 
+La rete di Windows è impostata come «Pubblica»: Windows blocca le risposte del router. Impostazioni › Rete e Internet › proprietà della rete › scegli «Privata», poi riavvia il programma.	The Windows network is set as «Public»: Windows blocks the router's answers. Settings › Network & Internet › network properties › choose «Private», then restart the program.
+LAN Icom	Icom LAN
+Larghezza	Width
+Lascia bloccata	Keep it locked
+Latenza	Latency
+Le impostazioni valgono sul server (è lui che misura il ROS e blocca la trasmissione): vengono mandate al server al salvataggio.	The settings apply on the server (it is the server that measures SWR and locks transmission): they are sent to the server when you save.
+Le impostazioni valgono sul server. Per cambiarle da qui collega il client a un server 0.2.4 o successivo con la radio in funzione.	The settings apply on the server. To change them from here connect the client to a server 0.2.4 or later with the radio running.
+Le memorie del server le cambia solo un client che può trasmettere (	The server's memories can be changed only by a client that may transmit (
+Le parti nuove si possono nascondere per tenere la finestra più piccola.	The new parts can be hidden to keep the window smaller.
+Leggi dalla radio	Read from the radio
+Leggo l'elenco delle radio da Hamlib…	Reading the list of radios from Hamlib…
+libX11 non disponibile: 	libX11 not available: 
+Linux / Raspberry: il programma crea da solo due cavi (IP-TRX-CTRL RX e TX) con pactl.	Linux / Raspberry: the program creates two cables by itself (IP-TRX-CTRL RX and TX) with pactl.
+Livello	Level
+Livello audio ricevuto dal client	Audio level received from the client
+Livello audio ricevuto dal server	Audio level received from the server
+Livello audio ricevuto dalla radio	Audio level received from the radio
+Livello Hamlib per il guadagno TX (es. MICGAIN)	Hamlib level for TX gain (e.g. MICGAIN)
+lo split	split
+Locatore	Locator
+Macro CW (F1 – F8)	CW macros (F1 – F8)
+Manda ogni QSO ai programmi di log con il protocollo UDP di WSJT-X (GridTracker, JTAlert, Log4OM, N1MM…)	Send every QSO to logging programs with the WSJT-X UDP protocol (GridTracker, JTAlert, Log4OM, N1MM…)
+manipolatore CW	CW paddle
+Manipolatore iambico, modo A	Iambic paddle, mode A
+Manipolatore iambico, modo B	Iambic paddle, mode B
+Memorie	Memories
+Memorie (di questo PC e del server)	Memories (of this PC and of the server)
+Memorie WAV (F1 – F8)	WAV memories (F1 – F8)
+messaggio di controllo 	control message 
+metodo non permesso	method not allowed
+Metodo PTT e CW	PTT and CW method
+Metti mute	Mute
+Mi scollego da «	I disconnect from «
+Microfono (verso la radio)	Microphone (to the radio)
+Microfono non disponibile (permesso negato?)	Microphone not available (permission denied?)
+MIDI non disponibile sul Mac: usa il modo tastiera. 	MIDI not available on the Mac: use keyboard mode. 
+minuti	minutes
+Mio IP	My IP
+Mio IP (client)	My IP (client)
+Mio nominativo	My callsign
+Modello (Hamlib)	Model (Hamlib)
+modello e indirizzo dell'IC-7300	IC-7300 model and address
+modo	mode
+MODO CW\nCascata 0-2000 Hz e decodificatore sul pitch (200-1000 Hz, letto dalla radio). Clic su un segnale nella fascia\ndel pitch per spostare il pitch; clic fuori dalla fascia per aprire una finestra di decodifica in più.\nDecodifica (dalla 0.3.9): «DeepCW (rete neurale)» o «Classico». DeepCW è la rete di deepcw-engine (e04, MIT)\nriscritta in C#: ascolta 25 Hz attorno al segnale e legge anche segnali sotto il rumore; il testo esce con 2-3\nsecondi di ritardo, quando è sicuro. La «Larghezza» diventa il campo in cui la sintonia fine automatica\ncerca il segnale (±25-100 Hz). Il Classico usa soglia e velocità RX come prima.	CW MODE\nWaterfall 0-2000 Hz and decoder on the pitch (200-1000 Hz, read from the radio). Click on a signal in the pitch\nband to move the pitch; click outside the band to open an extra decode window.\nDecoding (since 0.3.9): «DeepCW (neural network)» or «Classic». DeepCW is the deepcw-engine network (e04, MIT)\nrewritten in C#: it listens 25 Hz around the signal and also reads signals below the noise; the text comes out 2-3\nseconds late, when it is sure. «Width» becomes the range in which the automatic fine tuning\nlooks for the signal (±25-100 Hz). Classic uses threshold and RX speed as before.
+MODO CW: FILTRO E CASCATA\nEntrando in CW il programma chiede alla radio il filtro largo (3000 Hz di serie, scelta 1200-3600 Hz) così la\ncascata mostra tutta la banda 0-2000 Hz; togli «Filtro largo» per tornare al filtro stretto. Il cursore\n«Intensità» abbassa il colore del rumore e fa risaltare i segnali; dalla 0.3.9, come in SkyRoof di VE3NEA, ci\nsono anche «Contrasto» e «Colori» (le tavolozze di SkyRoof, valide anche per il panadapter), ogni riga è riferita\nal suo rumore e i segnali stretti non spariscono quando la cascata è bassa. Dalla 0.2.5 la cascata scorre 3 volte più\nveloce (una colonna ogni 21 ms circa, circa 14 secondi visibili). A destra lo scostamento dal pitch (000 sul\npitch), a sinistra la QRG reale dei segnali; col mouse sulla cascata si legge la QRG precisa del punto.	CW MODE: FILTER AND WATERFALL\nWhen entering CW the program asks the radio for the wide filter (3000 Hz by default, choice 1200-3600 Hz) so the\nwaterfall shows the whole 0-2000 Hz band; uncheck «Wide filter» to go back to the narrow filter. The\n«Intensity» slider lowers the color of the noise and makes signals stand out; since 0.3.9, as in SkyRoof by VE3NEA, there are\nalso «Contrast» and «Colors» (the SkyRoof palettes, also used by the panadapter), each line is referred\nto its own noise and narrow signals do not disappear when the waterfall is short. Since 0.2.5 the waterfall scrolls 3 times\nfaster (one column about every 21 ms, about 14 seconds visible). On the right the offset from the pitch (000 on the\npitch), on the left the real frequency of the signals; with the mouse on the waterfall you read the exact frequency of that point.
+Mute / inibizione: 	Mute / inhibit: 
+Mute / inibizione: —	Mute / inhibit: —
+Mute dell'ingresso audio del server tolto in automatico.	Mute of the server's audio input removed automatically.
+Mute dell'uscita audio del server tolto in automatico.	Mute of the server's audio output removed automatically.
+Nel menu della radio: Set › Network › Network Control ON, e un utente in Network User1 (nome e password, al massimo 16 caratteri; IC-705: anche Wi-Fi o rete LAN attiva e collegata). Il programma parla con la radio come RS-BA1, wfview e Hamlib: tre porte UDP (controllo 50001, poi CI-V e audio sulle porte che la radio assegna), audio LPCM 16 bit a 48 kHz ricampionato a 8 kHz. Radio previste: IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705, IC-905. Lascia il modello su «Automatico»: il programma riconosce da solo la radio (dal nome con cui si presenta in rete e dall'identificativo che dà al comando CI-V 19 00) e trova l'indirizzo CI-V che risponde, anche se cambiato nel menu. Kenwood TS-890S: menu KNS acceso con un utente (fino a 32 caratteri), porta 60000; il programma accede con KNS (CAT su TCP 60000, audio VoIP RTP a 16 kHz su UDP 60001) e nel menu della radio l'ingresso audio di trasmissione va messo su LAN. Da fuori casa: VPN (Tailscale, WireGuard) verso la rete della radio, oppure le porte aperte sul router (Icom UDP 50001-50003, Kenwood TCP 60000 e UDP 60001).	In the radio's menu: Set › Network › Network Control ON, and a user in Network User1 (name and password, at most 16 characters; IC-705: also Wi-Fi or LAN on and connected). The program talks to the radio like RS-BA1, wfview and Hamlib: three UDP ports (control 50001, then CI-V and audio on the ports the radio assigns), LPCM 16-bit audio at 48 kHz resampled to 8 kHz. Supported radios: IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705, IC-905. Leave the model on «Automatic»: the program recognizes the radio by itself (from the name it announces on the network and from the ID it gives to the CI-V 19 00 command) and finds the CI-V address that answers, even if changed in the menu. Kenwood TS-890S: KNS menu on with a user (up to 32 characters), port 60000; the program logs in with KNS (CAT on TCP 60000, VoIP RTP audio at 16 kHz on UDP 60001) and in the radio's menu the transmit audio input must be set to LAN. From outside the home: VPN (Tailscale, WireGuard) to the radio's network, or the ports open on the router (Icom UDP 50001-50003, Kenwood TCP 60000 and UDP 60001).
+Nel programma digitale scegli la radio «TCI Client» (JTDX: Impostazioni › Radio › TCI) con indirizzo 127.0.0.1 e questa porta (di serie 40001): frequenza, modo, split e PTT passano alla radio, l'audio ricevuto arriva al programma e quello che trasmette va alla radio, come per una radio SDR con TCI. Il server ascolta solo su questo PC. Stato: 	In the digital program choose the radio «TCI Client» (JTDX: Settings › Radio › TCI) with address 127.0.0.1 and this port (40001 by default): frequency, mode, split and PTT go to the radio, the received audio reaches the program and what it transmits goes to the radio, as for an SDR radio with TCI. The server listens only on this PC. Status: 
+Nero	Black
+nero	black
+nessun abbinamento	no pairing
+nessun altro router UPnP: non uso l'apparecchio 	no other UPnP router: I do not use the device 
+nessun broker	no broker
+Nessun cavo trovato: installa BlackHole 2ch (brew install blackhole-2ch) e riavvia il programma.	No cable found: install BlackHole 2ch (brew install blackhole-2ch) and restart the program.
+Nessun cavo trovato: installa VB-CABLE (lo propone l'installatore) e riavvia il PC.	No cable found: install VB-CABLE (the installer offers it) and restart the PC.
+Nessun client abbinato.	No paired client.
+Nessun dispositivo MIDI trovato. 	No MIDI device found. 
+Nessun filtro	No filter
+nessun filtro: escono anche le porte alte	no filter: high ports also go out
+nessun indirizzo del server sul broker	no server address on the broker
+nessun indirizzo IPv6 pubblico su questo PC	no public IPv6 address on this PC
+nessun pacchetto UDP da 4 s	no UDP packet for 4 s
+nessun server abbinato	no paired server
+Nessun server abbinato.	No paired server.
+Nessun server ha risposto a questo codice fisso (cifre sbagliate, codice fisso disattivato o cambiato, server spento).	No server answered this fixed code (wrong digits, fixed code off or changed, server off).
+Nessun server ha risposto a questo numero (cifre sbagliate, numero scaduto o broker MQTT irraggiungibili).	No server answered this number (wrong digits, number expired or MQTT brokers unreachable).
+nessuna memoria	no memories
+Nessuna porta aperta sul router: aspetto le porte del client	No port open on the router: waiting for the client's ports
+Nessuna porta apribile	No port can be opened
+nessuna porta per il CW: il CW viene inviato via CAT	no port for CW: CW is sent via CAT
+Nessuna porta è apribile: io mi spengo perché non riesco a funzionare.	No port can be opened: I shut down because I cannot work.
+nessuna porta è risultata raggiungibile da internet su nessuno dei due lati	no port turned out reachable from the internet on either side
+nessuna risorsa libera	no free resources
+nessuna risposta	no answer
+nessuna risposta (i pacchetti vengono scartati: firewall, router senza inoltro o CGNAT)	no answer (packets are dropped: firewall, router without forwarding or CGNAT)
+Niente cambi di frequenza, modo, filtro e split durante la trasmissione	No changes of frequency, mode, filter and split while transmitting
+Nome	Name
+nome del client	client name
+nome del server	server name
+Nome sul tasto	Name on the key
+nome utente (da 1 a 32 caratteri) e password (al massimo 32) dell'utente KNS della radio	user name (1 to 32 characters) and password (at most 32) of the radio's KNS user
+Nome utente e password della radio: al massimo 	Radio user name and password: at most 
+nome utente e password della radio: al massimo 16 caratteri (come nel menu Network User della radio)	radio user name and password: at most 16 characters (as in the radio's Network User menu)
+nome utente o password della radio sbagliati	wrong radio user name or password
+nome utente o password KNS sbagliati (provati amministratore e utente): controlla il menu KNS della radio	wrong KNS user name or password (administrator and user tried): check the radio's KNS menu
+Nominativo	Callsign
+nominativo	callsign
+non autorizzato (PCP disattivato o vietato per questo PC nel router)	not authorized (PCP off or forbidden for this PC in the router)
+non avviata: 	not started: 
+Non c'è ancora un abbinamento da esportare.	There is no pairing to export yet.
+Non collegato al server	Not connected to the server
+non configurata	not configured
+non disponibile su Windows 32 bit	not available on 32-bit Windows
+Non disponibile su Windows 32 bit.	Not available on 32-bit Windows.
+non disponibile: 	not available: 
+Non disponibili nella versione per Windows 32 bit.	Not available in the 32-bit Windows version.
+non il router che porta a internet: le porte aperte lì non arrivano da fuori.\nAttiva l'UPnP sul router principale (di solito 192.168.1.1 o 192.168.0.1) e, se puoi, spegnilo sull'altro apparecchio. Oppure scegli due porte in Impostazioni › PORTE APERTE SUL ROUTER e inoltrale a mano verso questo PC.	not the router that leads to the internet: ports opened there do not arrive from outside.\nEnable UPnP on the main router (usually 192.168.1.1 or 192.168.0.1) and, if you can, turn it off on the other device. Or choose two ports in Settings › PORTS OPENED ON THE ROUTER and forward them by hand to this PC.
+NON raggiungibile	NOT reachable
+Non riesco a preparare l'abbinamento: il motivo è nell'ultima riga del registro qui sotto. Poi premi Riprova.	I cannot prepare the pairing: the reason is in the last line of the log below. Then press Retry.
+Non riesco a salvare: 	I cannot save: 
+Non riesco a salvarla: 	I cannot save it: 
+Non riesco a salvarlo: 	I cannot save it: 
+Non riesco a scrivere il registro: 	I cannot write the log: 
+non risponde	does not answer
+non sono compatibili. Aggiorna tutti e due i PC alla stessa versione.	are not compatible. Update both PCs to the same version.
+non verificabile	not verifiable
+non verificabile (portquiz.net non risponde)	not verifiable (portquiz.net does not answer)
+non verificabile (servizi esterni non disponibili): la considero buona	not verifiable (external services not available): I consider it good
+Notch automatico (ANF)	Automatic notch (ANF)
+Notch automatico (Hamlib ANF)	Automatic notch (Hamlib ANF)
+Note	Notes
+Note (	Notes (
+Notte	Night
+notte	night
+NOVITÀ DELLA 0.3.9\n- Decodifica CW con la rete neurale DeepCW (scheda CW › «Decodifica»), cascata in stile SkyRoof con «Contrasto»\n  e «Colori»: vedi MODO CW più sotto.\n- Meno RAM: l'eseguibile non è più compresso (26-40 MB in meno mentre il programma è aperto).\n- Ricerca del router (UPnP): il programma chiede prima al router se risponde e solo dopo usa Open.NAT; prima\n  la ricerca poteva occupare fino a tre core per 30 secondi ogni minuto e mezzo.\n- Linux: niente giri a vuoto se la scheda audio USB si stacca.	WHAT'S NEW IN 0.3.9\n- CW decoding with the DeepCW neural network (CW tab › «Decode»), SkyRoof-style waterfall with «Contrast»\n  and «Colors»: see CW MODE below.\n- Less RAM: the executable is no longer compressed (26-40 MB less while the program is open).\n- Router search (UPnP): the program first asks the router whether it answers and only then uses Open.NAT; before,\n  the search could take up to three cores for 30 seconds every minute and a half.\n- Linux: no busy loops if the USB sound card is unplugged.
+NOVITÀ DELLA 0.4.0\n- .NET 10: .NET 8 non riceve più correzioni di sicurezza dal 10 novembre 2026 (Windows 7 resta su .NET 6).\n- Aggiornamenti firmati: l'aggiornamento automatico installa solo versioni firmate dall'autore (SHA256SUMS\n  firmato); un file sostituito su GitHub o una versione senza firma non si installano da soli.\n- Flatpak per Linux (x86_64 e ARM64) con Hamlib e i cavi audio virtuali; Homebrew sui Mac; winget su Windows.\n- Audio Opus con meno memoria temporanea (Concentus 2.2).	WHAT'S NEW IN 0.4.0\n- .NET 10: .NET 8 no longer receives security fixes since November 10, 2026 (Windows 7 stays on .NET 6).\n- Signed updates: automatic update installs only versions signed by the author (signed\n  SHA256SUMS); a file replaced on GitHub or an unsigned version are not installed by themselves.\n- Flatpak for Linux (x86_64 and ARM64) with Hamlib and the virtual audio cables; Homebrew on Macs; winget on Windows.\n- Opus audio with less temporary memory (Concentus 2.2).
+NR neurale	Neural NR
+NR neurale spento: 	Neural NR off: 
+Numero	Number
+Numero di abbinamento (10 cifre) mostrato dal server, o codice fisso del server (12 cifre)	Pairing number (10 digits) shown by the server, or the server's fixed code (12 digits)
+Numero di abbinamento da dettare al client (10 minuti, una sola volta)	Pairing number to read out to the client (10 minutes, only once)
+Numero non valido: servono 	Invalid number: you need 
+numero temporaneo	temporary number
+nuova	new
+Nuova QRG (Hz)	New frequency (Hz)
+Ogni QSO va anche a 	Every QSO also goes to 
+Operatore alla radio (	Operator at the radio (
+pacat/parec non disponibili: 	pacat/parec not available: 
+Pacchetti persi	Lost packets
+PACCHETTO	PACKAGE
+pactl non disponibile (installa pulseaudio-utils o pipewire-pulse)	pactl not available (install pulseaudio-utils or pipewire-pulse)
+pagina non trovata	page not found
+pagina web	web page
+pagina web da 	web page from 
+Panadapter dallo scopio della radio (comandi CI-V 27 10 e 27 11 sul flusso di rete)	Panadapter from the radio's scope (CI-V commands 27 10 and 27 11 on the network stream)
+PANADAPTER DELLA RADIO	RADIO PANADAPTER
+PANADAPTER DELLA RADIO (dalla 0.3.0)\nLo spettro della radio, a scelta: sul server Impostazioni › Panadapter (spento all'installazione), su ogni PC\nImpostazioni › Finestra principale. SDR con CAT via TCI: flusso IQ, niente altro da impostare. Icom con scopio:\nuna porta CI-V che Hamlib non usa (per esempio la seconda porta USB impostata come CI-V), velocità e indirizzo\nCI-V della radio. Clic sullo spettro = sintonia lì, rotella = un passo. Funzione nuova: se resta in attesa dei\ndati, la riga di stato e sessioni.log (righe PANADAPTER) dicono cosa manca.\nFonti: Icom CI-V Reference Guide IC-9700 e IC-7300MK2 (comandi 27 00, 27 10, 27 11)\n  https://www.icomfrance.com/uploads/files/produit/not-IC-9700_ENG_CI-V_1-en.pdf\n  https://icomuk.co.uk/files/icom/PDF/productAdditionalFile/IC-7300MK2_ENG_CI-V_0.pdf\n  Libreria TCI github.com/ftl/tci (iq_start, iq_samplerate, dds, rx_nr_enable, rx_nb_enable, rx_anf_enable, sql_enable)\n  https://pkg.go.dev/github.com/ftl/tci/client\n  Manuale di rigctl (funzioni NR, NB, ANF, COMP; livelli ATT, PREAMP, AGC, SQL, ALC)\n  https://hamlib.sourceforge.net/html/rigctl.1.html	RADIO PANADAPTER (since 0.3.0)\nThe radio's spectrum, optional: on the server Settings › Panadapter (off at installation), on each PC\nSettings › Main window. SDR with CAT via TCI: IQ stream, nothing else to set. Icom with scope:\na CI-V port that Hamlib does not use (for example the second USB port set as CI-V), the radio's speed and CI-V\naddress. Click on the spectrum = tune there, wheel = one step. New function: if it keeps waiting for\ndata, the status line and sessioni.log (PANADAPTER lines) say what is missing.\nSources: Icom CI-V Reference Guide IC-9700 and IC-7300MK2 (commands 27 00, 27 10, 27 11)\n  https://www.icomfrance.com/uploads/files/produit/not-IC-9700_ENG_CI-V_1-en.pdf\n  https://icomuk.co.uk/files/icom/PDF/productAdditionalFile/IC-7300MK2_ENG_CI-V_0.pdf\n  TCI library github.com/ftl/tci (iq_start, iq_samplerate, dds, rx_nr_enable, rx_nb_enable, rx_anf_enable, sql_enable)\n  https://pkg.go.dev/github.com/ftl/tci/client\n  rigctl manual (functions NR, NB, ANF, COMP; levels ATT, PREAMP, AGC, SQL, ALC)\n  https://hamlib.sourceforge.net/html/rigctl.1.html
+Panadapter della radio (se il server lo fornisce)	Radio panadapter (if the server provides it)
+PANADAPTER DELLA RADIO (SERVER)	RADIO PANADAPTER (SERVER)
+Panadapter della radio per i client e per questa finestra	Radio panadapter for the clients and for this window
+Passo di sintonia	Tuning step
+PEDALE PTT E TASTO CW (CLIENT)	PTT PEDAL AND CW KEY (CLIENT)
+PEDALE PTT E TASTO CW (client)\nImpostazioni › «Pedale PTT e tasto CW». Collega un pedale tra RTS e CTS e un tasto verticale tra DTR e DSR di una\nporta seriale (anche adattatore USB): il programma alza RTS e DTR e legge CTS/DSR/DCD ogni millisecondo.\nIl tasto viene ripetuto sul server con un ritardo fisso (250 ms di serie) che assorbe i ritardi di internet.\nVa bene anche la porta virtuale di un altro programma: su Windows una coppia com0com (RTS→CTS, DTR→DSR).	PTT PEDAL AND CW KEY (client)\nSettings › «PTT pedal and CW key». Connect a pedal between RTS and CTS and a straight key between DTR and DSR of a\nserial port (also a USB adapter): the program raises RTS and DTR and reads CTS/DSR/DCD every millisecond.\nThe key is repeated on the server with a fixed delay (250 ms by default) that absorbs internet delays.\nThe virtual port of another program also works: on Windows a com0com pair (RTS→CTS, DTR→DSR).
+Per 20 giri il server e il client si sono scambiati sul broker MQTT le porte aperte con UPnP e hanno provato a collegarsi in tutti e due i versi, senza riuscirci.	For 20 rounds the server and the client exchanged on the MQTT broker the ports opened with UPnP and tried to connect in both directions, without success.
+Per invertire i ruoli i due programmi devono essere collegati.	To swap roles the two programs must be connected.
+Per mandare una nota il client dev'essere collegato al server.	To send a note the client must be connected to the server.
+per questo sistema non c'è un pacchetto che si aggiorna da solo	for this system there is no self-updating package
+Per usare il programma serve la dichiarazione d'uso radioamatoriale.	The amateur radio use declaration is required to use the program.
+Percorso del programma non disponibile.	Program path not available.
+Percorso di rigctld	Path of rigctld
+Percorso di rigctld (vuoto = automatico)	Path of rigctld (empty = automatic)
+perforazione non riuscita dopo 	hole punching failed after 
+perforazione non riuscita: l'audio resta su TCP	hole punching failed: audio stays on TCP
+perforazione riuscita in 	hole punching succeeded in 
+perforazione riuscita verso 	hole punching succeeded to 
+PIÙ ASCOLTATORI (server, dalla 0.3.6)\nImpostazioni › Sicurezza in trasmissione (server) › «Altri client e pagine web possono collegarsi in solo ascolto»\n(attiva di serie). Mentre un operatore usa la radio, fino a 8 altri client abbinati o pagine web si collegano lo\nstesso: sentono l'audio della radio e vedono frequenza e strumenti, ma non trasmettono né cambiano nulla. In alto\ncompare «tu sei in solo ascolto: trasmette X»; sul server il riquadro dell'altro PC mostra gli ascoltatori.\nQuando l'operatore si scollega gli ascoltatori vengono scollegati e il primo che si ricollega diventa operatore.	MORE LISTENERS (server, since 0.3.6)\nSettings › Transmit safety (server) › «Other clients and web pages can connect listen-only»\n(on by default). While an operator uses the radio, up to 8 other paired clients or web pages can connect\nanyway: they hear the radio's audio and see frequency and meters, but they neither transmit nor change anything. At the top\n«you are listen-only: X is transmitting» appears; on the server the box of the other PC shows the listeners.\nWhen the operator disconnects the listeners are disconnected and the first one to reconnect becomes the operator.
+Play: ascolto sull'uscita audio locale, senza PTT.	Play: listen on the local audio output, without PTT.
+Porta	Port
+porta 	port 
+Porta al pitch (QSY)	Move to pitch (QSY)
+Porta CI-V	CI-V port
+porta CI-V non scelta	CI-V port not chosen
+Porta CW 	CW port 
+porta del PC occupata	PC port busy
+Porta di controllo della radio non valida (di solito 50001).	Invalid radio control port (usually 50001).
+Porta HTTPS	HTTPS port
+porta nuova del server	new server port
+porta nuova in rete locale	new port on the local network
+Porta PTT 	PTT port 
+Porta seriale	Serial port
+Porta seriale 	Serial port 
+Porta seriale del client letta come ingresso: un pedale tra RTS e CTS, un tasto verticale tra DTR e DSR. Va bene anche la porta virtuale di un altro programma (su Windows una coppia com0com).	The client's serial port read as input: a pedal between RTS and CTS, a straight key between DTR and DSR. The virtual port of another program also works (on Windows a com0com pair).
+Porta seriale per il CW	Serial port for CW
+Porta seriale per RTS/DTR	Serial port for RTS/DTR
+Porta seriale – DTR	Serial port – DTR
+Porta seriale – RTS	Serial port – RTS
+Porta TCI	TCI port
+Porta UDP	UDP port
+porta UDP 	UDP port 
+PORTE 	PORTS 
+Porte 8883 e 8886: collegamento cifrato (TLS) con il certificato verificato; se non riesce il programma usa la 1883 da solo. I messaggi sono comunque cifrati con la chiave dell'abbinamento. Di serie: 	Ports 8883 and 8886: encrypted connection (TLS) with the certificate verified; if it fails the program uses 1883 by itself. The messages are encrypted anyway with the pairing key. By default: 
+PORTE APERTE SUL ROUTER	PORTS OPENED ON THE ROUTER
+Porte automatiche	Automatic ports
+Porte automatiche in uso adesso (cambiano a ogni avvio)	Automatic ports in use now (they change at every start)
+PORTE con le porte del client non sono riuscito ad aprirne due: torno alle porte casuali	PORTS with the client's ports I could not open two: going back to random ports
+porte del server non pronte	server ports not ready
+PORTE E COLLEGAMENTO\nIl server apre due porte con UPnP (controllo TCP, audio TCP+UDP) e chiede a un server esterno se sono davvero\nraggiungibili da internet; le prime due porte utili vanno sul broker MQTT. Il client le prova; se non riesce apre\nle sue porte, le verifica e le manda al server sul broker MQTT: il server si collega al client (collegamento\ninverso) oppure cambia le sue porte. Il ciclo si ripete per 20 giri; dopo il ventesimo compare «Nessuna porta è\napribile» e il client si chiude con «Exit». Attiva UPnP su almeno uno dei due router.\nRouter senza UPnP: il server usa comunque due porte locali (vanno bene con DMZ o inoltro manuale, e sempre dalla\nstessa rete locale). Se i due PC sono nella stessa casa il client prova anche l'indirizzo locale del server.\nSe le porte del server non sono raggiungibili da internet compare un avviso con le porte da inoltrare.\nA collegamento fatto l'audio prova anche UDP (STUN e perforazione del NAT); se UDP non passa resta su TCP.\nIl percorso in uso compare nella riga della rete dell'altro PC («audio UDP» o «audio TCP»).\nRETI FILTRATE (dalla 0.2.4): all'avvio il client prova quali porte escono dalla sua rete (443, 80, 8443, 8080…).\nSe la rete le filtra (aziende, alberghi, Wi-Fi pubblici) manda l'elenco al server sul broker MQTT e il server\nchiede al router proprio quelle come porte esterne, inoltrate verso porte libere del PC.\nABBINAMENTO CON IL CICLO DELLE PORTE (dalla 0.2.7): il server dice al client se le sue porte sono raggiungibili da\ninternet (e se è dietro CGNAT). Se i due PC escono con lo stesso IP pubblico il client prova prima la rete locale.\nSe il collegamento diretto non riesce partono fino a 20 giri: in ognuno il client apre una porta NUOVA (a giri\nalterni una comune come 443, 80, 8080 o una a caso), la verifica e la propone al server sul broker; il server\nprova a collegarsi a lei (collegamento inverso), poi apre anche lui una porta nuova, la verifica e la comunica;\nil client la prova subito. Nessuna porta viene provata due volte. Una porta del server raggiungibile da internet\ndiventa la sua porta di controllo. Tutto lo scambio compare riga per riga nella finestra di abbinamento.\nROUTER (dalla 0.2.8): il router si cerca prima con UPnP e solo se non risponde con NAT-PMP. Se rifiuta le porte\nil programma prova l'altro protocollo; se le rifiuta comunque usa una porta del PC (rete locale, DMZ, inoltro\nmanuale) e l'abbinamento continua con il ciclo delle porte e il collegamento inverso.\nPORTE APERTE SUL ROUTER (dalla 0.3.4): in Impostazioni si scrivono due porte, controllo (TCP) e audio\n(TCP e UDP), da inoltrare a mano sul router principale verso il PC con lo stesso numero dentro e fuori. Il server\nle usa al posto di quelle casuali; il client le propone per il collegamento inverso. Sotto c'è l'elenco delle due\nporte da aprire, con «Copia l'elenco». Se all'UPnP risponde un altro apparecchio della rete (ripetitore, nodo\nmesh, router in cascata: il suo IP esterno è nella stessa rete del PC) il programma non lo usa e lo scrive nel\nregistro; con doppio NAT o CGNAT prova una sola porta invece di 6.\nFIREWALL DI WINDOWS: l'installatore consente il programma su tutte le reti; con le versioni portatili usa\nImpostazioni › Rete e audio › «Consenti nel firewall di Windows» (serve soprattutto sul server).	PORTS AND CONNECTION\nThe server opens two ports with UPnP (TCP control, TCP+UDP audio) and asks an external server whether they are really\nreachable from the internet; the first two useful ports go on the MQTT broker. The client tries them; if it fails it opens\nits own ports, checks them and sends them to the server on the MQTT broker: the server connects to the client (reverse\nconnection) or changes its ports. The cycle repeats for 20 rounds; after the twentieth «No port can be\nopened» appears and the client closes with «Exit». Enable UPnP on at least one of the two routers.\nRouter without UPnP: the server uses two local ports anyway (fine with DMZ or manual forwarding, and always from the\nsame local network). If the two PCs are in the same house the client also tries the server's local address.\nIf the server's ports are not reachable from the internet a warning appears with the ports to forward.\nOnce connected the audio also tries UDP (STUN and NAT hole punching); if UDP does not get through it stays on TCP.\nThe path in use appears in the network line of the other PC («UDP audio» or «TCP audio»).\nFILTERED NETWORKS (since 0.2.4): at start the client tries which ports go out from its network (443, 80, 8443, 8080…).\nIf the network filters them (companies, hotels, public Wi-Fi) it sends the list to the server on the MQTT broker and the server\nasks the router for exactly those as external ports, forwarded to free ports of the PC.\nPAIRING WITH THE PORT CYCLE (since 0.2.7): the server tells the client whether its ports are reachable from the\ninternet (and whether it is behind CGNAT). If the two PCs go out with the same public IP the client tries the local network first.\nIf the direct connection fails up to 20 rounds start: in each one the client opens a NEW port (in alternate\nrounds a common one like 443, 80, 8080 or a random one), checks it and proposes it to the server on the broker; the server\ntries to connect to it (reverse connection), then it also opens a new port, checks it and announces it;\nthe client tries it immediately. No port is tried twice. A server port reachable from the internet\nbecomes its control port. The whole exchange appears line by line in the pairing window.\nROUTER (since 0.2.8): the router is looked for first with UPnP and only if it does not answer with NAT-PMP. If it refuses the ports\nthe program tries the other protocol; if it still refuses them it uses a PC port (local network, DMZ, manual\nforwarding) and pairing goes on with the port cycle and the reverse connection.\nPORTS OPENED ON THE ROUTER (since 0.3.4): in Settings you enter two ports, control (TCP) and audio\n(TCP and UDP), to forward by hand on the main router to the PC with the same number inside and outside. The server\nuses them instead of the random ones; the client proposes them for the reverse connection. Below is the list of the two\nports to open, with «Copy the list». If another device on the network answers UPnP (repeater, mesh\nnode, cascaded router: its external IP is on the same network as the PC) the program does not use it and writes it in the\nlog; with double NAT or CGNAT it tries only one port instead of 6.\nWINDOWS FIREWALL: the installer allows the program on all networks; with the portable versions use\nSettings › Network and audio › «Allow in the Windows firewall» (needed above all on the server).
+PORTE ifconfig.co ha provato 	PORTS ifconfig.co tried 
+PORTE ifconfig.co non disponibile: 	PORTS ifconfig.co not available: 
+PORTE ifconfig.co: risposta 	PORTS ifconfig.co: answer 
+PORTE il client esce solo da alcune porte (	PORTS the client goes out only through some ports (
+PORTE la porta 	PORTS port 
+PORTE porta esterna 	PORTS external port 
+PORTE porta scelta 	PORTS chosen port 
+PORTE portchecker.io ha provato la porta 	PORTS portchecker.io tried port 
+PORTE portchecker.io non disponibile: 	PORTS portchecker.io not available: 
+PORTE portchecker.io: risposta 	PORTS portchecker.io: answer 
+PORTE porte scelte dall'utente tolte: si torna alle porte automatiche	PORTS ports chosen by the user removed: back to automatic ports
+PORTE porte scelte per il client: controllo 	PORTS ports chosen for the client: control 
+PORTE prime due porte utili del server: controllo TCP 	PORTS first two useful server ports: TCP control 
+Porte scelte da aprire sul router	Chosen ports to open on the router
+PORTE uscita del client: 	PORTS client output: 
+PORTE uso le porte scelte: controllo TCP 	PORTS using the chosen ports: TCP control 
+PORTE verifica esterna TCP 	PORTS external TCP check 
+Porte, chiavi e riconnessione sono gestite in automatico.	Ports, keys and reconnection are handled automatically.
+Potenza	Power
+POTENZA\nCursore da 1 a 100 W se la radio converte in watt, altrimenti da 1 a 100 %.	POWER\nSlider from 1 to 100 W if the radio converts to watts, otherwise from 1 to 100 %.
+Preamplificatore: ogni clic passa al valore successivo, poi spento	Preamp: each click goes to the next value, then off
+Precedenza a chi è alla radio: dopo una trasmissione locale il client non trasmette per	Priority to whoever is at the radio: after a local transmission the client does not transmit for
+predefinito	default
+Preparo il numero…	Preparing the number…
+previsione porta: provo 32 porte da 	port prediction: trying 32 ports from 
+Prima di sbloccare controlla antenna, cavo e connettori, l'accordatore e che la frequenza sia nella banda dell'antenna.	Before unlocking check antenna, cable and connectors, the tuner and that the frequency is within the antenna's band.
+PROBE ricevuto da 	PROBE received from 
+PROGRAMMI DIGITALI (CLIENT)	DIGITAL PROGRAMS (CLIENT)
+PROGRAMMI DIGITALI (client, non su Windows 32 bit)\nImpostazioni › «Programmi digitali». Nel programma (WSJT-X, JTDX, JS8Call, fldigi…) scegli la radio Hamlib\n«NET rigctl», indirizzo 127.0.0.1:4532, PTT «CAT». Audio:\n- Windows 64 bit: VB-CABLE (lo propone l'installatore). Con un cavo il programma usa «CABLE Output» come ingresso\n  e «CABLE Input» come uscita; IP-TRX-CTRL fa il contrario e lavora in semi-duplex. Con due cavi uno per direzione.\n- macOS: BlackHole 2ch (brew install blackhole-2ch).\n- Linux / Raspberry: il programma crea da solo i cavi IPTRX_RX e IPTRX_TX con pactl. Nel programma digitale:\n  ingresso «Monitor of IP-TRX-CTRL_RX», uscita «IP-TRX-CTRL_TX».\nQuando il programma chiede il PTT, IP-TRX-CTRL trasmette con l'audio del programma invece del microfono.	DIGITAL PROGRAMS (client, not on 32-bit Windows)\nSettings › «Digital programs». In the program (WSJT-X, JTDX, JS8Call, fldigi…) choose the Hamlib radio\n«NET rigctl», address 127.0.0.1:4532, PTT «CAT». Audio:\n- 64-bit Windows: VB-CABLE (the installer offers it). With one cable the program uses «CABLE Output» as input\n  and «CABLE Input» as output; IP-TRX-CTRL does the opposite and works in half duplex. With two cables, one per direction.\n- macOS: BlackHole 2ch (brew install blackhole-2ch).\n- Linux / Raspberry: the program creates the IPTRX_RX and IPTRX_TX cables by itself with pactl. In the digital program:\n  input «Monitor of IP-TRX-CTRL_RX», output «IP-TRX-CTRL_TX».\nWhen the program asks for PTT, IP-TRX-CTRL transmits with the program's audio instead of the microphone.
+Programmi digitali: 	Digital programs: 
+Programmi digitali: audio non avviato (	Digital programs: audio not started (
+Pronto	Ready
+Pronto · F1..F8 (Ctrl+Alt+F1..F8 da altri programmi), Esc interrompe · il microfono è escluso mentre parte un messaggio	Ready · F1..F8 (Ctrl+Alt+F1..F8 from other programs), Esc stops · the microphone is muted while a message is playing
+Pronto · F1..F8 mandano il testo della macro al server, che lo trasmette in CW (	Ready · F1..F8 send the macro text to the server, which transmits it in CW (
+PROTEZIONE ROS\nIl server legge il ROS (SWR) della radio mentre trasmette. Con ROS da 1.9 in su la barra del ROS lampeggia in\nrosso (avviso). Con ROS da 2.5 in su per due letture di fila (circa un secondo) il server toglie il PTT, ferma\nmessaggi WAV, CW e audio verso la radio e blocca la trasmissione; sul client (e sul server) compare una finestra.\nLa trasmissione resta bloccata finché non premi «Sblocca la trasmissione»: se hai chiuso la finestra, clic sulla\nbarra del ROS per riaprirla. Controlla antenna, cavi, accordatore e banda prima di sbloccare.\nLa protezione è attiva dall'installazione; si disattiva o si cambiano le soglie in Impostazioni › Radio (server),\nanche dal client quando è collegato. Funziona se la radio fornisce il ROS a Hamlib (livello SWR).	SWR PROTECTION\nThe server reads the radio's SWR while transmitting. With SWR of 1.9 or more the SWR bar blinks\nred (warning). With SWR of 2.5 or more for two readings in a row (about one second) the server releases the PTT, stops\nWAV messages, CW and audio to the radio and locks transmission; a window appears on the client (and on the server).\nTransmission stays locked until you press «Unlock transmission»: if you closed the window, click the\nSWR bar to reopen it. Check antenna, cables, tuner and band before unlocking.\nThe protection is on from installation; turn it off or change the thresholds in Settings › Radio (server),\nalso from the client when connected. It works if the radio provides SWR to Hamlib (SWR level).
+Protezione ROS (consigliata, attiva dall'installazione)	SWR protection (recommended, on from installation)
+Prova	Test
+Provo 	Trying 
+PTT\nPulsante «premi e tieni» o barra spaziatrice. Il server manda in trasmissione la radio con il metodo scelto:\nCAT, RTS, DTR, VOX o TCI. Per sicurezza il PTT si rilascia se il collegamento cade o la finestra perde il fuoco.\nLa spia RX/TX lampeggia di rosso quando la radio trasmette. Sotto il PTT una riga dice da quanto dura la\ntrasmissione e il tempo massimo, oppure perché la trasmissione non è permessa.	PTT\n«Press and hold» button or space bar. The server keys the radio with the chosen method:\nCAT, RTS, DTR, VOX or TCI. For safety the PTT releases if the connection drops or the window loses focus.\nThe RX/TX light blinks red when the radio transmits. Below the PTT a line says how long the\ntransmission has lasted and the maximum time, or why transmission is not allowed.
+PTT (PREMI E TIENI)	PTT (PRESS AND HOLD)
+PTT attivo, attendo 	PTT on, waiting 
+PTT del programma sul server	Program PTT on the server
+PTT NON PERMESSO	PTT NOT ALLOWED
+PTT non riuscito: 	PTT failed: 
+PTT verso la radio	PTT to the radio
+Pulisci	Clear
+Pulsanti delle bande e passo di sintonia	Band buttons and tuning step
+PUNCH da indirizzo nuovo 	PUNCH from new address 
+PUNCH ricevuto	PUNCH received
+PUNCH_ACK ricevuto	PUNCH_ACK received
+Punto d'incontro MQTT	MQTT meeting point
+può trasmettere	may transmit
+Può trasmettere (altrimenti solo ascolto)	May transmit (otherwise listen-only)
+Quanto filtrare: con i segnali deboli un valore più basso lascia passare più segnale	How much to filter: with weak signals a lower value lets more signal through
+questo PC	this PC
+Questo PC: IP-TRX-CTRL 	This PC: IP-TRX-CTRL 
+RADIO (SOLO SERVER)	RADIO (SERVER ONLY)
+RADIO ICOM IN RETE (SERVER)	NETWORKED ICOM RADIO (SERVER)
+RADIO ICOM IN RETE (server, dalla 0.3.6)\nPer IC-7610, IC-9700, IC-705, IC-7300MK2, IC-905 e altre Icom con la rete: il server parla con la radio come\nRS-BA1 e wfview, senza cavi USB e senza un PC accanto alla radio. Sulla radio: Set › Network › Network Control ON\ne un utente in Network User1. Impostazioni › Radio Icom in rete (server): indirizzo della radio, porta 50001,\nutente e password (cifrata su questo PC). Poi: modello Hamlib della radio, PTT «CAT», scheda audio del server\n«Icom LAN · audio della radio» (ricezione e trasmissione a 8 kHz). Il CAT passa da rigctld collegato a un ponte\ninterno verso il flusso CI-V della radio. Protocollo dalle fonti di wfview (GPL 3) e kappanhang.\n  https://gitlab.com/eliggett/wfview   https://github.com/nonoo/kappanhang	NETWORKED ICOM RADIO (server, since 0.3.6)\nFor IC-7610, IC-9700, IC-705, IC-7300MK2, IC-905 and other networked Icoms: the server talks to the radio like\nRS-BA1 and wfview, without USB cables and without a PC next to the radio. On the radio: Set › Network › Network Control ON\nand a user in Network User1. Settings › Networked Icom radio (server): radio address, port 50001,\nuser and password (encrypted on this PC). Then: the radio's Hamlib model, PTT «CAT», server sound card\n«Icom LAN · radio audio» (receive and transmit at 8 kHz). CAT goes through rigctld connected to an internal\nbridge to the radio's CI-V stream. Protocol from the wfview (GPL 3) and kappanhang sources.\n  https://gitlab.com/eliggett/wfview   https://github.com/nonoo/kappanhang
+Radio Icom in rete: indirizzo non impostato (Impostazioni › Radio Icom in rete)	Networked Icom radio: address not set (Settings › Networked Icom radio)
+Radio Icom: serve una porta CI-V che Hamlib non usa, per esempio la seconda porta USB delle radio che la offrono come CI-V, impostata nel menu della radio. Indirizzo CI-V della radio in esadecimale (IC-7300 94, IC-705 A4, IC-9700 A2, IC-7610 98: controlla nel menu della radio). Il programma accende lo scopio e l'uscita dei dati della cascata (comandi CI-V 27 10 e 27 11). Con altre marche, per ora, il panadapter c'è solo via TCI.	Icom radio: a CI-V port that Hamlib does not use is needed, for example the second USB port of the radios that offer it as CI-V, set in the radio's menu. The radio's CI-V address in hexadecimal (IC-7300 94, IC-705 A4, IC-9700 A2, IC-7610 98: check the radio's menu). The program turns on the scope and the waterfall data output (CI-V commands 27 10 and 27 11). With other brands, for now, the panadapter is available only via TCI.
+RADIO IN RETE (CLIENT DIRETTO)	NETWORKED RADIO (DIRECT CLIENT)
+RADIO IN RETE (COLLEGAMENTO DIRETTO)	NETWORKED RADIO (DIRECT CONNECTION)
+RADIO IN RETE · 	NETWORKED RADIO · 
+Radio in rete: 	Networked radio: 
+Radio in rete: nome utente e password al massimo 	Networked radio: user name and password at most 
+Radio non configurata	Radio not configured
+Radio non configurata (Impostazioni)	Radio not configured (Settings)
+RADIO REMOTA	REMOTE RADIO
+RADIO · IN LOCALE · 	RADIO · LOCAL · 
+Radio: frequenza non ancora nota (la prende dal CAT)	Radio: frequency not known yet (taken from CAT)
+Radio: — (pitch non letto)	Radio: — (pitch not read)
+RAGGIUNGIBILE	REACHABLE
+raggiungibile	reachable
+Rapporto per segnalare un problema	Report to send for a problem
+RAPPORTO PER UN PROBLEMA E VERSIONE NUOVA (dalla 0.3.0)\nImpostazioni › Abbinamento e registri › «Rapporto per un problema…»: salva un file con versione, sistema,\nimpostazioni principali e gli ultimi registri, con gli indirizzi IP pubblici sostituiti da [IP-1], [IP-2]…; poi\n«Apri la pagina delle segnalazioni» apre le Issue su GitHub, dove si allega il file.\nAll'avvio e ogni 6 ore il programma chiede a GitHub l'ultima release (api.github.com, senza account).	PROBLEM REPORT AND NEW VERSION (since 0.3.0)\nSettings › Pairing and logs › «Problem report…»: saves a file with version, system,\nmain settings and the latest logs, with public IP addresses replaced by [IP-1], [IP-2]…; then\n«Open the issues page» opens the Issues on GitHub, where you attach the file.\nAt start and every 6 hours the program asks GitHub for the latest release (api.github.com, without an account).
+Rapporto per un problema…	Problem report…
+Registra	Log it
+Registra l'audio di ogni QSO aperto nel «Registro» (dal nominativo scritto fino a «Registra»)	Record the audio of every QSO opened in the «Log» (from the typed callsign until «Log it»)
+Registrazione non avviata: 	Recording not started: 
+registrazioni WAV nella cartella «registrazioni»	WAV recordings in the «registrazioni» folder
+Registro	Log
+REGISTRO DEI QSO	QSO LOG
+Registro dei QSO (ADIF e invio a GridTracker, JTAlert, Log4OM)	QSO log (ADIF and sending to GridTracker, JTAlert, Log4OM)
+REGISTRO DEI QSO (dalla 0.3.6)\nPulsante «Registro» in alto: nominativo, RST, locatore, nome, QTH e note; frequenza, banda, modo e orari arrivano\ndalla radio. «Registra» salva in registro.adi nella cartella delle impostazioni e, se attivo, manda il QSO ai\nprogrammi di log con il protocollo UDP di WSJT-X (messaggi «QSO Logged» e «Logged ADIF», porta 2237 di serie):\nGridTracker, JTAlert, Log4OM, N1MM, HRD e altri lo registrano come un QSO di WSJT-X. «Esporta ADIF…» salva un file\nper LoTW (TQSL), QRZ e Club Log. Impostazioni › Registro dei QSO: indirizzo, porta, il mio locatore.	QSO LOG (since 0.3.6)\n«Log» button at the top: callsign, RST, locator, name, QTH and notes; frequency, band, mode and times come\nfrom the radio. «Log it» saves to registro.adi in the settings folder and, if enabled, sends the QSO to\nlogging programs with the WSJT-X UDP protocol («QSO Logged» and «Logged ADIF» messages, port 2237 by default):\nGridTracker, JTAlert, Log4OM, N1MM, HRD and others log it as a WSJT-X QSO. «Export ADIF…» saves a file\nfor LoTW (TQSL), QRZ and Club Log. Settings › QSO log: address, port, my locator.
+Registro esportato: 	Log exported: 
+Registro QSO	QSO log
+registro verboso acceso	verbose log on
+Registro verboso per il debug (debug.log nella cartella dei dati: pacchetti delle radio in rete, CAT, TCI, statistiche dell'audio)	Verbose debug log (debug.log in the data folder: networked radio packets, CAT, TCI, audio statistics)
+registro verboso spento	verbose log off
+registro… 	log… 
+Rete client	Client network
+RETE E AUDIO	NETWORK AND AUDIO
+Rete filtrata: chiedo al server porte 	Filtered network: asking the server for ports 
+rete locale	local network
+rete locale 	local network 
+rete locale —	local network —
+Rete server	Server network
+Reti dei due PC	Networks of the two PCs
+ricerca del router: prima UPnP (2 tentativi da 8 s), poi NAT-PMP…	router search: first UPnP (2 attempts of 8 s), then NAT-PMP…
+richiesta non valida	invalid request
+Riduzione del rumore (Hamlib NR)	Noise reduction (Hamlib NR)
+Riduzione del rumore (NR)	Noise reduction (NR)
+Riduzione del rumore con la rete neurale HamNoise, addestrata su segnali HF: modello per la fonia in SSB/AM/FM e per il CW. Non agisce nei modi dati. Aggiunge circa 60 ms di ritardo.	Noise reduction with the HamNoise neural network, trained on HF signals: a model for phone in SSB/AM/FM and one for CW. It does nothing in data modes. It adds about 60 ms of delay.
+RIGCTL programma digitale collegato (#	RIGCTL digital program connected (#
+RIGCTL programma digitale scollegato (#	RIGCTL digital program disconnected (#
+rigctld esterno: indirizzo e porta	external rigctld: address and port
+Rileva	Detect
+Rinomina	Rename
+Riprova	Retry
+risorse esaurite sul router	resources exhausted on the router
+ritardo 	delay 
+Ritardo fisso del tasto sul server (ms): assorbe i ritardi di internet	Fixed key delay on the server (ms): absorbs internet delays
+Ritardo PTT (ms)	PTT delay (ms)
+ROS	SWR
+Rotella del mouse su una cifra: cambia quella cifra	Mouse wheel on a digit: changes that digit
+router con IP 	router with IP 
+router trovato (	router found (
+router trovato anche con 	router also found with 
+router trovato con 	router found with 
+router UPnP non trovato: 	UPnP router not found: 
+RST dato	RST sent
+RST ricevuto	RST received
+RUOLI\nServer = il PC collegato alla radio (audio, CAT con Hamlib o TCI, PTT).\nClient = il PC dell'operatore. «Inverti ruoli» scambia i ruoli tra i due PC collegati.	ROLES\nServer = the PC connected to the radio (audio, CAT with Hamlib or TCI, PTT).\nClient = the operator's PC. «Swap roles» swaps the roles between the two connected PCs.
+Ruoli invertiti: questo PC ora è il CLIENT.	Roles swapped: this PC is now the CLIENT.
+Ruoli invertiti: questo PC ora è il SERVER.	Roles swapped: this PC is now the SERVER.
+Ruolo di questo PC	Role of this PC
+RX · audio ricevuto	RX · received audio
+Salva	Save
+Salva copia i file scelti nella cartella WAV del programma.	Save copies the chosen files into the program's WAV folder.
+Salva il rapporto	Save the report
+Salva il rapporto…	Save the report…
+Salva la frequenza e il modo attuali (in questo PC o sul server, comuni a tutti i client)	Save the current frequency and mode (on this PC or on the server, shared by all clients)
+Salva la pagina «Trova il server»	Save the «Find the server» page
+Salva la pagina «Trova il server»…	Save the «Find the server» page…
+Salva memoria	Save memory
+Salvata. Copiala sul telefono o sul PC e aprila con il browser: chiede il codice fisso del server e trova l'indirizzo.	Saved. Copy it to the phone or PC and open it with the browser: it asks for the server's fixed code and finds the address.
+Salvato. Apri una segnalazione (Issue) su GitHub e allega il file.	Saved. Open an issue on GitHub and attach the file.
+Salva…	Save…
+Sblocca la trasmissione	Unlock transmission
+scaduto	expired
+Scambia punto e linea	Swap dot and dash
+scambio dei ruoli	role swap
+Scarico IP-TRX-CTRL 	Downloading IP-TRX-CTRL 
+Scegli i cavi in automatico	Choose the cables automatically
+scegli i due cavi nelle impostazioni	choose the two cables in Settings
+Scegli il file WAV per F	Choose the WAV file for F
+Scegli il ruolo di questo PC. I ruoli si possono invertire in seguito con «Inverti ruoli». Client diretto: questo PC comanda da solo una radio con la presa di rete (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705; Kenwood TS-890S), senza un server in mezzo.	Choose the role of this PC. Roles can be swapped later with «Swap roles». Direct client: this PC alone controls a radio with a network socket (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705; Kenwood TS-890S), without a server in between.
+Scegli prima il modello di radio.	Choose the radio model first.
+Scheda d'ingresso del server (audio della radio)	Server input sound card (radio audio)
+Scheda d'uscita del server (audio verso la radio)	Server output sound card (audio to the radio)
+Schede audio del server	Server sound cards
+SCHEDE AUDIO DEL SERVER\nIl client vede se le schede del server sono silenziate dal sistema operativo e può togliere il mute.\nDal riquadro «Schede audio del server» il client sceglie anche quali schede usa il server (ingresso = audio della\nradio, uscita = audio verso la radio): il server riavvia l'audio sulle schede nuove e, se non si aprono, torna a\nquelle di prima e lo segnala. La scelta resta salvata sul server.	SERVER SOUND CARDS\nThe client sees whether the server's cards are muted by the operating system and can unmute them.\nFrom the «Server sound cards» box the client also chooses which cards the server uses (input = radio\naudio, output = audio to the radio): the server restarts audio on the new cards and, if they do not open, goes back to\nthe previous ones and reports it. The choice stays saved on the server.
+Schede audio del server non apribili (	Server sound cards cannot be opened (
+sconosciuto (un solo server STUN)	unknown (only one STUN server)
+Scrivi due porte diverse tra 1024 e 65535: la prima per il controllo (TCP), la seconda per l'audio (TCP e UDP).	Enter two different ports between 1024 and 65535: the first for control (TCP), the second for audio (TCP and UDP).
+Scrivi il nome utente impostato nella radio (Network User1).	Enter the user name set in the radio (Network User1).
+Scrivi il nominativo del corrispondente.	Enter the other station's callsign.
+Scrivi il numero di 10 cifre che compare sul server (vale 10 minuti) oppure il codice fisso del server (12 cifre). Ogni server abbinato resta nell'elenco del client: dopo si sceglie da lì, senza numero.	Enter the 10-digit number shown on the server (valid for 10 minutes) or the server's fixed code (12 digits). Every paired server stays in the client's list: afterwards you choose it from there, without a number.
+Scrivi l'indirizzo della radio (quello che mostra il menu Network della radio).	Enter the radio's address (the one shown in the radio's Network menu).
+Scrivi la frequenza in Hz, per esempio 14025000.	Enter the frequency in Hz, for example 14025000.
+Scrivi una nota e premi Invio	Type a note and press Enter
+Se non è questo, UPnP è spento sul router: entra nella pagina del router (di solito 192.168.1.1 o 192.168.0.1), cerca la voce «UPnP» (spesso in Rete, NAT, Avanzate o Servizi) e attivala. Sul FRITZ!Box va abilitata anche per il singolo PC (Internet › Abilitazioni, «abilitazione porte automatica»).	If it is not this one, UPnP is off on the router: open the router's page (usually 192.168.1.1 or 192.168.0.1), look for the «UPnP» item (often under Network, NAT, Advanced or Services) and enable it. On the FRITZ!Box it must also be enabled for the individual PC (Internet › Permit Access, «automatic port sharing»).
+Se è la 0.2.0 mancano la scelta delle schede audio del server (0.2.1) e il collegamento sulla rete locale (0.2.2). Conviene aggiornarlo.	If it is 0.2.0, the choice of the server's sound cards (0.2.1) and the local network connection (0.2.2) are missing. Better update it.
+secondi	seconds
+Sei in solo ascolto: trasmette 	You are listen-only · transmitting: 
+sei in solo ascolto: trasmette 	you are listen-only · transmitting: 
+SERVER\nla radio è collegata a questo PC	SERVER\nthe radio is connected to this PC
+Server (la radio è collegata qui)	Server (the radio is connected here)
+SERVER (STAZIONE RADIO)	SERVER (RADIO STATION)
+Server abbinati (il client si collega a uno per volta: si sceglie nella finestra principale)	Paired servers (the client connects to one at a time: choose it in the main window)
+Server abbinati: scegliendone un altro, il collegamento in corso si chiude	Paired servers: choosing another one closes the current connection
+Server non raggiungibile	Server not reachable
+Server non raggiungibile · giro 	Server not reachable · round 
+Server non raggiungibile, riprovo…	Server not reachable, retrying…
+Server TCI	TCI server
+SERVER TCI PER JTDX (CLIENT)	TCI SERVER FOR JTDX (CLIENT)
+Server TCI per JTDX, WSJT-X improved, MSHV e gli altri programmi TCI (CAT e audio senza cavi virtuali)	TCI server for JTDX, WSJT-X improved, MSHV and the other TCI programs (CAT and audio without virtual cables)
+Servono quando il router non apre le porte da solo (UPnP spento, doppio NAT, ripetitore o nodo mesh che risponde al posto del router): inoltra sul router principale queste due porte verso questo PC, stesso numero dentro e fuori, poi premi «Usa queste porte». 	They are needed when the router does not open the ports by itself (UPnP off, double NAT, repeater or mesh node answering instead of the router): forward these two ports on the main router to this PC, same number inside and outside, then press «Use these ports». 
+Sessione con la radio interrotta, riapro…	Session with the radio interrupted, reopening…
+Si attiva sul server. Da qui puoi salvare la pagina «Trova il server» da tenere sul telefono o su un altro PC.	It is enabled on the server. From here you can save the «Find the server» page to keep on the phone or on another PC.
+SICUREZZA DELLA 0.3.8\n- Broker cifrati: il collegamento ai broker usa TLS (broker.hivemq.com:8883, test.mosquitto.org:8886,\n  broker.emqx.io:8883) con il certificato verificato dalle autorità del sistema; se una rete o un PC vecchio non ci\n  riescono si torna da soli alla 1883. I programmi in chiaro e quelli cifrati si trovano lo stesso.\n- Segretezza futura: tra due programmi 0.3.8 ogni sessione ha chiavi effimere (ECDH P-256) oltre alla chiave\n  dell'abbinamento; chi la rubasse un giorno non potrebbe decifrare il traffico registrato prima. Con le versioni\n  precedenti resta l'handshake di prima.\n- Codici: oltre al blocco per indirizzo, dopo 30 codici sbagliati in 10 minuti da qualunque indirizzo abbinamenti\n  e accessi dal browser si sospendono per 15 minuti; i client già abbinati si collegano normalmente.	SECURITY IN 0.3.8\n- Encrypted brokers: the connection to the brokers uses TLS (broker.hivemq.com:8883, test.mosquitto.org:8886,\n  broker.emqx.io:8883) with the certificate verified by the system's authorities; if a network or an old PC cannot\n  do it, it goes back to 1883 by itself. Plain and encrypted programs still find each other.\n- Forward secrecy: between two 0.3.8 programs each session has ephemeral keys (ECDH P-256) in addition to the\n  pairing key; whoever stole it one day could not decrypt traffic recorded before. With earlier\n  versions the previous handshake stays.\n- Codes: besides the per-address lock, after 30 wrong codes in 10 minutes from any address, pairing\n  and browser access are suspended for 15 minutes; clients already paired connect normally.
+SICUREZZA IN TRASMISSIONE	TRANSMIT SAFETY
+SICUREZZA IN TRASMISSIONE (SERVER)	TRANSMIT SAFETY (SERVER)
+SICUREZZA IN TRASMISSIONE (server, dalla 0.3.0)\nImpostazioni › Sicurezza in trasmissione (server), valgono per tutti i client:\n- Tempo massimo di una trasmissione (attivo, 180 s; da 30 a 600): allo scadere il PTT si toglie e resta tolto\n  finché non lo rilasci. 15 secondi prima la riga sotto il PTT diventa rossa.\n- Niente cambi di frequenza, modo, filtro, VFO B e split mentre la radio trasmette (attivo).\n- Precedenza a chi è alla radio (attiva, 3 minuti; da 1 a 30): se la radio trasmette senza che il programma l'abbia\n  comandata, o se si preme il PTT del programma sul server, il client non trasmette per quei minuti. Sul server un\n  clic sulla riga sotto il PTT toglie il blocco. Serve una radio che dica via CAT quando trasmette.\n- Solo ascolto: in Impostazioni › Abbinamento il server sceglie per ogni client «Può trasmettere» o no. Chi si\n  abbina con il codice fisso parte in solo ascolto (opzione attiva di serie).	TRANSMIT SAFETY (server, since 0.3.0)\nSettings › Transmit safety (server), valid for all clients:\n- Maximum time of a transmission (on, 180 s; from 30 to 600): when it expires the PTT is released and stays released\n  until you let go of it. 15 seconds before, the line under the PTT turns red.\n- No changes of frequency, mode, filter, VFO B and split while the radio transmits (on).\n- Priority to whoever is at the radio (on, 3 minutes; from 1 to 30): if the radio transmits without the program having\n  keyed it, or if the program's PTT is pressed on the server, the client does not transmit for those minutes. On the server a\n  click on the line under the PTT removes the lock. It needs a radio that reports via CAT when it transmits.\n- Listen-only: in Settings › Pairing the server chooses for each client «May transmit» or not. Whoever\n  pairs with the fixed code starts listen-only (option on by default).
+simmetrico (porte 	symmetric (ports 
+SINTONIA CON LA ROTELLA\nMouse su una cifra della QRG (VFO A o VFO B) e rotella: quella cifra sale o scende di uno, con riporto sulle\ncifre a sinistra (sulle centinaia di Hz un passo = 100 Hz, sui kHz = 1 kHz…). La radio riceve la frequenza\nmentre giri; il numero mostrato è quello scelto finché la radio non conferma.	TUNING WITH THE WHEEL\nMouse on a digit of the frequency (VFO A or VFO B) and wheel: that digit goes up or down by one, with carry to the\ndigits on the left (on the hundreds of Hz one step = 100 Hz, on the kHz = 1 kHz…). The radio receives the frequency\nwhile you turn; the number shown is the chosen one until the radio confirms.
+SkyRoof chiara	SkyRoof light
+SkyRoof classica	SkyRoof classic
+SkyRoof fuoco	SkyRoof fire
+SkyRoof spettro	SkyRoof spectrum
+SkyRoof verde	SkyRoof green
+SkyRoof viola	SkyRoof violet
+Soglia	Threshold
+Soglie e attivazione: Impostazioni › Radio (server) › Protezione ROS. Ogni blocco è scritto in sessioni.log.	Thresholds and activation: Settings › Radio (server) › SWR protection. Every lock is written in sessioni.log.
+solo ascolto	listen-only
+Sopra la soglia di avviso la barra del ROS lampeggia; sopra la soglia di blocco, per due letture di fila, il PTT si toglie, i messaggi e il CW si fermano e la trasmissione resta bloccata finché l'operatore non la sblocca dalla finestra che compare sul client (e qui).	Above the warning threshold the SWR bar blinks; above the trip threshold, for two readings in a row, the PTT is released, messages and CW stop and transmission stays locked until the operator unlocks it from the window that appears on the client (and here).
+spento	off
+spento (Impostazioni › Panadapter)	off (Settings › Panadapter)
+spento nelle Impostazioni	off in Settings
+SPLIT\nVFO B = VFO A + offset, da −50 a +50 kHz; passo 1 kHz in fonia, 0,1 kHz in CW.	SPLIT\nVFO B = VFO A + offset, from −50 to +50 kHz; step 1 kHz in phone, 0.1 kHz in CW.
+SPLIT attivo · RX su VFO A, TX su VFO B	SPLIT on · RX on VFO A, TX on VFO B
+Squelch vocale	Voice squelch
+Squelch vocale in SSB, AM e FM: apre solo con la voce, non con portanti o scariche	Voice squelch in SSB, AM and FM: opens only with voice, not with carriers or static
+statistiche audio: pacchetti ricevuti 	audio statistics: packets received 
+Stato	Status
+stato sconosciuto	unknown status
+STAZIONE	STATION
+stessa porta per PTT e CW: CW su 	same port for PTT and CW: CW on 
+Sto cercando il router: attendi qualche secondo.	Looking for the router: wait a few seconds.
+STRUMENTI	METERS
+Strumento ALC	ALC meter
+Su di un passo	Up one step
+Su Windows serve una coppia di porte virtuali com0com (per esempio COM10 e COM11): qui scegli una delle due, nel programma di log l'altra come porta del WinKeyer.	On Windows a pair of com0com virtual ports is needed (for example COM10 and COM11): choose one of the two here, and the other in the logging program as the WinKeyer port.
+Sul server (comune a tutti i client)	On the server (shared by all clients)
+Tasti globali non disponibili senza X11 (Wayland)	Global hotkeys not available without X11 (Wayland)
+Tasti globali non disponibili: 	Global hotkeys not available: 
+tasto CW manuale	manual CW key
+Tasto CW manuale: sul server imposta l'invio CW su una linea DTR o RTS	Manual CW key: on the server set CW sending on a DTR or RTS line
+TASTO CW USB E MIDI	USB AND MIDI CW KEY
+TASTO CW USB E MIDI (client, dalla 0.3.6)\nImpostazioni › Tasto CW USB e MIDI. Modo tastiera (VBand, Vail e simili): Ctrl sinistro = punto, Ctrl destro =\nlinea. Manipolatore iambico modo A o B, oppure tasto verticale; velocità 5-60 WPM, scambio punto/linea, tono di\nascolto sul PC al pitch CW. MIDI (Vail in modo MIDI, TinyMIDI): Do = verticale, Do# = punto, Re = linea; Windows\ne Linux (gruppo «audio»), non sul Mac. Il manipolatore è sul client e manda i tempi del tasto al server, che li\nripete con il ritardo fisso del tasto CW. Nella pagina web: Impostazioni › Tasto CW (tastiera; MIDI con Chrome/Edge).	USB AND MIDI CW KEY (client, since 0.3.6)\nSettings › USB and MIDI CW key. Keyboard mode (VBand, Vail and similar): left Ctrl = dot, right Ctrl =\ndash. Iambic paddle mode A or B, or straight key; speed 5-60 WPM, dot/dash swap, sidetone\non the PC at the CW pitch. MIDI (Vail in MIDI mode, TinyMIDI): C = straight, C# = dot, D = dash; Windows\nand Linux («audio» group), not on the Mac. The keyer is on the client and sends the key timing to the server, which\nrepeats it with the fixed CW key delay. In the web page: Settings › CW key (keyboard; MIDI with Chrome/Edge).
+Tasto MIDI (Vail in modo MIDI, TinyMIDI): nota Do = verticale, Do# = punto, Re = linea	MIDI key (Vail in MIDI mode, TinyMIDI): note C = straight, C# = dot, D = dash
+Tasto MIDI non disponibile: 	MIDI key not available: 
+Tasto su linea DTR	Key on DTR line
+Tasto su linea RTS	Key on RTS line
+tasto su porta seriale	key on serial port
+Tasto USB in modo tastiera (VBand, Vail): Ctrl sinistro = punto, Ctrl destro = linea	USB key in keyboard mode (VBand, Vail): left Ctrl = dot, right Ctrl = dash
+Tasto verticale	Straight key
+Tavolozze di SkyRoof (VE3NEA) o quella originale; valgono anche per il panadapter.	SkyRoof palettes (VE3NEA) or the original one; they also apply to the panadapter.
+TCI (ExpertSDR, Thetis e altri SDR)	TCI (ExpertSDR, Thetis and other SDRs)
+TCI non collegato	TCI not connected
+TCI · audio della radio	TCI · radio audio
+TCI · flusso IQ	TCI · IQ stream
+TCI: collegamento in corso	TCI: connecting
+Tempo massimo (da 30 a 600 s): conta le trasmissioni comandate dal programma (PTT, messaggi, tasto CW su linea seriale, programmi digitali); allo scadere il PTT si toglie e resta tolto finché l'operatore non lo rilascia. Precedenza: se la radio trasmette senza che il programma l'abbia comandata (microfono o PTT della radio), o se si preme il PTT di questo programma sul server, la trasmissione del client si blocca per i minuti scelti (da 1 a 30); funziona con le radio che dicono via CAT quando sono in trasmissione. Il blocco si toglie prima con un clic sulla riga sotto il PTT.	Maximum time (from 30 to 600 s): counts the transmissions keyed by the program (PTT, messages, CW key on serial line, digital programs); when it expires the PTT is released and stays released until the operator lets go of it. Priority: if the radio transmits without the program having keyed it (the radio's microphone or PTT), or if this program's PTT is pressed on the server, the client's transmission is locked for the chosen minutes (from 1 to 30); it works with radios that report via CAT when they are transmitting. The lock is removed earlier with a click on the line under the PTT.
+Tempo massimo di trasmissione (	Maximum transmit time (
+Tempo massimo di trasmissione raggiunto: rilascia il PTT per trasmettere di nuovo.	Maximum transmit time reached: release the PTT to transmit again.
+Tempo massimo di trasmissione, blocco dei cambi di frequenza in trasmissione, precedenza a chi è alla radio e solo ascolto si impostano sul server: valgono per tutti i client.	Maximum transmit time, lock of frequency changes while transmitting, priority to whoever is at the radio and listen-only are set on the server: they apply to all clients.
+Tempo massimo di una trasmissione	Maximum time of a transmission
+tentativo 	attempt 
+tenuta dello squelch	squelch hang time
+Testo da trasmettere	Text to transmit
+Togli accesso	Remove access
+Togli dall'elenco	Remove from the list
+Togli il mute da solo	Unmute by itself
+Togli mute	Unmute
+Toglie i blocchi del firewall di Windows per questo programma (anche quelli creati premendo «Annulla» alla prima richiesta di Windows) e consente le connessioni in arrivo su tutte le reti. Chiede la conferma di amministratore.	Removes the Windows firewall blocks for this program (including those created by pressing «Cancel» at Windows' first request) and allows incoming connections on all networks. It asks for administrator confirmation.
+Tolgo il blocco della trasmissione remota? Il client potrà trasmettere subito.	Remove the remote transmission lock? The client will be able to transmit immediately.
+Tolgo l'accesso a «	I remove access for «
+Tolgo «	I remove «
+Tono di ascolto qui (al pitch CW del programma)	Sidetone here (at the program's CW pitch)
+Trasmissione bloccata per ROS alto: testo CW non inviato	Transmission locked for high SWR: CW text not sent
+Trasmissione bloccata: ROS 	Transmission locked: SWR 
+trasmissione dalla radio	transmission from the radio
+Trasmissione del client bloccata per 	Client transmission locked for 
+Trasmissione non permessa: 	Transmission not allowed: 
+Trasmissione sbloccata.	Transmission unlocked.
+Trasmissione sbloccata: controlla antenna e cavi prima di trasmettere	Transmission unlocked: check antenna and cables before transmitting
+Troppi codici sbagliati (	Too many wrong codes (
+Troppi tentativi sbagliati: riprova tra qualche minuto.	Too many wrong attempts: try again in a few minutes.
+Trovata su 	Found on 
+Trovati 	Found 
+trovato il router giusto con UPnP · IP esterno dichiarato: 	found the right router with UPnP · declared external IP: 
+Trovato un cavo virtuale: funziona in semi-duplex (ricezione e trasmissione si alternano sullo stesso cavo).	Found one virtual cable: it works in half duplex (receive and transmit alternate on the same cable).
+TX e RX su VFO A	TX and RX on VFO A
+TX · audio inviato	TX · sent audio
+TX · MESSAGGIO	TX · MESSAGE
+UDP bloccato o STUN non raggiungibile	UDP blocked or STUN not reachable
+ULTIMI QSO	LATEST QSOs
+Un client in solo ascolto non può cambiare la protezione ROS.	A listen-only client cannot change the SWR protection.
+Un client in solo ascolto non può chiedere lo scambio dei ruoli.	A listen-only client cannot ask to swap roles.
+Un client in solo ascolto non può sbloccare la trasmissione.	A listen-only client cannot unlock transmission.
+UPnP attivo (	UPnP on (
+UPnP attivo sul router (	UPnP on the router (
+UPnP da un apparecchio della rete (	UPnP from a device on the network (
+UPNP E LED\nAll'avvio (server e client) una finestra dice se il router ha UPnP attivo e, se manca, la causa probabile e cosa\nfare. Il LED «UPnP» in alto è verde lampeggiante finché il router risponde (controllo ogni 60 s), rosso se manca,\ngrigio durante la ricerca. Clic sul LED per riaprire la finestra.	UPNP AND LED\nAt start (server and client) a window says whether the router has UPnP on and, if it is missing, the probable cause and what\nto do. The «UPnP» LED at the top blinks green as long as the router answers (checked every 60 s), red if it is missing,\ngray during the search. Click the LED to reopen the window.
+UPnP era attivo ma il router ha smesso di rispondere.\n\n	UPnP was on but the router stopped answering.\n\n
+UPnP non disponibile · 	UPnP not available · 
+UPnP non disponibile: 	UPnP not available: 
+UPnP non risponde: provo NAT-PMP	UPnP does not answer: trying NAT-PMP
+UPnP non trovato sul router (	UPnP not found on the router (
+UPnP non trovato sul router: clic per i dettagli	UPnP not found on the router: click for details
+UPnP solo su un altro apparecchio della rete (	UPnP only on another device on the network (
+UPnP sul router: ricerca in corso	UPnP on the router: searching
+UPnP: ricerca in corso	UPnP: searching
+UPnP: tentativo 	UPnP: attempt 
+Usa programmi digitali (WSJT-X, JTDX, JS8Call, fldigi…) con questo client	Use digital programs (WSJT-X, JTDX, JS8Call, fldigi…) with this client
+Usa queste porte	Use these ports
+Usa un rigctld esterno già avviato	Use an external rigctld already running
+Uscita: verso l'ingresso TX della radio	Output: to the radio's TX input
+Utente	User
+utente	user
+Vai	Go
+Variabili: {MYCALL} mio nominativo · {CALL} corrispondente · {NR} numero progressivo · {RST} rapporto. Prova = ascolto in sidetone locale, senza trasmettere. In trasmissione il testo è inviato con il keyer interno della radio (send_morse).	Variables: {MYCALL} my callsign · {CALL} other station · {NR} serial number · {RST} report. Test = listen with the local sidetone, without transmitting. When transmitting the text is sent with the radio's internal keyer (send_morse).
+Velocità	Speed
+velocità	speed
+Velocità RX	RX speed
+Velocità TX	TX speed
+Verde	Green
+verde	green
+verifico IPv4 / IPv6…	checking IPv4 / IPv6…
+versione non supportata	unsupported version
+VERSIONI COMPATIBILI\nServer e client devono avere versioni dello stesso «protocollo». La versione di questo PC è nella finestra «Informazioni e licenze».\n  Versioni          Protocollo   Compatibili con\n  0.1.0 – 0.1.3     1            solo 0.1.x\n  0.2.0 – 0.2.8     2            tutte le 0.2.x\n  0.3.0 - 0.4.0     3            solo 0.3.x (numero a 10 cifre, codice fisso, più client, sicurezza TX, panadapter; 0.3.1 browser;\n                                 0.3.2 aggiornamenti automatici)\nDentro la serie 0.2 alcune funzioni servono su tutti e due i PC:\n  scelta delle schede audio del server dal client ......... 0.2.1 o successiva\n  server senza UPnP e collegamento sulla rete locale ...... 0.2.2 o successiva\n  scambio della versione e controllo automatico ........... 0.2.3 o successiva\n  porte in uscita del client comunicate al server ......... 0.2.4 o successiva\n  protezione ROS (avviso e blocco della trasmissione) ..... 0.2.4 o successiva\n  CAT e audio del server via TCI ......................... 0.2.5 sul server\n  ciclo delle porte anche nell'abbinamento ............... 0.2.7 su entrambi i PC\n  numero a 10 cifre ed elenco dei server sul client ....... 0.3.0 su entrambi i PC\n  più client sul server e codice fisso del server ......... 0.3.0 su entrambi i PC\n  sicurezza in trasmissione, comandi radio, panadapter .... 0.3.0 su entrambi i PC\n  accesso dal browser (pagina web HTTPS) .................. 0.3.1 sul server\n  aggiornamenti automatici ............................... 0.3.2 su ciascun PC (ognuno si aggiorna per sé)\nDalla 0.2.3 i due PC si scambiano la versione (sul broker MQTT durante l'abbinamento e all'inizio di ogni\ncollegamento). Se il protocollo è diverso l'abbinamento si ferma e compare una finestra; se l'altro PC è\npiù vecchio compare un avviso. La versione dell'altro PC si vede nella riga della sua rete.	COMPATIBLE VERSIONS\nServer and client must have versions of the same «protocol». This PC's version is in the «About and licenses» window.\n  Versions          Protocol     Compatible with\n  0.1.0 – 0.1.3     1            only 0.1.x\n  0.2.0 – 0.2.8     2            all 0.2.x\n  0.3.0 - 0.4.0     3            only 0.3.x (10-digit number, fixed code, more clients, TX safety, panadapter; 0.3.1 browser;\n                                 0.3.2 automatic updates)\nWithin the 0.2 series some functions are needed on both PCs:\n  choice of the server's sound cards from the client ...... 0.2.1 or later\n  server without UPnP and local network connection ........ 0.2.2 or later\n  version exchange and automatic check ................... 0.2.3 or later\n  client's outgoing ports sent to the server ............. 0.2.4 or later\n  SWR protection (warning and transmit lock) ............. 0.2.4 or later\n  server CAT and audio via TCI ........................... 0.2.5 on the server\n  port cycle also during pairing ......................... 0.2.7 on both PCs\n  10-digit number and list of servers on the client ...... 0.3.0 on both PCs\n  more clients on the server and server fixed code ....... 0.3.0 on both PCs\n  transmit safety, radio controls, panadapter ............ 0.3.0 on both PCs\n  browser access (HTTPS web page) ........................ 0.3.1 on the server\n  automatic updates ...................................... 0.3.2 on each PC (each one updates itself)\nSince 0.2.3 the two PCs exchange their version (on the MQTT broker during pairing and at the start of every\nconnection). If the protocol is different pairing stops and a window appears; if the other PC is\nolder a warning appears. The other PC's version is shown in its network line.
+Versioni non compatibili	Incompatible versions
+verso il programma: 	to the program: 
+Viola	Violet
+viola	violet
+virtuale	virtual
+VOICE KEYER · 8 messaggi WAV	VOICE KEYER · 8 WAV messages
+Vol. ingr.	In vol.
+Vol. usc.	Out vol.
+VOX (nessun comando)	VOX (no command)
+VOX (si accende solo con il pulsante «VOX» accanto al PTT del client, ed è spento a ogni avvio): soglia in dBFS sul microfono (più bassa = più sensibile, di solito tra -40 e -25) e tenuta in millisecondi dopo l'ultima parola. Serve la cuffia: con l'altoparlante il VOX si accenderebbe con l'audio della radio (il programma prova a riconoscerlo e lo ignora). Opus: banda dell'audio compresso in ciascun verso; 16 kbit/s va bene quasi sempre, 8 kbit/s per il telefono in giro, 24-32 per la musica dei net.	VOX (it turns on only with the «VOX» button next to the client's PTT, and is off at every start): threshold in dBFS on the microphone (lower = more sensitive, usually between -40 and -25) and hang time in milliseconds after the last word. Headphones are needed: with the speaker the VOX would trigger on the radio's audio (the program tries to recognize it and ignores it). Opus: bandwidth of the compressed audio in each direction; 16 kbit/s is fine almost always, 8 kbit/s for the phone on the move, 24-32 for music on nets.
+VOX, SQUELCH VOCALE E REGISTRAZIONE	VOX, VOICE SQUELCH AND RECORDING
+VOX: soglia	VOX: threshold
+Vuoi chiedere al peer di invertire i ruoli? Il server diventerà client e viceversa.	Do you want to ask the peer to swap roles? The server will become the client and vice versa.
+WEB porta 	WEB port 
+Windows nega l'accesso al microfono: sbloccalo in Impostazioni › Privacy › Microfono sul server.	Windows denies access to the microphone: unblock it in Settings › Privacy › Microphone on the server.
+WinKeyer non avviato: 	WinKeyer not started: 
+WINKEYER PER I PROGRAMMI DI LOG (CLIENT)	WINKEYER FOR LOGGING PROGRAMS (CLIENT)
+WinKeyer per i programmi di log (N1MM, DXLog, TR4W, Win-Test, QLog…): il CW che mandano parte dalla radio	WinKeyer for logging programs (N1MM, DXLog, TR4W, Win-Test, QLog…): the CW they send goes out from the radio
+«Aggiorna adesso» la installa e riavvia il programma.	«Update now» installs it and restarts the program.
+«Porta al pitch» sposta il VFO A perché questo segnale cada sul pitch del decodificatore principale.	«Move to pitch» moves VFO A so that this signal falls on the pitch of the main decoder.
+«virtuale» crea una porta seriale finta: nel programma di log indica come porta del WinKeyer il percorso «winkeyer» nella cartella delle impostazioni (	«virtual» creates a fake serial port: in the logging program set as WinKeyer port the path «winkeyer» in the settings folder (
+»  · Esc interrompe	»  · Esc stops
+» dall'elenco e cancello la sua chiave? Per usarlo di nuovo servirà un nuovo numero di abbinamento.	» from the list and delete its key? To use it again a new pairing number will be needed.
+» e come PTT «CAT». Non serve la porta seriale. La password resta cifrata su questo PC.	» and as PTT «CAT». The serial port is not needed. The password stays encrypted on this PC.
+» e mi collego a «	» and I connect to «
+» non si legge: abbinalo di nuovo.	» cannot be read: pair it again.
+», uscita «	», output «
+»? Cancello la sua chiave: non potrà più collegarsi	»? I delete its key: it will no longer be able to connect
+È disponibile IP-TRX-CTRL 	Available: IP-TRX-CTRL 
+■ Ferma	■ Stop
+▶ inviato · ◀ ricevuto	▶ sent · ◀ received
+● Registra	● Record
+Lingua dell'interfaccia. Le scritte non ancora tradotte si vedono in inglese (in italiano per l'inglese). Cambia al riavvio del programma.	Interface language. Texts not yet translated are shown in English (in Italian for English). It changes when the program restarts.
+Ingr.	In

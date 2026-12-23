@@ -68,6 +68,8 @@
     <EmbeddedResource Include="models\hamnoise-voice.bin" LogicalName="hamnoise/voice" />
     <EmbeddedResource Include="models\hamnoise-cw.bin" LogicalName="hamnoise/cw" />
     <EmbeddedResource Include="models\deepcw-narrow.bin" LogicalName="deepcw/narrow" />
+    <!-- 0.6.0: traduzioni dell'interfaccia (metodo di YA-NEC): lingue/<codice>.txt, chiave italiana TAB traduzione -->
+    <EmbeddedResource Include="lingue\*.txt" Exclude="lingue\chiavi.txt" LogicalName="lingue/%(Filename)%(Extension)" />
     <!-- pagina web (accesso dal browser): servita dal server; «trova-server.html» si salva anche su file -->
     <EmbeddedResource Include="web\**\*" LogicalName="web/%(RecursiveDir)%(Filename)%(Extension)" />
   </ItemGroup>
