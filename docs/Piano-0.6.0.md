@@ -1,12 +1,12 @@
 # Piano della 0.6.0 (decisioni di IC8TEM, 17 dicembre 2026)
 
-Una sola uscita, la 0.6.0, con tutto quanto segue.
+Una sola uscita, la 0.6.0, con tutto quanto segue (confermato il 23 dicembre 2026, anche con FlexRadio, app Android e le 37 lingue).
 
 ## Già uscito nella 0.5.4
 - Radio Icom in rete riconosciuta da sola: nome in rete, identificativo CI-V 19 00, indirizzo che risponde (IC-7300MK2: B6h poi 94h); passaggio a tempo (15 s) tra le combinazioni CAT.
 
 ## Da fare
-- **Audio**: Opus 12 kbit/s con banda a 3,6 kHz **sempre**, in ricezione e in trasmissione.
+- **Audio**: Opus 12 kbit/s con banda a 3,6 kHz **come valori predefiniti**, in ricezione e in trasmissione. Decisione del 23/12/2026: la regolazione del bitrate (8-32 kbit/s) nelle Impostazioni resta, per chi ha una linea buona.
 - **Latenza**: buffer di riascolto adattivo, FEC di Opus, latenza e pacchetti persi nel debug.log.
 - **Panadapter** compresso verso il client remoto.
 - **4G/5G**: accanto alla radio sia il server su mini PC Windows sia una versione senza schermo per Raspberry Pi, configurata da **pagina web** sulla rete di casa. Il protocollo LAN Icom resta in locale.
@@ -17,12 +17,13 @@ Una sola uscita, la 0.6.0, con tutto quanto segue.
 - **Panadapter remoto automatico**: 10 righe al secondo su linea buona, scende a 5 o si spegne quando la linea peggiora.
 - **CAT via MQTT**: sugli stessi broker pubblici già usati per trovarsi.
 - **Kenwood TS-890S riconosciuto da solo**: se sulla porta Icom non risponde nessuno, si prova KNS sulla 60000.
+- **Transverter** (richiesta del 29/11/2026, deciso il 23/12/2026: elenco con scelta automatica): nelle Impostazioni un elenco di transverter, ognuno con nome, banda reale (es. 144-146 MHz), oscillatore locale, FI della radio (es. 28-30 MHz), potenza massima in FI e correzione di frequenza in Hz. Quando si sintonizza su quella banda il transverter si attiva da solo: sul display la frequenza vera, alla radio la FI, potenza limitata. IP-TRX-CTRL copre 0-1296 MHz; oltre, con i transverter.
 - **Keyer al client (OpenCWKeyerMK2 / WinKeyer) con scelta** nelle impostazioni: testo dal keyer → CW generato dalla radio (CI-V 17), oppure ripetizione del tasto come oggi (per il tasto verticale).
 - **Testo del decoder CW e dello skimmer** in una finestra separata, come in FT991A-CTRL.
 - **Collegamento perso in trasmissione**: il lato radio toglie il PTT da solo dopo 1 secondo.
 - **Pagina web del Raspberry Pi**: si apre solo attraverso il collegamento cifrato di IP-TRX-CTRL, nessuna porta aperta su internet (sostituisce «apribile anche da internet»).
 - **Manuale completo, pieno di descrizioni, in tutte le 37 lingue di IP-DESK-CTRL**: ogni funzione nuova e vecchia spiegata (anche quelle della 0.6.0), con le immagini.
-- **Interfaccia tradotta nelle stesse 37 lingue**, come IP-DESK-CTRL: italiano nel codice (`L.T("…")`), le altre in file JSON; lingua presa dal sistema o scelta nelle impostazioni.
+- **Interfaccia tradotta nelle stesse 37 lingue, con il metodo di YA-NEC** (decisione del 23/12/2026, segnalazione #2 di KR4RLU; sostituisce «file JSON come IP-DESK-CTRL»): testi italiani come chiavi, file `lingue/<codice>.txt` (chiave TAB traduzione), scelta della lingua nelle Impostazioni, lingua del sistema al primo avvio; voce mancante in inglese. Tutte le 37 lingue subito; l'inglese lo controlla KR4RLU. Lavoro sul ramo `traduzione/inglese`.
 - **Termini tecnici nelle traduzioni**: in **arabo, ebraico e urdu** i termini tecnici restano in inglese (split, SWR, keying, PTT, CAT, skimmer…), il resto del testo nella lingua. Nelle altre lingue tradotti.
 - **Due client sulla stessa radio**: trasmette uno solo; l'altro viene avvisato.
 - **Blocco per ROS alto**: si sblocca solo a mano dal client.
@@ -45,3 +46,34 @@ Una sola uscita, la 0.6.0, con tutto quanto segue.
 - **Reverse Beacon Network**: elenco degli spot RBN del proprio nominativo (chi ti riceve e con che rapporto segnale/rumore).
 - Escluse per decisione di IC8TEM: rotore (YA-ROT o rotctld) nel client, avvisi per lista di nominativi, più radio dallo stesso client.
 - **FlexRadio 6000/8000 senza computer accanto**: controllo diretto con l'API SmartSDR (TCP 4992, scoperta e flussi VITA-49 su UDP 4991), audio Opus generato dalla radio (remote_audio), panadapter dai dati FFT della radio, spot di skimmer e cluster scritti anche sul panadapter della Flex (comando spot). IP-TRX-CTRL fa da client grafico al posto di SmartSDR (la radio dà un solo flusso Opus, al client grafico: da riverificare sulle versioni attuali). Collegamento da internet con il sistema di IP-TRX-CTRL, non SmartLink. Riconoscimento automatico come per Icom e Kenwood.
+
+## Stato al 23 dicembre 2026 (confronto con il ramo sviluppo/0.6.0)
+Sul ramo `sviluppo/0.6.0`, oltre a questo piano, c'è finora una sola modifica di codice: le impostazioni salvate in modo sicuro (`settings.json.bak`). La traduzione è sul ramo `traduzione/inglese`.
+
+**Già presenti nel programma (dalla 0.3.x alla 0.5.4), da rifinire secondo il piano**
+- PTT tolto dal lato radio dopo 1 s senza rinnovo (watchdog): fatto.
+- Secondo client e pagine web in solo ascolto (fino a 8), avviso «server occupato»: fatto.
+- Registrazione WAV con ricezione e trasmissione: c'è (pulsante «● Registra» nella scheda Audio).
+- QSO verso Log4OM, N1MM, GridTracker con il protocollo UDP di WSJT-X: c'è; mancano gli spot dei nominativi decodificati.
+- Riduzione del rumore neurale: c'è HamNoise (MIT, modelli fonia e CW, fermo nei modi dati), non RNNoise.
+- Kenwood TS-890S con KNS: c'è dalla 0.5.0 (scelto nel menu o con la porta 60000); manca il passaggio automatico a KNS quando la porta Icom non risponde.
+- WinKeyer emulato per i programmi di log: c'è; manca il keyer fisico (OpenCWKeyerMK2 / WinKeyer) al client con la scelta CI-V 17 o ripetizione del tasto.
+- Opus con FEC: c'è (16 kbit/s predefiniti, 8-32); da portare a 12 kbit/s e 3,6 kHz predefiniti.
+- Protezione ROS: c'è (avviso 1,9, blocco 2,5 per due letture, sblocco dalla finestra); mancano lettura CI-V 15 12 ogni 100 ms, soglia di emergenza 3,0, TUNE a potenza ridotta dopo il blocco, sblocco solo dal client.
+- Blocco dei codici sbagliati: c'è (per indirizzo e 30 codici in 10 minuti); il piano chiede 5 errori → indirizzo rifiutato 1 ora.
+- Server senza schermo (`--senza-finestra`) e pagina web della stazione: ci sono; manca la pagina di configurazione del Raspberry Pi con password, raggiungibile solo attraverso il collegamento cifrato.
+- Chiavi effimere ECDH: ci sono, ma P-256; il piano chiede P-521 con SHA-512 per il CAT via MQTT.
+
+**Da fare**
+- Buffer di riascolto adattivo, latenza e pacchetti persi nel debug.log.
+- Panadapter compresso verso il client remoto, automatico 10/5 righe al secondo o spento.
+- CAT via MQTT quando c'è CGNAT da tutte e due le parti.
+- Decoder di CWKey (IZ0JNY), skimmer, funzione 599, modalità CQ-pileup e risposta in split, finestra CW separata con due righe.
+- Accensione e spegnimento della radio (CI-V 18), spegnimento dopo 2 ore senza client.
+- Aggiornamento del lato radio chiesto dal client quando le versioni sono diverse.
+- DX cluster e skimmer sul panadapter; funzioni da contest ({NR} che sale, doppioni, tasti come N1MM).
+- Elenco RBN degli spot del proprio nominativo (solo lettura).
+- Transverter.
+- Manuale completo in 37 lingue; interfaccia: inglese fatto, mancano le altre 35 lingue.
+- App Android; FlexRadio 6000/8000 senza computer.
+- Crediti a IZ0JNY nell'intestazione dei file adattati, «Informazioni», finestra CW, manuale e note (THIRD-PARTY-NOTICES già scritto).
