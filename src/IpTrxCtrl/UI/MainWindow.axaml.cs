@@ -149,7 +149,7 @@ namespace IpTrxCtrl.UI
             foreach (var w in _decodeWindows.ToList()) w.Close();
             _hotkeys.Dispose();
             _serialIn?.Dispose();
-            _midi?.Dispose(); _paddle?.Dispose(); _winkeyer?.Dispose(); _node.Recorder.Stop();
+            _midi?.Dispose(); _paddle?.Dispose(); _winkeyer?.Dispose(); _kenwoodCat?.Dispose(); _node.Recorder.Stop();
             _node.Dispose();
             _s.Save();
         }

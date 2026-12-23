@@ -2651,6 +2651,7 @@ namespace IpTrxCtrl.Core
         private void ResetAudioStats()
         {
             _lastSeq = 0; _expected = 0; _lost = 0; _lastArrival = DateTime.MinValue;
+            _wbLastExpected = 0; _wbLastLost = 0;   // 0.6.0 (Claude): finestra della banda larga
             Stats.JitterMs = 0; Stats.LossPercent = 0;
             Audio.Playback.Reset();
             _opusRx.Reset();
@@ -3210,13 +3211,86 @@ namespace IpTrxCtrl.Core
             if (_spectrumWanted) Send(l.Encode());
         }
 
-        /// <summary>Client: chiede (o non chiede più) il panadapter al server.</summary>
+        /// <summary>Client: chiede (o non chiede più) il panadapter al server.
+        /// 0.6.0: è il desiderio della finestra; se arriva davvero dipende anche dalla qualità del collegamento (WideBandMode).</summary>
         public void SetSpectrumWanted(bool on)
         {
             if (IsServer) return;
-            if (_spectrumAsked == on && _control != null) return;
+            _spectrumUserWants = on;
+            ApplyWideBand(force: _control == null);
+        }
+
+        // ================================================================ 0.6.0: banda larga facoltativa
+        // Claude (richiesta di IC8TEM, 23/12/2026): se il collegamento è stabile il client riceve anche il flusso
+        // a banda larga (panadapter); altrimenti solo comandi e audio in cuffia. Con isteresi, così non va e viene:
+        // - instabile: perdita > 3 %, jitter > 40 ms o latenza > 400 ms per 2 finestre di 2 s di fila → sospeso;
+        // - stabile: perdita < 1 %, jitter < 20 ms e latenza < 250 ms per 5 finestre (10 s) → riattivato;
+        //   dopo ogni sospensione il tempo richiesto raddoppia (fino a 2 minuti), per non insistere su una linea che balla.
+        private bool _spectrumUserWants;
+        private bool _wbStable = true;
+        private int _wbGood, _wbBad, _wbNeedGood = 5;
+        private long _wbLastExpected, _wbLastLost;
+
+        /// <summary>Stato della banda larga da mostrare accanto al panadapter (vuoto se non serve dire niente).</summary>
+        public string WideBandNote { get; private set; } = "";
+
+        private bool EffectiveWideBand() => _spectrumUserWants && _s.WideBandMode switch
+        {
+            1 => true,          // sempre
+            2 => false,         // mai
+            _ => _wbStable,     // automatico
+        };
+
+        private void ApplyWideBand(bool force = false)
+        {
+            bool on = EffectiveWideBand();
+            WideBandNote = !_spectrumUserWants ? ""
+                : _s.WideBandMode == 2 ? "banda larga disattivata (solo comandi e audio)"
+                : on ? "" : "banda larga sospesa: collegamento instabile (solo comandi e audio)";
+            if (!force && _spectrumAsked == on) return;
             _spectrumAsked = on;
             Send(new MsgWriter(Msg.SpectrumOn).Bool(on).Build());
+        }
+
+        /// <summary>Ogni 2 s (client collegato): valuta la qualità del collegamento sull'ultima finestra.</summary>
+        private void EvaluateWideBand()
+        {
+            if (IsServer || _control == null) return;
+            long exp = _expected - _wbLastExpected, lost = _lost - _wbLastLost;
+            _wbLastExpected = _expected; _wbLastLost = _lost;
+            if (exp < 0) { exp = 0; lost = 0; }   // statistiche azzerate nel frattempo
+            double loss = exp > 0 ? 100.0 * lost / exp : 0;
+            double lat = double.IsNaN(Stats.LatencyMs) ? 0 : Stats.LatencyMs;
+            double jit = Stats.JitterMs;
+            bool bad = loss > 3 || jit > 40 || lat > 400;
+            // senza audio in ricezione (e senza trasmettere) non si può dire che la linea sia buona: si aspetta
+            bool good = !bad && loss < 1 && jit < 20 && lat < 250 && (exp > 0 || _localPtt);
+            if (_wbStable)
+            {
+                _wbBad = bad ? _wbBad + 1 : 0;
+                if (_wbBad >= 2)
+                {
+                    _wbStable = false; _wbBad = 0; _wbGood = 0;
+                    SessionLog.Write($"BANDA LARGA sospesa: perdita {loss:F1} %, jitter {jit:F0} ms, latenza {lat:F0} ms; riprova dopo {_wbNeedGood * 2} s stabili");
+                }
+            }
+            else
+            {
+                _wbGood = good ? _wbGood + 1 : 0;
+                if (_wbGood >= _wbNeedGood)
+                {
+                    _wbStable = true; _wbGood = 0;
+                    _wbNeedGood = Math.Min(_wbNeedGood * 2, 60);
+                    SessionLog.Write("BANDA LARGA riattivata: collegamento di nuovo stabile");
+                }
+            }
+            ApplyWideBand();
+        }
+
+        private void ResetWideBand()
+        {
+            _wbStable = true; _wbGood = 0; _wbBad = 0; _wbNeedGood = 5;
+            _wbLastExpected = 0; _wbLastLost = 0;
         }
 
         /// <summary>Server: riavvia il panadapter dopo un cambio delle impostazioni.</summary>
@@ -3689,6 +3763,7 @@ namespace IpTrxCtrl.Core
 
         private void OnConnected()
         {
+            if (!IsServer) ResetWideBand();   // 0.6.0 (Claude): ogni collegamento riparte fiducioso
             if (!IsServer && _spectrumAsked) { _spectrumAsked = false; SpectrumResend?.Invoke(); }
             Stats.Connected = true;
             Stats.ConnectedSince = DateTime.Now;
@@ -3735,6 +3810,7 @@ namespace IpTrxCtrl.Core
                     var ctl = _control;
                     if (ctl != null && tick % 8 == 0)
                         _ = ctl.SendAsync(new MsgWriter(Msg.Ping).I64(DateTime.UtcNow.Ticks).Build()).ContinueWith(_ => { }, TaskContinuationOptions.OnlyOnFaulted);
+                    if (ctl != null && tick % 8 == 0 && !IsServer && tick > 8) EvaluateWideBand();   // 0.6.0 (Claude): banda larga facoltativa
 
                     if (!IsServer && _localPtt) SendPttState();
 

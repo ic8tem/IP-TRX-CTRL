@@ -639,6 +639,9 @@ namespace IpTrxCtrl.UI
             var optMem = new CheckBox { Content = "Memorie (di questo PC e del server)", IsChecked = s.ShowMemories };
             var optAlc = new CheckBox { Content = "Strumento ALC", IsChecked = s.ShowAlc };
             var optPan = new CheckBox { Content = "Panadapter della radio (se il server lo fornisce)", IsChecked = s.ShowPanadapter };
+            // 0.6.0 (Claude, richiesta di IC8TEM): la banda larga arriva solo se il collegamento la regge
+            var wbModes = new[] { "Banda larga: automatica (solo con collegamento stabile)", "Banda larga: sempre", "Banda larga: mai (solo comandi e audio in cuffia)" };
+            var wbMode = new ComboBox { ItemsSource = wbModes, SelectedIndex = Math.Clamp(s.WideBandMode, 0, 2), MinWidth = 220 };
             var optUpd = new CheckBox { Content = "Controlla se su GitHub c'è una versione nuova (all'avvio e ogni 6 ore)", IsChecked = s.CheckUpdates };
             bool selfUpd = Updater.CanSelfUpdate(out string selfWhy);
             var optAuto = new CheckBox
@@ -784,6 +787,17 @@ namespace IpTrxCtrl.UI
                 ? "Su Windows serve una coppia di porte virtuali com0com (per esempio COM10 e COM11): qui scegli una delle due, nel programma di log l'altra come porta del WinKeyer."
                 : "«virtuale» crea una porta seriale finta: nel programma di log indica come porta del WinKeyer il percorso «winkeyer» nella cartella delle impostazioni (" + AppSettings.Folder + "/winkeyer).", 12);
             wkNote.TextWrapping = TextWrapping.Wrap;
+            // 0.6.0 (Claude, richiesta di S55OO): CAT Kenwood emulato per N1MM+ e gli altri programmi di log
+            var kcOn = new CheckBox { Content = "CAT per i programmi di log (N1MM+, DXLog, Win-Test, TR4W…): vedono una radio Kenwood e comandano la radio remota", IsChecked = s.KenwoodCatEnabled };
+            var kcPorts = new List<string>(wkPorts);
+            if (s.KenwoodCatPort.Length > 0 && !kcPorts.Contains(s.KenwoodCatPort)) kcPorts.Add(s.KenwoodCatPort);
+            var kcPort = new ComboBox { ItemsSource = kcPorts, MinWidth = 160, SelectedItem = s.KenwoodCatPort.Length > 0 ? s.KenwoodCatPort : kcPorts.FirstOrDefault() };
+            var kcModel = new ComboBox { ItemsSource = IpTrxCtrl.Rig.KenwoodCatEmu.Models, MinWidth = 180, SelectedIndex = Math.Clamp(s.KenwoodCatModel, 0, IpTrxCtrl.Rig.KenwoodCatEmu.Models.Length - 1) };
+            var kcNote = Ui.Sub((OperatingSystem.IsWindows()
+                ? "Serve un'altra coppia com0com, diversa da quella del WinKeyer (per esempio COM12 e COM13): qui una delle due, nel programma di log l'altra, con la radio scelta qui sotto e 57600 baud."
+                : "«virtuale» crea una porta seriale finta: nel programma di log indica il percorso «kenwood-cat» nella cartella delle impostazioni (" + AppSettings.Folder + "/kenwood-cat).")
+                + " TX/RX del programma usano il PTT di IP-TRX-CTRL (con i suoi controlli); il CW si manda col WinKeyer qui sopra o col comando KY.", 12);
+            kcNote.TextWrapping = TextWrapping.Wrap;
 
             var save = Ui.Btn("Salva", true);
             var cancel = Ui.Btn("Annulla");
@@ -839,7 +853,7 @@ namespace IpTrxCtrl.UI
                 DebugLog.Enabled = s.VerboseLog;
                 // finestra principale
                 s.ShowBands = optBands.IsChecked == true; s.ShowRadioControls = optCtl.IsChecked == true; s.ShowMemories = optMem.IsChecked == true;
-                s.ShowAlc = optAlc.IsChecked == true; s.ShowPanadapter = optPan.IsChecked == true; s.CheckUpdates = optUpd.IsChecked == true; if (selfUpd) s.AutoUpdate = optAuto.IsChecked == true;
+                s.ShowAlc = optAlc.IsChecked == true; s.ShowPanadapter = optPan.IsChecked == true; s.WideBandMode = Math.Max(0, wbMode.SelectedIndex); s.CheckUpdates = optUpd.IsChecked == true; if (selfUpd) s.AutoUpdate = optAuto.IsChecked == true;
                 if (srvRole)
                 {
                     // sicurezza in trasmissione
@@ -874,6 +888,9 @@ namespace IpTrxCtrl.UI
                 if (opusRate.SelectedIndex >= 0) s.OpusBitrate = rates[opusRate.SelectedIndex];
                 s.WinKeyerEnabled = wkOn.IsChecked == true;
                 s.WinKeyerPort = wkPort.SelectedItem as string ?? "";
+                s.KenwoodCatEnabled = kcOn.IsChecked == true;
+                s.KenwoodCatPort = kcPort.SelectedItem as string ?? "";
+                s.KenwoodCatModel = Math.Max(0, kcModel.SelectedIndex);
                 s.Ipv6Direct = v6On.IsChecked == true;
                 s.PcpEnabled = pcpOn.IsChecked == true;
                 if (srvRole) s.EchoTxToListeners = echoOn.IsChecked == true;
@@ -973,6 +990,7 @@ namespace IpTrxCtrl.UI
                         sqOn, Ui.Row(8, Ui.Sub("tenuta dello squelch", 13), sqHold, Ui.Sub("ms", 13)),
                         recQso, Ui.Row(8, Ui.Sub("Audio Opus", 13), opusRate), voxNote)),
                     Ui.Panel(Ui.Col(10, Ui.H2("WINKEYER PER I PROGRAMMI DI LOG (CLIENT)"), wkOn, Ui.Row(8, Ui.Sub("Porta", 13), wkPort), wkNote)),
+                    Ui.Panel(Ui.Col(10, Ui.H2("CAT KENWOOD PER I PROGRAMMI DI LOG (CLIENT)"), kcOn, Ui.Row(8, Ui.Sub("Porta", 13), kcPort, Ui.Sub("Radio", 13), kcModel), kcNote)),
                     Ui.Panel(Ui.Col(10, Ui.H2("REGISTRO DEI QSO"), qOn,
                         Ui.Row(10, Ui.Col(0, Ui.Lbl("Indirizzo"), qHost), Ui.Col(0, Ui.Lbl("Porta UDP"), qPort), Ui.Col(0, Ui.Lbl("Il mio locatore"), qGrid)),
                         qNote)),
@@ -991,7 +1009,7 @@ namespace IpTrxCtrl.UI
                         : new Control(),
                     Ui.Panel(Ui.Col(8, Ui.H2("FINESTRA PRINCIPALE"),
                         Ui.Sub("Le parti nuove si possono nascondere per tenere la finestra più piccola.", 12),
-                        optBands, optCtl, optMem, optAlc, optPan, optUpd, optAuto, optUpdNote)),
+                        optBands, optCtl, optMem, optAlc, optPan, wbMode, optUpd, optAuto, optUpdNote)),
                     srvRole
                         ? Ui.Panel(Ui.Col(8, Ui.H2("SICUREZZA IN TRASMISSIONE (SERVER)"),
                             Ui.Row(8, totOn, totSec, Ui.Sub("secondi", 13)), qsyLock, Ui.Row(8, locOn, locMin, Ui.Sub("minuti", 13)), fixRx, listen, echoOn, safeNote))

@@ -168,6 +168,10 @@ namespace IpTrxCtrl.Core
         public bool PcpEnabled { get; set; } = true;         // apertura delle porte con PCP (RFC 6887), anche IPv6
         public bool WinKeyerEnabled { get; set; }            // client: emulazione WinKeyer per i programmi di log (CAESAR)
         public string WinKeyerPort { get; set; } = "";       // porta seriale (Windows: un lato della coppia com0com) o «virtuale»
+        // 0.6.0 (Claude, richiesta di S55OO): radio Kenwood finta sul client per il CAT dei programmi di log (N1MM+…)
+        public bool KenwoodCatEnabled { get; set; }
+        public string KenwoodCatPort { get; set; } = "";     // porta seriale (Windows: un lato della coppia com0com) o «virtuale»
+        public int KenwoodCatModel { get; set; }             // 0 TS-2000, 1 TS-480, 2 TS-590SG (Rig.KenwoodCatEmu.Models)
         public int WebPort { get; set; } = 8443;
         public bool WebOpenRouter { get; set; }             // apre la porta anche sul router (UPnP)
         public bool WebRxOnly { get; set; }                  // il browser parte in solo ascolto
@@ -229,6 +233,9 @@ namespace IpTrxCtrl.Core
         public bool ShowRadioControls { get; set; } = true;  // NR, NB, Notch, ATT, preamplificatore, AGC, compressore, squelch
         public bool ShowMemories { get; set; } = true;
         public bool ShowPanadapter { get; set; } = true;     // se il server lo fornisce
+        // 0.6.0 (Claude, su richiesta di IC8TEM): flusso a banda larga (panadapter) facoltativo.
+        // 0 = automatico: solo quando il collegamento è stabile; 1 = sempre; 2 = mai (solo comandi e audio in cuffia).
+        public int WideBandMode { get; set; }
         public bool ShowAlc { get; set; } = true;            // strumento ALC accanto a ROS e Po
         public int TuneStepHz { get; set; } = 100;
         public Dictionary<string, BandSlot> BandLast { get; set; } = new();

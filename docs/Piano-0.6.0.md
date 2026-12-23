@@ -44,6 +44,18 @@ Una sola uscita, la 0.6.0, con tutto quanto segue (confermato il 23 dicembre 202
 - **App Android** come client, come IP-DESK-CTRL: audio, frequenza, PTT, panadapter ridotto.
 - **Riduzione del rumore con rete neurale (RNNoise)** sull'audio del client; si spegne da sola in CW e nei modi digitali.
 - **Reverse Beacon Network**: elenco degli spot RBN del proprio nominativo (chi ti riceve e con che rapporto segnale/rumore).
+- **Banda larga facoltativa (richiesta di IC8TEM, 23/12/2026)** — FATTO nel codice (da compilare e provare):
+  - se il collegamento è stabile il client riceve anche il flusso a banda larga (panadapter); altrimenti solo comandi e audio in cuffia;
+  - Impostazioni › Finestra principale: «Banda larga: automatica (solo con collegamento stabile) / sempre / mai»;
+  - automatico: sospesa con perdita > 3 %, jitter > 40 ms o latenza > 400 ms per 4 s; riattivata dopo 10 s di linea buona
+    (perdita < 1 %, jitter < 20 ms, latenza < 250 ms), tempo che raddoppia a ogni sospensione fino a 2 minuti;
+  - accanto al panadapter compare «banda larga sospesa: collegamento instabile».
+- **CAT Kenwood emulato per N1MM+ (richiesta di S55OO)** — FATTO nel codice (da compilare e provare con N1MM+):
+  - `Rig/KenwoodCatEmu.cs`: TS-2000 / TS-480 / TS-590SG su coppia com0com (Windows) o porta «virtuale» `kenwood-cat` (Linux/Mac);
+  - comandi: ID AI PS IF FA FB MD FR FT TX RX KS KY SM PC (+ risposte neutre a RT XT NB NR PA RA GT FW SH SL); AI1/AI2 mandano IF ai cambiamenti;
+  - TX/RX usano il PTT di IP-TRX-CTRL con tutti i suoi controlli; cambio di VFO rifiutato in trasmissione; alla chiusura il PTT viene sempre rilasciato;
+  - Impostazioni › «CAT KENWOOD PER I PROGRAMMI DI LOG (CLIENT)»: attivazione, porta, radio.
+  - Da fare dopo: RIT/XIT, ricezione su VFO B, filtri; testi nuovi da aggiungere a lingue/*.txt (ora escono in italiano).
 - **Richieste di S55OO Goran (23/12/2026), per lavorare i contest con N1MM+ dal client** (il club vuole collegare il logger e fare contest):
   - già c'è (dalla 0.3.7): WinKeyer emulato sul client su porta virtuale (com0com su Windows, pseudo-terminale su Linux/Mac); il testo di N1MM va al lato radio e lì esce col keyer della radio via CAT oppure col tasto su linea DTR/RTS (keyer software del lato radio, alla velocità chiesta da N1MM).
   - **CAT per N1MM su porta seriale virtuale**: oggi il client offre solo rigctld (TCP 4532) e TCI (40001), che N1MM+ non usa come porta COM. Da fare: emulazione dei comandi Kenwood TS-2000/TS-480 su una porta virtuale (N1MM la apre come «Kenwood»), tradotti nel CAT remoto (frequenza, modo, split, VFO B, PTT). Prima verificare se N1MM+ si collega direttamente al server TCI del client: in quel caso basterebbe quello.

@@ -19,6 +19,7 @@ namespace IpTrxCtrl.UI
     {
         private int _unreadNotes;
         private IpTrxCtrl.Rig.WinKeyerEmu? _winkeyer;
+        private IpTrxCtrl.Rig.KenwoodCatEmu? _kenwoodCat;   // 0.6.0 (Claude): CAT Kenwood per i programmi di log
 
         private void InitAdopted()
         {
@@ -127,6 +128,7 @@ namespace IpTrxCtrl.UI
         // ---- emulazione WinKeyer (client)
         private void StartWinKeyer()
         {
+            StartKenwoodCat();   // 0.6.0 (Claude): parte e riparte insieme al WinKeyer (avvio e Impostazioni salvate)
             _winkeyer?.Dispose();
             _winkeyer = null;
             if (!IsClient || !_s.WinKeyerEnabled) return;
@@ -139,6 +141,24 @@ namespace IpTrxCtrl.UI
             {
                 SessionLog.Write("WINKEYER non avviato: " + ex.Message);
                 TxtNotice.Text = "WinKeyer non avviato: " + ex.Message; TxtNotice.IsVisible = true;
+            }
+        }
+
+        // ---- 0.6.0 (Claude, richiesta di S55OO): radio Kenwood finta per il CAT di N1MM+ e degli altri programmi di log (client)
+        private void StartKenwoodCat()
+        {
+            _kenwoodCat?.Dispose();
+            _kenwoodCat = null;
+            if (!IsClient || !_s.KenwoodCatEnabled) return;
+            try
+            {
+                _kenwoodCat = new IpTrxCtrl.Rig.KenwoodCatEmu(_node, _s);
+                _kenwoodCat.Start();
+            }
+            catch (Exception ex)
+            {
+                SessionLog.Write("CAT KENWOOD non avviato: " + ex.Message);
+                TxtNotice.Text = "CAT Kenwood non avviato: " + ex.Message; TxtNotice.IsVisible = true;
             }
         }
 
