@@ -34,7 +34,7 @@ jobs:
           - { os: ubuntu-latest,    rid: linux-musl-x64 }
           - { os: ubuntu-24.04-arm, rid: linux-musl-arm64 }
           - { os: macos-latest,     rid: osx-arm64 }
-          - { os: macos-latest,     rid: osx-x64 }
+          - { os: macos-15-intel,   rid: osx-x64 }   # runner Intel: i macos-latest (arm64) restano in coda per mancanza di capacità
 
     steps:
       - uses: actions/checkout@v4
