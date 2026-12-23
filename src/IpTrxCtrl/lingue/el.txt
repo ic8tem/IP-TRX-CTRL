@@ -1,0 +1,1133 @@
+# IP-TRX-CTRL - Ελληνικά (el) translation of the user interface. UTF-8. Same method as YA-NEC.
+# One entry per line: <Italian key><TAB><translation>. Keys are listed in chiavi.txt (same folder).
+# In both columns the two characters \n mean a line break. Keep the placeholders {MYCALL}, {CALL}, {NR}, {RST}.
+# Keys that start or end with a space or punctuation are pieces of longer sentences: keep those spaces.
+# Lines starting with # are comments. Missing entries are shown in English.
+\n\nIn alternativa: attivare UPnP sul router principale, mettere in DMZ il PC 	\n\nΕναλλακτικά: ενεργοποίησε το UPnP στον κύριο δρομολογητή, βάλε αυτόν τον υπολογιστή σε DMZ 
+\n\nPorte da aprire sul router principale verso questo PC (	\n\nΘύρες προς προώθηση στον κύριο δρομολογητή προς αυτόν τον υπολογιστή (
+\n\nQueste porte cambiano a ogni avvio: per inoltrarle a mano scegline due fisse in Impostazioni › PORTE APERTE SUL ROUTER.	\n\nΑυτές οι θύρες αλλάζουν σε κάθε εκκίνηση: για να τις προωθήσεις χειροκίνητα, διάλεξε δύο σταθερές στις Ρυθμίσεις › ΘΥΡΕΣ ΑΝΟΙΧΤΕΣ ΣΤΟΝ ΔΡΟΜΟΛΟΓΗΤΗ.
+\n\nSono le porte che hai scelto: controlla che l'inoltro sul router punti a questo PC.	\n\nΑυτές είναι οι θύρες που διάλεξες: έλεγξε ότι η προώθηση στον δρομολογητή δείχνει σε αυτόν τον υπολογιστή.
+\nIP pubblico 	\nΔημόσια IP 
+\nRete di questo PC: 	\nΔίκτυο αυτού του υπολογιστή: 
+  (si gestisce nelle Impostazioni)	  (διαχειρίζεται στις Ρυθμίσεις)
+  HELLO cifrato	  κρυπτογραφημένο HELLO
+  · in coda: 	  · σε αναμονή: 
+ (aperte anche con UPnP)	 (ανοιχτή και με UPnP)
+ (atteso: il server ha verificato che da internet non si entra)	 (αναμενόμενο: ο διακομιστής έλεγξε ότι κανείς δεν μπαίνει από το διαδίκτυο)
+ (funziona con DMZ, inoltro manuale sul router o sulla stessa rete locale)	 (λειτουργεί με DMZ, χειροκίνητη προώθηση στον δρομολογητή ή στο ίδιο τοπικό δίκτυο)
+ (inoltro manuale sul router)	 (χειροκίνητη προώθηση στον δρομολογητή)
+ (molti router non permettono di rientrare dal proprio IP pubblico)	 (πολλοί δρομολογητές δεν επιτρέπουν την επανείσοδο μέσω της δικής τους δημόσιας IP)
+ (normale se questo PC non è sulla rete di casa del server)	 (φυσιολογικό αν αυτός ο υπολογιστής δεν είναι στο οικιακό δίκτυο του διακομιστή)
+ (pedale / tasto) non apribile: 	 (πεντάλ / κλειδί) δεν μπορεί να ανοίξει: 
+ (porta del PC 	 (θύρα του υπολογιστή 
+ (prima 	 (πριν από 
+ (protocollo 	 (πρωτόκολλο 
+ (questa è la 	 (είναι 
+ (serve DMZ o inoltro manuale)	 (χρειάζεται DMZ ή χειροκίνητη προώθηση)
+ (soglia di blocco 	 (όριο αποκλεισμού 
+ (sorgente 	 (πηγή 
+ (spesso è l'IP condiviso dell'operatore, CGNAT).	 (συχνά κοινόχρηστη IP του παρόχου, CGNAT).
+ (tentativo 	 (προσπάθεια 
+ (una porta nuova per lato a ogni giro)…	 (νέα θύρα και στις δύο πλευρές σε κάθε γύρο)…
+ (vale in rete locale, con DMZ o inoltro manuale)	 (ισχύει στο τοπικό δίκτυο, με DMZ ή χειροκίνητη προώθηση)
+ (vale in rete locale, con DMZ o inoltro manuale; da fuori serve il collegamento inverso)	 (ισχύει στο τοπικό δίκτυο, με DMZ ή χειροκίνητη προώθηση· από έξω χρειάζεται η αντίστροφη σύνδεση)
+ aperta sul router	 ανοιχτή στον δρομολογητή
+ aperta sul router con 	 ανοιχτή στον δρομολογητή με 
+ aperta sul router verso la porta 	 ανοιχτή στον δρομολογητή προς τη θύρα 
+ broker ok	 broker OK
+ broker. Impronta del certificato: 	 broker. Αποτύπωμα πιστοποιητικού: 
+ caratteri, come nel menu della radio (Icom Network User 16, Kenwood KNS 32).	 χαρακτήρες, όπως στο μενού του πομποδέκτη (Icom Network User 16, Kenwood KNS 32).
+ CAT tramite rigctld con il modello Hamlib scelto sopra (vuoto: quello della radio riconosciuta). Salva, riapri le Impostazioni e come scheda audio del server scegli «	 CAT μέσω rigctld με το μοντέλο Hamlib που επιλέχθηκε παραπάνω (κενό: του πομποδέκτη που αναγνωρίστηκε). Αποθήκευσε, άνοιξε ξανά τις Ρυθμίσεις και διάλεξε ως κάρτα ήχου του διακομιστή «
+ cavi virtuali: usa un cavo per direzione.	 εικονικά καλώδια: χρησιμοποίησε ένα καλώδιο για κάθε κατεύθυνση.
+ chiede di invertire i ruoli. Accetti?	 ζητά ανταλλαγή ρόλων. Δέχεσαι;
+ chiusa sul router	 κλειστή στον δρομολογητή
+ cifre, o 	 ψηφία ή 
+ client abbinati	 συζευγμένοι πελάτες
+ collegato	 συνδέθηκε
+ collegato con TLS (certificato verificato)	 συνδέθηκε με TLS (πιστοποιητικό ελεγμένο)
+ collegato, attendo lo stato della radio	 συνδέθηκε, περιμένω την κατάσταση του πομποδέκτη
+ con 	 με 
+ con il protocollo UDP di WSJT-X (GridTracker, JTAlert, Log4OM, N1MM…). Si cambia in Impostazioni › REGISTRO DEI QSO.	 με το πρωτόκολλο UDP του WSJT-X (GridTracker, JTAlert, Log4OM, N1MM…). Αλλάζει στις Ρυθμίσεις › ΗΜΕΡΟΛΟΓΙΟ QSO.
+ con passo 	 με βήμα 
+ dal server (sparisce per tutti i client)?	 από τον διακομιστή (εξαφανίζεται για όλους τους πελάτες);
+ del client	 του πελάτη
+ del PC	 του υπολογιστή
+ del server precedente, salto	 του προηγούμενου διακομιστή, παραλείπω
+ diverso da quello visto da internet: CGNAT o doppio NAT	 διαφορετική από αυτήν που φαίνεται από το διαδίκτυο: CGNAT ή διπλό NAT
+ e altri 	 και άλλα 
+ e fermato messaggi WAV e CW: la radio non trasmette finché non sblocchi.\n\n	 και σταμάτησα τα μηνύματα WAV και το CW: ο πομποδέκτης δεν εκπέμπει μέχρι να ξεκλειδώσεις.\n\n
+ e viene scollegato subito	 και αποσυνδέεται αμέσως
+ giri né il server né il client hanno aperto una porta raggiungibile	 γύρους ούτε ο διακομιστής ούτε ο πελάτης άνοιξαν προσβάσιμη θύρα
+ Hz, ricampionato a 	 Hz, επαναδειγματοληψία σε 
+ Il CAT passa da rigctld con il modello Hamlib della radio (scelto qui o riconosciuto dall'indirizzo CI-V), l'audio della radio arriva al microfono e all'altoparlante di questo PC, PTT e CW via CAT, panadapter dallo scopio della radio. La password resta cifrata su questo PC.	 Το CAT περνά μέσω rigctld με το μοντέλο Hamlib του πομποδέκτη (επιλεγμένο εδώ ή αναγνωρισμένο από τη διεύθυνση CI-V), ο ήχος του πομποδέκτη φτάνει στο μικρόφωνο και στο ηχείο αυτού του υπολογιστή, PTT και CW μέσω CAT, panadapter από την οθόνη του πομποδέκτη. Ο κωδικός μένει κρυπτογραφημένος σε αυτόν τον υπολογιστή.
+ in 10 minuti, ultimo: 	 σε 10 λεπτά, τελευταίο: 
+ in rete (	 στο δίκτυο (
+ in uso	 σε χρήση
+ kHz (torna all'ultima frequenza usata sulla banda)	 kHz (επιστρέφει στην τελευταία συχνότητα που χρησιμοποιήθηκε στη ζώνη)
+ NON aperta sul router	 ΔΕΝ είναι ανοιχτή στον δρομολογητή
+ non apribile o chiusa: 	 δεν μπορεί να ανοίξει ή είναι κλειστή: 
+ non apribile: 	 δεν μπορεί να ανοίξει: 
+ non raggiungibile da internet: provo la successiva	 δεν είναι προσβάσιμη από το διαδίκτυο: δοκιμάζω την επόμενη
+ non raggiungibile: 	 δεν είναι προσβάσιμη: 
+ non riuscita: 	 απέτυχε: 
+ non riuscito: 	 απέτυχε: 
+ non è raggiungibile da internet; la tengo per la rete locale	 δεν είναι προσβάσιμη από το διαδίκτυο· την κρατώ για το τοπικό δίκτυο
+ occupata (	 κατειλημμένη (
+ per il codice fisso del server.	 στον σταθερό κωδικό του διακομιστή.
+ perso dopo 12 tentativi	 χάθηκε μετά από 12 προσπάθειες
+ programma/i collegato/i	 πρόγραμμα(τα) συνδεδεμένα
+ pronta	 έτοιμο
+ QSO. Il file ADIF va bene per LoTW (TQSL), QRZ, Club Log e gli altri programmi di log.	 QSO. Το αρχείο ADIF είναι κατάλληλο για LoTW (TQSL), QRZ, Club Log και άλλα προγράμματα ημερολογίου.
+ Ricorda di aggiornare anche l'altro PC.	 Θυμήσου να ενημερώσεις και τον άλλον υπολογιστή.
+ rifiutata dal router (	 απορρίφθηκε από τον δρομολογητή (
+ s): ho tolto il PTT. Rilascialo e premilo di nuovo per trasmettere ancora.	 s): απελευθέρωσα το PTT. Άφησέ το και πάτησε ξανά για να εκπέμψεις πάλι.
+ sulla porta del CAT: lo comanda rigctld	 στη θύρα CAT: τη διαχειρίζεται το rigctld
+ tasti già usati da altri programmi	 πλήκτρα που ήδη χρησιμοποιούνται από άλλα προγράμματα
+ tasti non registrati	 πλήκτρα μη καταχωρισμένα
+ TCP (controllo)	 TCP (έλεγχος)
+ TCP (controllo)\n• 	 TCP (έλεγχος)\n• 
+ TCP e UDP (audio)	 TCP και UDP (ήχος)
+ tentativi	 προσπάθειες
+ usa la 	 χρησιμοποιεί 
+ usa la versione 	 χρησιμοποιεί την έκδοση 
+ usa una versione precedente alla 0.2.3: funziona, ma non dice la sua versione. 	 χρησιμοποιεί έκδοση παλαιότερη της 0.2.3: λειτουργεί, αλλά δεν δηλώνει την έκδοσή της. 
+ · abbinato il 	 · τον σύζευξε 
+ · aperte con PCP	 · ανοιχτή με PCP
+ · ascoltano 	 · ακροατής: 
+ · audio cifrato AES-256	 · ήχος κρυπτογραφημένος AES-256
+ · audio LPCM 16 bit a 	 · ήχος LPCM 16 bit στα 
+ · client del server di 	 · πελάτης του διακομιστή στο 
+ · client diretto alla radio 	 · άμεσος πελάτης του πομποδέκτη 
+ · Codice di accesso: 	 · Κωδικός: 
+ · coincide	 · ταιριάζουν
+ · COLLEGAMENTO DIRETTO	 · ΑΜΕΣΗ ΣΥΝΔΕΣΗ
+ · collegamento diretto	 · άμεση σύνδεση
+ · collegamento inverso sulla porta 	 · αντίστροφη σύνδεση στη θύρα 
+ · collegamento inverso sulle porte del client 	 · αντίστροφη σύνδεση στις θύρες του πελάτη 
+ · COLLEGATO ORA	 · ΣΥΝΔΕΔΕΜΕΝΟ ΤΩΡΑ
+ · compatibili	 · συμβατές
+ · controllato ogni 60 s	 · ελέγχεται κάθε 60 s
+ · da internet NON raggiungibili: controlla l'inoltro sul router verso 	 · ΔΕΝ είναι προσβάσιμη από το διαδίκτυο: έλεγξε την προώθηση στον δρομολογητή προς 
+ · dal programma: 	 · από το πρόγραμμα: 
+ · dalla sua rete escono solo le porte 	 · από το δίκτυό του βγαίνουν μόνο αυτές οι θύρες: 
+ · Esc interrompe	 · Esc διακόπτει
+ · frequenze RX 	 · συχνότητες RX 
+ · in ascolto: 	 · ακούει στο: 
+ · IN USO	 · ΣΕ ΧΡΗΣΗ
+ · indirizzo 	 · διεύθυνση 
+ · IP esterno 	 · εξωτερική IP 
+ · IP esterno dichiarato dal router: 	 · εξωτερική IP που δηλώνει ο δρομολογητής: 
+ · la sua rete fa uscire solo le porte 	 · το δίκτυό του αφήνει να βγουν μόνο αυτές οι θύρες: 
+ · le comunico al broker MQTT	 · τις δηλώνω στον broker MQTT
+ · massimo 	 · το πολύ 
+ · modello non riconosciuto	 · μοντέλο μη αναγνωρισμένο
+ · NON coincide con quello del router: probabile CGNAT o doppio NAT	 · ΔΕΝ ταιριάζει με του δρομολογητή: πιθανότατα CGNAT ή διπλό NAT
+ · offset: passo 	 · μετατόπιση: βήμα 
+ · PCP non riuscito: firewall IPv6 da aprire a mano	 · το PCP απέτυχε: το τείχος προστασίας IPv6 πρέπει να ανοίξει χειροκίνητα
+ · porte 	 · θύρες 
+ · porte NON raggiungibili da internet	 · θύρες ΜΗ προσβάσιμες από το διαδίκτυο
+ · profilo 	 · προφίλ 
+ · QSO iniziato alle 	 · QSO ξεκίνησε στις 
+ · raggiungibili da internet	 · προσβάσιμη από το διαδίκτυο
+ · rete locale 	 · τοπικό δίκτυο 
+ · server: la radio è collegata qui · audio cifrato AES-256	 · διακομιστής: ο πομποδέκτης συνδέεται εδώ · ήχος κρυπτογραφημένος AES-256
+ · SOLO ASCOLTO	 · ΜΟΝΟ ΑΚΡΟΑΣΗ
+ · tu sei in solo ascolto	 · μόνο ακούς
+ · uguale a quello del server: siete sulla stessa rete, provo prima la rete locale	 · ίδια με του διακομιστή: είστε στο ίδιο δίκτυο, δοκιμάζω πρώτα το τοπικό δίκτυο
+ · ultimo uso 	 · τελευταία χρήση 
+ · verifica da internet: 	 · έλεγχος από το διαδίκτυο: 
+ · versione 	 · έκδοση 
+ è aperta sul router ma non è raggiungibile da internet: la chiudo e ne provo un'altra (	 είναι ανοιχτή στον δρομολογητή, αλλά μη προσβάσιμη από το διαδίκτυο: την κλείνω και δοκιμάζω άλλη (
+ è chiusa)	 είναι κλειστή)
+ è pronta: si installa da sola e il programma si riavvia appena finisce la sessione.	 είναι έτοιμη: θα εγκατασταθεί μόνη της και το πρόγραμμα θα επανεκκινήσει μόλις τελειώσει η συνεδρία.
+ è raggiungibile da internet	 προσβάσιμη από το διαδίκτυο
+ è raggiungibile: ora è la porta di controllo del server (la 	 προσβάσιμη: τώρα είναι η θύρα ελέγχου του διακομιστή (η 
+ → il PC server scarta le connessioni: quasi certamente il firewall di Windows sul server (Impostazioni › Rete › «Consenti nel firewall»)	 → ο υπολογιστής του διακομιστή απορρίπτει τις συνδέσεις: σχεδόν σίγουρα το Τείχος προστασίας των Windows στον διακομιστή (Ρυθμίσεις › Δίκτυο › «Να επιτρέπεται στο τείχος προστασίας»)
+(file assente)\n	(λείπει το αρχείο)\n
+(nessuna radio)	(κανένας πομποδέκτης)
+(nessuna)	(κανένα)
+(non leggibile: 	(μη αναγνώσιμο: 
+(protezione disattivata 	(προστασία απενεργοποιημένη 
+(stessa porta del CAT)	(ίδια θύρα με το CAT)
+(stessa porta del PTT)	(ίδια θύρα με το PTT)
+(… solo l'ultima parte: 	(… μόνο το τελευταίο μέρος: 
+) al tentativo 	) στην προσπάθεια 
+) non è scrivibile con il tuo utente: installa la versione nuova a mano	) δεν είναι εγγράψιμος για τον χρήστη σου: εγκατάστησε τη νέα έκδοση χειροκίνητα
+) · Ctrl+Alt+F1..F8 da altri programmi · Esc interrompe	) · Ctrl+Alt+F1..F8 από άλλα προγράμματα · Esc διακόπτει
+) · IP esterno 	) · εξωτερική IP 
+) · le comunico al broker MQTT	) · τις δηλώνω στον broker MQTT
+) · senza server	) · χωρίς διακομιστή
+), non dal router principale: non lo considero	), όχι από τον κύριο δρομολογητή: την αγνοώ
+), non il router che porta a internet: le porte aperte lì non arrivano da fuori. Cerco un altro router UPnP…	), όχι ο δρομολογητής προς το διαδίκτυο: οι θύρες που ανοίγουν εκεί δεν επιτρέπουν είσοδο από έξω. Ψάχνω άλλον δρομολογητή UPnP…
+), non sul router principale	), όχι στον κύριο δρομολογητή
+), questo PC la 	), αυτός ο υπολογιστής 
+): abbinamenti e accessi dal browser sospesi per 15 minuti. I client già abbinati si collegano normalmente.	): η σύζευξη και η πρόσβαση μέσω προγράμματος περιήγησης αποκλείστηκαν για 15 λεπτά. Οι ήδη συζευγμένοι πελάτες συνδέονται κανονικά.
+): chiudi ARCP-890 o un altro programma KNS; il CAT funziona, l'audio no	): κλείσε το ARCP-890 ή άλλο πρόγραμμα KNS· το CAT λειτουργεί, ο ήχος όχι
+): chiudi l'altro programma TCI o cambia porta	): κλείσε το άλλο πρόγραμμα TCI ή άλλαξε θύρα
+): chiudi l'altro rigctld o cambia porta	): κλείσε το άλλο rigctld ή άλλαξε θύρα
+): la trasmissione remota è bloccata per 	): η απομακρυσμένη εκπομπή είναι αποκλεισμένη για 
+): le chiedo al router come porte esterne	): τις ζητώ από τον δρομολογητή ως εξωτερικές θύρες
+): nessuna risposta	): καμία απάντηση
+): restano quelle di prima.	): οι προηγούμενες παραμένουν.
+): se è una VPN, spegnila e riavvia il programma.	): αν είναι VPN, απενεργοποίησέ το και επανεκκίνησε το πρόγραμμα.
+): visto come 	): φαίνεται ως 
+, audio TCP e UDP 	, ήχος TCP και UDP 
+, audio TCP/UDP 	, ήχος TCP/UDP 
+, audio UDP 	, ήχος UDP 
+, da −50 a +50 kHz, rotella del mouse = un passo	, από −50 έως +50 kHz, ροδέλα ποντικιού = ένα βήμα
+, di altre sessioni 	, από άλλες συνεδρίες 
+, doppioni 	, διπλότυπα 
+, identificativo 	, ID 
+, in ritardo 	, καθυστερημένα 
+, internet non raggiungibile)	, το διαδίκτυο δεν είναι προσβάσιμο)
+, inviati 	, εστάλη 
+, oppure attivare UPnP sul router del client (allora apre le porte il client).\n\nDalla stessa rete locale il collegamento funziona comunque.	, ή ενεργοποίησε το UPnP στον δρομολογητή του πελάτη (τότε τις θύρες τις ανοίγει ο πελάτης).\n\nΑπό το ίδιο τοπικό δίκτυο η σύνδεση λειτουργεί ούτως ή άλλως.
+, pronto 	, έτοιμο 
+, PTT spostato su 	, το PTT μεταφέρθηκε σε 
+, verso questo PC 	, προς αυτόν τον υπολογιστή 
+. Attiva l'UPnP sul router principale (di solito 192.168.1.1 o 192.168.0.1), oppure scegli due porte in Impostazioni › PORTE APERTE SUL ROUTER e inoltrale a mano	. Ενεργοποίησε το UPnP στον κύριο δρομολογητή (συνήθως 192.168.1.1 ή 192.168.0.1) ή διάλεξε δύο θύρες στις Ρυθμίσεις › ΘΥΡΕΣ ΑΝΟΙΧΤΕΣ ΣΤΟΝ ΔΡΟΜΟΛΟΓΗΤΗ και προώθησέ τες χειροκίνητα
+. Clic sulla barra del ROS per sbloccare.	. Κάνε κλικ στη γραμμή SWR για ξεκλείδωμα.
+. Indirizzi: 	. Διευθύνσεις: 
+. Per farlo rientrare servirà un nuovo abbinamento.	. Για να μπει ξανά χρειάζεται νέα σύζευξη.
+. Pubblicati su 	. Δημοσιεύτηκε στις 
+. Quando si scollega, il primo che si ricollega prende la radio.	. Όταν αποσυνδεθεί, τον πομποδέκτη τον παίρνει ο πρώτος που επανασυνδέεται.
+. Riprovo da solo tra 30 secondi.	. Θα ξαναδοκιμάσω μόνος μου σε 30 δευτερόλεπτα.
+. Riprovo più tardi, oppure scaricalo dalla pagina.	. Θα ξαναδοκιμάσω αργότερα, ή κατέβασέ την από τη σελίδα.
+. Scaricala dalla pagina delle release.	. Κατέβασέ την από τη σελίδα εκδόσεων.
+. Tabella delle versioni compatibili: Aiuto › Versioni compatibili.	. Πίνακας συμβατών εκδόσεων: Βοήθεια › Συμβατές εκδόσεις.
+/2 senza risposta, riprovo	/2 χωρίς απάντηση, ξαναδοκιμάζω
+/3: router non trovato (	/3: ο δρομολογητής δεν βρέθηκε (
+0,1 kHz in CW	0,1 kHz σε CW
+0.2.2 o precedente	0.2.2 ή παλαιότερη
+1 kHz in fonia	1 kHz σε φωνή
+: aggiunto ai candidati	: προστέθηκε στις υποψήφιες
+: avvio…	: ξεκινά…
+: c'è un operatore alla radio. Clic qui per togliere il blocco.	: υπάρχει χειριστής στον πομποδέκτη. Κάνε κλικ εδώ για να αρθεί ο αποκλεισμός.
+: chiusura non riuscita (	: το κλείσιμο απέτυχε (
+: doppio NAT (davanti c'è un altro router)	: διπλό NAT (υπάρχει άλλος ένας δρομολογητής μπροστά)
+: funziona, ma mancano alcune funzioni nuove. Conviene aggiornarlo alla 	: λειτουργεί, αλλά λείπουν κάποιες νέες λειτουργίες. Καλύτερα να ενημερώσεις σε 
+: già usata da un altro programma di questo PC, torno alle porte automatiche	: χρησιμοποιείται ήδη από άλλο πρόγραμμα σε αυτόν τον υπολογιστή, επιστρέφω στις αυτόματες θύρες
+: il programma può aprire da solo le porte. IP esterno dichiarato dal router: 	: το πρόγραμμα μπορεί να ανοίξει μόνο του τις θύρες. Εξωτερική IP που δηλώνει ο δρομολογητής: 
+: il router non apre porte, uso la porta del PC 	: ο δρομολογητής δεν ανοίγει θύρες, χρησιμοποιώ τη θύρα του υπολογιστή 
+: il router non risponde	: ο δρομολογητής δεν απαντά
+: il router rifiuta tutte le porte	: ο δρομολογητής απορρίπτει όλες τις θύρες
+: IP condiviso dell'operatore (CGNAT)	: κοινόχρηστη IP του παρόχου (CGNAT)
+: la porta 	: θύρα 
+: macro vuota (usa il pulsante Macro…)	: κενή μακροεντολή (χρησιμοποίησε το κουμπί Μακροεντολή…)
+: nessun dato della cascata (controlla porta, velocità, indirizzo e che la porta sia impostata come CI-V)	: δεν υπάρχουν δεδομένα καταρράκτη (έλεγξε θύρα, ταχύτητα, διεύθυνση και ότι η θύρα έχει οριστεί ως CI-V)
+: nessun dato della cascata, la riaccendo	: δεν υπάρχουν δεδομένα καταρράκτη, τον ενεργοποιώ ξανά
+: nessun file assegnato (usa il pulsante File WAV…)	: δεν έχει αντιστοιχιστεί αρχείο (χρησιμοποίησε το κουμπί Αρχεία WAV…)
+: nessun router UPnP, porta non aperta	: κανένας δρομολογητής UPnP, η θύρα δεν άνοιξε
+: nessuna in questo momento. Scegli due porte qui sopra (per esempio 47001 e 47002) e inoltrale sul router verso 	: καμία προς το παρόν. Διάλεξε εδώ πάνω δύο θύρες (για παράδειγμα 47001 και 47002) και προώθησέ τες στον δρομολογητή προς 
+: nessuna porta aperta dopo 	: καμία θύρα δεν άνοιξε μετά από 
+: nome non risolto	: το όνομα δεν επιλύεται
+: non disponibile con questa radio (o non ancora letto)	: μη διαθέσιμο με αυτόν τον πομποδέκτη (ή δεν έχει διαβαστεί ακόμα)
+: panadapter in rete non ancora disponibile	: ο panadapter δικτύου δεν είναι ακόμα διαθέσιμος
+: porta 	: θύρα 
+: porta esterna 	: εξωτερική θύρα 
+: porta TCP 	: θύρα TCP 
+: porta UDP 	: θύρα UDP 
+: propongo le mie porte	: προτείνω τις θύρες μου
+: provo con 	: δοκιμάζω 
+: provo una sola porta (le altre sarebbero bloccate allo stesso modo)	: δοκιμάζω μόνο μία θύρα (οι άλλες θα αποκλείονταν με τον ίδιο τρόπο)
+: riconosciuta come 	: αναγνωρίστηκε ως 
+: rilascia il PTT e riprova.	: άφησε το PTT και δοκίμασε ξανά.
+: ripetitore o nodo mesh in modo router, decoder, router in cascata), 	: αναμεταδότης ή κόμβος mesh σε λειτουργία δρομολογητή, αποκωδικοποιητής, δρομολογητές σε σειρά), 
+: ripetitore, nodo mesh, decoder o router in cascata), quindi le porte non sono state aperte sul router giusto.	: αναμεταδότης, κόμβος mesh, αποκωδικοποιητής ή δρομολογητής σε σειρά), οπότε οι θύρες δεν άνοιξαν στον σωστό δρομολογητή.
+: riprovo le porte	: ξαναδοκιμάζω τις θύρες
+: router senza UPnP, provo la porta locale 	: δρομολογητής χωρίς UPnP, δοκιμάζω την τοπική θύρα 
+: router senza UPnP, uso la porta del PC 	: δρομολογητής χωρίς UPnP, χρησιμοποιώ τη θύρα του υπολογιστή 
+: se il client non entra, si passa al ciclo delle porte con il collegamento inverso	: αν ο πελάτης δεν μπει, περνάμε στον κύκλο θυρών με αντίστροφη σύνδεση
+: serve UPnP, DMZ o un inoltro manuale sul router di questo PC, oppure i due PC sulla stessa rete	: χρειάζεται UPnP, DMZ ή χειροκίνητη προώθηση στον δρομολογητή αυτού του υπολογιστή, ή και οι δύο υπολογιστές στο ίδιο δίκτυο
+: stesso indirizzo 	: ίδια διεύθυνση 
+; le porte IPv6 vanno aperte a mano nel router (firewall IPv6)	; οι θύρες IPv6 πρέπει να ανοίξουν χειροκίνητα στον δρομολογητή (τείχος προστασίας IPv6)
+a cono (mappatura stabile)	κώνος (σταθερή εκχώρηση)
+Abbina	Σύζευξη
+Abbina un altro server	Σύζευξη με άλλον διακομιστή
+Abbina un altro server; quelli già abbinati restano nell'elenco	Σύζευξη με άλλον διακομιστή· οι ήδη συζευγμένοι μένουν στη λίστα
+Abbina un nuovo client	Σύζευξη νέου πελάτη
+Abbinamento	Σύζευξη
+ABBINAMENTO (una sola volta per server)\nIl server mostra un NUMERO DI 10 CIFRE (es. 482 913 0571), valido 10 minuti e una sola volta: il client lo scrive\ne preme «Abbina». Il numero non contiene l'indirizzo del server: il client lo riceve cifrato (AES-256-GCM) dal\nbroker MQTT, quindi per abbinare serve almeno un broker raggiungibile. Il calcolo della chiave dal numero è\nvolutamente lento (qualche secondo sul client) e cambia ogni 10 minuti: provare tutti i numeri non serve.\nLa finestra mostra il dialogo con i broker MQTT e con il server: ▶ inviato, ◀ ricevuto, ✗ errore, ✓ completato.\n«Copia registro» mette il testo negli appunti.\nSERVER ABBINATI (client): ogni server abbinato resta in un elenco con la sua chiave. Nel riquadro del server della\nfinestra principale si sceglie a quale collegarsi (uno solo per volta: scegliendone un altro il collegamento in\ncorso si chiude); «Abbina nuovo…» aggiunge un server. In Impostazioni › Abbinamento si rinomina o si toglie un\nserver.\nCLIENT ABBINATI (server): anche il server tiene un elenco di client, ognuno con la sua chiave; un abbinamento nuovo\nnon toglie gli altri. Si collega un client per volta: un secondo client trova «server occupato» con il nominativo\ndi chi opera e riprova da solo ogni 30 secondi. In Impostazioni › Abbinamento si rinomina un client o gli si\ntoglie l'accesso (chiave cancellata, scollegato subito se è collegato).\nCODICE FISSO DEL SERVER: opzione delle Impostazioni (disattivata all'installazione). Un codice di 12 cifre che vale\nfinché non lo cambi: chi lo riceve si abbina quando vuole, scrivendolo al posto del numero. Comodo ma meno sicuro\ndel numero temporaneo: dallo solo a persone fidate e cambialo se è circolato troppo. Cambiarlo non toglie\nl'accesso ai client già abbinati.\nINDIRIZZI CIFRATI: l'indirizzo IP del server passa solo cifrato sui broker MQTT (abbinamento e riconnessioni) e\nnei codici di riserva; i nomi dei canali MQTT sono impronte che non rivelano nulla.	ΣΥΖΕΥΞΗ (μόνο μία φορά ανά διακομιστή)\nΟ διακομιστής δείχνει έναν 10ΨΗΦΙΟ ΑΡΙΘΜΟ (π.χ. 482 913 0571), που ισχύει 10 λεπτά και μόνο μία φορά: ο πελάτης τον πληκτρολογεί\nκαι πατά «Σύζευξη». Ο αριθμός δεν περιέχει τη διεύθυνση του διακομιστή: ο πελάτης τη λαμβάνει κρυπτογραφημένη (AES-256-GCM) από τον\nbroker MQTT, οπότε για τη σύζευξη χρειάζεται τουλάχιστον ένας προσβάσιμος broker. Ο υπολογισμός του κλειδιού από τον αριθμό είναι\nσκόπιμα αργός (μερικά δευτερόλεπτα στον πελάτη) και αλλάζει κάθε 10 λεπτά: δεν ωφελεί να δοκιμάσεις όλους τους αριθμούς.\nΤο παράθυρο δείχνει τον διάλογο με τους broker MQTT και τον διακομιστή: ▶ εστάλη, ◀ ελήφθη, ✗ σφάλμα, ✓ ολοκληρώθηκε.\nΤο «Αντιγραφή αρχείου καταγραφής» βάζει το κείμενο στο πρόχειρο.\nΣΥΖΕΥΓΜΕΝΟΙ ΔΙΑΚΟΜΙΣΤΕΣ (πελάτης): κάθε συζευγμένος διακομιστής μένει σε λίστα με το δικό του κλειδί. Στο πεδίο διακομιστή του\nκύριου παραθύρου διαλέγεις σε ποιον θα συνδεθείς (έναν τη φορά: η επιλογή άλλου κλείνει\nτην τρέχουσα σύνδεση)· το «Σύζευξη νέου…» προσθέτει διακομιστή. Στις Ρυθμίσεις › Σύζευξη μετονομάζεις ή αφαιρείς\nδιακομιστή.\nΣΥΖΕΥΓΜΕΝΟΙ ΠΕΛΑΤΕΣ (διακομιστής): και ο διακομιστής έχει λίστα πελατών, ο καθένας με το δικό του κλειδί· μια νέα σύζευξη\nδεν αφαιρεί τους άλλους. Συνδέεται ένας πελάτης τη φορά: ένας άλλος πελάτης λαμβάνει «ο διακομιστής είναι απασχολημένος» με το διακριτικό\nαυτού που τον χρησιμοποιεί και ξαναδοκιμάζει μόνος του κάθε 30 δευτερόλεπτα. Στις Ρυθμίσεις › Σύζευξη μετονομάζεις πελάτη ή\nαφαιρείς την πρόσβασή του (κλειδί διαγραμμένο, αποσύνδεση αμέσως αν είναι συνδεδεμένος).\nΣΤΑΘΕΡΟΣ ΚΩΔΙΚΟΣ ΤΟΥ ΔΙΑΚΟΜΙΣΤΗ: επιλογή στις Ρυθμίσεις (απενεργοποιημένη στην εγκατάσταση). Ένας 12ψήφιος κωδικός που ισχύει\nμέχρι να τον αλλάξεις: όποιος τον λάβει κάνει σύζευξη όποτε θέλει, πληκτρολογώντας τον αντί για τον αριθμό. Βολικό, αλλά λιγότερο ασφαλές\nαπό τον προσωρινό αριθμό: δώσε τον μόνο σε άτομα που εμπιστεύεσαι και άλλαξέ τον αν κυκλοφόρησε πολύ. Η αλλαγή δεν αφαιρεί\nτην πρόσβαση των ήδη συζευγμένων πελατών.\nΚΡΥΠΤΟΓΡΑΦΗΜΕΝΕΣ ΔΙΕΥΘΥΝΣΕΙΣ: η διεύθυνση IP του διακομιστή περνά μόνο κρυπτογραφημένη μέσω των broker MQTT (σύζευξη και επανασυνδέσεις) και\nστους εφεδρικούς κωδικούς· τα ονόματα των καναλιών MQTT είναι αποτυπώματα που δεν αποκαλύπτουν τίποτα.
+Abbinamento completato. Da ora il collegamento è automatico.	Η σύζευξη ολοκληρώθηκε. Από εδώ και πέρα η σύνδεση γίνεται αυτόματα.
+Abbinamento completato: il client è stato aggiunto all'elenco. Da ora il collegamento è automatico.	Η σύζευξη ολοκληρώθηκε: ο πελάτης προστέθηκε στη λίστα. Από εδώ και πέρα η σύνδεση γίνεται αυτόματα.
+Abbinamento con l'altro PC	Σύζευξη με τον άλλον υπολογιστή
+abbinamento da 	σύζευξη από 
+ABBINAMENTO E REGISTRI	ΣΥΖΕΥΞΗ ΚΑΙ ΑΡΧΕΙΑ ΚΑΤΑΓΡΑΦΗΣ
+Abbinamento in corso…	Σύζευξη σε εξέλιξη…
+Abbinamento non riuscito dopo il ciclo delle porte (vedi il registro).	Η σύζευξη απέτυχε μετά τον κύκλο θυρών (δες το αρχείο καταγραφής).
+abbinamento precedente	προηγούμενη σύζευξη
+Abbina…	Σύζευξη…
+ACCESSO DAL BROWSER	ΠΡΟΣΒΑΣΗ ΜΕΣΩ ΠΡΟΓΡΑΜΜΑΤΟΣ ΠΕΡΙΗΓΗΣΗΣ
+ACCESSO DAL BROWSER (SERVER)	ΠΡΟΣΒΑΣΗ ΜΕΣΩ ΠΡΟΓΡΑΜΜΑΤΟΣ ΠΕΡΙΗΓΗΣΗΣ (ΔΙΑΚΟΜΙΣΤΗΣ)
+ACCESSO DAL BROWSER (server, dalla 0.3.1)\nImpostazioni › Accesso dal browser: il server serve una pagina HTTPS (porta 8443) per telefono, tablet e PC, senza\ninstallare niente. Si entra con il codice fisso del server: il codice non passa in rete (sfida e risposta).\nLa pagina «Trova il server» (Impostazioni › «Salva la pagina…», da tenere come file sul telefono o sul PC) chiede\nl'indirizzo ai broker MQTT con il codice fisso: arriva cifrato insieme all'impronta del certificato. Prova prima\nla VPN, poi la rete di casa, poi l'IP pubblico. Da fuori casa serve una VPN (Tailscale, WireGuard…) o la porta\naperta sul router; dietro CGNAT solo la VPN. La prima volta il browser avvisa del certificato fatto dal server:\nsi confronta l'impronta e si accetta (iPhone: si installa il certificato come profilo). Il browser compare\nnell'elenco dei client come «Browser»: lì si sceglie se può trasmettere. Un operatore per volta, come sempre.	ΠΡΟΣΒΑΣΗ ΜΕΣΩ ΠΡΟΓΡΑΜΜΑΤΟΣ ΠΕΡΙΗΓΗΣΗΣ (διακομιστής, από 0.3.1)\nΡυθμίσεις › Πρόσβαση μέσω προγράμματος περιήγησης: ο διακομιστής προσφέρει σελίδα HTTPS (θύρα 8443) για κινητό, tablet και υπολογιστή, χωρίς\nνα εγκαταστήσεις τίποτα. Συνδέεσαι με τον σταθερό κωδικό του διακομιστή: ο κωδικός δεν περνά από το δίκτυο (πρόκληση και απάντηση).\nΗ σελίδα «Εύρεση διακομιστή» (Ρυθμίσεις › «Αποθήκευση σελίδας…», φυλάγεται ως αρχείο στο κινητό ή στον υπολογιστή) ζητά\nαπό τους broker MQTT τη διεύθυνση με τον σταθερό κωδικό: φτάνει κρυπτογραφημένη μαζί με το αποτύπωμα του πιστοποιητικού. Δοκιμάζει πρώτα\nτο VPN, μετά το οικιακό δίκτυο, μετά τη δημόσια IP. Εκτός σπιτιού χρειάζεται VPN (Tailscale, WireGuard…) ή η θύρα\nανοιχτή στον δρομολογητή· πίσω από CGNAT μόνο VPN. Την πρώτη φορά το πρόγραμμα περιήγησης προειδοποιεί για το πιστοποιητικό που έφτιαξε ο διακομιστής:\nσυγκρίνεις το αποτύπωμα και αποδέχεσαι (iPhone: εγκατάστησε το πιστοποιητικό ως προφίλ). Το πρόγραμμα περιήγησης εμφανίζεται\nστη λίστα πελατών ως «Πρόγραμμα περιήγησης»: εκεί επιλέγεις αν μπορεί να εκπέμπει. Ένας χειριστής τη φορά, όπως πάντα.
+Accesso dal browser: pagina web HTTPS della stazione (si entra con il codice fisso)	Πρόσβαση μέσω προγράμματος περιήγησης: ιστοσελίδα HTTPS του σταθμού (είσοδος με τον σταθερό κωδικό)
+accesso rifiutato (nome utente o password): riprovo	η πρόσβαση απορρίφθηκε (όνομα χρήστη ή κωδικός): ξαναδοκιμάζω
+accesso rifiutato dalla radio (sessione precedente ancora aperta?): mi ricollego	ο πομποδέκτης αρνήθηκε την πρόσβαση (η προηγούμενη συνεδρία είναι ακόμα ανοιχτή;): επανασυνδέομαι
+accesso rifiutato, riprovo come 	η πρόσβαση απορρίφθηκε, ξαναδοκιμάζω ως 
+accesso riuscito	η πρόσβαση δόθηκε
+Accetta nuovi client con il codice fisso del server	Αποδοχή νέων πελατών με τον σταθερό κωδικό του διακομιστή
+AGC: veloce, medio, lento	AGC: γρήγορο, μεσαίο, αργό
+Aggiorna adesso	Ενημέρωση τώρα
+AGGIORNAMENTI AUTOMATICI (dalla 0.3.2)\nSe la release è più nuova, il programma scarica il pacchetto adatto a questo PC, ne controlla dimensione e impronta\nSHA-256 e si riavvia nella versione nuova, solo quando non c'è una sessione in corso e non si trasmette: con la\nsessione aperta la versione nuova resta pronta e si installa appena finisce. Il server riparte da solo con le stesse\nimpostazioni; impostazioni, chiavi, abbinamenti e registri non si toccano.\nSi aggiornano da soli: Setup e zip di Windows, tar.gz portatili (Linux, Raspberry Pi, Alpine), AppImage,\nIP-TRX-CTRL.app sul Mac (in Applicazioni o in un'altra cartella scrivibile).\nNON si aggiornano da soli i pacchetti di sistema .deb, .rpm, Arch e Slackware (installati da root in /opt): compare\nsolo la riga della versione nuova; si installa il pacchetto nuovo con lo stesso comando della prima volta.\nCon gli aggiornamenti automatici spenti (Impostazioni › Finestra principale) resta la riga in alto con «Aggiorna\nadesso». La 0.3.0 e la 0.3.1 non si aggiornano da sole: la 0.3.2 si installa a mano una volta.	ΑΥΤΟΜΑΤΕΣ ΕΝΗΜΕΡΩΣΕΙΣ (από 0.3.2)\nΑν η έκδοση είναι νεότερη, το πρόγραμμα κατεβάζει το πακέτο που ταιριάζει σε αυτόν τον υπολογιστή, ελέγχει μέγεθος και αποτύπωμα SHA-256\nκαι επανεκκινεί στη νέα έκδοση μόνο όταν δεν υπάρχει συνεδρία σε εξέλιξη και δεν γίνεται εκπομπή: με\nανοιχτή συνεδρία η νέα έκδοση περιμένει έτοιμη και εγκαθίσταται μόλις αυτή τελειώσει. Ο διακομιστής επανεκκινεί μόνος του με τις ίδιες\nρυθμίσεις· ρυθμίσεις, κλειδιά, συζεύξεις και αρχεία καταγραφής μένουν ανέγγιχτα.\nΕνημερώνονται μόνα τους: Windows Setup και zip, φορητά tar.gz (Linux, Raspberry Pi, Alpine), AppImage,\nIP-TRX-CTRL.app σε Mac (στις Εφαρμογές ή σε άλλον εγγράψιμο φάκελο).\nΔΕΝ ενημερώνονται μόνα τους: τα πακέτα συστήματος .deb, .rpm, Arch και Slackware (εγκατεστημένα από τον root στο /opt): εμφανίζεται μόνο\nη γραμμή της νέας έκδοσης· το νέο πακέτο εγκαθίσταται με την ίδια εντολή όπως την πρώτη φορά.\nΜε τις αυτόματες ενημερώσεις απενεργοποιημένες (Ρυθμίσεις › Κύριο παράθυρο) μένει πάνω η γραμμή με το «Ενημέρωση\nτώρα». Οι 0.3.0 και 0.3.1 δεν ενημερώνονται μόνες τους: η 0.3.2 εγκαθίσταται χειροκίνητα μία φορά.
+Aggiornamenti automatici non disponibili su questo PC: 	Οι αυτόματες ενημερώσεις δεν είναι διαθέσιμες σε αυτόν τον υπολογιστή: 
+Aggiornamenti automatici: scarica e installa da solo la versione nuova e riavvia il programma, solo quando non c'è una sessione in corso e non si trasmette	Αυτόματες ενημερώσεις: κατεβάζει και εγκαθιστά μόνο του τη νέα έκδοση και επανεκκινεί το πρόγραμμα μόνο όταν δεν υπάρχει συνεδρία σε εξέλιξη και δεν γίνεται εκπομπή
+aggiornamento	ενημέρωση
+Aggiornamento a 	Ενημέρωση σε 
+alcune porte risultavano raggiungibili ma la connessione non è riuscita: controlla il firewall di Windows su entrambi i PC	κάποιες θύρες ήταν προσβάσιμες, αλλά η σύνδεση απέτυχε: έλεγξε το Τείχος προστασίας των Windows και στους δύο υπολογιστές
+All'UPnP non risponde il router che porta a internet ma un altro apparecchio della rete (	Στο UPnP δεν απαντά ο δρομολογητής προς το διαδίκτυο, αλλά άλλη συσκευή του δικτύου (
+All'UPnP risponde un altro apparecchio della rete (	Άλλη συσκευή του δικτύου απαντά στο UPnP (
+ALSA non disponibile: 	Το ALSA δεν είναι διαθέσιμο: 
+ALSA: formato 8 kHz non accettato da 	ALSA: η μορφή 8 kHz δεν γίνεται δεκτή από 
+ALSA: impossibile aprire 	ALSA: δεν μπορεί να ανοίξει 
+Altoparlante (dalla radio)	Ηχείο (από τον πομποδέκτη)
+Altri client e pagine web possono collegarsi in solo ascolto mentre un operatore usa la radio (fino a 8)	Άλλοι πελάτες και ιστοσελίδες μπορούν να συνδεθούν μόνο για ακρόαση όσο ένας χειριστής χρησιμοποιεί τον πομποδέκτη (έως 8)
+amministratore	διαχειριστής
+Anche con la barra spaziatrice	Και με το πλήκτρο διαστήματος
+Annulla	Άκυρο
+Apertura porte sul router…	Ανοίγω θύρες στον δρομολογητή…
+Apri cartella dati	Άνοιγμα φακέλου δεδομένων
+Apri il filtro della radio in CW	Άνοιγμα του φίλτρου του πομποδέκτη σε CW
+Apri la pagina	Άνοιγμα σελίδας
+Apri la pagina delle segnalazioni	Άνοιγμα σελίδας αναφοράς σφαλμάτων
+Apri la porta anche sul router (UPnP): accesso da internet senza VPN	Άνοιγμα της θύρας και στον δρομολογητή (UPnP): πρόσβαση από το διαδίκτυο χωρίς VPN
+Ascolto F	Ακρόαση F
+Attenuatore: ogni clic passa al valore successivo che la radio accetta, poi spento	Εξασθενητής: κάθε κλικ πηγαίνει στην επόμενη τιμή που δέχεται ο πομποδέκτης, μετά κλειστό
+Attiva il TCI nel programma della radio (ExpertSDR: Opzioni › TCI, porta 40001 di serie; Thetis: Setup › Network › TCI). Dal TCI arrivano frequenze, modo, split, potenza, S-meter, potenza in uscita e ROS; il PTT «CAT» diventa il PTT TCI. Con l'audio TCI l'audio di ricezione e trasmissione passa dal WebSocket, senza schede né cavi.	Ενεργοποίησε το TCI στο πρόγραμμα του πομποδέκτη (ExpertSDR: Options › TCI, προεπιλεγμένη θύρα 40001· Thetis: Setup › Network › TCI). Μέσω TCI έρχονται συχνότητα, τρόπος, split, ισχύς, S-meter, ισχύς εξόδου και SWR· το PTT «CAT» γίνεται PTT TCI. Με ήχο TCI ο ήχος λήψης και εκπομπής περνά μέσω WebSocket, χωρίς κάρτες ήχου ή καλώδια.
+Attiva il VOX: il PTT parte da solo quando parli e si rilascia dopo la tenuta. Resta attivo finché non lo spegni; alla riapertura del programma è spento. Usa la cuffia. Soglia e tenuta in Impostazioni.	Ενεργοποίησε το VOX: το PTT ενεργοποιείται μόνο του όταν μιλάς και απελευθερώνεται μετά τον χρόνο διατήρησης. Μένει ενεργό μέχρι να το απενεργοποιήσεις· όταν ξανανοίξεις το πρόγραμμα είναι απενεργοποιημένο. Χρησιμοποίησε ακουστικά. Κατώφλι και διατήρηση στις Ρυθμίσεις.
+Attiva UPnP almeno su uno dei due router (meglio su tutti e due), controlla che il server sia acceso, poi riavvia il programma. Ogni giro è scritto nel registro sessioni.log (Impostazioni › Apri cartella dati). Guida: Aiuto › Porte e collegamento.	Ενεργοποίησε το UPnP σε τουλάχιστον έναν από τους δύο δρομολογητές (καλύτερα και στους δύο), έλεγξε ότι ο διακομιστής είναι αναμμένος και μετά επανεκκίνησε το πρόγραμμα. Κάθε γύρος γράφεται στο αρχείο sessioni.log (Ρυθμίσεις › Άνοιγμα φακέλου δεδομένων). Οδηγός: Βοήθεια › Θύρες και σύνδεση.
+attivo	ενεργό
+Attivo sulla porta 	Ενεργό στη θύρα 
+AUDIO\nSempre 8 kHz, 16 bit mono, cifrato AES-256-GCM.	ΗΧΟΣ\nΠάντα 8 kHz, 16 bit μονοφωνικός, κρυπτογραφημένος με AES-256-GCM.
+Audio (TCP e UDP)	Ήχος (TCP και UDP)
+Audio dal client · verso la radio	Ήχος από τον πελάτη · προς τον πομποδέκτη
+Audio dal programma (il programma lo usa come USCITA)	Ήχος από το πρόγραμμα (το πρόγραμμα τον χρησιμοποιεί ως ΕΞΟΔΟ)
+Audio della radio via TCI (niente schede audio né cavi virtuali sul server)	Ήχος του πομποδέκτη μέσω TCI (χωρίς κάρτες ήχου ή εικονικά καλώδια στον διακομιστή)
+Audio della radio · verso il client	Ήχος του πομποδέκτη · προς τον πελάτη
+AUDIO OPUS (dalla 0.3.6)\nTra due programmi 0.3.6 o successivi l'audio viaggia compresso con Opus (16 kbit/s, voce a 8 kHz) invece che PCM:\nmeno banda, correzione degli errori (FEC) e riempimento dei buchi quando un pacchetto si perde. Con versioni\nprecedenti e con la pagina web resta PCM a 8 kHz; non c'è niente da impostare.	ΗΧΟΣ OPUS (από 0.3.6)\nΑνάμεσα σε δύο προγράμματα 0.3.6 ή νεότερα ο ήχος περνά συμπιεσμένος με Opus (16 kbit/s, φωνή στα 8 kHz) αντί για PCM:\nμικρότερο εύρος ζώνης, διόρθωση σφαλμάτων (FEC) και συμπλήρωση κενών όταν χάνεται πακέτο. Με παλαιότερες\nεκδόσεις και με την ιστοσελίδα μένει PCM στα 8 kHz· δεν χρειάζεται καμία ρύθμιση.
+Audio verso il programma (il programma lo usa come INGRESSO)	Ήχος προς το πρόγραμμα (το πρόγραμμα τον χρησιμοποιεί ως ΕΙΣΟΔΟ)
+AUDIO · 8 kHz, 16 bit mono · modalità condivisa	ΗΧΟΣ · 8 kHz, 16 bit μονοφωνικός · κοινόχρηστη λειτουργία
+automatico	αυτόματο
+Avvio…	Εκκίνηση…
+Avviso da ROS	Προειδοποίηση SWR
+BANDE, PASSO E MEMORIE (dalla 0.3.0)\nBande da 160 m a 70 cm: un clic porta all'ultima frequenza usata su quella banda. Passo di sintonia da 1 Hz a\n25 kHz con ◀ ▶ (anche la rotella sopra i pulsanti). Memorie: «Salva…» le mette in questo PC oppure sul server,\ncomuni a tutti i client; «Vai» (o doppio clic) le richiama.	ΖΩΝΕΣ, ΒΗΜΑΤΑ ΚΑΙ ΜΝΗΜΕΣ (από 0.3.0)\nΖώνες από 160 m έως 70 cm: ένα κλικ πηγαίνει στην τελευταία συχνότητα που χρησιμοποιήθηκε στη ζώνη. Βήμα συντονισμού από 1 Hz έως\n25 kHz με ◀ ▶ (και η ροδέλα του ποντικιού πάνω στα κουμπιά). Μνήμες: το «Αποθήκευση…» τις βάζει σε αυτόν τον υπολογιστή ή στον διακομιστή,\nκοινές για όλους τους πελάτες· το «Μετάβαση» (ή διπλό κλικ) τις ανακαλεί.
+Benvenuto in IP-TRX-CTRL	Καλώς ήρθες στο IP-TRX-CTRL
+Blocco da ROS	Αποκλεισμός SWR
+Blu	Μπλε
+blu	μπλε
+Boost oltre soglia %	Ενίσχυση πάνω από το κατώφλι %
+Brevi note tra chi opera e chi ascolta (anche dalla pagina web): «sono sui 40 m in FT8 fino alle 16:30», «dopo il net posso prenderla io?». Restano sul server per un'ora.	Σύντομες σημειώσεις ανάμεσα σε αυτόν που χειρίζεται και σε αυτούς που ακούν (και από την ιστοσελίδα): «είμαι στα 40 m FT8 μέχρι τις 16:30», «μπορώ να πάρω μετά τον κύκλο;». Μένουν στον διακομιστή για μία ώρα.
+Broker MQTT (uno per riga, host:porta)	Broker MQTT (ένας ανά γραμμή, host:θύρα)
+c'è un operatore alla radio (trasmissione remota bloccata ancora 	υπάρχει χειριστής στον πομποδέκτη (η απομακρυσμένη εκπομπή είναι ακόμα αποκλεισμένη για 
+C'è una sessione in corso: aggiornando, il programma si riavvia e il collegamento si interrompe per qualche secondo. Aggiorno adesso?	Υπάρχει συνεδρία σε εξέλιξη: με την ενημέρωση το πρόγραμμα επανεκκινεί και η σύνδεση διακόπτεται για λίγα δευτερόλεπτα. Ενημέρωση τώρα;
+Cambia codice	Αλλαγή κωδικού
+cambio scheda…	αλλάζω κάρτες ήχου…
+Cartella	Φάκελος
+CAT (keyer della radio, send_morse)	CAT (το κλειδί του πομποδέκτη, send_morse)
+CAT del server non disponibile	Το CAT του διακομιστή δεν είναι διαθέσιμο
+CAT non risponde: 	Το CAT δεν απαντά: 
+CAT ok · rigctld	CAT OK · rigctld
+CAT ok · TCI	CAT OK · TCI
+CAT VIA TCI (ExpertSDR, Thetis e altri SDR)\nImpostazioni › Radio (server) › Collegamento CAT: «TCI», con indirizzo e porta del programma della radio (di serie\n127.0.0.1 e 40001). Frequenze, modo, split, potenza, S-meter, potenza in uscita e ROS arrivano dal TCI; il PTT\n«CAT» diventa il PTT TCI e il testo CW parte con il keyer del programma della radio. Con «Audio della radio via\nTCI» anche l'audio di ricezione e trasmissione passa dal TCI: niente schede audio né cavi virtuali sul server.\nI programmi digitali del client funzionano come con Hamlib. Il pitch CW non arriva dal TCI: va regolato uguale\nnel programma e nella radio.\nFonti usate per il protocollo (confrontate tra loro; dove non concordano il programma legge i dati di ogni blocco):\n- Hamlib TCI Audio Sidechannel Protocol: intestazione audio di 64 byte, formati, TX_CHRONO\n  https://raw.githubusercontent.com/jfrancis42/hamlib-tci-sidecar/HEAD/PROTOCOL.md\n- JTDX, interfaccia TCI: tipi di flusso e comandi vfo, modulation, trx, split_enable, drive\n  https://deepwiki.com/jtdx-project/jtdx/4.1-tci-transceiver-interface\n- PE5JW, panoramica del protocollo TCI: comandi audio, sensori (rx_smeter, tx_sensors) e differenze tra programmi\n  https://github.com/pe5jw/tci-protocol-overview	CAT ΜΕΣΩ TCI (ExpertSDR, Thetis και άλλα SDR)\nΡυθμίσεις › Πομποδέκτης (διακομιστής) › Σύνδεση CAT: «TCI», με διεύθυνση και θύρα του προγράμματος του πομποδέκτη (προεπιλογή\n127.0.0.1 και 40001). Συχνότητα, τρόπος, split, ισχύς, S-meter, ισχύς εξόδου και SWR έρχονται μέσω TCI· το PTT\n«CAT» γίνεται PTT TCI και το κείμενο CW βγαίνει με το κλειδί του προγράμματος του πομποδέκτη. Με το «Ήχος του πομποδέκτη μέσω\nTCI» και ο ήχος λήψης και εκπομπής περνά μέσω TCI: χωρίς κάρτες ήχου ή εικονικά καλώδια στον διακομιστή.\nΤα ψηφιακά προγράμματα του πελάτη λειτουργούν όπως με το Hamlib. Ο τόνος CW δεν έρχεται μέσω TCI: ρύθμισέ τον ίδιο\nστο πρόγραμμα και στον πομποδέκτη.\nΠηγές του πρωτοκόλλου (συγκρίθηκαν μεταξύ τους· όπου διαφωνούν, το πρόγραμμα διαβάζει τα δεδομένα σε κάθε μπλοκ):\n- Hamlib TCI Audio Sidechannel Protocol: κεφαλίδα ήχου 64 byte, μορφές, TX_CHRONO\n  https://raw.githubusercontent.com/jfrancis42/hamlib-tci-sidecar/HEAD/PROTOCOL.md\n- JTDX, διεπαφή TCI: τύποι ροών και οι εντολές vfo, modulation, trx, split_enable, drive\n  https://deepwiki.com/jtdx-project/jtdx/4.1-tci-transceiver-interface\n- PE5JW, επισκόπηση του πρωτοκόλλου TCI: εντολές ήχου, αισθητήρες (rx_smeter, tx_sensors) και διαφορές μεταξύ προγραμμάτων\n  https://github.com/pe5jw/tci-protocol-overview
+CAVI creato il cavo virtuale 	ΚΑΛΩΔΙΑ δημιούργησε το εικονικό καλώδιο 
+cavi IP-TRX-CTRL RX (il programma ascolta da «Monitor of IP-TRX-CTRL RX») e TX (il programma trasmette su «IP-TRX-CTRL TX»)	καλώδια IP-TRX-CTRL RX (το πρόγραμμα ακούει από το «Monitor of IP-TRX-CTRL RX») και TX (το πρόγραμμα εκπέμπει στο «IP-TRX-CTRL TX»)
+CAVI pactl non disponibile: 	ΚΑΛΩΔΙΑ το pactl δεν είναι διαθέσιμο: 
+Cerco il server…	Αναζήτηση διακομιστή…
+CGNAT o doppio NAT	CGNAT ή διπλό NAT
+Chi ascolta sente anche l'operatore che trasmette (utile per i net; non nei modi dati e in CW)	Όσοι ακούν ακούν και τον χειριστή που εκπέμπει (χρήσιμο σε κύκλους· όχι σε ψηφιακούς τρόπους και CW)
+Chiaro	Ανοιχτό
+chiaro	ανοιχτό
+Chiedi al router di aprire le porte IPv6 con PCP (RFC 6887)	Ζήτα από τον δρομολογητή να ανοίξει τις θύρες IPv6 με PCP (RFC 6887)
+Chiudi	Κλείσιμο
+Chiudi le Impostazioni: si apre la finestra con il numero di abbinamento per il nuovo client. I client già abbinati restano.	Κλείσε τις Ρυθμίσεις: ανοίγει το παράθυρο με τον αριθμό σύζευξης για τον νέο πελάτη. Οι ήδη συζευγμένοι πελάτες παραμένουν.
+Chiudi le Impostazioni: si apre la finestra per il numero del nuovo server.	Κλείσε τις Ρυθμίσεις: ανοίγει το παράθυρο για τον αριθμό του νέου διακομιστή.
+Ci sono altre schede di rete attive (	Υπάρχουν άλλες ενεργές κάρτες δικτύου (
+Ciclo delle porte: giro 	Κύκλος θυρών: γύρος 
+Classico	Κλασικό
+Clic = sintonia sul punto · rotella = un passo di sintonia · linea rossa = frequenza di ricezione, fascia chiara = filtro	Κλικ = συντονισμός εκεί · ροδέλα = ένα βήμα συντονισμού · κόκκινη γραμμή = συχνότητα λήψης, ανοιχτή ζώνη = φίλτρο
+Clic su un segnale nel campo del pitch = pitch su quel segnale · fuori dal pitch = finestra di decodifica in più · F1..F8 mandano le macro CW anche da questa scheda	Κλικ σε σήμα στην περιοχή του τόνου = τόνος σε εκείνο το σήμα · εκτός τόνου = επιπλέον παράθυρο αποκωδικοποίησης · τα F1..F8 στέλνουν τις μακροεντολές CW και από αυτή την καρτέλα
+CLIENT\ncomando la radio da remoto	ΠΕΛΑΤΗΣ\nχειρίζομαι τον πομποδέκτη από απόσταση
+CLIENT (OPERATORE REMOTO)	ΠΕΛΑΤΗΣ (ΑΠΟΜΑΚΡΥΣΜΕΝΟΣ ΧΕΙΡΙΣΤΗΣ)
+Client (operatore remoto)	Πελάτης (απομακρυσμένος χειριστής)
+Client abbinati (ognuno con la sua chiave; si collega uno per volta, gli altri trovano il server occupato)	Συζευγμένοι πελάτες (ο καθένας με το κλειδί του· συνδέεται ένας τη φορά, οι άλλοι βρίσκουν τον διακομιστή απασχολημένο)
+CLIENT DIRETTO\nradio in rete (Icom, Kenwood), senza server	ΑΜΕΣΟΣ ΠΕΛΑΤΗΣ\nπομποδέκτης στο δίκτυο (Icom, Kenwood), χωρίς διακομιστή
+Client diretto (radio Icom o Kenwood in rete, senza server)	Άμεσος πελάτης (πομποδέκτης Icom ή Kenwood στο δίκτυο, χωρίς διακομιστή)
+Client diretto: dopo il riavvio apri le Impostazioni e scrivi indirizzo, utente e password della radio Icom nel riquadro «Radio Icom in rete».	Άμεσος πελάτης: μετά την επανεκκίνηση άνοιξε τις Ρυθμίσεις και γράψε στο πεδίο «Πομποδέκτης Icom στο δίκτυο» τη διεύθυνση, τον χρήστη και τον κωδικό του πομποδέκτη Icom.
+codice 	κωδικός 
+Codice accettato, mi collego…	Ο κωδικός έγινε δεκτός, συνδέομαι…
+Codice di abbinamento errato.	Λάθος κωδικός σύζευξης.
+Codice di riserva: il punto d'incontro non risponde, dettalo al client	Εφεδρικός κωδικός: το σημείο συνάντησης δεν απαντά, διάβασέ τον στον πελάτη
+codice fisso	σταθερός κωδικός
+Codice fisso del server, sempre valido: 	Σταθερός κωδικός του διακομιστή, πάντα έγκυρος: 
+Codice non valido: controlla di averlo scritto bene.	Μη έγκυρος κωδικός: έλεγξε ότι τον πληκτρολόγησες σωστά.
+Codice sbagliato.	Λάθος κωδικός.
+Collegamento	Σύνδεση
+collegamento a 	σύνδεση με 
+Collegamento CAT	Σύνδεση CAT
+collegamento chiuso durante lo scambio	η σύνδεση έκλεισε κατά την ανταλλαγή
+collegamento diretto	άμεση σύνδεση
+Collegamento diretto IPv6 quando entrambi i PC hanno IPv6 (passa anche il CGNAT)	Άμεση σύνδεση IPv6 όταν και οι δύο υπολογιστές έχουν IPv6 (περνά και από CGNAT)
+Collegamento interrotto, riconnessione…	Η σύνδεση χάθηκε, επανασυνδέομαι…
+Collegato	Συνδέθηκε
+collegato a 	συνδέθηκε με 
+collegato al TS-890S 	συνδέθηκε με TS-890S 
+Collegato alla radio (diretto)	Συνδέθηκε με τον πομποδέκτη (άμεσα)
+Collegato da	Συνδέθηκε από
+Colori	Χρώματα
+COMANDI DELLA RADIO (dalla 0.3.0)\nNR, NB, NOTCH (notch automatico ANF), COMP (compressore della radio): acceso/spento. ATT e PRE: ogni clic passa al\nvalore successivo che la radio accetta, poi spento. AGC: veloce, medio, lento. SQL: squelch 0-100 %. Strumenti\nALC e Po accanto al ROS. Sono comandi standard di Hamlib: un pulsante grigio = la radio non lo fornisce.\nCon il CAT via TCI funzionano NR, NB, NOTCH e SQL.	ΕΝΤΟΛΕΣ ΠΟΜΠΟΔΕΚΤΗ (από 0.3.0)\nNR, NB, NOTCH (αυτόματο notch ANF), COMP (συμπιεστής του πομποδέκτη): ενεργό/ανενεργό. ATT και PRE: κάθε κλικ πηγαίνει στην\nεπόμενη τιμή που δέχεται ο πομποδέκτης, μετά κλειστό. AGC: γρήγορο, μεσαίο, αργό. SQL: squelch 0-100 %. Όργανα\nALC και Po δίπλα στο SWR. Είναι τυπικές εντολές Hamlib: γκρι κουμπί = ο πομποδέκτης δεν το προσφέρει.\nΜε CAT μέσω TCI λειτουργούν τα NR, NB, NOTCH και SQL.
+Comandi della radio (NR, NB, Notch, ATT, preamplificatore, AGC, compressore, squelch)	Εντολές πομποδέκτη (NR, NB, Notch, ATT, προενισχυτής, AGC, συμπιεστής, squelch)
+Comando non riuscito: 	Η εντολή απέτυχε: 
+Compressore 	Συμπιεστής 
+Compressore del microfono della radio (COMP)	Συμπιεστής μικροφώνου του πομποδέκτη (COMP)
+Compressore del microfono della radio (Hamlib COMP)	Συμπιεστής μικροφώνου του πομποδέκτη (Hamlib COMP)
+Compressore off	Συμπιεστής κλειστός
+Con IPv6 non c'è NAT: il server ascolta anche sul suo indirizzo IPv6 con le stesse porte e il client prova prima quello. Se il router non ha PCP, le due porte vanno permesse nel firewall IPv6 del router per questo PC; altrimenti si resta su IPv4 senza perdere tempo.	Με IPv6 δεν υπάρχει NAT: ο διακομιστής ακούει και στη διεύθυνση IPv6 του με τις ίδιες θύρες και ο πελάτης τη δοκιμάζει πρώτη. Αν ο δρομολογητής δεν έχει PCP, οι δύο θύρες πρέπει να επιτραπούν στο τείχος προστασίας IPv6 του δρομολογητή για αυτόν τον υπολογιστή· αλλιώς μένει IPv4, χωρίς απώλεια χρόνου.
+Conferma di amministratore annullata: la regola del firewall non è stata aggiunta.	Η επιβεβαίωση διαχειριστή ακυρώθηκε: ο κανόνας του τείχους προστασίας δεν προστέθηκε.
+connessione rifiutata (nessun programma in ascolto su quella porta)	η σύνδεση απορρίφθηκε (κανένα πρόγραμμα δεν ακούει σε αυτή τη θύρα)
+Connetti	Σύνδεση
+Consenti nel firewall di Windows	Να επιτρέπεται στο Τείχος προστασίας των Windows
+Continua	Συνέχεια
+Contrasto	Αντίθεση
+Controlla se su GitHub c'è una versione nuova (all'avvio e ogni 6 ore)	Έλεγχος στο GitHub για νέα έκδοση (κατά την εκκίνηση και κάθε 6 ώρες)
+Controllo (TCP)	Έλεγχος (TCP)
+Copia codice	Αντιγραφή κωδικού
+Copia l'elenco	Αντιγραφή λίστας
+Copia nominativo	Αντιγραφή διακριτικού
+Copia numero	Αντιγραφή αριθμού
+Copia registro	Αντιγραφή αρχείου καταγραφής
+Corrispondente	Ανταποκριτής
+Cosa è successo, quando, cosa ti aspettavi (facoltativo)	Τι συνέβη, πότε, τι περίμενες (προαιρετικό)
+CTS (contatto con RTS)	CTS (επαφή με RTS)
+CW KEYER · 8 macro di testo	ΧΕΙΡΙΣΜΟΣ CW · 8 μακροεντολές κειμένου
+CW non trasmesso: 	Το CW δεν εστάλη: 
+CW · cascata e decodifica	CW · καταρράκτης και αποκωδικοποίηση
+Da fuori casa questo server non è raggiungibile	Αυτός ο διακομιστής δεν είναι προσβάσιμος εκτός σπιτιού
+Dal browser di telefono, tablet o PC, senza installare niente. La pagina «Trova il server» (si salva qui sotto e si tiene come file) chiede l'indirizzo ai broker MQTT con il codice fisso: arriva cifrato. Da fuori casa il browser raggiunge il server con una VPN (Tailscale, WireGuard…) o con la porta aperta sul router; dietro CGNAT solo con la VPN. La prima volta il browser avvisa del certificato: si confronta l'impronta e si accetta. Sulla rete di casa la pagina si scarica anche da https://<indirizzo del server>:<porta>/trova-server.html.	Από το πρόγραμμα περιήγησης σε κινητό, tablet ή υπολογιστή, χωρίς να εγκαταστήσεις τίποτα. Η σελίδα «Εύρεση διακομιστή» (αποθηκεύεται παρακάτω και φυλάγεται ως αρχείο) ζητά από τους broker MQTT τη διεύθυνση με τον σταθερό κωδικό: φτάνει κρυπτογραφημένη. Εκτός σπιτιού το πρόγραμμα περιήγησης φτάνει στον διακομιστή μέσω VPN (Tailscale, WireGuard…) ή με τη θύρα ανοιχτή στον δρομολογητή· πίσω από CGNAT μόνο με VPN. Την πρώτη φορά το πρόγραμμα περιήγησης προειδοποιεί για το πιστοποιητικό: σύγκρινε το αποτύπωμα και αποδέξου. Στο οικιακό δίκτυο η σελίδα μπορεί επίσης να κατέβει από το https://<διεύθυνση διακομιστή>:<θύρα>/trova-server.html.
+dal client	από τον πελάτη
+dal server	από τον διακομιστή
+Dalla pagina web non si scambiano i ruoli.	Από την ιστοσελίδα δεν γίνεται ανταλλαγή ρόλων.
+dBFS · tenuta	dBFS · διατήρηση
+DCD (contatto con DTR)	DCD (επαφή με DTR)
+Decodifica	Αποκωδικοποίηση
+Decodifica · 	Αποκωδικοποίηση · 
+DeepCW (rete neurale)	DeepCW (νευρωνικό δίκτυο)
+DeepCW non disponibile: 	Το DeepCW δεν είναι διαθέσιμο: 
+DeepCW: rete neurale (modello di deepcw-engine, basato su DeepCW di VE3NEA), legge il CW anche sotto il rumore; la larghezza diventa il campo della sintonia fine automatica. Classico: il decodificatore a soglia delle versioni precedenti (usa velocità e soglia).	DeepCW: νευρωνικό δίκτυο (μοντέλο από το deepcw-engine, βασισμένο στο DeepCW του VE3NEA), διαβάζει CW ακόμα και κάτω από τον θόρυβο· το εύρος γίνεται το διάστημα του αυτόματου λεπτού συντονισμού. Κλασικό: ο αποκωδικοποιητής κατωφλίου των προηγούμενων εκδόσεων (χρησιμοποιεί ταχύτητα και κατώφλι).
+del server	του διακομιστή
+Destinazione: radio remota, tramite il server (come in locale)	Προορισμός: απομακρυσμένος πομποδέκτης, μέσω του διακομιστή (σαν τοπικός)
+Detta questo numero a chi usa il client. Vale 10 minuti e una sola volta; non contiene l'indirizzo del server, che il client riceve cifrato. Dopo l'abbinamento chiavi, porte e riconnessioni sono automatiche.	Διάβασε αυτόν τον αριθμό σε αυτόν που χρησιμοποιεί τον πελάτη. Ισχύει 10 λεπτά και μόνο μία φορά· δεν περιέχει τη διεύθυνση του διακομιστή, την οποία ο πελάτης λαμβάνει κρυπτογραφημένη. Μετά τη σύζευξη, κλειδιά, θύρες και επανασυνδέσεις γίνονται αυτόματα.
+DIALOGO CON IL SERVER MQTT	ΔΙΑΛΟΓΟΣ ΜΕ ΤΟΝ ΔΙΑΚΟΜΙΣΤΗ MQTT
+Dichiaro che userò il programma per attività radioamatoriale, nel rispetto della mia licenza.	Δηλώνω ότι χρησιμοποιώ το πρόγραμμα για ραδιοερασιτεχνική δραστηριότητα σύμφωνα με την άδειά μου.
+DIGITALE 	ΨΗΦΙΑΚΑ 
+DIGITALE audio avviato con pacat/parec	ΨΗΦΙΑΚΟΣ ήχος ξεκίνησε με pacat/parec
+DIGITALE audio avviato: 	ΨΗΦΙΑΚΟΣ ήχος ξεκίνησε: 
+DIRETTO	ΑΜΕΣΑ
+disattivato	απενεργοποιημένο
+Disattivi la protezione ROS? Con il ROS alto la radio continuerà a trasmettere e lo stadio finale potrebbe danneggiarsi.	Απενεργοποίηση της προστασίας SWR; Με υψηλό SWR ο πομποδέκτης συνεχίζει να εκπέμπει και το τελικό στάδιο μπορεί να καταστραφεί.
+Display X11 non raggiungibile	Η οθόνη X11 δεν είναι προσβάσιμη
+Dispositivo MIDI	Συσκευή MIDI
+dopo 	μετά από 
+dove	όπου
+DSR (contatto con DTR)	DSR (επαφή με DTR)
+Elimina	Διαγραφή
+Elimino la memoria «	Διαγράφω τη μνήμη «
+errore di rete 	σφάλμα δικτύου 
+Errore di rete: 	Σφάλμα δικτύου: 
+ERRORI E REGISTRI\nImpostazioni › «Apri cartella dati»: errori.log (errori imprevisti) e sessioni.log (collegamenti e abbinamento).\nWindows: %APPDATA%\IP-TRX-CTRL · Linux, Raspberry Pi e macOS: ~/.config/IP-TRX-CTRL	ΣΦΑΛΜΑΤΑ ΚΑΙ ΑΡΧΕΙΑ ΚΑΤΑΓΡΑΦΗΣ\nΡυθμίσεις › «Άνοιγμα φακέλου δεδομένων»: errori.log (απρόσμενα σφάλματα) και sessioni.log (συνδέσεις και σύζευξη).\nWindows: %APPDATA%\IP-TRX-CTRL · Linux, Raspberry Pi και macOS: ~/.config/IP-TRX-CTRL
+es. 482 913 0571  oppure  4829 1305 7712	π.χ. 482 913 0571  ή  4829 1305 7712
+Esporta ADIF…	Εξαγωγή ADIF…
+Esporta chiavi e registro per le autorità	Εξαγωγή κλειδιών και αρχείου καταγραφής για τις αρχές
+Esporta chiavi per le autorità	Εξαγωγή κλειδιών για τις αρχές
+Esporta il registro (ADIF)	Εξαγωγή ημερολογίου σταθμού (ADIF)
+Fatto: il firewall di Windows ora consente le connessioni in arrivo a IP-TRX-CTRL su tutte le reti.	Έγινε: το Τείχος προστασίας των Windows επιτρέπει τώρα τις εισερχόμενες συνδέσεις προς το IP-TRX-CTRL σε όλα τα δίκτυα.
+File esportato. Conservalo in un luogo sicuro: chi lo possiede può decifrare il traffico.	Το αρχείο εξήχθη. Φύλαξέ το με ασφάλεια: όποιος το έχει μπορεί να αποκρυπτογραφήσει την κίνηση.
+File WAV	Αρχεία WAV
+File WAV…	Αρχεία WAV…
+filtrata: escono solo le porte 	φιλτραρισμένο: βγαίνουν μόνο αυτές οι θύρες: 
+filtrata: non esce nessuna delle porte provate	φιλτραρισμένο: καμία από τις θύρες που δοκιμάστηκαν δεν βγαίνει
+filtro	φίλτρο
+Filtro radio: 	Φίλτρο πομποδέκτη: 
+Filtro radio: —	Φίλτρο πομποδέκτη: —
+FINESTRA PRINCIPALE	ΚΥΡΙΟ ΠΑΡΑΘΥΡΟ
+FINESTRA PRINCIPALE (dalla 0.3.0)\nPiù piccola: tre colonne in alto (radio · strumenti e PTT · l'altro PC), panadapter se attivo, schede in basso\n(Keyer, CW in modo CW, Audio, Collegamento). Reti, metodo PTT e schede audio del server sono riquadri richiudibili.\nBande, passo, comandi della radio, memorie, ALC, panadapter e controllo della versione nuova si nascondono da\nImpostazioni › Finestra principale.	ΚΥΡΙΟ ΠΑΡΑΘΥΡΟ (από 0.3.0)\nΜικρότερο: τρεις στήλες πάνω (πομποδέκτης · όργανα και PTT · ο άλλος υπολογιστής), panadapter αν είναι ενεργός, καρτέλες κάτω\n(Χειρισμός, CW σε τρόπο CW, Ήχος, Σύνδεση). Δίκτυο, μέθοδος PTT και κάρτες ήχου του διακομιστή είναι πεδία που συμπτύσσονται.\nΖώνες, βήματα, εντολές πομποδέκτη, μνήμες, ALC, panadapter και έλεγχος νέας έκδοσης μπορούν να κρυφτούν στις\nΡυθμίσεις › Κύριο παράθυρο.
+FIREWALL regola non aggiunta (codice 	Ο κανόνας ΤΕΙΧΟΥΣ ΠΡΟΣΤΑΣΙΑΣ δεν προστέθηκε (κωδικός 
+frequenza	συχνότητα
+Frequenza della radio non disponibile: la memoria si salva con la radio collegata.	Η συχνότητα του πομποδέκτη δεν είναι διαθέσιμη: η μνήμη αποθηκεύεται με συνδεδεμένο πομποδέκτη.
+Frequenza fuori dal campo dello scopio della radio	Η συχνότητα είναι εκτός του εύρους της οθόνης του πομποδέκτη
+FUNZIONI DELLA 0.3.7 (prese da remoteAudio, PiRO, rustyrig, rigcontrol e CAESAR)\n- VOX (client): pulsante «VOX» accanto al PTT. Il PTT parte da solo quando parli e si rilascia dopo la tenuta.\n  Si accende solo con il pulsante ed è spento a ogni avvio. Soglia e tenuta in Impostazioni › VOX, squelch\n  vocale e registrazione. Serve la cuffia.\n- NR neurale (client): scheda Audio › «NR neurale». Rete neurale HamNoise (di e04, la stessa di PiRO) addestrata\n  su segnali HF, con un modello per la fonia (SSB, AM, FM) e uno per il CW; nei modi dati non agisce. Il valore\n  25-100 % dice quanto filtrare: con segnali deboli un valore più basso lascia passare più segnale. ~60 ms di ritardo.\n- Squelch vocale (client): scheda Audio › «Squelch vocale». In SSB, AM e FM toglie il fruscio tra un intervento e\n  l'altro: apre quando riconosce una voce, non con portanti, toni CW o scariche. Nessuna soglia da regolare.\n- Registrazione: scheda Audio › «● Registra» salva un WAV (8 kHz) con ricezione e trasmissione nella cartella\n  «registrazioni»; con l'opzione «Registra l'audio di ogni QSO» parte da sola quando scrivi un nominativo nel\n  Registro e si chiude con «Registra», con il nominativo nel nome del file.\n- Note: scheda «Note». Brevi messaggi tra chi opera e chi ascolta, anche dalla pagina web; restano un'ora.\n- Ascolto della trasmissione: chi è in solo ascolto sente anche l'operatore quando trasmette (net); si toglie in\n  Impostazioni › Sicurezza in trasmissione (server). Non nei modi dati e in CW.\n- Bitrate Opus: da 8 a 32 kbit/s in Impostazioni (16 di serie).\n- IPv6 diretto: se server e client hanno IPv6 pubblico il client prova prima IPv6 (niente NAT, passa il CGNAT).\n  Il server chiede al router con PCP di lasciar passare le sue porte; senza PCP vanno permesse a mano nel firewall\n  IPv6 del router. Se IPv6 non risponde si resta su IPv4.\n- Server senza finestra: «IP-TRX-CTRL --senza-finestra» avvia il server con le impostazioni salvate (Raspberry Pi\n  senza schermo). Con il pacchetto .deb: sudo systemctl enable --now ip-trx-ctrl-server@NOMEUTENTE\n- WinKeyer per i programmi di log (client): Impostazioni › WinKeyer. N1MM, DXLog, TR4W, Win-Test, QLog vedono un\n  WinKeyer e il loro CW parte dalla radio. Windows: coppia di porte com0com; Linux e Mac: porta «virtuale».	ΛΕΙΤΟΥΡΓΙΕΣ ΤΗΣ 0.3.7 (από τα remoteAudio, PiRO, rustyrig, rigcontrol και CAESAR)\n- VOX (πελάτης): το κουμπί «VOX» δίπλα στο PTT. Το PTT ενεργοποιείται μόνο του όταν μιλάς και απελευθερώνεται μετά τον χρόνο διατήρησης.\n  Ενεργοποιείται μόνο με το κουμπί και είναι κλειστό σε κάθε εκκίνηση. Κατώφλι και διατήρηση στις Ρυθμίσεις › VOX, squelch\n  φωνής και εγγραφή. Χρειάζονται ακουστικά.\n- Νευρωνικό NR (πελάτης): καρτέλα Ήχος › «Νευρωνικό NR». Νευρωνικό δίκτυο HamNoise (από τον e04, το ίδιο με το PiRO) εκπαιδευμένο\n  σε σήματα HF, με ένα μοντέλο για φωνή (SSB, AM, FM) και ένα για CW· στους ψηφιακούς τρόπους δεν κάνει τίποτα. Η τιμή\n  25-100 % δείχνει πόσο φιλτράρει: με ασθενή σήματα μια μικρότερη τιμή αφήνει να περάσει περισσότερο σήμα. ~60 ms καθυστέρηση.\n- Squelch φωνής (πελάτης): καρτέλα Ήχος › «Squelch φωνής». Σε SSB, AM και FM αφαιρεί το σφύριγμα ανάμεσα σε δύο εκπομπές:\n  ανοίγει όταν αναγνωρίσει φωνή, όχι σε φέροντα, τόνους CW ή θόρυβο. Κανένα κατώφλι για ρύθμιση.\n- Εγγραφή: καρτέλα Ήχος › «● Εγγραφή» αποθηκεύει ένα WAV (8 kHz) με λήψη και εκπομπή στον φάκελο\n  «registrazioni»· με την επιλογή «Εγγραφή του ήχου κάθε QSO» ξεκινά μόνη της όταν γράφεις διακριτικό στο\n  Ημερολόγιο και σταματά με το «Καταχώριση», με το διακριτικό στο όνομα του αρχείου.\n- Σημειώσεις: καρτέλα «Σημειώσεις». Σύντομα μηνύματα ανάμεσα σε αυτόν που χειρίζεται και σε αυτούς που ακούν, και από την ιστοσελίδα· μένουν μία ώρα.\n- Ακρόαση εκπομπής: όσοι μόνο ακούν ακούν και τον χειριστή όταν εκπέμπει (κύκλοι)· απενεργοποιείται στις\n  Ρυθμίσεις › Ασφάλεια εκπομπής (διακομιστής). Όχι σε ψηφιακούς τρόπους και CW.\n- Ρυθμός bit Opus: από 8 έως 32 kbit/s στις Ρυθμίσεις (16 προεπιλογή).\n- Άμεσο IPv6: αν διακομιστής και πελάτης έχουν δημόσιο IPv6, ο πελάτης δοκιμάζει πρώτα IPv6 (χωρίς NAT, περνά από CGNAT).\n  Ο διακομιστής ζητά από τον δρομολογητή με PCP να αφήσει να περάσουν οι θύρες του· χωρίς PCP πρέπει να επιτραπούν χειροκίνητα στο\n  τείχος προστασίας IPv6 του δρομολογητή. Αν το IPv6 δεν απαντά, μένει IPv4.\n- Διακομιστής χωρίς παράθυρο: «IP-TRX-CTRL --senza-finestra» ξεκινά τον διακομιστή με τις αποθηκευμένες ρυθμίσεις (Raspberry Pi χωρίς οθόνη).\n  Με το πακέτο .deb: sudo systemctl enable --now ip-trx-ctrl-server@ΟΝΟΜΑΧΡΗΣΤΗ\n- WinKeyer για προγράμματα ημερολογίου (πελάτης): Ρυθμίσεις › WinKeyer. Τα N1MM, DXLog, TR4W, Win-Test, QLog βλέπουν\n  ένα WinKeyer και το CW τους βγαίνει από τον πομποδέκτη. Windows: ζεύγος θυρών com0com· Linux και Mac: «εικονική» θύρα.
+Genero un codice fisso nuovo? Quello attuale smette subito di valere; i client già abbinati restano.	Δημιουργία νέου σταθερού κωδικού; Ο τρέχων παύει αμέσως να ισχύει· οι ήδη συζευγμένοι πελάτες παραμένουν.
+Giù di un passo (anche la rotella sul pulsante)	Ένα βήμα κάτω (και η ροδέλα του ποντικιού στο κουμπί)
+Guadagno TX della radio	Απολαβή TX του πομποδέκτη
+Hamlib (porta seriale o rete)	Hamlib (σειριακή θύρα ή δίκτυο)
+Hamlib non incluso: imposta il percorso di rigctld.exe nelle Impostazioni.	Το Hamlib δεν περιλαμβάνεται: όρισε τη διαδρομή του rigctld.exe στις Ρυθμίσεις.
+Hamlib non trovato: installalo con «brew install hamlib» oppure imposta il percorso di rigctld.	Το Hamlib δεν βρέθηκε: εγκατάστησέ το με «brew install hamlib», ή όρισε τη διαδρομή του rigctld.
+Ho capito	Κατάλαβα
+I client che si abbinano con il codice fisso partono in solo ascolto	Οι πελάτες που κάνουν σύζευξη με τον σταθερό κωδικό ξεκινούν μόνο με ακρόαση
+i VFO	τα VFO
+Icom in rete · 	Icom στο δίκτυο · 
+Icom in rete: attendo il collegamento alla radio	Icom στο δίκτυο: περιμένω τη σύνδεση με τον πομποδέκτη
+ICOM LAN la radio risponde all'indirizzo CI-V 	ICOM LAN ο πομποδέκτης απαντά στη διεύθυνση CI-V 
+Icom LAN · audio della radio	Icom LAN · ήχος του πομποδέκτη
+Il browser parte in solo ascolto (poi si abilita nell'elenco dei client)	Το πρόγραμμα περιήγησης ξεκινά μόνο με ακρόαση (ενεργοποιείται μετά στη λίστα πελατών)
+Il CAT passa dal TCI: il panadapter usa il flusso IQ del programma della radio (ExpertSDR, Thetis…), senza altre impostazioni.	Το CAT περνά μέσω TCI: ο panadapter χρησιμοποιεί τη ροή IQ του προγράμματος του πομποδέκτη (ExpertSDR, Thetis…), χωρίς άλλες ρυθμίσεις.
+il client	ο πελάτης
+Il client funziona lo stesso se il server ha le porte aperte; senza UPnP però non può proporre le sue porte quando quelle del server non bastano.\n\n	Ο πελάτης λειτουργεί ούτως ή άλλως αν ο διακομιστής έχει ανοιχτές θύρες· χωρίς UPnP όμως δεν μπορεί να προτείνει δικές του θύρες όταν αυτές του διακομιστή δεν πετυχαίνουν.\n\n
+Il client ha cambiato le schede audio: ingresso «	Ο πελάτης άλλαξε κάρτες ήχου: είσοδος «
+Il client le propone al server per il collegamento inverso (il server si collega a questo PC).	Ο πελάτης τις προτείνει στον διακομιστή για την αντίστροφη σύνδεση (ο διακομιστής συνδέεται σε αυτόν τον υπολογιστή).
+il codice di abbinamento non corrisponde	ο κωδικός σύζευξης δεν ταιριάζει
+Il codice fisso (12 cifre) vale finché non lo cambi o non disattivi l'opzione: chi lo riceve si abbina quando vuole, anche dopo giorni, e poi entra nell'elenco dei client. È comodo ma meno sicuro del numero temporaneo: chi lo scopre può abbinarsi. Dallo solo a persone fidate, cambialo se è circolato troppo e togli dall'elenco i client che non devono più entrare. Cambiare il codice non toglie l'accesso ai client già abbinati.	Ο σταθερός κωδικός (12 ψηφία) ισχύει μέχρι να τον αλλάξεις ή να απενεργοποιήσεις την επιλογή: όποιος τον λάβει κάνει σύζευξη όποτε θέλει, ακόμα και μέρες μετά, και τότε μπαίνει στη λίστα πελατών. Βολικό, αλλά λιγότερο ασφαλές από τον προσωρινό αριθμό: όποιος τον βρει μπορεί να κάνει σύζευξη. Δώσε τον μόνο σε άτομα που εμπιστεύεσαι, άλλαξέ τον αν κυκλοφόρησε πολύ και αφαίρεσε από τη λίστα τους πελάτες που δεν πρέπει πια να μπαίνουν. Η αλλαγή του κωδικού δεν αφαιρεί την πρόσβαση των ήδη συζευγμένων πελατών.
+Il comando non è partito.	Η εντολή δεν ξεκίνησε.
+Il controllo legge la pagina pubblica delle release (api.github.com) e scarica il pacchetto da GitHub, senza account: GitHub vede l'indirizzo IP di chi chiede, come per qualunque pagina web. Nient'altro viene mandato. Impostazioni, chiavi e abbinamenti non si toccano.	Ο έλεγχος διαβάζει τη δημόσια σελίδα εκδόσεων (api.github.com) και κατεβάζει το πακέτο από το GitHub, χωρίς λογαριασμό: το GitHub βλέπει τη διεύθυνση IP αυτού που ρωτά, όπως σε κάθε ιστοσελίδα. Δεν στέλνεται τίποτε άλλο. Ρυθμίσεις, κλειδιά και συζεύξεις μένουν ανέγγιχτα.
+Il dettaglio è nel registro sessioni.log (Impostazioni › Apri cartella dati). Guida: Aiuto › Porte e collegamento.	Λεπτομέρειες στο αρχείο sessioni.log (Ρυθμίσεις › Άνοιγμα φακέλου δεδομένων). Οδηγός: Βοήθεια › Θύρες και σύνδεση.
+Il firewall non ha accettato la regola: prova da Sicurezza di Windows › Firewall e protezione rete › Consenti app attraverso il firewall.	Το τείχος προστασίας δεν δέχτηκε τον κανόνα: δοκίμασε από Ασφάλεια των Windows › Τείχος προστασίας και προστασία δικτύου › Να επιτρέπεται μια εφαρμογή μέσω του τείχους προστασίας.
+Il LED verde «UPnP» in alto lampeggia finché il router continua a rispondere (controllo ogni 60 secondi).	Η πράσινη λυχνία «UPnP» πάνω αναβοσβήνει όσο ο δρομολογητής απαντά (έλεγχος κάθε 60 δευτερόλεπτα).
+Il manipolatore è su questo PC e manda al server i tempi del tasto, come il tasto verticale sulla seriale: il server li ripete con il ritardo fisso impostato qui sopra. Con il tasto in modo tastiera i tasti Ctrl non servono ad altro in questa finestra. Anche nella pagina web funzionano il modo tastiera e il MIDI (Chrome, Edge).	Το κλειδί είναι σε αυτόν τον υπολογιστή και στέλνει τους χρόνους χειρισμού στον διακομιστή, σαν ίσιο κλειδί στη σειριακή θύρα: ο διακομιστής τους επαναλαμβάνει με τη σταθερή καθυστέρηση που ορίστηκε παραπάνω. Με το κλειδί σε λειτουργία πληκτρολογίου, τα πλήκτρα Ctrl δεν κάνουν τίποτε άλλο σε αυτό το παράθυρο. Και στην ιστοσελίδα λειτουργούν η λειτουργία πληκτρολογίου και το MIDI (Chrome, Edge).
+Il mio locatore	Ο εντοπιστής μου
+Il numero è scaduto (vale 10 minuti): premi Riprova per averne uno nuovo.	Ο αριθμός έληξε (ισχύει 10 λεπτά): πάτησε Επανάληψη για να πάρεις νέο.
+Il peer ha rifiutato lo scambio dei ruoli.	Ο ανταποκριτής αρνήθηκε την ανταλλαγή ρόλων.
+Il programma continua a riprovare da solo. Intanto puoi chiedere a chi sta al server il codice di riserva.	Το πρόγραμμα συνεχίζει να δοκιμάζει μόνο του. Στο μεταξύ μπορείς να ζητήσεις τον εφεδρικό κωδικό από αυτόν που είναι στον διακομιστή.
+Il programma ha tolto il PTT	Το πρόγραμμα απελευθέρωσε το PTT
+Il programma si riavvia con il nuovo ruolo.	Το πρόγραμμα επανεκκινεί με τον νέο ρόλο.
+Il rapporto raccoglie versione, sistema, impostazioni principali (senza chiavi né codici) e gli ultimi registri errori.log e sessioni.log. Gli indirizzi IP pubblici diventano [IP-1], [IP-2]…; restano solo gli indirizzi di rete locale. Prima di allegarlo puoi aprirlo e leggerlo.	Η αναφορά συγκεντρώνει έκδοση, σύστημα, κύριες ρυθμίσεις (χωρίς κλειδιά ή κωδικούς) και τα τελευταία αρχεία errori.log και sessioni.log. Οι δημόσιες διευθύνσεις IP γίνονται [IP-1], [IP-2]…· μένουν μόνο οι διευθύνσεις του τοπικού δικτύου. Πριν την επισυνάψεις μπορείς να την ανοίξεις και να τη διαβάσεις.
+Il registro si apre con il pulsante «Registro» in alto. Frequenza, banda, modo e orari si prendono dalla radio; il file ADIF esportato va bene per LoTW, QRZ e Club Log. Porta 2237 = quella di WSJT-X: se WSJT-X è aperto sullo stesso PC, nel programma di log aggiungi una seconda porta o usa l'inoltro (multicast 224.0.0.1).	Το ημερολόγιο ανοίγει με το κουμπί «Ημερολόγιο» πάνω. Συχνότητα, ζώνη, τρόπος και ώρες λαμβάνονται από τον πομποδέκτη· το αρχείο ADIF που εξάγεται είναι κατάλληλο για LoTW, QRZ και Club Log. Θύρα 2237 = αυτή του WSJT-X: αν το WSJT-X είναι ανοιχτό στον ίδιο υπολογιστή, πρόσθεσε άλλη θύρα στο πρόγραμμα ημερολογίου ή χρησιμοποίησε την προώθηση (multicast 224.0.0.1).
+Il registro viene salvato anche nel log delle sessioni.	Το ημερολόγιο αποθηκεύεται και στο αρχείο καταγραφής της συνεδρίας.
+Il registro è il file registro.adi nella cartella dei dati del programma.	Το ημερολόγιο είναι το αρχείο registro.adi στον φάκελο δεδομένων του προγράμματος.
+Il ROS ha raggiunto 	Το SWR έφτασε 
+il router del server non accetta altre porte	ο δρομολογητής του διακομιστή δεν δέχεται άλλες θύρες
+Il router di questo PC non risponde con UPnP, quindi le porte non sono state aperte.	Ο δρομολογητής αυτού του υπολογιστή δεν απαντά στο UPnP, οπότε οι θύρες δεν άνοιξαν.
+il router di questo PC non risponde con UPnP: uso porte del PC, che funzionano solo con DMZ o inoltro manuale. Per inoltrarle a mano scegli due porte fisse in Impostazioni › PORTE APERTE SUL ROUTER	ο δρομολογητής αυτού του υπολογιστή δεν απαντά στο UPnP: χρησιμοποιώ τις θύρες του υπολογιστή, που λειτουργούν μόνο με DMZ ή χειροκίνητη προώθηση. Για να τις προωθήσεις χειροκίνητα, διάλεξε δύο σταθερές θύρες στις Ρυθμίσεις › ΘΥΡΕΣ ΑΝΟΙΧΤΕΣ ΣΤΟΝ ΔΡΟΜΟΛΟΓΗΤΗ
+Il router ha accettato le porte con UPnP, ma da internet non si entra	Ο δρομολογητής δέχτηκε τις θύρες με UPnP, αλλά από το διαδίκτυο δεν μπαίνει κανείς
+il router non ha aperto la nuova porta audio (	ο δρομολογητής δεν άνοιξε τη νέα θύρα ήχου (
+il router non ha aperto porte raggiungibili da internet (	ο δρομολογητής δεν άνοιξε καμία θύρα προσβάσιμη από το διαδίκτυο (
+il router non può aprire la porta (in uso o politica)	ο δρομολογητής δεν μπορεί να ανοίξει τη θύρα (σε χρήση ή πολιτική)
+il router non risponde a PCP	ο δρομολογητής δεν απαντά στο PCP
+il router non risponde con UPnP (	ο δρομολογητής δεν απαντά στο UPnP (
+il router non risponde più a UPnP: ricomincio la ricerca	ο δρομολογητής δεν απαντά πια στο UPnP: ξεκινώ την αναζήτηση από την αρχή
+il router rifiuta le porte con 	ο δρομολογητής απορρίπτει τις θύρες με 
+Il router risponde con 	Ο δρομολογητής απαντά με 
+il server	ο διακομιστής
+Il server ha tolto il PTT	Ο διακομιστής απελευθέρωσε το PTT
+Il server le usa al posto delle porte automatiche, che cambiano a ogni avvio.	Ο διακομιστής τις χρησιμοποιεί αντί για τις αυτόματες θύρες, που αλλάζουν σε κάθε εκκίνηση.
+Il server sta preparando l'accesso: riprova tra qualche secondo.	Ο διακομιστής ετοιμάζει την πρόσβαση: ξαναδοκίμασε σε λίγα δευτερόλεπτα.
+il server ti ha impostato in solo ascolto	ο διακομιστής σε έβαλε μόνο σε ακρόαση
+Il server userà porte locali: vanno bene dalla stessa rete locale, oppure da fuori con una DMZ o un inoltro manuale sul router.\n\n	Ο διακομιστής θα χρησιμοποιήσει τοπικές θύρες: λειτουργούν από το ίδιο τοπικό δίκτυο ή από έξω με DMZ ή χειροκίνητη προώθηση στον δρομολογητή.\n\n
+il server è dietro CGNAT o un firewall e il router di questo PC non apre porte con UPnP	ο διακομιστής είναι πίσω από CGNAT ή τείχος προστασίας και ο δρομολογητής αυτού του υπολογιστή δεν ανοίγει θύρες με UPnP
+il server è dietro CGNAT o un firewall e nemmeno le porte di questo PC sono raggiungibili da internet (anche qui CGNAT o firewall)	ο διακομιστής είναι πίσω από CGNAT ή τείχος προστασίας και ούτε οι θύρες αυτού του υπολογιστή είναι προσβάσιμες από το διαδίκτυο (κι εδώ CGNAT ή τείχος προστασίας)
+Il server è occupato: è collegato 	Ο διακομιστής είναι απασχολημένος, συνδεδεμένος χειριστής: 
+Il tuo operatore sembra usare il CGNAT: il server potrebbe non essere raggiungibile da internet.	Ο πάροχός σου φαίνεται να χρησιμοποιεί CGNAT: ο διακομιστής ίσως να μην είναι προσβάσιμος από το διαδίκτυο.
+Impossibile aprire l'ingresso audio	Δεν μπορεί να ανοίξει η είσοδος ήχου
+Impossibile aprire l'uscita audio	Δεν μπορεί να ανοίξει η έξοδος ήχου
+Imposta	Ορισμός
+Impostazioni	Ρυθμίσεις
+Impronta dell'abbinamento	Αποτύπωμα σύζευξης
+in ascolto su HTTPS porta 	ακούει στη θύρα HTTPS 
+in ascolto su ws://127.0.0.1:	ακούει στο ws://127.0.0.1:
+In attesa dei dati del panadapter…	Περιμένω δεδομένα panadapter…
+In attesa del client	Περιμένω τον πελάτη
+In attesa del client…	Περιμένω τον πελάτη…
+In attesa dell'abbinamento	Περιμένω τη σύζευξη
+In avvio…	Ξεκινά…
+In questo PC	Σε αυτόν τον υπολογιστή
+In SSB gli stessi tasti tornano messaggi WAV	Σε SSB τα ίδια πλήκτρα γίνονται ξανά μηνύματα WAV
+In SSB, AM e FM toglie il fruscio tra un intervento e l'altro: apre solo quando sente una voce, non con portanti o scariche.	Σε SSB, AM και FM αφαιρεί το σφύριγμα ανάμεσα σε δύο εκπομπές: ανοίγει μόνο όταν ακούει φωνή, όχι σε φέροντα ή θόρυβο.
+IN TRASMISSIONE	ΕΚΠΟΜΠΗ
+In trasmissione da 	Εκπέμπει από 
+In trasmissione non cambio 	Κατά την εκπομπή δεν αλλάζω 
+Indirizzo	Διεύθυνση
+indirizzo annunciato dalla radio	διεύθυνση που δηλώνει ο πομποδέκτης
+Indirizzo del programma della radio (TCI)	Διεύθυνση του προγράμματος του πομποδέκτη (TCI)
+indirizzo dell'IC-7300	Διεύθυνση του IC-7300
+indirizzo dell'IC-7300MK2	Διεύθυνση του IC-7300MK2
+Indirizzo della radio	Διεύθυνση του πομποδέκτη
+indirizzo di fabbrica	εργοστασιακή διεύθυνση
+indirizzo pubblico	δημόσια διεύθυνση
+Informazioni e licenze	Πληροφορίες και άδειες
+Ingresso del PTT	Είσοδος PTT
+Ingresso del tasto CW	Είσοδος κλειδιού CW
+ingresso seriale	σειριακή είσοδος
+Ingresso: audio RX della radio (va al client)	Είσοδος: ήχος RX του πομποδέκτη (πηγαίνει στον πελάτη)
+Inserisci il nominativo.	Γράψε το διακριτικό.
+installato come Flatpak: per aggiornarlo scarica il file .flatpak nuovo dalla pagina delle versioni e installalo con «flatpak install --user ./IP-TRX-CTRL-…flatpak» (o aprilo con un doppio clic)	εγκατεστημένο ως Flatpak: για ενημέρωση κατέβασε το νέο αρχείο .flatpak από τη σελίδα εκδόσεων και εγκατάστησέ το με «flatpak install --user ./IP-TRX-CTRL-…flatpak» (ή άνοιξέ το με διπλό κλικ)
+installato con il gestore dei pacchetti del sistema: per aggiornarlo installa il pacchetto nuovo allo stesso modo	εγκατεστημένο με τον διαχειριστή πακέτων του συστήματος: για ενημέρωση εγκατάστησε το νέο πακέτο με τον ίδιο τρόπο
+installato con il pacchetto di Slackware: per aggiornarlo scarica il .txz nuovo e installalo da root con «upgradepkg ip-trx-ctrl-…txz»	εγκατεστημένο με το πακέτο Slackware: για ενημέρωση κατέβασε το νέο .txz και εγκατάστησέ το ως root με «upgradepkg ip-trx-ctrl-…txz»
+Installazione di IP-TRX-CTRL 	Εγκατάσταση του IP-TRX-CTRL 
+Intensità	Ένταση
+Intensità cascata	Ένταση του καταρράκτη
+Interrotto	Διακόπηκε
+Inverti ruoli	Ανταλλαγή ρόλων
+Invia	Αποστολή
+Invio ai programmi di log spento: si accende in Impostazioni › REGISTRO DEI QSO.	Η αποστολή σε προγράμματα ημερολογίου είναι απενεργοποιημένη: ενεργοποίησέ τη στις Ρυθμίσεις › ΗΜΕΡΟΛΟΓΙΟ QSO.
+Invio CW (testo delle macro dal client)	Αποστολή CW (κείμενο μακροεντολής από τον πελάτη)
+IP pubblico non verificabile dai servizi esterni	Η δημόσια IP δεν μπορεί να ελεγχθεί από εξωτερικές υπηρεσίες
+IP pubblico visto da internet: 	Η δημόσια IP δεν μπορεί να ελεγχθεί από εξωτερικές υπηρεσίες 
+IP server	Δημόσια IP όπως φαίνεται από το διαδίκτυο:
+IP-TRX-CTRL abbinamento	Σύζευξη IP-TRX-CTRL
+IP-TRX-CTRL abbinamento client	Σύζευξη πελάτη IP-TRX-CTRL
+IP-TRX-CTRL azzurra	IP-TRX-CTRL γαλάζιο
+IP-TRX-CTRL pagina web	Ιστοσελίδα IP-TRX-CTRL
+IP-TRX-CTRL · prima configurazione	IP-TRX-CTRL · πρώτη ρύθμιση
+IP-TRX-CTRL · protezione ROS	IP-TRX-CTRL · προστασία SWR
+IP-TRX-CTRL · versioni	IP-TRX-CTRL · εκδόσεις
+IP-TRX-CTRL – GUIDA RAPIDA	IP-TRX-CTRL – ΣΥΝΤΟΜΟΣ ΟΔΗΓΟΣ
+IP-TRX-CTRL.app è in una cartella in cui non puoi scrivere (o è ancora dentro il .dmg): spostalo in Applicazioni	Το IP-TRX-CTRL.app είναι σε φάκελο όπου δεν μπορείς να γράψεις (ή ακόμα στο αρχείο .dmg): μετακίνησέ το στις Εφαρμογές
+IPv4 sì (	IPv4 ναι (
+IPv6 solo locale (	IPv6 μόνο τοπικό (
+IPv6 sì (	IPv6 ναι (
+Jitter buffer (pre-riempimento): 	Buffer jitter (προγέμισμα): 
+KEYER (solo client)\nSSB: F1..F8 trasmettono messaggi WAV (pulsante «File WAV…»). Filtro, compressore e volume come in WavPTT.\nCW: F1..F8 trasmettono testi in CW con il keyer interno della radio (pulsante «Macro…»).\nVariabili: {MYCALL} {CALL} {NR} {RST}. Ctrl+Alt+F1..F8 funzionano anche da altri programmi. Esc interrompe.	ΧΕΙΡΙΣΜΟΣ (μόνο πελάτης)\nSSB: τα F1..F8 στέλνουν μηνύματα WAV (κουμπί «Αρχεία WAV…»). Φίλτρο, συμπιεστής και ένταση όπως στο WavPTT.\nCW: τα F1..F8 στέλνουν κείμενα CW με το ενσωματωμένο κλειδί του πομποδέκτη (κουμπί «Μακροεντολή…»).\nΜεταβλητές: {MYCALL} {CALL} {NR} {RST}. Τα Ctrl+Alt+F1..F8 λειτουργούν και από άλλα προγράμματα. Esc διακόπτει.
+keyer della radio via CAT	το κλειδί του πομποδέκτη μέσω CAT
+l'altro PC chiede di tornare a TCP	ο άλλος υπολογιστής ζητά επιστροφή σε TCP
+L'altro PC ha una versione più vecchia	Ο άλλος υπολογιστής έχει παλαιότερη έκδοση
+l'altro PC riceve su UDP	ο άλλος υπολογιστής λαμβάνει σε UDP
+l'operatore si è scollegato: il primo che si ricollega trasmette	ο χειριστής αποσυνδέθηκε: εκπέμπει όποιος επανασυνδεθεί πρώτος
+l'UPnP l'ha dato un altro apparecchio della rete (	το UPnP ήρθε από άλλη συσκευή του δικτύου (
+la cartella del programma (	ο φάκελος του προγράμματος (
+La chiave del server «	Το κλειδί του διακομιστή «
+la frequenza del VFO B	Συχνότητα του VFO B
+la porta CW coincide con quella del CAT (aperta da rigctld): il CW viene inviato via CAT; scegli la seconda porta seriale della radio o un adattatore	Η θύρα CW είναι ίδια με τη θύρα CAT (ανοιχτή από το rigctld): το CW στέλνεται μέσω CAT· διάλεξε την άλλη σειριακή θύρα του πομποδέκτη ή έναν προσαρμογέα
+la radio accetta il collegamento, accesso in corso…	ο πομποδέκτης δέχεται τη σύνδεση, συνδέομαι…
+la radio concede CI-V e audio, apertura dei flussi…	ο πομποδέκτης παραχωρεί CI-V και ήχο, ανοίγω τις ροές…
+la radio ha chiuso i flussi di CI-V e audio	ο πομποδέκτης έκλεισε τις ροές CI-V και ήχου
+la radio ha chiuso il collegamento	ο πομποδέκτης έκλεισε τη σύνδεση
+la radio ha chiuso la sessione: mi ricollego	ο πομποδέκτης έκλεισε τη συνεδρία: επανασυνδέομαι
+la radio ha rifiutato il rinnovo dell'accesso: mi ricollego	ο πομποδέκτης αρνήθηκε την επανασύνδεση: επανασυνδέομαι
+la radio ha tolto CI-V e audio (un altro programma?): mi ricollego	ο πομποδέκτης ανακάλεσε CI-V και ήχο (άλλο πρόγραμμα;): επανασυνδέομαι
+La radio non accetta testo CW via CAT (send_morse)	Ο πομποδέκτης δεν δέχεται κείμενο CW μέσω CAT (send_morse)
+La radio non risponde su nessuna porta: controlla cavo, alimentazione e impostazioni CI-V/CAT.	Ο πομποδέκτης δεν απαντά σε καμία θύρα: έλεγξε καλώδιο, τροφοδοσία και ρυθμίσεις CI-V/CAT.
+la radio rifiuta il collegamento: un altro programma (ARCP-890, wfview…) è già collegato, o KNS è spento nel menu	ο πομποδέκτης απορρίπτει τη σύνδεση: άλλο πρόγραμμα (ARCP-890, wfview…) είναι ήδη συνδεδεμένο ή το KNS είναι απενεργοποιημένο στο μενού
+la radio risponde ma non dà l'identificativo	ο πομποδέκτης απαντά αλλά δεν δηλώνει ID
+la radio risponde, accesso in corso…	ο πομποδέκτης απαντά, συνδέομαι…
+la radio risponde, identificativo 	ο πομποδέκτης απαντά, ID 
+La radio è collegata in rete (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705…; Kenwood TS-890S): niente cavi USB al PC	Ο πομποδέκτης συνδέεται στο δίκτυο (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705…· Kenwood TS-890S): χωρίς καλώδια USB στον υπολογιστή
+la radio è in uso da 	ο πομποδέκτης χρησιμοποιείται από 
+La rete di Windows è impostata come «Pubblica»: Windows blocca le risposte del router. Impostazioni › Rete e Internet › proprietà della rete › scegli «Privata», poi riavvia il programma.	Το δίκτυο των Windows έχει οριστεί ως «Δημόσιο»: τα Windows αποκλείουν τις απαντήσεις του δρομολογητή. Ρυθμίσεις › Δίκτυο και Internet › ιδιότητες δικτύου › διάλεξε «Ιδιωτικό», μετά επανεκκίνησε το πρόγραμμα.
+LAN Icom	Icom LAN
+Larghezza	Εύρος
+Lascia bloccata	Να μείνει αποκλεισμένο
+Latenza	Καθυστέρηση
+Le impostazioni valgono sul server (è lui che misura il ROS e blocca la trasmissione): vengono mandate al server al salvataggio.	Οι ρυθμίσεις ισχύουν στον διακομιστή (αυτός μετρά το SWR και αποκλείει την εκπομπή): στέλνονται στον διακομιστή κατά την αποθήκευση.
+Le impostazioni valgono sul server. Per cambiarle da qui collega il client a un server 0.2.4 o successivo con la radio in funzione.	Οι ρυθμίσεις ισχύουν στον διακομιστή. Για να τις αλλάξεις από εδώ, σύνδεσε τον πελάτη με διακομιστή 0.2.4 ή νεότερο με τον πομποδέκτη αναμμένο.
+Le memorie del server le cambia solo un client che può trasmettere (	Τις μνήμες του διακομιστή μπορεί να τις αλλάξει μόνο πελάτης που επιτρέπεται να εκπέμπει (
+Le parti nuove si possono nascondere per tenere la finestra più piccola.	Τα νέα μέρη μπορούν να κρυφτούν για να μείνει μικρότερο το παράθυρο.
+Leggi dalla radio	Ανάγνωση από τον πομποδέκτη
+Leggo l'elenco delle radio da Hamlib…	Διαβάζω τη λίστα πομποδεκτών από το Hamlib…
+libX11 non disponibile: 	Το libX11 δεν είναι διαθέσιμο: 
+Linux / Raspberry: il programma crea da solo due cavi (IP-TRX-CTRL RX e TX) con pactl.	Linux / Raspberry: το πρόγραμμα δημιουργεί μόνο του δύο καλώδια (IP-TRX-CTRL RX και TX) με το pactl.
+Livello	Στάθμη
+Livello audio ricevuto dal client	Στάθμη ήχου που λαμβάνεται από τον πελάτη
+Livello audio ricevuto dal server	Στάθμη ήχου που λαμβάνεται από τον διακομιστή
+Livello audio ricevuto dalla radio	Στάθμη ήχου που λαμβάνεται από τον πομποδέκτη
+Livello Hamlib per il guadagno TX (es. MICGAIN)	Στάθμη Hamlib της απολαβής TX (π.χ. MICGAIN)
+lo split	split
+Locatore	Εντοπιστής
+Macro CW (F1 – F8)	Μακροεντολές CW (F1 – F8)
+Manda ogni QSO ai programmi di log con il protocollo UDP di WSJT-X (GridTracker, JTAlert, Log4OM, N1MM…)	Αποστολή κάθε QSO σε προγράμματα ημερολογίου με το πρωτόκολλο UDP του WSJT-X (GridTracker, JTAlert, Log4OM, N1MM…)
+manipolatore CW	Κλειδί CW
+Manipolatore iambico, modo A	Ιαμβικό κλειδί, τρόπος A
+Manipolatore iambico, modo B	Ιαμβικό κλειδί, τρόπος B
+Memorie	Μνήμες
+Memorie (di questo PC e del server)	Μνήμες (αυτού του υπολογιστή και του διακομιστή)
+Memorie WAV (F1 – F8)	Μνήμες WAV (F1 – F8)
+messaggio di controllo 	μήνυμα ελέγχου 
+metodo non permesso	μη επιτρεπόμενη μέθοδος
+Metodo PTT e CW	Μέθοδος PTT και CW
+Metti mute	Σίγαση
+Mi scollego da «	Αποσυνδέομαι από «
+Microfono (verso la radio)	Μικρόφωνο (προς τον πομποδέκτη)
+Microfono non disponibile (permesso negato?)	Το μικρόφωνο δεν είναι διαθέσιμο (άρνηση πρόσβασης;)
+MIDI non disponibile sul Mac: usa il modo tastiera. 	Το MIDI δεν είναι διαθέσιμο σε Mac: χρησιμοποίησε τη λειτουργία πληκτρολογίου. 
+minuti	λεπτά
+Mio IP	Η IP μου
+Mio IP (client)	Η IP μου (πελάτης)
+Mio nominativo	Το διακριτικό μου
+Modello (Hamlib)	Μοντέλο (Hamlib)
+modello e indirizzo dell'IC-7300	Μοντέλο και διεύθυνση του IC-7300
+modo	τρόπος
+MODO CW\nCascata 0-2000 Hz e decodificatore sul pitch (200-1000 Hz, letto dalla radio). Clic su un segnale nella fascia\ndel pitch per spostare il pitch; clic fuori dalla fascia per aprire una finestra di decodifica in più.\nDecodifica (dalla 0.3.9): «DeepCW (rete neurale)» o «Classico». DeepCW è la rete di deepcw-engine (e04, MIT)\nriscritta in C#: ascolta 25 Hz attorno al segnale e legge anche segnali sotto il rumore; il testo esce con 2-3\nsecondi di ritardo, quando è sicuro. La «Larghezza» diventa il campo in cui la sintonia fine automatica\ncerca il segnale (±25-100 Hz). Il Classico usa soglia e velocità RX come prima.	ΤΡΟΠΟΣ CW\nΚαταρράκτης 0-2000 Hz και αποκωδικοποιητής στον τόνο (200-1000 Hz, διαβάζεται από τον πομποδέκτη). Κάνε κλικ σε σήμα στη ζώνη του\nτόνου για να μετακινήσεις τον τόνο· κάνε κλικ έξω από τη ζώνη για να ανοίξεις επιπλέον παράθυρο αποκωδικοποίησης.\nΑποκωδικοποίηση (από 0.3.9): «DeepCW (νευρωνικό δίκτυο)» ή «Κλασικό». Το DeepCW είναι το δίκτυο του deepcw-engine (e04, MIT)\nξαναγραμμένο σε C#: ακούει 25 Hz γύρω από το σήμα και διαβάζει και σήματα κάτω από τον θόρυβο· το κείμενο φτάνει 2-3\nδευτερόλεπτα αργότερα, όταν είναι βέβαιο. Το «Εύρος» γίνεται η περιοχή όπου ο αυτόματος λεπτός συντονισμός\nψάχνει το σήμα (±25-100 Hz). Το Κλασικό χρησιμοποιεί κατώφλι και ταχύτητα RX όπως πριν.
+MODO CW: FILTRO E CASCATA\nEntrando in CW il programma chiede alla radio il filtro largo (3000 Hz di serie, scelta 1200-3600 Hz) così la\ncascata mostra tutta la banda 0-2000 Hz; togli «Filtro largo» per tornare al filtro stretto. Il cursore\n«Intensità» abbassa il colore del rumore e fa risaltare i segnali; dalla 0.3.9, come in SkyRoof di VE3NEA, ci\nsono anche «Contrasto» e «Colori» (le tavolozze di SkyRoof, valide anche per il panadapter), ogni riga è riferita\nal suo rumore e i segnali stretti non spariscono quando la cascata è bassa. Dalla 0.2.5 la cascata scorre 3 volte più\nveloce (una colonna ogni 21 ms circa, circa 14 secondi visibili). A destra lo scostamento dal pitch (000 sul\npitch), a sinistra la QRG reale dei segnali; col mouse sulla cascata si legge la QRG precisa del punto.	ΤΡΟΠΟΣ CW: ΦΙΛΤΡΟ ΚΑΙ ΚΑΤΑΡΡΑΚΤΗΣ\nΜε τη μετάβαση σε CW το πρόγραμμα ζητά από τον πομποδέκτη το φαρδύ φίλτρο (3000 Hz προεπιλογή, επιλογή 1200-3600 Hz), ώστε ο\nκαταρράκτης να δείχνει όλη τη ζώνη 0-2000 Hz· ξετίκαρε το «Φαρδύ φίλτρο» για να επιστρέψεις στο στενό φίλτρο. Ο ολισθητής\n«Ένταση» χαμηλώνει το χρώμα του θορύβου και αναδεικνύει τα σήματα· από την 0.3.9 υπάρχουν, όπως στο SkyRoof του VE3NEA,\nκαι «Αντίθεση» και «Χρώματα» (παλέτες SkyRoof, ισχύουν και για τον panadapter), κάθε γραμμή φαίνεται σε σχέση\nμε τον δικό της θόρυβο και τα στενά σήματα δεν χάνονται όταν ο καταρράκτης είναι χαμηλός. Από την 0.2.5 ο καταρράκτης κυλά 3 φορές\nγρηγορότερα (μία στήλη περίπου κάθε 21 ms, περίπου 14 δευτερόλεπτα ορατά). Δεξιά η απόκλιση από τον τόνο (000 στον\nτόνο), αριστερά η πραγματική συχνότητα των σημάτων· με το ποντίκι πάνω στον καταρράκτη διαβάζεις την ακριβή συχνότητα του σημείου.
+Mute / inibizione: 	Σίγαση / αποκλεισμός: 
+Mute / inibizione: —	Σίγαση / αποκλεισμός: —
+Mute dell'ingresso audio del server tolto in automatico.	Η σίγαση της εισόδου ήχου του διακομιστή αφαιρέθηκε αυτόματα.
+Mute dell'uscita audio del server tolto in automatico.	Η σίγαση της εξόδου ήχου του διακομιστή αφαιρέθηκε αυτόματα.
+Nel menu della radio: Set › Network › Network Control ON, e un utente in Network User1 (nome e password, al massimo 16 caratteri; IC-705: anche Wi-Fi o rete LAN attiva e collegata). Il programma parla con la radio come RS-BA1, wfview e Hamlib: tre porte UDP (controllo 50001, poi CI-V e audio sulle porte che la radio assegna), audio LPCM 16 bit a 48 kHz ricampionato a 8 kHz. Radio previste: IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705, IC-905. Lascia il modello su «Automatico»: il programma riconosce da solo la radio (dal nome con cui si presenta in rete e dall'identificativo che dà al comando CI-V 19 00) e trova l'indirizzo CI-V che risponde, anche se cambiato nel menu. Kenwood TS-890S: menu KNS acceso con un utente (fino a 32 caratteri), porta 60000; il programma accede con KNS (CAT su TCP 60000, audio VoIP RTP a 16 kHz su UDP 60001) e nel menu della radio l'ingresso audio di trasmissione va messo su LAN. Da fuori casa: VPN (Tailscale, WireGuard) verso la rete della radio, oppure le porte aperte sul router (Icom UDP 50001-50003, Kenwood TCP 60000 e UDP 60001).	Στο μενού του πομποδέκτη: Set › Network › Network Control ON και ένας χρήστης στο Network User1 (όνομα και κωδικός, έως 16 χαρακτήρες· IC-705: και Wi-Fi ή LAN ενεργό και συνδεδεμένο). Το πρόγραμμα μιλά με τον πομποδέκτη όπως τα RS-BA1, wfview και Hamlib: τρεις θύρες UDP (έλεγχος 50001, μετά CI-V και ήχος στις θύρες που εκχωρεί ο πομποδέκτης), ήχος LPCM 16 bit στα 48 kHz με επαναδειγματοληψία στα 8 kHz. Υποστηριζόμενοι πομποδέκτες: IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705, IC-905. Άφησε το μοντέλο σε «Αυτόματο»: το πρόγραμμα αναγνωρίζει μόνο του τον πομποδέκτη (από το όνομα που δείχνει στο δίκτυο και το ID που δίνει στην εντολή CI-V 19 00) και βρίσκει τη διεύθυνση CI-V που απαντά, ακόμα κι αν άλλαξε στο μενού. Kenwood TS-890S: μενού KNS ενεργό με χρήστη (έως 32 χαρακτήρες), θύρα 60000· το πρόγραμμα συνδέεται με KNS (CAT σε TCP 60000, ήχος VoIP RTP στα 16 kHz σε UDP 60001) και στο μενού του πομποδέκτη η είσοδος ήχου για εκπομπή πρέπει να οριστεί σε LAN. Εκτός σπιτιού: VPN (Tailscale, WireGuard) στο δίκτυο του πομποδέκτη ή οι θύρες ανοιχτές στον δρομολογητή (Icom UDP 50001-50003, Kenwood TCP 60000 και UDP 60001).
+Nel programma digitale scegli la radio «TCI Client» (JTDX: Impostazioni › Radio › TCI) con indirizzo 127.0.0.1 e questa porta (di serie 40001): frequenza, modo, split e PTT passano alla radio, l'audio ricevuto arriva al programma e quello che trasmette va alla radio, come per una radio SDR con TCI. Il server ascolta solo su questo PC. Stato: 	Στο ψηφιακό πρόγραμμα διάλεξε τον πομποδέκτη «TCI Client» (JTDX: Settings › Radio › TCI) με διεύθυνση 127.0.0.1 και αυτή τη θύρα (40001 προεπιλογή): συχνότητα, τρόπος, split και PTT πηγαίνουν στον πομποδέκτη, ο ήχος λήψης έρχεται στο πρόγραμμα και ό,τι εκπέμπει το πρόγραμμα πηγαίνει στον πομποδέκτη, όπως για πομποδέκτη SDR με TCI. Ο διακομιστής ακούει μόνο σε αυτόν τον υπολογιστή. Κατάσταση: 
+Nero	Μαύρο
+nero	μαύρο
+nessun abbinamento	καμία σύζευξη
+nessun altro router UPnP: non uso l'apparecchio 	κανένας άλλος δρομολογητής UPnP: δεν χρησιμοποιώ τη συσκευή 
+nessun broker	κανένας broker
+Nessun cavo trovato: installa BlackHole 2ch (brew install blackhole-2ch) e riavvia il programma.	Δεν βρέθηκε καλώδιο: εγκατάστησε το BlackHole 2ch (brew install blackhole-2ch) και επανεκκίνησε το πρόγραμμα.
+Nessun cavo trovato: installa VB-CABLE (lo propone l'installatore) e riavvia il PC.	Δεν βρέθηκε καλώδιο: εγκατάστησε το VB-CABLE (το προτείνει ο οδηγός εγκατάστασης) και επανεκκίνησε τον υπολογιστή.
+Nessun client abbinato.	Κανένας συζευγμένος πελάτης.
+Nessun dispositivo MIDI trovato. 	Δεν βρέθηκε συσκευή MIDI. 
+Nessun filtro	Χωρίς φίλτρο
+nessun filtro: escono anche le porte alte	χωρίς φίλτρο: βγαίνουν και οι υψηλές θύρες
+nessun indirizzo del server sul broker	καμία διεύθυνση διακομιστή στον broker
+nessun indirizzo IPv6 pubblico su questo PC	καμία δημόσια διεύθυνση IPv6 σε αυτόν τον υπολογιστή
+nessun pacchetto UDP da 4 s	κανένα πακέτο UDP σε 4 s
+nessun server abbinato	κανένας συζευγμένος διακομιστής
+Nessun server abbinato.	Κανένας συζευγμένος διακομιστής.
+Nessun server ha risposto a questo codice fisso (cifre sbagliate, codice fisso disattivato o cambiato, server spento).	Κανένας διακομιστής δεν απάντησε σε αυτόν τον σταθερό κωδικό (λάθος ψηφία, σταθερός κωδικός απενεργοποιημένος ή αλλαγμένος, διακομιστής σβηστός).
+Nessun server ha risposto a questo numero (cifre sbagliate, numero scaduto o broker MQTT irraggiungibili).	Κανένας διακομιστής δεν απάντησε σε αυτόν τον αριθμό (λάθος ψηφία, ο αριθμός έληξε ή οι broker MQTT δεν είναι προσβάσιμοι).
+nessuna memoria	καμία μνήμη
+Nessuna porta aperta sul router: aspetto le porte del client	Καμία θύρα ανοιχτή στον δρομολογητή: περιμένω τις θύρες του πελάτη
+Nessuna porta apribile	Καμία θύρα δεν μπορεί να ανοίξει
+nessuna porta per il CW: il CW viene inviato via CAT	καμία θύρα για CW: το CW στέλνεται μέσω CAT
+Nessuna porta è apribile: io mi spengo perché non riesco a funzionare.	Καμία θύρα δεν μπορεί να ανοίξει: σβήνω γιατί δεν μπορώ να λειτουργήσω.
+nessuna porta è risultata raggiungibile da internet su nessuno dei due lati	καμία θύρα δεν αποδείχθηκε προσβάσιμη από το διαδίκτυο σε καμία πλευρά
+nessuna risorsa libera	κανένας ελεύθερος πόρος
+nessuna risposta	καμία απάντηση
+nessuna risposta (i pacchetti vengono scartati: firewall, router senza inoltro o CGNAT)	καμία απάντηση (τα πακέτα απορρίπτονται: τείχος προστασίας, δρομολογητής χωρίς προώθηση ή CGNAT)
+Niente cambi di frequenza, modo, filtro e split durante la trasmissione	Καμία αλλαγή συχνότητας, τρόπου, φίλτρου και split κατά την εκπομπή
+Nome	Όνομα
+nome del client	όνομα του πελάτη
+nome del server	όνομα του διακομιστή
+Nome sul tasto	Όνομα του κουμπιού
+nome utente (da 1 a 32 caratteri) e password (al massimo 32) dell'utente KNS della radio	όνομα χρήστη (1 έως 32 χαρακτήρες) και κωδικός (έως 32) του χρήστη KNS του πομποδέκτη
+Nome utente e password della radio: al massimo 	Όνομα χρήστη και κωδικός του πομποδέκτη: έως 
+nome utente e password della radio: al massimo 16 caratteri (come nel menu Network User della radio)	όνομα χρήστη και κωδικός του πομποδέκτη: έως 16 χαρακτήρες (όπως στο μενού του πομποδέκτη Network User)
+nome utente o password della radio sbagliati	λάθος όνομα χρήστη ή κωδικός του πομποδέκτη
+nome utente o password KNS sbagliati (provati amministratore e utente): controlla il menu KNS della radio	λάθος όνομα χρήστη ή κωδικός KNS (δοκιμάστηκαν διαχειριστής και χρήστης): έλεγξε το μενού KNS του πομποδέκτη
+Nominativo	Διακριτικό
+nominativo	διακριτικό
+non autorizzato (PCP disattivato o vietato per questo PC nel router)	χωρίς εξουσιοδότηση (PCP απενεργοποιημένο ή απαγορευμένο για αυτόν τον υπολογιστή στον δρομολογητή)
+non avviata: 	δεν ξεκίνησε: 
+Non c'è ancora un abbinamento da esportare.	Δεν υπάρχει ακόμα σύζευξη για εξαγωγή.
+Non collegato al server	Δεν είναι συνδεδεμένο στον διακομιστή
+non configurata	δεν έχει ρυθμιστεί
+non disponibile su Windows 32 bit	μη διαθέσιμο σε Windows 32 bit
+Non disponibile su Windows 32 bit.	Μη διαθέσιμο σε Windows 32 bit.
+non disponibile: 	μη διαθέσιμο: 
+Non disponibili nella versione per Windows 32 bit.	Μη διαθέσιμα στην έκδοση για Windows 32 bit.
+non il router che porta a internet: le porte aperte lì non arrivano da fuori.\nAttiva l'UPnP sul router principale (di solito 192.168.1.1 o 192.168.0.1) e, se puoi, spegnilo sull'altro apparecchio. Oppure scegli due porte in Impostazioni › PORTE APERTE SUL ROUTER e inoltrale a mano verso questo PC.	όχι ο δρομολογητής προς το διαδίκτυο: οι θύρες που ανοίγουν εκεί δεν επιτρέπουν είσοδο από έξω.\nΕνεργοποίησε το UPnP στον κύριο δρομολογητή (συνήθως 192.168.1.1 ή 192.168.0.1) και, αν γίνεται, απενεργοποίησέ το στην άλλη συσκευή. Ή διάλεξε δύο θύρες στις Ρυθμίσεις › ΘΥΡΕΣ ΑΝΟΙΧΤΕΣ ΣΤΟΝ ΔΡΟΜΟΛΟΓΗΤΗ και προώθησέ τες χειροκίνητα σε αυτόν τον υπολογιστή.
+NON raggiungibile	ΔΕΝ είναι προσβάσιμη
+Non riesco a preparare l'abbinamento: il motivo è nell'ultima riga del registro qui sotto. Poi premi Riprova.	Δεν μπορώ να ετοιμάσω τη σύζευξη: ο λόγος είναι στην τελευταία γραμμή του αρχείου καταγραφής παρακάτω. Μετά πάτησε Επανάληψη.
+Non riesco a salvare: 	Δεν μπορεί να αποθηκευτεί: 
+Non riesco a salvarla: 	Δεν μπορεί να αποθηκευτεί: 
+Non riesco a salvarlo: 	Δεν μπορεί να αποθηκευτεί: 
+Non riesco a scrivere il registro: 	Δεν μπορεί να γραφτεί το ημερολόγιο: 
+non risponde	δεν απαντά
+non sono compatibili. Aggiorna tutti e due i PC alla stessa versione.	δεν είναι συμβατές. Ενημέρωσε και τους δύο υπολογιστές στην ίδια έκδοση.
+non verificabile	δεν μπορεί να ελεγχθεί
+non verificabile (portquiz.net non risponde)	δεν μπορεί να ελεγχθεί (το portquiz.net δεν απαντά)
+non verificabile (servizi esterni non disponibili): la considero buona	δεν μπορεί να ελεγχθεί (εξωτερικές υπηρεσίες μη διαθέσιμες): τη θεωρώ καλή
+Notch automatico (ANF)	Αυτόματο notch (ANF)
+Notch automatico (Hamlib ANF)	Αυτόματο notch (Hamlib ANF)
+Note	Σημειώσεις
+Note (	Σημειώσεις (
+Notte	Νύχτα
+notte	νύχτα
+NOVITÀ DELLA 0.3.9\n- Decodifica CW con la rete neurale DeepCW (scheda CW › «Decodifica»), cascata in stile SkyRoof con «Contrasto»\n  e «Colori»: vedi MODO CW più sotto.\n- Meno RAM: l'eseguibile non è più compresso (26-40 MB in meno mentre il programma è aperto).\n- Ricerca del router (UPnP): il programma chiede prima al router se risponde e solo dopo usa Open.NAT; prima\n  la ricerca poteva occupare fino a tre core per 30 secondi ogni minuto e mezzo.\n- Linux: niente giri a vuoto se la scheda audio USB si stacca.	ΝΕΑ ΣΤΗΝ 0.3.9\n- Αποκωδικοποίηση CW με το νευρωνικό δίκτυο DeepCW (καρτέλα CW › «Αποκωδικοποίηση»), καταρράκτης σε στυλ SkyRoof με «Αντίθεση»\n  και «Χρώματα»: δες παρακάτω ΤΡΟΠΟΣ CW.\n- Λιγότερη RAM: το αρχείο του προγράμματος δεν είναι πια συμπιεσμένο (26-40 MB λιγότερα όσο το πρόγραμμα είναι ανοιχτό).\n- Αναζήτηση δρομολογητή (UPnP): το πρόγραμμα ρωτά πρώτα αν ο δρομολογητής απαντά και μόνο μετά χρησιμοποιεί το Open.NAT· πριν\n  η αναζήτηση μπορούσε να φορτώνει έως τρεις πυρήνες για 30 δευτερόλεπτα κάθε ενάμισι λεπτό.\n- Linux: χωρίς κενούς βρόχους αν αφαιρεθεί η κάρτα ήχου USB.
+NOVITÀ DELLA 0.4.0\n- .NET 10: .NET 8 non riceve più correzioni di sicurezza dal 10 novembre 2026 (Windows 7 resta su .NET 6).\n- Aggiornamenti firmati: l'aggiornamento automatico installa solo versioni firmate dall'autore (SHA256SUMS\n  firmato); un file sostituito su GitHub o una versione senza firma non si installano da soli.\n- Flatpak per Linux (x86_64 e ARM64) con Hamlib e i cavi audio virtuali; Homebrew sui Mac; winget su Windows.\n- Audio Opus con meno memoria temporanea (Concentus 2.2).	ΝΕΑ ΣΤΗΝ 0.4.0\n- .NET 10: το .NET 8 δεν λαμβάνει διορθώσεις ασφαλείας από τις 10 Νοεμβρίου 2026 (τα Windows 7 μένουν στο .NET 6).\n- Υπογεγραμμένες ενημερώσεις: η αυτόματη ενημέρωση εγκαθιστά μόνο εκδόσεις υπογεγραμμένες από τον δημιουργό (υπογεγραμμένο\n  SHA256SUMS)· ένα αρχείο που αντικαταστάθηκε στο GitHub ή μια έκδοση χωρίς υπογραφή δεν εγκαθίσταται μόνη της.\n- Flatpak για Linux (x86_64 και ARM64) με Hamlib και τα εικονικά καλώδια ήχου· Homebrew σε Mac· winget σε Windows.\n- Ήχος Opus με λιγότερη προσωρινή μνήμη (Concentus 2.2).
+NR neurale	Νευρωνικό NR
+NR neurale spento: 	Νευρωνικό NR κλειστό: 
+Numero	Αριθμός
+Numero di abbinamento (10 cifre) mostrato dal server, o codice fisso del server (12 cifre)	Αριθμός σύζευξης (10 ψηφία) που δείχνει ο διακομιστής, ή σταθερός κωδικός του διακομιστή (12 ψηφία)
+Numero di abbinamento da dettare al client (10 minuti, una sola volta)	Αριθμός σύζευξης για να διαβαστεί στον πελάτη (10 λεπτά, μόνο μία φορά)
+Numero non valido: servono 	Μη έγκυρος αριθμός: χρειάζονται 
+numero temporaneo	προσωρινός αριθμός
+nuova	νέο
+Nuova QRG (Hz)	Νέα συχνότητα (Hz)
+Ogni QSO va anche a 	Κάθε QSO πηγαίνει και στο 
+Operatore alla radio (	Χειριστής στον πομποδέκτη (
+pacat/parec non disponibili: 	Τα pacat/parec δεν είναι διαθέσιμα: 
+Pacchetti persi	Χαμένα πακέτα
+PACCHETTO	ΠΑΚΕΤΟ
+pactl non disponibile (installa pulseaudio-utils o pipewire-pulse)	Το pactl δεν είναι διαθέσιμο (εγκατάστησε pulseaudio-utils ή pipewire-pulse)
+pagina non trovata	η σελίδα δεν βρέθηκε
+pagina web	ιστοσελίδα
+pagina web da 	ιστοσελίδα από 
+Panadapter dallo scopio della radio (comandi CI-V 27 10 e 27 11 sul flusso di rete)	Panadapter από την οθόνη του πομποδέκτη (εντολές CI-V 27 10 και 27 11 μέσω της ροής δικτύου)
+PANADAPTER DELLA RADIO	PANADAPTER ΤΟΥ ΠΟΜΠΟΔΕΚΤΗ
+PANADAPTER DELLA RADIO (dalla 0.3.0)\nLo spettro della radio, a scelta: sul server Impostazioni › Panadapter (spento all'installazione), su ogni PC\nImpostazioni › Finestra principale. SDR con CAT via TCI: flusso IQ, niente altro da impostare. Icom con scopio:\nuna porta CI-V che Hamlib non usa (per esempio la seconda porta USB impostata come CI-V), velocità e indirizzo\nCI-V della radio. Clic sullo spettro = sintonia lì, rotella = un passo. Funzione nuova: se resta in attesa dei\ndati, la riga di stato e sessioni.log (righe PANADAPTER) dicono cosa manca.\nFonti: Icom CI-V Reference Guide IC-9700 e IC-7300MK2 (comandi 27 00, 27 10, 27 11)\n  https://www.icomfrance.com/uploads/files/produit/not-IC-9700_ENG_CI-V_1-en.pdf\n  https://icomuk.co.uk/files/icom/PDF/productAdditionalFile/IC-7300MK2_ENG_CI-V_0.pdf\n  Libreria TCI github.com/ftl/tci (iq_start, iq_samplerate, dds, rx_nr_enable, rx_nb_enable, rx_anf_enable, sql_enable)\n  https://pkg.go.dev/github.com/ftl/tci/client\n  Manuale di rigctl (funzioni NR, NB, ANF, COMP; livelli ATT, PREAMP, AGC, SQL, ALC)\n  https://hamlib.sourceforge.net/html/rigctl.1.html	PANADAPTER ΤΟΥ ΠΟΜΠΟΔΕΚΤΗ (από 0.3.0)\nΤο φάσμα του πομποδέκτη, προαιρετικά: στον διακομιστή Ρυθμίσεις › Panadapter (απενεργοποιημένο στην εγκατάσταση), σε κάθε υπολογιστή\nΡυθμίσεις › Κύριο παράθυρο. SDR με CAT μέσω TCI: ροή IQ, τίποτε άλλο για ρύθμιση. Icom με οθόνη:\nμια θύρα CI-V που δεν χρησιμοποιεί το Hamlib (για παράδειγμα η δεύτερη θύρα USB ορισμένη ως CI-V), ταχύτητα και διεύθυνση CI-V\nτου πομποδέκτη. Κλικ στο φάσμα = συντονισμός εκεί, ροδέλα = ένα βήμα. Νέο: αν συνεχίζει να περιμένει\nδεδομένα, η γραμμή κατάστασης και το sessioni.log (γραμμές PANADAPTER) λένε τι λείπει.\nΠηγές: Icom CI-V Reference Guide IC-9700 και IC-7300MK2 (εντολές 27 00, 27 10, 27 11)\n  https://www.icomfrance.com/uploads/files/produit/not-IC-9700_ENG_CI-V_1-en.pdf\n  https://icomuk.co.uk/files/icom/PDF/productAdditionalFile/IC-7300MK2_ENG_CI-V_0.pdf\n  Βιβλιοθήκη TCI github.com/ftl/tci (iq_start, iq_samplerate, dds, rx_nr_enable, rx_nb_enable, rx_anf_enable, sql_enable)\n  https://pkg.go.dev/github.com/ftl/tci/client\n  εγχειρίδιο του rigctl (λειτουργίες NR, NB, ANF, COMP· στάθμες ATT, PREAMP, AGC, SQL, ALC)\n  https://hamlib.sourceforge.net/html/rigctl.1.html
+Panadapter della radio (se il server lo fornisce)	Panadapter του πομποδέκτη (αν τον προσφέρει ο διακομιστής)
+PANADAPTER DELLA RADIO (SERVER)	PANADAPTER ΤΟΥ ΠΟΜΠΟΔΕΚΤΗ (ΔΙΑΚΟΜΙΣΤΗΣ)
+Panadapter della radio per i client e per questa finestra	Panadapter του πομποδέκτη για τους πελάτες και αυτό το παράθυρο
+Passo di sintonia	Βήμα συντονισμού
+PEDALE PTT E TASTO CW (CLIENT)	ΠΕΝΤΑΛ PTT ΚΑΙ ΚΛΕΙΔΙ CW (ΠΕΛΑΤΗΣ)
+PEDALE PTT E TASTO CW (client)\nImpostazioni › «Pedale PTT e tasto CW». Collega un pedale tra RTS e CTS e un tasto verticale tra DTR e DSR di una\nporta seriale (anche adattatore USB): il programma alza RTS e DTR e legge CTS/DSR/DCD ogni millisecondo.\nIl tasto viene ripetuto sul server con un ritardo fisso (250 ms di serie) che assorbe i ritardi di internet.\nVa bene anche la porta virtuale di un altro programma: su Windows una coppia com0com (RTS→CTS, DTR→DSR).	ΠΕΝΤΑΛ PTT ΚΑΙ ΚΛΕΙΔΙ CW (πελάτης)\nΡυθμίσεις › «Πεντάλ PTT και κλειδί CW». Σύνδεσε ένα πεντάλ ανάμεσα σε RTS και CTS και ένα ίσιο κλειδί ανάμεσα σε DTR και DSR σε\nσειριακή θύρα (και προσαρμογέα USB): το πρόγραμμα ορίζει RTS και DTR και διαβάζει CTS/DSR/DCD κάθε χιλιοστό του δευτερολέπτου.\nΟ χειρισμός επαναλαμβάνεται στον διακομιστή με σταθερή καθυστέρηση (250 ms προεπιλογή) που απορροφά τις καθυστερήσεις του διαδικτύου.\nΛειτουργεί και η εικονική θύρα άλλου προγράμματος: σε Windows ένα ζεύγος com0com (RTS→CTS, DTR→DSR).
+Per 20 giri il server e il client si sono scambiati sul broker MQTT le porte aperte con UPnP e hanno provato a collegarsi in tutti e due i versi, senza riuscirci.	Για 20 γύρους ο διακομιστής και ο πελάτης αντάλλαξαν μέσω του broker MQTT θύρες ανοιγμένες με UPnP και προσπάθησαν να συνδεθούν και προς τις δύο κατευθύνσεις χωρίς επιτυχία.
+Per invertire i ruoli i due programmi devono essere collegati.	Για να ανταλλάξουν ρόλους, τα δύο προγράμματα πρέπει να είναι συνδεδεμένα.
+Per mandare una nota il client dev'essere collegato al server.	Για να στείλεις σημείωση, ο πελάτης πρέπει να είναι συνδεδεμένος στον διακομιστή.
+per questo sistema non c'è un pacchetto che si aggiorna da solo	για αυτό το σύστημα δεν υπάρχει πακέτο που ενημερώνεται μόνο του
+Per usare il programma serve la dichiarazione d'uso radioamatoriale.	Για να χρησιμοποιήσεις το πρόγραμμα χρειάζεται η δήλωση ραδιοερασιτεχνικής χρήσης.
+Percorso del programma non disponibile.	Η διαδρομή του προγράμματος δεν είναι διαθέσιμη.
+Percorso di rigctld	Διαδρομή του rigctld
+Percorso di rigctld (vuoto = automatico)	Διαδρομή του rigctld (κενό = αυτόματο)
+perforazione non riuscita dopo 	το hole punching απέτυχε μετά από 
+perforazione non riuscita: l'audio resta su TCP	το hole punching απέτυχε: ο ήχος μένει σε TCP
+perforazione riuscita in 	το hole punching πέτυχε στο 
+perforazione riuscita verso 	το hole punching πέτυχε προς 
+PIÙ ASCOLTATORI (server, dalla 0.3.6)\nImpostazioni › Sicurezza in trasmissione (server) › «Altri client e pagine web possono collegarsi in solo ascolto»\n(attiva di serie). Mentre un operatore usa la radio, fino a 8 altri client abbinati o pagine web si collegano lo\nstesso: sentono l'audio della radio e vedono frequenza e strumenti, ma non trasmettono né cambiano nulla. In alto\ncompare «tu sei in solo ascolto: trasmette X»; sul server il riquadro dell'altro PC mostra gli ascoltatori.\nQuando l'operatore si scollega gli ascoltatori vengono scollegati e il primo che si ricollega diventa operatore.	ΠΟΛΛΟΙ ΑΚΡΟΑΤΕΣ (διακομιστής, από 0.3.6)\nΡυθμίσεις › Ασφάλεια εκπομπής (διακομιστής) › «Άλλοι πελάτες και ιστοσελίδες μπορούν να συνδεθούν μόνο για ακρόαση»\n(ενεργό από προεπιλογή). Όσο ένας χειριστής χρησιμοποιεί τον πομποδέκτη, έως 8 άλλοι συζευγμένοι πελάτες ή ιστοσελίδες μπορούν να συνδεθούν\nούτως ή άλλως: ακούν τον ήχο του πομποδέκτη και βλέπουν συχνότητα και όργανα, αλλά δεν εκπέμπουν και δεν αλλάζουν τίποτα. Πάνω\nεμφανίζεται «μόνο ακούς: εκπέμπει ο X»· στον διακομιστή το πεδίο του άλλου υπολογιστή δείχνει τους ακροατές.\nΌταν ο χειριστής αποσυνδεθεί, οι ακροατές αποσυνδέονται και όποιος επανασυνδεθεί πρώτος γίνεται χειριστής.
+Play: ascolto sull'uscita audio locale, senza PTT.	Αναπαραγωγή: ακρόαση στην τοπική έξοδο ήχου, χωρίς PTT.
+Porta	Θύρα
+porta 	θύρα 
+Porta al pitch (QSY)	Στον τόνο (QSY)
+Porta CI-V	Θύρα CI-V
+porta CI-V non scelta	Δεν επιλέχθηκε θύρα CI-V
+Porta CW 	Θύρα CW 
+porta del PC occupata	η θύρα του υπολογιστή είναι κατειλημμένη
+Porta di controllo della radio non valida (di solito 50001).	Μη έγκυρη θύρα ελέγχου του πομποδέκτη (συνήθως 50001).
+Porta HTTPS	Θύρα HTTPS
+porta nuova del server	νέα θύρα για τον διακομιστή
+porta nuova in rete locale	νέα θύρα στο τοπικό δίκτυο
+Porta PTT 	Θύρα PTT 
+Porta seriale	Σειριακή θύρα
+Porta seriale 	Σειριακή θύρα 
+Porta seriale del client letta come ingresso: un pedale tra RTS e CTS, un tasto verticale tra DTR e DSR. Va bene anche la porta virtuale di un altro programma (su Windows una coppia com0com).	Η σειριακή θύρα του πελάτη διαβάζεται ως είσοδος: πεντάλ ανάμεσα σε RTS και CTS, ίσιο κλειδί ανάμεσα σε DTR και DSR. Λειτουργεί και η εικονική θύρα άλλου προγράμματος (σε Windows ένα ζεύγος com0com).
+Porta seriale per il CW	Σειριακή θύρα για CW
+Porta seriale per RTS/DTR	Σειριακή θύρα για RTS/DTR
+Porta seriale – DTR	Σειριακή θύρα – DTR
+Porta seriale – RTS	Σειριακή θύρα – RTS
+Porta TCI	Θύρα TCI
+Porta UDP	Θύρα UDP
+porta UDP 	Θύρα UDP 
+PORTE 	ΘΥΡΕΣ 
+Porte 8883 e 8886: collegamento cifrato (TLS) con il certificato verificato; se non riesce il programma usa la 1883 da solo. I messaggi sono comunque cifrati con la chiave dell'abbinamento. Di serie: 	Θύρες 8883 και 8886: κρυπτογραφημένη σύνδεση (TLS) με ελεγμένο πιστοποιητικό· αν δεν πετύχει, το πρόγραμμα χρησιμοποιεί μόνο του το 1883. Τα μηνύματα είναι ούτως ή άλλως κρυπτογραφημένα με το κλειδί σύζευξης. Προεπιλογή: 
+PORTE APERTE SUL ROUTER	ΘΥΡΕΣ ΑΝΟΙΧΤΕΣ ΣΤΟΝ ΔΡΟΜΟΛΟΓΗΤΗ
+Porte automatiche	Αυτόματες θύρες
+Porte automatiche in uso adesso (cambiano a ogni avvio)	Αυτόματες θύρες σε χρήση τώρα (αλλάζουν σε κάθε εκκίνηση)
+PORTE con le porte del client non sono riuscito ad aprirne due: torno alle porte casuali	ΘΥΡΕΣ με τις θύρες του πελάτη δεν μπόρεσα να ανοίξω δύο: επιστρέφω σε τυχαίες θύρες
+porte del server non pronte	οι θύρες του διακομιστή δεν είναι έτοιμες
+PORTE E COLLEGAMENTO\nIl server apre due porte con UPnP (controllo TCP, audio TCP+UDP) e chiede a un server esterno se sono davvero\nraggiungibili da internet; le prime due porte utili vanno sul broker MQTT. Il client le prova; se non riesce apre\nle sue porte, le verifica e le manda al server sul broker MQTT: il server si collega al client (collegamento\ninverso) oppure cambia le sue porte. Il ciclo si ripete per 20 giri; dopo il ventesimo compare «Nessuna porta è\napribile» e il client si chiude con «Exit». Attiva UPnP su almeno uno dei due router.\nRouter senza UPnP: il server usa comunque due porte locali (vanno bene con DMZ o inoltro manuale, e sempre dalla\nstessa rete locale). Se i due PC sono nella stessa casa il client prova anche l'indirizzo locale del server.\nSe le porte del server non sono raggiungibili da internet compare un avviso con le porte da inoltrare.\nA collegamento fatto l'audio prova anche UDP (STUN e perforazione del NAT); se UDP non passa resta su TCP.\nIl percorso in uso compare nella riga della rete dell'altro PC («audio UDP» o «audio TCP»).\nRETI FILTRATE (dalla 0.2.4): all'avvio il client prova quali porte escono dalla sua rete (443, 80, 8443, 8080…).\nSe la rete le filtra (aziende, alberghi, Wi-Fi pubblici) manda l'elenco al server sul broker MQTT e il server\nchiede al router proprio quelle come porte esterne, inoltrate verso porte libere del PC.\nABBINAMENTO CON IL CICLO DELLE PORTE (dalla 0.2.7): il server dice al client se le sue porte sono raggiungibili da\ninternet (e se è dietro CGNAT). Se i due PC escono con lo stesso IP pubblico il client prova prima la rete locale.\nSe il collegamento diretto non riesce partono fino a 20 giri: in ognuno il client apre una porta NUOVA (a giri\nalterni una comune come 443, 80, 8080 o una a caso), la verifica e la propone al server sul broker; il server\nprova a collegarsi a lei (collegamento inverso), poi apre anche lui una porta nuova, la verifica e la comunica;\nil client la prova subito. Nessuna porta viene provata due volte. Una porta del server raggiungibile da internet\ndiventa la sua porta di controllo. Tutto lo scambio compare riga per riga nella finestra di abbinamento.\nROUTER (dalla 0.2.8): il router si cerca prima con UPnP e solo se non risponde con NAT-PMP. Se rifiuta le porte\nil programma prova l'altro protocollo; se le rifiuta comunque usa una porta del PC (rete locale, DMZ, inoltro\nmanuale) e l'abbinamento continua con il ciclo delle porte e il collegamento inverso.\nPORTE APERTE SUL ROUTER (dalla 0.3.4): in Impostazioni si scrivono due porte, controllo (TCP) e audio\n(TCP e UDP), da inoltrare a mano sul router principale verso il PC con lo stesso numero dentro e fuori. Il server\nle usa al posto di quelle casuali; il client le propone per il collegamento inverso. Sotto c'è l'elenco delle due\nporte da aprire, con «Copia l'elenco». Se all'UPnP risponde un altro apparecchio della rete (ripetitore, nodo\nmesh, router in cascata: il suo IP esterno è nella stessa rete del PC) il programma non lo usa e lo scrive nel\nregistro; con doppio NAT o CGNAT prova una sola porta invece di 6.\nFIREWALL DI WINDOWS: l'installatore consente il programma su tutte le reti; con le versioni portatili usa\nImpostazioni › Rete e audio › «Consenti nel firewall di Windows» (serve soprattutto sul server).	ΘΥΡΕΣ ΚΑΙ ΣΥΝΔΕΣΗ\nΟ διακομιστής ανοίγει δύο θύρες με UPnP (έλεγχος TCP, ήχος TCP+UDP) και ρωτά έναν εξωτερικό διακομιστή αν είναι πράγματι\nπροσβάσιμες από το διαδίκτυο· οι δύο πρώτες χρησιμοποιήσιμες θύρες τοποθετούνται στον broker MQTT. Ο πελάτης τις δοκιμάζει· αν δεν πετύχει, ανοίγει\nδικές του θύρες, τις ελέγχει και τις στέλνει στον διακομιστή μέσω του broker MQTT: ο διακομιστής συνδέεται στον πελάτη (αντίστροφη\nσύνδεση) ή αλλάζει τις θύρες του. Ο κύκλος επαναλαμβάνεται για 20 γύρους· μετά τον εικοστό εμφανίζεται «Καμία θύρα δεν μπορεί να\nανοίξει» και ο πελάτης κλείνει με «Exit». Ενεργοποίησε το UPnP σε τουλάχιστον έναν από τους δύο δρομολογητές.\nΔρομολογητής χωρίς UPnP: ο διακομιστής χρησιμοποιεί ούτως ή άλλως δύο τοπικές θύρες (λειτουργούν με DMZ ή χειροκίνητη προώθηση και πάντα από\nτο ίδιο τοπικό δίκτυο). Αν οι δύο υπολογιστές είναι στο ίδιο σπίτι, ο πελάτης δοκιμάζει και την τοπική διεύθυνση του διακομιστή.\nΑν οι θύρες του διακομιστή δεν είναι προσβάσιμες από το διαδίκτυο, εμφανίζεται μήνυμα με τις θύρες προς προώθηση.\nΜόλις γίνει η σύνδεση, ο ήχος δοκιμάζει και UDP (STUN και NAT hole punching)· αν το UDP δεν περνά, μένει σε TCP.\nΗ διαδρομή που χρησιμοποιείται φαίνεται στη γραμμή δικτύου του άλλου υπολογιστή («ήχος UDP» ή «ήχος TCP»).\nΦΙΛΤΡΑΡΙΣΜΕΝΑ ΔΙΚΤΥΑ (από 0.2.4): στην εκκίνηση ο πελάτης δοκιμάζει ποιες θύρες βγαίνουν από το δίκτυό του (443, 80, 8443, 8080…).\nΑν το δίκτυο τις φιλτράρει (εταιρείες, ξενοδοχεία, δημόσιο Wi-Fi), στέλνει τη λίστα στον διακομιστή μέσω του broker MQTT και ο διακομιστής\nζητά από τον δρομολογητή ακριβώς αυτές τις θύρες ως εξωτερικές, προωθημένες σε ελεύθερες θύρες του υπολογιστή.\nΣΥΖΕΥΞΗ ΜΕ ΚΥΚΛΟ ΘΥΡΩΝ (από 0.2.7): ο διακομιστής λέει στον πελάτη αν οι θύρες του είναι προσβάσιμες από το\nδιαδίκτυο (και αν είναι πίσω από CGNAT). Αν και οι δύο υπολογιστές βγαίνουν με την ίδια δημόσια IP, ο πελάτης δοκιμάζει πρώτα το τοπικό δίκτυο.\nΑν η άμεση σύνδεση αποτύχει, ξεκινούν έως 20 γύροι: σε κάθε γύρο ο πελάτης ανοίγει ΝΕΑ θύρα (κάθε δεύτερο\nγύρο μια συνηθισμένη όπως 443, 80, 8080 ή μια τυχαία), την ελέγχει και την προτείνει στον διακομιστή μέσω του broker· ο διακομιστής\nπροσπαθεί να συνδεθεί σε αυτήν (αντίστροφη σύνδεση), μετά ανοίγει ο ίδιος νέα θύρα, την ελέγχει και την ανακοινώνει·\nο πελάτης τη δοκιμάζει αμέσως. Καμία θύρα δεν δοκιμάζεται δύο φορές. Μια θύρα του διακομιστή προσβάσιμη από το διαδίκτυο\nγίνεται η θύρα ελέγχου του. Όλη η ανταλλαγή εμφανίζεται γραμμή προς γραμμή στο παράθυρο σύζευξης.\nΔΡΟΜΟΛΟΓΗΤΗΣ (από 0.2.8): ο δρομολογητής αναζητείται πρώτα με UPnP και μόνο αν δεν απαντήσει με NAT-PMP. Αν απορρίψει τις θύρες,\nτο πρόγραμμα δοκιμάζει το άλλο πρωτόκολλο· αν τις απορρίψει ούτως ή άλλως, χρησιμοποιεί θύρα του υπολογιστή (τοπικό δίκτυο, DMZ, χειροκίνητη\nπροώθηση) και η σύζευξη συνεχίζει με τον κύκλο θυρών και την αντίστροφη σύνδεση.\nΘΥΡΕΣ ΑΝΟΙΧΤΕΣ ΣΤΟΝ ΔΡΟΜΟΛΟΓΗΤΗ (από 0.3.4): στις Ρυθμίσεις γράφεις δύο θύρες, έλεγχος (TCP) και ήχος\n(TCP και UDP), προωθημένες χειροκίνητα στον κύριο δρομολογητή προς τον υπολογιστή με τον ίδιο αριθμό μέσα και έξω. Ο διακομιστής\nτις χρησιμοποιεί αντί για τις τυχαίες· ο πελάτης τις προτείνει για την αντίστροφη σύνδεση. Παρακάτω υπάρχει η λίστα των δύο\nθυρών που πρέπει να ανοίξουν, με «Αντιγραφή λίστας». Αν άλλη συσκευή του δικτύου απαντά στο UPnP (αναμεταδότης, κόμβος\nmesh, δρομολογητής σε σειρά: η εξωτερική IP του είναι στο ίδιο δίκτυο με τον υπολογιστή), το πρόγραμμα δεν τη χρησιμοποιεί και το γράφει στο\nαρχείο καταγραφής· με διπλό NAT ή CGNAT δοκιμάζει μόνο μία θύρα αντί για 6.\nΤΕΙΧΟΣ ΠΡΟΣΤΑΣΙΑΣ ΤΩΝ WINDOWS: ο οδηγός εγκατάστασης επιτρέπει το πρόγραμμα σε όλα τα δίκτυα· με τις φορητές εκδόσεις χρησιμοποίησε\nΡυθμίσεις › Δίκτυο και ήχος › «Να επιτρέπεται στο Τείχος προστασίας των Windows» (χρειάζεται κυρίως στον διακομιστή).
+PORTE ifconfig.co ha provato 	ΘΥΡΕΣ το ifconfig.co δοκίμασε 
+PORTE ifconfig.co non disponibile: 	ΘΥΡΕΣ το ifconfig.co δεν είναι διαθέσιμο: 
+PORTE ifconfig.co: risposta 	ΘΥΡΕΣ ifconfig.co: απάντηση 
+PORTE il client esce solo da alcune porte (	ΘΥΡΕΣ ο πελάτης βγαίνει μόνο από ορισμένες θύρες (
+PORTE la porta 	ΘΥΡΕΣ η θύρα 
+PORTE porta esterna 	ΘΥΡΕΣ εξωτερική θύρα 
+PORTE porta scelta 	ΘΥΡΕΣ επιλεγμένη θύρα 
+PORTE portchecker.io ha provato la porta 	ΘΥΡΕΣ το portchecker.io δοκίμασε τη θύρα 
+PORTE portchecker.io non disponibile: 	ΘΥΡΕΣ το portchecker.io δεν είναι διαθέσιμο: 
+PORTE portchecker.io: risposta 	ΘΥΡΕΣ portchecker.io: απάντηση 
+PORTE porte scelte dall'utente tolte: si torna alle porte automatiche	ΘΥΡΕΣ οι θύρες που επέλεξε ο χρήστης αφαιρέθηκαν: πίσω στις αυτόματες θύρες
+PORTE porte scelte per il client: controllo 	ΘΥΡΕΣ θύρες επιλεγμένες για τον πελάτη: έλεγχος 
+PORTE prime due porte utili del server: controllo TCP 	ΘΥΡΕΣ οι δύο πρώτες χρησιμοποιήσιμες θύρες του διακομιστή: έλεγχος TCP 
+Porte scelte da aprire sul router	Επιλεγμένες θύρες για άνοιγμα στον δρομολογητή
+PORTE uscita del client: 	ΘΥΡΕΣ έξοδος του πελάτη: 
+PORTE uso le porte scelte: controllo TCP 	ΘΥΡΕΣ χρησιμοποιώ τις επιλεγμένες θύρες: έλεγχος TCP 
+PORTE verifica esterna TCP 	ΘΥΡΕΣ εξωτερικός έλεγχος TCP 
+Porte, chiavi e riconnessione sono gestite in automatico.	Θύρες, κλειδιά και επανασύνδεση διαχειρίζονται αυτόματα.
+Potenza	Ισχύς
+POTENZA\nCursore da 1 a 100 W se la radio converte in watt, altrimenti da 1 a 100 %.	ΙΣΧΥΣ\nΟλισθητής από 1 έως 100 W αν ο πομποδέκτης μετατρέπει σε watt, αλλιώς από 1 έως 100 %.
+Preamplificatore: ogni clic passa al valore successivo, poi spento	Προενισχυτής: κάθε κλικ πηγαίνει στην επόμενη τιμή, μετά κλειστό
+Precedenza a chi è alla radio: dopo una trasmissione locale il client non trasmette per	Προτεραιότητα σε αυτόν που είναι στον πομποδέκτη: μετά από τοπική εκπομπή ο πελάτης δεν εκπέμπει για
+predefinito	προεπιλογή
+Preparo il numero…	Ετοιμάζω τον αριθμό…
+previsione porta: provo 32 porte da 	πρόβλεψη θυρών: δοκιμάζω 32 θύρες από 
+Prima di sbloccare controlla antenna, cavo e connettori, l'accordatore e che la frequenza sia nella banda dell'antenna.	Πριν το ξεκλείδωμα έλεγξε κεραία, καλώδιο και βύσματα, το συντονιστή κεραίας και ότι η συχνότητα είναι εντός της ζώνης της κεραίας.
+PROBE ricevuto da 	PROBE ελήφθη από 
+PROGRAMMI DIGITALI (CLIENT)	ΨΗΦΙΑΚΑ ΠΡΟΓΡΑΜΜΑΤΑ (ΠΕΛΑΤΗΣ)
+PROGRAMMI DIGITALI (client, non su Windows 32 bit)\nImpostazioni › «Programmi digitali». Nel programma (WSJT-X, JTDX, JS8Call, fldigi…) scegli la radio Hamlib\n«NET rigctl», indirizzo 127.0.0.1:4532, PTT «CAT». Audio:\n- Windows 64 bit: VB-CABLE (lo propone l'installatore). Con un cavo il programma usa «CABLE Output» come ingresso\n  e «CABLE Input» come uscita; IP-TRX-CTRL fa il contrario e lavora in semi-duplex. Con due cavi uno per direzione.\n- macOS: BlackHole 2ch (brew install blackhole-2ch).\n- Linux / Raspberry: il programma crea da solo i cavi IPTRX_RX e IPTRX_TX con pactl. Nel programma digitale:\n  ingresso «Monitor of IP-TRX-CTRL_RX», uscita «IP-TRX-CTRL_TX».\nQuando il programma chiede il PTT, IP-TRX-CTRL trasmette con l'audio del programma invece del microfono.	ΨΗΦΙΑΚΑ ΠΡΟΓΡΑΜΜΑΤΑ (πελάτης, όχι σε Windows 32 bit)\nΡυθμίσεις › «Ψηφιακά προγράμματα». Στο πρόγραμμα (WSJT-X, JTDX, JS8Call, fldigi…) διάλεξε τον πομποδέκτη Hamlib\n«NET rigctl», διεύθυνση 127.0.0.1:4532, PTT «CAT». Ήχος:\n- Windows 64 bit: VB-CABLE (το προτείνει ο οδηγός εγκατάστασης). Με ένα καλώδιο το πρόγραμμα χρησιμοποιεί το «CABLE Output» ως είσοδο\n  και το «CABLE Input» ως έξοδο· το IP-TRX-CTRL κάνει το αντίθετο και δουλεύει σε ημιαμφίδρομη λειτουργία. Με δύο καλώδια, ένα ανά κατεύθυνση.\n- macOS: BlackHole 2ch (brew install blackhole-2ch).\n- Linux / Raspberry: το πρόγραμμα δημιουργεί μόνο του τα καλώδια IPTRX_RX και IPTRX_TX με το pactl. Στο ψηφιακό πρόγραμμα:\n  είσοδος «Monitor of IP-TRX-CTRL_RX», έξοδος «IP-TRX-CTRL_TX».\nΌταν το πρόγραμμα ζητά PTT, το IP-TRX-CTRL εκπέμπει με τον ήχο του προγράμματος αντί για το μικρόφωνο.
+Programmi digitali: 	Ψηφιακά προγράμματα: 
+Programmi digitali: audio non avviato (	Ψηφιακά προγράμματα: ο ήχος δεν ξεκίνησε (
+Pronto	Έτοιμο
+Pronto · F1..F8 (Ctrl+Alt+F1..F8 da altri programmi), Esc interrompe · il microfono è escluso mentre parte un messaggio	Έτοιμο · F1..F8 (Ctrl+Alt+F1..F8 από άλλα προγράμματα), Esc διακόπτει · το μικρόφωνο είναι σε σίγαση όσο παίζει μήνυμα
+Pronto · F1..F8 mandano il testo della macro al server, che lo trasmette in CW (	Έτοιμο · τα F1..F8 στέλνουν το κείμενο της μακροεντολής στον διακομιστή, που το εκπέμπει σε CW (
+PROTEZIONE ROS\nIl server legge il ROS (SWR) della radio mentre trasmette. Con ROS da 1.9 in su la barra del ROS lampeggia in\nrosso (avviso). Con ROS da 2.5 in su per due letture di fila (circa un secondo) il server toglie il PTT, ferma\nmessaggi WAV, CW e audio verso la radio e blocca la trasmissione; sul client (e sul server) compare una finestra.\nLa trasmissione resta bloccata finché non premi «Sblocca la trasmissione»: se hai chiuso la finestra, clic sulla\nbarra del ROS per riaprirla. Controlla antenna, cavi, accordatore e banda prima di sbloccare.\nLa protezione è attiva dall'installazione; si disattiva o si cambiano le soglie in Impostazioni › Radio (server),\nanche dal client quando è collegato. Funziona se la radio fornisce il ROS a Hamlib (livello SWR).	ΠΡΟΣΤΑΣΙΑ SWR\nΟ διακομιστής διαβάζει το SWR του πομποδέκτη κατά την εκπομπή. Με SWR 1,9 ή περισσότερο η γραμμή SWR αναβοσβήνει\nκόκκινη (προειδοποίηση). Με SWR 2,5 ή περισσότερο σε δύο διαδοχικές μετρήσεις (περίπου ένα δευτερόλεπτο) ο διακομιστής απελευθερώνει το PTT, σταματά\nτα μηνύματα WAV, το CW και τον ήχο προς τον πομποδέκτη και αποκλείει την εκπομπή· στον πελάτη (και στον διακομιστή) εμφανίζεται παράθυρο.\nΗ εκπομπή μένει αποκλεισμένη μέχρι να πατήσεις «Ξεκλείδωμα εκπομπής»: αν έκλεισες το παράθυρο, κάνε κλικ στη\nγραμμή SWR για να το ξανανοίξεις. Πριν το ξεκλείδωμα έλεγξε κεραία, καλώδια, συντονιστή και ζώνη.\nΗ προστασία είναι ενεργή από την εγκατάσταση· απενεργοποιείται ή αλλάζουν τα κατώφλια στις Ρυθμίσεις › Πομποδέκτης (διακομιστής),\nκαι από τον πελάτη όταν είναι συνδεδεμένος. Λειτουργεί αν ο πομποδέκτης δίνει SWR στο Hamlib (στάθμη SWR).
+Protezione ROS (consigliata, attiva dall'installazione)	Προστασία SWR (συνιστάται, ενεργή από την εγκατάσταση)
+Prova	Δοκιμή
+Provo 	Δοκιμή 
+PTT\nPulsante «premi e tieni» o barra spaziatrice. Il server manda in trasmissione la radio con il metodo scelto:\nCAT, RTS, DTR, VOX o TCI. Per sicurezza il PTT si rilascia se il collegamento cade o la finestra perde il fuoco.\nLa spia RX/TX lampeggia di rosso quando la radio trasmette. Sotto il PTT una riga dice da quanto dura la\ntrasmissione e il tempo massimo, oppure perché la trasmissione non è permessa.	PTT\nΤο κουμπί «πάτα και κράτα» ή το διάστημα. Ο διακομιστής βάζει τον πομποδέκτη σε εκπομπή με τη μέθοδο που επιλέχθηκε:\nCAT, RTS, DTR, VOX ή TCI. Για ασφάλεια το PTT απελευθερώνεται αν πέσει η σύνδεση ή το παράθυρο χάσει την εστίαση.\nΗ λυχνία RX/TX αναβοσβήνει κόκκινη όταν ο πομποδέκτης εκπέμπει. Κατά το PTT μια γραμμή δείχνει πόσο διαρκεί\nη εκπομπή και τον μέγιστο χρόνο, ή γιατί δεν επιτρέπεται η εκπομπή.
+PTT (PREMI E TIENI)	PTT (ΠΑΤΑ ΚΑΙ ΚΡΑΤΑ)
+PTT attivo, attendo 	PTT ενεργό, περιμένω 
+PTT del programma sul server	PTT του προγράμματος στον διακομιστή
+PTT NON PERMESSO	PTT ΔΕΝ ΕΠΙΤΡΕΠΕΤΑΙ
+PTT non riuscito: 	Το PTT απέτυχε: 
+PTT verso la radio	PTT προς τον πομποδέκτη
+Pulisci	Καθαρισμός
+Pulsanti delle bande e passo di sintonia	Κουμπιά ζωνών και βήμα συντονισμού
+PUNCH da indirizzo nuovo 	PUNCH από νέα διεύθυνση 
+PUNCH ricevuto	PUNCH ελήφθη
+PUNCH_ACK ricevuto	PUNCH_ACK ελήφθη
+Punto d'incontro MQTT	Σημείο συνάντησης MQTT
+può trasmettere	μπορεί να εκπέμπει
+Può trasmettere (altrimenti solo ascolto)	Μπορεί να εκπέμπει (αλλιώς μόνο ακρόαση)
+Quanto filtrare: con i segnali deboli un valore più basso lascia passare più segnale	Πόσο φιλτράρει: με ασθενή σήματα μια μικρότερη τιμή αφήνει να περάσει περισσότερο σήμα
+questo PC	αυτός ο υπολογιστής
+Questo PC: IP-TRX-CTRL 	Αυτός ο υπολογιστής: IP-TRX-CTRL 
+RADIO (SOLO SERVER)	ΠΟΜΠΟΔΕΚΤΗΣ (ΜΟΝΟ ΔΙΑΚΟΜΙΣΤΗΣ)
+RADIO ICOM IN RETE (SERVER)	ΠΟΜΠΟΔΕΚΤΗΣ ICOM ΣΤΟ ΔΙΚΤΥΟ (ΔΙΑΚΟΜΙΣΤΗΣ)
+RADIO ICOM IN RETE (server, dalla 0.3.6)\nPer IC-7610, IC-9700, IC-705, IC-7300MK2, IC-905 e altre Icom con la rete: il server parla con la radio come\nRS-BA1 e wfview, senza cavi USB e senza un PC accanto alla radio. Sulla radio: Set › Network › Network Control ON\ne un utente in Network User1. Impostazioni › Radio Icom in rete (server): indirizzo della radio, porta 50001,\nutente e password (cifrata su questo PC). Poi: modello Hamlib della radio, PTT «CAT», scheda audio del server\n«Icom LAN · audio della radio» (ricezione e trasmissione a 8 kHz). Il CAT passa da rigctld collegato a un ponte\ninterno verso il flusso CI-V della radio. Protocollo dalle fonti di wfview (GPL 3) e kappanhang.\n  https://gitlab.com/eliggett/wfview   https://github.com/nonoo/kappanhang	ΠΟΜΠΟΔΕΚΤΗΣ ICOM ΣΤΟ ΔΙΚΤΥΟ (διακομιστής, από 0.3.6)\nΓια IC-7610, IC-9700, IC-705, IC-7300MK2, IC-905 και άλλα Icom με δίκτυο: ο διακομιστής μιλά με τον πομποδέκτη όπως τα\nRS-BA1 και wfview, χωρίς καλώδια USB και χωρίς υπολογιστή δίπλα στον πομποδέκτη. Στον πομποδέκτη: Set › Network › Network Control ON\nκαι ένας χρήστης στο Network User1. Ρυθμίσεις › Πομποδέκτης Icom στο δίκτυο (διακομιστής): διεύθυνση του πομποδέκτη, θύρα 50001,\nχρήστης και κωδικός (κρυπτογραφημένοι σε αυτόν τον υπολογιστή). Μετά: μοντέλο Hamlib του πομποδέκτη, PTT «CAT», κάρτα ήχου του διακομιστή\n«Icom LAN · ήχος του πομποδέκτη» (λήψη και εκπομπή στα 8 kHz). Το CAT περνά μέσω rigctld συνδεδεμένου σε εσωτερική\nγέφυρα προς τη ροή CI-V του πομποδέκτη. Το πρωτόκολλο από τις πηγές του wfview (GPL 3) και του kappanhang.\n  https://gitlab.com/eliggett/wfview   https://github.com/nonoo/kappanhang
+Radio Icom in rete: indirizzo non impostato (Impostazioni › Radio Icom in rete)	Πομποδέκτης Icom στο δίκτυο: δεν δόθηκε διεύθυνση (Ρυθμίσεις › Πομποδέκτης Icom στο δίκτυο)
+Radio Icom: serve una porta CI-V che Hamlib non usa, per esempio la seconda porta USB delle radio che la offrono come CI-V, impostata nel menu della radio. Indirizzo CI-V della radio in esadecimale (IC-7300 94, IC-705 A4, IC-9700 A2, IC-7610 98: controlla nel menu della radio). Il programma accende lo scopio e l'uscita dei dati della cascata (comandi CI-V 27 10 e 27 11). Con altre marche, per ora, il panadapter c'è solo via TCI.	Πομποδέκτης Icom: χρειάζεται μια θύρα CI-V που δεν χρησιμοποιεί το Hamlib, για παράδειγμα η δεύτερη θύρα USB στους πομποδέκτες που την προσφέρουν ως CI-V, ορισμένη στο μενού του πομποδέκτη. Διεύθυνση CI-V του πομποδέκτη σε δεκαεξαδικό (IC-7300 94, IC-705 A4, IC-9700 A2, IC-7610 98: έλεγξε στο μενού του πομποδέκτη). Το πρόγραμμα ανάβει την οθόνη και την αποστολή δεδομένων καταρράκτη (εντολές CI-V 27 10 και 27 11). Με άλλες μάρκες ο panadapter προς το παρόν είναι μόνο μέσω TCI.
+RADIO IN RETE (CLIENT DIRETTO)	ΠΟΜΠΟΔΕΚΤΗΣ ΣΤΟ ΔΙΚΤΥΟ (ΑΜΕΣΟΣ ΠΕΛΑΤΗΣ)
+RADIO IN RETE (COLLEGAMENTO DIRETTO)	ΠΟΜΠΟΔΕΚΤΗΣ ΣΤΟ ΔΙΚΤΥΟ (ΑΜΕΣΗ ΣΥΝΔΕΣΗ)
+RADIO IN RETE · 	ΠΟΜΠΟΔΕΚΤΗΣ ΣΤΟ ΔΙΚΤΥΟ · 
+Radio in rete: 	Πομποδέκτης στο δίκτυο: 
+Radio in rete: nome utente e password al massimo 	Πομποδέκτης στο δίκτυο: όνομα χρήστη και κωδικός έως 
+Radio non configurata	Ο πομποδέκτης δεν έχει ρυθμιστεί
+Radio non configurata (Impostazioni)	Ο πομποδέκτης δεν έχει ρυθμιστεί (Ρυθμίσεις)
+RADIO REMOTA	ΑΠΟΜΑΚΡΥΣΜΕΝΟΣ ΠΟΜΠΟΔΕΚΤΗΣ
+RADIO · IN LOCALE · 	ΠΟΜΠΟΔΕΚΤΗΣ · ΤΟΠΙΚΟΣ · 
+Radio: frequenza non ancora nota (la prende dal CAT)	Πομποδέκτης: συχνότητα ακόμα άγνωστη (έρχεται μέσω CAT)
+Radio: — (pitch non letto)	Πομποδέκτης: — (ο τόνος δεν διαβάστηκε)
+RAGGIUNGIBILE	ΠΡΟΣΒΑΣΙΜΗ
+raggiungibile	προσβάσιμη
+Rapporto per segnalare un problema	Αναφορά για να δηλώσεις πρόβλημα
+RAPPORTO PER UN PROBLEMA E VERSIONE NUOVA (dalla 0.3.0)\nImpostazioni › Abbinamento e registri › «Rapporto per un problema…»: salva un file con versione, sistema,\nimpostazioni principali e gli ultimi registri, con gli indirizzi IP pubblici sostituiti da [IP-1], [IP-2]…; poi\n«Apri la pagina delle segnalazioni» apre le Issue su GitHub, dove si allega il file.\nAll'avvio e ogni 6 ore il programma chiede a GitHub l'ultima release (api.github.com, senza account).	ΑΝΑΦΟΡΑ ΣΦΑΛΜΑΤΟΣ ΚΑΙ ΝΕΑ ΕΚΔΟΣΗ (από 0.3.0)\nΡυθμίσεις › Σύζευξη και αρχεία καταγραφής › «Αναφορά σφάλματος…»: αποθηκεύει αρχείο με έκδοση, σύστημα,\nκύριες ρυθμίσεις και τα τελευταία αρχεία καταγραφής, με τις δημόσιες διευθύνσεις IP αντικατεστημένες από [IP-1], [IP-2]…· μετά\nτο «Άνοιγμα σελίδας αναφοράς σφαλμάτων» ανοίγει τα Issues στο GitHub, όπου επισυνάπτεις το αρχείο.\nΣτην εκκίνηση και κάθε 6 ώρες το πρόγραμμα ρωτά το GitHub για την πιο πρόσφατη έκδοση (api.github.com, χωρίς λογαριασμό).
+Rapporto per un problema…	Αναφορά σφάλματος…
+Registra	Καταχώριση
+Registra l'audio di ogni QSO aperto nel «Registro» (dal nominativo scritto fino a «Registra»)	Εγγραφή του ήχου κάθε QSO που ανοίγει στο «Ημερολόγιο» (από το διακριτικό που γράφτηκε έως την «Καταχώριση»)
+Registrazione non avviata: 	Η εγγραφή δεν ξεκίνησε: 
+registrazioni WAV nella cartella «registrazioni»	Εγγραφές WAV στον φάκελο «registrazioni»
+Registro	Ημερολόγιο
+REGISTRO DEI QSO	ΗΜΕΡΟΛΟΓΙΟ QSO
+Registro dei QSO (ADIF e invio a GridTracker, JTAlert, Log4OM)	Ημερολόγιο QSO (ADIF και αποστολή σε GridTracker, JTAlert, Log4OM)
+REGISTRO DEI QSO (dalla 0.3.6)\nPulsante «Registro» in alto: nominativo, RST, locatore, nome, QTH e note; frequenza, banda, modo e orari arrivano\ndalla radio. «Registra» salva in registro.adi nella cartella delle impostazioni e, se attivo, manda il QSO ai\nprogrammi di log con il protocollo UDP di WSJT-X (messaggi «QSO Logged» e «Logged ADIF», porta 2237 di serie):\nGridTracker, JTAlert, Log4OM, N1MM, HRD e altri lo registrano come un QSO di WSJT-X. «Esporta ADIF…» salva un file\nper LoTW (TQSL), QRZ e Club Log. Impostazioni › Registro dei QSO: indirizzo, porta, il mio locatore.	ΗΜΕΡΟΛΟΓΙΟ QSO (από 0.3.6)\nΚουμπί «Ημερολόγιο» πάνω: διακριτικό, RST, εντοπιστής, όνομα, QTH και σημειώσεις· συχνότητα, ζώνη, τρόπος και ώρες έρχονται\nαπό τον πομποδέκτη. Η «Καταχώριση» αποθηκεύει στο registro.adi του φακέλου ρυθμίσεων και, αν είναι ενεργό, στέλνει το QSO σε\nπρογράμματα ημερολογίου με το πρωτόκολλο UDP του WSJT-X (μηνύματα «QSO Logged» και «Logged ADIF», θύρα 2237 προεπιλογή):\nGridTracker, JTAlert, Log4OM, N1MM, HRD και άλλα το καταχωρούν σαν QSO από το WSJT-X. Το «Εξαγωγή ADIF…» αποθηκεύει αρχείο\nγια LoTW (TQSL), QRZ και Club Log. Ρυθμίσεις › Ημερολόγιο QSO: διεύθυνση, θύρα, ο εντοπιστής μου.
+Registro esportato: 	Το ημερολόγιο εξήχθη: 
+Registro QSO	Ημερολόγιο QSO
+registro verboso acceso	λεπτομερές αρχείο καταγραφής ενεργό
+Registro verboso per il debug (debug.log nella cartella dei dati: pacchetti delle radio in rete, CAT, TCI, statistiche dell'audio)	Λεπτομερές αρχείο καταγραφής για διάγνωση (debug.log στον φάκελο δεδομένων: πακέτα πομποδεκτών δικτύου, CAT, TCI, στατιστικά ήχου)
+registro verboso spento	λεπτομερές αρχείο καταγραφής ανενεργό
+registro… 	καταγραφή… 
+Rete client	Δίκτυο του πελάτη
+RETE E AUDIO	ΔΙΚΤΥΟ ΚΑΙ ΗΧΟΣ
+Rete filtrata: chiedo al server porte 	Φιλτραρισμένο δίκτυο: ζητώ θύρες από τον διακομιστή 
+rete locale	τοπικό δίκτυο
+rete locale 	τοπικό δίκτυο 
+rete locale —	τοπικό δίκτυο —
+Rete server	Δίκτυο του διακομιστή
+Reti dei due PC	Δίκτυο των δύο υπολογιστών
+ricerca del router: prima UPnP (2 tentativi da 8 s), poi NAT-PMP…	αναζήτηση δρομολογητή: πρώτα UPnP (2 προσπάθειες των 8 s), μετά NAT-PMP…
+richiesta non valida	μη έγκυρο αίτημα
+Riduzione del rumore (Hamlib NR)	Μείωση θορύβου (Hamlib NR)
+Riduzione del rumore (NR)	Μείωση θορύβου (NR)
+Riduzione del rumore con la rete neurale HamNoise, addestrata su segnali HF: modello per la fonia in SSB/AM/FM e per il CW. Non agisce nei modi dati. Aggiunge circa 60 ms di ritardo.	Μείωση θορύβου με το νευρωνικό δίκτυο HamNoise, εκπαιδευμένο σε σήματα HF: ένα μοντέλο για φωνή σε SSB/AM/FM και ένα για CW. Δεν κάνει τίποτα στους ψηφιακούς τρόπους. Προσθέτει περίπου 60 ms καθυστέρηση.
+RIGCTL programma digitale collegato (#	RIGCTL ψηφιακό πρόγραμμα συνδέθηκε (#
+RIGCTL programma digitale scollegato (#	RIGCTL ψηφιακό πρόγραμμα αποσυνδέθηκε (#
+rigctld esterno: indirizzo e porta	εξωτερικό rigctld: διεύθυνση και θύρα
+Rileva	Αναγνώριση
+Rinomina	Μετονομασία
+Riprova	Επανάληψη
+risorse esaurite sul router	οι πόροι του δρομολογητή εξαντλήθηκαν
+ritardo 	καθυστέρηση 
+Ritardo fisso del tasto sul server (ms): assorbe i ritardi di internet	Σταθερή καθυστέρηση χειρισμού στον διακομιστή (ms): απορροφά τις καθυστερήσεις του διαδικτύου
+Ritardo PTT (ms)	Καθυστέρηση PTT (ms)
+ROS	SWR
+Rotella del mouse su una cifra: cambia quella cifra	Ροδέλα ποντικιού σε ψηφίο: αλλάζει εκείνο το ψηφίο
+router con IP 	δρομολογητής με IP 
+router trovato (	βρέθηκε δρομολογητής (
+router trovato anche con 	δρομολογητής βρέθηκε και με 
+router trovato con 	δρομολογητής βρέθηκε με 
+router UPnP non trovato: 	Δεν βρέθηκε δρομολογητής UPnP: 
+RST dato	RST που δόθηκε
+RST ricevuto	RST που ελήφθη
+RUOLI\nServer = il PC collegato alla radio (audio, CAT con Hamlib o TCI, PTT).\nClient = il PC dell'operatore. «Inverti ruoli» scambia i ruoli tra i due PC collegati.	ΡΟΛΟΙ\nΔιακομιστής = ο υπολογιστής συνδεδεμένος στον πομποδέκτη (ήχος, CAT με Hamlib ή TCI, PTT).\nΠελάτης = ο υπολογιστής του χειριστή. Το «Ανταλλαγή ρόλων» αντιστρέφει τους ρόλους μεταξύ των δύο συνδεδεμένων υπολογιστών.
+Ruoli invertiti: questo PC ora è il CLIENT.	Οι ρόλοι ανταλλάχθηκαν: αυτός ο υπολογιστής είναι τώρα ο ΠΕΛΑΤΗΣ.
+Ruoli invertiti: questo PC ora è il SERVER.	Οι ρόλοι ανταλλάχθηκαν: αυτός ο υπολογιστής είναι τώρα ο ΔΙΑΚΟΜΙΣΤΗΣ.
+Ruolo di questo PC	Ρόλος αυτού του υπολογιστή
+RX · audio ricevuto	RX · ήχος που λαμβάνεται
+Salva	Αποθήκευση
+Salva copia i file scelti nella cartella WAV del programma.	Η Αποθήκευση αντιγράφει τα επιλεγμένα αρχεία στον φάκελο WAV του προγράμματος.
+Salva il rapporto	Αποθήκευση αναφοράς
+Salva il rapporto…	Αποθήκευση αναφοράς…
+Salva la frequenza e il modo attuali (in questo PC o sul server, comuni a tutti i client)	Αποθήκευση της τρέχουσας συχνότητας και τρόπου (σε αυτόν τον υπολογιστή ή στον διακομιστή, κοινή για όλους τους πελάτες)
+Salva la pagina «Trova il server»	Αποθήκευση της σελίδας «Εύρεση διακομιστή»
+Salva la pagina «Trova il server»…	Αποθήκευση της σελίδας «Εύρεση διακομιστή»…
+Salva memoria	Αποθήκευση μνήμης
+Salvata. Copiala sul telefono o sul PC e aprila con il browser: chiede il codice fisso del server e trova l'indirizzo.	Αποθηκεύτηκε. Αντίγραψέ τη στο κινητό ή στον υπολογιστή και άνοιξέ τη με το πρόγραμμα περιήγησης: θα ζητήσει τον σταθερό κωδικό του διακομιστή και θα βρει τη διεύθυνση.
+Salvato. Apri una segnalazione (Issue) su GitHub e allega il file.	Αποθηκεύτηκε. Άνοιξε μια αναφορά (Issue) στο GitHub και επισύναψε το αρχείο.
+Salva…	Αποθήκευση…
+Sblocca la trasmissione	Ξεκλείδωμα εκπομπής
+scaduto	έληξε
+Scambia punto e linea	Αντιστροφή τελείας και παύλας
+scambio dei ruoli	ανταλλαγή ρόλων
+Scarico IP-TRX-CTRL 	Κατεβάζω το IP-TRX-CTRL 
+Scegli i cavi in automatico	Αυτόματη επιλογή καλωδίων
+scegli i due cavi nelle impostazioni	διάλεξε τα δύο καλώδια στις Ρυθμίσεις
+Scegli il file WAV per F	Διάλεξε το αρχείο WAV για το F
+Scegli il ruolo di questo PC. I ruoli si possono invertire in seguito con «Inverti ruoli». Client diretto: questo PC comanda da solo una radio con la presa di rete (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705; Kenwood TS-890S), senza un server in mezzo.	Διάλεξε τον ρόλο αυτού του υπολογιστή. Οι ρόλοι μπορούν να ανταλλαχθούν αργότερα με το «Ανταλλαγή ρόλων». Άμεσος πελάτης: αυτός ο υπολογιστής χειρίζεται μόνος του έναν πομποδέκτη με θύρα δικτύου (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705· Kenwood TS-890S), χωρίς ενδιάμεσο διακομιστή.
+Scegli prima il modello di radio.	Διάλεξε πρώτα το μοντέλο του πομποδέκτη.
+Scheda d'ingresso del server (audio della radio)	Κάρτα ήχου εισόδου του διακομιστή (ήχος του πομποδέκτη)
+Scheda d'uscita del server (audio verso la radio)	Κάρτα ήχου εξόδου του διακομιστή (ήχος προς τον πομποδέκτη)
+Schede audio del server	Κάρτες ήχου του διακομιστή
+SCHEDE AUDIO DEL SERVER\nIl client vede se le schede del server sono silenziate dal sistema operativo e può togliere il mute.\nDal riquadro «Schede audio del server» il client sceglie anche quali schede usa il server (ingresso = audio della\nradio, uscita = audio verso la radio): il server riavvia l'audio sulle schede nuove e, se non si aprono, torna a\nquelle di prima e lo segnala. La scelta resta salvata sul server.	ΚΑΡΤΕΣ ΗΧΟΥ ΤΟΥ ΔΙΑΚΟΜΙΣΤΗ\nΟ πελάτης βλέπει αν οι κάρτες του διακομιστή είναι σε σίγαση από το λειτουργικό σύστημα και μπορεί να αφαιρέσει τη σίγαση.\nΑπό το πεδίο «Κάρτες ήχου του διακομιστή» ο πελάτης επιλέγει επίσης ποιες κάρτες χρησιμοποιεί ο διακομιστής (είσοδος = ήχος του\nπομποδέκτη, έξοδος = ήχος προς τον πομποδέκτη): ο διακομιστής επανεκκινεί τον ήχο στις νέες κάρτες και, αν δεν ανοίξουν, επιστρέφει στις\nπροηγούμενες και το αναφέρει. Η επιλογή μένει αποθηκευμένη στον διακομιστή.
+Schede audio del server non apribili (	Δεν μπορούν να ανοίξουν οι κάρτες ήχου του διακομιστή (
+sconosciuto (un solo server STUN)	άγνωστο (μόνο ένας διακομιστής STUN)
+Scrivi due porte diverse tra 1024 e 65535: la prima per il controllo (TCP), la seconda per l'audio (TCP e UDP).	Γράψε δύο διαφορετικές θύρες μεταξύ 1024 και 65535: την πρώτη για τον έλεγχο (TCP), τη δεύτερη για τον ήχο (TCP και UDP).
+Scrivi il nome utente impostato nella radio (Network User1).	Γράψε το όνομα χρήστη που έχει οριστεί στον πομποδέκτη (Network User1).
+Scrivi il nominativo del corrispondente.	Γράψε το διακριτικό του ανταποκριτή.
+Scrivi il numero di 10 cifre che compare sul server (vale 10 minuti) oppure il codice fisso del server (12 cifre). Ogni server abbinato resta nell'elenco del client: dopo si sceglie da lì, senza numero.	Γράψε τον 10ψήφιο αριθμό που εμφανίζεται στον διακομιστή (ισχύει 10 λεπτά), ή τον σταθερό κωδικό του διακομιστή (12 ψηφία). Κάθε συζευγμένος διακομιστής μένει στη λίστα του πελάτη: μετά τον επιλέγεις εκεί, χωρίς αριθμό.
+Scrivi l'indirizzo della radio (quello che mostra il menu Network della radio).	Γράψε τη διεύθυνση του πομποδέκτη (αυτή που δείχνει το μενού Network του πομποδέκτη).
+Scrivi la frequenza in Hz, per esempio 14025000.	Γράψε τη συχνότητα σε Hz, για παράδειγμα 14025000.
+Scrivi una nota e premi Invio	Γράψε μια σημείωση και πάτα Enter
+Se non è questo, UPnP è spento sul router: entra nella pagina del router (di solito 192.168.1.1 o 192.168.0.1), cerca la voce «UPnP» (spesso in Rete, NAT, Avanzate o Servizi) e attivala. Sul FRITZ!Box va abilitata anche per il singolo PC (Internet › Abilitazioni, «abilitazione porte automatica»).	Αν δεν είναι αυτός, το UPnP είναι απενεργοποιημένο στον δρομολογητή: άνοιξε τη σελίδα του δρομολογητή (συνήθως 192.168.1.1 ή 192.168.0.1), βρες την επιλογή «UPnP» (συχνά στα Δίκτυο, NAT, Προχωρημένα ή Υπηρεσίες) και ενεργοποίησέ την. Στο FRITZ!Box πρέπει να επιτραπεί και για τον συγκεκριμένο υπολογιστή (Internet › Permit Access, «αυτόματο άνοιγμα θυρών»).
+Se è la 0.2.0 mancano la scelta delle schede audio del server (0.2.1) e il collegamento sulla rete locale (0.2.2). Conviene aggiornarlo.	Αν είναι η 0.2.0, λείπουν η επιλογή καρτών ήχου του διακομιστή (0.2.1) και η σύνδεση στο τοπικό δίκτυο (0.2.2). Καλύτερα να ενημερώσεις.
+secondi	δευτερόλεπτα
+Sei in solo ascolto: trasmette 	Μόνο ακούς · εκπέμπει: 
+sei in solo ascolto: trasmette 	μόνο ακούς · εκπέμπει: 
+SERVER\nla radio è collegata a questo PC	ΔΙΑΚΟΜΙΣΤΗΣ\nο πομποδέκτης συνδέεται σε αυτόν τον υπολογιστή
+Server (la radio è collegata qui)	Διακομιστής (ο πομποδέκτης συνδέεται εδώ)
+SERVER (STAZIONE RADIO)	ΔΙΑΚΟΜΙΣΤΗΣ (ΡΑΔΙΟΣΤΑΘΜΟΣ)
+Server abbinati (il client si collega a uno per volta: si sceglie nella finestra principale)	Συζευγμένοι διακομιστές (ο πελάτης συνδέεται σε έναν τη φορά: επιλέγεται στο κύριο παράθυρο)
+Server abbinati: scegliendone un altro, il collegamento in corso si chiude	Συζευγμένοι διακομιστές: η επιλογή άλλου κλείνει την τρέχουσα σύνδεση
+Server non raggiungibile	Ο διακομιστής δεν είναι προσβάσιμος
+Server non raggiungibile · giro 	Ο διακομιστής δεν είναι προσβάσιμος · γύρος 
+Server non raggiungibile, riprovo…	Ο διακομιστής δεν είναι προσβάσιμος, ξαναδοκιμάζω…
+Server TCI	Διακομιστής TCI
+SERVER TCI PER JTDX (CLIENT)	ΔΙΑΚΟΜΙΣΤΗΣ TCI ΓΙΑ JTDX (ΠΕΛΑΤΗΣ)
+Server TCI per JTDX, WSJT-X improved, MSHV e gli altri programmi TCI (CAT e audio senza cavi virtuali)	Διακομιστής TCI για JTDX, WSJT-X improved, MSHV και άλλα προγράμματα TCI (CAT και ήχος χωρίς εικονικά καλώδια)
+Servono quando il router non apre le porte da solo (UPnP spento, doppio NAT, ripetitore o nodo mesh che risponde al posto del router): inoltra sul router principale queste due porte verso questo PC, stesso numero dentro e fuori, poi premi «Usa queste porte». 	Χρειάζονται όταν ο δρομολογητής δεν ανοίγει μόνος του τις θύρες (UPnP απενεργοποιημένο, διπλό NAT, αναμεταδότης ή κόμβος mesh που απαντά αντί του δρομολογητή): προώθησε αυτές τις δύο θύρες στον κύριο δρομολογητή προς αυτόν τον υπολογιστή, ίδιος αριθμός μέσα και έξω, μετά πάτα «Χρήση αυτών των θυρών». 
+Sessione con la radio interrotta, riapro…	Η συνεδρία με τον πομποδέκτη διακόπηκε, την ξανανοίγω…
+Si attiva sul server. Da qui puoi salvare la pagina «Trova il server» da tenere sul telefono o su un altro PC.	Ενεργοποιείται στον διακομιστή. Από εδώ μπορείς να αποθηκεύσεις τη σελίδα «Εύρεση διακομιστή» για να την έχεις στο κινητό ή σε άλλον υπολογιστή.
+SICUREZZA DELLA 0.3.8\n- Broker cifrati: il collegamento ai broker usa TLS (broker.hivemq.com:8883, test.mosquitto.org:8886,\n  broker.emqx.io:8883) con il certificato verificato dalle autorità del sistema; se una rete o un PC vecchio non ci\n  riescono si torna da soli alla 1883. I programmi in chiaro e quelli cifrati si trovano lo stesso.\n- Segretezza futura: tra due programmi 0.3.8 ogni sessione ha chiavi effimere (ECDH P-256) oltre alla chiave\n  dell'abbinamento; chi la rubasse un giorno non potrebbe decifrare il traffico registrato prima. Con le versioni\n  precedenti resta l'handshake di prima.\n- Codici: oltre al blocco per indirizzo, dopo 30 codici sbagliati in 10 minuti da qualunque indirizzo abbinamenti\n  e accessi dal browser si sospendono per 15 minuti; i client già abbinati si collegano normalmente.	ΑΣΦΑΛΕΙΑ ΣΤΗΝ 0.3.8\n- Κρυπτογραφημένοι broker: η σύνδεση με τους broker χρησιμοποιεί TLS (broker.hivemq.com:8883, test.mosquitto.org:8886,\n  broker.emqx.io:8883) με το πιστοποιητικό ελεγμένο από τους εκδότες του συστήματος· αν ένα δίκτυο ή ένας παλιός υπολογιστής\n  δεν τα καταφέρνει, επιστρέφει μόνο του στο 1883. Μη κρυπτογραφημένα και κρυπτογραφημένα προγράμματα βρίσκουν το ένα το άλλο ούτως ή άλλως.\n- Εμπρόσθια μυστικότητα: ανάμεσα σε δύο προγράμματα 0.3.8 κάθε συνεδρία έχει βραχύβια κλειδιά (ECDH P-256) πέρα από το\n  κλειδί σύζευξης· όποιος το κλέψει κάποια μέρα δεν μπορεί να αποκρυπτογραφήσει κίνηση που καταγράφηκε πριν. Με παλαιότερες\n  εκδόσεις μένει η προηγούμενη χειραψία.\n- Κωδικοί: πέρα από τον αποκλεισμό ανά διεύθυνση, η σύζευξη και η πρόσβαση μέσω προγράμματος περιήγησης αποκλείονται για 15 λεπτά μετά από 30 λάθος κωδικούς\n  σε 10 λεπτά από οποιαδήποτε διεύθυνση· οι ήδη συζευγμένοι πελάτες συνδέονται κανονικά.
+SICUREZZA IN TRASMISSIONE	ΑΣΦΑΛΕΙΑ ΕΚΠΟΜΠΗΣ
+SICUREZZA IN TRASMISSIONE (SERVER)	ΑΣΦΑΛΕΙΑ ΕΚΠΟΜΠΗΣ (ΔΙΑΚΟΜΙΣΤΗΣ)
+SICUREZZA IN TRASMISSIONE (server, dalla 0.3.0)\nImpostazioni › Sicurezza in trasmissione (server), valgono per tutti i client:\n- Tempo massimo di una trasmissione (attivo, 180 s; da 30 a 600): allo scadere il PTT si toglie e resta tolto\n  finché non lo rilasci. 15 secondi prima la riga sotto il PTT diventa rossa.\n- Niente cambi di frequenza, modo, filtro, VFO B e split mentre la radio trasmette (attivo).\n- Precedenza a chi è alla radio (attiva, 3 minuti; da 1 a 30): se la radio trasmette senza che il programma l'abbia\n  comandata, o se si preme il PTT del programma sul server, il client non trasmette per quei minuti. Sul server un\n  clic sulla riga sotto il PTT toglie il blocco. Serve una radio che dica via CAT quando trasmette.\n- Solo ascolto: in Impostazioni › Abbinamento il server sceglie per ogni client «Può trasmettere» o no. Chi si\n  abbina con il codice fisso parte in solo ascolto (opzione attiva di serie).	ΑΣΦΑΛΕΙΑ ΕΚΠΟΜΠΗΣ (διακομιστής, από 0.3.0)\nΡυθμίσεις › Ασφάλεια εκπομπής (διακομιστής), ισχύουν για όλους τους πελάτες:\n- Μέγιστος χρόνος μιας εκπομπής (ενεργό, 180 s· από 30 έως 600): όταν λήξει, το PTT απελευθερώνεται και μένει απελευθερωμένο\n  μέχρι να το αφήσεις. 15 δευτερόλεπτα πριν, η γραμμή κάτω από το PTT γίνεται κόκκινη.\n- Καμία αλλαγή συχνότητας, τρόπου, φίλτρου, VFO B και split όσο ο πομποδέκτης εκπέμπει (ενεργό).\n- Προτεραιότητα σε αυτόν που είναι στον πομποδέκτη (ενεργό, 3 λεπτά· από 1 έως 30): αν ο πομποδέκτης εκπέμπει χωρίς να τον έχει ενεργοποιήσει\n  το πρόγραμμα, ή αν πατηθεί το PTT του προγράμματος στον διακομιστή, ο πελάτης δεν εκπέμπει για αυτά τα λεπτά. Στον διακομιστή ένα\n  κλικ στη γραμμή κάτω από το PTT αίρει τον αποκλεισμό. Χρειάζεται πομποδέκτη που δηλώνει μέσω CAT πότε εκπέμπει.\n- Μόνο ακρόαση: στις Ρυθμίσεις › Σύζευξη ο διακομιστής επιλέγει για κάθε πελάτη «Μπορεί να εκπέμπει» ή όχι. Όποιος\n  κάνει σύζευξη με τον σταθερό κωδικό ξεκινά μόνο με ακρόαση (επιλογή ενεργή από προεπιλογή).
+simmetrico (porte 	συμμετρικό (θύρες 
+SINTONIA CON LA ROTELLA\nMouse su una cifra della QRG (VFO A o VFO B) e rotella: quella cifra sale o scende di uno, con riporto sulle\ncifre a sinistra (sulle centinaia di Hz un passo = 100 Hz, sui kHz = 1 kHz…). La radio riceve la frequenza\nmentre giri; il numero mostrato è quello scelto finché la radio non conferma.	ΣΥΝΤΟΝΙΣΜΟΣ ΜΕ ΤΗ ΡΟΔΕΛΑ\nΤο ποντίκι σε ένα ψηφίο της συχνότητας (VFO A ή VFO B) και η ροδέλα: εκείνο το ψηφίο ανεβαίνει ή κατεβαίνει κατά ένα, με κρατούμενο\nστα ψηφία αριστερά (στις εκατοντάδες Hz ένα βήμα = 100 Hz, στα kHz = 1 kHz…). Ο πομποδέκτης λαμβάνει τη συχνότητα\nενώ γυρίζεις· ο αριθμός που φαίνεται είναι ο επιλεγμένος μέχρι να επιβεβαιώσει ο πομποδέκτης.
+SkyRoof chiara	SkyRoof ανοιχτό
+SkyRoof classica	SkyRoof κλασικό
+SkyRoof fuoco	SkyRoof φωτιά
+SkyRoof spettro	SkyRoof φάσμα
+SkyRoof verde	SkyRoof πράσινο
+SkyRoof viola	SkyRoof μωβ
+Soglia	Κατώφλι
+Soglie e attivazione: Impostazioni › Radio (server) › Protezione ROS. Ogni blocco è scritto in sessioni.log.	Κατώφλια και ενεργοποίηση: Ρυθμίσεις › Πομποδέκτης (διακομιστής) › Προστασία SWR. Κάθε αποκλεισμός γράφεται στο sessioni.log.
+solo ascolto	μόνο ακρόαση
+Sopra la soglia di avviso la barra del ROS lampeggia; sopra la soglia di blocco, per due letture di fila, il PTT si toglie, i messaggi e il CW si fermano e la trasmissione resta bloccata finché l'operatore non la sblocca dalla finestra che compare sul client (e qui).	Πάνω από το κατώφλι προειδοποίησης η γραμμή SWR αναβοσβήνει· πάνω από το κατώφλι αποκλεισμού, σε δύο διαδοχικές μετρήσεις το PTT απελευθερώνεται, τα μηνύματα και το CW σταματούν και η εκπομπή μένει αποκλεισμένη μέχρι ο χειριστής να την ξεκλειδώσει στο παράθυρο που εμφανίζεται στον πελάτη (και εδώ).
+spento	κλειστό
+spento (Impostazioni › Panadapter)	κλειστό (Ρυθμίσεις › Panadapter)
+spento nelle Impostazioni	απενεργοποιημένο στις Ρυθμίσεις
+SPLIT\nVFO B = VFO A + offset, da −50 a +50 kHz; passo 1 kHz in fonia, 0,1 kHz in CW.	SPLIT\nVFO B = VFO A + μετατόπιση, από −50 έως +50 kHz· βήμα 1 kHz σε φωνή, 0,1 kHz σε CW.
+SPLIT attivo · RX su VFO A, TX su VFO B	SPLIT ενεργό · RX στο VFO A, TX στο VFO B
+Squelch vocale	Squelch φωνής
+Squelch vocale in SSB, AM e FM: apre solo con la voce, non con portanti o scariche	Squelch φωνής σε SSB, AM και FM: ανοίγει μόνο σε ομιλία, όχι σε φέροντα ή θόρυβο
+statistiche audio: pacchetti ricevuti 	στατιστικά ήχου: πακέτα που ελήφθησαν 
+Stato	Κατάσταση
+stato sconosciuto	άγνωστη κατάσταση
+STAZIONE	ΣΤΑΘΜΟΣ
+stessa porta per PTT e CW: CW su 	ίδια θύρα για PTT και CW: CW στο 
+Sto cercando il router: attendi qualche secondo.	Αναζητώ τον δρομολογητή: περίμενε λίγα δευτερόλεπτα.
+STRUMENTI	ΟΡΓΑΝΑ
+Strumento ALC	Όργανο ALC
+Su di un passo	Ένα βήμα πάνω
+Su Windows serve una coppia di porte virtuali com0com (per esempio COM10 e COM11): qui scegli una delle due, nel programma di log l'altra come porta del WinKeyer.	Σε Windows χρειάζεται ένα ζεύγος εικονικών θυρών com0com (για παράδειγμα COM10 και COM11): διάλεξε τη μία εδώ και την άλλη στο πρόγραμμα ημερολογίου ως θύρα WinKeyer.
+Sul server (comune a tutti i client)	Στον διακομιστή (κοινό για όλους τους πελάτες)
+Tasti globali non disponibili senza X11 (Wayland)	Τα καθολικά πλήκτρα συντόμευσης δεν είναι διαθέσιμα χωρίς X11 (Wayland)
+Tasti globali non disponibili: 	Τα καθολικά πλήκτρα συντόμευσης δεν είναι διαθέσιμα: 
+tasto CW manuale	χειροκίνητο κλειδί CW
+Tasto CW manuale: sul server imposta l'invio CW su una linea DTR o RTS	Χειροκίνητο κλειδί CW: όρισε την αποστολή CW στον διακομιστή σε γραμμή DTR ή RTS
+TASTO CW USB E MIDI	ΚΛΕΙΔΙ CW USB ΚΑΙ MIDI
+TASTO CW USB E MIDI (client, dalla 0.3.6)\nImpostazioni › Tasto CW USB e MIDI. Modo tastiera (VBand, Vail e simili): Ctrl sinistro = punto, Ctrl destro =\nlinea. Manipolatore iambico modo A o B, oppure tasto verticale; velocità 5-60 WPM, scambio punto/linea, tono di\nascolto sul PC al pitch CW. MIDI (Vail in modo MIDI, TinyMIDI): Do = verticale, Do# = punto, Re = linea; Windows\ne Linux (gruppo «audio»), non sul Mac. Il manipolatore è sul client e manda i tempi del tasto al server, che li\nripete con il ritardo fisso del tasto CW. Nella pagina web: Impostazioni › Tasto CW (tastiera; MIDI con Chrome/Edge).	ΚΛΕΙΔΙ CW USB ΚΑΙ MIDI (πελάτης, από 0.3.6)\nΡυθμίσεις › Κλειδί CW USB και MIDI. Λειτουργία πληκτρολογίου (VBand, Vail και παρόμοια): αριστερό Ctrl = τελεία, δεξί Ctrl =\nπαύλα. Ιαμβικό κλειδί τρόπος A ή B, ή ίσιο κλειδί· ταχύτητα 5-60 WPM, αντιστροφή τελείας/παύλας, τόνος\nελέγχου στον υπολογιστή με τον τόνο CW. MIDI (Vail σε λειτουργία MIDI, TinyMIDI): C = ίσιο, C# = τελεία, D = παύλα· Windows\nκαι Linux (ομάδα «audio»), όχι σε Mac. Το κλειδί είναι στον πελάτη και στέλνει τους χρόνους χειρισμού στον διακομιστή, που\nτους επαναλαμβάνει με τη σταθερή καθυστέρηση του κλειδιού CW. Στην ιστοσελίδα: Ρυθμίσεις › Κλειδί CW (πληκτρολόγιο· MIDI με Chrome/Edge).
+Tasto MIDI (Vail in modo MIDI, TinyMIDI): nota Do = verticale, Do# = punto, Re = linea	Κλειδί MIDI (Vail σε λειτουργία MIDI, TinyMIDI): νότα C = ίσιο, C# = τελεία, D = παύλα
+Tasto MIDI non disponibile: 	Το κλειδί MIDI δεν είναι διαθέσιμο: 
+Tasto su linea DTR	Κλειδί στη γραμμή DTR
+Tasto su linea RTS	Κλειδί στη γραμμή RTS
+tasto su porta seriale	κλειδί σε σειριακή θύρα
+Tasto USB in modo tastiera (VBand, Vail): Ctrl sinistro = punto, Ctrl destro = linea	Κλειδί USB σε λειτουργία πληκτρολογίου (VBand, Vail): αριστερό Ctrl = τελεία, δεξί Ctrl = παύλα
+Tasto verticale	Ίσιο κλειδί
+Tavolozze di SkyRoof (VE3NEA) o quella originale; valgono anche per il panadapter.	Οι παλέτες του SkyRoof (VE3NEA) ή η αρχική· ισχύουν και για τον panadapter.
+TCI (ExpertSDR, Thetis e altri SDR)	TCI (ExpertSDR, Thetis και άλλα SDR)
+TCI non collegato	Το TCI δεν είναι συνδεδεμένο
+TCI · audio della radio	TCI · ήχος του πομποδέκτη
+TCI · flusso IQ	TCI · ροή IQ
+TCI: collegamento in corso	TCI: συνδέομαι
+Tempo massimo (da 30 a 600 s): conta le trasmissioni comandate dal programma (PTT, messaggi, tasto CW su linea seriale, programmi digitali); allo scadere il PTT si toglie e resta tolto finché l'operatore non lo rilascia. Precedenza: se la radio trasmette senza che il programma l'abbia comandata (microfono o PTT della radio), o se si preme il PTT di questo programma sul server, la trasmissione del client si blocca per i minuti scelti (da 1 a 30); funziona con le radio che dicono via CAT quando sono in trasmissione. Il blocco si toglie prima con un clic sulla riga sotto il PTT.	Μέγιστος χρόνος (από 30 έως 600 s): μετρά τις εκπομπές που ενεργοποίησε το πρόγραμμα (PTT, μηνύματα, κλειδί CW σε σειριακή γραμμή, ψηφιακά προγράμματα)· όταν λήξει, το PTT απελευθερώνεται και μένει απελευθερωμένο μέχρι ο χειριστής να το αφήσει. Προτεραιότητα: αν ο πομποδέκτης εκπέμπει χωρίς να τον έχει ενεργοποιήσει το πρόγραμμα (μικρόφωνο ή PTT του πομποδέκτη), ή αν πατηθεί το PTT αυτού του προγράμματος στον διακομιστή, η εκπομπή του πελάτη αποκλείεται για τα λεπτά που επιλέχθηκαν (από 1 έως 30)· λειτουργεί με πομποδέκτες που δηλώνουν μέσω CAT πότε εκπέμπουν. Ο αποκλεισμός αίρεται νωρίτερα με κλικ στη γραμμή κάτω από το PTT.
+Tempo massimo di trasmissione (	Μέγιστος χρόνος εκπομπής (
+Tempo massimo di trasmissione raggiunto: rilascia il PTT per trasmettere di nuovo.	Ο μέγιστος χρόνος εκπομπής συμπληρώθηκε: άφησε το PTT για να εκπέμψεις ξανά.
+Tempo massimo di trasmissione, blocco dei cambi di frequenza in trasmissione, precedenza a chi è alla radio e solo ascolto si impostano sul server: valgono per tutti i client.	Μέγιστος χρόνος εκπομπής, αποκλεισμός αλλαγών συχνότητας κατά την εκπομπή, προτεραιότητα σε αυτόν που είναι στον πομποδέκτη και μόνο ακρόαση ρυθμίζονται στον διακομιστή: ισχύουν για όλους τους πελάτες.
+Tempo massimo di una trasmissione	Μέγιστος χρόνος μιας εκπομπής
+tentativo 	προσπάθειες 
+tenuta dello squelch	διατήρηση του squelch
+Testo da trasmettere	Κείμενο προς αποστολή
+Togli accesso	Αφαίρεση πρόσβασης
+Togli dall'elenco	Αφαίρεση από τη λίστα
+Togli il mute da solo	Αυτόματη αφαίρεση σίγασης
+Togli mute	Αφαίρεση σίγασης
+Toglie i blocchi del firewall di Windows per questo programma (anche quelli creati premendo «Annulla» alla prima richiesta di Windows) e consente le connessioni in arrivo su tutte le reti. Chiede la conferma di amministratore.	Αφαιρεί τους αποκλεισμούς του Τείχους προστασίας των Windows για αυτό το πρόγραμμα (και αυτούς που δημιουργήθηκαν πατώντας «Άκυρο» στην πρώτη ερώτηση των Windows) και επιτρέπει τις εισερχόμενες συνδέσεις σε όλα τα δίκτυα. Ζητά επιβεβαίωση διαχειριστή.
+Tolgo il blocco della trasmissione remota? Il client potrà trasmettere subito.	Άρση του αποκλεισμού απομακρυσμένης εκπομπής; Ο πελάτης θα μπορεί να εκπέμψει αμέσως.
+Tolgo l'accesso a «	Αφαιρώ την πρόσβαση του «
+Tolgo «	Αφαιρώ το «
+Tono di ascolto qui (al pitch CW del programma)	Τόνος ελέγχου εδώ (με τον τόνο CW του προγράμματος)
+Trasmissione bloccata per ROS alto: testo CW non inviato	Η εκπομπή αποκλείστηκε λόγω υψηλού SWR: το κείμενο CW δεν εστάλη
+Trasmissione bloccata: ROS 	Η εκπομπή αποκλείστηκε: SWR 
+trasmissione dalla radio	εκπομπή από τον πομποδέκτη
+Trasmissione del client bloccata per 	Η εκπομπή του πελάτη αποκλείστηκε για 
+Trasmissione non permessa: 	Η εκπομπή δεν επιτρέπεται: 
+Trasmissione sbloccata.	Η εκπομπή ξεκλειδώθηκε.
+Trasmissione sbloccata: controlla antenna e cavi prima di trasmettere	Η εκπομπή ξεκλειδώθηκε: έλεγξε κεραία και καλώδια πριν εκπέμψεις
+Troppi codici sbagliati (	Πάρα πολλοί λάθος κωδικοί (
+Troppi tentativi sbagliati: riprova tra qualche minuto.	Πάρα πολλές λάθος προσπάθειες: ξαναδοκίμασε σε λίγα λεπτά.
+Trovata su 	Βρέθηκε στο 
+Trovati 	Βρέθηκαν 
+trovato il router giusto con UPnP · IP esterno dichiarato: 	βρήκα τον σωστό δρομολογητή με UPnP · δηλωμένη εξωτερική IP: 
+Trovato un cavo virtuale: funziona in semi-duplex (ricezione e trasmissione si alternano sullo stesso cavo).	Βρήκα ένα εικονικό καλώδιο: λειτουργεί σε ημιαμφίδρομη λειτουργία (λήψη και εκπομπή εναλλάσσονται στο ίδιο καλώδιο).
+TX e RX su VFO A	TX και RX στο VFO A
+TX · audio inviato	TX · ήχος που εκπέμπεται
+TX · MESSAGGIO	TX · ΜΗΝΥΜΑ
+UDP bloccato o STUN non raggiungibile	Το UDP είναι αποκλεισμένο ή το STUN δεν είναι προσβάσιμο
+ULTIMI QSO	ΤΕΛΕΥΤΑΙΑ QSO
+Un client in solo ascolto non può cambiare la protezione ROS.	Ένας πελάτης μόνο ακρόασης δεν μπορεί να αλλάξει την προστασία SWR.
+Un client in solo ascolto non può chiedere lo scambio dei ruoli.	Ένας πελάτης μόνο ακρόασης δεν μπορεί να ζητήσει ανταλλαγή ρόλων.
+Un client in solo ascolto non può sbloccare la trasmissione.	Ένας πελάτης μόνο ακρόασης δεν μπορεί να ξεκλειδώσει την εκπομπή.
+UPnP attivo (	UPnP ενεργό (
+UPnP attivo sul router (	UPnP ενεργό στον δρομολογητή (
+UPnP da un apparecchio della rete (	UPnP από συσκευή του δικτύου (
+UPNP E LED\nAll'avvio (server e client) una finestra dice se il router ha UPnP attivo e, se manca, la causa probabile e cosa\nfare. Il LED «UPnP» in alto è verde lampeggiante finché il router risponde (controllo ogni 60 s), rosso se manca,\ngrigio durante la ricerca. Clic sul LED per riaprire la finestra.	UPNP ΚΑΙ ΛΥΧΝΙΑ\nΣτην εκκίνηση (διακομιστής και πελάτης) ένα παράθυρο δείχνει αν ο δρομολογητής έχει ενεργό UPnP και, αν λείπει, την πιθανή αιτία και τι\nνα κάνεις. Η λυχνία «UPnP» πάνω αναβοσβήνει πράσινη όσο ο δρομολογητής απαντά (έλεγχος κάθε 60 s), κόκκινη αν λείπει,\nγκρι κατά την αναζήτηση. Κάνε κλικ στη λυχνία για να ξανανοίξεις το παράθυρο.
+UPnP era attivo ma il router ha smesso di rispondere.\n\n	Το UPnP ήταν ενεργό, αλλά ο δρομολογητής σταμάτησε να απαντά.\n\n
+UPnP non disponibile · 	UPnP μη διαθέσιμο · 
+UPnP non disponibile: 	UPnP μη διαθέσιμο: 
+UPnP non risponde: provo NAT-PMP	Το UPnP δεν απαντά: δοκιμάζω NAT-PMP
+UPnP non trovato sul router (	Δεν βρέθηκε UPnP στον δρομολογητή (
+UPnP non trovato sul router: clic per i dettagli	Δεν βρέθηκε UPnP στον δρομολογητή: κάνε κλικ για λεπτομέρειες
+UPnP solo su un altro apparecchio della rete (	UPnP μόνο σε άλλη συσκευή του δικτύου (
+UPnP sul router: ricerca in corso	UPnP στον δρομολογητή: αναζήτηση
+UPnP: ricerca in corso	UPnP: αναζήτηση
+UPnP: tentativo 	UPnP: προσπάθεια 
+Usa programmi digitali (WSJT-X, JTDX, JS8Call, fldigi…) con questo client	Χρήση ψηφιακών προγραμμάτων (WSJT-X, JTDX, JS8Call, fldigi…) με αυτόν τον πελάτη
+Usa queste porte	Χρήση αυτών των θυρών
+Usa un rigctld esterno già avviato	Χρήση εξωτερικού rigctld που ήδη τρέχει
+Uscita: verso l'ingresso TX della radio	Έξοδος: προς την είσοδο TX του πομποδέκτη
+Utente	Χρήστης
+utente	χρήστης
+Vai	Μετάβαση
+Variabili: {MYCALL} mio nominativo · {CALL} corrispondente · {NR} numero progressivo · {RST} rapporto. Prova = ascolto in sidetone locale, senza trasmettere. In trasmissione il testo è inviato con il keyer interno della radio (send_morse).	Μεταβλητές: {MYCALL} το διακριτικό μου · {CALL} ανταποκριτής · {NR} αύξων αριθμός · {RST} αναφορά. Δοκιμή = ακρόαση με τοπικό τόνο ελέγχου, χωρίς εκπομπή. Στην εκπομπή το κείμενο στέλνεται με το ενσωματωμένο κλειδί του πομποδέκτη (send_morse).
+Velocità	Ταχύτητα
+velocità	ταχύτητα
+Velocità RX	Ταχύτητα RX
+Velocità TX	Ταχύτητα TX
+Verde	Πράσινο
+verde	πράσινο
+verifico IPv4 / IPv6…	ελέγχω IPv4 / IPv6…
+versione non supportata	μη υποστηριζόμενη έκδοση
+VERSIONI COMPATIBILI\nServer e client devono avere versioni dello stesso «protocollo». La versione di questo PC è nella finestra «Informazioni e licenze».\n  Versioni          Protocollo   Compatibili con\n  0.1.0 – 0.1.3     1            solo 0.1.x\n  0.2.0 – 0.2.8     2            tutte le 0.2.x\n  0.3.0 - 0.4.0     3            solo 0.3.x (numero a 10 cifre, codice fisso, più client, sicurezza TX, panadapter; 0.3.1 browser;\n                                 0.3.2 aggiornamenti automatici)\nDentro la serie 0.2 alcune funzioni servono su tutti e due i PC:\n  scelta delle schede audio del server dal client ......... 0.2.1 o successiva\n  server senza UPnP e collegamento sulla rete locale ...... 0.2.2 o successiva\n  scambio della versione e controllo automatico ........... 0.2.3 o successiva\n  porte in uscita del client comunicate al server ......... 0.2.4 o successiva\n  protezione ROS (avviso e blocco della trasmissione) ..... 0.2.4 o successiva\n  CAT e audio del server via TCI ......................... 0.2.5 sul server\n  ciclo delle porte anche nell'abbinamento ............... 0.2.7 su entrambi i PC\n  numero a 10 cifre ed elenco dei server sul client ....... 0.3.0 su entrambi i PC\n  più client sul server e codice fisso del server ......... 0.3.0 su entrambi i PC\n  sicurezza in trasmissione, comandi radio, panadapter .... 0.3.0 su entrambi i PC\n  accesso dal browser (pagina web HTTPS) .................. 0.3.1 sul server\n  aggiornamenti automatici ............................... 0.3.2 su ciascun PC (ognuno si aggiorna per sé)\nDalla 0.2.3 i due PC si scambiano la versione (sul broker MQTT durante l'abbinamento e all'inizio di ogni\ncollegamento). Se il protocollo è diverso l'abbinamento si ferma e compare una finestra; se l'altro PC è\npiù vecchio compare un avviso. La versione dell'altro PC si vede nella riga della sua rete.	ΣΥΜΒΑΤΕΣ ΕΚΔΟΣΕΙΣ\nΔιακομιστής και πελάτης πρέπει να έχουν εκδόσεις του ίδιου «πρωτοκόλλου». Η έκδοση αυτού του υπολογιστή είναι στο παράθυρο «Πληροφορίες και άδειες».\n  Εκδόσεις          Πρωτόκολλο   Συμβατές με\n  0.1.0 – 0.1.3     1            μόνο 0.1.x\n  0.2.0 – 0.2.8     2            όλες τις 0.2.x\n  0.3.0 - 0.4.0     3            μόνο 0.3.x (10ψήφιος αριθμός, σταθερός κωδικός, πολλοί πελάτες, ασφάλεια εκπομπής, panadapter· 0.3.1 πρόγραμμα περιήγησης·\n                                 0.3.2 αυτόματες ενημερώσεις)\nΣτη σειρά 0.2 κάποιες λειτουργίες χρειάζονται και στους δύο υπολογιστές:\n  επιλογή καρτών ήχου του διακομιστή από τον πελάτη ..... 0.2.1 ή νεότερη\n  διακομιστής χωρίς UPnP και σύνδεση σε τοπικό δίκτυο ... 0.2.2 ή νεότερη\n  ανταλλαγή εκδόσεων και αυτόματος έλεγχος .............. 0.2.3 ή νεότερη\n  εξερχόμενες θύρες του πελάτη δηλωμένες στον διακομιστή  0.2.4 ή νεότερη\n  προστασία SWR (προειδοποίηση και αποκλεισμός εκπομπής)  0.2.4 ή νεότερη\n  CAT και ήχος του διακομιστή μέσω TCI .................. 0.2.5 στον διακομιστή\n  κύκλος θυρών και στη σύζευξη .......................... 0.2.7 και στους δύο υπολογιστές\n  10ψήφιος αριθμός και λίστα διακομιστών στον πελάτη .... 0.3.0 και στους δύο υπολογιστές\n  πολλοί πελάτες στον διακομιστή και σταθερός κωδικός ... 0.3.0 και στους δύο υπολογιστές\n  ασφάλεια εκπομπής, εντολές πομποδέκτη, panadapter ..... 0.3.0 και στους δύο υπολογιστές\n  πρόσβαση μέσω προγράμματος περιήγησης (σελίδα HTTPS) .. 0.3.1 στον διακομιστή\n  αυτόματες ενημερώσεις ................................. 0.3.2 σε κάθε υπολογιστή (ο καθένας ενημερώνει τον εαυτό του)\nΑπό την 0.2.3 οι δύο υπολογιστές ανταλλάσσουν τις εκδόσεις τους (μέσω του broker MQTT στη σύζευξη και στην αρχή κάθε\nσύνδεσης). Αν το πρωτόκολλο διαφέρει, η σύζευξη σταματά και εμφανίζεται παράθυρο· αν ο άλλος υπολογιστής είναι\nπαλαιότερος, εμφανίζεται προειδοποίηση. Η έκδοση του άλλου υπολογιστή φαίνεται στη γραμμή δικτύου του.
+Versioni non compatibili	Οι εκδόσεις δεν είναι συμβατές
+verso il programma: 	προς το πρόγραμμα: 
+Viola	Μωβ
+viola	μωβ
+virtuale	εικονική
+VOICE KEYER · 8 messaggi WAV	ΦΩΝΗΤΙΚΟΣ ΧΕΙΡΙΣΜΟΣ · 8 μηνύματα WAV
+Vol. ingr.	Έντ. εισ.
+Vol. usc.	Έντ. εξ.
+VOX (nessun comando)	VOX (χωρίς εντολή)
+VOX (si accende solo con il pulsante «VOX» accanto al PTT del client, ed è spento a ogni avvio): soglia in dBFS sul microfono (più bassa = più sensibile, di solito tra -40 e -25) e tenuta in millisecondi dopo l'ultima parola. Serve la cuffia: con l'altoparlante il VOX si accenderebbe con l'audio della radio (il programma prova a riconoscerlo e lo ignora). Opus: banda dell'audio compresso in ciascun verso; 16 kbit/s va bene quasi sempre, 8 kbit/s per il telefono in giro, 24-32 per la musica dei net.	VOX (ενεργοποιείται μόνο με το κουμπί «VOX» δίπλα στο PTT του πελάτη και είναι κλειστό σε κάθε εκκίνηση): κατώφλι σε dBFS στο μικρόφωνο (χαμηλότερο = πιο ευαίσθητο, συνήθως μεταξύ -40 και -25) και διατήρηση σε χιλιοστά του δευτερολέπτου μετά την τελευταία λέξη. Χρειάζονται ακουστικά: με ηχείο το VOX θα ενεργοποιούνταν από τον ήχο του πομποδέκτη (το πρόγραμμα προσπαθεί να τον αναγνωρίσει και να τον αγνοήσει). Opus: εύρος ζώνης του συμπιεσμένου ήχου σε κάθε κατεύθυνση· 16 kbit/s αρκούν σχεδόν πάντα, 8 kbit/s για κινητό εν κινήσει, 24-32 για μουσική σε κύκλους.
+VOX, SQUELCH VOCALE E REGISTRAZIONE	VOX, SQUELCH ΦΩΝΗΣ ΚΑΙ ΕΓΓΡΑΦΗ
+VOX: soglia	VOX: κατώφλι
+Vuoi chiedere al peer di invertire i ruoli? Il server diventerà client e viceversa.	Να ζητήσεις από τον ανταποκριτή ανταλλαγή ρόλων; Ο διακομιστής γίνεται πελάτης και αντίστροφα.
+WEB porta 	Θύρα WEB 
+Windows nega l'accesso al microfono: sbloccalo in Impostazioni › Privacy › Microfono sul server.	Τα Windows αρνούνται την πρόσβαση στο μικρόφωνο: επίτρεψέ τη στον διακομιστή στις Ρυθμίσεις › Προστασία προσωπικών δεδομένων › Μικρόφωνο.
+WinKeyer non avviato: 	Το WinKeyer δεν ξεκίνησε: 
+WINKEYER PER I PROGRAMMI DI LOG (CLIENT)	WINKEYER ΓΙΑ ΠΡΟΓΡΑΜΜΑΤΑ ΗΜΕΡΟΛΟΓΙΟΥ (ΠΕΛΑΤΗΣ)
+WinKeyer per i programmi di log (N1MM, DXLog, TR4W, Win-Test, QLog…): il CW che mandano parte dalla radio	WinKeyer για προγράμματα ημερολογίου (N1MM, DXLog, TR4W, Win-Test, QLog…): το CW που στέλνουν βγαίνει από τον πομποδέκτη
+«Aggiorna adesso» la installa e riavvia il programma.	Το «Ενημέρωση τώρα» την εγκαθιστά και επανεκκινεί το πρόγραμμα.
+«Porta al pitch» sposta il VFO A perché questo segnale cada sul pitch del decodificatore principale.	Το «Στον τόνο» μετακινεί το VFO A ώστε αυτό το σήμα να πέσει στον τόνο του κύριου αποκωδικοποιητή.
+«virtuale» crea una porta seriale finta: nel programma di log indica come porta del WinKeyer il percorso «winkeyer» nella cartella delle impostazioni (	Το «εικονική» δημιουργεί προσομοιωμένη σειριακή θύρα: στο πρόγραμμα ημερολογίου όρισε ως θύρα WinKeyer τη διαδρομή «winkeyer» στον φάκελο ρυθμίσεων (
+»  · Esc interrompe	»  · Esc διακόπτει
+» dall'elenco e cancello la sua chiave? Per usarlo di nuovo servirà un nuovo numero di abbinamento.	» από τη λίστα και να διαγραφεί το κλειδί του; Για να ξαναχρησιμοποιηθεί θα χρειαστεί νέος αριθμός σύζευξης.
+» e come PTT «CAT». Non serve la porta seriale. La password resta cifrata su questo PC.	» και ως PTT «CAT». Η σειριακή θύρα δεν χρειάζεται. Ο κωδικός μένει κρυπτογραφημένος σε αυτόν τον υπολογιστή.
+» e mi collego a «	» και συνδέεται στο «
+» non si legge: abbinalo di nuovo.	» δεν είναι αναγνώσιμο: κάνε ξανά σύζευξη.
+», uscita «	», έξοδος «
+»? Cancello la sua chiave: non potrà più collegarsi	»; Διαγράφω το κλειδί του: δεν θα μπορεί πια να συνδεθεί
+È disponibile IP-TRX-CTRL 	Διαθέσιμο: IP-TRX-CTRL 
+■ Ferma	■ Διακοπή
+▶ inviato · ◀ ricevuto	▶ εστάλη · ◀ ελήφθη
+● Registra	● Εγγραφή
+Lingua dell'interfaccia. Le scritte non ancora tradotte si vedono in inglese (in italiano per l'inglese). Cambia al riavvio del programma.	Γλώσσα της διεπαφής. Τα κείμενα που δεν έχουν μεταφραστεί ακόμα εμφανίζονται στα αγγλικά. Η αλλαγή ισχύει μετά την επανεκκίνηση του προγράμματος.
+Ingr.	Εισ.
+Porta 	Θύρα 
+Motivo: 	Αιτία: 
+Stato: 	Κατάσταση: 
+Nominativo: 	Διακριτικό: 
+Memoria: 	Μνήμη: 

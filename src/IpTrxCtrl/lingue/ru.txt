@@ -1,0 +1,1133 @@
+# IP-TRX-CTRL - Русский (ru) translation of the user interface. UTF-8. Same method as YA-NEC.
+# One entry per line: <Italian key><TAB><translation>. Keys are listed in chiavi.txt (same folder).
+# In both columns the two characters \n mean a line break. Keep the placeholders {MYCALL}, {CALL}, {NR}, {RST}.
+# Keys that start or end with a space or punctuation are pieces of longer sentences: keep those spaces.
+# Lines starting with # are comments. Missing entries are shown in English.
+\n\nIn alternativa: attivare UPnP sul router principale, mettere in DMZ il PC 	\n\nИли: включи UPnP в основном роутере, помести этот ПК в DMZ 
+\n\nPorte da aprire sul router principale verso questo PC (	\n\nПорты, которые нужно пробросить в основном роутере на этот ПК (
+\n\nQueste porte cambiano a ogni avvio: per inoltrarle a mano scegline due fisse in Impostazioni › PORTE APERTE SUL ROUTER.	\n\nЭти порты меняются при каждом запуске: чтобы пробросить их вручную, выбери два постоянных в Настройки › ПОРТЫ, ОТКРЫТЫЕ В РОУТЕРЕ.
+\n\nSono le porte che hai scelto: controlla che l'inoltro sul router punti a questo PC.	\n\nЭто выбранные тобой порты: проверь, что проброс в роутере указывает на этот ПК.
+\nIP pubblico 	\nПубличный IP 
+\nRete di questo PC: 	\nСеть этого ПК: 
+  (si gestisce nelle Impostazioni)	  (управляется в Настройках)
+  HELLO cifrato	  зашифрованный HELLO
+  · in coda: 	  · в очереди: 
+ (aperte anche con UPnP)	 (также открыт через UPnP)
+ (atteso: il server ha verificato che da internet non si entra)	 (ожидаемо: сервер проверил, что из интернета никто не войдёт)
+ (funziona con DMZ, inoltro manuale sul router o sulla stessa rete locale)	 (работает с DMZ, ручным пробросом в роутере или в той же локальной сети)
+ (inoltro manuale sul router)	 (ручной проброс в роутере)
+ (molti router non permettono di rientrare dal proprio IP pubblico)	 (многие роутеры не позволяют войти обратно через собственный публичный IP)
+ (normale se questo PC non è sulla rete di casa del server)	 (нормально, если этот ПК не в домашней сети сервера)
+ (pedale / tasto) non apribile: 	 (педаль / ключ) нельзя открыть: 
+ (porta del PC 	 (порт ПК 
+ (prima 	 (до 
+ (protocollo 	 (протокол 
+ (questa è la 	 (это 
+ (serve DMZ o inoltro manuale)	 (нужен DMZ или ручной проброс)
+ (soglia di blocco 	 (порог блокировки 
+ (sorgente 	 (источник 
+ (spesso è l'IP condiviso dell'operatore, CGNAT).	 (часто общий IP провайдера, CGNAT).
+ (tentativo 	 (попытка 
+ (una porta nuova per lato a ogni giro)…	 (новый порт с обеих сторон в каждом раунде)…
+ (vale in rete locale, con DMZ o inoltro manuale)	 (работает в локальной сети, с DMZ или ручным пробросом)
+ (vale in rete locale, con DMZ o inoltro manuale; da fuori serve il collegamento inverso)	 (работает в локальной сети, с DMZ или ручным пробросом; снаружи нужно обратное соединение)
+ aperta sul router	 открыт в роутере
+ aperta sul router con 	 открыт в роутере с 
+ aperta sul router verso la porta 	 открыт в роутере на порт 
+ broker ok	 брокер OK
+ broker. Impronta del certificato: 	 брокер. Отпечаток сертификата: 
+ caratteri, come nel menu della radio (Icom Network User 16, Kenwood KNS 32).	 символов, как в меню трансивера (Icom Network User 16, Kenwood KNS 32).
+ CAT tramite rigctld con il modello Hamlib scelto sopra (vuoto: quello della radio riconosciuta). Salva, riapri le Impostazioni e come scheda audio del server scegli «	 CAT через rigctld с выбранной выше моделью Hamlib (пусто: модель распознанного трансивера). Сохрани, снова открой Настройки и выбери звуковой картой сервера «
+ cavi virtuali: usa un cavo per direzione.	 виртуальные кабели: используй по одному кабелю на каждое направление.
+ chiede di invertire i ruoli. Accetti?	 просит поменяться ролями. Согласен?
+ chiusa sul router	 закрыт в роутере
+ cifre, o 	 цифр, или 
+ client abbinati	 сопряжённые клиенты
+ collegato	 подключено
+ collegato con TLS (certificato verificato)	 подключено по TLS (сертификат проверен)
+ collegato, attendo lo stato della radio	 подключено, жду состояние трансивера
+ con 	 с 
+ con il protocollo UDP di WSJT-X (GridTracker, JTAlert, Log4OM, N1MM…). Si cambia in Impostazioni › REGISTRO DEI QSO.	 по протоколу UDP WSJT-X (GridTracker, JTAlert, Log4OM, N1MM…). Меняется в Настройки › ЖУРНАЛ QSO.
+ con passo 	 с шагом 
+ dal server (sparisce per tutti i client)?	 с сервера (исчезнет у всех клиентов)?
+ del client	 клиента
+ del PC	 ПК
+ del server precedente, salto	 предыдущего сервера, пропускаю
+ diverso da quello visto da internet: CGNAT o doppio NAT	 отличается от видимого из интернета: CGNAT или двойной NAT
+ e altri 	 и другие 
+ e fermato messaggi WAV e CW: la radio non trasmette finché non sblocchi.\n\n	 и остановил WAV-сообщения и CW: трансивер не передаёт, пока не разблокируешь.\n\n
+ e viene scollegato subito	 и сразу отключается
+ giri né il server né il client hanno aperto una porta raggiungibile	 раундов ни сервер, ни клиент не открыли доступный порт
+ Hz, ricampionato a 	 Гц, передискретизация в 
+ Il CAT passa da rigctld con il modello Hamlib della radio (scelto qui o riconosciuto dall'indirizzo CI-V), l'audio della radio arriva al microfono e all'altoparlante di questo PC, PTT e CW via CAT, panadapter dallo scopio della radio. La password resta cifrata su questo PC.	 CAT идёт через rigctld с моделью Hamlib трансивера (выбранной здесь или распознанной по адресу CI-V), звук трансивера приходит в микрофон и динамик этого ПК, PTT и CW через CAT, панадаптер с экрана трансивера. Пароль остаётся зашифрованным на этом ПК.
+ in 10 minuti, ultimo: 	 за 10 минут, последний: 
+ in rete (	 в сети (
+ in uso	 занят
+ kHz (torna all'ultima frequenza usata sulla banda)	 кГц (возвращается к последней частоте, использованной на диапазоне)
+ NON aperta sul router	 НЕ открыт в роутере
+ non apribile o chiusa: 	 нельзя открыть или закрыт: 
+ non apribile: 	 нельзя открыть: 
+ non raggiungibile da internet: provo la successiva	 недоступен из интернета: пробую следующий
+ non raggiungibile: 	 недоступен: 
+ non riuscita: 	 не удалось: 
+ non riuscito: 	 не удалось: 
+ non è raggiungibile da internet; la tengo per la rete locale	 недоступен из интернета; оставляю его для локальной сети
+ occupata (	 занят (
+ per il codice fisso del server.	 на постоянный код сервера.
+ perso dopo 12 tentativi	 потерян после 12 попыток
+ programma/i collegato/i	 программ(ы) подключено
+ pronta	 готово
+ QSO. Il file ADIF va bene per LoTW (TQSL), QRZ, Club Log e gli altri programmi di log.	 QSO. Файл ADIF подходит для LoTW (TQSL), QRZ, Club Log и других программ журнала.
+ Ricorda di aggiornare anche l'altro PC.	 Не забудь обновить и второй ПК.
+ rifiutata dal router (	 отклонено роутером (
+ s): ho tolto il PTT. Rilascialo e premilo di nuovo per trasmettere ancora.	 с): я отпустил PTT. Отпусти и нажми снова, чтобы снова передавать.
+ sulla porta del CAT: lo comanda rigctld	 на порту CAT: им управляет rigctld
+ tasti già usati da altri programmi	 клавиши уже используются другими программами
+ tasti non registrati	 клавиши не зарегистрированы
+ TCP (controllo)	 TCP (управление)
+ TCP (controllo)\n• 	 TCP (управление)\n• 
+ TCP e UDP (audio)	 TCP и UDP (звук)
+ tentativi	 попыток
+ usa la 	 использует 
+ usa la versione 	 использует версию 
+ usa una versione precedente alla 0.2.3: funziona, ma non dice la sua versione. 	 использует версию старше 0.2.3: работает, но не сообщает свою версию. 
+ · abbinato il 	 · сопряг его 
+ · aperte con PCP	 · открыт через PCP
+ · ascoltano 	 · слушатель: 
+ · audio cifrato AES-256	 · звук зашифрован AES-256
+ · audio LPCM 16 bit a 	 · звук LPCM 16 бит при 
+ · client del server di 	 · клиент сервера у 
+ · client diretto alla radio 	 · прямой клиент трансивера 
+ · Codice di accesso: 	 · Пароль: 
+ · coincide	 · совпадают
+ · COLLEGAMENTO DIRETTO	 · ПРЯМОЕ СОЕДИНЕНИЕ
+ · collegamento diretto	 · прямое соединение
+ · collegamento inverso sulla porta 	 · обратное соединение на порту 
+ · collegamento inverso sulle porte del client 	 · обратное соединение на портах клиента 
+ · COLLEGATO ORA	 · ПОДКЛЮЧЕНО СЕЙЧАС
+ · compatibili	 · совместимы
+ · controllato ogni 60 s	 · проверяется каждые 60 с
+ · da internet NON raggiungibili: controlla l'inoltro sul router verso 	 · НЕдоступен из интернета: проверь проброс в роутере на 
+ · dal programma: 	 · от программы: 
+ · dalla sua rete escono solo le porte 	 · из его сети выходят только эти порты: 
+ · Esc interrompe	 · Esc прерывает
+ · frequenze RX 	 · частоты RX 
+ · in ascolto: 	 · слушает на: 
+ · IN USO	 · ЗАНЯТ
+ · indirizzo 	 · адрес 
+ · IP esterno 	 · внешний IP 
+ · IP esterno dichiarato dal router: 	 · внешний IP, сообщённый роутером: 
+ · la sua rete fa uscire solo le porte 	 · его сеть выпускает только эти порты: 
+ · le comunico al broker MQTT	 · сообщаю их брокеру MQTT
+ · massimo 	 · не более 
+ · modello non riconosciuto	 · модель не распознана
+ · NON coincide con quello del router: probabile CGNAT o doppio NAT	 · НЕ совпадает с роутером: вероятно CGNAT или двойной NAT
+ · offset: passo 	 · сдвиг: шаг 
+ · PCP non riuscito: firewall IPv6 da aprire a mano	 · PCP не удался: брандмауэр IPv6 нужно открыть вручную
+ · porte 	 · порты 
+ · porte NON raggiungibili da internet	 · порты, НЕдоступные из интернета
+ · profilo 	 · профиль 
+ · QSO iniziato alle 	 · QSO начато в 
+ · raggiungibili da internet	 · доступен из интернета
+ · rete locale 	 · локальная сеть 
+ · server: la radio è collegata qui · audio cifrato AES-256	 · сервер: трансивер подключён здесь · звук зашифрован AES-256
+ · SOLO ASCOLTO	 · ТОЛЬКО ПРОСЛУШИВАНИЕ
+ · tu sei in solo ascolto	 · ты только слушаешь
+ · uguale a quello del server: siete sulla stessa rete, provo prima la rete locale	 · такой же, как у сервера: вы в одной сети, сначала пробую локальную сеть
+ · ultimo uso 	 · последний использованный 
+ · verifica da internet: 	 · проверка из интернета: 
+ · versione 	 · версия 
+ è aperta sul router ma non è raggiungibile da internet: la chiudo e ne provo un'altra (	 открыт в роутере, но недоступен из интернета: закрываю его и пробую другой (
+ è chiusa)	 закрыт)
+ è pronta: si installa da sola e il programma si riavvia appena finisce la sessione.	 готова: установится сама, и программа перезапустится, как только сеанс закончится.
+ è raggiungibile da internet	 доступен из интернета
+ è raggiungibile: ora è la porta di controllo del server (la 	 доступен: теперь это порт управления сервера (порт 
+ → il PC server scarta le connessioni: quasi certamente il firewall di Windows sul server (Impostazioni › Rete › «Consenti nel firewall»)	 → ПК сервера отклоняет соединения: почти наверняка брандмауэр Windows на сервере (Настройки › Сеть › «Разрешить в брандмауэре»)
+(file assente)\n	(файл отсутствует)\n
+(nessuna radio)	(нет трансивера)
+(nessuna)	(нет)
+(non leggibile: 	(нечитаемо: 
+(protezione disattivata 	(защита отключена 
+(stessa porta del CAT)	(тот же порт, что CAT)
+(stessa porta del PTT)	(тот же порт, что PTT)
+(… solo l'ultima parte: 	(… только последняя часть: 
+) al tentativo 	) на попытке 
+) non è scrivibile con il tuo utente: installa la versione nuova a mano	) недоступна для записи твоему пользователю: установи новую версию вручную
+) · Ctrl+Alt+F1..F8 da altri programmi · Esc interrompe	) · Ctrl+Alt+F1..F8 из других программ · Esc прерывает
+) · IP esterno 	) · внешний IP 
+) · le comunico al broker MQTT	) · сообщаю их брокеру MQTT
+) · senza server	) · без сервера
+), non dal router principale: non lo considero	), а не от основного роутера: игнорирую его
+), non il router che porta a internet: le porte aperte lì non arrivano da fuori. Cerco un altro router UPnP…	), а не роутер в интернет: открытые там порты не впускают снаружи. Ищу другой UPnP-роутер…
+), non sul router principale	), а не в основном роутере
+), questo PC la 	), этот ПК 
+): abbinamenti e accessi dal browser sospesi per 15 minuti. I client già abbinati si collegano normalmente.	): сопряжение и доступ через браузер заблокированы на 15 минут. Уже сопряжённые клиенты подключаются как обычно.
+): chiudi ARCP-890 o un altro programma KNS; il CAT funziona, l'audio no	): закрой ARCP-890 или другую программу KNS; CAT работает, звук нет
+): chiudi l'altro programma TCI o cambia porta	): закрой другую программу TCI или смени порт
+): chiudi l'altro rigctld o cambia porta	): закрой другой rigctld или смени порт
+): la trasmissione remota è bloccata per 	): удалённая передача заблокирована ещё на 
+): le chiedo al router come porte esterne	): прошу их у роутера как внешние порты
+): nessuna risposta	): нет ответа
+): restano quelle di prima.	): предыдущие остаются.
+): se è una VPN, spegnila e riavvia il programma.	): если это VPN, отключи его и перезапусти программу.
+): visto come 	): виден как 
+, audio TCP e UDP 	, звук TCP и UDP 
+, audio TCP/UDP 	, звук TCP/UDP 
+, audio UDP 	, звук UDP 
+, da −50 a +50 kHz, rotella del mouse = un passo	, от −50 до +50 кГц, колесо мыши = один шаг
+, di altre sessioni 	, из других сеансов 
+, doppioni 	, дубликаты 
+, identificativo 	, ID 
+, in ritardo 	, опоздавшие 
+, internet non raggiungibile)	, интернет недоступен)
+, inviati 	, отправлено 
+, oppure attivare UPnP sul router del client (allora apre le porte il client).\n\nDalla stessa rete locale il collegamento funziona comunque.	, или включи UPnP в роутере клиента (тогда порты откроет клиент).\n\nИз той же локальной сети соединение всё равно работает.
+, pronto 	, готово 
+, PTT spostato su 	, PTT перенесён на 
+, verso questo PC 	, на этот ПК 
+. Attiva l'UPnP sul router principale (di solito 192.168.1.1 o 192.168.0.1), oppure scegli due porte in Impostazioni › PORTE APERTE SUL ROUTER e inoltrale a mano	. Включи UPnP в основном роутере (обычно 192.168.1.1 или 192.168.0.1) или выбери два порта в Настройки › ПОРТЫ, ОТКРЫТЫЕ В РОУТЕРЕ и пробрось их вручную
+. Clic sulla barra del ROS per sbloccare.	. Нажми на полосу КСВ, чтобы разблокировать.
+. Indirizzi: 	. Адреса: 
+. Per farlo rientrare servirà un nuovo abbinamento.	. Чтобы снова впустить его, нужно новое сопряжение.
+. Pubblicati su 	. Опубликована 
+. Quando si scollega, il primo che si ricollega prende la radio.	. Когда он отключится, трансивер займёт первый, кто подключится снова.
+. Riprovo da solo tra 30 secondi.	. Сам попробую снова через 30 секунд.
+. Riprovo più tardi, oppure scaricalo dalla pagina.	. Попробую позже или скачай её со страницы.
+. Scaricala dalla pagina delle release.	. Скачай её со страницы версий.
+. Tabella delle versioni compatibili: Aiuto › Versioni compatibili.	. Таблица совместимых версий: Справка › Совместимые версии.
+/2 senza risposta, riprovo	/2 без ответа, пробую снова
+/3: router non trovato (	/3: роутер не найден (
+0,1 kHz in CW	0,1 кГц в CW
+0.2.2 o precedente	0.2.2 или старше
+1 kHz in fonia	1 кГц в телефонии
+: aggiunto ai candidati	: добавлен в кандидаты
+: avvio…	: запускается…
+: c'è un operatore alla radio. Clic qui per togliere il blocco.	: у трансивера есть оператор. Нажми здесь, чтобы снять блокировку.
+: chiusura non riuscita (	: закрытие не удалось (
+: doppio NAT (davanti c'è un altro router)	: двойной NAT (впереди ещё один роутер)
+: funziona, ma mancano alcune funzioni nuove. Conviene aggiornarlo alla 	: работает, но некоторых новых функций нет. Лучше обновиться до 
+: già usata da un altro programma di questo PC, torno alle porte automatiche	: уже используется другой программой на этом ПК, возвращаюсь к автоматическим портам
+: il programma può aprire da solo le porte. IP esterno dichiarato dal router: 	: программа может открыть порты сама. Внешний IP, сообщённый роутером: 
+: il router non apre porte, uso la porta del PC 	: роутер не открывает порты, использую порт ПК 
+: il router non risponde	: роутер не отвечает
+: il router rifiuta tutte le porte	: роутер отклоняет все порты
+: IP condiviso dell'operatore (CGNAT)	: общий IP провайдера (CGNAT)
+: la porta 	: порт 
+: macro vuota (usa il pulsante Macro…)	: пустой макрос (используй кнопку Макрос…)
+: nessun dato della cascata (controlla porta, velocità, indirizzo e che la porta sia impostata come CI-V)	: нет данных водопада (проверь порт, скорость, адрес и что порт настроен как CI-V)
+: nessun dato della cascata, la riaccendo	: нет данных водопада, включаю снова
+: nessun file assegnato (usa il pulsante File WAV…)	: файл не назначен (используй кнопку WAV-файлы…)
+: nessun router UPnP, porta non aperta	: нет UPnP-роутера, порт не открыт
+: nessuna in questo momento. Scegli due porte qui sopra (per esempio 47001 e 47002) e inoltrale sul router verso 	: пока нет. Выбери здесь вверху два порта (например 47001 и 47002) и пробрось их в роутере на 
+: nessuna porta aperta dopo 	: ни один порт не открыт после 
+: nome non risolto	: имя не разрешается
+: non disponibile con questa radio (o non ancora letto)	: недоступно с этим трансивером (или ещё не прочитано)
+: panadapter in rete non ancora disponibile	: сетевой панадаптер пока недоступен
+: porta 	: порт 
+: porta esterna 	: внешний порт 
+: porta TCP 	: порт TCP 
+: porta UDP 	: порт UDP 
+: propongo le mie porte	: предлагаю свои порты
+: provo con 	: пробую 
+: provo una sola porta (le altre sarebbero bloccate allo stesso modo)	: пробую только один порт (остальные были бы заблокированы так же)
+: riconosciuta come 	: распознан как 
+: rilascia il PTT e riprova.	: отпусти PTT и попробуй снова.
+: ripetitore o nodo mesh in modo router, decoder, router in cascata), 	: репитер или mesh-узел в режиме роутера, декодер, каскадные роутеры), 
+: ripetitore, nodo mesh, decoder o router in cascata), quindi le porte non sono state aperte sul router giusto.	: репитер, mesh-узел, декодер или каскадный роутер), поэтому порты открыты не в том роутере.
+: riprovo le porte	: пробую порты снова
+: router senza UPnP, provo la porta locale 	: роутер без UPnP, пробую локальный порт 
+: router senza UPnP, uso la porta del PC 	: роутер без UPnP, использую порт ПК 
+: se il client non entra, si passa al ciclo delle porte con il collegamento inverso	: если клиент не войдёт, переходим к циклу портов с обратным соединением
+: serve UPnP, DMZ o un inoltro manuale sul router di questo PC, oppure i due PC sulla stessa rete	: нужен UPnP, DMZ или ручной проброс в роутере этого ПК, либо оба ПК в одной сети
+: stesso indirizzo 	: тот же адрес 
+; le porte IPv6 vanno aperte a mano nel router (firewall IPv6)	; порты IPv6 нужно открыть в роутере вручную (брандмауэр IPv6)
+a cono (mappatura stabile)	конус (стабильное назначение)
+Abbina	Сопрячь
+Abbina un altro server	Сопрячь другой сервер
+Abbina un altro server; quelli già abbinati restano nell'elenco	Сопрячь другой сервер; уже сопряжённые остаются в списке
+Abbina un nuovo client	Сопрячь нового клиента
+Abbinamento	Сопряжение
+ABBINAMENTO (una sola volta per server)\nIl server mostra un NUMERO DI 10 CIFRE (es. 482 913 0571), valido 10 minuti e una sola volta: il client lo scrive\ne preme «Abbina». Il numero non contiene l'indirizzo del server: il client lo riceve cifrato (AES-256-GCM) dal\nbroker MQTT, quindi per abbinare serve almeno un broker raggiungibile. Il calcolo della chiave dal numero è\nvolutamente lento (qualche secondo sul client) e cambia ogni 10 minuti: provare tutti i numeri non serve.\nLa finestra mostra il dialogo con i broker MQTT e con il server: ▶ inviato, ◀ ricevuto, ✗ errore, ✓ completato.\n«Copia registro» mette il testo negli appunti.\nSERVER ABBINATI (client): ogni server abbinato resta in un elenco con la sua chiave. Nel riquadro del server della\nfinestra principale si sceglie a quale collegarsi (uno solo per volta: scegliendone un altro il collegamento in\ncorso si chiude); «Abbina nuovo…» aggiunge un server. In Impostazioni › Abbinamento si rinomina o si toglie un\nserver.\nCLIENT ABBINATI (server): anche il server tiene un elenco di client, ognuno con la sua chiave; un abbinamento nuovo\nnon toglie gli altri. Si collega un client per volta: un secondo client trova «server occupato» con il nominativo\ndi chi opera e riprova da solo ogni 30 secondi. In Impostazioni › Abbinamento si rinomina un client o gli si\ntoglie l'accesso (chiave cancellata, scollegato subito se è collegato).\nCODICE FISSO DEL SERVER: opzione delle Impostazioni (disattivata all'installazione). Un codice di 12 cifre che vale\nfinché non lo cambi: chi lo riceve si abbina quando vuole, scrivendolo al posto del numero. Comodo ma meno sicuro\ndel numero temporaneo: dallo solo a persone fidate e cambialo se è circolato troppo. Cambiarlo non toglie\nl'accesso ai client già abbinati.\nINDIRIZZI CIFRATI: l'indirizzo IP del server passa solo cifrato sui broker MQTT (abbinamento e riconnessioni) e\nnei codici di riserva; i nomi dei canali MQTT sono impronte che non rivelano nulla.	СОПРЯЖЕНИЕ (один раз для каждого сервера)\nСервер показывает 10-ЗНАЧНЫЙ НОМЕР (напр. 482 913 0571), действующий 10 минут и только один раз: клиент вводит его\nи нажимает «Сопрячь». Номер не содержит адреса сервера: клиент получает его в зашифрованном виде (AES-256-GCM) от\nброкера MQTT, поэтому для сопряжения нужен хотя бы один доступный брокер. Вычисление ключа из номера\nнамеренно медленное (несколько секунд на клиенте) и меняется каждые 10 минут: перебирать все номера бесполезно.\nОкно показывает диалог с брокерами MQTT и сервером: ▶ отправлено, ◀ получено, ✗ ошибка, ✓ готово.\n«Копировать журнал» помещает текст в буфер обмена.\nСОПРЯЖЁННЫЕ СЕРВЕРЫ (клиент): каждый сопряжённый сервер остаётся в списке со своим ключом. В поле сервера\nглавного окна выбираешь, к какому подключиться (по одному: выбор другого закрывает\nтекущее соединение); «Сопрячь новый…» добавляет сервер. В Настройки › Сопряжение сервер переименовывают или\nудаляют.\nСОПРЯЖЁННЫЕ КЛИЕНТЫ (сервер): у сервера тоже есть список клиентов, каждый со своим ключом; новое сопряжение\nне удаляет остальных. Подключается один клиент за раз: другой клиент получает «сервер занят» с позывным\nтого, кто работает, и сам пробует снова каждые 30 секунд. В Настройки › Сопряжение клиента переименовывают или\nотзывают его доступ (ключ удалён, если подключён — сразу отключён).\nПОСТОЯННЫЙ КОД СЕРВЕРА: опция в Настройках (выключена при установке). 12-значный код, действующий,\nпока ты его не сменишь: кто его получит, сопрягается когда захочет, вводя его вместо номера. Удобно, но менее безопасно,\nчем временный номер: давай его только тем, кому доверяешь, и смени, если он слишком разошёлся. Смена не отзывает\nдоступ уже сопряжённых клиентов.\nЗАШИФРОВАННЫЕ АДРЕСА: IP-адрес сервера проходит только в зашифрованном виде через брокеры MQTT (сопряжение и переподключения) и\nв резервных кодах; имена каналов MQTT — отпечатки, которые ничего не раскрывают.
+Abbinamento completato. Da ora il collegamento è automatico.	Сопряжение завершено. Отныне соединение устанавливается автоматически.
+Abbinamento completato: il client è stato aggiunto all'elenco. Da ora il collegamento è automatico.	Сопряжение завершено: клиент добавлен в список. Отныне соединение устанавливается автоматически.
+Abbinamento con l'altro PC	Сопряжение со вторым ПК
+abbinamento da 	сопряжение от 
+ABBINAMENTO E REGISTRI	СОПРЯЖЕНИЕ И ЖУРНАЛЫ
+Abbinamento in corso…	Идёт сопряжение…
+Abbinamento non riuscito dopo il ciclo delle porte (vedi il registro).	Сопряжение не удалось после цикла портов (см. журнал).
+abbinamento precedente	предыдущее сопряжение
+Abbina…	Сопрячь…
+ACCESSO DAL BROWSER	ДОСТУП ЧЕРЕЗ БРАУЗЕР
+ACCESSO DAL BROWSER (SERVER)	ДОСТУП ЧЕРЕЗ БРАУЗЕР (СЕРВЕР)
+ACCESSO DAL BROWSER (server, dalla 0.3.1)\nImpostazioni › Accesso dal browser: il server serve una pagina HTTPS (porta 8443) per telefono, tablet e PC, senza\ninstallare niente. Si entra con il codice fisso del server: il codice non passa in rete (sfida e risposta).\nLa pagina «Trova il server» (Impostazioni › «Salva la pagina…», da tenere come file sul telefono o sul PC) chiede\nl'indirizzo ai broker MQTT con il codice fisso: arriva cifrato insieme all'impronta del certificato. Prova prima\nla VPN, poi la rete di casa, poi l'IP pubblico. Da fuori casa serve una VPN (Tailscale, WireGuard…) o la porta\naperta sul router; dietro CGNAT solo la VPN. La prima volta il browser avvisa del certificato fatto dal server:\nsi confronta l'impronta e si accetta (iPhone: si installa il certificato come profilo). Il browser compare\nnell'elenco dei client come «Browser»: lì si sceglie se può trasmettere. Un operatore per volta, come sempre.	ДОСТУП ЧЕРЕЗ БРАУЗЕР (сервер, с 0.3.1)\nНастройки › Доступ через браузер: сервер предоставляет страницу HTTPS (порт 8443) для телефона, планшета и ПК, без\nустановки чего-либо. Вход по постоянному коду сервера: код не передаётся по сети (запрос и ответ).\nСтраница «Найти сервер» (Настройки › «Сохранить страницу…», хранится как файл на телефоне или ПК) запрашивает у\nброкеров MQTT адрес по постоянному коду: он приходит зашифрованным вместе с отпечатком сертификата. Сначала пробует\nVPN, затем домашнюю сеть, затем публичный IP. Вне дома нужен VPN (Tailscale, WireGuard…) или порт,\nоткрытый в роутере; за CGNAT только VPN. В первый раз браузер предупреждает о сертификате, созданном сервером:\nсравни отпечаток и прими (iPhone: установи сертификат как профиль). Браузер появляется\nв списке клиентов как «Браузер»: там выбираешь, может ли он передавать. Один оператор за раз, как всегда.
+Accesso dal browser: pagina web HTTPS della stazione (si entra con il codice fisso)	Доступ через браузер: HTTPS-страница станции (вход по постоянному коду)
+accesso rifiutato (nome utente o password): riprovo	доступ запрещён (имя пользователя или пароль): пробую снова
+accesso rifiutato dalla radio (sessione precedente ancora aperta?): mi ricollego	трансивер отказал в доступе (предыдущий сеанс ещё открыт?): переподключаюсь
+accesso rifiutato, riprovo come 	доступ запрещён, пробую снова как 
+accesso riuscito	доступ разрешён
+Accetta nuovi client con il codice fisso del server	Принимать новых клиентов по постоянному коду сервера
+AGC: veloce, medio, lento	АРУ: быстрая, средняя, медленная
+Aggiorna adesso	Обновить сейчас
+AGGIORNAMENTI AUTOMATICI (dalla 0.3.2)\nSe la release è più nuova, il programma scarica il pacchetto adatto a questo PC, ne controlla dimensione e impronta\nSHA-256 e si riavvia nella versione nuova, solo quando non c'è una sessione in corso e non si trasmette: con la\nsessione aperta la versione nuova resta pronta e si installa appena finisce. Il server riparte da solo con le stesse\nimpostazioni; impostazioni, chiavi, abbinamenti e registri non si toccano.\nSi aggiornano da soli: Setup e zip di Windows, tar.gz portatili (Linux, Raspberry Pi, Alpine), AppImage,\nIP-TRX-CTRL.app sul Mac (in Applicazioni o in un'altra cartella scrivibile).\nNON si aggiornano da soli i pacchetti di sistema .deb, .rpm, Arch e Slackware (installati da root in /opt): compare\nsolo la riga della versione nuova; si installa il pacchetto nuovo con lo stesso comando della prima volta.\nCon gli aggiornamenti automatici spenti (Impostazioni › Finestra principale) resta la riga in alto con «Aggiorna\nadesso». La 0.3.0 e la 0.3.1 non si aggiornano da sole: la 0.3.2 si installa a mano una volta.	АВТОМАТИЧЕСКИЕ ОБНОВЛЕНИЯ (с 0.3.2)\nЕсли версия новее, программа скачивает пакет, подходящий для этого ПК, проверяет размер и отпечаток SHA-256\nи перезапускается в новой версии только когда нет активного сеанса и нет передачи: при\nоткрытом сеансе новая версия ждёт готовой и устанавливается, как только сеанс закончится. Сервер перезапускается сам с теми же\nнастройками; настройки, ключи, сопряжения и журналы не затрагиваются.\nОбновляются сами: Windows Setup и zip, портативные tar.gz (Linux, Raspberry Pi, Alpine), AppImage,\nIP-TRX-CTRL.app на Mac (в Программах или другой папке с правом записи).\nНЕ обновляются сами: системные пакеты .deb, .rpm, Arch и Slackware (установлены root в /opt): появляется только\nстрока о новой версии; новый пакет устанавливается той же командой, что и в первый раз.\nПри выключенных автоматических обновлениях (Настройки › Главное окно) вверху остаётся строка с «Обновить\nсейчас». 0.3.0 и 0.3.1 сами не обновляются: 0.3.2 устанавливается вручную один раз.
+Aggiornamenti automatici non disponibili su questo PC: 	Автоматические обновления на этом ПК недоступны: 
+Aggiornamenti automatici: scarica e installa da solo la versione nuova e riavvia il programma, solo quando non c'è una sessione in corso e non si trasmette	Автоматические обновления: сама скачивает и устанавливает новую версию и перезапускает программу только когда нет активного сеанса и нет передачи
+aggiornamento	обновление
+Aggiornamento a 	Обновление до 
+alcune porte risultavano raggiungibili ma la connessione non è riuscita: controlla il firewall di Windows su entrambi i PC	некоторые порты были доступны, но соединение не удалось: проверь брандмауэр Windows на обоих ПК
+All'UPnP non risponde il router che porta a internet ma un altro apparecchio della rete (	На UPnP отвечает не роутер в интернет, а другое устройство сети (
+All'UPnP risponde un altro apparecchio della rete (	Другое устройство сети отвечает на UPnP (
+ALSA non disponibile: 	ALSA недоступна: 
+ALSA: formato 8 kHz non accettato da 	ALSA: формат 8 кГц не принимается 
+ALSA: impossibile aprire 	ALSA: не удаётся открыть 
+Altoparlante (dalla radio)	Динамик (от трансивера)
+Altri client e pagine web possono collegarsi in solo ascolto mentre un operatore usa la radio (fino a 8)	Другие клиенты и веб-страницы могут подключаться только для прослушивания, пока оператор использует трансивер (до 8)
+amministratore	администратор
+Anche con la barra spaziatrice	Также клавишей пробела
+Annulla	Отмена
+Apertura porte sul router…	Открываю порты в роутере…
+Apri cartella dati	Открыть папку данных
+Apri il filtro della radio in CW	Открыть фильтр трансивера в CW
+Apri la pagina	Открыть страницу
+Apri la pagina delle segnalazioni	Открыть страницу сообщений об ошибках
+Apri la porta anche sul router (UPnP): accesso da internet senza VPN	Открыть порт и в роутере (UPnP): доступ из интернета без VPN
+Ascolto F	Прослушать F
+Attenuatore: ogni clic passa al valore successivo che la radio accetta, poi spento	Аттенюатор: каждый щелчок переходит к следующему значению, принимаемому трансивером, затем выкл.
+Attiva il TCI nel programma della radio (ExpertSDR: Opzioni › TCI, porta 40001 di serie; Thetis: Setup › Network › TCI). Dal TCI arrivano frequenze, modo, split, potenza, S-meter, potenza in uscita e ROS; il PTT «CAT» diventa il PTT TCI. Con l'audio TCI l'audio di ricezione e trasmissione passa dal WebSocket, senza schede né cavi.	Включи TCI в программе трансивера (ExpertSDR: Options › TCI, порт по умолчанию 40001; Thetis: Setup › Network › TCI). Через TCI приходят частота, вид излучения, split, мощность, S-метр, выходная мощность и КСВ; PTT «CAT» становится PTT TCI. Со звуком TCI звук приёма и передачи идёт через WebSocket, без звуковых карт и кабелей.
+Attiva il VOX: il PTT parte da solo quando parli e si rilascia dopo la tenuta. Resta attivo finché non lo spegni; alla riapertura del programma è spento. Usa la cuffia. Soglia e tenuta in Impostazioni.	Включи VOX: PTT включается сам, когда говоришь, и отпускается после времени удержания. Остаётся включённым, пока не выключишь; при новом открытии программы выключен. Используй наушники. Порог и удержание в Настройках.
+Attiva UPnP almeno su uno dei due router (meglio su tutti e due), controlla che il server sia acceso, poi riavvia il programma. Ogni giro è scritto nel registro sessioni.log (Impostazioni › Apri cartella dati). Guida: Aiuto › Porte e collegamento.	Включи UPnP хотя бы в одном из двух роутеров (лучше в обоих), проверь, что сервер включён, затем перезапусти программу. Каждый раунд записывается в журнал sessioni.log (Настройки › Открыть папку данных). Руководство: Справка › Порты и соединение.
+attivo	активно
+Attivo sulla porta 	Активно на порту 
+AUDIO\nSempre 8 kHz, 16 bit mono, cifrato AES-256-GCM.	ЗВУК\nВсегда 8 кГц, 16 бит моно, зашифрован AES-256-GCM.
+Audio (TCP e UDP)	Звук (TCP и UDP)
+Audio dal client · verso la radio	Звук от клиента · в трансивер
+Audio dal programma (il programma lo usa come USCITA)	Звук от программы (программа использует его как ВЫХОД)
+Audio della radio via TCI (niente schede audio né cavi virtuali sul server)	Звук трансивера через TCI (без звуковых карт и виртуальных кабелей на сервере)
+Audio della radio · verso il client	Звук трансивера · клиенту
+AUDIO OPUS (dalla 0.3.6)\nTra due programmi 0.3.6 o successivi l'audio viaggia compresso con Opus (16 kbit/s, voce a 8 kHz) invece che PCM:\nmeno banda, correzione degli errori (FEC) e riempimento dei buchi quando un pacchetto si perde. Con versioni\nprecedenti e con la pagina web resta PCM a 8 kHz; non c'è niente da impostare.	ЗВУК OPUS (с 0.3.6)\nМежду двумя программами 0.3.6 или новее звук идёт сжатым Opus (16 кбит/с, речь при 8 кГц) вместо PCM:\nменьшая полоса, исправление ошибок (FEC) и заполнение пропусков при потере пакета. Со старыми\nверсиями и с веб-страницей остаётся PCM 8 кГц; ничего настраивать не нужно.
+Audio verso il programma (il programma lo usa come INGRESSO)	Звук в программу (программа использует его как ВХОД)
+AUDIO · 8 kHz, 16 bit mono · modalità condivisa	ЗВУК · 8 кГц, 16 бит моно · общий режим
+automatico	автоматически
+Avvio…	Запускаю…
+Avviso da ROS	Предупреждение КСВ
+BANDE, PASSO E MEMORIE (dalla 0.3.0)\nBande da 160 m a 70 cm: un clic porta all'ultima frequenza usata su quella banda. Passo di sintonia da 1 Hz a\n25 kHz con ◀ ▶ (anche la rotella sopra i pulsanti). Memorie: «Salva…» le mette in questo PC oppure sul server,\ncomuni a tutti i client; «Vai» (o doppio clic) le richiama.	ДИАПАЗОНЫ, ШАГИ И ПАМЯТИ (с 0.3.0)\nДиапазоны от 160 м до 70 см: один щелчок переводит на последнюю частоту, использованную на диапазоне. Шаг настройки от 1 Гц до\n25 кГц кнопками ◀ ▶ (и колесом мыши над кнопками). Памяти: «Сохранить…» кладёт их на этот ПК или на сервер,\nобщие для всех клиентов; «Перейти» (или двойной щелчок) вызывает их.
+Benvenuto in IP-TRX-CTRL	Добро пожаловать в IP-TRX-CTRL
+Blocco da ROS	Блокировка по КСВ
+Blu	Синяя
+blu	синяя
+Boost oltre soglia %	Усиление выше порога %
+Brevi note tra chi opera e chi ascolta (anche dalla pagina web): «sono sui 40 m in FT8 fino alle 16:30», «dopo il net posso prenderla io?». Restano sul server per un'ora.	Короткие заметки между тем, кто работает, и слушателями (и с веб-страницы): «я на 40 м FT8 до 16:30», «можно мне после круга?». Хранятся на сервере один час.
+Broker MQTT (uno per riga, host:porta)	Брокеры MQTT (по одному на строку, хост:порт)
+c'è un operatore alla radio (trasmissione remota bloccata ancora 	у трансивера есть оператор (удалённая передача ещё заблокирована на 
+C'è una sessione in corso: aggiornando, il programma si riavvia e il collegamento si interrompe per qualche secondo. Aggiorno adesso?	Идёт сеанс: при обновлении программа перезапустится и соединение прервётся на несколько секунд. Обновить сейчас?
+Cambia codice	Сменить код
+cambio scheda…	меняю звуковые карты…
+Cartella	Папка
+CAT (keyer della radio, send_morse)	CAT (ключ трансивера, send_morse)
+CAT del server non disponibile	CAT сервера недоступен
+CAT non risponde: 	CAT не отвечает: 
+CAT ok · rigctld	CAT OK · rigctld
+CAT ok · TCI	CAT OK · TCI
+CAT VIA TCI (ExpertSDR, Thetis e altri SDR)\nImpostazioni › Radio (server) › Collegamento CAT: «TCI», con indirizzo e porta del programma della radio (di serie\n127.0.0.1 e 40001). Frequenze, modo, split, potenza, S-meter, potenza in uscita e ROS arrivano dal TCI; il PTT\n«CAT» diventa il PTT TCI e il testo CW parte con il keyer del programma della radio. Con «Audio della radio via\nTCI» anche l'audio di ricezione e trasmissione passa dal TCI: niente schede audio né cavi virtuali sul server.\nI programmi digitali del client funzionano come con Hamlib. Il pitch CW non arriva dal TCI: va regolato uguale\nnel programma e nella radio.\nFonti usate per il protocollo (confrontate tra loro; dove non concordano il programma legge i dati di ogni blocco):\n- Hamlib TCI Audio Sidechannel Protocol: intestazione audio di 64 byte, formati, TX_CHRONO\n  https://raw.githubusercontent.com/jfrancis42/hamlib-tci-sidecar/HEAD/PROTOCOL.md\n- JTDX, interfaccia TCI: tipi di flusso e comandi vfo, modulation, trx, split_enable, drive\n  https://deepwiki.com/jtdx-project/jtdx/4.1-tci-transceiver-interface\n- PE5JW, panoramica del protocollo TCI: comandi audio, sensori (rx_smeter, tx_sensors) e differenze tra programmi\n  https://github.com/pe5jw/tci-protocol-overview	CAT ЧЕРЕЗ TCI (ExpertSDR, Thetis и другие SDR)\nНастройки › Трансивер (сервер) › Подключение CAT: «TCI», с адресом и портом программы трансивера (по умолчанию\n127.0.0.1 и 40001). Частота, вид излучения, split, мощность, S-метр, выходная мощность и КСВ приходят через TCI; PTT\n«CAT» становится PTT TCI, а текст CW выходит через ключ программы трансивера. С опцией «Звук трансивера через\nTCI» и звук приёма и передачи идёт через TCI: без звуковых карт и виртуальных кабелей на сервере.\nЦифровые программы клиента работают как с Hamlib. Тон CW через TCI не приходит: установи его одинаковым\nв программе и в трансивере.\nИсточники протокола (сверены между собой; где расходятся, программа читает данные в каждом блоке):\n- Hamlib TCI Audio Sidechannel Protocol: 64-байтный звуковой заголовок, форматы, TX_CHRONO\n  https://raw.githubusercontent.com/jfrancis42/hamlib-tci-sidecar/HEAD/PROTOCOL.md\n- JTDX, интерфейс TCI: типы потоков и команды vfo, modulation, trx, split_enable, drive\n  https://deepwiki.com/jtdx-project/jtdx/4.1-tci-transceiver-interface\n- PE5JW, обзор протокола TCI: звуковые команды, датчики (rx_smeter, tx_sensors) и различия между программами\n  https://github.com/pe5jw/tci-protocol-overview
+CAVI creato il cavo virtuale 	КАБЕЛИ создал виртуальный кабель 
+cavi IP-TRX-CTRL RX (il programma ascolta da «Monitor of IP-TRX-CTRL RX») e TX (il programma trasmette su «IP-TRX-CTRL TX»)	кабели IP-TRX-CTRL RX (программа слушает «Monitor of IP-TRX-CTRL RX») и TX (программа передаёт в «IP-TRX-CTRL TX»)
+CAVI pactl non disponibile: 	КАБЕЛИ pactl недоступен: 
+Cerco il server…	Ищу сервер…
+CGNAT o doppio NAT	CGNAT или двойной NAT
+Chi ascolta sente anche l'operatore che trasmette (utile per i net; non nei modi dati e in CW)	Слушатели слышат и передающего оператора (полезно на круглых столах; не в цифровых видах и CW)
+Chiaro	Светлая
+chiaro	светлая
+Chiedi al router di aprire le porte IPv6 con PCP (RFC 6887)	Попросить роутер открыть порты IPv6 через PCP (RFC 6887)
+Chiudi	Закрыть
+Chiudi le Impostazioni: si apre la finestra con il numero di abbinamento per il nuovo client. I client già abbinati restano.	Закрой Настройки: откроется окно с номером сопряжения для нового клиента. Уже сопряжённые клиенты остаются.
+Chiudi le Impostazioni: si apre la finestra per il numero del nuovo server.	Закрой Настройки: откроется окно для номера нового сервера.
+Ci sono altre schede di rete attive (	Есть другие активные сетевые карты (
+Ciclo delle porte: giro 	Цикл портов: раунд 
+Classico	Классический
+Clic = sintonia sul punto · rotella = un passo di sintonia · linea rossa = frequenza di ricezione, fascia chiara = filtro	Щелчок = настроиться туда · колесо = один шаг настройки · красная линия = частота приёма, светлая полоса = фильтр
+Clic su un segnale nel campo del pitch = pitch su quel segnale · fuori dal pitch = finestra di decodifica in più · F1..F8 mandano le macro CW anche da questa scheda	Щелчок по сигналу в зоне тона = тон на этот сигнал · вне тона = дополнительное окно декодирования · F1..F8 отправляют макросы CW и с этой вкладки
+CLIENT\ncomando la radio da remoto	КЛИЕНТ\nуправляю трансивером удалённо
+CLIENT (OPERATORE REMOTO)	КЛИЕНТ (УДАЛЁННЫЙ ОПЕРАТОР)
+Client (operatore remoto)	Клиент (удалённый оператор)
+Client abbinati (ognuno con la sua chiave; si collega uno per volta, gli altri trovano il server occupato)	Сопряжённые клиенты (у каждого свой ключ; подключается один за раз, остальные находят сервер занятым)
+CLIENT DIRETTO\nradio in rete (Icom, Kenwood), senza server	ПРЯМОЙ КЛИЕНТ\nтрансивер в сети (Icom, Kenwood), без сервера
+Client diretto (radio Icom o Kenwood in rete, senza server)	Прямой клиент (трансивер Icom или Kenwood в сети, без сервера)
+Client diretto: dopo il riavvio apri le Impostazioni e scrivi indirizzo, utente e password della radio Icom nel riquadro «Radio Icom in rete».	Прямой клиент: после перезапуска открой Настройки и введи в поле «Трансивер Icom в сети» адрес, пользователя и пароль трансивера Icom.
+codice 	код 
+Codice accettato, mi collego…	Код принят, подключаюсь…
+Codice di abbinamento errato.	Неверный код сопряжения.
+Codice di riserva: il punto d'incontro non risponde, dettalo al client	Резервный код: место встречи не отвечает, продиктуй его клиенту
+codice fisso	постоянный код
+Codice fisso del server, sempre valido: 	Постоянный код сервера, всегда действует: 
+Codice non valido: controlla di averlo scritto bene.	Недопустимый код: проверь, что ввёл его правильно.
+Codice sbagliato.	Неверный код.
+Collegamento	Соединение
+collegamento a 	соединение с 
+Collegamento CAT	Подключение CAT
+collegamento chiuso durante lo scambio	соединение закрыто во время обмена
+collegamento diretto	прямое соединение
+Collegamento diretto IPv6 quando entrambi i PC hanno IPv6 (passa anche il CGNAT)	Прямое соединение IPv6, когда у обоих ПК есть IPv6 (проходит и через CGNAT)
+Collegamento interrotto, riconnessione…	Соединение потеряно, переподключаюсь…
+Collegato	Подключено
+collegato a 	подключено к 
+collegato al TS-890S 	подключено к TS-890S 
+Collegato alla radio (diretto)	Подключено к трансиверу (напрямую)
+Collegato da	Подключено с
+Colori	Цвета
+COMANDI DELLA RADIO (dalla 0.3.0)\nNR, NB, NOTCH (notch automatico ANF), COMP (compressore della radio): acceso/spento. ATT e PRE: ogni clic passa al\nvalore successivo che la radio accetta, poi spento. AGC: veloce, medio, lento. SQL: squelch 0-100 %. Strumenti\nALC e Po accanto al ROS. Sono comandi standard di Hamlib: un pulsante grigio = la radio non lo fornisce.\nCon il CAT via TCI funzionano NR, NB, NOTCH e SQL.	КОМАНДЫ ТРАНСИВЕРА (с 0.3.0)\nNR, NB, NOTCH (автоматический notch ANF), COMP (компрессор трансивера): вкл/выкл. ATT и PRE: каждый щелчок переходит к\nследующему значению, принимаемому трансивером, затем выкл. АРУ: быстрая, средняя, медленная. SQL: шумоподавитель 0-100 %. Индикаторы\nALC и Po рядом с КСВ. Это стандартные команды Hamlib: серая кнопка = трансивер этого не предлагает.\nС CAT через TCI работают NR, NB, NOTCH и SQL.
+Comandi della radio (NR, NB, Notch, ATT, preamplificatore, AGC, compressore, squelch)	Команды трансивера (NR, NB, Notch, ATT, предусилитель, АРУ, компрессор, шумоподавитель)
+Comando non riuscito: 	Команда не выполнена: 
+Compressore 	Компрессор 
+Compressore del microfono della radio (COMP)	Микрофонный компрессор трансивера (COMP)
+Compressore del microfono della radio (Hamlib COMP)	Микрофонный компрессор трансивера (Hamlib COMP)
+Compressore off	Компрессор выкл.
+Con IPv6 non c'è NAT: il server ascolta anche sul suo indirizzo IPv6 con le stesse porte e il client prova prima quello. Se il router non ha PCP, le due porte vanno permesse nel firewall IPv6 del router per questo PC; altrimenti si resta su IPv4 senza perdere tempo.	С IPv6 нет NAT: сервер слушает и на своём адресе IPv6 с теми же портами, а клиент пробует его первым. Если у роутера нет PCP, оба порта нужно разрешить в брандмауэре IPv6 роутера для этого ПК; иначе остаётся IPv4, без потери времени.
+Conferma di amministratore annullata: la regola del firewall non è stata aggiunta.	Подтверждение администратора отменено: правило брандмауэра не добавлено.
+connessione rifiutata (nessun programma in ascolto su quella porta)	соединение отклонено (на этом порту не слушает ни одна программа)
+Connetti	Подключить
+Consenti nel firewall di Windows	Разрешить в брандмауэре Windows
+Continua	Продолжить
+Contrasto	Контраст
+Controlla se su GitHub c'è una versione nuova (all'avvio e ogni 6 ore)	Проверять на GitHub наличие новой версии (при запуске и каждые 6 часов)
+Controllo (TCP)	Управление (TCP)
+Copia codice	Копировать код
+Copia l'elenco	Копировать список
+Copia nominativo	Копировать позывной
+Copia numero	Копировать номер
+Copia registro	Копировать журнал
+Corrispondente	Корреспондент
+Cosa è successo, quando, cosa ti aspettavi (facoltativo)	Что случилось, когда, чего ты ожидал (необязательно)
+CTS (contatto con RTS)	CTS (контакт с RTS)
+CW KEYER · 8 macro di testo	КЛЮЧ CW · 8 текстовых макросов
+CW non trasmesso: 	CW не отправлено: 
+CW · cascata e decodifica	CW · водопад и декодирование
+Da fuori casa questo server non è raggiungibile	Этот сервер недоступен вне дома
+Dal browser di telefono, tablet o PC, senza installare niente. La pagina «Trova il server» (si salva qui sotto e si tiene come file) chiede l'indirizzo ai broker MQTT con il codice fisso: arriva cifrato. Da fuori casa il browser raggiunge il server con una VPN (Tailscale, WireGuard…) o con la porta aperta sul router; dietro CGNAT solo con la VPN. La prima volta il browser avvisa del certificato: si confronta l'impronta e si accetta. Sulla rete di casa la pagina si scarica anche da https://<indirizzo del server>:<porta>/trova-server.html.	Из браузера телефона, планшета или ПК, без установки чего-либо. Страница «Найти сервер» (сохраняется ниже и хранится как файл) запрашивает у брокеров MQTT адрес по постоянному коду: он приходит зашифрованным. Вне дома браузер достигает сервера через VPN (Tailscale, WireGuard…) или с портом, открытым в роутере; за CGNAT только через VPN. В первый раз браузер предупреждает о сертификате: сравни отпечаток и прими. В домашней сети страницу можно также скачать с https://<адрес сервера>:<порт>/trova-server.html.
+dal client	от клиента
+dal server	от сервера
+Dalla pagina web non si scambiano i ruoli.	С веб-страницы нельзя поменяться ролями.
+dBFS · tenuta	дБFS · удержание
+DCD (contatto con DTR)	DCD (контакт с DTR)
+Decodifica	Декодирование
+Decodifica · 	Декодирование · 
+DeepCW (rete neurale)	DeepCW (нейросеть)
+DeepCW non disponibile: 	DeepCW недоступен: 
+DeepCW: rete neurale (modello di deepcw-engine, basato su DeepCW di VE3NEA), legge il CW anche sotto il rumore; la larghezza diventa il campo della sintonia fine automatica. Classico: il decodificatore a soglia delle versioni precedenti (usa velocità e soglia).	DeepCW: нейросеть (модель из deepcw-engine, на основе DeepCW от VE3NEA), читает CW даже под шумом; ширина становится диапазоном автоматической точной подстройки. Классический: пороговый декодер из прежних версий (использует скорость и порог).
+del server	сервера
+Destinazione: radio remota, tramite il server (come in locale)	Назначение: удалённый трансивер, через сервер (как локальный)
+Detta questo numero a chi usa il client. Vale 10 minuti e una sola volta; non contiene l'indirizzo del server, che il client riceve cifrato. Dopo l'abbinamento chiavi, porte e riconnessioni sono automatiche.	Продиктуй этот номер тому, кто пользуется клиентом. Он действует 10 минут и только один раз; не содержит адреса сервера, который клиент получает в зашифрованном виде. После сопряжения ключи, порты и переподключения работают автоматически.
+DIALOGO CON IL SERVER MQTT	ДИАЛОГ С СЕРВЕРОМ MQTT
+Dichiaro che userò il programma per attività radioamatoriale, nel rispetto della mia licenza.	Заявляю, что использую программу для радиолюбительской деятельности в соответствии со своей лицензией.
+DIGITALE 	ЦИФРА 
+DIGITALE audio avviato con pacat/parec	ЦИФРОВОЙ звук запущен через pacat/parec
+DIGITALE audio avviato: 	ЦИФРОВОЙ звук запущен: 
+DIRETTO	НАПРЯМУЮ
+disattivato	отключено
+Disattivi la protezione ROS? Con il ROS alto la radio continuerà a trasmettere e lo stadio finale potrebbe danneggiarsi.	Отключить защиту по КСВ? При высоком КСВ трансивер продолжит передавать, и оконечный каскад может повредиться.
+Display X11 non raggiungibile	Дисплей X11 недоступен
+Dispositivo MIDI	Устройство MIDI
+dopo 	после 
+dove	где
+DSR (contatto con DTR)	DSR (контакт с DTR)
+Elimina	Удалить
+Elimino la memoria «	Удаляю память «
+errore di rete 	ошибка сети 
+Errore di rete: 	Ошибка сети: 
+ERRORI E REGISTRI\nImpostazioni › «Apri cartella dati»: errori.log (errori imprevisti) e sessioni.log (collegamenti e abbinamento).\nWindows: %APPDATA%\IP-TRX-CTRL · Linux, Raspberry Pi e macOS: ~/.config/IP-TRX-CTRL	ОШИБКИ И ЖУРНАЛЫ\nНастройки › «Открыть папку данных»: errori.log (непредвиденные ошибки) и sessioni.log (соединения и сопряжение).\nWindows: %APPDATA%\IP-TRX-CTRL · Linux, Raspberry Pi и macOS: ~/.config/IP-TRX-CTRL
+es. 482 913 0571  oppure  4829 1305 7712	напр. 482 913 0571  или  4829 1305 7712
+Esporta ADIF…	Экспорт ADIF…
+Esporta chiavi e registro per le autorità	Экспорт ключей и журнала для властей
+Esporta chiavi per le autorità	Экспорт ключей для властей
+Esporta il registro (ADIF)	Экспорт аппаратного журнала (ADIF)
+Fatto: il firewall di Windows ora consente le connessioni in arrivo a IP-TRX-CTRL su tutte le reti.	Готово: брандмауэр Windows теперь разрешает входящие соединения с IP-TRX-CTRL во всех сетях.
+File esportato. Conservalo in un luogo sicuro: chi lo possiede può decifrare il traffico.	Файл экспортирован. Храни его в надёжном месте: у кого он есть, тот может расшифровать трафик.
+File WAV	WAV-файлы
+File WAV…	WAV-файлы…
+filtrata: escono solo le porte 	фильтруется: выходят только эти порты: 
+filtrata: non esce nessuna delle porte provate	фильтруется: ни один из проверенных портов не выходит
+filtro	фильтр
+Filtro radio: 	Фильтр трансивера: 
+Filtro radio: —	Фильтр трансивера: —
+FINESTRA PRINCIPALE	ГЛАВНОЕ ОКНО
+FINESTRA PRINCIPALE (dalla 0.3.0)\nPiù piccola: tre colonne in alto (radio · strumenti e PTT · l'altro PC), panadapter se attivo, schede in basso\n(Keyer, CW in modo CW, Audio, Collegamento). Reti, metodo PTT e schede audio del server sono riquadri richiudibili.\nBande, passo, comandi della radio, memorie, ALC, panadapter e controllo della versione nuova si nascondono da\nImpostazioni › Finestra principale.	ГЛАВНОЕ ОКНО (с 0.3.0)\nМеньше: три колонки сверху (трансивер · индикаторы и PTT · второй ПК), панадаптер если включён, вкладки снизу\n(Ключ, CW в режиме CW, Звук, Соединение). Сеть, метод PTT и звуковые карты сервера — сворачиваемые поля.\nДиапазоны, шаги, команды трансивера, памяти, ALC, панадаптер и проверку новой версии можно скрыть в\nНастройки › Главное окно.
+FIREWALL regola non aggiunta (codice 	Правило БРАНДМАУЭРА не добавлено (код 
+frequenza	частота
+Frequenza della radio non disponibile: la memoria si salva con la radio collegata.	Частота трансивера недоступна: память сохраняется при подключённом трансивере.
+Frequenza fuori dal campo dello scopio della radio	Частота вне диапазона экрана трансивера
+FUNZIONI DELLA 0.3.7 (prese da remoteAudio, PiRO, rustyrig, rigcontrol e CAESAR)\n- VOX (client): pulsante «VOX» accanto al PTT. Il PTT parte da solo quando parli e si rilascia dopo la tenuta.\n  Si accende solo con il pulsante ed è spento a ogni avvio. Soglia e tenuta in Impostazioni › VOX, squelch\n  vocale e registrazione. Serve la cuffia.\n- NR neurale (client): scheda Audio › «NR neurale». Rete neurale HamNoise (di e04, la stessa di PiRO) addestrata\n  su segnali HF, con un modello per la fonia (SSB, AM, FM) e uno per il CW; nei modi dati non agisce. Il valore\n  25-100 % dice quanto filtrare: con segnali deboli un valore più basso lascia passare più segnale. ~60 ms di ritardo.\n- Squelch vocale (client): scheda Audio › «Squelch vocale». In SSB, AM e FM toglie il fruscio tra un intervento e\n  l'altro: apre quando riconosce una voce, non con portanti, toni CW o scariche. Nessuna soglia da regolare.\n- Registrazione: scheda Audio › «● Registra» salva un WAV (8 kHz) con ricezione e trasmissione nella cartella\n  «registrazioni»; con l'opzione «Registra l'audio di ogni QSO» parte da sola quando scrivi un nominativo nel\n  Registro e si chiude con «Registra», con il nominativo nel nome del file.\n- Note: scheda «Note». Brevi messaggi tra chi opera e chi ascolta, anche dalla pagina web; restano un'ora.\n- Ascolto della trasmissione: chi è in solo ascolto sente anche l'operatore quando trasmette (net); si toglie in\n  Impostazioni › Sicurezza in trasmissione (server). Non nei modi dati e in CW.\n- Bitrate Opus: da 8 a 32 kbit/s in Impostazioni (16 di serie).\n- IPv6 diretto: se server e client hanno IPv6 pubblico il client prova prima IPv6 (niente NAT, passa il CGNAT).\n  Il server chiede al router con PCP di lasciar passare le sue porte; senza PCP vanno permesse a mano nel firewall\n  IPv6 del router. Se IPv6 non risponde si resta su IPv4.\n- Server senza finestra: «IP-TRX-CTRL --senza-finestra» avvia il server con le impostazioni salvate (Raspberry Pi\n  senza schermo). Con il pacchetto .deb: sudo systemctl enable --now ip-trx-ctrl-server@NOMEUTENTE\n- WinKeyer per i programmi di log (client): Impostazioni › WinKeyer. N1MM, DXLog, TR4W, Win-Test, QLog vedono un\n  WinKeyer e il loro CW parte dalla radio. Windows: coppia di porte com0com; Linux e Mac: porta «virtuale».	ФУНКЦИИ 0.3.7 (взяты из remoteAudio, PiRO, rustyrig, rigcontrol и CAESAR)\n- VOX (клиент): кнопка «VOX» рядом с PTT. PTT включается сам, когда говоришь, и отпускается после времени удержания.\n  Включается только кнопкой и выключен при каждом запуске. Порог и удержание в Настройки › VOX, речевой\n  шумоподавитель и запись. Нужны наушники.\n- Нейро-NR (клиент): вкладка Звук › «Нейро-NR». Нейросеть HamNoise (от e04, та же, что в PiRO), обученная\n  на КВ-сигналах, с одной моделью для телефонии (SSB, AM, FM) и одной для CW; в цифровых видах ничего не делает. Значение\n  25-100 % — сколько фильтровать: при слабых сигналах меньшее значение пропускает больше сигнала. ~60 мс задержки.\n- Речевой шумоподавитель (клиент): вкладка Звук › «Речевой шумоподавитель». В SSB, AM и FM убирает шипение между двумя передачами:\n  открывается, когда распознаёт голос, а не на несущие, тоны CW или шум. Порог настраивать не нужно.\n- Запись: вкладка Звук › «● Запись» сохраняет WAV (8 кГц) с приёмом и передачей в папку\n  «registrazioni»; с опцией «Записывать звук каждого QSO» начинается сама, когда вводишь позывной в\n  Журнале, и останавливается на «Записать в журнал», с позывным в имени файла.\n- Заметки: вкладка «Заметки». Короткие сообщения между тем, кто работает, и слушателями, и с веб-страницы; хранятся час.\n- Прослушивание передачи: кто только слушает, слышит и оператора, когда он передаёт (круглые столы); отключается в\n  Настройки › Безопасность передачи (сервер). Не в цифровых видах и CW.\n- Битрейт Opus: от 8 до 32 кбит/с в Настройках (16 по умолчанию).\n- Прямой IPv6: если у сервера и клиента есть публичный IPv6, клиент сначала пробует IPv6 (без NAT, проходит через CGNAT).\n  Сервер просит роутер через PCP пропустить его порты; без PCP их нужно разрешить вручную в\n  брандмауэре IPv6 роутера. Если IPv6 не отвечает, остаётся IPv4.\n- Сервер без окна: «IP-TRX-CTRL --senza-finestra» запускает сервер с сохранёнными настройками (Raspberry Pi без экрана).\n  С пакетом .deb: sudo systemctl enable --now ip-trx-ctrl-server@ИМЯПОЛЬЗОВАТЕЛЯ\n- WinKeyer для программ журнала (клиент): Настройки › WinKeyer. N1MM, DXLog, TR4W, Win-Test, QLog видят\n  WinKeyer, и их CW выходит из трансивера. Windows: пара портов com0com; Linux и Mac: «виртуальный» порт.
+Genero un codice fisso nuovo? Quello attuale smette subito di valere; i client già abbinati restano.	Создать новый постоянный код? Текущий сразу перестанет действовать; уже сопряжённые клиенты остаются.
+Giù di un passo (anche la rotella sul pulsante)	Шаг вниз (и колесо мыши на кнопке)
+Guadagno TX della radio	Усиление TX трансивера
+Hamlib (porta seriale o rete)	Hamlib (последовательный порт или сеть)
+Hamlib non incluso: imposta il percorso di rigctld.exe nelle Impostazioni.	Hamlib не входит в комплект: укажи путь к rigctld.exe в Настройках.
+Hamlib non trovato: installalo con «brew install hamlib» oppure imposta il percorso di rigctld.	Hamlib не найден: установи его командой «brew install hamlib» или укажи путь к rigctld.
+Ho capito	Понятно
+I client che si abbinano con il codice fisso partono in solo ascolto	Клиенты, сопрягающиеся по постоянному коду, начинают только с прослушивания
+i VFO	VFO
+Icom in rete · 	Icom в сети · 
+Icom in rete: attendo il collegamento alla radio	Icom в сети: жду соединения с трансивером
+ICOM LAN la radio risponde all'indirizzo CI-V 	ICOM LAN трансивер отвечает по адресу CI-V 
+Icom LAN · audio della radio	Icom LAN · звук трансивера
+Il browser parte in solo ascolto (poi si abilita nell'elenco dei client)	Браузер начинает только с прослушивания (затем разрешается в списке клиентов)
+Il CAT passa dal TCI: il panadapter usa il flusso IQ del programma della radio (ExpertSDR, Thetis…), senza altre impostazioni.	CAT идёт через TCI: панадаптер использует поток IQ программы трансивера (ExpertSDR, Thetis…), без других настроек.
+il client	клиент
+Il client funziona lo stesso se il server ha le porte aperte; senza UPnP però non può proporre le sue porte quando quelle del server non bastano.\n\n	Клиент всё равно работает, если у сервера открыты порты; но без UPnP он не может предложить свои порты, когда порты сервера не подходят.\n\n
+Il client ha cambiato le schede audio: ingresso «	Клиент сменил звуковые карты: вход «
+Il client le propone al server per il collegamento inverso (il server si collega a questo PC).	Клиент предлагает их серверу для обратного соединения (сервер подключается к этому ПК).
+il codice di abbinamento non corrisponde	код сопряжения не совпадает
+Il codice fisso (12 cifre) vale finché non lo cambi o non disattivi l'opzione: chi lo riceve si abbina quando vuole, anche dopo giorni, e poi entra nell'elenco dei client. È comodo ma meno sicuro del numero temporaneo: chi lo scopre può abbinarsi. Dallo solo a persone fidate, cambialo se è circolato troppo e togli dall'elenco i client che non devono più entrare. Cambiare il codice non toglie l'accesso ai client già abbinati.	Постоянный код (12 цифр) действует, пока ты его не сменишь или не выключишь опцию: кто его получит, сопрягается когда захочет, даже через несколько дней, и тогда попадает в список клиентов. Удобно, но менее безопасно, чем временный номер: кто его найдёт, может сопрячься. Давай его только тем, кому доверяешь, смени, если он слишком разошёлся, и удали из списка клиентов, которым больше не нужно входить. Смена кода не отзывает доступ уже сопряжённых клиентов.
+Il comando non è partito.	Команда не запустилась.
+Il controllo legge la pagina pubblica delle release (api.github.com) e scarica il pacchetto da GitHub, senza account: GitHub vede l'indirizzo IP di chi chiede, come per qualunque pagina web. Nient'altro viene mandato. Impostazioni, chiavi e abbinamenti non si toccano.	Проверка читает публичную страницу версий (api.github.com) и скачивает пакет с GitHub, без учётной записи: GitHub видит IP-адрес запрашивающего, как на любой веб-странице. Больше ничего не отправляется. Настройки, ключи и сопряжения не затрагиваются.
+Il dettaglio è nel registro sessioni.log (Impostazioni › Apri cartella dati). Guida: Aiuto › Porte e collegamento.	Подробности в журнале sessioni.log (Настройки › Открыть папку данных). Руководство: Справка › Порты и соединение.
+Il firewall non ha accettato la regola: prova da Sicurezza di Windows › Firewall e protezione rete › Consenti app attraverso il firewall.	Брандмауэр не принял правило: попробуй через Безопасность Windows › Брандмауэр и защита сети › Разрешить работу с приложением через брандмауэр.
+Il LED verde «UPnP» in alto lampeggia finché il router continua a rispondere (controllo ogni 60 secondi).	Зелёный индикатор «UPnP» вверху мигает, пока роутер отвечает (проверка каждые 60 секунд).
+Il manipolatore è su questo PC e manda al server i tempi del tasto, come il tasto verticale sulla seriale: il server li ripete con il ritardo fisso impostato qui sopra. Con il tasto in modo tastiera i tasti Ctrl non servono ad altro in questa finestra. Anche nella pagina web funzionano il modo tastiera e il MIDI (Chrome, Edge).	Ключ находится на этом ПК и отправляет времена манипуляции серверу, как прямой ключ на последовательном порту: сервер повторяет их с фиксированной задержкой, заданной выше. С ключом в режиме клавиатуры клавиши Ctrl в этом окне больше ничего не делают. На веб-странице тоже работают режим клавиатуры и MIDI (Chrome, Edge).
+Il mio locatore	Мой локатор
+Il numero è scaduto (vale 10 minuti): premi Riprova per averne uno nuovo.	Срок номера истёк (он действует 10 минут): нажми Повторить, чтобы получить новый.
+Il peer ha rifiutato lo scambio dei ruoli.	Корреспондент отказался меняться ролями.
+Il programma continua a riprovare da solo. Intanto puoi chiedere a chi sta al server il codice di riserva.	Программа продолжает пробовать сама. Тем временем можешь попросить резервный код у того, кто у сервера.
+Il programma ha tolto il PTT	Программа отпустила PTT
+Il programma si riavvia con il nuovo ruolo.	Программа перезапускается в новой роли.
+Il rapporto raccoglie versione, sistema, impostazioni principali (senza chiavi né codici) e gli ultimi registri errori.log e sessioni.log. Gli indirizzi IP pubblici diventano [IP-1], [IP-2]…; restano solo gli indirizzi di rete locale. Prima di allegarlo puoi aprirlo e leggerlo.	Отчёт собирает версию, систему, основные настройки (без ключей и кодов) и последние журналы errori.log и sessioni.log. Публичные IP-адреса заменяются на [IP-1], [IP-2]…; остаются только адреса локальной сети. Перед прикреплением можешь открыть и прочитать его.
+Il registro si apre con il pulsante «Registro» in alto. Frequenza, banda, modo e orari si prendono dalla radio; il file ADIF esportato va bene per LoTW, QRZ e Club Log. Porta 2237 = quella di WSJT-X: se WSJT-X è aperto sullo stesso PC, nel programma di log aggiungi una seconda porta o usa l'inoltro (multicast 224.0.0.1).	Журнал открывается кнопкой «Журнал» вверху. Частота, диапазон, вид излучения и время берутся из трансивера; экспортированный файл ADIF подходит для LoTW, QRZ и Club Log. Порт 2237 = порт WSJT-X: если WSJT-X открыт на том же ПК, добавь другой порт в программе журнала или используй пересылку (multicast 224.0.0.1).
+Il registro viene salvato anche nel log delle sessioni.	Журнал сохраняется также в журнал сеанса.
+Il registro è il file registro.adi nella cartella dei dati del programma.	Журнал — это файл registro.adi в папке данных программы.
+Il ROS ha raggiunto 	КСВ достиг 
+il router del server non accetta altre porte	роутер сервера не принимает больше портов
+Il router di questo PC non risponde con UPnP, quindi le porte non sono state aperte.	Роутер этого ПК не отвечает на UPnP, поэтому порты не открыты.
+il router di questo PC non risponde con UPnP: uso porte del PC, che funzionano solo con DMZ o inoltro manuale. Per inoltrarle a mano scegli due porte fisse in Impostazioni › PORTE APERTE SUL ROUTER	роутер этого ПК не отвечает на UPnP: использую порты ПК, которые работают только с DMZ или ручным пробросом. Чтобы пробросить их вручную, выбери два постоянных порта в Настройки › ПОРТЫ, ОТКРЫТЫЕ В РОУТЕРЕ
+Il router ha accettato le porte con UPnP, ma da internet non si entra	Роутер принял порты через UPnP, но из интернета войти нельзя
+il router non ha aperto la nuova porta audio (	роутер не открыл новый звуковой порт (
+il router non ha aperto porte raggiungibili da internet (	роутер не открыл ни одного порта, доступного из интернета (
+il router non può aprire la porta (in uso o politica)	роутер не может открыть порт (занят или политика)
+il router non risponde a PCP	роутер не отвечает на PCP
+il router non risponde con UPnP (	роутер не отвечает на UPnP (
+il router non risponde più a UPnP: ricomincio la ricerca	роутер больше не отвечает на UPnP: начинаю поиск заново
+il router rifiuta le porte con 	роутер отклоняет порты с 
+Il router risponde con 	Роутер отвечает с 
+il server	сервер
+Il server ha tolto il PTT	Сервер отпустил PTT
+Il server le usa al posto delle porte automatiche, che cambiano a ogni avvio.	Сервер использует их вместо автоматических портов, которые меняются при каждом запуске.
+Il server sta preparando l'accesso: riprova tra qualche secondo.	Сервер готовит доступ: попробуй снова через несколько секунд.
+il server ti ha impostato in solo ascolto	сервер перевёл тебя в режим только прослушивания
+Il server userà porte locali: vanno bene dalla stessa rete locale, oppure da fuori con una DMZ o un inoltro manuale sul router.\n\n	Сервер будет использовать локальные порты: они работают из той же локальной сети или снаружи с DMZ либо ручным пробросом в роутере.\n\n
+il server è dietro CGNAT o un firewall e il router di questo PC non apre porte con UPnP	сервер за CGNAT или брандмауэром, а роутер этого ПК не открывает порты через UPnP
+il server è dietro CGNAT o un firewall e nemmeno le porte di questo PC sono raggiungibili da internet (anche qui CGNAT o firewall)	сервер за CGNAT или брандмауэром, и порты этого ПК тоже недоступны из интернета (здесь тоже CGNAT или брандмауэр)
+Il server è occupato: è collegato 	Сервер занят, подключён оператор: 
+Il tuo operatore sembra usare il CGNAT: il server potrebbe non essere raggiungibile da internet.	Похоже, твой провайдер использует CGNAT: сервер может быть недоступен из интернета.
+Impossibile aprire l'ingresso audio	Не удаётся открыть звуковой вход
+Impossibile aprire l'uscita audio	Не удаётся открыть звуковой выход
+Imposta	Установить
+Impostazioni	Настройки
+Impronta dell'abbinamento	Отпечаток сопряжения
+in ascolto su HTTPS porta 	слушает на порту HTTPS 
+in ascolto su ws://127.0.0.1:	слушает на ws://127.0.0.1:
+In attesa dei dati del panadapter…	Жду данные панадаптера…
+In attesa del client	Жду клиента
+In attesa del client…	Жду клиента…
+In attesa dell'abbinamento	Жду сопряжения
+In avvio…	Запускается…
+In questo PC	На этом ПК
+In SSB gli stessi tasti tornano messaggi WAV	В SSB те же клавиши снова становятся WAV-сообщениями
+In SSB, AM e FM toglie il fruscio tra un intervento e l'altro: apre solo quando sente una voce, non con portanti o scariche.	В SSB, AM и FM убирает шипение между двумя передачами: открывается только когда слышит голос, а не на несущие или шум.
+IN TRASMISSIONE	ПЕРЕДАЧА
+In trasmissione da 	Передаёт с 
+In trasmissione non cambio 	Во время передачи не меняю 
+Indirizzo	Адрес
+indirizzo annunciato dalla radio	адрес, сообщённый трансивером
+Indirizzo del programma della radio (TCI)	Адрес программы трансивера (TCI)
+indirizzo dell'IC-7300	Адрес IC-7300
+indirizzo dell'IC-7300MK2	Адрес IC-7300MK2
+Indirizzo della radio	Адрес трансивера
+indirizzo di fabbrica	заводской адрес
+indirizzo pubblico	публичный адрес
+Informazioni e licenze	О программе и лицензии
+Ingresso del PTT	Вход PTT
+Ingresso del tasto CW	Вход ключа CW
+ingresso seriale	последовательный вход
+Ingresso: audio RX della radio (va al client)	Вход: звук RX трансивера (идёт клиенту)
+Inserisci il nominativo.	Введи позывной.
+installato come Flatpak: per aggiornarlo scarica il file .flatpak nuovo dalla pagina delle versioni e installalo con «flatpak install --user ./IP-TRX-CTRL-…flatpak» (o aprilo con un doppio clic)	установлено как Flatpak: для обновления скачай новый файл .flatpak со страницы версий и установи его командой «flatpak install --user ./IP-TRX-CTRL-…flatpak» (или открой его двойным щелчком)
+installato con il gestore dei pacchetti del sistema: per aggiornarlo installa il pacchetto nuovo allo stesso modo	установлено системным менеджером пакетов: для обновления установи новый пакет тем же способом
+installato con il pacchetto di Slackware: per aggiornarlo scarica il .txz nuovo e installalo da root con «upgradepkg ip-trx-ctrl-…txz»	установлено пакетом Slackware: для обновления скачай новый .txz и установи его от root командой «upgradepkg ip-trx-ctrl-…txz»
+Installazione di IP-TRX-CTRL 	Установка IP-TRX-CTRL 
+Intensità	Яркость
+Intensità cascata	Яркость водопада
+Interrotto	Прервано
+Inverti ruoli	Поменяться ролями
+Invia	Отправить
+Invio ai programmi di log spento: si accende in Impostazioni › REGISTRO DEI QSO.	Отправка в программы журнала отключена: включи её в Настройки › ЖУРНАЛ QSO.
+Invio CW (testo delle macro dal client)	Отправка CW (текст макроса от клиента)
+IP pubblico non verificabile dai servizi esterni	Публичный IP нельзя проверить внешними сервисами
+IP pubblico visto da internet: 	Публичный IP нельзя проверить внешними сервисами 
+IP server	Публичный IP, видимый из интернета:
+IP-TRX-CTRL abbinamento	Сопряжение IP-TRX-CTRL
+IP-TRX-CTRL abbinamento client	Сопряжение клиента IP-TRX-CTRL
+IP-TRX-CTRL azzurra	IP-TRX-CTRL голубая
+IP-TRX-CTRL pagina web	Веб-страница IP-TRX-CTRL
+IP-TRX-CTRL · prima configurazione	IP-TRX-CTRL · первоначальная настройка
+IP-TRX-CTRL · protezione ROS	IP-TRX-CTRL · защита по КСВ
+IP-TRX-CTRL · versioni	IP-TRX-CTRL · версии
+IP-TRX-CTRL – GUIDA RAPIDA	IP-TRX-CTRL – КРАТКОЕ РУКОВОДСТВО
+IP-TRX-CTRL.app è in una cartella in cui non puoi scrivere (o è ancora dentro il .dmg): spostalo in Applicazioni	IP-TRX-CTRL.app находится в папке, куда ты не можешь писать (или ещё в файле .dmg): перемести его в Программы
+IPv4 sì (	IPv4 да (
+IPv6 solo locale (	IPv6 только локальный (
+IPv6 sì (	IPv6 да (
+Jitter buffer (pre-riempimento): 	Буфер джиттера (предзаполнение): 
+KEYER (solo client)\nSSB: F1..F8 trasmettono messaggi WAV (pulsante «File WAV…»). Filtro, compressore e volume come in WavPTT.\nCW: F1..F8 trasmettono testi in CW con il keyer interno della radio (pulsante «Macro…»).\nVariabili: {MYCALL} {CALL} {NR} {RST}. Ctrl+Alt+F1..F8 funzionano anche da altri programmi. Esc interrompe.	КЛЮЧ (только клиент)\nSSB: F1..F8 отправляют WAV-сообщения (кнопка «WAV-файлы…»). Фильтр, компрессор и громкость как в WavPTT.\nCW: F1..F8 отправляют тексты CW встроенным ключом трансивера (кнопка «Макрос…»).\nПеременные: {MYCALL} {CALL} {NR} {RST}. Ctrl+Alt+F1..F8 работают и из других программ. Esc прерывает.
+keyer della radio via CAT	ключ трансивера через CAT
+l'altro PC chiede di tornare a TCP	второй ПК просит вернуться на TCP
+L'altro PC ha una versione più vecchia	На втором ПК более старая версия
+l'altro PC riceve su UDP	второй ПК принимает по UDP
+l'operatore si è scollegato: il primo che si ricollega trasmette	оператор отключился: передаёт тот, кто первым подключится снова
+l'UPnP l'ha dato un altro apparecchio della rete (	UPnP пришёл от другого устройства сети (
+la cartella del programma (	папка программы (
+La chiave del server «	Ключ сервера «
+la frequenza del VFO B	Частота VFO B
+la porta CW coincide con quella del CAT (aperta da rigctld): il CW viene inviato via CAT; scegli la seconda porta seriale della radio o un adattatore	Порт CW тот же, что порт CAT (открыт rigctld): CW отправляется через CAT; выбери другой последовательный порт трансивера или адаптер
+la radio accetta il collegamento, accesso in corso…	трансивер принимает соединение, вхожу…
+la radio concede CI-V e audio, apertura dei flussi…	трансивер предоставляет CI-V и звук, открываю потоки…
+la radio ha chiuso i flussi di CI-V e audio	трансивер закрыл потоки CI-V и звука
+la radio ha chiuso il collegamento	трансивер закрыл соединение
+la radio ha chiuso la sessione: mi ricollego	трансивер закрыл сеанс: переподключаюсь
+la radio ha rifiutato il rinnovo dell'accesso: mi ricollego	трансивер отклонил повторный вход: переподключаюсь
+la radio ha tolto CI-V e audio (un altro programma?): mi ricollego	трансивер отозвал CI-V и звук (другая программа?): переподключаюсь
+La radio non accetta testo CW via CAT (send_morse)	Трансивер не принимает текст CW через CAT (send_morse)
+La radio non risponde su nessuna porta: controlla cavo, alimentazione e impostazioni CI-V/CAT.	Трансивер не отвечает ни на одном порту: проверь кабель, питание и настройки CI-V/CAT.
+la radio rifiuta il collegamento: un altro programma (ARCP-890, wfview…) è già collegato, o KNS è spento nel menu	трансивер отклоняет соединение: другая программа (ARCP-890, wfview…) уже подключена или KNS отключён в меню
+la radio risponde ma non dà l'identificativo	трансивер отвечает, но не сообщает ID
+la radio risponde, accesso in corso…	трансивер отвечает, вхожу…
+la radio risponde, identificativo 	трансивер отвечает, ID 
+La radio è collegata in rete (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705…; Kenwood TS-890S): niente cavi USB al PC	Трансивер подключён к сети (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705…; Kenwood TS-890S): без USB-кабелей к ПК
+la radio è in uso da 	трансивер используется 
+La rete di Windows è impostata come «Pubblica»: Windows blocca le risposte del router. Impostazioni › Rete e Internet › proprietà della rete › scegli «Privata», poi riavvia il programma.	Сеть Windows установлена как «Общедоступная»: Windows блокирует ответы роутера. Параметры › Сеть и Интернет › свойства сети › выбери «Частная», затем перезапусти программу.
+LAN Icom	Icom LAN
+Larghezza	Ширина
+Lascia bloccata	Оставить заблокированным
+Latenza	Задержка
+Le impostazioni valgono sul server (è lui che misura il ROS e blocca la trasmissione): vengono mandate al server al salvataggio.	Настройки действуют на сервере (он измеряет КСВ и блокирует передачу): при сохранении они отправляются на сервер.
+Le impostazioni valgono sul server. Per cambiarle da qui collega il client a un server 0.2.4 o successivo con la radio in funzione.	Настройки действуют на сервере. Чтобы менять их отсюда, подключи клиента к серверу 0.2.4 или новее с включённым трансивером.
+Le memorie del server le cambia solo un client che può trasmettere (	Памяти сервера может менять только клиент, которому разрешено передавать (
+Le parti nuove si possono nascondere per tenere la finestra più piccola.	Новые части можно скрыть, чтобы окно было меньше.
+Leggi dalla radio	Прочитать из трансивера
+Leggo l'elenco delle radio da Hamlib…	Читаю список трансиверов из Hamlib…
+libX11 non disponibile: 	libX11 недоступна: 
+Linux / Raspberry: il programma crea da solo due cavi (IP-TRX-CTRL RX e TX) con pactl.	Linux / Raspberry: программа сама создаёт два кабеля (IP-TRX-CTRL RX и TX) через pactl.
+Livello	Уровень
+Livello audio ricevuto dal client	Уровень звука, полученного от клиента
+Livello audio ricevuto dal server	Уровень звука, полученного от сервера
+Livello audio ricevuto dalla radio	Уровень звука, полученного от трансивера
+Livello Hamlib per il guadagno TX (es. MICGAIN)	Уровень Hamlib для усиления TX (напр. MICGAIN)
+lo split	split
+Locatore	Локатор
+Macro CW (F1 – F8)	Макросы CW (F1 – F8)
+Manda ogni QSO ai programmi di log con il protocollo UDP di WSJT-X (GridTracker, JTAlert, Log4OM, N1MM…)	Отправлять каждое QSO в программы журнала по протоколу UDP WSJT-X (GridTracker, JTAlert, Log4OM, N1MM…)
+manipolatore CW	Ключ CW
+Manipolatore iambico, modo A	Ямбический ключ, режим A
+Manipolatore iambico, modo B	Ямбический ключ, режим B
+Memorie	Памяти
+Memorie (di questo PC e del server)	Памяти (этого ПК и сервера)
+Memorie WAV (F1 – F8)	WAV-памяти (F1 – F8)
+messaggio di controllo 	управляющее сообщение 
+metodo non permesso	метод не разрешён
+Metodo PTT e CW	Метод PTT и CW
+Metti mute	Без звука
+Mi scollego da «	Отключаюсь от «
+Microfono (verso la radio)	Микрофон (в трансивер)
+Microfono non disponibile (permesso negato?)	Микрофон недоступен (доступ запрещён?)
+MIDI non disponibile sul Mac: usa il modo tastiera. 	MIDI недоступен на Mac: используй режим клавиатуры. 
+minuti	минут
+Mio IP	Мой IP
+Mio IP (client)	Мой IP (клиент)
+Mio nominativo	Мой позывной
+Modello (Hamlib)	Модель (Hamlib)
+modello e indirizzo dell'IC-7300	Модель и адрес IC-7300
+modo	вид излучения
+MODO CW\nCascata 0-2000 Hz e decodificatore sul pitch (200-1000 Hz, letto dalla radio). Clic su un segnale nella fascia\ndel pitch per spostare il pitch; clic fuori dalla fascia per aprire una finestra di decodifica in più.\nDecodifica (dalla 0.3.9): «DeepCW (rete neurale)» o «Classico». DeepCW è la rete di deepcw-engine (e04, MIT)\nriscritta in C#: ascolta 25 Hz attorno al segnale e legge anche segnali sotto il rumore; il testo esce con 2-3\nsecondi di ritardo, quando è sicuro. La «Larghezza» diventa il campo in cui la sintonia fine automatica\ncerca il segnale (±25-100 Hz). Il Classico usa soglia e velocità RX come prima.	РЕЖИМ CW\nВодопад 0-2000 Гц и декодер на тоне (200-1000 Гц, читается из трансивера). Щёлкни по сигналу в полосе\nтона, чтобы сдвинуть тон; щёлкни вне полосы, чтобы открыть дополнительное окно декодирования.\nДекодирование (с 0.3.9): «DeepCW (нейросеть)» или «Классический». DeepCW — сеть из deepcw-engine (e04, MIT),\nпереписанная на C#: слушает 25 Гц вокруг сигнала и читает также сигналы под шумом; текст приходит через 2-3\nсекунды, когда он уверен. «Ширина» становится зоной, где автоматическая точная подстройка\nищет сигнал (±25-100 Гц). Классический использует порог и скорость RX, как раньше.
+MODO CW: FILTRO E CASCATA\nEntrando in CW il programma chiede alla radio il filtro largo (3000 Hz di serie, scelta 1200-3600 Hz) così la\ncascata mostra tutta la banda 0-2000 Hz; togli «Filtro largo» per tornare al filtro stretto. Il cursore\n«Intensità» abbassa il colore del rumore e fa risaltare i segnali; dalla 0.3.9, come in SkyRoof di VE3NEA, ci\nsono anche «Contrasto» e «Colori» (le tavolozze di SkyRoof, valide anche per il panadapter), ogni riga è riferita\nal suo rumore e i segnali stretti non spariscono quando la cascata è bassa. Dalla 0.2.5 la cascata scorre 3 volte più\nveloce (una colonna ogni 21 ms circa, circa 14 secondi visibili). A destra lo scostamento dal pitch (000 sul\npitch), a sinistra la QRG reale dei segnali; col mouse sulla cascata si legge la QRG precisa del punto.	РЕЖИМ CW: ФИЛЬТР И ВОДОПАД\nПри переходе в CW программа просит у трансивера широкий фильтр (3000 Гц по умолчанию, выбор 1200-3600 Гц), чтобы\nводопад показывал всю полосу 0-2000 Гц; сними галочку «Широкий фильтр», чтобы вернуться к узкому фильтру. Ползунок\n«Яркость» понижает цвет шума и выделяет сигналы; с 0.3.9 есть, как в SkyRoof от VE3NEA,\nтакже «Контраст» и «Цвета» (палитры SkyRoof, действуют и для панадаптера), каждая строка показывается относительно\nсвоего шума, и узкие сигналы не пропадают, когда водопад низкий. С 0.2.5 водопад прокручивается в 3 раза\nбыстрее (столбец примерно каждые 21 мс, видно около 14 секунд). Справа отклонение от тона (000 на\nтоне), слева реальная частота сигналов; мышью на водопаде читаешь точную частоту точки.
+Mute / inibizione: 	Без звука / блокировка: 
+Mute / inibizione: —	Без звука / блокировка: —
+Mute dell'ingresso audio del server tolto in automatico.	Отключение звука на входе сервера снято автоматически.
+Mute dell'uscita audio del server tolto in automatico.	Отключение звука на выходе сервера снято автоматически.
+Nel menu della radio: Set › Network › Network Control ON, e un utente in Network User1 (nome e password, al massimo 16 caratteri; IC-705: anche Wi-Fi o rete LAN attiva e collegata). Il programma parla con la radio come RS-BA1, wfview e Hamlib: tre porte UDP (controllo 50001, poi CI-V e audio sulle porte che la radio assegna), audio LPCM 16 bit a 48 kHz ricampionato a 8 kHz. Radio previste: IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705, IC-905. Lascia il modello su «Automatico»: il programma riconosce da solo la radio (dal nome con cui si presenta in rete e dall'identificativo che dà al comando CI-V 19 00) e trova l'indirizzo CI-V che risponde, anche se cambiato nel menu. Kenwood TS-890S: menu KNS acceso con un utente (fino a 32 caratteri), porta 60000; il programma accede con KNS (CAT su TCP 60000, audio VoIP RTP a 16 kHz su UDP 60001) e nel menu della radio l'ingresso audio di trasmissione va messo su LAN. Da fuori casa: VPN (Tailscale, WireGuard) verso la rete della radio, oppure le porte aperte sul router (Icom UDP 50001-50003, Kenwood TCP 60000 e UDP 60001).	В меню трансивера: Set › Network › Network Control ON и пользователь в Network User1 (имя и пароль, не более 16 символов; IC-705: также Wi-Fi или LAN включены и подключены). Программа общается с трансивером как RS-BA1, wfview и Hamlib: три порта UDP (управление 50001, затем CI-V и звук на портах, назначенных трансивером), звук LPCM 16 бит 48 кГц с передискретизацией в 8 кГц. Поддерживаемые трансиверы: IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705, IC-905. Оставь модель «Автоматически»: программа сама распознаёт трансивер (по имени, которое он показывает в сети, и ID, который выдаёт на команду CI-V 19 00) и находит отвечающий адрес CI-V, даже если его поменяли в меню. Kenwood TS-890S: меню KNS включено с пользователем (до 32 символов), порт 60000; программа входит через KNS (CAT на TCP 60000, звук VoIP RTP 16 кГц на UDP 60001), а в меню трансивера звуковой вход передачи должен быть установлен на LAN. Вне дома: VPN (Tailscale, WireGuard) в сеть трансивера или порты, открытые в роутере (Icom UDP 50001-50003, Kenwood TCP 60000 и UDP 60001).
+Nel programma digitale scegli la radio «TCI Client» (JTDX: Impostazioni › Radio › TCI) con indirizzo 127.0.0.1 e questa porta (di serie 40001): frequenza, modo, split e PTT passano alla radio, l'audio ricevuto arriva al programma e quello che trasmette va alla radio, come per una radio SDR con TCI. Il server ascolta solo su questo PC. Stato: 	В цифровой программе выбери трансивер «TCI Client» (JTDX: Settings › Radio › TCI) с адресом 127.0.0.1 и этим портом (40001 по умолчанию): частота, вид излучения, split и PTT идут на трансивер, принятый звук приходит в программу, а то, что передаёт программа, идёт на трансивер, как для SDR-трансивера с TCI. Сервер слушает только на этом ПК. Состояние: 
+Nero	Чёрная
+nero	чёрная
+nessun abbinamento	нет сопряжения
+nessun altro router UPnP: non uso l'apparecchio 	другого UPnP-роутера нет: устройство не использую 
+nessun broker	нет брокера
+Nessun cavo trovato: installa BlackHole 2ch (brew install blackhole-2ch) e riavvia il programma.	Кабель не найден: установи BlackHole 2ch (brew install blackhole-2ch) и перезапусти программу.
+Nessun cavo trovato: installa VB-CABLE (lo propone l'installatore) e riavvia il PC.	Кабель не найден: установи VB-CABLE (установщик его предлагает) и перезагрузи ПК.
+Nessun client abbinato.	Нет сопряжённых клиентов.
+Nessun dispositivo MIDI trovato. 	Устройство MIDI не найдено. 
+Nessun filtro	Без фильтра
+nessun filtro: escono anche le porte alte	без фильтра: выходят и высокие порты
+nessun indirizzo del server sul broker	нет адреса сервера на брокере
+nessun indirizzo IPv6 pubblico su questo PC	нет публичного адреса IPv6 на этом ПК
+nessun pacchetto UDP da 4 s	нет пакетов UDP за 4 с
+nessun server abbinato	нет сопряжённого сервера
+Nessun server abbinato.	Нет сопряжённого сервера.
+Nessun server ha risposto a questo codice fisso (cifre sbagliate, codice fisso disattivato o cambiato, server spento).	Ни один сервер не ответил на этот постоянный код (неверные цифры, постоянный код выключен или сменён, сервер выключен).
+Nessun server ha risposto a questo numero (cifre sbagliate, numero scaduto o broker MQTT irraggiungibili).	Ни один сервер не ответил на этот номер (неверные цифры, срок номера истёк или брокеры MQTT недоступны).
+nessuna memoria	нет памятей
+Nessuna porta aperta sul router: aspetto le porte del client	Нет порта, открытого в роутере: жду порты клиента
+Nessuna porta apribile	Не удаётся открыть ни один порт
+nessuna porta per il CW: il CW viene inviato via CAT	нет порта для CW: CW отправляется через CAT
+Nessuna porta è apribile: io mi spengo perché non riesco a funzionare.	Не удаётся открыть ни один порт: выключаюсь, так как не могу работать.
+nessuna porta è risultata raggiungibile da internet su nessuno dei due lati	ни один порт ни с одной стороны не оказался доступен из интернета
+nessuna risorsa libera	нет свободных ресурсов
+nessuna risposta	нет ответа
+nessuna risposta (i pacchetti vengono scartati: firewall, router senza inoltro o CGNAT)	нет ответа (пакеты отбрасываются: брандмауэр, роутер без проброса или CGNAT)
+Niente cambi di frequenza, modo, filtro e split durante la trasmissione	Без смены частоты, вида излучения, фильтра и split во время передачи
+Nome	Имя
+nome del client	имя клиента
+nome del server	имя сервера
+Nome sul tasto	Название кнопки
+nome utente (da 1 a 32 caratteri) e password (al massimo 32) dell'utente KNS della radio	имя пользователя (от 1 до 32 символов) и пароль (не более 32) пользователя KNS трансивера
+Nome utente e password della radio: al massimo 	Имя пользователя и пароль трансивера: не более 
+nome utente e password della radio: al massimo 16 caratteri (come nel menu Network User della radio)	имя пользователя и пароль трансивера: не более 16 символов (как в меню трансивера Network User)
+nome utente o password della radio sbagliati	неверное имя пользователя или пароль трансивера
+nome utente o password KNS sbagliati (provati amministratore e utente): controlla il menu KNS della radio	неверное имя пользователя или пароль KNS (пробовались администратор и пользователь): проверь меню KNS трансивера
+Nominativo	Позывной
+nominativo	позывной
+non autorizzato (PCP disattivato o vietato per questo PC nel router)	не разрешено (PCP выключен или запрещён для этого ПК в роутере)
+non avviata: 	не запущено: 
+Non c'è ancora un abbinamento da esportare.	Пока нечего экспортировать.
+Non collegato al server	Не подключено к серверу
+non configurata	не настроено
+non disponibile su Windows 32 bit	недоступно в 32-битной Windows
+Non disponibile su Windows 32 bit.	Недоступно в 32-битной Windows.
+non disponibile: 	недоступно: 
+Non disponibili nella versione per Windows 32 bit.	Недоступны в версии для 32-битной Windows.
+non il router che porta a internet: le porte aperte lì non arrivano da fuori.\nAttiva l'UPnP sul router principale (di solito 192.168.1.1 o 192.168.0.1) e, se puoi, spegnilo sull'altro apparecchio. Oppure scegli due porte in Impostazioni › PORTE APERTE SUL ROUTER e inoltrale a mano verso questo PC.	а не роутер в интернет: открытые там порты не впускают снаружи.\nВключи UPnP в основном роутере (обычно 192.168.1.1 или 192.168.0.1) и, если можно, выключи его на другом устройстве. Или выбери два порта в Настройки › ПОРТЫ, ОТКРЫТЫЕ В РОУТЕРЕ и пробрось их вручную на этот ПК.
+NON raggiungibile	НЕдоступен
+Non riesco a preparare l'abbinamento: il motivo è nell'ultima riga del registro qui sotto. Poi premi Riprova.	Не могу подготовить сопряжение: причина в последней строке журнала ниже. Затем нажми Повторить.
+Non riesco a salvare: 	Не удаётся сохранить: 
+Non riesco a salvarla: 	Не удаётся сохранить её: 
+Non riesco a salvarlo: 	Не удаётся сохранить его: 
+Non riesco a scrivere il registro: 	Не удаётся записать журнал: 
+non risponde	не отвечает
+non sono compatibili. Aggiorna tutti e due i PC alla stessa versione.	несовместимы. Обнови оба ПК до одной версии.
+non verificabile	не проверяется
+non verificabile (portquiz.net non risponde)	не проверяется (portquiz.net не отвечает)
+non verificabile (servizi esterni non disponibili): la considero buona	не проверяется (внешние сервисы недоступны): считаю его рабочим
+Notch automatico (ANF)	Автоматический notch (ANF)
+Notch automatico (Hamlib ANF)	Автоматический notch (Hamlib ANF)
+Note	Заметки
+Note (	Заметки (
+Notte	Ночь
+notte	ночь
+NOVITÀ DELLA 0.3.9\n- Decodifica CW con la rete neurale DeepCW (scheda CW › «Decodifica»), cascata in stile SkyRoof con «Contrasto»\n  e «Colori»: vedi MODO CW più sotto.\n- Meno RAM: l'eseguibile non è più compresso (26-40 MB in meno mentre il programma è aperto).\n- Ricerca del router (UPnP): il programma chiede prima al router se risponde e solo dopo usa Open.NAT; prima\n  la ricerca poteva occupare fino a tre core per 30 secondi ogni minuto e mezzo.\n- Linux: niente giri a vuoto se la scheda audio USB si stacca.	НОВОЕ В 0.3.9\n- Декодирование CW нейросетью DeepCW (вкладка CW › «Декодирование»), водопад в стиле SkyRoof с «Контрастом»\n  и «Цветами»: см. ниже РЕЖИМ CW.\n- Меньше ОЗУ: файл программы больше не сжат (на 26-40 МБ меньше, пока программа открыта).\n- Поиск роутера (UPnP): программа сначала спрашивает, отвечает ли роутер, и только затем использует Open.NAT; раньше\n  поиск мог нагружать до трёх ядер на 30 секунд каждые полторы минуты.\n- Linux: нет пустых циклов, если USB-звуковую карту отключили.
+NOVITÀ DELLA 0.4.0\n- .NET 10: .NET 8 non riceve più correzioni di sicurezza dal 10 novembre 2026 (Windows 7 resta su .NET 6).\n- Aggiornamenti firmati: l'aggiornamento automatico installa solo versioni firmate dall'autore (SHA256SUMS\n  firmato); un file sostituito su GitHub o una versione senza firma non si installano da soli.\n- Flatpak per Linux (x86_64 e ARM64) con Hamlib e i cavi audio virtuali; Homebrew sui Mac; winget su Windows.\n- Audio Opus con meno memoria temporanea (Concentus 2.2).	НОВОЕ В 0.4.0\n- .NET 10: .NET 8 не получает исправлений безопасности с 10 ноября 2026 (Windows 7 остаётся на .NET 6).\n- Подписанные обновления: автоматическое обновление устанавливает только версии, подписанные автором (подписанный\n  SHA256SUMS); файл, подменённый на GitHub, или версия без подписи сами не устанавливаются.\n- Flatpak для Linux (x86_64 и ARM64) с Hamlib и виртуальными звуковыми кабелями; Homebrew на Mac; winget в Windows.\n- Звук Opus с меньшим объёмом временной памяти (Concentus 2.2).
+NR neurale	Нейро-NR
+NR neurale spento: 	Нейро-NR выкл.: 
+Numero	Номер
+Numero di abbinamento (10 cifre) mostrato dal server, o codice fisso del server (12 cifre)	Номер сопряжения (10 цифр), показанный сервером, или постоянный код сервера (12 цифр)
+Numero di abbinamento da dettare al client (10 minuti, una sola volta)	Номер сопряжения, который нужно продиктовать клиенту (10 минут, только один раз)
+Numero non valido: servono 	Недопустимый номер: нужно 
+numero temporaneo	временный номер
+nuova	новый
+Nuova QRG (Hz)	Новая частота (Гц)
+Ogni QSO va anche a 	Каждое QSO идёт также в 
+Operatore alla radio (	Оператор у трансивера (
+pacat/parec non disponibili: 	pacat/parec недоступны: 
+Pacchetti persi	Потерянные пакеты
+PACCHETTO	ПАКЕТ
+pactl non disponibile (installa pulseaudio-utils o pipewire-pulse)	pactl недоступен (установи pulseaudio-utils или pipewire-pulse)
+pagina non trovata	страница не найдена
+pagina web	веб-страница
+pagina web da 	веб-страница с 
+Panadapter dallo scopio della radio (comandi CI-V 27 10 e 27 11 sul flusso di rete)	Панадаптер с экрана трансивера (команды CI-V 27 10 и 27 11 через сетевой поток)
+PANADAPTER DELLA RADIO	ПАНАДАПТЕР ТРАНСИВЕРА
+PANADAPTER DELLA RADIO (dalla 0.3.0)\nLo spettro della radio, a scelta: sul server Impostazioni › Panadapter (spento all'installazione), su ogni PC\nImpostazioni › Finestra principale. SDR con CAT via TCI: flusso IQ, niente altro da impostare. Icom con scopio:\nuna porta CI-V che Hamlib non usa (per esempio la seconda porta USB impostata come CI-V), velocità e indirizzo\nCI-V della radio. Clic sullo spettro = sintonia lì, rotella = un passo. Funzione nuova: se resta in attesa dei\ndati, la riga di stato e sessioni.log (righe PANADAPTER) dicono cosa manca.\nFonti: Icom CI-V Reference Guide IC-9700 e IC-7300MK2 (comandi 27 00, 27 10, 27 11)\n  https://www.icomfrance.com/uploads/files/produit/not-IC-9700_ENG_CI-V_1-en.pdf\n  https://icomuk.co.uk/files/icom/PDF/productAdditionalFile/IC-7300MK2_ENG_CI-V_0.pdf\n  Libreria TCI github.com/ftl/tci (iq_start, iq_samplerate, dds, rx_nr_enable, rx_nb_enable, rx_anf_enable, sql_enable)\n  https://pkg.go.dev/github.com/ftl/tci/client\n  Manuale di rigctl (funzioni NR, NB, ANF, COMP; livelli ATT, PREAMP, AGC, SQL, ALC)\n  https://hamlib.sourceforge.net/html/rigctl.1.html	ПАНАДАПТЕР ТРАНСИВЕРА (с 0.3.0)\nСпектр трансивера, по желанию: на сервере Настройки › Панадаптер (выключен при установке), на каждом ПК\nНастройки › Главное окно. SDR с CAT через TCI: поток IQ, больше ничего настраивать не нужно. Icom с экраном:\nпорт CI-V, не используемый Hamlib (например второй USB-порт, настроенный как CI-V), скорость трансивера и адрес CI-V.\nЩелчок по спектру = настроиться туда, колесо = один шаг. Новое: если он продолжает ждать\nданные, строка состояния и sessioni.log (строки PANADAPTER) говорят, чего не хватает.\nИсточники: Icom CI-V Reference Guide IC-9700 и IC-7300MK2 (команды 27 00, 27 10, 27 11)\n  https://www.icomfrance.com/uploads/files/produit/not-IC-9700_ENG_CI-V_1-en.pdf\n  https://icomuk.co.uk/files/icom/PDF/productAdditionalFile/IC-7300MK2_ENG_CI-V_0.pdf\n  Библиотека TCI github.com/ftl/tci (iq_start, iq_samplerate, dds, rx_nr_enable, rx_nb_enable, rx_anf_enable, sql_enable)\n  https://pkg.go.dev/github.com/ftl/tci/client\n  руководство rigctl (функции NR, NB, ANF, COMP; уровни ATT, PREAMP, AGC, SQL, ALC)\n  https://hamlib.sourceforge.net/html/rigctl.1.html
+Panadapter della radio (se il server lo fornisce)	Панадаптер трансивера (если сервер его предоставляет)
+PANADAPTER DELLA RADIO (SERVER)	ПАНАДАПТЕР ТРАНСИВЕРА (СЕРВЕР)
+Panadapter della radio per i client e per questa finestra	Панадаптер трансивера для клиентов и этого окна
+Passo di sintonia	Шаг настройки
+PEDALE PTT E TASTO CW (CLIENT)	ПЕДАЛЬ PTT И КЛЮЧ CW (КЛИЕНТ)
+PEDALE PTT E TASTO CW (client)\nImpostazioni › «Pedale PTT e tasto CW». Collega un pedale tra RTS e CTS e un tasto verticale tra DTR e DSR di una\nporta seriale (anche adattatore USB): il programma alza RTS e DTR e legge CTS/DSR/DCD ogni millisecondo.\nIl tasto viene ripetuto sul server con un ritardo fisso (250 ms di serie) che assorbe i ritardi di internet.\nVa bene anche la porta virtuale di un altro programma: su Windows una coppia com0com (RTS→CTS, DTR→DSR).	ПЕДАЛЬ PTT И КЛЮЧ CW (клиент)\nНастройки › «Педаль PTT и ключ CW». Подключи педаль между RTS и CTS и прямой ключ между DTR и DSR на\nпоследовательном порту (и USB-адаптере): программа выставляет RTS и DTR и читает CTS/DSR/DCD каждую миллисекунду.\nМанипуляция повторяется на сервере с фиксированной задержкой (250 мс по умолчанию), которая поглощает задержки интернета.\nРаботает и виртуальный порт другой программы: в Windows пара com0com (RTS→CTS, DTR→DSR).
+Per 20 giri il server e il client si sono scambiati sul broker MQTT le porte aperte con UPnP e hanno provato a collegarsi in tutti e due i versi, senza riuscirci.	В течение 20 раундов сервер и клиент обменивались через брокер MQTT портами, открытыми через UPnP, и безуспешно пытались соединиться в обоих направлениях.
+Per invertire i ruoli i due programmi devono essere collegati.	Чтобы поменяться ролями, обе программы должны быть подключены.
+Per mandare una nota il client dev'essere collegato al server.	Чтобы отправить заметку, клиент должен быть подключён к серверу.
+per questo sistema non c'è un pacchetto che si aggiorna da solo	для этой системы нет пакета, который обновляется сам
+Per usare il programma serve la dichiarazione d'uso radioamatoriale.	Для использования программы нужно заявление о радиолюбительском использовании.
+Percorso del programma non disponibile.	Путь к программе недоступен.
+Percorso di rigctld	Путь к rigctld
+Percorso di rigctld (vuoto = automatico)	Путь к rigctld (пусто = автоматически)
+perforazione non riuscita dopo 	пробой NAT не удался после 
+perforazione non riuscita: l'audio resta su TCP	пробой NAT не удался: звук остаётся на TCP
+perforazione riuscita in 	пробой NAT удался на 
+perforazione riuscita verso 	пробой NAT удался к 
+PIÙ ASCOLTATORI (server, dalla 0.3.6)\nImpostazioni › Sicurezza in trasmissione (server) › «Altri client e pagine web possono collegarsi in solo ascolto»\n(attiva di serie). Mentre un operatore usa la radio, fino a 8 altri client abbinati o pagine web si collegano lo\nstesso: sentono l'audio della radio e vedono frequenza e strumenti, ma non trasmettono né cambiano nulla. In alto\ncompare «tu sei in solo ascolto: trasmette X»; sul server il riquadro dell'altro PC mostra gli ascoltatori.\nQuando l'operatore si scollega gli ascoltatori vengono scollegati e il primo che si ricollega diventa operatore.	НЕСКОЛЬКО СЛУШАТЕЛЕЙ (сервер, с 0.3.6)\nНастройки › Безопасность передачи (сервер) › «Другие клиенты и веб-страницы могут подключаться только для прослушивания»\n(включено по умолчанию). Пока оператор использует трансивер, до 8 других сопряжённых клиентов или веб-страниц могут всё равно\nподключиться: они слышат звук трансивера и видят частоту и индикаторы, но не передают и ничего не меняют. Вверху\nпоявляется «ты только слушаешь: передаёт X»; на сервере поле второго ПК показывает слушателей.\nКогда оператор отключается, слушатели отключаются, а тот, кто первым подключится снова, становится оператором.
+Play: ascolto sull'uscita audio locale, senza PTT.	Воспроизвести: прослушать на локальном звуковом выходе, без PTT.
+Porta	Порт
+porta 	порт 
+Porta al pitch (QSY)	На тон (QSY)
+Porta CI-V	Порт CI-V
+porta CI-V non scelta	Порт CI-V не выбран
+Porta CW 	Порт CW 
+porta del PC occupata	порт ПК занят
+Porta di controllo della radio non valida (di solito 50001).	Недопустимый порт управления трансивером (обычно 50001).
+Porta HTTPS	Порт HTTPS
+porta nuova del server	новый порт для сервера
+porta nuova in rete locale	новый порт в локальной сети
+Porta PTT 	Порт PTT 
+Porta seriale	Последовательный порт
+Porta seriale 	Последовательный порт 
+Porta seriale del client letta come ingresso: un pedale tra RTS e CTS, un tasto verticale tra DTR e DSR. Va bene anche la porta virtuale di un altro programma (su Windows una coppia com0com).	Последовательный порт клиента читается как вход: педаль между RTS и CTS, прямой ключ между DTR и DSR. Работает и виртуальный порт другой программы (в Windows пара com0com).
+Porta seriale per il CW	Последовательный порт для CW
+Porta seriale per RTS/DTR	Последовательный порт для RTS/DTR
+Porta seriale – DTR	Последовательный порт – DTR
+Porta seriale – RTS	Последовательный порт – RTS
+Porta TCI	Порт TCI
+Porta UDP	Порт UDP
+porta UDP 	Порт UDP 
+PORTE 	ПОРТЫ 
+Porte 8883 e 8886: collegamento cifrato (TLS) con il certificato verificato; se non riesce il programma usa la 1883 da solo. I messaggi sono comunque cifrati con la chiave dell'abbinamento. Di serie: 	Порты 8883 и 8886: зашифрованное соединение (TLS) с проверенным сертификатом; если не удаётся, программа сама использует 1883. Сообщения в любом случае зашифрованы ключом сопряжения. По умолчанию: 
+PORTE APERTE SUL ROUTER	ПОРТЫ, ОТКРЫТЫЕ В РОУТЕРЕ
+Porte automatiche	Автоматические порты
+Porte automatiche in uso adesso (cambiano a ogni avvio)	Автоматические порты, используемые сейчас (меняются при каждом запуске)
+PORTE con le porte del client non sono riuscito ad aprirne due: torno alle porte casuali	ПОРТЫ с портами клиента не удалось открыть два: возвращаюсь к случайным портам
+porte del server non pronte	порты сервера не готовы
+PORTE E COLLEGAMENTO\nIl server apre due porte con UPnP (controllo TCP, audio TCP+UDP) e chiede a un server esterno se sono davvero\nraggiungibili da internet; le prime due porte utili vanno sul broker MQTT. Il client le prova; se non riesce apre\nle sue porte, le verifica e le manda al server sul broker MQTT: il server si collega al client (collegamento\ninverso) oppure cambia le sue porte. Il ciclo si ripete per 20 giri; dopo il ventesimo compare «Nessuna porta è\napribile» e il client si chiude con «Exit». Attiva UPnP su almeno uno dei due router.\nRouter senza UPnP: il server usa comunque due porte locali (vanno bene con DMZ o inoltro manuale, e sempre dalla\nstessa rete locale). Se i due PC sono nella stessa casa il client prova anche l'indirizzo locale del server.\nSe le porte del server non sono raggiungibili da internet compare un avviso con le porte da inoltrare.\nA collegamento fatto l'audio prova anche UDP (STUN e perforazione del NAT); se UDP non passa resta su TCP.\nIl percorso in uso compare nella riga della rete dell'altro PC («audio UDP» o «audio TCP»).\nRETI FILTRATE (dalla 0.2.4): all'avvio il client prova quali porte escono dalla sua rete (443, 80, 8443, 8080…).\nSe la rete le filtra (aziende, alberghi, Wi-Fi pubblici) manda l'elenco al server sul broker MQTT e il server\nchiede al router proprio quelle come porte esterne, inoltrate verso porte libere del PC.\nABBINAMENTO CON IL CICLO DELLE PORTE (dalla 0.2.7): il server dice al client se le sue porte sono raggiungibili da\ninternet (e se è dietro CGNAT). Se i due PC escono con lo stesso IP pubblico il client prova prima la rete locale.\nSe il collegamento diretto non riesce partono fino a 20 giri: in ognuno il client apre una porta NUOVA (a giri\nalterni una comune come 443, 80, 8080 o una a caso), la verifica e la propone al server sul broker; il server\nprova a collegarsi a lei (collegamento inverso), poi apre anche lui una porta nuova, la verifica e la comunica;\nil client la prova subito. Nessuna porta viene provata due volte. Una porta del server raggiungibile da internet\ndiventa la sua porta di controllo. Tutto lo scambio compare riga per riga nella finestra di abbinamento.\nROUTER (dalla 0.2.8): il router si cerca prima con UPnP e solo se non risponde con NAT-PMP. Se rifiuta le porte\nil programma prova l'altro protocollo; se le rifiuta comunque usa una porta del PC (rete locale, DMZ, inoltro\nmanuale) e l'abbinamento continua con il ciclo delle porte e il collegamento inverso.\nPORTE APERTE SUL ROUTER (dalla 0.3.4): in Impostazioni si scrivono due porte, controllo (TCP) e audio\n(TCP e UDP), da inoltrare a mano sul router principale verso il PC con lo stesso numero dentro e fuori. Il server\nle usa al posto di quelle casuali; il client le propone per il collegamento inverso. Sotto c'è l'elenco delle due\nporte da aprire, con «Copia l'elenco». Se all'UPnP risponde un altro apparecchio della rete (ripetitore, nodo\nmesh, router in cascata: il suo IP esterno è nella stessa rete del PC) il programma non lo usa e lo scrive nel\nregistro; con doppio NAT o CGNAT prova una sola porta invece di 6.\nFIREWALL DI WINDOWS: l'installatore consente il programma su tutte le reti; con le versioni portatili usa\nImpostazioni › Rete e audio › «Consenti nel firewall di Windows» (serve soprattutto sul server).	ПОРТЫ И СОЕДИНЕНИЕ\nСервер открывает два порта через UPnP (управление TCP, звук TCP+UDP) и спрашивает внешний сервер, действительно ли они\nдоступны из интернета; первые два пригодных порта помещаются на брокер MQTT. Клиент пробует их; если не удаётся, он открывает\nсвои порты, проверяет их и отправляет серверу через брокер MQTT: сервер подключается к клиенту (обратное\nсоединение) или меняет свои порты. Цикл повторяется 20 раундов; после двадцатого появляется «Не удаётся открыть ни один\nпорт», и клиент закрывается через «Exit». Включи UPnP хотя бы в одном из двух роутеров.\nРоутер без UPnP: сервер всё равно использует два локальных порта (работают с DMZ или ручным пробросом и всегда из\nтой же локальной сети). Если оба ПК в одном доме, клиент пробует и локальный адрес сервера.\nЕсли порты сервера недоступны из интернета, появляется сообщение с портами для проброса.\nПосле установления соединения звук пробует и UDP (STUN и пробой NAT); если UDP не проходит, остаётся на TCP.\nИспользуемый путь виден в сетевой строке второго ПК («звук UDP» или «звук TCP»).\nФИЛЬТРУЕМЫЕ СЕТИ (с 0.2.4): при запуске клиент проверяет, какие порты выходят из его сети (443, 80, 8443, 8080…).\nЕсли сеть их фильтрует (компании, гостиницы, публичный Wi-Fi), он отправляет список серверу через брокер MQTT, а сервер\nпросит у роутера именно эти порты как внешние, проброшенные на свободные порты ПК.\nСОПРЯЖЕНИЕ С ЦИКЛОМ ПОРТОВ (с 0.2.7): сервер сообщает клиенту, доступны ли его порты из\nинтернета (и находится ли он за CGNAT). Если оба ПК выходят с одним публичным IP, клиент сначала пробует локальную сеть.\nЕсли прямое соединение не удаётся, начинается до 20 раундов: в каждом раунде клиент открывает НОВЫЙ порт (через\nраунд распространённый, как 443, 80, 8080, или случайный), проверяет его и предлагает серверу через брокер; сервер\nпытается к нему подключиться (обратное соединение), затем сам открывает новый порт, проверяет и сообщает его;\nклиент сразу его пробует. Ни один порт не пробуется дважды. Порт сервера, доступный из интернета,\nстановится его портом управления. Весь обмен показывается построчно в окне сопряжения.\nРОУТЕР (с 0.2.8): роутер ищется сначала через UPnP и только если не отвечает — через NAT-PMP. Если он отклоняет порты,\nпрограмма пробует другой протокол; если всё равно отклоняет, использует порт ПК (локальная сеть, DMZ, ручной\nпроброс), и сопряжение продолжается с циклом портов и обратным соединением.\nПОРТЫ, ОТКРЫТЫЕ В РОУТЕРЕ (с 0.3.4): в Настройках вводятся два порта, управление (TCP) и звук\n(TCP и UDP), вручную проброшенные в основном роутере на ПК с одинаковым номером внутри и снаружи. Сервер\nиспользует их вместо случайных; клиент предлагает их для обратного соединения. Ниже список двух\nоткрываемых портов с «Копировать список». Если на UPnP отвечает другое устройство сети (репитер, mesh-\nузел, каскадный роутер: его внешний IP в той же сети, что и ПК), программа его не использует и пишет об этом в\nжурнал; при двойном NAT или CGNAT пробует только один порт вместо 6.\nБРАНДМАУЭР WINDOWS: установщик разрешает программу во всех сетях; в портативных версиях используй\nНастройки › Сеть и звук › «Разрешить в брандмауэре Windows» (особенно нужно на сервере).
+PORTE ifconfig.co ha provato 	ПОРТЫ ifconfig.co проверил 
+PORTE ifconfig.co non disponibile: 	ПОРТЫ ifconfig.co недоступен: 
+PORTE ifconfig.co: risposta 	ПОРТЫ ifconfig.co: ответ 
+PORTE il client esce solo da alcune porte (	ПОРТЫ клиент выходит только через некоторые порты (
+PORTE la porta 	ПОРТЫ порт 
+PORTE porta esterna 	ПОРТЫ внешний порт 
+PORTE porta scelta 	ПОРТЫ выбранный порт 
+PORTE portchecker.io ha provato la porta 	ПОРТЫ portchecker.io проверил порт 
+PORTE portchecker.io non disponibile: 	ПОРТЫ portchecker.io недоступен: 
+PORTE portchecker.io: risposta 	ПОРТЫ portchecker.io: ответ 
+PORTE porte scelte dall'utente tolte: si torna alle porte automatiche	ПОРТЫ выбранные пользователем порты удалены: возврат к автоматическим портам
+PORTE porte scelte per il client: controllo 	ПОРТЫ порты, выбранные для клиента: управление 
+PORTE prime due porte utili del server: controllo TCP 	ПОРТЫ первые два пригодных порта сервера: управление TCP 
+Porte scelte da aprire sul router	Выбранные порты для открытия в роутере
+PORTE uscita del client: 	ПОРТЫ выход клиента: 
+PORTE uso le porte scelte: controllo TCP 	ПОРТЫ использую выбранные порты: управление TCP 
+PORTE verifica esterna TCP 	ПОРТЫ внешняя проверка TCP 
+Porte, chiavi e riconnessione sono gestite in automatico.	Порты, ключи и переподключение управляются автоматически.
+Potenza	Мощность
+POTENZA\nCursore da 1 a 100 W se la radio converte in watt, altrimenti da 1 a 100 %.	МОЩНОСТЬ\nПолзунок от 1 до 100 Вт, если трансивер пересчитывает в ватты, иначе от 1 до 100 %.
+Preamplificatore: ogni clic passa al valore successivo, poi spento	Предусилитель: каждый щелчок переходит к следующему значению, затем выкл.
+Precedenza a chi è alla radio: dopo una trasmissione locale il client non trasmette per	Приоритет тому, кто у трансивера: после локальной передачи клиент не передаёт в течение
+predefinito	по умолчанию
+Preparo il numero…	Готовлю номер…
+previsione porta: provo 32 porte da 	предсказание портов: пробую 32 порта от 
+Prima di sbloccare controlla antenna, cavo e connettori, l'accordatore e che la frequenza sia nella banda dell'antenna.	Перед разблокировкой проверь антенну, кабель и разъёмы, антенный тюнер и что частота в диапазоне антенны.
+PROBE ricevuto da 	PROBE получен от 
+PROGRAMMI DIGITALI (CLIENT)	ЦИФРОВЫЕ ПРОГРАММЫ (КЛИЕНТ)
+PROGRAMMI DIGITALI (client, non su Windows 32 bit)\nImpostazioni › «Programmi digitali». Nel programma (WSJT-X, JTDX, JS8Call, fldigi…) scegli la radio Hamlib\n«NET rigctl», indirizzo 127.0.0.1:4532, PTT «CAT». Audio:\n- Windows 64 bit: VB-CABLE (lo propone l'installatore). Con un cavo il programma usa «CABLE Output» come ingresso\n  e «CABLE Input» come uscita; IP-TRX-CTRL fa il contrario e lavora in semi-duplex. Con due cavi uno per direzione.\n- macOS: BlackHole 2ch (brew install blackhole-2ch).\n- Linux / Raspberry: il programma crea da solo i cavi IPTRX_RX e IPTRX_TX con pactl. Nel programma digitale:\n  ingresso «Monitor of IP-TRX-CTRL_RX», uscita «IP-TRX-CTRL_TX».\nQuando il programma chiede il PTT, IP-TRX-CTRL trasmette con l'audio del programma invece del microfono.	ЦИФРОВЫЕ ПРОГРАММЫ (клиент, не в 32-битной Windows)\nНастройки › «Цифровые программы». В программе (WSJT-X, JTDX, JS8Call, fldigi…) выбери трансивер Hamlib\n«NET rigctl», адрес 127.0.0.1:4532, PTT «CAT». Звук:\n- 64-битная Windows: VB-CABLE (установщик его предлагает). С одним кабелем программа использует «CABLE Output» как вход\n  и «CABLE Input» как выход; IP-TRX-CTRL делает наоборот и работает в полудуплексе. С двумя кабелями — по одному на направление.\n- macOS: BlackHole 2ch (brew install blackhole-2ch).\n- Linux / Raspberry: программа сама создаёт кабели IPTRX_RX и IPTRX_TX через pactl. В цифровой программе:\n  вход «Monitor of IP-TRX-CTRL_RX», выход «IP-TRX-CTRL_TX».\nКогда программа запрашивает PTT, IP-TRX-CTRL передаёт со звуком программы вместо микрофона.
+Programmi digitali: 	Цифровые программы: 
+Programmi digitali: audio non avviato (	Цифровые программы: звук не запущен (
+Pronto	Готово
+Pronto · F1..F8 (Ctrl+Alt+F1..F8 da altri programmi), Esc interrompe · il microfono è escluso mentre parte un messaggio	Готово · F1..F8 (Ctrl+Alt+F1..F8 из других программ), Esc прерывает · микрофон отключён, пока звучит сообщение
+Pronto · F1..F8 mandano il testo della macro al server, che lo trasmette in CW (	Готово · F1..F8 отправляют текст макроса на сервер, который передаёт его в CW (
+PROTEZIONE ROS\nIl server legge il ROS (SWR) della radio mentre trasmette. Con ROS da 1.9 in su la barra del ROS lampeggia in\nrosso (avviso). Con ROS da 2.5 in su per due letture di fila (circa un secondo) il server toglie il PTT, ferma\nmessaggi WAV, CW e audio verso la radio e blocca la trasmissione; sul client (e sul server) compare una finestra.\nLa trasmissione resta bloccata finché non premi «Sblocca la trasmissione»: se hai chiuso la finestra, clic sulla\nbarra del ROS per riaprirla. Controlla antenna, cavi, accordatore e banda prima di sbloccare.\nLa protezione è attiva dall'installazione; si disattiva o si cambiano le soglie in Impostazioni › Radio (server),\nanche dal client quando è collegato. Funziona se la radio fornisce il ROS a Hamlib (livello SWR).	ЗАЩИТА ПО КСВ\nСервер читает КСВ трансивера во время передачи. При КСВ 1,9 или выше полоса КСВ мигает\nкрасным (предупреждение). При КСВ 2,5 или выше в двух замерах подряд (около секунды) сервер отпускает PTT, останавливает\nWAV-сообщения, CW и звук в трансивер и блокирует передачу; на клиенте (и на сервере) появляется окно.\nПередача остаётся заблокированной, пока не нажмёшь «Разблокировать передачу»: если ты закрыл окно, щёлкни по\nполосе КСВ, чтобы открыть его снова. Перед разблокировкой проверь антенну, кабели, тюнер и диапазон.\nЗащита включена с установки; отключается или пороги меняются в Настройки › Трансивер (сервер),\nтакже с клиента, когда он подключён. Работает, если трансивер выдаёт КСВ в Hamlib (уровень SWR).
+Protezione ROS (consigliata, attiva dall'installazione)	Защита по КСВ (рекомендуется, включена с установки)
+Prova	Проба
+Provo 	Проба 
+PTT\nPulsante «premi e tieni» o barra spaziatrice. Il server manda in trasmissione la radio con il metodo scelto:\nCAT, RTS, DTR, VOX o TCI. Per sicurezza il PTT si rilascia se il collegamento cade o la finestra perde il fuoco.\nLa spia RX/TX lampeggia di rosso quando la radio trasmette. Sotto il PTT una riga dice da quanto dura la\ntrasmissione e il tempo massimo, oppure perché la trasmissione non è permessa.	PTT\nКнопка «нажми и держи» или пробел. Сервер переводит трансивер на передачу выбранным методом:\nCAT, RTS, DTR, VOX или TCI. Для безопасности PTT отпускается, если соединение пропало или окно потеряло фокус.\nИндикатор RX/TX мигает красным, когда трансивер передаёт. Во время PTT строка показывает, сколько длится\nпередача и максимальное время, или почему передача не разрешена.
+PTT (PREMI E TIENI)	PTT (НАЖМИ И ДЕРЖИ)
+PTT attivo, attendo 	PTT включён, жду 
+PTT del programma sul server	PTT программы на сервере
+PTT NON PERMESSO	PTT НЕ РАЗРЕШЁН
+PTT non riuscito: 	PTT не удался: 
+PTT verso la radio	PTT в трансивер
+Pulisci	Очистить
+Pulsanti delle bande e passo di sintonia	Кнопки диапазонов и шаг настройки
+PUNCH da indirizzo nuovo 	PUNCH с нового адреса 
+PUNCH ricevuto	PUNCH получен
+PUNCH_ACK ricevuto	PUNCH_ACK получен
+Punto d'incontro MQTT	Место встречи MQTT
+può trasmettere	может передавать
+Può trasmettere (altrimenti solo ascolto)	Может передавать (иначе только прослушивание)
+Quanto filtrare: con i segnali deboli un valore più basso lascia passare più segnale	Сколько фильтровать: при слабых сигналах меньшее значение пропускает больше сигнала
+questo PC	этот ПК
+Questo PC: IP-TRX-CTRL 	Этот ПК: IP-TRX-CTRL 
+RADIO (SOLO SERVER)	ТРАНСИВЕР (ТОЛЬКО СЕРВЕР)
+RADIO ICOM IN RETE (SERVER)	ТРАНСИВЕР ICOM В СЕТИ (СЕРВЕР)
+RADIO ICOM IN RETE (server, dalla 0.3.6)\nPer IC-7610, IC-9700, IC-705, IC-7300MK2, IC-905 e altre Icom con la rete: il server parla con la radio come\nRS-BA1 e wfview, senza cavi USB e senza un PC accanto alla radio. Sulla radio: Set › Network › Network Control ON\ne un utente in Network User1. Impostazioni › Radio Icom in rete (server): indirizzo della radio, porta 50001,\nutente e password (cifrata su questo PC). Poi: modello Hamlib della radio, PTT «CAT», scheda audio del server\n«Icom LAN · audio della radio» (ricezione e trasmissione a 8 kHz). Il CAT passa da rigctld collegato a un ponte\ninterno verso il flusso CI-V della radio. Protocollo dalle fonti di wfview (GPL 3) e kappanhang.\n  https://gitlab.com/eliggett/wfview   https://github.com/nonoo/kappanhang	ТРАНСИВЕР ICOM В СЕТИ (сервер, с 0.3.6)\nДля IC-7610, IC-9700, IC-705, IC-7300MK2, IC-905 и других Icom с сетью: сервер общается с трансивером как\nRS-BA1 и wfview, без USB-кабелей и без ПК рядом с трансивером. На трансивере: Set › Network › Network Control ON\nи пользователь в Network User1. Настройки › Трансивер Icom в сети (сервер): адрес трансивера, порт 50001,\nпользователь и пароль (зашифрованы на этом ПК). Затем: модель Hamlib трансивера, PTT «CAT», звуковая карта сервера\n«Icom LAN · звук трансивера» (приём и передача на 8 кГц). CAT идёт через rigctld, подключённый к внутреннему\nмосту к потоку CI-V трансивера. Протокол из исходников wfview (GPL 3) и kappanhang.\n  https://gitlab.com/eliggett/wfview   https://github.com/nonoo/kappanhang
+Radio Icom in rete: indirizzo non impostato (Impostazioni › Radio Icom in rete)	Трансивер Icom в сети: адрес не указан (Настройки › Трансивер Icom в сети)
+Radio Icom: serve una porta CI-V che Hamlib non usa, per esempio la seconda porta USB delle radio che la offrono come CI-V, impostata nel menu della radio. Indirizzo CI-V della radio in esadecimale (IC-7300 94, IC-705 A4, IC-9700 A2, IC-7610 98: controlla nel menu della radio). Il programma accende lo scopio e l'uscita dei dati della cascata (comandi CI-V 27 10 e 27 11). Con altre marche, per ora, il panadapter c'è solo via TCI.	Трансивер Icom: нужен порт CI-V, не используемый Hamlib, например второй USB-порт у трансиверов, которые предлагают его как CI-V, настроенный в меню трансивера. Адрес CI-V трансивера в шестнадцатеричном виде (IC-7300 94, IC-705 A4, IC-9700 A2, IC-7610 98: проверь в меню трансивера). Программа включает экран и отправку данных водопада (команды CI-V 27 10 и 27 11). С другими марками панадаптер пока только через TCI.
+RADIO IN RETE (CLIENT DIRETTO)	ТРАНСИВЕР В СЕТИ (ПРЯМОЙ КЛИЕНТ)
+RADIO IN RETE (COLLEGAMENTO DIRETTO)	ТРАНСИВЕР В СЕТИ (ПРЯМОЕ СОЕДИНЕНИЕ)
+RADIO IN RETE · 	ТРАНСИВЕР В СЕТИ · 
+Radio in rete: 	Трансивер в сети: 
+Radio in rete: nome utente e password al massimo 	Трансивер в сети: имя пользователя и пароль не более 
+Radio non configurata	Трансивер не настроен
+Radio non configurata (Impostazioni)	Трансивер не настроен (Настройки)
+RADIO REMOTA	УДАЛЁННЫЙ ТРАНСИВЕР
+RADIO · IN LOCALE · 	ТРАНСИВЕР · ЛОКАЛЬНЫЙ · 
+Radio: frequenza non ancora nota (la prende dal CAT)	Трансивер: частота пока неизвестна (приходит через CAT)
+Radio: — (pitch non letto)	Трансивер: — (тон не прочитан)
+RAGGIUNGIBILE	ДОСТУПЕН
+raggiungibile	доступен
+Rapporto per segnalare un problema	Отчёт для сообщения о проблеме
+RAPPORTO PER UN PROBLEMA E VERSIONE NUOVA (dalla 0.3.0)\nImpostazioni › Abbinamento e registri › «Rapporto per un problema…»: salva un file con versione, sistema,\nimpostazioni principali e gli ultimi registri, con gli indirizzi IP pubblici sostituiti da [IP-1], [IP-2]…; poi\n«Apri la pagina delle segnalazioni» apre le Issue su GitHub, dove si allega il file.\nAll'avvio e ogni 6 ore il programma chiede a GitHub l'ultima release (api.github.com, senza account).	ОТЧЁТ ОБ ОШИБКЕ И НОВАЯ ВЕРСИЯ (с 0.3.0)\nНастройки › Сопряжение и журналы › «Отчёт об ошибке…»: сохраняет файл с версией, системой,\nосновными настройками и последними журналами, публичные IP-адреса заменены на [IP-1], [IP-2]…; затем\n«Открыть страницу сообщений об ошибках» открывает Issues на GitHub, куда прикрепляешь файл.\nПри запуске и каждые 6 часов программа спрашивает GitHub о последней версии (api.github.com, без учётной записи).
+Rapporto per un problema…	Отчёт об ошибке…
+Registra	Записать в журнал
+Registra l'audio di ogni QSO aperto nel «Registro» (dal nominativo scritto fino a «Registra»)	Записывать звук каждого QSO, открытого в «Журнале» (от введённого позывного до «Записать в журнал»)
+Registrazione non avviata: 	Запись не начата: 
+registrazioni WAV nella cartella «registrazioni»	WAV-записи в папке «registrazioni»
+Registro	Журнал
+REGISTRO DEI QSO	ЖУРНАЛ QSO
+Registro dei QSO (ADIF e invio a GridTracker, JTAlert, Log4OM)	Журнал QSO (ADIF и отправка в GridTracker, JTAlert, Log4OM)
+REGISTRO DEI QSO (dalla 0.3.6)\nPulsante «Registro» in alto: nominativo, RST, locatore, nome, QTH e note; frequenza, banda, modo e orari arrivano\ndalla radio. «Registra» salva in registro.adi nella cartella delle impostazioni e, se attivo, manda il QSO ai\nprogrammi di log con il protocollo UDP di WSJT-X (messaggi «QSO Logged» e «Logged ADIF», porta 2237 di serie):\nGridTracker, JTAlert, Log4OM, N1MM, HRD e altri lo registrano come un QSO di WSJT-X. «Esporta ADIF…» salva un file\nper LoTW (TQSL), QRZ e Club Log. Impostazioni › Registro dei QSO: indirizzo, porta, il mio locatore.	ЖУРНАЛ QSO (с 0.3.6)\nКнопка «Журнал» вверху: позывной, RST, локатор, имя, QTH и заметки; частота, диапазон, вид излучения и время приходят\nиз трансивера. «Записать в журнал» сохраняет в registro.adi в папке настроек и, если включено, отправляет QSO\nв программы журнала по протоколу UDP WSJT-X (сообщения «QSO Logged» и «Logged ADIF», порт 2237 по умолчанию):\nGridTracker, JTAlert, Log4OM, N1MM, HRD и другие записывают его как QSO из WSJT-X. «Экспорт ADIF…» сохраняет файл\nдля LoTW (TQSL), QRZ и Club Log. Настройки › Журнал QSO: адрес, порт, мой локатор.
+Registro esportato: 	Журнал экспортирован: 
+Registro QSO	Журнал QSO
+registro verboso acceso	подробный журнал включён
+Registro verboso per il debug (debug.log nella cartella dei dati: pacchetti delle radio in rete, CAT, TCI, statistiche dell'audio)	Подробный журнал для диагностики (debug.log в папке данных: пакеты сетевых трансиверов, CAT, TCI, статистика звука)
+registro verboso spento	подробный журнал выключен
+registro… 	журнал… 
+Rete client	Сеть клиента
+RETE E AUDIO	СЕТЬ И ЗВУК
+Rete filtrata: chiedo al server porte 	Фильтруемая сеть: прошу у сервера порты 
+rete locale	локальная сеть
+rete locale 	локальная сеть 
+rete locale —	локальная сеть —
+Rete server	Сеть сервера
+Reti dei due PC	Сеть обоих ПК
+ricerca del router: prima UPnP (2 tentativi da 8 s), poi NAT-PMP…	поиск роутера: сначала UPnP (2 попытки по 8 с), затем NAT-PMP…
+richiesta non valida	недопустимый запрос
+Riduzione del rumore (Hamlib NR)	Шумоподавление (Hamlib NR)
+Riduzione del rumore (NR)	Шумоподавление (NR)
+Riduzione del rumore con la rete neurale HamNoise, addestrata su segnali HF: modello per la fonia in SSB/AM/FM e per il CW. Non agisce nei modi dati. Aggiunge circa 60 ms di ritardo.	Шумоподавление нейросетью HamNoise, обученной на КВ-сигналах: одна модель для телефонии в SSB/AM/FM и одна для CW. В цифровых видах ничего не делает. Добавляет около 60 мс задержки.
+RIGCTL programma digitale collegato (#	RIGCTL цифровая программа подключена (#
+RIGCTL programma digitale scollegato (#	RIGCTL цифровая программа отключена (#
+rigctld esterno: indirizzo e porta	внешний rigctld: адрес и порт
+Rileva	Распознать
+Rinomina	Переименовать
+Riprova	Повторить
+risorse esaurite sul router	ресурсы роутера исчерпаны
+ritardo 	задержка 
+Ritardo fisso del tasto sul server (ms): assorbe i ritardi di internet	Фиксированная задержка манипуляции на сервере (мс): поглощает задержки интернета
+Ritardo PTT (ms)	Задержка PTT (мс)
+ROS	КСВ
+Rotella del mouse su una cifra: cambia quella cifra	Колесо мыши на цифре: меняет эту цифру
+router con IP 	роутер с IP 
+router trovato (	роутер найден (
+router trovato anche con 	роутер найден также с 
+router trovato con 	роутер найден с 
+router UPnP non trovato: 	UPnP-роутер не найден: 
+RST dato	Данный RST
+RST ricevuto	Принятый RST
+RUOLI\nServer = il PC collegato alla radio (audio, CAT con Hamlib o TCI, PTT).\nClient = il PC dell'operatore. «Inverti ruoli» scambia i ruoli tra i due PC collegati.	РОЛИ\nСервер = ПК, подключённый к трансиверу (звук, CAT через Hamlib или TCI, PTT).\nКлиент = ПК оператора. «Поменяться ролями» меняет роли между двумя подключёнными ПК.
+Ruoli invertiti: questo PC ora è il CLIENT.	Роли изменены: этот ПК теперь КЛИЕНТ.
+Ruoli invertiti: questo PC ora è il SERVER.	Роли изменены: этот ПК теперь СЕРВЕР.
+Ruolo di questo PC	Роль этого ПК
+RX · audio ricevuto	RX · принятый звук
+Salva	Сохранить
+Salva copia i file scelti nella cartella WAV del programma.	Сохранить копирует выбранные файлы в папку WAV программы.
+Salva il rapporto	Сохранить отчёт
+Salva il rapporto…	Сохранить отчёт…
+Salva la frequenza e il modo attuali (in questo PC o sul server, comuni a tutti i client)	Сохранить текущую частоту и вид излучения (на этом ПК или на сервере, общие для всех клиентов)
+Salva la pagina «Trova il server»	Сохранить страницу «Найти сервер»
+Salva la pagina «Trova il server»…	Сохранить страницу «Найти сервер»…
+Salva memoria	Сохранить память
+Salvata. Copiala sul telefono o sul PC e aprila con il browser: chiede il codice fisso del server e trova l'indirizzo.	Сохранено. Скопируй её на телефон или ПК и открой в браузере: она спросит постоянный код сервера и найдёт адрес.
+Salvato. Apri una segnalazione (Issue) su GitHub e allega il file.	Сохранено. Открой сообщение об ошибке (Issue) на GitHub и прикрепи файл.
+Salva…	Сохранить…
+Sblocca la trasmissione	Разблокировать передачу
+scaduto	истёк
+Scambia punto e linea	Поменять точку и тире
+scambio dei ruoli	смена ролей
+Scarico IP-TRX-CTRL 	Скачиваю IP-TRX-CTRL 
+Scegli i cavi in automatico	Выбрать кабели автоматически
+scegli i due cavi nelle impostazioni	выбери оба кабеля в Настройках
+Scegli il file WAV per F	Выбери WAV-файл для F
+Scegli il ruolo di questo PC. I ruoli si possono invertire in seguito con «Inverti ruoli». Client diretto: questo PC comanda da solo una radio con la presa di rete (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705; Kenwood TS-890S), senza un server in mezzo.	Выбери роль этого ПК. Роли можно поменять позже кнопкой «Поменяться ролями». Прямой клиент: этот ПК один управляет трансивером с сетевым разъёмом (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705; Kenwood TS-890S), без сервера посередине.
+Scegli prima il modello di radio.	Сначала выбери модель трансивера.
+Scheda d'ingresso del server (audio della radio)	Входная звуковая карта сервера (звук трансивера)
+Scheda d'uscita del server (audio verso la radio)	Выходная звуковая карта сервера (звук в трансивер)
+Schede audio del server	Звуковые карты сервера
+SCHEDE AUDIO DEL SERVER\nIl client vede se le schede del server sono silenziate dal sistema operativo e può togliere il mute.\nDal riquadro «Schede audio del server» il client sceglie anche quali schede usa il server (ingresso = audio della\nradio, uscita = audio verso la radio): il server riavvia l'audio sulle schede nuove e, se non si aprono, torna a\nquelle di prima e lo segnala. La scelta resta salvata sul server.	ЗВУКОВЫЕ КАРТЫ СЕРВЕРА\nКлиент видит, отключён ли звук на картах сервера операционной системой, и может его включить.\nИз поля «Звуковые карты сервера» клиент также выбирает, какие карты использует сервер (вход = звук\nтрансивера, выход = звук в трансивер): сервер перезапускает звук на новых картах и, если они не открываются, возвращается к\nпрежним и сообщает об этом. Выбор сохраняется на сервере.
+Schede audio del server non apribili (	Не удаётся открыть звуковые карты сервера (
+sconosciuto (un solo server STUN)	неизвестно (только один сервер STUN)
+Scrivi due porte diverse tra 1024 e 65535: la prima per il controllo (TCP), la seconda per l'audio (TCP e UDP).	Введи два разных порта от 1024 до 65535: первый для управления (TCP), второй для звука (TCP и UDP).
+Scrivi il nome utente impostato nella radio (Network User1).	Введи имя пользователя, заданное в трансивере (Network User1).
+Scrivi il nominativo del corrispondente.	Введи позывной корреспондента.
+Scrivi il numero di 10 cifre che compare sul server (vale 10 minuti) oppure il codice fisso del server (12 cifre). Ogni server abbinato resta nell'elenco del client: dopo si sceglie da lì, senza numero.	Введи 10-значный номер, показанный на сервере (действует 10 минут), или постоянный код сервера (12 цифр). Каждый сопряжённый сервер остаётся в списке клиента: потом выбираешь его там, без номера.
+Scrivi l'indirizzo della radio (quello che mostra il menu Network della radio).	Введи адрес трансивера (тот, что показывает меню Network трансивера).
+Scrivi la frequenza in Hz, per esempio 14025000.	Введи частоту в Гц, например 14025000.
+Scrivi una nota e premi Invio	Напиши заметку и нажми Enter
+Se non è questo, UPnP è spento sul router: entra nella pagina del router (di solito 192.168.1.1 o 192.168.0.1), cerca la voce «UPnP» (spesso in Rete, NAT, Avanzate o Servizi) e attivala. Sul FRITZ!Box va abilitata anche per il singolo PC (Internet › Abilitazioni, «abilitazione porte automatica»).	Если это не он, UPnP в роутере выключен: открой страницу роутера (обычно 192.168.1.1 или 192.168.0.1), найди пункт «UPnP» (часто в Сеть, NAT, Дополнительно или Службы) и включи его. На FRITZ!Box его нужно разрешить и для конкретного ПК (Internet › Permit Access, «автоматическое открытие портов»).
+Se è la 0.2.0 mancano la scelta delle schede audio del server (0.2.1) e il collegamento sulla rete locale (0.2.2). Conviene aggiornarlo.	Если это 0.2.0, нет выбора звуковых карт сервера (0.2.1) и соединения в локальной сети (0.2.2). Лучше обновиться.
+secondi	секунд
+Sei in solo ascolto: trasmette 	Ты только слушаешь · передаёт: 
+sei in solo ascolto: trasmette 	ты только слушаешь · передаёт: 
+SERVER\nla radio è collegata a questo PC	СЕРВЕР\nтрансивер подключён к этому ПК
+Server (la radio è collegata qui)	Сервер (трансивер подключён здесь)
+SERVER (STAZIONE RADIO)	СЕРВЕР (РАДИОСТАНЦИЯ)
+Server abbinati (il client si collega a uno per volta: si sceglie nella finestra principale)	Сопряжённые серверы (клиент подключается к одному за раз: выбор в главном окне)
+Server abbinati: scegliendone un altro, il collegamento in corso si chiude	Сопряжённые серверы: выбор другого закрывает текущее соединение
+Server non raggiungibile	Сервер недоступен
+Server non raggiungibile · giro 	Сервер недоступен · раунд 
+Server non raggiungibile, riprovo…	Сервер недоступен, пробую снова…
+Server TCI	Сервер TCI
+SERVER TCI PER JTDX (CLIENT)	СЕРВЕР TCI ДЛЯ JTDX (КЛИЕНТ)
+Server TCI per JTDX, WSJT-X improved, MSHV e gli altri programmi TCI (CAT e audio senza cavi virtuali)	Сервер TCI для JTDX, WSJT-X improved, MSHV и других программ TCI (CAT и звук без виртуальных кабелей)
+Servono quando il router non apre le porte da solo (UPnP spento, doppio NAT, ripetitore o nodo mesh che risponde al posto del router): inoltra sul router principale queste due porte verso questo PC, stesso numero dentro e fuori, poi premi «Usa queste porte». 	Они нужны, когда роутер сам не открывает порты (UPnP выключен, двойной NAT, репитер или mesh-узел, отвечающий вместо роутера): пробрось эти два порта в основном роутере на этот ПК, одинаковый номер внутри и снаружи, затем нажми «Использовать эти порты». 
+Sessione con la radio interrotta, riapro…	Сеанс с трансивером прерван, открываю снова…
+Si attiva sul server. Da qui puoi salvare la pagina «Trova il server» da tenere sul telefono o su un altro PC.	Включается на сервере. Отсюда можешь сохранить страницу «Найти сервер», чтобы она была на телефоне или другом ПК.
+SICUREZZA DELLA 0.3.8\n- Broker cifrati: il collegamento ai broker usa TLS (broker.hivemq.com:8883, test.mosquitto.org:8886,\n  broker.emqx.io:8883) con il certificato verificato dalle autorità del sistema; se una rete o un PC vecchio non ci\n  riescono si torna da soli alla 1883. I programmi in chiaro e quelli cifrati si trovano lo stesso.\n- Segretezza futura: tra due programmi 0.3.8 ogni sessione ha chiavi effimere (ECDH P-256) oltre alla chiave\n  dell'abbinamento; chi la rubasse un giorno non potrebbe decifrare il traffico registrato prima. Con le versioni\n  precedenti resta l'handshake di prima.\n- Codici: oltre al blocco per indirizzo, dopo 30 codici sbagliati in 10 minuti da qualunque indirizzo abbinamenti\n  e accessi dal browser si sospendono per 15 minuti; i client già abbinati si collegano normalmente.	БЕЗОПАСНОСТЬ В 0.3.8\n- Зашифрованные брокеры: соединение с брокерами использует TLS (broker.hivemq.com:8883, test.mosquitto.org:8886,\n  broker.emqx.io:8883) с сертификатом, проверенным центрами системы; если сеть или старый ПК\n  с этим не справляется, сам возвращается к 1883. Незашифрованные и зашифрованные программы всё равно находят друг друга.\n- Прямая секретность: между двумя программами 0.3.8 у каждого сеанса есть краткоживущие ключи (ECDH P-256) помимо\n  ключа сопряжения; кто однажды его украдёт, не сможет расшифровать записанный ранее трафик. Со старыми\n  версиями остаётся прежнее рукопожатие.\n- Коды: помимо блокировки по адресу, сопряжение и доступ через браузер блокируются на 15 минут после 30 неверных кодов\n  за 10 минут с любого адреса; уже сопряжённые клиенты подключаются как обычно.
+SICUREZZA IN TRASMISSIONE	БЕЗОПАСНОСТЬ ПЕРЕДАЧИ
+SICUREZZA IN TRASMISSIONE (SERVER)	БЕЗОПАСНОСТЬ ПЕРЕДАЧИ (СЕРВЕР)
+SICUREZZA IN TRASMISSIONE (server, dalla 0.3.0)\nImpostazioni › Sicurezza in trasmissione (server), valgono per tutti i client:\n- Tempo massimo di una trasmissione (attivo, 180 s; da 30 a 600): allo scadere il PTT si toglie e resta tolto\n  finché non lo rilasci. 15 secondi prima la riga sotto il PTT diventa rossa.\n- Niente cambi di frequenza, modo, filtro, VFO B e split mentre la radio trasmette (attivo).\n- Precedenza a chi è alla radio (attiva, 3 minuti; da 1 a 30): se la radio trasmette senza che il programma l'abbia\n  comandata, o se si preme il PTT del programma sul server, il client non trasmette per quei minuti. Sul server un\n  clic sulla riga sotto il PTT toglie il blocco. Serve una radio che dica via CAT quando trasmette.\n- Solo ascolto: in Impostazioni › Abbinamento il server sceglie per ogni client «Può trasmettere» o no. Chi si\n  abbina con il codice fisso parte in solo ascolto (opzione attiva di serie).	БЕЗОПАСНОСТЬ ПЕРЕДАЧИ (сервер, с 0.3.0)\nНастройки › Безопасность передачи (сервер), действуют для всех клиентов:\n- Максимальное время передачи (вкл., 180 с; от 30 до 600): по истечении PTT отпускается и остаётся отпущенным,\n  пока ты его не отпустишь. За 15 секунд до этого строка под PTT становится красной.\n- Без смены частоты, вида излучения, фильтра, VFO B и split, пока трансивер передаёт (вкл.).\n- Приоритет тому, кто у трансивера (вкл., 3 минуты; от 1 до 30): если трансивер передаёт без включения\n  программой или если на сервере нажат PTT программы, клиент не передаёт эти минуты. На сервере щелчок\n  по строке под PTT снимает блокировку. Нужен трансивер, сообщающий через CAT, когда он передаёт.\n- Только прослушивание: в Настройки › Сопряжение сервер для каждого клиента выбирает «Может передавать» или нет. Кто\n  сопрягается по постоянному коду, начинает только с прослушивания (опция включена по умолчанию).
+simmetrico (porte 	симметричный (порты 
+SINTONIA CON LA ROTELLA\nMouse su una cifra della QRG (VFO A o VFO B) e rotella: quella cifra sale o scende di uno, con riporto sulle\ncifre a sinistra (sulle centinaia di Hz un passo = 100 Hz, sui kHz = 1 kHz…). La radio riceve la frequenza\nmentre giri; il numero mostrato è quello scelto finché la radio non conferma.	НАСТРОЙКА КОЛЕСОМ\nМышь на цифре частоты (VFO A или VFO B) и колесо: эта цифра увеличивается или уменьшается на единицу, с переносом в\nцифры слева (на сотнях Гц один шаг = 100 Гц, на кГц = 1 кГц…). Трансивер получает частоту,\nпока вращаешь; показанное число — выбранное, пока трансивер не подтвердит.
+SkyRoof chiara	SkyRoof светлая
+SkyRoof classica	SkyRoof классическая
+SkyRoof fuoco	SkyRoof огонь
+SkyRoof spettro	SkyRoof спектр
+SkyRoof verde	SkyRoof зелёная
+SkyRoof viola	SkyRoof фиолетовая
+Soglia	Порог
+Soglie e attivazione: Impostazioni › Radio (server) › Protezione ROS. Ogni blocco è scritto in sessioni.log.	Пороги и включение: Настройки › Трансивер (сервер) › Защита по КСВ. Каждая блокировка записывается в sessioni.log.
+solo ascolto	только прослушивание
+Sopra la soglia di avviso la barra del ROS lampeggia; sopra la soglia di blocco, per due letture di fila, il PTT si toglie, i messaggi e il CW si fermano e la trasmissione resta bloccata finché l'operatore non la sblocca dalla finestra che compare sul client (e qui).	Выше порога предупреждения полоса КСВ мигает; выше порога блокировки при двух замерах подряд PTT отпускается, сообщения и CW останавливаются, а передача остаётся заблокированной, пока оператор не разблокирует её в окне, которое появляется на клиенте (и здесь).
+spento	выкл.
+spento (Impostazioni › Panadapter)	выкл. (Настройки › Панадаптер)
+spento nelle Impostazioni	отключено в Настройках
+SPLIT\nVFO B = VFO A + offset, da −50 a +50 kHz; passo 1 kHz in fonia, 0,1 kHz in CW.	SPLIT\nVFO B = VFO A + сдвиг, от −50 до +50 кГц; шаг 1 кГц в телефонии, 0,1 кГц в CW.
+SPLIT attivo · RX su VFO A, TX su VFO B	SPLIT вкл. · RX на VFO A, TX на VFO B
+Squelch vocale	Речевой шумоподавитель
+Squelch vocale in SSB, AM e FM: apre solo con la voce, non con portanti o scariche	Речевой шумоподавитель в SSB, AM и FM: открывается только на речь, а не на несущие или шум
+statistiche audio: pacchetti ricevuti 	статистика звука: получено пакетов 
+Stato	Состояние
+stato sconosciuto	неизвестное состояние
+STAZIONE	СТАНЦИЯ
+stessa porta per PTT e CW: CW su 	тот же порт для PTT и CW: CW на 
+Sto cercando il router: attendi qualche secondo.	Ищу роутер: подожди несколько секунд.
+STRUMENTI	ИНДИКАТОРЫ
+Strumento ALC	Индикатор ALC
+Su di un passo	Шаг вверх
+Su Windows serve una coppia di porte virtuali com0com (per esempio COM10 e COM11): qui scegli una delle due, nel programma di log l'altra come porta del WinKeyer.	В Windows нужна пара виртуальных портов com0com (например COM10 и COM11): выбери один здесь, а другой в программе журнала как порт WinKeyer.
+Sul server (comune a tutti i client)	На сервере (общие для всех клиентов)
+Tasti globali non disponibili senza X11 (Wayland)	Глобальные горячие клавиши недоступны без X11 (Wayland)
+Tasti globali non disponibili: 	Глобальные горячие клавиши недоступны: 
+tasto CW manuale	ручной ключ CW
+Tasto CW manuale: sul server imposta l'invio CW su una linea DTR o RTS	Ручной ключ CW: настрой отправку CW на сервере на линию DTR или RTS
+TASTO CW USB E MIDI	КЛЮЧ CW USB И MIDI
+TASTO CW USB E MIDI (client, dalla 0.3.6)\nImpostazioni › Tasto CW USB e MIDI. Modo tastiera (VBand, Vail e simili): Ctrl sinistro = punto, Ctrl destro =\nlinea. Manipolatore iambico modo A o B, oppure tasto verticale; velocità 5-60 WPM, scambio punto/linea, tono di\nascolto sul PC al pitch CW. MIDI (Vail in modo MIDI, TinyMIDI): Do = verticale, Do# = punto, Re = linea; Windows\ne Linux (gruppo «audio»), non sul Mac. Il manipolatore è sul client e manda i tempi del tasto al server, che li\nripete con il ritardo fisso del tasto CW. Nella pagina web: Impostazioni › Tasto CW (tastiera; MIDI con Chrome/Edge).	КЛЮЧ CW USB И MIDI (клиент, с 0.3.6)\nНастройки › Ключ CW USB и MIDI. Режим клавиатуры (VBand, Vail и подобные): левый Ctrl = точка, правый Ctrl =\nтире. Ямбический ключ режим A или B, или прямой ключ; скорость 5-60 WPM, обмен точки/тире, тон\nсамоконтроля на ПК с тоном CW. MIDI (Vail в режиме MIDI, TinyMIDI): C = прямой, C# = точка, D = тире; Windows\nи Linux (группа «audio»), не на Mac. Ключ находится на клиенте и отправляет времена манипуляции серверу, который\nповторяет их с фиксированной задержкой ключа CW. На веб-странице: Настройки › Ключ CW (клавиатура; MIDI в Chrome/Edge).
+Tasto MIDI (Vail in modo MIDI, TinyMIDI): nota Do = verticale, Do# = punto, Re = linea	Ключ MIDI (Vail в режиме MIDI, TinyMIDI): нота C = прямой, C# = точка, D = тире
+Tasto MIDI non disponibile: 	Ключ MIDI недоступен: 
+Tasto su linea DTR	Ключ на линии DTR
+Tasto su linea RTS	Ключ на линии RTS
+tasto su porta seriale	ключ на последовательном порту
+Tasto USB in modo tastiera (VBand, Vail): Ctrl sinistro = punto, Ctrl destro = linea	USB-ключ в режиме клавиатуры (VBand, Vail): левый Ctrl = точка, правый Ctrl = тире
+Tasto verticale	Прямой ключ
+Tavolozze di SkyRoof (VE3NEA) o quella originale; valgono anche per il panadapter.	Палитры SkyRoof (VE3NEA) или исходная; действуют и для панадаптера.
+TCI (ExpertSDR, Thetis e altri SDR)	TCI (ExpertSDR, Thetis и другие SDR)
+TCI non collegato	TCI не подключён
+TCI · audio della radio	TCI · звук трансивера
+TCI · flusso IQ	TCI · поток IQ
+TCI: collegamento in corso	TCI: подключаюсь
+Tempo massimo (da 30 a 600 s): conta le trasmissioni comandate dal programma (PTT, messaggi, tasto CW su linea seriale, programmi digitali); allo scadere il PTT si toglie e resta tolto finché l'operatore non lo rilascia. Precedenza: se la radio trasmette senza che il programma l'abbia comandata (microfono o PTT della radio), o se si preme il PTT di questo programma sul server, la trasmissione del client si blocca per i minuti scelti (da 1 a 30); funziona con le radio che dicono via CAT quando sono in trasmissione. Il blocco si toglie prima con un clic sulla riga sotto il PTT.	Максимальное время (от 30 до 600 с): считает передачи, включённые программой (PTT, сообщения, ключ CW на последовательной линии, цифровые программы); по истечении PTT отпускается и остаётся отпущенным, пока оператор его не отпустит. Приоритет: если трансивер передаёт без включения программой (микрофон или PTT трансивера) или если на сервере нажат PTT этой программы, передача клиента блокируется на выбранные минуты (от 1 до 30); работает с трансиверами, сообщающими через CAT, когда они передают. Блокировку можно снять раньше щелчком по строке под PTT.
+Tempo massimo di trasmissione (	Максимальное время передачи (
+Tempo massimo di trasmissione raggiunto: rilascia il PTT per trasmettere di nuovo.	Достигнуто максимальное время передачи: отпусти PTT, чтобы передавать снова.
+Tempo massimo di trasmissione, blocco dei cambi di frequenza in trasmissione, precedenza a chi è alla radio e solo ascolto si impostano sul server: valgono per tutti i client.	Максимальное время передачи, блокировка смены частоты при передаче, приоритет того, кто у трансивера, и только прослушивание настраиваются на сервере: они действуют для всех клиентов.
+Tempo massimo di una trasmissione	Максимальное время передачи
+tentativo 	попыток 
+tenuta dello squelch	удержание шумоподавителя
+Testo da trasmettere	Текст для отправки
+Togli accesso	Отозвать доступ
+Togli dall'elenco	Удалить из списка
+Togli il mute da solo	Включать звук автоматически
+Togli mute	Включить звук
+Toglie i blocchi del firewall di Windows per questo programma (anche quelli creati premendo «Annulla» alla prima richiesta di Windows) e consente le connessioni in arrivo su tutte le reti. Chiede la conferma di amministratore.	Снимает блокировки брандмауэра Windows для этой программы (в том числе созданные нажатием «Отмена» на первый вопрос Windows) и разрешает входящие соединения во всех сетях. Запрашивает подтверждение администратора.
+Tolgo il blocco della trasmissione remota? Il client potrà trasmettere subito.	Снять блокировку удалённой передачи? Клиент сможет передавать сразу.
+Tolgo l'accesso a «	Отзываю доступ «
+Tolgo «	Удаляю «
+Tono di ascolto qui (al pitch CW del programma)	Тон самоконтроля здесь (с тоном CW программы)
+Trasmissione bloccata per ROS alto: testo CW non inviato	Передача заблокирована из-за высокого КСВ: текст CW не отправлен
+Trasmissione bloccata: ROS 	Передача заблокирована: КСВ 
+trasmissione dalla radio	передача с трансивера
+Trasmissione del client bloccata per 	Передача клиента заблокирована ещё на 
+Trasmissione non permessa: 	Передача не разрешена: 
+Trasmissione sbloccata.	Передача разблокирована.
+Trasmissione sbloccata: controlla antenna e cavi prima di trasmettere	Передача разблокирована: проверь антенну и кабели перед передачей
+Troppi codici sbagliati (	Слишком много неверных кодов (
+Troppi tentativi sbagliati: riprova tra qualche minuto.	Слишком много неверных попыток: попробуй снова через несколько минут.
+Trovata su 	Найдено на 
+Trovati 	Найдено 
+trovato il router giusto con UPnP · IP esterno dichiarato: 	нашёл нужный роутер через UPnP · сообщённый внешний IP: 
+Trovato un cavo virtuale: funziona in semi-duplex (ricezione e trasmissione si alternano sullo stesso cavo).	Найден один виртуальный кабель: работает в полудуплексе (приём и передача чередуются на одном кабеле).
+TX e RX su VFO A	TX и RX на VFO A
+TX · audio inviato	TX · переданный звук
+TX · MESSAGGIO	TX · СООБЩЕНИЕ
+UDP bloccato o STUN non raggiungibile	UDP заблокирован или STUN недоступен
+ULTIMI QSO	ПОСЛЕДНИЕ QSO
+Un client in solo ascolto non può cambiare la protezione ROS.	Клиент только с прослушиванием не может менять защиту по КСВ.
+Un client in solo ascolto non può chiedere lo scambio dei ruoli.	Клиент только с прослушиванием не может просить смену ролей.
+Un client in solo ascolto non può sbloccare la trasmissione.	Клиент только с прослушиванием не может разблокировать передачу.
+UPnP attivo (	UPnP включён (
+UPnP attivo sul router (	UPnP включён в роутере (
+UPnP da un apparecchio della rete (	UPnP от устройства сети (
+UPNP E LED\nAll'avvio (server e client) una finestra dice se il router ha UPnP attivo e, se manca, la causa probabile e cosa\nfare. Il LED «UPnP» in alto è verde lampeggiante finché il router risponde (controllo ogni 60 s), rosso se manca,\ngrigio durante la ricerca. Clic sul LED per riaprire la finestra.	UPNP И ИНДИКАТОР\nПри запуске (сервер и клиент) окно показывает, включён ли UPnP в роутере, и если нет — вероятную причину и что\nделать. Индикатор «UPnP» вверху мигает зелёным, пока роутер отвечает (проверка каждые 60 с), красным, если нет,\nсерым во время поиска. Щёлкни по индикатору, чтобы снова открыть окно.
+UPnP era attivo ma il router ha smesso di rispondere.\n\n	UPnP был включён, но роутер перестал отвечать.\n\n
+UPnP non disponibile · 	UPnP недоступен · 
+UPnP non disponibile: 	UPnP недоступен: 
+UPnP non risponde: provo NAT-PMP	UPnP не отвечает: пробую NAT-PMP
+UPnP non trovato sul router (	UPnP в роутере не найден (
+UPnP non trovato sul router: clic per i dettagli	UPnP в роутере не найден: щёлкни для подробностей
+UPnP solo su un altro apparecchio della rete (	UPnP только в другом устройстве сети (
+UPnP sul router: ricerca in corso	UPnP в роутере: поиск
+UPnP: ricerca in corso	UPnP: поиск
+UPnP: tentativo 	UPnP: попытка 
+Usa programmi digitali (WSJT-X, JTDX, JS8Call, fldigi…) con questo client	Использовать цифровые программы (WSJT-X, JTDX, JS8Call, fldigi…) с этим клиентом
+Usa queste porte	Использовать эти порты
+Usa un rigctld esterno già avviato	Использовать уже запущенный внешний rigctld
+Uscita: verso l'ingresso TX della radio	Выход: на вход TX трансивера
+Utente	Пользователь
+utente	пользователь
+Vai	Перейти
+Variabili: {MYCALL} mio nominativo · {CALL} corrispondente · {NR} numero progressivo · {RST} rapporto. Prova = ascolto in sidetone locale, senza trasmettere. In trasmissione il testo è inviato con il keyer interno della radio (send_morse).	Переменные: {MYCALL} мой позывной · {CALL} корреспондент · {NR} порядковый номер · {RST} рапорт. Проба = прослушать с локальным тоном самоконтроля, без передачи. При передаче текст отправляется встроенным ключом трансивера (send_morse).
+Velocità	Скорость
+velocità	скорость
+Velocità RX	Скорость RX
+Velocità TX	Скорость TX
+Verde	Зелёная
+verde	зелёная
+verifico IPv4 / IPv6…	проверяю IPv4 / IPv6…
+versione non supportata	версия не поддерживается
+VERSIONI COMPATIBILI\nServer e client devono avere versioni dello stesso «protocollo». La versione di questo PC è nella finestra «Informazioni e licenze».\n  Versioni          Protocollo   Compatibili con\n  0.1.0 – 0.1.3     1            solo 0.1.x\n  0.2.0 – 0.2.8     2            tutte le 0.2.x\n  0.3.0 - 0.4.0     3            solo 0.3.x (numero a 10 cifre, codice fisso, più client, sicurezza TX, panadapter; 0.3.1 browser;\n                                 0.3.2 aggiornamenti automatici)\nDentro la serie 0.2 alcune funzioni servono su tutti e due i PC:\n  scelta delle schede audio del server dal client ......... 0.2.1 o successiva\n  server senza UPnP e collegamento sulla rete locale ...... 0.2.2 o successiva\n  scambio della versione e controllo automatico ........... 0.2.3 o successiva\n  porte in uscita del client comunicate al server ......... 0.2.4 o successiva\n  protezione ROS (avviso e blocco della trasmissione) ..... 0.2.4 o successiva\n  CAT e audio del server via TCI ......................... 0.2.5 sul server\n  ciclo delle porte anche nell'abbinamento ............... 0.2.7 su entrambi i PC\n  numero a 10 cifre ed elenco dei server sul client ....... 0.3.0 su entrambi i PC\n  più client sul server e codice fisso del server ......... 0.3.0 su entrambi i PC\n  sicurezza in trasmissione, comandi radio, panadapter .... 0.3.0 su entrambi i PC\n  accesso dal browser (pagina web HTTPS) .................. 0.3.1 sul server\n  aggiornamenti automatici ............................... 0.3.2 su ciascun PC (ognuno si aggiorna per sé)\nDalla 0.2.3 i due PC si scambiano la versione (sul broker MQTT durante l'abbinamento e all'inizio di ogni\ncollegamento). Se il protocollo è diverso l'abbinamento si ferma e compare una finestra; se l'altro PC è\npiù vecchio compare un avviso. La versione dell'altro PC si vede nella riga della sua rete.	СОВМЕСТИМЫЕ ВЕРСИИ\nСервер и клиент должны иметь версии одного «протокола». Версия этого ПК указана в окне «О программе и лицензии».\n  Версии            Протокол     Совместимы с\n  0.1.0 – 0.1.3     1            только 0.1.x\n  0.2.0 – 0.2.8     2            все 0.2.x\n  0.3.0 - 0.4.0     3            только 0.3.x (10-значный номер, постоянный код, несколько клиентов, безопасность передачи, панадаптер; 0.3.1 браузер;\n                                 0.3.2 автоматические обновления)\nВнутри серии 0.2 некоторые функции нужны на обоих ПК:\n  выбор звуковых карт сервера с клиента ................. 0.2.1 или новее\n  сервер без UPnP и соединение в локальной сети ......... 0.2.2 или новее\n  обмен версиями и автоматическая проверка .............. 0.2.3 или новее\n  исходящие порты клиента сообщаются серверу ............ 0.2.4 или новее\n  защита по КСВ (предупреждение и блокировка передачи) .. 0.2.4 или новее\n  CAT и звук сервера через TCI .......................... 0.2.5 на сервере\n  цикл портов и при сопряжении .......................... 0.2.7 на обоих ПК\n  10-значный номер и список серверов на клиенте ......... 0.3.0 на обоих ПК\n  несколько клиентов на сервере и постоянный код ........ 0.3.0 на обоих ПК\n  безопасность передачи, команды, панадаптер ............ 0.3.0 на обоих ПК\n  доступ через браузер (HTTPS-страница) ................. 0.3.1 на сервере\n  автоматические обновления ............................. 0.3.2 на каждом ПК (каждый обновляется сам)\nС 0.2.3 оба ПК обмениваются своими версиями (через брокер MQTT при сопряжении и в начале каждого\nсоединения). Если протокол отличается, сопряжение останавливается и появляется окно; если второй ПК\nстарше, появляется предупреждение. Версия второго ПК видна в его сетевой строке.
+Versioni non compatibili	Версии несовместимы
+verso il programma: 	в программу: 
+Viola	Фиолетовая
+viola	фиолетовая
+virtuale	виртуальный
+VOICE KEYER · 8 messaggi WAV	ГОЛОСОВОЙ КЛЮЧ · 8 WAV-сообщений
+Vol. ingr.	Гр. вх.
+Vol. usc.	Гр. вых.
+VOX (nessun comando)	VOX (без команды)
+VOX (si accende solo con il pulsante «VOX» accanto al PTT del client, ed è spento a ogni avvio): soglia in dBFS sul microfono (più bassa = più sensibile, di solito tra -40 e -25) e tenuta in millisecondi dopo l'ultima parola. Serve la cuffia: con l'altoparlante il VOX si accenderebbe con l'audio della radio (il programma prova a riconoscerlo e lo ignora). Opus: banda dell'audio compresso in ciascun verso; 16 kbit/s va bene quasi sempre, 8 kbit/s per il telefono in giro, 24-32 per la musica dei net.	VOX (включается только кнопкой «VOX» рядом с PTT клиента и выключен при каждом запуске): порог в дБFS на микрофоне (ниже = чувствительнее, обычно от -40 до -25) и удержание в миллисекундах после последнего слова. Нужны наушники: с динамиком VOX срабатывал бы от звука трансивера (программа пытается его распознать и игнорировать). Opus: полоса сжатого звука в каждом направлении; 16 кбит/с почти всегда достаточно, 8 кбит/с для телефона в дороге, 24-32 для музыки на круглых столах.
+VOX, SQUELCH VOCALE E REGISTRAZIONE	VOX, РЕЧЕВОЙ ШУМОПОДАВИТЕЛЬ И ЗАПИСЬ
+VOX: soglia	VOX: порог
+Vuoi chiedere al peer di invertire i ruoli? Il server diventerà client e viceversa.	Попросить корреспондента поменяться ролями? Сервер станет клиентом и наоборот.
+WEB porta 	Порт WEB 
+Windows nega l'accesso al microfono: sbloccalo in Impostazioni › Privacy › Microfono sul server.	Windows запрещает доступ к микрофону: разреши его на сервере в Параметры › Конфиденциальность › Микрофон.
+WinKeyer non avviato: 	WinKeyer не запущен: 
+WINKEYER PER I PROGRAMMI DI LOG (CLIENT)	WINKEYER ДЛЯ ПРОГРАММ ЖУРНАЛА (КЛИЕНТ)
+WinKeyer per i programmi di log (N1MM, DXLog, TR4W, Win-Test, QLog…): il CW che mandano parte dalla radio	WinKeyer для программ журнала (N1MM, DXLog, TR4W, Win-Test, QLog…): отправляемый ими CW выходит из трансивера
+«Aggiorna adesso» la installa e riavvia il programma.	«Обновить сейчас» устанавливает её и перезапускает программу.
+«Porta al pitch» sposta il VFO A perché questo segnale cada sul pitch del decodificatore principale.	«На тон» сдвигает VFO A так, чтобы этот сигнал попал на тон основного декодера.
+«virtuale» crea una porta seriale finta: nel programma di log indica come porta del WinKeyer il percorso «winkeyer» nella cartella delle impostazioni (	«виртуальный» создаёт эмулированный последовательный порт: в программе журнала укажи в качестве порта WinKeyer путь «winkeyer» в папке настроек (
+»  · Esc interrompe	»  · Esc прерывает
+» dall'elenco e cancello la sua chiave? Per usarlo di nuovo servirà un nuovo numero di abbinamento.	» из списка и удалить его ключ? Чтобы использовать его снова, понадобится новый номер сопряжения.
+» e come PTT «CAT». Non serve la porta seriale. La password resta cifrata su questo PC.	» и как PTT «CAT». Последовательный порт не нужен. Пароль остаётся зашифрованным на этом ПК.
+» e mi collego a «	» и подключается к «
+» non si legge: abbinalo di nuovo.	» нечитаем: сопряги его заново.
+», uscita «	», выход «
+»? Cancello la sua chiave: non potrà più collegarsi	»? Удаляю его ключ: он больше не сможет подключиться
+È disponibile IP-TRX-CTRL 	Доступна: IP-TRX-CTRL 
+■ Ferma	■ Стоп
+▶ inviato · ◀ ricevuto	▶ отправлено · ◀ получено
+● Registra	● Запись
+Lingua dell'interfaccia. Le scritte non ancora tradotte si vedono in inglese (in italiano per l'inglese). Cambia al riavvio del programma.	Язык интерфейса. Ещё не переведённые тексты показываются на английском. Изменение вступает в силу после перезапуска программы.
+Ingr.	Вх.
+Porta 	Порт 
+Motivo: 	Причина: 
+Stato: 	Состояние: 
+Nominativo: 	Позывной: 
+Memoria: 	Память: 

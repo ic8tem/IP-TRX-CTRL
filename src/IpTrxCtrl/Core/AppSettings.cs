@@ -78,6 +78,8 @@ namespace IpTrxCtrl.Core
         public string PeerCallsign { get; set; } = "";
         public bool DeclarationAccepted { get; set; }
         public string Theme { get; set; } = "chiaro";
+        /// <summary>0.6.0: lingua dell'interfaccia (codice di UI/Lang.cs: it, en, de…); vuota = mai scelta, si prende quella del sistema.</summary>
+        public string Language { get; set; } = "";
 
         // ---------------- Radio (solo server)
         public int RigModel { get; set; }

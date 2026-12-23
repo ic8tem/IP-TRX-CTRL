@@ -1,0 +1,1133 @@
+# IP-TRX-CTRL - Bahasa Indonesia (id) translation of the user interface. UTF-8. Same method as YA-NEC.
+# One entry per line: <Italian key><TAB><translation>. Keys are listed in chiavi.txt (same folder).
+# In both columns the two characters \n mean a line break. Keep the placeholders {MYCALL}, {CALL}, {NR}, {RST}.
+# Keys that start or end with a space or punctuation are pieces of longer sentences: keep those spaces.
+# Lines starting with # are comments. Missing entries are shown in English.
+\n\nIn alternativa: attivare UPnP sul router principale, mettere in DMZ il PC 	\n\nAtau: aktifkan UPnP di router utama, taruh komputer ini di DMZ 
+\n\nPorte da aprire sul router principale verso questo PC (	\n\nPort yang harus diteruskan di router utama ke komputer ini (
+\n\nQueste porte cambiano a ogni avvio: per inoltrarle a mano scegline due fisse in Impostazioni › PORTE APERTE SUL ROUTER.	\n\nPort ini berubah setiap kali program dijalankan: untuk meneruskannya secara manual, pilih dua port tetap di Pengaturan › PORT TERBUKA DI ROUTER.
+\n\nSono le porte che hai scelto: controlla che l'inoltro sul router punti a questo PC.	\n\nIni adalah port yang Anda pilih: pastikan penerusan di router mengarah ke komputer ini.
+\nIP pubblico 	\nIP publik 
+\nRete di questo PC: 	\nJaringan komputer ini: 
+  (si gestisce nelle Impostazioni)	  (dikelola di Pengaturan)
+  HELLO cifrato	  HELLO terenkripsi
+  · in coda: 	  · dalam antrean: 
+ (aperte anche con UPnP)	 (juga dibuka dengan UPnP)
+ (atteso: il server ha verificato che da internet non si entra)	 (diharapkan: server sudah memeriksa bahwa tidak ada yang masuk dari internet)
+ (funziona con DMZ, inoltro manuale sul router o sulla stessa rete locale)	 (berfungsi dengan DMZ, penerusan manual di router atau dari jaringan lokal yang sama)
+ (inoltro manuale sul router)	 (penerusan manual di router)
+ (molti router non permettono di rientrare dal proprio IP pubblico)	 (banyak router tidak mengizinkan kembali lewat IP publiknya sendiri)
+ (normale se questo PC non è sulla rete di casa del server)	 (normal jika komputer ini tidak berada di jaringan rumah server)
+ (pedale / tasto) non apribile: 	 (pedal / key) tidak dapat dibuka: 
+ (porta del PC 	 (port komputer 
+ (prima 	 (sebelum 
+ (protocollo 	 (protokol 
+ (questa è la 	 (yaitu 
+ (serve DMZ o inoltro manuale)	 (perlu DMZ atau penerusan manual)
+ (soglia di blocco 	 (ambang blokir 
+ (sorgente 	 (sumber 
+ (spesso è l'IP condiviso dell'operatore, CGNAT).	 (sering IP bersama penyedia, CGNAT).
+ (tentativo 	 (percobaan 
+ (una porta nuova per lato a ogni giro)…	 (port baru di kedua sisi setiap putaran)…
+ (vale in rete locale, con DMZ o inoltro manuale)	 (berlaku di jaringan lokal, dengan DMZ atau penerusan manual)
+ (vale in rete locale, con DMZ o inoltro manuale; da fuori serve il collegamento inverso)	 (berlaku di jaringan lokal, dengan DMZ atau penerusan manual; dari luar perlu koneksi balik)
+ aperta sul router	 terbuka di router
+ aperta sul router con 	 terbuka di router dengan 
+ aperta sul router verso la porta 	 terbuka di router menuju port 
+ broker ok	 broker OK
+ broker. Impronta del certificato: 	 broker. Sidik jari sertifikat: 
+ caratteri, come nel menu della radio (Icom Network User 16, Kenwood KNS 32).	 karakter, seperti di menu radio (Icom Network User 16, Kenwood KNS 32).
+ CAT tramite rigctld con il modello Hamlib scelto sopra (vuoto: quello della radio riconosciuta). Salva, riapri le Impostazioni e come scheda audio del server scegli «	 CAT lewat rigctld dengan model Hamlib yang dipilih di atas (kosong: model radio yang dikenali). Simpan, buka lagi Pengaturan dan pilih sebagai kartu suara server «
+ cavi virtuali: usa un cavo per direzione.	 kabel virtual: gunakan satu kabel untuk setiap arah.
+ chiede di invertire i ruoli. Accetti?	 meminta bertukar peran. Anda setuju?
+ chiusa sul router	 tertutup di router
+ cifre, o 	 digit, atau 
+ client abbinati	 klien terpasang
+ collegato	 terhubung
+ collegato con TLS (certificato verificato)	 terhubung dengan TLS (sertifikat terverifikasi)
+ collegato, attendo lo stato della radio	 terhubung, menunggu status radio
+ con 	 dengan 
+ con il protocollo UDP di WSJT-X (GridTracker, JTAlert, Log4OM, N1MM…). Si cambia in Impostazioni › REGISTRO DEI QSO.	 dengan protokol UDP WSJT-X (GridTracker, JTAlert, Log4OM, N1MM…). Ubah di Pengaturan › LOG QSO.
+ con passo 	 dengan langkah 
+ dal server (sparisce per tutti i client)?	 dari server (hilang untuk semua klien)?
+ del client	 klien
+ del PC	 komputer
+ del server precedente, salto	 dari server sebelumnya, diabaikan
+ diverso da quello visto da internet: CGNAT o doppio NAT	 berbeda dari yang terlihat dari internet: CGNAT atau NAT ganda
+ e altri 	 dan lainnya 
+ e fermato messaggi WAV e CW: la radio non trasmette finché non sblocchi.\n\n	 dan menghentikan pesan WAV dan CW: radio tidak memancar sampai Anda membuka blokir.\n\n
+ e viene scollegato subito	 dan putuskan segera
+ giri né il server né il client hanno aperto una porta raggiungibile	 putaran, baik server maupun klien tidak membuka port yang dapat dijangkau
+ Hz, ricampionato a 	 Hz, di-resample ke 
+ Il CAT passa da rigctld con il modello Hamlib della radio (scelto qui o riconosciuto dall'indirizzo CI-V), l'audio della radio arriva al microfono e all'altoparlante di questo PC, PTT e CW via CAT, panadapter dallo scopio della radio. La password resta cifrata su questo PC.	 CAT lewat rigctld dengan model Hamlib radio (dipilih di sini atau dikenali dari alamat CI-V), audio radio keluar dari mikrofon dan speaker komputer ini, PTT dan CW lewat CAT, panadapter dari layar radio. Kata sandi tetap terenkripsi di komputer ini.
+ in 10 minuti, ultimo: 	 dalam 10 menit, terakhir: 
+ in rete (	 di jaringan (
+ in uso	 sedang dipakai
+ kHz (torna all'ultima frequenza usata sulla banda)	 kHz (kembali ke frekuensi terakhir yang dipakai di band)
+ NON aperta sul router	 TIDAK terbuka di router
+ non apribile o chiusa: 	 tidak dapat dibuka atau tertutup: 
+ non apribile: 	 tidak dapat dibuka: 
+ non raggiungibile da internet: provo la successiva	 tidak dapat dijangkau dari internet: mencoba yang berikutnya
+ non raggiungibile: 	 tidak dapat dijangkau: 
+ non riuscita: 	 gagal: 
+ non riuscito: 	 gagal: 
+ non è raggiungibile da internet; la tengo per la rete locale	 tidak dapat dijangkau dari internet; disimpan untuk jaringan lokal
+ occupata (	 sibuk (
+ per il codice fisso del server.	 ke kode tetap server.
+ perso dopo 12 tentativi	 hilang setelah 12 percobaan
+ programma/i collegato/i	 program terhubung
+ pronta	 siap
+ QSO. Il file ADIF va bene per LoTW (TQSL), QRZ, Club Log e gli altri programmi di log.	 QSO. Berkas ADIF cocok untuk LoTW (TQSL), QRZ, Club Log dan program log lainnya.
+ Ricorda di aggiornare anche l'altro PC.	 Jangan lupa memperbarui komputer yang satunya juga.
+ rifiutata dal router (	 ditolak router (
+ s): ho tolto il PTT. Rilascialo e premilo di nuovo per trasmettere ancora.	 d): PTT saya lepas. Lepaskan dan tekan lagi untuk memancar kembali.
+ sulla porta del CAT: lo comanda rigctld	 di port CAT: dikelola rigctld
+ tasti già usati da altri programmi	 tombol sudah dipakai program lain
+ tasti non registrati	 tombol tidak terdaftar
+ TCP (controllo)	 TCP (kontrol)
+ TCP (controllo)\n• 	 TCP (kontrol)\n• 
+ TCP e UDP (audio)	 TCP dan UDP (audio)
+ tentativi	 percobaan
+ usa la 	 memakai 
+ usa la versione 	 memakai versi 
+ usa una versione precedente alla 0.2.3: funziona, ma non dice la sua versione. 	 memakai versi lebih lama dari 0.2.3: berfungsi, tetapi tidak menyatakan versinya. 
+ · abbinato il 	 · memasangkannya 
+ · aperte con PCP	 · dibuka dengan PCP
+ · ascoltano 	 · pendengar: 
+ · audio cifrato AES-256	 · audio terenkripsi AES-256
+ · audio LPCM 16 bit a 	 · audio LPCM 16 bit pada 
+ · client del server di 	 · klien server di 
+ · client diretto alla radio 	 · klien langsung radio 
+ · Codice di accesso: 	 · Kata sandi: 
+ · coincide	 · cocok
+ · COLLEGAMENTO DIRETTO	 · KONEKSI LANGSUNG
+ · collegamento diretto	 · koneksi langsung
+ · collegamento inverso sulla porta 	 · koneksi balik di port 
+ · collegamento inverso sulle porte del client 	 · koneksi balik di port klien 
+ · COLLEGATO ORA	 · SEKARANG TERHUBUNG
+ · compatibili	 · kompatibel
+ · controllato ogni 60 s	 · diperiksa setiap 60 d
+ · da internet NON raggiungibili: controlla l'inoltro sul router verso 	 · TIDAK dapat dijangkau dari internet: periksa penerusan di router menuju 
+ · dal programma: 	 · dari program: 
+ · dalla sua rete escono solo le porte 	 · dari jaringannya hanya port ini yang keluar: 
+ · Esc interrompe	 · Esc menghentikan
+ · frequenze RX 	 · frekuensi RX 
+ · in ascolto: 	 · mendengarkan di: 
+ · IN USO	 · SEDANG DIPAKAI
+ · indirizzo 	 · alamat 
+ · IP esterno 	 · IP eksternal 
+ · IP esterno dichiarato dal router: 	 · IP eksternal yang dinyatakan router: 
+ · la sua rete fa uscire solo le porte 	 · jaringannya hanya mengeluarkan port ini: 
+ · le comunico al broker MQTT	 · saya umumkan di broker MQTT
+ · massimo 	 · maksimum 
+ · modello non riconosciuto	 · model tidak dikenali
+ · NON coincide con quello del router: probabile CGNAT o doppio NAT	 · TIDAK cocok dengan milik router: kemungkinan CGNAT atau NAT ganda
+ · offset: passo 	 · pergeseran: langkah 
+ · PCP non riuscito: firewall IPv6 da aprire a mano	 · PCP gagal: firewall IPv6 harus dibuka secara manual
+ · porte 	 · port 
+ · porte NON raggiungibili da internet	 · port TIDAK dapat dijangkau dari internet
+ · profilo 	 · profil 
+ · QSO iniziato alle 	 · QSO dimulai pukul 
+ · raggiungibili da internet	 · dapat dijangkau dari internet
+ · rete locale 	 · jaringan lokal 
+ · server: la radio è collegata qui · audio cifrato AES-256	 · server: radio terhubung di sini · audio terenkripsi AES-256
+ · SOLO ASCOLTO	 · HANYA MENDENGAR
+ · tu sei in solo ascolto	 · Anda hanya mendengarkan
+ · uguale a quello del server: siete sulla stessa rete, provo prima la rete locale	 · sama dengan milik server: kalian di jaringan yang sama, saya coba jaringan lokal dulu
+ · ultimo uso 	 · terakhir dipakai 
+ · verifica da internet: 	 · pemeriksaan dari internet: 
+ · versione 	 · versi 
+ è aperta sul router ma non è raggiungibile da internet: la chiudo e ne provo un'altra (	 terbuka di router tetapi tidak dapat dijangkau dari internet: saya tutup dan coba yang lain (
+ è chiusa)	 tertutup)
+ è pronta: si installa da sola e il programma si riavvia appena finisce la sessione.	 sudah siap: terpasang sendiri dan program dimulai ulang begitu sesi selesai.
+ è raggiungibile da internet	 dapat dijangkau dari internet
+ è raggiungibile: ora è la porta di controllo del server (la 	 dapat dijangkau: sekarang ini port kontrol server (yaitu 
+ → il PC server scarta le connessioni: quasi certamente il firewall di Windows sul server (Impostazioni › Rete › «Consenti nel firewall»)	 → komputer server menolak koneksi: hampir pasti firewall Windows di server (Pengaturan › Jaringan › «Izinkan di firewall»)
+(file assente)\n	(berkas tidak ada)\n
+(nessuna radio)	(tanpa radio)
+(nessuna)	(tidak ada)
+(non leggibile: 	(tidak terbaca: 
+(protezione disattivata 	(perlindungan nonaktif 
+(stessa porta del CAT)	(port sama dengan CAT)
+(stessa porta del PTT)	(port sama dengan PTT)
+(… solo l'ultima parte: 	(… hanya bagian terakhir: 
+) al tentativo 	) pada percobaan 
+) non è scrivibile con il tuo utente: installa la versione nuova a mano	) tidak dapat ditulis oleh pengguna Anda: pasang versi baru secara manual
+) · Ctrl+Alt+F1..F8 da altri programmi · Esc interrompe	) · Ctrl+Alt+F1..F8 dari program lain · Esc menghentikan
+) · IP esterno 	) · IP eksternal 
+) · le comunico al broker MQTT	) · saya umumkan di broker MQTT
+) · senza server	) · tanpa server
+), non dal router principale: non lo considero	), bukan dari router utama: saya abaikan
+), non il router che porta a internet: le porte aperte lì non arrivano da fuori. Cerco un altro router UPnP…	), bukan router menuju internet: port yang dibuka di sana tidak membiarkan masuk dari luar. Saya cari router UPnP lain…
+), non sul router principale	), bukan di router utama
+), questo PC la 	), komputer ini 
+): abbinamenti e accessi dal browser sospesi per 15 minuti. I client già abbinati si collegano normalmente.	): pemasangan dan akses dari peramban diblokir selama 15 menit. Klien yang sudah terpasang tetap terhubung seperti biasa.
+): chiudi ARCP-890 o un altro programma KNS; il CAT funziona, l'audio no	): tutup ARCP-890 atau program KNS lain; CAT berfungsi, audio tidak
+): chiudi l'altro programma TCI o cambia porta	): tutup program TCI lain atau ganti port
+): chiudi l'altro rigctld o cambia porta	): tutup rigctld lain atau ganti port
+): la trasmissione remota è bloccata per 	): pemancaran jarak jauh diblokir selama 
+): le chiedo al router come porte esterne	): saya minta ke router sebagai port eksternal
+): nessuna risposta	): tidak ada jawaban
+): restano quelle di prima.	): yang sebelumnya tetap.
+): se è una VPN, spegnila e riavvia il programma.	): jika itu VPN, nonaktifkan lalu mulai ulang program.
+): visto come 	): terlihat sebagai 
+, audio TCP e UDP 	, audio TCP dan UDP 
+, audio TCP/UDP 	, audio TCP/UDP 
+, audio UDP 	, audio UDP 
+, da −50 a +50 kHz, rotella del mouse = un passo	, dari −50 sampai +50 kHz, roda tetikus = satu langkah
+, di altre sessioni 	, dari sesi lain 
+, doppioni 	, duplikat 
+, identificativo 	, ID 
+, in ritardo 	, biarkan 
+, internet non raggiungibile)	, internet tidak dapat dijangkau)
+, inviati 	, dikirim 
+, oppure attivare UPnP sul router del client (allora apre le porte il client).\n\nDalla stessa rete locale il collegamento funziona comunque.	, atau aktifkan UPnP di router klien (lalu klien yang membuka port).\n\nDari jaringan lokal yang sama koneksi tetap berfungsi.
+, pronto 	, siap 
+, PTT spostato su 	, PTT dipindah ke 
+, verso questo PC 	, menuju komputer ini 
+. Attiva l'UPnP sul router principale (di solito 192.168.1.1 o 192.168.0.1), oppure scegli due porte in Impostazioni › PORTE APERTE SUL ROUTER e inoltrale a mano	. Aktifkan UPnP di router utama (biasanya 192.168.1.1 atau 192.168.0.1), atau pilih dua port di Pengaturan › PORT TERBUKA DI ROUTER dan teruskan secara manual
+. Clic sulla barra del ROS per sbloccare.	. Klik bilah SWR untuk membuka blokir.
+. Indirizzi: 	. Alamat: 
+. Per farlo rientrare servirà un nuovo abbinamento.	. Untuk mengizinkannya masuk lagi perlu pemasangan baru.
+. Pubblicati su 	. Dirilis pada 
+. Quando si scollega, il primo che si ricollega prende la radio.	. Saat ia terputus, yang pertama terhubung kembali mengambil alih radio.
+. Riprovo da solo tra 30 secondi.	. Saya coba lagi sendiri dalam 30 detik.
+. Riprovo più tardi, oppure scaricalo dalla pagina.	. Saya coba lagi nanti, atau unduh dari halamannya.
+. Scaricala dalla pagina delle release.	. Unduh dari halaman versi.
+. Tabella delle versioni compatibili: Aiuto › Versioni compatibili.	. Tabel versi kompatibel: Bantuan › Versi kompatibel.
+/2 senza risposta, riprovo	/2 tanpa jawaban, mencoba lagi
+/3: router non trovato (	/3: router tidak ditemukan (
+0,1 kHz in CW	0,1 kHz di CW
+0.2.2 o precedente	0.2.2 atau lebih lama
+1 kHz in fonia	1 kHz di fone
+: aggiunto ai candidati	: ditambahkan ke kandidat
+: avvio…	: memulai…
+: c'è un operatore alla radio. Clic qui per togliere il blocco.	: ada operator di radio. Klik di sini untuk membuka blokir.
+: chiusura non riuscita (	: gagal menutup (
+: doppio NAT (davanti c'è un altro router)	: NAT ganda (ada router lain di depannya)
+: funziona, ma mancano alcune funzioni nuove. Conviene aggiornarlo alla 	: berfungsi, tetapi beberapa fitur baru tidak ada. Sebaiknya perbarui ke 
+: già usata da un altro programma di questo PC, torno alle porte automatiche	: sudah dipakai program lain di komputer ini, kembali ke port otomatis
+: il programma può aprire da solo le porte. IP esterno dichiarato dal router: 	: program dapat membuka port sendiri. IP eksternal yang dinyatakan router: 
+: il router non apre porte, uso la porta del PC 	: router tidak membuka port, saya pakai port komputer 
+: il router non risponde	: router tidak menjawab
+: il router rifiuta tutte le porte	: router menolak semua port
+: IP condiviso dell'operatore (CGNAT)	: IP bersama penyedia (CGNAT)
+: la porta 	: port 
+: macro vuota (usa il pulsante Macro…)	: makro kosong (gunakan tombol Makro…)
+: nessun dato della cascata (controlla porta, velocità, indirizzo e che la porta sia impostata come CI-V)	: tidak ada data waterfall (periksa port, kecepatan, alamat dan bahwa port disetel sebagai CI-V)
+: nessun dato della cascata, la riaccendo	: tidak ada data waterfall, saya aktifkan lagi
+: nessun file assegnato (usa il pulsante File WAV…)	: tidak ada berkas yang ditetapkan (gunakan tombol Berkas WAV…)
+: nessun router UPnP, porta non aperta	: tidak ada router UPnP, port tidak dibuka
+: nessuna in questo momento. Scegli due porte qui sopra (per esempio 47001 e 47002) e inoltrale sul router verso 	: sementara tidak ada. Pilih di atas dua port (misalnya 47001 dan 47002) dan teruskan di router ke 
+: nessuna porta aperta dopo 	: tidak ada port terbuka setelah 
+: nome non risolto	: nama tidak dapat di-resolve
+: non disponibile con questa radio (o non ancora letto)	: tidak tersedia dengan radio ini (atau belum dibaca)
+: panadapter in rete non ancora disponibile	: panadapter jaringan belum tersedia
+: porta 	: port 
+: porta esterna 	: port eksternal 
+: porta TCP 	: port TCP 
+: porta UDP 	: port UDP 
+: propongo le mie porte	: saya usulkan port saya
+: provo con 	: mencoba 
+: provo una sola porta (le altre sarebbero bloccate allo stesso modo)	: saya coba hanya satu port (yang lain akan diblokir dengan cara sama)
+: riconosciuta come 	: dikenali sebagai 
+: rilascia il PTT e riprova.	: lepaskan PTT dan coba lagi.
+: ripetitore o nodo mesh in modo router, decoder, router in cascata), 	: repeater atau node mesh dalam mode router, dekoder, router bertingkat), 
+: ripetitore, nodo mesh, decoder o router in cascata), quindi le porte non sono state aperte sul router giusto.	: repeater, node mesh, dekoder atau router bertingkat), jadi port tidak dibuka di router yang benar.
+: riprovo le porte	: mencoba port lagi
+: router senza UPnP, provo la porta locale 	: router tanpa UPnP, saya coba port lokal 
+: router senza UPnP, uso la porta del PC 	: router tanpa UPnP, saya pakai port komputer 
+: se il client non entra, si passa al ciclo delle porte con il collegamento inverso	: jika klien tidak masuk, kita lanjut ke siklus port dengan koneksi balik
+: serve UPnP, DMZ o un inoltro manuale sul router di questo PC, oppure i due PC sulla stessa rete	: perlu UPnP, DMZ atau penerusan manual di router komputer ini, atau kedua komputer di jaringan yang sama
+: stesso indirizzo 	: alamat yang sama 
+; le porte IPv6 vanno aperte a mano nel router (firewall IPv6)	; port IPv6 harus dibuka manual di router (firewall IPv6)
+a cono (mappatura stabile)	cone (pemetaan stabil)
+Abbina	Pasangkan
+Abbina un altro server	Pasangkan server lain
+Abbina un altro server; quelli già abbinati restano nell'elenco	Pasangkan server lain; yang sudah terpasang tetap di daftar
+Abbina un nuovo client	Pasangkan klien baru
+Abbinamento	Pemasangan
+ABBINAMENTO (una sola volta per server)\nIl server mostra un NUMERO DI 10 CIFRE (es. 482 913 0571), valido 10 minuti e una sola volta: il client lo scrive\ne preme «Abbina». Il numero non contiene l'indirizzo del server: il client lo riceve cifrato (AES-256-GCM) dal\nbroker MQTT, quindi per abbinare serve almeno un broker raggiungibile. Il calcolo della chiave dal numero è\nvolutamente lento (qualche secondo sul client) e cambia ogni 10 minuti: provare tutti i numeri non serve.\nLa finestra mostra il dialogo con i broker MQTT e con il server: ▶ inviato, ◀ ricevuto, ✗ errore, ✓ completato.\n«Copia registro» mette il testo negli appunti.\nSERVER ABBINATI (client): ogni server abbinato resta in un elenco con la sua chiave. Nel riquadro del server della\nfinestra principale si sceglie a quale collegarsi (uno solo per volta: scegliendone un altro il collegamento in\ncorso si chiude); «Abbina nuovo…» aggiunge un server. In Impostazioni › Abbinamento si rinomina o si toglie un\nserver.\nCLIENT ABBINATI (server): anche il server tiene un elenco di client, ognuno con la sua chiave; un abbinamento nuovo\nnon toglie gli altri. Si collega un client per volta: un secondo client trova «server occupato» con il nominativo\ndi chi opera e riprova da solo ogni 30 secondi. In Impostazioni › Abbinamento si rinomina un client o gli si\ntoglie l'accesso (chiave cancellata, scollegato subito se è collegato).\nCODICE FISSO DEL SERVER: opzione delle Impostazioni (disattivata all'installazione). Un codice di 12 cifre che vale\nfinché non lo cambi: chi lo riceve si abbina quando vuole, scrivendolo al posto del numero. Comodo ma meno sicuro\ndel numero temporaneo: dallo solo a persone fidate e cambialo se è circolato troppo. Cambiarlo non toglie\nl'accesso ai client già abbinati.\nINDIRIZZI CIFRATI: l'indirizzo IP del server passa solo cifrato sui broker MQTT (abbinamento e riconnessioni) e\nnei codici di riserva; i nomi dei canali MQTT sono impronte che non rivelano nulla.	PEMASANGAN (sekali saja per server)\nServer menampilkan NOMOR 10 DIGIT (mis. 482 913 0571), berlaku 10 menit dan sekali pakai: klien mengetiknya\nlalu menekan «Pasangkan». Nomor itu tidak memuat alamat server: klien menerimanya terenkripsi (AES-256-GCM) dari\nbroker MQTT, jadi untuk memasangkan diperlukan setidaknya satu broker yang dapat dijangkau. Perhitungan kunci dari nomor\nsengaja dibuat lambat (beberapa detik di klien) dan berubah setiap 10 menit: mencoba semua nomor tidak ada gunanya.\nJendela menampilkan percakapan dengan broker MQTT dan server: ▶ dikirim, ◀ diterima, ✗ galat, ✓ selesai.\n«Salin log» menaruh teks ke papan klip.\nSERVER TERPASANG (klien): setiap server terpasang tetap di daftar dengan kuncinya sendiri. Di kolom server pada\njendela utama Anda memilih server yang dihubungi (satu per satu: memilih yang lain menutup\nkoneksi saat ini); «Pasangkan baru…» menambah server. Di Pengaturan › Pemasangan Anda mengganti nama atau menghapus\nserver.\nKLIEN TERPASANG (server): server juga punya daftar klien, masing-masing dengan kuncinya; pemasangan baru\ntidak menghapus yang lain. Satu klien terhubung pada satu waktu: klien lain menerima «server sibuk» dengan callsign\npemakainya, dan mencoba lagi sendiri setiap 30 detik. Di Pengaturan › Pemasangan Anda mengganti nama klien atau\nmencabut aksesnya (kunci dihapus, langsung diputus jika terhubung).\nKODE TETAP SERVER: opsi di Pengaturan (nonaktif saat instalasi). Kode 12 digit yang berlaku\nsampai Anda menggantinya: siapa pun yang memilikinya dapat memasangkan kapan saja dengan mengetiknya sebagai ganti nomor. Praktis, tetapi kurang aman\ndibanding nomor sementara: berikan hanya kepada orang yang Anda percaya dan ganti jika sudah terlalu tersebar. Menggantinya tidak mencabut\nakses klien yang sudah terpasang.\nALAMAT TERENKRIPSI: alamat IP server hanya lewat terenkripsi melalui broker MQTT (pemasangan dan koneksi ulang) dan\ndi kode cadangan; nama kanal MQTT adalah sidik jari yang tidak mengungkap apa pun.
+Abbinamento completato. Da ora il collegamento è automatico.	Pemasangan selesai. Mulai sekarang koneksi berlangsung otomatis.
+Abbinamento completato: il client è stato aggiunto all'elenco. Da ora il collegamento è automatico.	Pemasangan selesai: klien ditambahkan ke daftar. Mulai sekarang koneksi berlangsung otomatis.
+Abbinamento con l'altro PC	Pemasangan dengan komputer lain
+abbinamento da 	pemasangan dari 
+ABBINAMENTO E REGISTRI	PEMASANGAN DAN LOG
+Abbinamento in corso…	Pemasangan sedang berlangsung…
+Abbinamento non riuscito dopo il ciclo delle porte (vedi il registro).	Pemasangan gagal setelah siklus port (lihat log).
+abbinamento precedente	pemasangan sebelumnya
+Abbina…	Pasangkan…
+ACCESSO DAL BROWSER	AKSES DARI PERAMBAN
+ACCESSO DAL BROWSER (SERVER)	AKSES DARI PERAMBAN (SERVER)
+ACCESSO DAL BROWSER (server, dalla 0.3.1)\nImpostazioni › Accesso dal browser: il server serve una pagina HTTPS (porta 8443) per telefono, tablet e PC, senza\ninstallare niente. Si entra con il codice fisso del server: il codice non passa in rete (sfida e risposta).\nLa pagina «Trova il server» (Impostazioni › «Salva la pagina…», da tenere come file sul telefono o sul PC) chiede\nl'indirizzo ai broker MQTT con il codice fisso: arriva cifrato insieme all'impronta del certificato. Prova prima\nla VPN, poi la rete di casa, poi l'IP pubblico. Da fuori casa serve una VPN (Tailscale, WireGuard…) o la porta\naperta sul router; dietro CGNAT solo la VPN. La prima volta il browser avvisa del certificato fatto dal server:\nsi confronta l'impronta e si accetta (iPhone: si installa il certificato come profilo). Il browser compare\nnell'elenco dei client come «Browser»: lì si sceglie se può trasmettere. Un operatore per volta, come sempre.	AKSES DARI PERAMBAN (server, sejak 0.3.1)\nPengaturan › Akses dari peramban: server menyediakan halaman HTTPS (port 8443) untuk ponsel, tablet dan komputer, tanpa\nmemasang apa pun. Masuk dengan kode tetap server: kode tidak melewati jaringan (tantangan dan jawaban).\nHalaman «Temukan server» (Pengaturan › «Simpan halaman…», disimpan sebagai berkas di ponsel atau komputer) meminta\nalamat ke broker MQTT dengan kode tetap: alamat datang terenkripsi beserta sidik jari sertifikat. Halaman mencoba dulu\nVPN, lalu jaringan rumah, lalu IP publik. Di luar rumah perlu VPN (Tailscale, WireGuard…) atau port\nterbuka di router; di balik CGNAT hanya VPN. Pertama kali peramban memperingatkan tentang sertifikat buatan server:\nbandingkan sidik jarinya lalu terima (iPhone: pasang sertifikat sebagai profil). Peramban muncul\ndi daftar klien sebagai «Peramban»: di sana Anda memilih apakah boleh memancar. Satu operator pada satu waktu, seperti biasa.
+Accesso dal browser: pagina web HTTPS della stazione (si entra con il codice fisso)	Akses dari peramban: halaman web HTTPS stasiun (masuk dengan kode tetap)
+accesso rifiutato (nome utente o password): riprovo	akses ditolak (nama pengguna atau kata sandi): mencoba lagi
+accesso rifiutato dalla radio (sessione precedente ancora aperta?): mi ricollego	akses ditolak radio (sesi sebelumnya masih terbuka?): menyambung ulang
+accesso rifiutato, riprovo come 	akses ditolak, mencoba lagi sebagai 
+accesso riuscito	akses diberikan
+Accetta nuovi client con il codice fisso del server	Terima klien baru dengan kode tetap server
+AGC: veloce, medio, lento	AGC: cepat, sedang, lambat
+Aggiorna adesso	Perbarui sekarang
+AGGIORNAMENTI AUTOMATICI (dalla 0.3.2)\nSe la release è più nuova, il programma scarica il pacchetto adatto a questo PC, ne controlla dimensione e impronta\nSHA-256 e si riavvia nella versione nuova, solo quando non c'è una sessione in corso e non si trasmette: con la\nsessione aperta la versione nuova resta pronta e si installa appena finisce. Il server riparte da solo con le stesse\nimpostazioni; impostazioni, chiavi, abbinamenti e registri non si toccano.\nSi aggiornano da soli: Setup e zip di Windows, tar.gz portatili (Linux, Raspberry Pi, Alpine), AppImage,\nIP-TRX-CTRL.app sul Mac (in Applicazioni o in un'altra cartella scrivibile).\nNON si aggiornano da soli i pacchetti di sistema .deb, .rpm, Arch e Slackware (installati da root in /opt): compare\nsolo la riga della versione nuova; si installa il pacchetto nuovo con lo stesso comando della prima volta.\nCon gli aggiornamenti automatici spenti (Impostazioni › Finestra principale) resta la riga in alto con «Aggiorna\nadesso». La 0.3.0 e la 0.3.1 non si aggiornano da sole: la 0.3.2 si installa a mano una volta.	PEMBARUAN OTOMATIS (sejak 0.3.2)\nJika versinya lebih baru, program mengunduh paket yang sesuai untuk komputer ini, memeriksa ukuran dan sidik jari\nSHA-256 lalu memulai ulang dengan versi baru hanya jika tidak ada sesi berjalan dan tidak sedang memancar: dengan\nsesi terbuka, versi baru menunggu siap dan dipasang begitu sesi selesai. Server memulai ulang sendiri dengan\npengaturan yang sama; pengaturan, kunci, pemasangan dan log tidak tersentuh.\nMemperbarui sendiri: Windows Setup dan zip, tar.gz portabel (Linux, Raspberry Pi, Alpine), AppImage,\nIP-TRX-CTRL.app di Mac (di Aplikasi atau folder lain yang dapat ditulis).\nTIDAK memperbarui sendiri: paket sistem .deb, .rpm, Arch dan Slackware (dipasang root di /opt): hanya\nbaris tentang versi baru yang muncul; paket baru dipasang dengan perintah yang sama seperti pertama kali.\nDengan pembaruan otomatis nonaktif (Pengaturan › Jendela utama) baris tetap di atas dengan «Perbarui\nsekarang». 0.3.0 dan 0.3.1 tidak memperbarui sendiri: 0.3.2 dipasang manual sekali.
+Aggiornamenti automatici non disponibili su questo PC: 	Pembaruan otomatis tidak tersedia di komputer ini: 
+Aggiornamenti automatici: scarica e installa da solo la versione nuova e riavvia il programma, solo quando non c'è una sessione in corso e non si trasmette	Pembaruan otomatis: mengunduh dan memasang versi baru sendiri lalu memulai ulang program hanya jika tidak ada sesi berjalan dan tidak sedang memancar
+aggiornamento	pembaruan
+Aggiornamento a 	Pembaruan ke 
+alcune porte risultavano raggiungibili ma la connessione non è riuscita: controlla il firewall di Windows su entrambi i PC	beberapa port dapat dijangkau tetapi koneksi gagal: periksa firewall Windows di kedua komputer
+All'UPnP non risponde il router che porta a internet ma un altro apparecchio della rete (	Di UPnP yang menjawab bukan router ke internet, melainkan perangkat lain di jaringan (
+All'UPnP risponde un altro apparecchio della rete (	Perangkat lain di jaringan menjawab UPnP (
+ALSA non disponibile: 	ALSA tidak tersedia: 
+ALSA: formato 8 kHz non accettato da 	ALSA: format 8 kHz tidak diterima oleh 
+ALSA: impossibile aprire 	ALSA: tidak dapat membuka 
+Altoparlante (dalla radio)	Speaker (dari radio)
+Altri client e pagine web possono collegarsi in solo ascolto mentre un operatore usa la radio (fino a 8)	Klien lain dan halaman web dapat terhubung hanya-dengar saat operator memakai radio (hingga 8)
+amministratore	administrator
+Anche con la barra spaziatrice	Juga dengan spasi
+Annulla	Batal
+Apertura porte sul router…	Buka port di router…
+Apri cartella dati	Buka folder data
+Apri il filtro della radio in CW	Buka filter radio di CW
+Apri la pagina	Buka halaman
+Apri la pagina delle segnalazioni	Buka halaman laporan
+Apri la porta anche sul router (UPnP): accesso da internet senza VPN	Buka port juga di router (UPnP): akses dari internet tanpa VPN
+Ascolto F	Dengar F
+Attenuatore: ogni clic passa al valore successivo che la radio accetta, poi spento	Atenuator: setiap klik ke nilai berikutnya yang diterima radio, lalu mati
+Attiva il TCI nel programma della radio (ExpertSDR: Opzioni › TCI, porta 40001 di serie; Thetis: Setup › Network › TCI). Dal TCI arrivano frequenze, modo, split, potenza, S-meter, potenza in uscita e ROS; il PTT «CAT» diventa il PTT TCI. Con l'audio TCI l'audio di ricezione e trasmissione passa dal WebSocket, senza schede né cavi.	Aktifkan TCI di program radio (ExpertSDR: Options › TCI, port 40001 bawaan; Thetis: Setup › Network › TCI). Lewat TCI datang frekuensi, mode, split, daya, S-meter, daya keluaran dan SWR; PTT «CAT» menjadi PTT TCI. Dengan audio TCI, audio terima dan pancar lewat WebSocket, tanpa kartu suara atau kabel.
+Attiva il VOX: il PTT parte da solo quando parli e si rilascia dopo la tenuta. Resta attivo finché non lo spegni; alla riapertura del programma è spento. Usa la cuffia. Soglia e tenuta in Impostazioni.	Aktifkan VOX: PTT menyala sendiri saat Anda berbicara dan lepas setelah waktu tahan. Tetap aktif sampai Anda mematikannya; saat program dibuka lagi, VOX mati. Gunakan headphone. Ambang dan waktu tahan di Pengaturan.
+Attiva UPnP almeno su uno dei due router (meglio su tutti e due), controlla che il server sia acceso, poi riavvia il programma. Ogni giro è scritto nel registro sessioni.log (Impostazioni › Apri cartella dati). Guida: Aiuto › Porte e collegamento.	Aktifkan UPnP di setidaknya salah satu dari dua router (sebaiknya keduanya), pastikan server menyala, lalu mulai ulang program. Setiap putaran ditulis di log sessioni.log (Pengaturan › Buka folder data). Panduan: Bantuan › Port dan koneksi.
+attivo	aktif
+Attivo sulla porta 	Aktif di port 
+AUDIO\nSempre 8 kHz, 16 bit mono, cifrato AES-256-GCM.	AUDIO\nSelalu 8 kHz, 16 bit mono, terenkripsi dengan AES-256-GCM.
+Audio (TCP e UDP)	Audio (TCP dan UDP)
+Audio dal client · verso la radio	Audio dari klien · ke radio
+Audio dal programma (il programma lo usa come USCITA)	Audio dari program (program memakainya sebagai KELUARAN)
+Audio della radio via TCI (niente schede audio né cavi virtuali sul server)	Audio radio lewat TCI (tanpa kartu suara atau kabel virtual di server)
+Audio della radio · verso il client	Audio radio · ke klien
+AUDIO OPUS (dalla 0.3.6)\nTra due programmi 0.3.6 o successivi l'audio viaggia compresso con Opus (16 kbit/s, voce a 8 kHz) invece che PCM:\nmeno banda, correzione degli errori (FEC) e riempimento dei buchi quando un pacchetto si perde. Con versioni\nprecedenti e con la pagina web resta PCM a 8 kHz; non c'è niente da impostare.	AUDIO OPUS (sejak 0.3.6)\nAntara dua program 0.3.6 atau lebih baru, audio dikompresi dengan Opus (16 kbit/s, suara pada 8 kHz) sebagai ganti PCM:\nbandwidth lebih kecil, koreksi galat (FEC) dan pengisian celah saat paket hilang. Dengan versi\nlama dan dengan halaman web tetap PCM pada 8 kHz; tidak ada yang perlu disetel.
+Audio verso il programma (il programma lo usa come INGRESSO)	Audio ke program (program memakainya sebagai MASUKAN)
+AUDIO · 8 kHz, 16 bit mono · modalità condivisa	AUDIO · 8 kHz, 16 bit mono · mode bersama
+automatico	otomatis
+Avvio…	Memulai…
+Avviso da ROS	Peringatan SWR
+BANDE, PASSO E MEMORIE (dalla 0.3.0)\nBande da 160 m a 70 cm: un clic porta all'ultima frequenza usata su quella banda. Passo di sintonia da 1 Hz a\n25 kHz con ◀ ▶ (anche la rotella sopra i pulsanti). Memorie: «Salva…» le mette in questo PC oppure sul server,\ncomuni a tutti i client; «Vai» (o doppio clic) le richiama.	BAND, LANGKAH DAN MEMORI (sejak 0.3.0)\nBand dari 160 m sampai 70 cm: satu klik membawa ke frekuensi terakhir yang dipakai di band. Langkah penyetelan dari 1 Hz sampai\n25 kHz dengan ◀ ▶ (juga roda tetikus di atas tombol). Memori: «Simpan…» menaruhnya di komputer ini atau di server,\ndibagi semua klien; «Pergi» (atau klik ganda) memanggilnya.
+Benvenuto in IP-TRX-CTRL	Selamat datang di IP-TRX-CTRL
+Blocco da ROS	Blokir SWR
+Blu	Biru
+blu	biru
+Boost oltre soglia %	Penguatan di atas ambang %
+Brevi note tra chi opera e chi ascolta (anche dalla pagina web): «sono sui 40 m in FT8 fino alle 16:30», «dopo il net posso prenderla io?». Restano sul server per un'ora.	Catatan singkat antara yang bekerja dan yang mendengar (juga dari halaman web): «saya di 40 m FT8 sampai 16:30», «boleh saya ambil alih setelah putaran?». Catatan tersimpan satu jam di server.
+Broker MQTT (uno per riga, host:porta)	Broker MQTT (satu per baris, host:port)
+c'è un operatore alla radio (trasmissione remota bloccata ancora 	ada operator di radio (pemancaran jarak jauh masih diblokir selama 
+C'è una sessione in corso: aggiornando, il programma si riavvia e il collegamento si interrompe per qualche secondo. Aggiorno adesso?	Sesi sedang berjalan: dengan pembaruan program dimulai ulang dan koneksi putus beberapa detik. Perbarui sekarang?
+Cambia codice	Ganti kode
+cambio scheda…	ganti kartu suara…
+Cartella	Panduan
+CAT (keyer della radio, send_morse)	CAT (keyer radio, send_morse)
+CAT del server non disponibile	CAT server tidak tersedia
+CAT non risponde: 	CAT tidak menjawab: 
+CAT ok · rigctld	CAT OK · rigctld
+CAT ok · TCI	CAT OK · TCI
+CAT VIA TCI (ExpertSDR, Thetis e altri SDR)\nImpostazioni › Radio (server) › Collegamento CAT: «TCI», con indirizzo e porta del programma della radio (di serie\n127.0.0.1 e 40001). Frequenze, modo, split, potenza, S-meter, potenza in uscita e ROS arrivano dal TCI; il PTT\n«CAT» diventa il PTT TCI e il testo CW parte con il keyer del programma della radio. Con «Audio della radio via\nTCI» anche l'audio di ricezione e trasmissione passa dal TCI: niente schede audio né cavi virtuali sul server.\nI programmi digitali del client funzionano come con Hamlib. Il pitch CW non arriva dal TCI: va regolato uguale\nnel programma e nella radio.\nFonti usate per il protocollo (confrontate tra loro; dove non concordano il programma legge i dati di ogni blocco):\n- Hamlib TCI Audio Sidechannel Protocol: intestazione audio di 64 byte, formati, TX_CHRONO\n  https://raw.githubusercontent.com/jfrancis42/hamlib-tci-sidecar/HEAD/PROTOCOL.md\n- JTDX, interfaccia TCI: tipi di flusso e comandi vfo, modulation, trx, split_enable, drive\n  https://deepwiki.com/jtdx-project/jtdx/4.1-tci-transceiver-interface\n- PE5JW, panoramica del protocollo TCI: comandi audio, sensori (rx_smeter, tx_sensors) e differenze tra programmi\n  https://github.com/pe5jw/tci-protocol-overview	CAT LEWAT TCI (ExpertSDR, Thetis dan SDR lain)\nPengaturan › Radio (server) › Koneksi CAT: «TCI», dengan alamat dan port program radio (bawaan\n127.0.0.1 dan 40001). Lewat TCI datang frekuensi, mode, split, daya, S-meter, daya keluaran dan SWR; PTT\n«CAT» menjadi PTT TCI dan teks CW keluar dengan keyer program radio. Dengan «Audio radio lewat\nTCI» audio terima dan pancar juga lewat TCI: tanpa kartu suara atau kabel virtual di server.\nProgram digital klien bekerja seperti dengan Hamlib. Nada CW tidak datang lewat TCI: setel sama\ndi program dan di radio.\nSumber protokol (dibandingkan satu sama lain; jika berbeda, program membaca data di setiap blok):\n- Hamlib TCI Audio Sidechannel Protocol: header audio 64 byte, format, TX_CHRONO\n  https://raw.githubusercontent.com/jfrancis42/hamlib-tci-sidecar/HEAD/PROTOCOL.md\n- JTDX, antarmuka TCI: jenis stream dan perintah vfo, modulation, trx, split_enable, drive\n  https://deepwiki.com/jtdx-project/jtdx/4.1-tci-transceiver-interface\n- PE5JW, ikhtisar protokol TCI: perintah audio, sensor (rx_smeter, tx_sensors) dan perbedaan antarprogram\n  https://github.com/pe5jw/tci-protocol-overview
+CAVI creato il cavo virtuale 	KABEL membuat kabel virtual 
+cavi IP-TRX-CTRL RX (il programma ascolta da «Monitor of IP-TRX-CTRL RX») e TX (il programma trasmette su «IP-TRX-CTRL TX»)	kabel IP-TRX-CTRL RX (program mendengar dari «Monitor of IP-TRX-CTRL RX») dan TX (program memancar di «IP-TRX-CTRL TX»)
+CAVI pactl non disponibile: 	KABEL pactl tidak tersedia: 
+Cerco il server…	Mencari server…
+CGNAT o doppio NAT	CGNAT atau NAT ganda
+Chi ascolta sente anche l'operatore che trasmette (utile per i net; non nei modi dati e in CW)	Yang mendengar juga mendengar operator yang memancar (berguna di putaran; tidak di mode digital dan CW)
+Chiaro	Terang
+chiaro	terang
+Chiedi al router di aprire le porte IPv6 con PCP (RFC 6887)	Minta router membuka port IPv6 dengan PCP (RFC 6887)
+Chiudi	Tutup
+Chiudi le Impostazioni: si apre la finestra con il numero di abbinamento per il nuovo client. I client già abbinati restano.	Tutup Pengaturan: jendela nomor pemasangan untuk klien baru terbuka. Klien yang sudah terpasang tetap.
+Chiudi le Impostazioni: si apre la finestra per il numero del nuovo server.	Tutup Pengaturan: jendela nomor server baru terbuka.
+Ci sono altre schede di rete attive (	Ada kartu jaringan aktif lain (
+Ciclo delle porte: giro 	Siklus port: putaran 
+Classico	Klasik
+Clic = sintonia sul punto · rotella = un passo di sintonia · linea rossa = frequenza di ricezione, fascia chiara = filtro	Klik = setel ke sana · roda = satu langkah penyetelan · garis merah = frekuensi terima, pita terang = filter
+Clic su un segnale nel campo del pitch = pitch su quel segnale · fuori dal pitch = finestra di decodifica in più · F1..F8 mandano le macro CW anche da questa scheda	Klik sinyal di area nada = nada pada sinyal itu · di luar nada = jendela dekode tambahan · F1..F8 mengirim makro CW juga dari tab ini
+CLIENT\ncomando la radio da remoto	KLIEN\nsaya mengendalikan radio dari jauh
+CLIENT (OPERATORE REMOTO)	KLIEN (OPERATOR JARAK JAUH)
+Client (operatore remoto)	Klien (operator jarak jauh)
+Client abbinati (ognuno con la sua chiave; si collega uno per volta, gli altri trovano il server occupato)	Klien terpasang (masing-masing dengan kuncinya; satu terhubung pada satu waktu, yang lain mendapati server sibuk)
+CLIENT DIRETTO\nradio in rete (Icom, Kenwood), senza server	KLIEN LANGSUNG\nradio di jaringan (Icom, Kenwood), tanpa server
+Client diretto (radio Icom o Kenwood in rete, senza server)	Klien langsung (radio Icom atau Kenwood di jaringan, tanpa server)
+Client diretto: dopo il riavvio apri le Impostazioni e scrivi indirizzo, utente e password della radio Icom nel riquadro «Radio Icom in rete».	Klien langsung: setelah mulai ulang, buka Pengaturan dan ketik alamat, pengguna dan kata sandi radio Icom di kolom «Radio Icom di jaringan».
+codice 	kode 
+Codice accettato, mi collego…	Kode diterima, menghubungkan…
+Codice di abbinamento errato.	Kode pemasangan salah.
+Codice di riserva: il punto d'incontro non risponde, dettalo al client	Kode cadangan: titik temu tidak menjawab, bacakan kepada klien
+codice fisso	kode tetap
+Codice fisso del server, sempre valido: 	Kode tetap server, selalu berlaku: 
+Codice non valido: controlla di averlo scritto bene.	Kode tidak valid: pastikan Anda mengetiknya dengan benar.
+Codice sbagliato.	Kode salah.
+Collegamento	Koneksi
+collegamento a 	koneksi dengan 
+Collegamento CAT	Koneksi CAT
+collegamento chiuso durante lo scambio	koneksi tertutup saat pertukaran
+collegamento diretto	koneksi langsung
+Collegamento diretto IPv6 quando entrambi i PC hanno IPv6 (passa anche il CGNAT)	Koneksi IPv6 langsung jika kedua komputer punya IPv6 (juga menembus CGNAT)
+Collegamento interrotto, riconnessione…	Koneksi hilang, menyambung ulang…
+Collegato	Terhubung
+collegato a 	terhubung ke 
+collegato al TS-890S 	terhubung ke TS-890S 
+Collegato alla radio (diretto)	Terhubung ke radio (langsung)
+Collegato da	Terhubung dari
+Colori	Warna
+COMANDI DELLA RADIO (dalla 0.3.0)\nNR, NB, NOTCH (notch automatico ANF), COMP (compressore della radio): acceso/spento. ATT e PRE: ogni clic passa al\nvalore successivo che la radio accetta, poi spento. AGC: veloce, medio, lento. SQL: squelch 0-100 %. Strumenti\nALC e Po accanto al ROS. Sono comandi standard di Hamlib: un pulsante grigio = la radio non lo fornisce.\nCon il CAT via TCI funzionano NR, NB, NOTCH e SQL.	PERINTAH RADIO (sejak 0.3.0)\nNR, NB, NOTCH (notch otomatis ANF), COMP (kompresor radio): nyala/mati. ATT dan PRE: setiap klik ke\nnilai berikutnya yang diterima radio, lalu mati. AGC: cepat, sedang, lambat. SQL: squelch 0-100 %. Meter\nALC dan Po di samping SWR. Ini perintah standar Hamlib: tombol abu-abu = radio tidak menyediakannya.\nDengan CAT lewat TCI, NR, NB, NOTCH dan SQL berfungsi.
+Comandi della radio (NR, NB, Notch, ATT, preamplificatore, AGC, compressore, squelch)	Perintah radio (NR, NB, Notch, ATT, preamp, AGC, kompresor, squelch)
+Comando non riuscito: 	Perintah gagal: 
+Compressore 	Kompresor 
+Compressore del microfono della radio (COMP)	Kompresor mikrofon radio (COMP)
+Compressore del microfono della radio (Hamlib COMP)	Kompresor mikrofon radio (Hamlib COMP)
+Compressore off	Kompresor mati
+Con IPv6 non c'è NAT: il server ascolta anche sul suo indirizzo IPv6 con le stesse porte e il client prova prima quello. Se il router non ha PCP, le due porte vanno permesse nel firewall IPv6 del router per questo PC; altrimenti si resta su IPv4 senza perdere tempo.	Dengan IPv6 tidak ada NAT: server juga mendengar di alamat IPv6-nya dengan port yang sama dan klien mencobanya lebih dulu. Jika router tidak punya PCP, kedua port untuk komputer ini harus diizinkan di firewall IPv6 router; jika tidak, tetap IPv4, tanpa membuang waktu.
+Conferma di amministratore annullata: la regola del firewall non è stata aggiunta.	Konfirmasi administrator dibatalkan: aturan firewall tidak ditambahkan.
+connessione rifiutata (nessun programma in ascolto su quella porta)	koneksi ditolak (tidak ada program yang mendengar di port itu)
+Connetti	Hubungkan
+Consenti nel firewall di Windows	Izinkan di firewall Windows
+Continua	Lanjut
+Contrasto	Kontras
+Controlla se su GitHub c'è una versione nuova (all'avvio e ogni 6 ore)	Periksa di GitHub apakah ada versi baru (saat mulai dan setiap 6 jam)
+Controllo (TCP)	Kontrol (TCP)
+Copia codice	Salin kode
+Copia l'elenco	Salin daftar
+Copia nominativo	Salin callsign
+Copia numero	Salin nomor
+Copia registro	Salin log
+Corrispondente	Lawan bicara
+Cosa è successo, quando, cosa ti aspettavi (facoltativo)	Apa yang terjadi, kapan, apa yang Anda harapkan (opsional)
+CTS (contatto con RTS)	CTS (kontak dengan RTS)
+CW KEYER · 8 macro di testo	KEY CW · 8 makro teks
+CW non trasmesso: 	CW tidak terkirim: 
+CW · cascata e decodifica	CW · waterfall dan dekode
+Da fuori casa questo server non è raggiungibile	Server ini tidak dapat dijangkau dari luar rumah
+Dal browser di telefono, tablet o PC, senza installare niente. La pagina «Trova il server» (si salva qui sotto e si tiene come file) chiede l'indirizzo ai broker MQTT con il codice fisso: arriva cifrato. Da fuori casa il browser raggiunge il server con una VPN (Tailscale, WireGuard…) o con la porta aperta sul router; dietro CGNAT solo con la VPN. La prima volta il browser avvisa del certificato: si confronta l'impronta e si accetta. Sulla rete di casa la pagina si scarica anche da https://<indirizzo del server>:<porta>/trova-server.html.	Dari peramban di ponsel, tablet atau komputer, tanpa memasang apa pun. Halaman «Temukan server» (disimpan di bawah dan disimpan sebagai berkas) meminta alamat ke broker MQTT dengan kode tetap: alamat datang terenkripsi. Di luar rumah peramban menjangkau server lewat VPN (Tailscale, WireGuard…) atau dengan port terbuka di router; di balik CGNAT hanya dengan VPN. Pertama kali peramban memperingatkan tentang sertifikat: bandingkan sidik jarinya lalu terima. Di jaringan rumah halaman juga dapat diunduh dari https://<alamat server>:<port>/trova-server.html.
+dal client	dari klien
+dal server	dari server
+Dalla pagina web non si scambiano i ruoli.	Dari halaman web peran tidak dapat ditukar.
+dBFS · tenuta	dBFS · tahan
+DCD (contatto con DTR)	DCD (kontak dengan DTR)
+Decodifica	Dekode
+Decodifica · 	Dekode · 
+DeepCW (rete neurale)	DeepCW (jaringan saraf)
+DeepCW non disponibile: 	DeepCW tidak tersedia: 
+DeepCW: rete neurale (modello di deepcw-engine, basato su DeepCW di VE3NEA), legge il CW anche sotto il rumore; la larghezza diventa il campo della sintonia fine automatica. Classico: il decodificatore a soglia delle versioni precedenti (usa velocità e soglia).	DeepCW: jaringan saraf (model dari deepcw-engine, berbasis DeepCW oleh VE3NEA), membaca CW bahkan di bawah derau; lebar menjadi rentang penyetelan halus otomatis. Klasik: dekoder ambang dari versi sebelumnya (memakai kecepatan dan ambang).
+del server	server
+Destinazione: radio remota, tramite il server (come in locale)	Tujuan: radio jarak jauh, lewat server (seperti lokal)
+Detta questo numero a chi usa il client. Vale 10 minuti e una sola volta; non contiene l'indirizzo del server, che il client riceve cifrato. Dopo l'abbinamento chiavi, porte e riconnessioni sono automatiche.	Bacakan nomor ini kepada pemakai klien. Berlaku 10 menit dan sekali saja; tidak memuat alamat server, yang diterima klien terenkripsi. Setelah pemasangan, kunci, port dan koneksi ulang berlangsung otomatis.
+DIALOGO CON IL SERVER MQTT	PERCAKAPAN DENGAN SERVER MQTT
+Dichiaro che userò il programma per attività radioamatoriale, nel rispetto della mia licenza.	Saya menyatakan memakai program untuk kegiatan radio amatir sesuai izin saya.
+DIGITALE 	DIGITAL 
+DIGITALE audio avviato con pacat/parec	audio DIGITAL dimulai dengan pacat/parec
+DIGITALE audio avviato: 	audio DIGITAL dimulai: 
+DIRETTO	LANGSUNG
+disattivato	nonaktif
+Disattivi la protezione ROS? Con il ROS alto la radio continuerà a trasmettere e lo stadio finale potrebbe danneggiarsi.	Nonaktifkan perlindungan SWR? Dengan SWR tinggi radio terus memancar dan tahap akhir bisa rusak.
+Display X11 non raggiungibile	tampilan X11 tidak dapat dijangkau
+Dispositivo MIDI	Perangkat MIDI
+dopo 	setelah 
+dove	di mana
+DSR (contatto con DTR)	DSR (kontak dengan DTR)
+Elimina	Hapus
+Elimino la memoria «	Saya menghapus memori «
+errore di rete 	galat jaringan 
+Errore di rete: 	Galat jaringan: 
+ERRORI E REGISTRI\nImpostazioni › «Apri cartella dati»: errori.log (errori imprevisti) e sessioni.log (collegamenti e abbinamento).\nWindows: %APPDATA%\IP-TRX-CTRL · Linux, Raspberry Pi e macOS: ~/.config/IP-TRX-CTRL	GALAT DAN LOG\nPengaturan › «Buka folder data»: errori.log (galat tak terduga) dan sessioni.log (koneksi dan pemasangan).\nWindows: %APPDATA%\IP-TRX-CTRL · Linux, Raspberry Pi dan macOS: ~/.config/IP-TRX-CTRL
+es. 482 913 0571  oppure  4829 1305 7712	mis. 482 913 0571  atau  4829 1305 7712
+Esporta ADIF…	Ekspor ADIF…
+Esporta chiavi e registro per le autorità	Ekspor kunci dan log untuk pihak berwenang
+Esporta chiavi per le autorità	Ekspor kunci untuk pihak berwenang
+Esporta il registro (ADIF)	Ekspor log stasiun (ADIF)
+Fatto: il firewall di Windows ora consente le connessioni in arrivo a IP-TRX-CTRL su tutte le reti.	Selesai: firewall Windows sekarang mengizinkan koneksi masuk ke IP-TRX-CTRL di semua jaringan.
+File esportato. Conservalo in un luogo sicuro: chi lo possiede può decifrare il traffico.	Berkas diekspor. Simpan dengan aman: siapa pun yang memilikinya dapat mendekripsi lalu lintas.
+File WAV	Berkas WAV
+File WAV…	Berkas WAV…
+filtrata: escono solo le porte 	tersaring: hanya port ini yang keluar: 
+filtrata: non esce nessuna delle porte provate	tersaring: tidak ada port yang diuji keluar
+filtro	filter
+Filtro radio: 	Filter radio: 
+Filtro radio: —	Filter radio: —
+FINESTRA PRINCIPALE	JENDELA UTAMA
+FINESTRA PRINCIPALE (dalla 0.3.0)\nPiù piccola: tre colonne in alto (radio · strumenti e PTT · l'altro PC), panadapter se attivo, schede in basso\n(Keyer, CW in modo CW, Audio, Collegamento). Reti, metodo PTT e schede audio del server sono riquadri richiudibili.\nBande, passo, comandi della radio, memorie, ALC, panadapter e controllo della versione nuova si nascondono da\nImpostazioni › Finestra principale.	JENDELA UTAMA (sejak 0.3.0)\nLebih kecil: tiga kolom di atas (radio · meter dan PTT · komputer lain), panadapter jika aktif, tab di bawah\n(Key, CW di mode CW, Audio, Koneksi). Jaringan, metode PTT dan kartu suara server adalah kolom yang dapat dilipat.\nBand, langkah, perintah radio, memori, ALC, panadapter dan pemeriksaan versi baru dapat disembunyikan di\nPengaturan › Jendela utama.
+FIREWALL regola non aggiunta (codice 	aturan FIREWALL tidak ditambahkan (kode 
+frequenza	frekuensi
+Frequenza della radio non disponibile: la memoria si salva con la radio collegata.	Frekuensi radio tidak tersedia: memori disimpan saat radio terhubung.
+Frequenza fuori dal campo dello scopio della radio	Frekuensi di luar rentang layar radio
+FUNZIONI DELLA 0.3.7 (prese da remoteAudio, PiRO, rustyrig, rigcontrol e CAESAR)\n- VOX (client): pulsante «VOX» accanto al PTT. Il PTT parte da solo quando parli e si rilascia dopo la tenuta.\n  Si accende solo con il pulsante ed è spento a ogni avvio. Soglia e tenuta in Impostazioni › VOX, squelch\n  vocale e registrazione. Serve la cuffia.\n- NR neurale (client): scheda Audio › «NR neurale». Rete neurale HamNoise (di e04, la stessa di PiRO) addestrata\n  su segnali HF, con un modello per la fonia (SSB, AM, FM) e uno per il CW; nei modi dati non agisce. Il valore\n  25-100 % dice quanto filtrare: con segnali deboli un valore più basso lascia passare più segnale. ~60 ms di ritardo.\n- Squelch vocale (client): scheda Audio › «Squelch vocale». In SSB, AM e FM toglie il fruscio tra un intervento e\n  l'altro: apre quando riconosce una voce, non con portanti, toni CW o scariche. Nessuna soglia da regolare.\n- Registrazione: scheda Audio › «● Registra» salva un WAV (8 kHz) con ricezione e trasmissione nella cartella\n  «registrazioni»; con l'opzione «Registra l'audio di ogni QSO» parte da sola quando scrivi un nominativo nel\n  Registro e si chiude con «Registra», con il nominativo nel nome del file.\n- Note: scheda «Note». Brevi messaggi tra chi opera e chi ascolta, anche dalla pagina web; restano un'ora.\n- Ascolto della trasmissione: chi è in solo ascolto sente anche l'operatore quando trasmette (net); si toglie in\n  Impostazioni › Sicurezza in trasmissione (server). Non nei modi dati e in CW.\n- Bitrate Opus: da 8 a 32 kbit/s in Impostazioni (16 di serie).\n- IPv6 diretto: se server e client hanno IPv6 pubblico il client prova prima IPv6 (niente NAT, passa il CGNAT).\n  Il server chiede al router con PCP di lasciar passare le sue porte; senza PCP vanno permesse a mano nel firewall\n  IPv6 del router. Se IPv6 non risponde si resta su IPv4.\n- Server senza finestra: «IP-TRX-CTRL --senza-finestra» avvia il server con le impostazioni salvate (Raspberry Pi\n  senza schermo). Con il pacchetto .deb: sudo systemctl enable --now ip-trx-ctrl-server@NOMEUTENTE\n- WinKeyer per i programmi di log (client): Impostazioni › WinKeyer. N1MM, DXLog, TR4W, Win-Test, QLog vedono un\n  WinKeyer e il loro CW parte dalla radio. Windows: coppia di porte com0com; Linux e Mac: porta «virtuale».	FITUR 0.3.7 (dari remoteAudio, PiRO, rustyrig, rigcontrol dan CAESAR)\n- VOX (klien): tombol «VOX» di samping PTT. PTT menyala sendiri saat Anda berbicara dan lepas setelah waktu tahan.\n  Hanya diaktifkan dengan tombol dan mati setiap kali mulai. Ambang dan waktu tahan di Pengaturan › VOX, squelch\n  suara dan rekaman. Perlu headphone.\n- NR saraf (klien): tab Audio › «NR saraf». Jaringan saraf HamNoise (dari e04, sama seperti PiRO) dilatih\n  dengan sinyal HF, dengan satu model untuk fone (SSB, AM, FM) dan satu untuk CW; di mode digital tidak berbuat apa-apa. Nilai\n  25-100 % menentukan seberapa banyak disaring: dengan sinyal lemah nilai lebih rendah meloloskan lebih banyak sinyal. Latensi ~60 ms.\n- Squelch suara (klien): tab Audio › «Squelch suara». Di SSB, AM dan FM menghilangkan desis di antara dua pancaran:\n  terbuka saat mengenali suara, bukan pada carrier, nada CW atau derau. Tidak ada ambang yang perlu disetel.\n- Rekaman: tab Audio › «● Rekam» menyimpan WAV (8 kHz) berisi terima dan pancar di folder\n  «registrazioni»; dengan opsi «Rekam audio setiap QSO» mulai sendiri saat Anda mengetik callsign di\n  Buku log dan berhenti dengan «Catat», dengan callsign di nama berkas.\n- Catatan: tab «Catatan». Pesan singkat antara yang bekerja dan yang mendengar, juga dari halaman web; tersimpan satu jam.\n- Monitor pancaran: yang hanya mendengar juga mendengar operator saat memancar (putaran); dinonaktifkan di\n  Pengaturan › Keamanan pemancaran (server). Tidak di mode digital dan CW.\n- Bitrate Opus: dari 8 sampai 32 kbit/s di Pengaturan (16 bawaan).\n- IPv6 langsung: jika server dan klien punya IPv6 publik, klien mencoba IPv6 lebih dulu (tanpa NAT, menembus CGNAT).\n  Server meminta router dengan PCP agar meloloskan port-nya; tanpa PCP harus diizinkan manual di\n  firewall IPv6 router. Jika IPv6 tidak menjawab, tetap IPv4.\n- Server tanpa jendela: «IP-TRX-CTRL --senza-finestra» menjalankan server dengan pengaturan tersimpan (Raspberry Pi tanpa layar).\n  Dengan paket .deb: sudo systemctl enable --now ip-trx-ctrl-server@NAMAPENGGUNA\n- WinKeyer untuk program log (klien): Pengaturan › WinKeyer. N1MM, DXLog, TR4W, Win-Test, QLog melihat\n  WinKeyer dan CW mereka keluar dari radio. Windows: pasangan port com0com; Linux dan Mac: port «virtual».
+Genero un codice fisso nuovo? Quello attuale smette subito di valere; i client già abbinati restano.	Buat kode tetap baru? Yang sekarang langsung tidak berlaku; klien yang sudah terpasang tetap.
+Giù di un passo (anche la rotella sul pulsante)	Satu langkah turun (juga roda tetikus pada tombol)
+Guadagno TX della radio	Penguatan TX radio
+Hamlib (porta seriale o rete)	Hamlib (port serial atau jaringan)
+Hamlib non incluso: imposta il percorso di rigctld.exe nelle Impostazioni.	Hamlib tidak disertakan: tentukan jalur ke rigctld.exe di Pengaturan.
+Hamlib non trovato: installalo con «brew install hamlib» oppure imposta il percorso di rigctld.	Hamlib tidak ditemukan: pasang dengan «brew install hamlib», atau tentukan jalur ke rigctld.
+Ho capito	Mengerti
+I client che si abbinano con il codice fisso partono in solo ascolto	Klien yang dipasangkan dengan kode tetap mulai dalam mode hanya-dengar
+i VFO	VFO
+Icom in rete · 	Icom di jaringan · 
+Icom in rete: attendo il collegamento alla radio	Icom di jaringan: menunggu koneksi dengan radio
+ICOM LAN la radio risponde all'indirizzo CI-V 	ICOM LAN radio menjawab di alamat CI-V 
+Icom LAN · audio della radio	Icom LAN · audio radio
+Il browser parte in solo ascolto (poi si abilita nell'elenco dei client)	Peramban mulai dalam mode hanya-dengar (diaktifkan kemudian di daftar klien)
+Il CAT passa dal TCI: il panadapter usa il flusso IQ del programma della radio (ExpertSDR, Thetis…), senza altre impostazioni.	CAT lewat TCI: panadapter memakai stream IQ program radio (ExpertSDR, Thetis…), tanpa pengaturan lain.
+il client	klien
+Il client funziona lo stesso se il server ha le porte aperte; senza UPnP però non può proporre le sue porte quando quelle del server non bastano.\n\n	Klien tetap berfungsi jika server punya port terbuka; namun tanpa UPnP klien tidak dapat mengusulkan port sendiri saat port server tidak berfungsi.\n\n
+Il client ha cambiato le schede audio: ingresso «	Klien mengganti kartu suara: masukan «
+Il client le propone al server per il collegamento inverso (il server si collega a questo PC).	Klien mengusulkannya ke server untuk koneksi balik (server menghubungi komputer ini).
+il codice di abbinamento non corrisponde	kode pemasangan tidak cocok
+Il codice fisso (12 cifre) vale finché non lo cambi o non disattivi l'opzione: chi lo riceve si abbina quando vuole, anche dopo giorni, e poi entra nell'elenco dei client. È comodo ma meno sicuro del numero temporaneo: chi lo scopre può abbinarsi. Dallo solo a persone fidate, cambialo se è circolato troppo e togli dall'elenco i client che non devono più entrare. Cambiare il codice non toglie l'accesso ai client già abbinati.	Kode tetap (12 digit) berlaku sampai Anda menggantinya atau menonaktifkan opsi: siapa pun yang memilikinya dapat memasangkan kapan saja, bahkan berhari-hari kemudian, lalu masuk ke daftar klien. Praktis, tetapi kurang aman dibanding nomor sementara: siapa pun yang menemukannya dapat memasangkan. Berikan hanya kepada orang yang Anda percaya, ganti jika sudah terlalu tersebar, dan hapus dari daftar klien yang tidak boleh masuk lagi. Mengganti kode tidak mencabut akses klien yang sudah terpasang.
+Il comando non è partito.	Perintah tidak berjalan.
+Il controllo legge la pagina pubblica delle release (api.github.com) e scarica il pacchetto da GitHub, senza account: GitHub vede l'indirizzo IP di chi chiede, come per qualunque pagina web. Nient'altro viene mandato. Impostazioni, chiavi e abbinamenti non si toccano.	Pemeriksaan membaca halaman versi publik (api.github.com) dan mengunduh paket dari GitHub, tanpa akun: GitHub melihat alamat IP peminta, seperti halaman web mana pun. Tidak ada hal lain yang dikirim. Pengaturan, kunci dan pemasangan tidak tersentuh.
+Il dettaglio è nel registro sessioni.log (Impostazioni › Apri cartella dati). Guida: Aiuto › Porte e collegamento.	Rincian di log sessioni.log (Pengaturan › Buka folder data). Panduan: Bantuan › Port dan koneksi.
+Il firewall non ha accettato la regola: prova da Sicurezza di Windows › Firewall e protezione rete › Consenti app attraverso il firewall.	Firewall tidak menerima aturan: coba lewat Keamanan Windows › Firewall & perlindungan jaringan › Izinkan aplikasi melewati firewall.
+Il LED verde «UPnP» in alto lampeggia finché il router continua a rispondere (controllo ogni 60 secondi).	Lampu hijau «UPnP» di atas berkedip selama router menjawab (pemeriksaan setiap 60 detik).
+Il manipolatore è su questo PC e manda al server i tempi del tasto, come il tasto verticale sulla seriale: il server li ripete con il ritardo fisso impostato qui sopra. Con il tasto in modo tastiera i tasti Ctrl non servono ad altro in questa finestra. Anche nella pagina web funzionano il modo tastiera e il MIDI (Chrome, Edge).	Key ada di komputer ini dan mengirim waktu keying ke server, seperti straight key di port serial: server mengulangnya dengan tunda tetap yang disetel di atas. Dengan key dalam mode papan ketik, tombol Ctrl tidak berbuat lain di jendela ini. Di halaman web mode papan ketik dan MIDI juga berfungsi (Chrome, Edge).
+Il mio locatore	Lokator saya
+Il numero è scaduto (vale 10 minuti): premi Riprova per averne uno nuovo.	Nomor kedaluwarsa (berlaku 10 menit): tekan Coba lagi untuk mendapat yang baru.
+Il peer ha rifiutato lo scambio dei ruoli.	Lawan bicara menolak pertukaran peran.
+Il programma continua a riprovare da solo. Intanto puoi chiedere a chi sta al server il codice di riserva.	Program terus mencoba sendiri. Sementara itu Anda dapat meminta kode cadangan kepada orang di dekat server.
+Il programma ha tolto il PTT	Program melepas PTT
+Il programma si riavvia con il nuovo ruolo.	Program dimulai ulang dengan peran baru.
+Il rapporto raccoglie versione, sistema, impostazioni principali (senza chiavi né codici) e gli ultimi registri errori.log e sessioni.log. Gli indirizzi IP pubblici diventano [IP-1], [IP-2]…; restano solo gli indirizzi di rete locale. Prima di allegarlo puoi aprirlo e leggerlo.	Laporan mengumpulkan versi, sistem, pengaturan utama (tanpa kunci atau kode) dan log terbaru errori.log dan sessioni.log. Alamat IP publik menjadi [IP-1], [IP-2]…; hanya alamat jaringan lokal yang tetap. Sebelum melampirkannya Anda dapat membuka dan membacanya.
+Il registro si apre con il pulsante «Registro» in alto. Frequenza, banda, modo e orari si prendono dalla radio; il file ADIF esportato va bene per LoTW, QRZ e Club Log. Porta 2237 = quella di WSJT-X: se WSJT-X è aperto sullo stesso PC, nel programma di log aggiungi una seconda porta o usa l'inoltro (multicast 224.0.0.1).	Buku log dibuka dengan tombol «Buku log» di atas. Frekuensi, band, mode dan waktu diambil dari radio; berkas ADIF yang diekspor cocok untuk LoTW, QRZ dan Club Log. Port 2237 = milik WSJT-X: jika WSJT-X terbuka di komputer yang sama, tambahkan port lain di program log atau gunakan penerusan (multicast 224.0.0.1).
+Il registro viene salvato anche nel log delle sessioni.	Buku log juga disimpan di log sesi.
+Il registro è il file registro.adi nella cartella dei dati del programma.	Buku log adalah berkas registro.adi di folder data program.
+Il ROS ha raggiunto 	SWR mencapai 
+il router del server non accetta altre porte	router server tidak menerima port lagi
+Il router di questo PC non risponde con UPnP, quindi le porte non sono state aperte.	Router komputer ini tidak menjawab UPnP, jadi port tidak dibuka.
+il router di questo PC non risponde con UPnP: uso porte del PC, che funzionano solo con DMZ o inoltro manuale. Per inoltrarle a mano scegli due porte fisse in Impostazioni › PORTE APERTE SUL ROUTER	router komputer ini tidak menjawab UPnP: saya pakai port komputer, yang hanya berfungsi dengan DMZ atau penerusan manual. Untuk meneruskannya secara manual, pilih dua port tetap di Pengaturan › PORT TERBUKA DI ROUTER
+Il router ha accettato le porte con UPnP, ma da internet non si entra	Router menerima port dengan UPnP, tetapi dari internet tidak bisa masuk
+il router non ha aperto la nuova porta audio (	router tidak membuka port audio baru (
+il router non ha aperto porte raggiungibili da internet (	router tidak membuka port yang dapat dijangkau dari internet (
+il router non può aprire la porta (in uso o politica)	router tidak dapat membuka port (sedang dipakai atau kebijakan)
+il router non risponde a PCP	router tidak menjawab PCP
+il router non risponde con UPnP (	router tidak menjawab UPnP (
+il router non risponde più a UPnP: ricomincio la ricerca	router tidak lagi menjawab UPnP: saya mulai pencarian dari awal
+il router rifiuta le porte con 	router menolak port dengan 
+Il router risponde con 	Router menjawab dengan 
+il server	server
+Il server ha tolto il PTT	Server melepas PTT
+Il server le usa al posto delle porte automatiche, che cambiano a ogni avvio.	Server memakainya sebagai ganti port otomatis, yang berubah setiap kali mulai.
+Il server sta preparando l'accesso: riprova tra qualche secondo.	Server sedang menyiapkan akses: coba lagi dalam beberapa detik.
+il server ti ha impostato in solo ascolto	server menempatkan Anda dalam mode hanya-dengar
+Il server userà porte locali: vanno bene dalla stessa rete locale, oppure da fuori con una DMZ o un inoltro manuale sul router.\n\n	Server akan memakai port lokal: berfungsi dari jaringan lokal yang sama atau dari luar dengan DMZ atau penerusan manual di router.\n\n
+il server è dietro CGNAT o un firewall e il router di questo PC non apre porte con UPnP	server di balik CGNAT atau firewall dan router komputer ini tidak membuka port dengan UPnP
+il server è dietro CGNAT o un firewall e nemmeno le porte di questo PC sono raggiungibili da internet (anche qui CGNAT o firewall)	server di balik CGNAT atau firewall dan port komputer ini juga tidak dapat dijangkau dari internet (di sini pun CGNAT atau firewall)
+Il server è occupato: è collegato 	Server sibuk, operator terhubung: 
+Il tuo operatore sembra usare il CGNAT: il server potrebbe non essere raggiungibile da internet.	Penyedia Anda tampaknya memakai CGNAT: server mungkin tidak dapat dijangkau dari internet.
+Impossibile aprire l'ingresso audio	Tidak dapat membuka masukan audio
+Impossibile aprire l'uscita audio	Tidak dapat membuka keluaran audio
+Imposta	Setel
+Impostazioni	Pengaturan
+Impronta dell'abbinamento	Sidik jari pemasangan
+in ascolto su HTTPS porta 	mendengar di port HTTPS 
+in ascolto su ws://127.0.0.1:	mendengar di ws://127.0.0.1:
+In attesa dei dati del panadapter…	Menunggu data panadapter…
+In attesa del client	Menunggu klien
+In attesa del client…	Menunggu klien…
+In attesa dell'abbinamento	Menunggu pemasangan
+In avvio…	Memulai…
+In questo PC	Di komputer ini
+In SSB gli stessi tasti tornano messaggi WAV	Di SSB tombol yang sama kembali menjadi pesan WAV
+In SSB, AM e FM toglie il fruscio tra un intervento e l'altro: apre solo quando sente una voce, non con portanti o scariche.	Di SSB, AM dan FM menghilangkan desis di antara dua pancaran: hanya terbuka saat mendengar suara, bukan pada carrier atau derau.
+IN TRASMISSIONE	MEMANCAR
+In trasmissione da 	Memancar sejak 
+In trasmissione non cambio 	Saat memancar saya tidak mengubah 
+Indirizzo	Alamat
+indirizzo annunciato dalla radio	alamat yang dinyatakan radio
+Indirizzo del programma della radio (TCI)	Alamat program radio (TCI)
+indirizzo dell'IC-7300	Alamat IC-7300
+indirizzo dell'IC-7300MK2	Alamat IC-7300MK2
+Indirizzo della radio	Alamat radio
+indirizzo di fabbrica	alamat pabrik
+indirizzo pubblico	alamat publik
+Informazioni e licenze	Tentang dan lisensi
+Ingresso del PTT	Masukan PTT
+Ingresso del tasto CW	Masukan key CW
+ingresso seriale	masukan serial
+Ingresso: audio RX della radio (va al client)	Masukan: audio RX radio (menuju klien)
+Inserisci il nominativo.	Masukkan callsign.
+installato come Flatpak: per aggiornarlo scarica il file .flatpak nuovo dalla pagina delle versioni e installalo con «flatpak install --user ./IP-TRX-CTRL-…flatpak» (o aprilo con un doppio clic)	dipasang sebagai Flatpak: untuk memperbarui, unduh berkas .flatpak baru dari halaman versi dan pasang dengan «flatpak install --user ./IP-TRX-CTRL-…flatpak» (atau buka dengan klik ganda)
+installato con il gestore dei pacchetti del sistema: per aggiornarlo installa il pacchetto nuovo allo stesso modo	dipasang dengan manajer paket sistem: untuk memperbarui, pasang paket baru dengan cara yang sama
+installato con il pacchetto di Slackware: per aggiornarlo scarica il .txz nuovo e installalo da root con «upgradepkg ip-trx-ctrl-…txz»	dipasang dengan paket Slackware: untuk memperbarui, unduh .txz baru dan pasang sebagai root dengan «upgradepkg ip-trx-ctrl-…txz»
+Installazione di IP-TRX-CTRL 	Instalasi IP-TRX-CTRL 
+Intensità	Intensitas
+Intensità cascata	Intensitas waterfall
+Interrotto	Hentikan
+Inverti ruoli	Tukar peran
+Invia	Kirim
+Invio ai programmi di log spento: si accende in Impostazioni › REGISTRO DEI QSO.	Pengiriman ke program log mati: aktifkan di Pengaturan › LOG QSO.
+Invio CW (testo delle macro dal client)	Pengiriman CW (teks makro dari klien)
+IP pubblico non verificabile dai servizi esterni	IP publik tidak dapat diverifikasi lewat layanan eksternal
+IP pubblico visto da internet: 	IP publik tidak dapat diverifikasi lewat layanan eksternal 
+IP server	IP publik seperti terlihat dari internet:
+IP-TRX-CTRL abbinamento	Pemasangan IP-TRX-CTRL
+IP-TRX-CTRL abbinamento client	Pemasangan klien IP-TRX-CTRL
+IP-TRX-CTRL azzurra	IP-TRX-CTRL biru muda
+IP-TRX-CTRL pagina web	Halaman web IP-TRX-CTRL
+IP-TRX-CTRL · prima configurazione	IP-TRX-CTRL · pengaturan awal
+IP-TRX-CTRL · protezione ROS	IP-TRX-CTRL · perlindungan SWR
+IP-TRX-CTRL · versioni	IP-TRX-CTRL · versi
+IP-TRX-CTRL – GUIDA RAPIDA	IP-TRX-CTRL – PANDUAN SINGKAT
+IP-TRX-CTRL.app è in una cartella in cui non puoi scrivere (o è ancora dentro il .dmg): spostalo in Applicazioni	IP-TRX-CTRL.app ada di folder yang tidak dapat Anda tulisi (atau masih di dalam berkas .dmg): pindahkan ke Aplikasi
+IPv4 sì (	IPv4 ya (
+IPv6 solo locale (	IPv6 hanya lokal (
+IPv6 sì (	IPv6 ya (
+Jitter buffer (pre-riempimento): 	Buffer jitter (pra-isi): 
+KEYER (solo client)\nSSB: F1..F8 trasmettono messaggi WAV (pulsante «File WAV…»). Filtro, compressore e volume come in WavPTT.\nCW: F1..F8 trasmettono testi in CW con il keyer interno della radio (pulsante «Macro…»).\nVariabili: {MYCALL} {CALL} {NR} {RST}. Ctrl+Alt+F1..F8 funzionano anche da altri programmi. Esc interrompe.	KEY (hanya klien)\nSSB: F1..F8 mengirim pesan WAV (tombol «Berkas WAV…»). Filter, kompresor dan volume seperti di WavPTT.\nCW: F1..F8 mengirim teks CW dengan keyer bawaan radio (tombol «Makro…»).\nVariabel: {MYCALL} {CALL} {NR} {RST}. Ctrl+Alt+F1..F8 juga berfungsi dari program lain. Esc menghentikan.
+keyer della radio via CAT	keyer radio lewat CAT
+l'altro PC chiede di tornare a TCP	komputer lain meminta kembali ke TCP
+L'altro PC ha una versione più vecchia	Komputer lain memakai versi lebih lama
+l'altro PC riceve su UDP	komputer lain menerima di UDP
+l'operatore si è scollegato: il primo che si ricollega trasmette	operator terputus: yang pertama terhubung kembali memancar
+l'UPnP l'ha dato un altro apparecchio della rete (	UPnP datang dari perangkat lain di jaringan (
+la cartella del programma (	folder program (
+La chiave del server «	Kunci server «
+la frequenza del VFO B	Frekuensi VFO B
+la porta CW coincide con quella del CAT (aperta da rigctld): il CW viene inviato via CAT; scegli la seconda porta seriale della radio o un adattatore	Port CW sama dengan port CAT (dibuka rigctld): CW dikirim lewat CAT; pilih port serial lain radio atau adaptor
+la radio accetta il collegamento, accesso in corso…	radio menerima koneksi, masuk…
+la radio concede CI-V e audio, apertura dei flussi…	radio memberi CI-V dan audio, membuka stream…
+la radio ha chiuso i flussi di CI-V e audio	radio menutup stream CI-V dan audio
+la radio ha chiuso il collegamento	radio menutup koneksi
+la radio ha chiuso la sessione: mi ricollego	radio menutup sesi: menyambung ulang
+la radio ha rifiutato il rinnovo dell'accesso: mi ricollego	radio menolak masuk ulang: menyambung ulang
+la radio ha tolto CI-V e audio (un altro programma?): mi ricollego	radio menarik CI-V dan audio (program lain?): menyambung ulang
+La radio non accetta testo CW via CAT (send_morse)	Radio tidak menerima teks CW lewat CAT (send_morse)
+La radio non risponde su nessuna porta: controlla cavo, alimentazione e impostazioni CI-V/CAT.	Radio tidak menjawab di port mana pun: periksa kabel, daya dan pengaturan CI-V/CAT.
+la radio rifiuta il collegamento: un altro programma (ARCP-890, wfview…) è già collegato, o KNS è spento nel menu	radio menolak koneksi: program lain (ARCP-890, wfview…) sudah terhubung, atau KNS dinonaktifkan di menu
+la radio risponde ma non dà l'identificativo	radio menjawab tetapi tidak menyatakan ID
+la radio risponde, accesso in corso…	radio menjawab, masuk…
+la radio risponde, identificativo 	radio menjawab, ID 
+La radio è collegata in rete (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705…; Kenwood TS-890S): niente cavi USB al PC	Radio terhubung ke jaringan (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705…; Kenwood TS-890S): tanpa kabel USB ke komputer
+la radio è in uso da 	radio dipakai oleh 
+La rete di Windows è impostata come «Pubblica»: Windows blocca le risposte del router. Impostazioni › Rete e Internet › proprietà della rete › scegli «Privata», poi riavvia il programma.	Jaringan Windows disetel «Publik»: Windows memblokir jawaban router. Pengaturan › Jaringan & internet › properti jaringan › pilih «Pribadi», lalu mulai ulang program.
+LAN Icom	Icom LAN
+Larghezza	Lebar
+Lascia bloccata	Izinkan yang diblokir
+Latenza	Tunda
+Le impostazioni valgono sul server (è lui che misura il ROS e blocca la trasmissione): vengono mandate al server al salvataggio.	Pengaturan berlaku di server (server mengukur SWR dan memblokir pemancaran): dikirim ke server saat Anda menyimpan.
+Le impostazioni valgono sul server. Per cambiarle da qui collega il client a un server 0.2.4 o successivo con la radio in funzione.	Pengaturan berlaku di server. Untuk mengubahnya dari sini, hubungkan klien ke server 0.2.4 atau lebih baru dengan radio menyala.
+Le memorie del server le cambia solo un client che può trasmettere (	Memori server hanya dapat diubah oleh klien yang boleh memancar (
+Le parti nuove si possono nascondere per tenere la finestra più piccola.	Bagian baru dapat disembunyikan agar jendela tetap kecil.
+Leggi dalla radio	Baca dari radio
+Leggo l'elenco delle radio da Hamlib…	Baca daftar radio dari Hamlib…
+libX11 non disponibile: 	libX11 tidak tersedia: 
+Linux / Raspberry: il programma crea da solo due cavi (IP-TRX-CTRL RX e TX) con pactl.	Linux / Raspberry: program membuat sendiri dua kabel (IP-TRX-CTRL RX dan TX) dengan pactl.
+Livello	Level
+Livello audio ricevuto dal client	Level audio yang diterima dari klien
+Livello audio ricevuto dal server	Level audio yang diterima dari server
+Livello audio ricevuto dalla radio	Level audio yang diterima dari radio
+Livello Hamlib per il guadagno TX (es. MICGAIN)	Level Hamlib untuk penguatan TX (mis. MICGAIN)
+lo split	split
+Locatore	Lokator
+Macro CW (F1 – F8)	Makro CW (F1 – F8)
+Manda ogni QSO ai programmi di log con il protocollo UDP di WSJT-X (GridTracker, JTAlert, Log4OM, N1MM…)	Kirim setiap QSO ke program log dengan protokol UDP WSJT-X (GridTracker, JTAlert, Log4OM, N1MM…)
+manipolatore CW	Key CW
+Manipolatore iambico, modo A	Key iambic, mode A
+Manipolatore iambico, modo B	Key iambic, mode B
+Memorie	Memori
+Memorie (di questo PC e del server)	Memori (komputer ini dan server)
+Memorie WAV (F1 – F8)	Memori WAV (F1 – F8)
+messaggio di controllo 	pesan kontrol 
+metodo non permesso	metode tidak diizinkan
+Metodo PTT e CW	Metode PTT dan CW
+Metti mute	Bisukan
+Mi scollego da «	Saya memutus «
+Microfono (verso la radio)	Mikrofon (ke radio)
+Microfono non disponibile (permesso negato?)	Mikrofon tidak tersedia (akses ditolak?)
+MIDI non disponibile sul Mac: usa il modo tastiera. 	MIDI tidak tersedia di Mac: gunakan mode papan ketik. 
+minuti	menit
+Mio IP	IP saya
+Mio IP (client)	IP saya (klien)
+Mio nominativo	Callsign saya
+Modello (Hamlib)	Model (Hamlib)
+modello e indirizzo dell'IC-7300	Model dan alamat IC-7300
+modo	mode
+MODO CW\nCascata 0-2000 Hz e decodificatore sul pitch (200-1000 Hz, letto dalla radio). Clic su un segnale nella fascia\ndel pitch per spostare il pitch; clic fuori dalla fascia per aprire una finestra di decodifica in più.\nDecodifica (dalla 0.3.9): «DeepCW (rete neurale)» o «Classico». DeepCW è la rete di deepcw-engine (e04, MIT)\nriscritta in C#: ascolta 25 Hz attorno al segnale e legge anche segnali sotto il rumore; il testo esce con 2-3\nsecondi di ritardo, quando è sicuro. La «Larghezza» diventa il campo in cui la sintonia fine automatica\ncerca il segnale (±25-100 Hz). Il Classico usa soglia e velocità RX come prima.	MODE CW\nWaterfall 0-2000 Hz dan dekoder pada nada (200-1000 Hz, dibaca dari radio). Klik sinyal di pita nada\nuntuk menggeser nada; klik di luar pita untuk membuka jendela dekode tambahan.\nDekode (sejak 0.3.9): «DeepCW (jaringan saraf)» atau «Klasik». DeepCW adalah jaringan dari deepcw-engine (e04, MIT)\nyang ditulis ulang dalam C#: mendengar 25 Hz di sekitar sinyal dan juga membaca sinyal di bawah derau; teks datang 2-3\ndetik kemudian, saat sudah yakin. «Lebar» menjadi area tempat penyetelan halus otomatis\nmencari sinyal (±25-100 Hz). Klasik memakai ambang dan kecepatan RX seperti sebelumnya.
+MODO CW: FILTRO E CASCATA\nEntrando in CW il programma chiede alla radio il filtro largo (3000 Hz di serie, scelta 1200-3600 Hz) così la\ncascata mostra tutta la banda 0-2000 Hz; togli «Filtro largo» per tornare al filtro stretto. Il cursore\n«Intensità» abbassa il colore del rumore e fa risaltare i segnali; dalla 0.3.9, come in SkyRoof di VE3NEA, ci\nsono anche «Contrasto» e «Colori» (le tavolozze di SkyRoof, valide anche per il panadapter), ogni riga è riferita\nal suo rumore e i segnali stretti non spariscono quando la cascata è bassa. Dalla 0.2.5 la cascata scorre 3 volte più\nveloce (una colonna ogni 21 ms circa, circa 14 secondi visibili). A destra lo scostamento dal pitch (000 sul\npitch), a sinistra la QRG reale dei segnali; col mouse sulla cascata si legge la QRG precisa del punto.	MODE CW: FILTER DAN WATERFALL\nSaat beralih ke CW program meminta filter lebar ke radio (3000 Hz bawaan, pilihan 1200-3600 Hz), agar\nwaterfall menampilkan seluruh pita 0-2000 Hz; hapus centang «Filter lebar» untuk kembali ke filter sempit. Penggeser\n«Intensitas» menurunkan warna derau dan menonjolkan sinyal; sejak 0.3.9, seperti di SkyRoof oleh VE3NEA, ada\njuga «Kontras» dan «Warna» (palet SkyRoof, juga berlaku untuk panadapter), setiap baris ditampilkan relatif terhadap\nderaunya sendiri dan sinyal sempit tidak hilang saat waterfall rendah. Sejak 0.2.5 waterfall bergulir 3 kali\nlebih cepat (satu kolom sekitar setiap 21 ms, sekitar 14 detik terlihat). Di kanan simpangan dari nada (000 pada\nnada), di kiri frekuensi sebenarnya dari sinyal; dengan tetikus di waterfall Anda membaca frekuensi tepat titik itu.
+Mute / inibizione: 	Bisu / blokir: 
+Mute / inibizione: —	Bisu / blokir: —
+Mute dell'ingresso audio del server tolto in automatico.	Bisu masukan audio server dibuka otomatis.
+Mute dell'uscita audio del server tolto in automatico.	Bisu keluaran audio server dibuka otomatis.
+Nel menu della radio: Set › Network › Network Control ON, e un utente in Network User1 (nome e password, al massimo 16 caratteri; IC-705: anche Wi-Fi o rete LAN attiva e collegata). Il programma parla con la radio come RS-BA1, wfview e Hamlib: tre porte UDP (controllo 50001, poi CI-V e audio sulle porte che la radio assegna), audio LPCM 16 bit a 48 kHz ricampionato a 8 kHz. Radio previste: IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705, IC-905. Lascia il modello su «Automatico»: il programma riconosce da solo la radio (dal nome con cui si presenta in rete e dall'identificativo che dà al comando CI-V 19 00) e trova l'indirizzo CI-V che risponde, anche se cambiato nel menu. Kenwood TS-890S: menu KNS acceso con un utente (fino a 32 caratteri), porta 60000; il programma accede con KNS (CAT su TCP 60000, audio VoIP RTP a 16 kHz su UDP 60001) e nel menu della radio l'ingresso audio di trasmissione va messo su LAN. Da fuori casa: VPN (Tailscale, WireGuard) verso la rete della radio, oppure le porte aperte sul router (Icom UDP 50001-50003, Kenwood TCP 60000 e UDP 60001).	Di menu radio: Set › Network › Network Control ON dan satu pengguna di Network User1 (nama dan kata sandi, maksimum 16 karakter; IC-705: juga Wi-Fi atau LAN aktif dan terhubung). Program berbicara dengan radio seperti RS-BA1, wfview dan Hamlib: tiga port UDP (kontrol 50001, lalu CI-V dan audio di port yang ditetapkan radio), audio LPCM 16 bit pada 48 kHz di-resample ke 8 kHz. Radio yang didukung: IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705, IC-905. Biarkan model «Otomatis»: program mengenali radio sendiri (dari nama yang ditampilkan di jaringan dan ID yang diberikan pada perintah CI-V 19 00) dan menemukan alamat CI-V yang menjawab, meskipun diubah di menu. Kenwood TS-890S: menu KNS aktif dengan satu pengguna (hingga 32 karakter), port 60000; program masuk dengan KNS (CAT di TCP 60000, audio VoIP RTP pada 16 kHz di UDP 60001), dan di menu radio masukan audio pemancaran harus disetel ke LAN. Di luar rumah: VPN (Tailscale, WireGuard) ke jaringan radio atau port terbuka di router (Icom UDP 50001-50003, Kenwood TCP 60000 dan UDP 60001).
+Nel programma digitale scegli la radio «TCI Client» (JTDX: Impostazioni › Radio › TCI) con indirizzo 127.0.0.1 e questa porta (di serie 40001): frequenza, modo, split e PTT passano alla radio, l'audio ricevuto arriva al programma e quello che trasmette va alla radio, come per una radio SDR con TCI. Il server ascolta solo su questo PC. Stato: 	Di program digital pilih radio «TCI Client» (JTDX: Settings › Radio › TCI) dengan alamat 127.0.0.1 dan port ini (40001 bawaan): frekuensi, mode, split dan PTT menuju radio, audio yang diterima masuk ke program, dan apa yang dipancarkan program menuju radio, seperti untuk radio SDR dengan TCI. Server hanya mendengar di komputer ini. Status: 
+Nero	Hitam
+nero	hitam
+nessun abbinamento	tidak ada pemasangan
+nessun altro router UPnP: non uso l'apparecchio 	tidak ada router UPnP lain: saya tidak memakai perangkat itu 
+nessun broker	tidak ada broker
+Nessun cavo trovato: installa BlackHole 2ch (brew install blackhole-2ch) e riavvia il programma.	Tidak ada kabel ditemukan: pasang BlackHole 2ch (brew install blackhole-2ch) lalu mulai ulang program.
+Nessun cavo trovato: installa VB-CABLE (lo propone l'installatore) e riavvia il PC.	Tidak ada kabel ditemukan: pasang VB-CABLE (pemasang menawarkannya) lalu mulai ulang komputer.
+Nessun client abbinato.	Tidak ada klien terpasang.
+Nessun dispositivo MIDI trovato. 	Tidak ada perangkat MIDI ditemukan. 
+Nessun filtro	Tanpa filter
+nessun filtro: escono anche le porte alte	tanpa filter: port tinggi juga keluar
+nessun indirizzo del server sul broker	tidak ada alamat server di broker
+nessun indirizzo IPv6 pubblico su questo PC	tidak ada alamat IPv6 publik di komputer ini
+nessun pacchetto UDP da 4 s	tidak ada paket UDP dalam 4 d
+nessun server abbinato	tidak ada server terpasang
+Nessun server abbinato.	Tidak ada server terpasang.
+Nessun server ha risposto a questo codice fisso (cifre sbagliate, codice fisso disattivato o cambiato, server spento).	Tidak ada server yang menjawab kode tetap ini (digit salah, kode tetap nonaktif atau diganti, server mati).
+Nessun server ha risposto a questo numero (cifre sbagliate, numero scaduto o broker MQTT irraggiungibili).	Tidak ada server yang menjawab nomor ini (digit salah, nomor kedaluwarsa atau broker MQTT tidak dapat dijangkau).
+nessuna memoria	tidak ada memori
+Nessuna porta aperta sul router: aspetto le porte del client	Tidak ada port terbuka di router: menunggu port klien
+Nessuna porta apribile	Tidak ada port yang dapat dibuka
+nessuna porta per il CW: il CW viene inviato via CAT	tidak ada port untuk CW: CW dikirim lewat CAT
+Nessuna porta è apribile: io mi spengo perché non riesco a funzionare.	Tidak ada port yang dapat dibuka: saya menutup karena tidak dapat bekerja.
+nessuna porta è risultata raggiungibile da internet su nessuno dei due lati	tidak ada port yang terbukti dapat dijangkau dari internet di sisi mana pun
+nessuna risorsa libera	tidak ada sumber daya bebas
+nessuna risposta	tidak ada jawaban
+nessuna risposta (i pacchetti vengono scartati: firewall, router senza inoltro o CGNAT)	tidak ada jawaban (paket dibuang: firewall, router tanpa penerusan atau CGNAT)
+Niente cambi di frequenza, modo, filtro e split durante la trasmissione	Tidak ada perubahan frekuensi, mode, filter dan split saat memancar
+Nome	Nama
+nome del client	nama klien
+nome del server	nama server
+Nome sul tasto	Nama tombol
+nome utente (da 1 a 32 caratteri) e password (al massimo 32) dell'utente KNS della radio	nama pengguna (1 sampai 32 karakter) dan kata sandi (maks. 32) pengguna KNS radio
+Nome utente e password della radio: al massimo 	Nama pengguna dan kata sandi radio: maksimum 
+nome utente e password della radio: al massimo 16 caratteri (come nel menu Network User della radio)	nama pengguna dan kata sandi radio: maksimum 16 karakter (seperti di menu radio Network User)
+nome utente o password della radio sbagliati	nama pengguna atau kata sandi radio salah
+nome utente o password KNS sbagliati (provati amministratore e utente): controlla il menu KNS della radio	nama pengguna atau kata sandi KNS salah (sudah dicoba administrator dan pengguna): periksa menu KNS radio
+Nominativo	Callsign
+nominativo	callsign
+non autorizzato (PCP disattivato o vietato per questo PC nel router)	tidak diizinkan (PCP nonaktif atau dilarang untuk komputer ini di router)
+non avviata: 	tidak berjalan: 
+Non c'è ancora un abbinamento da esportare.	Belum ada pemasangan untuk diekspor.
+Non collegato al server	Tidak terhubung ke server
+non configurata	belum disetel
+non disponibile su Windows 32 bit	tidak tersedia di Windows 32 bit
+Non disponibile su Windows 32 bit.	Tidak tersedia di Windows 32 bit.
+non disponibile: 	tidak tersedia: 
+Non disponibili nella versione per Windows 32 bit.	Tidak tersedia di versi untuk Windows 32 bit.
+non il router che porta a internet: le porte aperte lì non arrivano da fuori.\nAttiva l'UPnP sul router principale (di solito 192.168.1.1 o 192.168.0.1) e, se puoi, spegnilo sull'altro apparecchio. Oppure scegli due porte in Impostazioni › PORTE APERTE SUL ROUTER e inoltrale a mano verso questo PC.	bukan router menuju internet: port yang dibuka di sana tidak membiarkan masuk dari luar.\nAktifkan UPnP di router utama (biasanya 192.168.1.1 atau 192.168.0.1) dan, jika bisa, nonaktifkan di perangkat lain. Atau pilih dua port di Pengaturan › PORT TERBUKA DI ROUTER dan teruskan secara manual ke komputer ini.
+NON raggiungibile	TIDAK dapat dijangkau
+Non riesco a preparare l'abbinamento: il motivo è nell'ultima riga del registro qui sotto. Poi premi Riprova.	Saya tidak dapat menyiapkan pemasangan: alasannya ada di baris terakhir log di bawah. Lalu tekan Coba lagi.
+Non riesco a salvare: 	Tidak dapat menyimpan: 
+Non riesco a salvarla: 	Tidak dapat menyimpannya: 
+Non riesco a salvarlo: 	Tidak dapat menyimpannya: 
+Non riesco a scrivere il registro: 	Tidak dapat menulis buku log: 
+non risponde	tidak menjawab
+non sono compatibili. Aggiorna tutti e due i PC alla stessa versione.	tidak kompatibel. Perbarui kedua komputer ke versi yang sama.
+non verificabile	tidak dapat diverifikasi
+non verificabile (portquiz.net non risponde)	tidak dapat diverifikasi (portquiz.net tidak menjawab)
+non verificabile (servizi esterni non disponibili): la considero buona	tidak dapat diverifikasi (layanan eksternal tidak tersedia): saya anggap baik
+Notch automatico (ANF)	Notch otomatis (ANF)
+Notch automatico (Hamlib ANF)	Notch otomatis (Hamlib ANF)
+Note	Catatan
+Note (	Catatan (
+Notte	Malam
+notte	malam
+NOVITÀ DELLA 0.3.9\n- Decodifica CW con la rete neurale DeepCW (scheda CW › «Decodifica»), cascata in stile SkyRoof con «Contrasto»\n  e «Colori»: vedi MODO CW più sotto.\n- Meno RAM: l'eseguibile non è più compresso (26-40 MB in meno mentre il programma è aperto).\n- Ricerca del router (UPnP): il programma chiede prima al router se risponde e solo dopo usa Open.NAT; prima\n  la ricerca poteva occupare fino a tre core per 30 secondi ogni minuto e mezzo.\n- Linux: niente giri a vuoto se la scheda audio USB si stacca.	BARU DI 0.3.9\n- Dekode CW dengan jaringan saraf DeepCW (tab CW › «Dekode»), waterfall gaya SkyRoof dengan «Kontras»\n  dan «Warna»: lihat MODE CW di bawah.\n- RAM lebih sedikit: berkas program tidak lagi dikompresi (26-40 MB lebih sedikit saat program terbuka).\n- Pencarian router (UPnP): program bertanya dulu apakah router menjawab dan baru memakai Open.NAT; sebelumnya\n  pencarian dapat menyibukkan hingga tiga inti selama 30 detik setiap satu setengah menit.\n- Linux: tidak ada putaran kosong jika kartu suara USB dicabut.
+NOVITÀ DELLA 0.4.0\n- .NET 10: .NET 8 non riceve più correzioni di sicurezza dal 10 novembre 2026 (Windows 7 resta su .NET 6).\n- Aggiornamenti firmati: l'aggiornamento automatico installa solo versioni firmate dall'autore (SHA256SUMS\n  firmato); un file sostituito su GitHub o una versione senza firma non si installano da soli.\n- Flatpak per Linux (x86_64 e ARM64) con Hamlib e i cavi audio virtuali; Homebrew sui Mac; winget su Windows.\n- Audio Opus con meno memoria temporanea (Concentus 2.2).	BARU DI 0.4.0\n- .NET 10: .NET 8 tidak menerima perbaikan keamanan sejak 10 November 2026 (Windows 7 tetap di .NET 6).\n- Pembaruan bertanda tangan: pembaruan otomatis hanya memasang versi yang ditandatangani pembuat (SHA256SUMS\n  bertanda tangan); berkas yang diganti di GitHub atau versi tanpa tanda tangan tidak dipasang sendiri.\n- Flatpak untuk Linux (x86_64 dan ARM64) dengan Hamlib dan kabel audio virtual; Homebrew di Mac; winget di Windows.\n- Audio Opus dengan memori sementara lebih sedikit (Concentus 2.2).
+NR neurale	NR saraf
+NR neurale spento: 	NR saraf nonaktif: 
+Numero	Nomor
+Numero di abbinamento (10 cifre) mostrato dal server, o codice fisso del server (12 cifre)	Nomor pemasangan (10 digit) yang ditampilkan server, atau kode tetap server (12 digit)
+Numero di abbinamento da dettare al client (10 minuti, una sola volta)	Nomor pemasangan untuk dibacakan kepada klien (10 menit, sekali saja)
+Numero non valido: servono 	Nomor tidak valid: diperlukan 
+numero temporaneo	nomor sementara
+nuova	baru
+Nuova QRG (Hz)	Frekuensi baru (Hz)
+Ogni QSO va anche a 	Setiap QSO juga menuju 
+Operatore alla radio (	Operator di radio (
+pacat/parec non disponibili: 	pacat/parec tidak tersedia: 
+Pacchetti persi	Paket hilang
+PACCHETTO	PAKET
+pactl non disponibile (installa pulseaudio-utils o pipewire-pulse)	pactl tidak tersedia (pasang pulseaudio-utils atau pipewire-pulse)
+pagina non trovata	halaman tidak ditemukan
+pagina web	halaman web
+pagina web da 	halaman web dari 
+Panadapter dallo scopio della radio (comandi CI-V 27 10 e 27 11 sul flusso di rete)	Panadapter dari layar radio (perintah CI-V 27 10 dan 27 11 lewat stream jaringan)
+PANADAPTER DELLA RADIO	PANADAPTER RADIO
+PANADAPTER DELLA RADIO (dalla 0.3.0)\nLo spettro della radio, a scelta: sul server Impostazioni › Panadapter (spento all'installazione), su ogni PC\nImpostazioni › Finestra principale. SDR con CAT via TCI: flusso IQ, niente altro da impostare. Icom con scopio:\nuna porta CI-V che Hamlib non usa (per esempio la seconda porta USB impostata come CI-V), velocità e indirizzo\nCI-V della radio. Clic sullo spettro = sintonia lì, rotella = un passo. Funzione nuova: se resta in attesa dei\ndati, la riga di stato e sessioni.log (righe PANADAPTER) dicono cosa manca.\nFonti: Icom CI-V Reference Guide IC-9700 e IC-7300MK2 (comandi 27 00, 27 10, 27 11)\n  https://www.icomfrance.com/uploads/files/produit/not-IC-9700_ENG_CI-V_1-en.pdf\n  https://icomuk.co.uk/files/icom/PDF/productAdditionalFile/IC-7300MK2_ENG_CI-V_0.pdf\n  Libreria TCI github.com/ftl/tci (iq_start, iq_samplerate, dds, rx_nr_enable, rx_nb_enable, rx_anf_enable, sql_enable)\n  https://pkg.go.dev/github.com/ftl/tci/client\n  Manuale di rigctl (funzioni NR, NB, ANF, COMP; livelli ATT, PREAMP, AGC, SQL, ALC)\n  https://hamlib.sourceforge.net/html/rigctl.1.html	PANADAPTER RADIO (sejak 0.3.0)\nSpektrum radio, opsional: di server Pengaturan › Panadapter (nonaktif saat instalasi), di setiap komputer\nPengaturan › Jendela utama. SDR dengan CAT lewat TCI: stream IQ, tidak ada lagi yang perlu disetel. Icom dengan layar:\nsatu port CI-V yang tidak dipakai Hamlib (misalnya port USB kedua disetel sebagai CI-V), kecepatan dan alamat\nCI-V radio. Klik di spektrum = setel ke sana, roda = satu langkah. Baru: jika terus menunggu\ndata, baris status dan sessioni.log (baris PANADAPTER) memberi tahu apa yang kurang.\nSumber: Icom CI-V Reference Guide IC-9700 dan IC-7300MK2 (perintah 27 00, 27 10, 27 11)\n  https://www.icomfrance.com/uploads/files/produit/not-IC-9700_ENG_CI-V_1-en.pdf\n  https://icomuk.co.uk/files/icom/PDF/productAdditionalFile/IC-7300MK2_ENG_CI-V_0.pdf\n  Pustaka TCI github.com/ftl/tci (iq_start, iq_samplerate, dds, rx_nr_enable, rx_nb_enable, rx_anf_enable, sql_enable)\n  https://pkg.go.dev/github.com/ftl/tci/client\n  Manual rigctl (fungsi NR, NB, ANF, COMP; level ATT, PREAMP, AGC, SQL, ALC)\n  https://hamlib.sourceforge.net/html/rigctl.1.html
+Panadapter della radio (se il server lo fornisce)	Panadapter radio (jika server menyediakannya)
+PANADAPTER DELLA RADIO (SERVER)	PANADAPTER RADIO (SERVER)
+Panadapter della radio per i client e per questa finestra	Panadapter radio untuk klien dan jendela ini
+Passo di sintonia	Langkah penyetelan
+PEDALE PTT E TASTO CW (CLIENT)	PEDAL PTT DAN KEY CW (KLIEN)
+PEDALE PTT E TASTO CW (client)\nImpostazioni › «Pedale PTT e tasto CW». Collega un pedale tra RTS e CTS e un tasto verticale tra DTR e DSR di una\nporta seriale (anche adattatore USB): il programma alza RTS e DTR e legge CTS/DSR/DCD ogni millisecondo.\nIl tasto viene ripetuto sul server con un ritardo fisso (250 ms di serie) che assorbe i ritardi di internet.\nVa bene anche la porta virtuale di un altro programma: su Windows una coppia com0com (RTS→CTS, DTR→DSR).	PEDAL PTT DAN KEY CW (klien)\nPengaturan › «Pedal PTT dan key CW». Hubungkan pedal antara RTS dan CTS dan straight key antara DTR dan DSR pada\nport serial (juga adaptor USB): program menyetel RTS dan DTR dan membaca CTS/DSR/DCD setiap milidetik.\nKeying diulang di server dengan tunda tetap (250 ms bawaan) yang menyerap jeda internet.\nPort virtual program lain juga berfungsi: di Windows pasangan com0com (RTS→CTS, DTR→DSR).
+Per 20 giri il server e il client si sono scambiati sul broker MQTT le porte aperte con UPnP e hanno provato a collegarsi in tutti e due i versi, senza riuscirci.	Selama 20 putaran server dan klien bertukar lewat broker MQTT port yang dibuka dengan UPnP dan mencoba terhubung ke dua arah tanpa hasil.
+Per invertire i ruoli i due programmi devono essere collegati.	Untuk bertukar peran kedua program harus terhubung.
+Per mandare una nota il client dev'essere collegato al server.	Untuk mengirim catatan klien harus terhubung ke server.
+per questo sistema non c'è un pacchetto che si aggiorna da solo	untuk sistem ini tidak ada paket yang memperbarui sendiri
+Per usare il programma serve la dichiarazione d'uso radioamatoriale.	Untuk memakai program diperlukan pernyataan penggunaan radio amatir.
+Percorso del programma non disponibile.	Jalur program tidak tersedia.
+Percorso di rigctld	Jalur ke rigctld
+Percorso di rigctld (vuoto = automatico)	Jalur ke rigctld (kosong = otomatis)
+perforazione non riuscita dopo 	hole punching gagal setelah 
+perforazione non riuscita: l'audio resta su TCP	hole punching gagal: audio tetap di TCP
+perforazione riuscita in 	hole punching berhasil di 
+perforazione riuscita verso 	hole punching berhasil ke 
+PIÙ ASCOLTATORI (server, dalla 0.3.6)\nImpostazioni › Sicurezza in trasmissione (server) › «Altri client e pagine web possono collegarsi in solo ascolto»\n(attiva di serie). Mentre un operatore usa la radio, fino a 8 altri client abbinati o pagine web si collegano lo\nstesso: sentono l'audio della radio e vedono frequenza e strumenti, ma non trasmettono né cambiano nulla. In alto\ncompare «tu sei in solo ascolto: trasmette X»; sul server il riquadro dell'altro PC mostra gli ascoltatori.\nQuando l'operatore si scollega gli ascoltatori vengono scollegati e il primo che si ricollega diventa operatore.	BANYAK PENDENGAR (server, sejak 0.3.6)\nPengaturan › Keamanan pemancaran (server) › «Klien lain dan halaman web dapat terhubung hanya-dengar»\n(aktif bawaan). Saat operator memakai radio, hingga 8 klien terpasang lain atau halaman web tetap dapat\nterhubung: mereka mendengar audio radio dan melihat frekuensi dan meter, tetapi tidak memancar dan tidak mengubah apa pun. Di atas\nmuncul «Anda hanya mendengarkan: X memancar»; di server kolom komputer lain menampilkan para pendengar.\nSaat operator terputus, pendengar diputus dan yang pertama terhubung kembali menjadi operator.
+Play: ascolto sull'uscita audio locale, senza PTT.	Putar: dengarkan di keluaran audio lokal, tanpa PTT.
+Porta	Port
+porta 	port 
+Porta al pitch (QSY)	Ke nada (QSY)
+Porta CI-V	Port CI-V
+porta CI-V non scelta	Port CI-V belum dipilih
+Porta CW 	Port CW 
+porta del PC occupata	port komputer sibuk
+Porta di controllo della radio non valida (di solito 50001).	Port kontrol radio tidak valid (biasanya 50001).
+Porta HTTPS	Port HTTPS
+porta nuova del server	port baru untuk server
+porta nuova in rete locale	port baru di jaringan lokal
+Porta PTT 	Port PTT 
+Porta seriale	Port serial
+Porta seriale 	Port serial 
+Porta seriale del client letta come ingresso: un pedale tra RTS e CTS, un tasto verticale tra DTR e DSR. Va bene anche la porta virtuale di un altro programma (su Windows una coppia com0com).	Port serial klien dibaca sebagai masukan: pedal antara RTS dan CTS, straight key antara DTR dan DSR. Port virtual program lain juga berfungsi (di Windows pasangan com0com).
+Porta seriale per il CW	Port serial untuk CW
+Porta seriale per RTS/DTR	Port serial untuk RTS/DTR
+Porta seriale – DTR	Port serial – DTR
+Porta seriale – RTS	Port serial – RTS
+Porta TCI	Port TCI
+Porta UDP	Port UDP
+porta UDP 	Port UDP 
+PORTE 	PORT 
+Porte 8883 e 8886: collegamento cifrato (TLS) con il certificato verificato; se non riesce il programma usa la 1883 da solo. I messaggi sono comunque cifrati con la chiave dell'abbinamento. Di serie: 	Port 8883 dan 8886: koneksi terenkripsi (TLS) dengan sertifikat terverifikasi; jika tidak berhasil, program memakai 1883 sendiri. Pesan tetap terenkripsi dengan kunci pemasangan. Bawaan: 
+PORTE APERTE SUL ROUTER	PORT TERBUKA DI ROUTER
+Porte automatiche	Port otomatis
+Porte automatiche in uso adesso (cambiano a ogni avvio)	Port otomatis yang sedang dipakai (berubah setiap kali mulai)
+PORTE con le porte del client non sono riuscito ad aprirne due: torno alle porte casuali	PORT dengan port klien saya tidak dapat membuka dua: kembali ke port acak
+porte del server non pronte	port server belum siap
+PORTE E COLLEGAMENTO\nIl server apre due porte con UPnP (controllo TCP, audio TCP+UDP) e chiede a un server esterno se sono davvero\nraggiungibili da internet; le prime due porte utili vanno sul broker MQTT. Il client le prova; se non riesce apre\nle sue porte, le verifica e le manda al server sul broker MQTT: il server si collega al client (collegamento\ninverso) oppure cambia le sue porte. Il ciclo si ripete per 20 giri; dopo il ventesimo compare «Nessuna porta è\napribile» e il client si chiude con «Exit». Attiva UPnP su almeno uno dei due router.\nRouter senza UPnP: il server usa comunque due porte locali (vanno bene con DMZ o inoltro manuale, e sempre dalla\nstessa rete locale). Se i due PC sono nella stessa casa il client prova anche l'indirizzo locale del server.\nSe le porte del server non sono raggiungibili da internet compare un avviso con le porte da inoltrare.\nA collegamento fatto l'audio prova anche UDP (STUN e perforazione del NAT); se UDP non passa resta su TCP.\nIl percorso in uso compare nella riga della rete dell'altro PC («audio UDP» o «audio TCP»).\nRETI FILTRATE (dalla 0.2.4): all'avvio il client prova quali porte escono dalla sua rete (443, 80, 8443, 8080…).\nSe la rete le filtra (aziende, alberghi, Wi-Fi pubblici) manda l'elenco al server sul broker MQTT e il server\nchiede al router proprio quelle come porte esterne, inoltrate verso porte libere del PC.\nABBINAMENTO CON IL CICLO DELLE PORTE (dalla 0.2.7): il server dice al client se le sue porte sono raggiungibili da\ninternet (e se è dietro CGNAT). Se i due PC escono con lo stesso IP pubblico il client prova prima la rete locale.\nSe il collegamento diretto non riesce partono fino a 20 giri: in ognuno il client apre una porta NUOVA (a giri\nalterni una comune come 443, 80, 8080 o una a caso), la verifica e la propone al server sul broker; il server\nprova a collegarsi a lei (collegamento inverso), poi apre anche lui una porta nuova, la verifica e la comunica;\nil client la prova subito. Nessuna porta viene provata due volte. Una porta del server raggiungibile da internet\ndiventa la sua porta di controllo. Tutto lo scambio compare riga per riga nella finestra di abbinamento.\nROUTER (dalla 0.2.8): il router si cerca prima con UPnP e solo se non risponde con NAT-PMP. Se rifiuta le porte\nil programma prova l'altro protocollo; se le rifiuta comunque usa una porta del PC (rete locale, DMZ, inoltro\nmanuale) e l'abbinamento continua con il ciclo delle porte e il collegamento inverso.\nPORTE APERTE SUL ROUTER (dalla 0.3.4): in Impostazioni si scrivono due porte, controllo (TCP) e audio\n(TCP e UDP), da inoltrare a mano sul router principale verso il PC con lo stesso numero dentro e fuori. Il server\nle usa al posto di quelle casuali; il client le propone per il collegamento inverso. Sotto c'è l'elenco delle due\nporte da aprire, con «Copia l'elenco». Se all'UPnP risponde un altro apparecchio della rete (ripetitore, nodo\nmesh, router in cascata: il suo IP esterno è nella stessa rete del PC) il programma non lo usa e lo scrive nel\nregistro; con doppio NAT o CGNAT prova una sola porta invece di 6.\nFIREWALL DI WINDOWS: l'installatore consente il programma su tutte le reti; con le versioni portatili usa\nImpostazioni › Rete e audio › «Consenti nel firewall di Windows» (serve soprattutto sul server).	PORT DAN KONEKSI\nServer membuka dua port dengan UPnP (kontrol TCP, audio TCP+UDP) dan bertanya ke server eksternal apakah benar-benar\ndapat dijangkau dari internet; dua port pertama yang layak ditaruh di broker MQTT. Klien mencobanya; jika tidak berhasil, klien membuka\nport sendiri, memeriksanya dan mengirimnya lewat broker MQTT ke server: server menghubungi klien (koneksi\nbalik) atau mengganti port-nya. Siklus diulang 20 putaran; setelah yang kedua puluh muncul «Tidak ada port yang dapat\ndibuka» dan klien menutup dengan «Exit». Aktifkan UPnP di setidaknya salah satu dari dua router.\nRouter tanpa UPnP: server tetap memakai dua port lokal (berfungsi dengan DMZ atau penerusan manual dan selalu dari\njaringan lokal yang sama). Jika kedua komputer di rumah yang sama, klien juga mencoba alamat lokal server.\nJika port server tidak dapat dijangkau dari internet, muncul pesan berisi port yang perlu diteruskan.\nSetelah koneksi terjalin, audio juga mencoba UDP (STUN dan NAT hole punching); jika UDP tidak lolos, tetap di TCP.\nJalur yang dipakai terlihat di baris jaringan komputer lain («audio UDP» atau «audio TCP»).\nJARINGAN TERSARING (sejak 0.2.4): saat mulai klien menguji port mana yang keluar dari jaringannya (443, 80, 8443, 8080…).\nJika jaringan menyaringnya (perusahaan, hotel, Wi-Fi publik), klien mengirim daftarnya lewat broker MQTT ke server, dan server\nmeminta router persis port itu sebagai port eksternal, diteruskan ke port bebas di komputer.\nPEMASANGAN DENGAN SIKLUS PORT (sejak 0.2.7): server memberi tahu klien apakah port-nya dapat dijangkau dari\ninternet (dan apakah ia di balik CGNAT). Jika kedua komputer keluar dengan IP publik yang sama, klien mencoba jaringan lokal dulu.\nJika koneksi langsung gagal, dimulai hingga 20 putaran: di setiap putaran klien membuka port BARU (setiap putaran\nkedua yang umum seperti 443, 80, 8080 atau acak), memeriksanya dan mengusulkannya ke server lewat broker; server\nmencoba menghubunginya (koneksi balik), lalu membuka port baru sendiri, memeriksanya dan mengumumkannya;\nklien langsung mencobanya. Tidak ada port yang dicoba dua kali. Port server yang dapat dijangkau dari internet\nmenjadi port kontrolnya. Seluruh pertukaran ditampilkan baris per baris di jendela pemasangan.\nROUTER (sejak 0.2.8): router dicari dulu dengan UPnP dan hanya jika tidak menjawab dengan NAT-PMP. Jika menolak port,\nprogram mencoba protokol lainnya; jika masih ditolak, memakai port di komputer (jaringan lokal, DMZ, penerusan\nmanual), dan pemasangan berlanjut dengan siklus port dan koneksi balik.\nPORT TERBUKA DI ROUTER (sejak 0.3.4): di Pengaturan Anda mengetik dua port, kontrol (TCP) dan audio\n(TCP dan UDP), yang diteruskan manual di router utama ke komputer dengan nomor yang sama di dalam dan di luar. Server\nmemakainya sebagai ganti yang acak; klien mengusulkannya untuk koneksi balik. Di bawah ada daftar dua\nport yang perlu dibuka, dengan «Salin daftar». Jika perangkat lain di jaringan menjawab UPnP (repeater, node\nmesh, router bertingkat: IP eksternalnya di jaringan yang sama dengan komputer), program tidak memakainya dan menulisnya di\nlog; dengan NAT ganda atau CGNAT mencoba hanya satu port sebagai ganti 6.\nFIREWALL WINDOWS: pemasang mengizinkan program di semua jaringan; dengan versi portabel gunakan\nPengaturan › Jaringan dan audio › «Izinkan di firewall Windows» (terutama perlu di server).
+PORTE ifconfig.co ha provato 	PORT ifconfig.co mencoba 
+PORTE ifconfig.co non disponibile: 	PORT ifconfig.co tidak tersedia: 
+PORTE ifconfig.co: risposta 	PORT ifconfig.co: jawaban 
+PORTE il client esce solo da alcune porte (	PORT klien hanya keluar dari beberapa port (
+PORTE la porta 	PORT port 
+PORTE porta esterna 	PORT port eksternal 
+PORTE porta scelta 	PORT port yang dipilih 
+PORTE portchecker.io ha provato la porta 	PORT portchecker.io mencoba port 
+PORTE portchecker.io non disponibile: 	PORT portchecker.io tidak tersedia: 
+PORTE portchecker.io: risposta 	PORT portchecker.io: jawaban 
+PORTE porte scelte dall'utente tolte: si torna alle porte automatiche	PORT port pilihan pengguna dihapus: kembali ke port otomatis
+PORTE porte scelte per il client: controllo 	PORT port yang dipilih untuk klien: kontrol 
+PORTE prime due porte utili del server: controllo TCP 	PORT dua port pertama server yang layak: kontrol TCP 
+Porte scelte da aprire sul router	Port yang dipilih untuk dibuka di router
+PORTE uscita del client: 	PORT keluaran klien: 
+PORTE uso le porte scelte: controllo TCP 	PORT saya pakai port yang dipilih: kontrol TCP 
+PORTE verifica esterna TCP 	PORT pemeriksaan TCP eksternal 
+Porte, chiavi e riconnessione sono gestite in automatico.	Port, kunci dan koneksi ulang dikelola otomatis.
+Potenza	Daya
+POTENZA\nCursore da 1 a 100 W se la radio converte in watt, altrimenti da 1 a 100 %.	DAYA\nPenggeser dari 1 sampai 100 W jika radio mengonversi ke watt, jika tidak dari 1 sampai 100 %.
+Preamplificatore: ogni clic passa al valore successivo, poi spento	Preamp: setiap klik ke nilai berikutnya, lalu mati
+Precedenza a chi è alla radio: dopo una trasmissione locale il client non trasmette per	Prioritas bagi yang di radio: setelah pemancaran lokal klien tidak memancar selama
+predefinito	bawaan
+Preparo il numero…	Menyiapkan nomor…
+previsione porta: provo 32 porte da 	prediksi port: mencoba 32 port mulai dari 
+Prima di sbloccare controlla antenna, cavo e connettori, l'accordatore e che la frequenza sia nella banda dell'antenna.	Sebelum membuka blokir periksa antena, kabel dan sambungan, tuner antena, dan bahwa frekuensi berada di dalam band antena.
+PROBE ricevuto da 	PROBE diterima dari 
+PROGRAMMI DIGITALI (CLIENT)	PROGRAM DIGITAL (KLIEN)
+PROGRAMMI DIGITALI (client, non su Windows 32 bit)\nImpostazioni › «Programmi digitali». Nel programma (WSJT-X, JTDX, JS8Call, fldigi…) scegli la radio Hamlib\n«NET rigctl», indirizzo 127.0.0.1:4532, PTT «CAT». Audio:\n- Windows 64 bit: VB-CABLE (lo propone l'installatore). Con un cavo il programma usa «CABLE Output» come ingresso\n  e «CABLE Input» come uscita; IP-TRX-CTRL fa il contrario e lavora in semi-duplex. Con due cavi uno per direzione.\n- macOS: BlackHole 2ch (brew install blackhole-2ch).\n- Linux / Raspberry: il programma crea da solo i cavi IPTRX_RX e IPTRX_TX con pactl. Nel programma digitale:\n  ingresso «Monitor of IP-TRX-CTRL_RX», uscita «IP-TRX-CTRL_TX».\nQuando il programma chiede il PTT, IP-TRX-CTRL trasmette con l'audio del programma invece del microfono.	PROGRAM DIGITAL (klien, tidak di Windows 32 bit)\nPengaturan › «Program digital». Di program (WSJT-X, JTDX, JS8Call, fldigi…) pilih radio Hamlib\n«NET rigctl», alamat 127.0.0.1:4532, PTT «CAT». Audio:\n- Windows 64 bit: VB-CABLE (pemasang menawarkannya). Dengan satu kabel program memakai «CABLE Output» sebagai masukan\n  dan «CABLE Input» sebagai keluaran; IP-TRX-CTRL melakukan sebaliknya dan bekerja half duplex. Dengan dua kabel, satu per arah.\n- macOS: BlackHole 2ch (brew install blackhole-2ch).\n- Linux / Raspberry: program membuat sendiri kabel IPTRX_RX dan IPTRX_TX dengan pactl. Di program digital:\n  masukan «Monitor of IP-TRX-CTRL_RX», keluaran «IP-TRX-CTRL_TX».\nSaat program meminta PTT, IP-TRX-CTRL memancar dengan audio program sebagai ganti mikrofon.
+Programmi digitali: 	Program digital: 
+Programmi digitali: audio non avviato (	Program digital: audio tidak berjalan (
+Pronto	Siap
+Pronto · F1..F8 (Ctrl+Alt+F1..F8 da altri programmi), Esc interrompe · il microfono è escluso mentre parte un messaggio	Siap · F1..F8 (Ctrl+Alt+F1..F8 dari program lain), Esc menghentikan · mikrofon dibisukan selama pesan diputar
+Pronto · F1..F8 mandano il testo della macro al server, che lo trasmette in CW (	Siap · F1..F8 mengirim teks makro ke server, yang memancarkannya dalam CW (
+PROTEZIONE ROS\nIl server legge il ROS (SWR) della radio mentre trasmette. Con ROS da 1.9 in su la barra del ROS lampeggia in\nrosso (avviso). Con ROS da 2.5 in su per due letture di fila (circa un secondo) il server toglie il PTT, ferma\nmessaggi WAV, CW e audio verso la radio e blocca la trasmissione; sul client (e sul server) compare una finestra.\nLa trasmissione resta bloccata finché non premi «Sblocca la trasmissione»: se hai chiuso la finestra, clic sulla\nbarra del ROS per riaprirla. Controlla antenna, cavi, accordatore e banda prima di sbloccare.\nLa protezione è attiva dall'installazione; si disattiva o si cambiano le soglie in Impostazioni › Radio (server),\nanche dal client quando è collegato. Funziona se la radio fornisce il ROS a Hamlib (livello SWR).	PERLINDUNGAN SWR\nServer membaca SWR radio saat memancar. Pada SWR 1,9 atau lebih bilah SWR berkedip\nmerah (peringatan). Pada SWR 2,5 atau lebih untuk dua pembacaan berturut-turut (sekitar satu detik) server melepas PTT, menghentikan\npesan WAV, CW dan audio ke radio serta memblokir pemancaran; di klien (dan di server) muncul jendela.\nPemancaran tetap diblokir sampai Anda menekan «Buka blokir pemancaran»: jika jendela sudah ditutup, klik\nbilah SWR untuk membukanya lagi. Sebelum membuka blokir periksa antena, kabel, tuner dan band.\nPerlindungan aktif sejak instalasi; dinonaktifkan atau ambangnya diubah di Pengaturan › Radio (server),\njuga dari klien saat terhubung. Berfungsi jika radio memberikan SWR ke Hamlib (level SWR).
+Protezione ROS (consigliata, attiva dall'installazione)	Perlindungan SWR (disarankan, aktif sejak instalasi)
+Prova	Coba
+Provo 	Coba 
+PTT\nPulsante «premi e tieni» o barra spaziatrice. Il server manda in trasmissione la radio con il metodo scelto:\nCAT, RTS, DTR, VOX o TCI. Per sicurezza il PTT si rilascia se il collegamento cade o la finestra perde il fuoco.\nLa spia RX/TX lampeggia di rosso quando la radio trasmette. Sotto il PTT una riga dice da quanto dura la\ntrasmissione e il tempo massimo, oppure perché la trasmissione non è permessa.	PTT\nTombol «tekan dan tahan» atau spasi. Server membuat radio memancar dengan metode yang dipilih:\nCAT, RTS, DTR, VOX atau TCI. Demi keamanan PTT lepas jika koneksi putus atau jendela kehilangan fokus.\nLampu RX/TX berkedip merah saat radio memancar. Selama PTT sebuah baris menunjukkan berapa lama\npemancaran telah berlangsung dan waktu maksimumnya, atau mengapa pemancaran tidak diizinkan.
+PTT (PREMI E TIENI)	PTT (TEKAN DAN TAHAN)
+PTT attivo, attendo 	PTT aktif, tunggu 
+PTT del programma sul server	PTT program di server
+PTT NON PERMESSO	PTT TIDAK DIIZINKAN
+PTT non riuscito: 	PTT gagal: 
+PTT verso la radio	PTT ke radio
+Pulisci	Bersihkan
+Pulsanti delle bande e passo di sintonia	Tombol band dan langkah penyetelan
+PUNCH da indirizzo nuovo 	PUNCH dari alamat baru 
+PUNCH ricevuto	PUNCH diterima
+PUNCH_ACK ricevuto	PUNCH_ACK diterima
+Punto d'incontro MQTT	Titik temu MQTT
+può trasmettere	boleh memancar
+Può trasmettere (altrimenti solo ascolto)	Boleh memancar (jika tidak, hanya-dengar)
+Quanto filtrare: con i segnali deboli un valore più basso lascia passare più segnale	Seberapa banyak disaring: dengan sinyal lemah nilai lebih rendah meloloskan lebih banyak sinyal
+questo PC	komputer ini
+Questo PC: IP-TRX-CTRL 	Komputer ini: IP-TRX-CTRL 
+RADIO (SOLO SERVER)	RADIO (HANYA SERVER)
+RADIO ICOM IN RETE (SERVER)	RADIO ICOM DI JARINGAN (SERVER)
+RADIO ICOM IN RETE (server, dalla 0.3.6)\nPer IC-7610, IC-9700, IC-705, IC-7300MK2, IC-905 e altre Icom con la rete: il server parla con la radio come\nRS-BA1 e wfview, senza cavi USB e senza un PC accanto alla radio. Sulla radio: Set › Network › Network Control ON\ne un utente in Network User1. Impostazioni › Radio Icom in rete (server): indirizzo della radio, porta 50001,\nutente e password (cifrata su questo PC). Poi: modello Hamlib della radio, PTT «CAT», scheda audio del server\n«Icom LAN · audio della radio» (ricezione e trasmissione a 8 kHz). Il CAT passa da rigctld collegato a un ponte\ninterno verso il flusso CI-V della radio. Protocollo dalle fonti di wfview (GPL 3) e kappanhang.\n  https://gitlab.com/eliggett/wfview   https://github.com/nonoo/kappanhang	RADIO ICOM DI JARINGAN (server, sejak 0.3.6)\nUntuk IC-7610, IC-9700, IC-705, IC-7300MK2, IC-905 dan Icom lain berjaringan: server berbicara dengan radio seperti\nRS-BA1 dan wfview, tanpa kabel USB dan tanpa komputer di samping radio. Di radio: Set › Network › Network Control ON\ndan satu pengguna di Network User1. Pengaturan › Radio Icom di jaringan (server): alamat radio, port 50001,\npengguna dan kata sandi (terenkripsi di komputer ini). Lalu: model Hamlib radio, PTT «CAT», kartu suara server\n«Icom LAN · audio radio» (terima dan pancar pada 8 kHz). CAT lewat rigctld yang terhubung ke jembatan\ninternal menuju stream CI-V radio. Protokol dari sumber wfview (GPL 3) dan kappanhang.\n  https://gitlab.com/eliggett/wfview   https://github.com/nonoo/kappanhang
+Radio Icom in rete: indirizzo non impostato (Impostazioni › Radio Icom in rete)	Radio Icom di jaringan: alamat belum ditentukan (Pengaturan › Radio Icom di jaringan)
+Radio Icom: serve una porta CI-V che Hamlib non usa, per esempio la seconda porta USB delle radio che la offrono come CI-V, impostata nel menu della radio. Indirizzo CI-V della radio in esadecimale (IC-7300 94, IC-705 A4, IC-9700 A2, IC-7610 98: controlla nel menu della radio). Il programma accende lo scopio e l'uscita dei dati della cascata (comandi CI-V 27 10 e 27 11). Con altre marche, per ora, il panadapter c'è solo via TCI.	Radio Icom: perlu port CI-V yang tidak dipakai Hamlib, misalnya port USB kedua pada radio yang menyediakannya sebagai CI-V, disetel di menu radio. Alamat CI-V radio dalam heksadesimal (IC-7300 94, IC-705 A4, IC-9700 A2, IC-7610 98: periksa di menu radio). Program menyalakan layar dan pengiriman data waterfall (perintah CI-V 27 10 dan 27 11). Dengan merek lain panadapter untuk sementara hanya lewat TCI.
+RADIO IN RETE (CLIENT DIRETTO)	RADIO DI JARINGAN (KLIEN LANGSUNG)
+RADIO IN RETE (COLLEGAMENTO DIRETTO)	RADIO DI JARINGAN (KONEKSI LANGSUNG)
+RADIO IN RETE · 	RADIO DI JARINGAN · 
+Radio in rete: 	Radio di jaringan: 
+Radio in rete: nome utente e password al massimo 	Radio di jaringan: nama pengguna dan kata sandi maksimum 
+Radio non configurata	Radio belum disetel
+Radio non configurata (Impostazioni)	Radio belum disetel (Pengaturan)
+RADIO REMOTA	RADIO JARAK JAUH
+RADIO · IN LOCALE · 	RADIO · LOKAL · 
+Radio: frequenza non ancora nota (la prende dal CAT)	Radio: frekuensi belum diketahui (datang lewat CAT)
+Radio: — (pitch non letto)	Radio: — (nada belum dibaca)
+RAGGIUNGIBILE	DAPAT DIJANGKAU
+raggiungibile	dapat dijangkau
+Rapporto per segnalare un problema	Laporan untuk melaporkan masalah
+RAPPORTO PER UN PROBLEMA E VERSIONE NUOVA (dalla 0.3.0)\nImpostazioni › Abbinamento e registri › «Rapporto per un problema…»: salva un file con versione, sistema,\nimpostazioni principali e gli ultimi registri, con gli indirizzi IP pubblici sostituiti da [IP-1], [IP-2]…; poi\n«Apri la pagina delle segnalazioni» apre le Issue su GitHub, dove si allega il file.\nAll'avvio e ogni 6 ore il programma chiede a GitHub l'ultima release (api.github.com, senza account).	LAPORAN GALAT DAN VERSI BARU (sejak 0.3.0)\nPengaturan › Pemasangan dan log › «Laporan galat…»: menyimpan berkas berisi versi, sistem,\npengaturan utama dan log terbaru, dengan alamat IP publik diganti [IP-1], [IP-2]…; lalu\n«Buka halaman laporan» membuka Issues di GitHub, tempat Anda melampirkan berkasnya.\nSaat mulai dan setiap 6 jam program menanyakan versi terbaru ke GitHub (api.github.com, tanpa akun).
+Rapporto per un problema…	Laporan galat…
+Registra	Catat
+Registra l'audio di ogni QSO aperto nel «Registro» (dal nominativo scritto fino a «Registra»)	Rekam audio setiap QSO yang dibuka di «Buku log» (dari callsign yang diketik sampai «Catat»)
+Registrazione non avviata: 	Rekaman tidak berjalan: 
+registrazioni WAV nella cartella «registrazioni»	Rekaman WAV di folder «registrazioni»
+Registro	Buku log
+REGISTRO DEI QSO	LOG QSO
+Registro dei QSO (ADIF e invio a GridTracker, JTAlert, Log4OM)	Log QSO (ADIF dan kirim ke GridTracker, JTAlert, Log4OM)
+REGISTRO DEI QSO (dalla 0.3.6)\nPulsante «Registro» in alto: nominativo, RST, locatore, nome, QTH e note; frequenza, banda, modo e orari arrivano\ndalla radio. «Registra» salva in registro.adi nella cartella delle impostazioni e, se attivo, manda il QSO ai\nprogrammi di log con il protocollo UDP di WSJT-X (messaggi «QSO Logged» e «Logged ADIF», porta 2237 di serie):\nGridTracker, JTAlert, Log4OM, N1MM, HRD e altri lo registrano come un QSO di WSJT-X. «Esporta ADIF…» salva un file\nper LoTW (TQSL), QRZ e Club Log. Impostazioni › Registro dei QSO: indirizzo, porta, il mio locatore.	LOG QSO (sejak 0.3.6)\nTombol «Buku log» di atas: callsign, RST, lokator, nama, QTH dan catatan; frekuensi, band, mode dan waktu\ndatang dari radio. «Catat» menyimpan di registro.adi di folder pengaturan dan, jika aktif, mengirim QSO ke\nprogram log dengan protokol UDP WSJT-X (pesan «QSO Logged» dan «Logged ADIF», port 2237 bawaan):\nGridTracker, JTAlert, Log4OM, N1MM, HRD dan lainnya mencatatnya seperti QSO dari WSJT-X. «Ekspor ADIF…» menyimpan berkas\nuntuk LoTW (TQSL), QRZ dan Club Log. Pengaturan › Log QSO: alamat, port, lokator saya.
+Registro esportato: 	Buku log diekspor: 
+Registro QSO	Log QSO
+registro verboso acceso	log rinci aktif
+Registro verboso per il debug (debug.log nella cartella dei dati: pacchetti delle radio in rete, CAT, TCI, statistiche dell'audio)	Log rinci untuk diagnosis (debug.log di folder data: paket radio jaringan, CAT, TCI, statistik audio)
+registro verboso spento	log rinci nonaktif
+registro… 	log… 
+Rete client	Jaringan klien
+RETE E AUDIO	JARINGAN DAN AUDIO
+Rete filtrata: chiedo al server porte 	Jaringan tersaring: saya minta port ke server 
+rete locale	jaringan lokal
+rete locale 	jaringan lokal 
+rete locale —	jaringan lokal —
+Rete server	Jaringan server
+Reti dei due PC	Jaringan kedua komputer
+ricerca del router: prima UPnP (2 tentativi da 8 s), poi NAT-PMP…	pencarian router: UPnP dulu (2 percobaan 8 d), lalu NAT-PMP…
+richiesta non valida	permintaan tidak valid
+Riduzione del rumore (Hamlib NR)	Peredam derau (Hamlib NR)
+Riduzione del rumore (NR)	Peredam derau (NR)
+Riduzione del rumore con la rete neurale HamNoise, addestrata su segnali HF: modello per la fonia in SSB/AM/FM e per il CW. Non agisce nei modi dati. Aggiunge circa 60 ms di ritardo.	Peredam derau dengan jaringan saraf HamNoise, dilatih dengan sinyal HF: satu model untuk fone di SSB/AM/FM dan satu untuk CW. Tidak berbuat apa-apa di mode digital. Menambah sekitar 60 ms latensi.
+RIGCTL programma digitale collegato (#	RIGCTL program digital terhubung (#
+RIGCTL programma digitale scollegato (#	RIGCTL program digital terputus (#
+rigctld esterno: indirizzo e porta	rigctld eksternal: alamat dan port
+Rileva	Kenali
+Rinomina	Ganti nama
+Riprova	Coba lagi
+risorse esaurite sul router	sumber daya router habis
+ritardo 	tunda 
+Ritardo fisso del tasto sul server (ms): assorbe i ritardi di internet	Tunda keying tetap di server (ms): menyerap jeda internet
+Ritardo PTT (ms)	Tunda PTT (ms)
+ROS	SWR
+Rotella del mouse su una cifra: cambia quella cifra	Roda tetikus pada digit: mengubah digit itu
+router con IP 	router dengan IP 
+router trovato (	router ditemukan (
+router trovato anche con 	router juga ditemukan dengan 
+router trovato con 	router ditemukan dengan 
+router UPnP non trovato: 	Router UPnP tidak ditemukan: 
+RST dato	RST diberikan
+RST ricevuto	RST diterima
+RUOLI\nServer = il PC collegato alla radio (audio, CAT con Hamlib o TCI, PTT).\nClient = il PC dell'operatore. «Inverti ruoli» scambia i ruoli tra i due PC collegati.	PERAN\nServer = komputer yang terhubung ke radio (audio, CAT dengan Hamlib atau TCI, PTT).\nKlien = komputer operator. «Tukar peran» menukar peran antara dua komputer yang terhubung.
+Ruoli invertiti: questo PC ora è il CLIENT.	Peran ditukar: komputer ini sekarang KLIEN.
+Ruoli invertiti: questo PC ora è il SERVER.	Peran ditukar: komputer ini sekarang SERVER.
+Ruolo di questo PC	Peran komputer ini
+RX · audio ricevuto	RX · audio diterima
+Salva	Simpan
+Salva copia i file scelti nella cartella WAV del programma.	Simpan menyalin berkas yang dipilih ke folder WAV program.
+Salva il rapporto	Simpan laporan
+Salva il rapporto…	Simpan laporan…
+Salva la frequenza e il modo attuali (in questo PC o sul server, comuni a tutti i client)	Simpan frekuensi dan mode saat ini (di komputer ini atau di server, dibagi semua klien)
+Salva la pagina «Trova il server»	Simpan halaman «Temukan server»
+Salva la pagina «Trova il server»…	Simpan halaman «Temukan server»…
+Salva memoria	Simpan memori
+Salvata. Copiala sul telefono o sul PC e aprila con il browser: chiede il codice fisso del server e trova l'indirizzo.	Tersimpan. Salin ke ponsel atau komputer dan buka dengan peramban: halaman akan meminta kode tetap server dan menemukan alamatnya.
+Salvato. Apri una segnalazione (Issue) su GitHub e allega il file.	Tersimpan. Buka laporan (Issue) di GitHub dan lampirkan berkasnya.
+Salva…	Simpan…
+Sblocca la trasmissione	Buka blokir pemancaran
+scaduto	kedaluwarsa
+Scambia punto e linea	Tukar titik dan garis
+scambio dei ruoli	pertukaran peran
+Scarico IP-TRX-CTRL 	Unduh IP-TRX-CTRL 
+Scegli i cavi in automatico	Pilih kabel otomatis
+scegli i due cavi nelle impostazioni	pilih kedua kabel di Pengaturan
+Scegli il file WAV per F	Pilih berkas WAV untuk F
+Scegli il ruolo di questo PC. I ruoli si possono invertire in seguito con «Inverti ruoli». Client diretto: questo PC comanda da solo una radio con la presa di rete (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705; Kenwood TS-890S), senza un server in mezzo.	Pilih peran komputer ini. Peran dapat ditukar nanti dengan «Tukar peran». Klien langsung: komputer ini sendiri mengendalikan radio dengan koneksi jaringan (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705; Kenwood TS-890S), tanpa server di tengah.
+Scegli prima il modello di radio.	Pilih model radio terlebih dulu.
+Scheda d'ingresso del server (audio della radio)	Kartu suara masukan server (audio radio)
+Scheda d'uscita del server (audio verso la radio)	Kartu suara keluaran server (audio ke radio)
+Schede audio del server	Kartu suara server
+SCHEDE AUDIO DEL SERVER\nIl client vede se le schede del server sono silenziate dal sistema operativo e può togliere il mute.\nDal riquadro «Schede audio del server» il client sceglie anche quali schede usa il server (ingresso = audio della\nradio, uscita = audio verso la radio): il server riavvia l'audio sulle schede nuove e, se non si aprono, torna a\nquelle di prima e lo segnala. La scelta resta salvata sul server.	KARTU SUARA SERVER\nKlien melihat apakah kartu server dibisukan oleh sistem operasi dan dapat membuka bisunya.\nDari kolom «Kartu suara server» klien juga memilih kartu yang dipakai server (masukan = audio\nradio, keluaran = audio ke radio): server memulai ulang audio di kartu baru dan, jika tidak terbuka, kembali ke\nyang sebelumnya dan memberi tahu. Pilihan tetap tersimpan di server.
+Schede audio del server non apribili (	Tidak dapat membuka kartu suara server (
+sconosciuto (un solo server STUN)	tidak diketahui (hanya satu server STUN)
+Scrivi due porte diverse tra 1024 e 65535: la prima per il controllo (TCP), la seconda per l'audio (TCP e UDP).	Ketik dua port berbeda antara 1024 dan 65535: yang pertama untuk kontrol (TCP), yang kedua untuk audio (TCP dan UDP).
+Scrivi il nome utente impostato nella radio (Network User1).	Ketik nama pengguna yang disetel di radio (Network User1).
+Scrivi il nominativo del corrispondente.	Ketik callsign lawan bicara.
+Scrivi il numero di 10 cifre che compare sul server (vale 10 minuti) oppure il codice fisso del server (12 cifre). Ogni server abbinato resta nell'elenco del client: dopo si sceglie da lì, senza numero.	Ketik nomor 10 digit yang tampil di server (berlaku 10 menit), atau kode tetap server (12 digit). Setiap server terpasang tetap di daftar klien: nanti Anda memilihnya di sana, tanpa nomor.
+Scrivi l'indirizzo della radio (quello che mostra il menu Network della radio).	Ketik alamat radio (yang ditampilkan menu Network radio).
+Scrivi la frequenza in Hz, per esempio 14025000.	Ketik frekuensi dalam Hz, misalnya 14025000.
+Scrivi una nota e premi Invio	Tulis catatan dan tekan Enter
+Se non è questo, UPnP è spento sul router: entra nella pagina del router (di solito 192.168.1.1 o 192.168.0.1), cerca la voce «UPnP» (spesso in Rete, NAT, Avanzate o Servizi) e attivala. Sul FRITZ!Box va abilitata anche per il singolo PC (Internet › Abilitazioni, «abilitazione porte automatica»).	Jika bukan ini, UPnP nonaktif di router: buka halaman router (biasanya 192.168.1.1 atau 192.168.0.1), cari item «UPnP» (sering di bawah Jaringan, NAT, Lanjutan atau Layanan) dan aktifkan. Di FRITZ!Box juga harus diizinkan untuk komputer terkait (Internet › Permit Access, «pembebasan port otomatis»).
+Se è la 0.2.0 mancano la scelta delle schede audio del server (0.2.1) e il collegamento sulla rete locale (0.2.2). Conviene aggiornarlo.	Jika itu 0.2.0, tidak ada pemilihan kartu suara server (0.2.1) dan koneksi di jaringan lokal (0.2.2). Sebaiknya perbarui.
+secondi	detik
+Sei in solo ascolto: trasmette 	Anda hanya mendengarkan · memancar: 
+sei in solo ascolto: trasmette 	Anda hanya mendengarkan · memancar: 
+SERVER\nla radio è collegata a questo PC	SERVER\nradio terhubung ke komputer ini
+Server (la radio è collegata qui)	Server (radio terhubung di sini)
+SERVER (STAZIONE RADIO)	SERVER (STASIUN RADIO)
+Server abbinati (il client si collega a uno per volta: si sceglie nella finestra principale)	Server terpasang (klien terhubung ke satu pada satu waktu: dipilih di jendela utama)
+Server abbinati: scegliendone un altro, il collegamento in corso si chiude	Server terpasang: memilih yang lain menutup koneksi saat ini
+Server non raggiungibile	Server tidak dapat dijangkau
+Server non raggiungibile · giro 	Server tidak dapat dijangkau · putaran 
+Server non raggiungibile, riprovo…	Server tidak dapat dijangkau, mencoba lagi…
+Server TCI	Server TCI
+SERVER TCI PER JTDX (CLIENT)	SERVER TCI UNTUK JTDX (KLIEN)
+Server TCI per JTDX, WSJT-X improved, MSHV e gli altri programmi TCI (CAT e audio senza cavi virtuali)	Server TCI untuk JTDX, WSJT-X improved, MSHV dan program TCI lain (CAT dan audio tanpa kabel virtual)
+Servono quando il router non apre le porte da solo (UPnP spento, doppio NAT, ripetitore o nodo mesh che risponde al posto del router): inoltra sul router principale queste due porte verso questo PC, stesso numero dentro e fuori, poi premi «Usa queste porte». 	Diperlukan saat router tidak membuka port sendiri (UPnP nonaktif, NAT ganda, repeater atau node mesh yang menjawab menggantikan router): teruskan kedua port ini di router utama ke komputer ini, nomor sama di dalam dan di luar, lalu tekan «Gunakan port ini». 
+Sessione con la radio interrotta, riapro…	Sesi dengan radio terputus, membuka ulang…
+Si attiva sul server. Da qui puoi salvare la pagina «Trova il server» da tenere sul telefono o su un altro PC.	Diaktifkan di server. Dari sini Anda dapat menyimpan halaman «Temukan server» untuk dibawa di ponsel atau komputer lain.
+SICUREZZA DELLA 0.3.8\n- Broker cifrati: il collegamento ai broker usa TLS (broker.hivemq.com:8883, test.mosquitto.org:8886,\n  broker.emqx.io:8883) con il certificato verificato dalle autorità del sistema; se una rete o un PC vecchio non ci\n  riescono si torna da soli alla 1883. I programmi in chiaro e quelli cifrati si trovano lo stesso.\n- Segretezza futura: tra due programmi 0.3.8 ogni sessione ha chiavi effimere (ECDH P-256) oltre alla chiave\n  dell'abbinamento; chi la rubasse un giorno non potrebbe decifrare il traffico registrato prima. Con le versioni\n  precedenti resta l'handshake di prima.\n- Codici: oltre al blocco per indirizzo, dopo 30 codici sbagliati in 10 minuti da qualunque indirizzo abbinamenti\n  e accessi dal browser si sospendono per 15 minuti; i client già abbinati si collegano normalmente.	KEAMANAN DI 0.3.8\n- Broker terenkripsi: koneksi ke broker memakai TLS (broker.hivemq.com:8883, test.mosquitto.org:8886,\n  broker.emqx.io:8883) dengan sertifikat yang diverifikasi oleh penerbit sistem; jika jaringan atau komputer lama\n  tidak mendukungnya, kembali sendiri ke 1883. Program terenkripsi dan tidak terenkripsi tetap saling menemukan.\n- Kerahasiaan maju: antara dua program 0.3.8 setiap sesi punya kunci sementara (ECDH P-256) di samping\n  kunci pemasangan; siapa pun yang suatu hari mencurinya tidak dapat mendekripsi lalu lintas yang direkam sebelumnya. Dengan versi\n  lama tetap jabat tangan sebelumnya.\n- Kode: selain blokir per alamat, pemasangan dan akses dari peramban diblokir 15 menit setelah 30 kode salah\n  dalam 10 menit dari alamat mana pun; klien yang sudah terpasang tetap terhubung seperti biasa.
+SICUREZZA IN TRASMISSIONE	KEAMANAN PEMANCARAN
+SICUREZZA IN TRASMISSIONE (SERVER)	KEAMANAN PEMANCARAN (SERVER)
+SICUREZZA IN TRASMISSIONE (server, dalla 0.3.0)\nImpostazioni › Sicurezza in trasmissione (server), valgono per tutti i client:\n- Tempo massimo di una trasmissione (attivo, 180 s; da 30 a 600): allo scadere il PTT si toglie e resta tolto\n  finché non lo rilasci. 15 secondi prima la riga sotto il PTT diventa rossa.\n- Niente cambi di frequenza, modo, filtro, VFO B e split mentre la radio trasmette (attivo).\n- Precedenza a chi è alla radio (attiva, 3 minuti; da 1 a 30): se la radio trasmette senza che il programma l'abbia\n  comandata, o se si preme il PTT del programma sul server, il client non trasmette per quei minuti. Sul server un\n  clic sulla riga sotto il PTT toglie il blocco. Serve una radio che dica via CAT quando trasmette.\n- Solo ascolto: in Impostazioni › Abbinamento il server sceglie per ogni client «Può trasmettere» o no. Chi si\n  abbina con il codice fisso parte in solo ascolto (opzione attiva di serie).	KEAMANAN PEMANCARAN (server, sejak 0.3.0)\nPengaturan › Keamanan pemancaran (server), berlaku untuk semua klien:\n- Waktu maksimum satu pemancaran (aktif, 180 d; dari 30 sampai 600): saat habis PTT lepas dan tetap lepas\n  sampai Anda melepasnya. 15 detik sebelumnya baris di bawah PTT menjadi merah.\n- Tidak ada perubahan frekuensi, mode, filter, VFO B dan split saat radio memancar (aktif).\n- Prioritas bagi yang di radio (aktif, 3 menit; dari 1 sampai 30): jika radio memancar tanpa\n  dinyalakan program, atau PTT program ditekan di server, klien tidak memancar selama menit itu. Di server\n  klik pada baris di bawah PTT membuka blokir. Perlu radio yang melapor lewat CAT saat memancar.\n- Hanya-dengar: di Pengaturan › Pemasangan server memilih untuk setiap klien «Boleh memancar» atau tidak. Yang\n  memasangkan dengan kode tetap mulai hanya-dengar (opsi aktif bawaan).
+simmetrico (porte 	simetris (port 
+SINTONIA CON LA ROTELLA\nMouse su una cifra della QRG (VFO A o VFO B) e rotella: quella cifra sale o scende di uno, con riporto sulle\ncifre a sinistra (sulle centinaia di Hz un passo = 100 Hz, sui kHz = 1 kHz…). La radio riceve la frequenza\nmentre giri; il numero mostrato è quello scelto finché la radio non conferma.	PENYETELAN DENGAN RODA\nTetikus pada digit frekuensi (VFO A atau VFO B) dan roda: digit itu naik atau turun satu, dengan bawaan ke\ndigit di kiri (pada ratusan Hz satu langkah = 100 Hz, pada kHz = 1 kHz…). Radio menerima frekuensi\nsambil Anda memutar; angka yang ditampilkan adalah pilihan Anda sampai radio mengonfirmasi.
+SkyRoof chiara	SkyRoof terang
+SkyRoof classica	SkyRoof klasik
+SkyRoof fuoco	SkyRoof api
+SkyRoof spettro	SkyRoof spektrum
+SkyRoof verde	SkyRoof hijau
+SkyRoof viola	SkyRoof ungu
+Soglia	Ambang
+Soglie e attivazione: Impostazioni › Radio (server) › Protezione ROS. Ogni blocco è scritto in sessioni.log.	Ambang dan aktivasi: Pengaturan › Radio (server) › Perlindungan SWR. Setiap blokir ditulis di sessioni.log.
+solo ascolto	hanya-dengar
+Sopra la soglia di avviso la barra del ROS lampeggia; sopra la soglia di blocco, per due letture di fila, il PTT si toglie, i messaggi e il CW si fermano e la trasmissione resta bloccata finché l'operatore non la sblocca dalla finestra che compare sul client (e qui).	Di atas ambang peringatan bilah SWR berkedip; di atas ambang blokir PTT lepas pada dua pembacaan berturut-turut, pesan dan CW berhenti, dan pemancaran tetap diblokir sampai operator membukanya di jendela yang muncul di klien (dan di sini).
+spento	nonaktif
+spento (Impostazioni › Panadapter)	nonaktif (Pengaturan › Panadapter)
+spento nelle Impostazioni	nonaktif di Pengaturan
+SPLIT\nVFO B = VFO A + offset, da −50 a +50 kHz; passo 1 kHz in fonia, 0,1 kHz in CW.	SPLIT\nVFO B = VFO A + pergeseran, dari −50 sampai +50 kHz; langkah 1 kHz di fone, 0,1 kHz di CW.
+SPLIT attivo · RX su VFO A, TX su VFO B	SPLIT aktif · RX di VFO A, TX di VFO B
+Squelch vocale	Squelch suara
+Squelch vocale in SSB, AM e FM: apre solo con la voce, non con portanti o scariche	Squelch suara di SSB, AM dan FM: hanya terbuka pada ucapan, bukan pada carrier atau derau
+statistiche audio: pacchetti ricevuti 	statistik audio: paket diterima 
+Stato	Status
+stato sconosciuto	status tidak diketahui
+STAZIONE	STASIUN
+stessa porta per PTT e CW: CW su 	port sama untuk PTT dan CW: CW di 
+Sto cercando il router: attendi qualche secondo.	Mencari router: tunggu beberapa detik.
+STRUMENTI	METER
+Strumento ALC	Meter ALC
+Su di un passo	Satu langkah naik
+Su Windows serve una coppia di porte virtuali com0com (per esempio COM10 e COM11): qui scegli una delle due, nel programma di log l'altra come porta del WinKeyer.	Di Windows perlu sepasang port virtual com0com (misalnya COM10 dan COM11): pilih satu di sini dan yang lain di program log sebagai port WinKeyer.
+Sul server (comune a tutti i client)	Di server (dibagi semua klien)
+Tasti globali non disponibili senza X11 (Wayland)	Pintasan global tidak tersedia tanpa X11 (Wayland)
+Tasti globali non disponibili: 	Pintasan global tidak tersedia: 
+tasto CW manuale	key CW manual
+Tasto CW manuale: sul server imposta l'invio CW su una linea DTR o RTS	Key CW manual: setel pengiriman CW di server pada jalur DTR atau RTS
+TASTO CW USB E MIDI	KEY CW USB DAN MIDI
+TASTO CW USB E MIDI (client, dalla 0.3.6)\nImpostazioni › Tasto CW USB e MIDI. Modo tastiera (VBand, Vail e simili): Ctrl sinistro = punto, Ctrl destro =\nlinea. Manipolatore iambico modo A o B, oppure tasto verticale; velocità 5-60 WPM, scambio punto/linea, tono di\nascolto sul PC al pitch CW. MIDI (Vail in modo MIDI, TinyMIDI): Do = verticale, Do# = punto, Re = linea; Windows\ne Linux (gruppo «audio»), non sul Mac. Il manipolatore è sul client e manda i tempi del tasto al server, che li\nripete con il ritardo fisso del tasto CW. Nella pagina web: Impostazioni › Tasto CW (tastiera; MIDI con Chrome/Edge).	KEY CW USB DAN MIDI (klien, sejak 0.3.6)\nPengaturan › Key CW USB dan MIDI. Mode papan ketik (VBand, Vail dan sejenisnya): Ctrl kiri = titik, Ctrl kanan =\ngaris. Key iambic mode A atau B, atau straight key; kecepatan 5-60 WPM, tukar titik/garis, nada\nmonitor di komputer dengan nada CW. MIDI (Vail mode MIDI, TinyMIDI): C = straight, C# = titik, D = garis; Windows\ndan Linux (grup «audio»), tidak di Mac. Key ada di klien dan mengirim waktu keying ke server, yang\nmengulangnya dengan tunda tetap key CW. Di halaman web: Pengaturan › Key CW (papan ketik; MIDI dengan Chrome/Edge).
+Tasto MIDI (Vail in modo MIDI, TinyMIDI): nota Do = verticale, Do# = punto, Re = linea	Key MIDI (Vail mode MIDI, TinyMIDI): nada C = straight, C# = titik, D = garis
+Tasto MIDI non disponibile: 	Key MIDI tidak tersedia: 
+Tasto su linea DTR	Keying di jalur DTR
+Tasto su linea RTS	Keying di jalur RTS
+tasto su porta seriale	keying di port serial
+Tasto USB in modo tastiera (VBand, Vail): Ctrl sinistro = punto, Ctrl destro = linea	Key USB dalam mode papan ketik (VBand, Vail): Ctrl kiri = titik, Ctrl kanan = garis
+Tasto verticale	Straight key
+Tavolozze di SkyRoof (VE3NEA) o quella originale; valgono anche per il panadapter.	Palet SkyRoof (VE3NEA) atau yang asli; juga berlaku untuk panadapter.
+TCI (ExpertSDR, Thetis e altri SDR)	TCI (ExpertSDR, Thetis dan SDR lain)
+TCI non collegato	TCI tidak terhubung
+TCI · audio della radio	TCI · audio radio
+TCI · flusso IQ	TCI · stream IQ
+TCI: collegamento in corso	TCI: menghubungkan
+Tempo massimo (da 30 a 600 s): conta le trasmissioni comandate dal programma (PTT, messaggi, tasto CW su linea seriale, programmi digitali); allo scadere il PTT si toglie e resta tolto finché l'operatore non lo rilascia. Precedenza: se la radio trasmette senza che il programma l'abbia comandata (microfono o PTT della radio), o se si preme il PTT di questo programma sul server, la trasmissione del client si blocca per i minuti scelti (da 1 a 30); funziona con le radio che dicono via CAT quando sono in trasmissione. Il blocco si toglie prima con un clic sulla riga sotto il PTT.	Waktu maksimum (dari 30 sampai 600 d): menghitung pemancaran yang dinyalakan program (PTT, pesan, key CW di jalur serial, program digital); saat habis PTT lepas dan tetap lepas sampai operator melepasnya. Prioritas: jika radio memancar tanpa dinyalakan program (mikrofon atau PTT radio), atau PTT program ini ditekan di server, pemancaran klien diblokir selama menit yang dipilih (dari 1 sampai 30); berfungsi dengan radio yang melapor lewat CAT saat memancar. Blokir dapat dibuka lebih awal dengan klik pada baris di bawah PTT.
+Tempo massimo di trasmissione (	Waktu pemancaran maksimum (
+Tempo massimo di trasmissione raggiunto: rilascia il PTT per trasmettere di nuovo.	Waktu pemancaran maksimum tercapai: lepaskan PTT untuk memancar lagi.
+Tempo massimo di trasmissione, blocco dei cambi di frequenza in trasmissione, precedenza a chi è alla radio e solo ascolto si impostano sul server: valgono per tutti i client.	Waktu pemancaran maksimum, blokir perubahan frekuensi saat memancar, prioritas bagi yang di radio dan hanya-dengar disetel di server: berlaku untuk semua klien.
+Tempo massimo di una trasmissione	Waktu maksimum satu pemancaran
+tentativo 	percobaan 
+tenuta dello squelch	waktu tahan squelch
+Testo da trasmettere	Teks yang dikirim
+Togli accesso	Cabut akses
+Togli dall'elenco	Hapus dari daftar
+Togli il mute da solo	Buka bisu otomatis
+Togli mute	Buka bisu
+Toglie i blocchi del firewall di Windows per questo programma (anche quelli creati premendo «Annulla» alla prima richiesta di Windows) e consente le connessioni in arrivo su tutte le reti. Chiede la conferma di amministratore.	Menghapus blokir firewall Windows untuk program ini (termasuk yang timbul karena menekan «Batal» pada pertanyaan pertama Windows) dan mengizinkan koneksi masuk di semua jaringan. Meminta konfirmasi administrator.
+Tolgo il blocco della trasmissione remota? Il client potrà trasmettere subito.	Buka blokir pemancaran jarak jauh? Klien akan dapat langsung memancar.
+Tolgo l'accesso a «	Saya mencabut akses «
+Tolgo «	Saya menghapus «
+Tono di ascolto qui (al pitch CW del programma)	Nada monitor di sini (dengan nada CW program)
+Trasmissione bloccata per ROS alto: testo CW non inviato	Pemancaran diblokir karena SWR tinggi: teks CW tidak terkirim
+Trasmissione bloccata: ROS 	Pemancaran diblokir: SWR 
+trasmissione dalla radio	pemancaran dari radio
+Trasmissione del client bloccata per 	Pemancaran klien diblokir selama 
+Trasmissione non permessa: 	Pemancaran tidak diizinkan: 
+Trasmissione sbloccata.	Pemancaran dibuka.
+Trasmissione sbloccata: controlla antenna e cavi prima di trasmettere	Pemancaran dibuka: periksa antena dan kabel sebelum memancar
+Troppi codici sbagliati (	Terlalu banyak kode salah (
+Troppi tentativi sbagliati: riprova tra qualche minuto.	Terlalu banyak percobaan salah: coba lagi dalam beberapa menit.
+Trovata su 	Ditemukan di 
+Trovati 	Ditemukan 
+trovato il router giusto con UPnP · IP esterno dichiarato: 	menemukan router yang benar dengan UPnP · IP eksternal dinyatakan: 
+Trovato un cavo virtuale: funziona in semi-duplex (ricezione e trasmissione si alternano sullo stesso cavo).	Ditemukan satu kabel virtual: bekerja half duplex (terima dan pancar bergantian di kabel yang sama).
+TX e RX su VFO A	TX dan RX di VFO A
+TX · audio inviato	TX · audio dikirim
+TX · MESSAGGIO	TX · PESAN
+UDP bloccato o STUN non raggiungibile	UDP diblokir atau STUN tidak dapat dijangkau
+ULTIMI QSO	QSO TERAKHIR
+Un client in solo ascolto non può cambiare la protezione ROS.	Klien hanya-dengar tidak dapat mengubah perlindungan SWR.
+Un client in solo ascolto non può chiedere lo scambio dei ruoli.	Klien hanya-dengar tidak dapat meminta pertukaran peran.
+Un client in solo ascolto non può sbloccare la trasmissione.	Klien hanya-dengar tidak dapat membuka blokir pemancaran.
+UPnP attivo (	UPnP aktif (
+UPnP attivo sul router (	UPnP aktif di router (
+UPnP da un apparecchio della rete (	UPnP dari perangkat di jaringan (
+UPNP E LED\nAll'avvio (server e client) una finestra dice se il router ha UPnP attivo e, se manca, la causa probabile e cosa\nfare. Il LED «UPnP» in alto è verde lampeggiante finché il router risponde (controllo ogni 60 s), rosso se manca,\ngrigio durante la ricerca. Clic sul LED per riaprire la finestra.	UPNP DAN LAMPU\nSaat mulai (server dan klien) sebuah jendela menunjukkan apakah router punya UPnP aktif dan, jika tidak, kemungkinan penyebab dan apa\nyang harus dilakukan. Lampu «UPnP» di atas berkedip hijau selama router menjawab (pemeriksaan setiap 60 d), merah jika tidak ada,\nabu-abu saat pencarian. Klik lampu untuk membuka jendela lagi.
+UPnP era attivo ma il router ha smesso di rispondere.\n\n	UPnP tadinya aktif tetapi router berhenti menjawab.\n\n
+UPnP non disponibile · 	UPnP tidak tersedia · 
+UPnP non disponibile: 	UPnP tidak tersedia: 
+UPnP non risponde: provo NAT-PMP	UPnP tidak menjawab: mencoba NAT-PMP
+UPnP non trovato sul router (	UPnP tidak ditemukan di router (
+UPnP non trovato sul router: clic per i dettagli	UPnP tidak ditemukan di router: klik untuk rincian
+UPnP solo su un altro apparecchio della rete (	UPnP hanya di perangkat lain di jaringan (
+UPnP sul router: ricerca in corso	UPnP di router: mencari
+UPnP: ricerca in corso	UPnP: mencari
+UPnP: tentativo 	UPnP: percobaan 
+Usa programmi digitali (WSJT-X, JTDX, JS8Call, fldigi…) con questo client	Gunakan program digital (WSJT-X, JTDX, JS8Call, fldigi…) dengan klien ini
+Usa queste porte	Gunakan port ini
+Usa un rigctld esterno già avviato	Gunakan rigctld eksternal yang sudah berjalan
+Uscita: verso l'ingresso TX della radio	Keluaran: ke masukan TX radio
+Utente	Pengguna
+utente	pengguna
+Vai	Pergi
+Variabili: {MYCALL} mio nominativo · {CALL} corrispondente · {NR} numero progressivo · {RST} rapporto. Prova = ascolto in sidetone locale, senza trasmettere. In trasmissione il testo è inviato con il keyer interno della radio (send_morse).	Variabel: {MYCALL} callsign saya · {CALL} lawan bicara · {NR} nomor urut · {RST} laporan. Coba = dengarkan dengan nada monitor lokal, tanpa memancar. Saat memancar teks dikirim dengan keyer bawaan radio (send_morse).
+Velocità	Kecepatan
+velocità	kecepatan
+Velocità RX	Kecepatan RX
+Velocità TX	Kecepatan TX
+Verde	Hijau
+verde	hijau
+verifico IPv4 / IPv6…	memeriksa IPv4 / IPv6…
+versione non supportata	versi tidak didukung
+VERSIONI COMPATIBILI\nServer e client devono avere versioni dello stesso «protocollo». La versione di questo PC è nella finestra «Informazioni e licenze».\n  Versioni          Protocollo   Compatibili con\n  0.1.0 – 0.1.3     1            solo 0.1.x\n  0.2.0 – 0.2.8     2            tutte le 0.2.x\n  0.3.0 - 0.4.0     3            solo 0.3.x (numero a 10 cifre, codice fisso, più client, sicurezza TX, panadapter; 0.3.1 browser;\n                                 0.3.2 aggiornamenti automatici)\nDentro la serie 0.2 alcune funzioni servono su tutti e due i PC:\n  scelta delle schede audio del server dal client ......... 0.2.1 o successiva\n  server senza UPnP e collegamento sulla rete locale ...... 0.2.2 o successiva\n  scambio della versione e controllo automatico ........... 0.2.3 o successiva\n  porte in uscita del client comunicate al server ......... 0.2.4 o successiva\n  protezione ROS (avviso e blocco della trasmissione) ..... 0.2.4 o successiva\n  CAT e audio del server via TCI ......................... 0.2.5 sul server\n  ciclo delle porte anche nell'abbinamento ............... 0.2.7 su entrambi i PC\n  numero a 10 cifre ed elenco dei server sul client ....... 0.3.0 su entrambi i PC\n  più client sul server e codice fisso del server ......... 0.3.0 su entrambi i PC\n  sicurezza in trasmissione, comandi radio, panadapter .... 0.3.0 su entrambi i PC\n  accesso dal browser (pagina web HTTPS) .................. 0.3.1 sul server\n  aggiornamenti automatici ............................... 0.3.2 su ciascun PC (ognuno si aggiorna per sé)\nDalla 0.2.3 i due PC si scambiano la versione (sul broker MQTT durante l'abbinamento e all'inizio di ogni\ncollegamento). Se il protocollo è diverso l'abbinamento si ferma e compare una finestra; se l'altro PC è\npiù vecchio compare un avviso. La versione dell'altro PC si vede nella riga della sua rete.	VERSI KOMPATIBEL\nServer dan klien harus punya versi dengan «protokol» yang sama. Versi komputer ini ada di jendela «Tentang dan lisensi».\n  Versi             Protokol     Kompatibel dengan\n  0.1.0 – 0.1.3     1            hanya 0.1.x\n  0.2.0 – 0.2.8     2            semua 0.2.x\n  0.3.0 - 0.4.0     3            hanya 0.3.x (nomor 10 digit, kode tetap, banyak klien, keamanan pemancaran, panadapter; 0.3.1 peramban;\n                                 0.3.2 pembaruan otomatis)\nDalam seri 0.2 beberapa fitur diperlukan di kedua komputer:\n  pemilihan kartu suara server dari klien .... 0.2.1 atau lebih baru\n  server tanpa UPnP dan koneksi jaringan lokal 0.2.2 atau lebih baru\n  pertukaran versi dan pemeriksaan otomatis .. 0.2.3 atau lebih baru\n  port keluar klien dilaporkan ke server ..... 0.2.4 atau lebih baru\n  perlindungan SWR (peringatan dan blokir) ... 0.2.4 atau lebih baru\n  CAT dan audio server lewat TCI ............. 0.2.5 di server\n  siklus port juga saat pemasangan ........... 0.2.7 di kedua komputer\n  nomor 10 digit dan daftar server di klien .. 0.3.0 di kedua komputer\n  banyak klien di server dan kode tetap ...... 0.3.0 di kedua komputer\n  keamanan pemancaran, perintah radio, panadapter 0.3.0 di kedua komputer\n  akses dari peramban (halaman web HTTPS) .... 0.3.1 di server\n  pembaruan otomatis ......................... 0.3.2 di setiap komputer (masing-masing memperbarui diri)\nSejak 0.2.3 kedua komputer bertukar versi (lewat broker MQTT saat pemasangan dan di awal setiap\nkoneksi). Jika protokolnya berbeda pemasangan berhenti dan muncul jendela; jika komputer lain\nlebih lama, muncul peringatan. Versi komputer lain terlihat di baris jaringannya.
+Versioni non compatibili	Versi tidak kompatibel
+verso il programma: 	ke program: 
+Viola	Ungu
+viola	ungu
+virtuale	virtual
+VOICE KEYER · 8 messaggi WAV	KEY SUARA · 8 pesan WAV
+Vol. ingr.	Vol. masuk
+Vol. usc.	Vol. keluar
+VOX (nessun comando)	VOX (tanpa perintah)
+VOX (si accende solo con il pulsante «VOX» accanto al PTT del client, ed è spento a ogni avvio): soglia in dBFS sul microfono (più bassa = più sensibile, di solito tra -40 e -25) e tenuta in millisecondi dopo l'ultima parola. Serve la cuffia: con l'altoparlante il VOX si accenderebbe con l'audio della radio (il programma prova a riconoscerlo e lo ignora). Opus: banda dell'audio compresso in ciascun verso; 16 kbit/s va bene quasi sempre, 8 kbit/s per il telefono in giro, 24-32 per la musica dei net.	VOX (hanya diaktifkan dengan tombol «VOX» di samping PTT klien dan mati setiap kali mulai): ambang dalam dBFS pada mikrofon (lebih rendah = lebih peka, biasanya antara -40 dan -25) dan waktu tahan dalam milidetik setelah kata terakhir. Perlu headphone: dengan speaker VOX akan menyala oleh audio radio (program mencoba mengenali dan mengabaikannya). Opus: bandwidth audio terkompresi di setiap arah; 16 kbit/s hampir selalu cukup, 8 kbit/s untuk ponsel saat bepergian, 24-32 untuk musik di putaran.
+VOX, SQUELCH VOCALE E REGISTRAZIONE	VOX, SQUELCH SUARA DAN REKAMAN
+VOX: soglia	VOX: ambang
+Vuoi chiedere al peer di invertire i ruoli? Il server diventerà client e viceversa.	Minta lawan bicara bertukar peran? Server menjadi klien dan sebaliknya.
+WEB porta 	Port WEB 
+Windows nega l'accesso al microfono: sbloccalo in Impostazioni › Privacy › Microfono sul server.	Windows menolak akses ke mikrofon: izinkan di server di Pengaturan › Privasi › Mikrofon.
+WinKeyer non avviato: 	WinKeyer tidak berjalan: 
+WINKEYER PER I PROGRAMMI DI LOG (CLIENT)	WINKEYER UNTUK PROGRAM LOG (KLIEN)
+WinKeyer per i programmi di log (N1MM, DXLog, TR4W, Win-Test, QLog…): il CW che mandano parte dalla radio	WinKeyer untuk program log (N1MM, DXLog, TR4W, Win-Test, QLog…): CW yang mereka kirim keluar dari radio
+«Aggiorna adesso» la installa e riavvia il programma.	«Perbarui sekarang» memasangnya dan memulai ulang program.
+«Porta al pitch» sposta il VFO A perché questo segnale cada sul pitch del decodificatore principale.	«Ke nada» menggeser VFO A agar sinyal ini jatuh pada nada dekoder utama.
+«virtuale» crea una porta seriale finta: nel programma di log indica come porta del WinKeyer il percorso «winkeyer» nella cartella delle impostazioni (	«virtual» membuat port serial simulasi: di program log tentukan sebagai port WinKeyer jalur «winkeyer» di folder pengaturan (
+»  · Esc interrompe	»  · Esc menghentikan
+» dall'elenco e cancello la sua chiave? Per usarlo di nuovo servirà un nuovo numero di abbinamento.	» dari daftar dan menghapus kuncinya? Untuk memakainya lagi perlu nomor pemasangan baru.
+» e come PTT «CAT». Non serve la porta seriale. La password resta cifrata su questo PC.	» dan sebagai PTT «CAT». Port serial tidak diperlukan. Kata sandi tetap terenkripsi di komputer ini.
+» e mi collego a «	» dan menghubungkan ke «
+» non si legge: abbinalo di nuovo.	» tidak terbaca: pasangkan ulang.
+», uscita «	», keluaran «
+»? Cancello la sua chiave: non potrà più collegarsi	»? Saya hapus kuncinya: ia tidak akan bisa terhubung lagi
+È disponibile IP-TRX-CTRL 	Tersedia: IP-TRX-CTRL 
+■ Ferma	■ Berhenti
+▶ inviato · ◀ ricevuto	▶ dikirim · ◀ diterima
+● Registra	● Rekam
+Lingua dell'interfaccia. Le scritte non ancora tradotte si vedono in inglese (in italiano per l'inglese). Cambia al riavvio del programma.	Bahasa antarmuka. Teks yang belum diterjemahkan ditampilkan dalam bahasa Inggris. Perubahan berlaku saat program dimulai ulang.
+Ingr.	Masuk
+Porta 	Port 
+Motivo: 	Alasan: 
+Stato: 	Status: 
+Nominativo: 	Callsign: 
+Memoria: 	Memori: 

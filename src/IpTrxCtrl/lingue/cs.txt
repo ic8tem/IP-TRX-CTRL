@@ -1,0 +1,1133 @@
+# IP-TRX-CTRL - Čeština (cs) translation of the user interface. UTF-8. Same method as YA-NEC.
+# One entry per line: <Italian key><TAB><translation>. Keys are listed in chiavi.txt (same folder).
+# In both columns the two characters \n mean a line break. Keep the placeholders {MYCALL}, {CALL}, {NR}, {RST}.
+# Keys that start or end with a space or punctuation are pieces of longer sentences: keep those spaces.
+# Lines starting with # are comments. Missing entries are shown in English.
+\n\nIn alternativa: attivare UPnP sul router principale, mettere in DMZ il PC 	\n\nPřípadně: zapni UPnP v hlavním routeru, dej tento počítač do DMZ 
+\n\nPorte da aprire sul router principale verso questo PC (	\n\nPorty, které je třeba v hlavním routeru přesměrovat na tento počítač (
+\n\nQueste porte cambiano a ogni avvio: per inoltrarle a mano scegline due fisse in Impostazioni › PORTE APERTE SUL ROUTER.	\n\nTyto porty se mění při každém spuštění: chceš-li je přesměrovat ručně, vyber dva pevné v Nastavení › PORTY OTEVŘENÉ V ROUTERU.
+\n\nSono le porte che hai scelto: controlla che l'inoltro sul router punti a questo PC.	\n\nTo jsou porty, které jsi vybral: zkontroluj, že přesměrování v routeru míří na tento počítač.
+\nIP pubblico 	\nVeřejná IP 
+\nRete di questo PC: 	\nSíť tohoto počítače: 
+  (si gestisce nelle Impostazioni)	  (spravováno v Nastavení)
+  HELLO cifrato	  šifrovaný HELLO
+  · in coda: 	  · ve frontě: 
+ (aperte anche con UPnP)	 (otevřen i přes UPnP)
+ (atteso: il server ha verificato che da internet non si entra)	 (očekáváno: server ověřil, že z internetu se nikdo nedostane dovnitř)
+ (funziona con DMZ, inoltro manuale sul router o sulla stessa rete locale)	 (funguje s DMZ, ručním přesměrováním v routeru nebo ve stejné místní síti)
+ (inoltro manuale sul router)	 (ruční přesměrování v routeru)
+ (molti router non permettono di rientrare dal proprio IP pubblico)	 (mnoho routerů nedovolí vrátit se dovnitř přes vlastní veřejnou IP)
+ (normale se questo PC non è sulla rete di casa del server)	 (normální, pokud tento počítač není v domácí síti serveru)
+ (pedale / tasto) non apribile: 	 (pedál / klíč) nelze otevřít: 
+ (porta del PC 	 (port počítače 
+ (prima 	 (před 
+ (protocollo 	 (protokol 
+ (questa è la 	 (je to 
+ (serve DMZ o inoltro manuale)	 (vyžaduje DMZ nebo ruční přesměrování)
+ (soglia di blocco 	 (práh blokování 
+ (sorgente 	 (zdroj 
+ (spesso è l'IP condiviso dell'operatore, CGNAT).	 (často sdílená IP poskytovatele, CGNAT).
+ (tentativo 	 (pokus 
+ (una porta nuova per lato a ogni giro)…	 (v každém kole nový port na obou stranách)…
+ (vale in rete locale, con DMZ o inoltro manuale)	 (platí v místní síti, s DMZ nebo ručním přesměrováním)
+ (vale in rete locale, con DMZ o inoltro manuale; da fuori serve il collegamento inverso)	 (platí v místní síti, s DMZ nebo ručním přesměrováním; zvenku je potřeba zpětné spojení)
+ aperta sul router	 otevřen v routeru
+ aperta sul router con 	 otevřen v routeru s 
+ aperta sul router verso la porta 	 otevřen v routeru na port 
+ broker ok	 broker OK
+ broker. Impronta del certificato: 	 broker. Otisk certifikátu: 
+ caratteri, come nel menu della radio (Icom Network User 16, Kenwood KNS 32).	 znaků, jako v menu stanice (Icom Network User 16, Kenwood KNS 32).
+ CAT tramite rigctld con il modello Hamlib scelto sopra (vuoto: quello della radio riconosciuta). Salva, riapri le Impostazioni e come scheda audio del server scegli «	 CAT přes rigctld s výše vybraným modelem Hamlib (prázdné: rozpoznané stanice). Ulož, znovu otevři Nastavení a jako zvukovou kartu serveru vyber «
+ cavi virtuali: usa un cavo per direzione.	 virtuální kabely: použij jeden kabel pro každý směr.
+ chiede di invertire i ruoli. Accetti?	 žádá o výměnu rolí. Souhlasíš?
+ chiusa sul router	 zavřen v routeru
+ cifre, o 	 číslic, nebo 
+ client abbinati	 spárovaní klienti
+ collegato	 připojeno
+ collegato con TLS (certificato verificato)	 připojeno přes TLS (certifikát ověřen)
+ collegato, attendo lo stato della radio	 připojeno, čekám na stav stanice
+ con 	 s 
+ con il protocollo UDP di WSJT-X (GridTracker, JTAlert, Log4OM, N1MM…). Si cambia in Impostazioni › REGISTRO DEI QSO.	 protokolem UDP WSJT-X (GridTracker, JTAlert, Log4OM, N1MM…). Mění se v Nastavení › DENÍK QSO.
+ con passo 	 s krokem 
+ dal server (sparisce per tutti i client)?	 ze serveru (zmizí pro všechny klienty)?
+ del client	 klienta
+ del PC	 počítače
+ del server precedente, salto	 předchozího serveru, přeskakuji
+ diverso da quello visto da internet: CGNAT o doppio NAT	 jiná než viditelná z internetu: CGNAT nebo dvojitý NAT
+ e altri 	 a další 
+ e fermato messaggi WAV e CW: la radio non trasmette finché non sblocchi.\n\n	 a zastavil zprávy WAV i CW: stanice nevysílá, dokud neodemkneš.\n\n
+ e viene scollegato subito	 a okamžitě se odpojí
+ giri né il server né il client hanno aperto una porta raggiungibile	 kolech ani server, ani klient neotevřeli dosažitelný port
+ Hz, ricampionato a 	 Hz, převzorkováno na 
+ Il CAT passa da rigctld con il modello Hamlib della radio (scelto qui o riconosciuto dall'indirizzo CI-V), l'audio della radio arriva al microfono e all'altoparlante di questo PC, PTT e CW via CAT, panadapter dallo scopio della radio. La password resta cifrata su questo PC.	 CAT jde přes rigctld s modelem Hamlib stanice (vybraným zde nebo rozpoznaným podle adresy CI-V), zvuk stanice přichází do mikrofonu a reproduktoru tohoto počítače, PTT a CW přes CAT, panadaptér z displeje stanice. Heslo zůstává zašifrované v tomto počítači.
+ in 10 minuti, ultimo: 	 za 10 minut, poslední: 
+ in rete (	 v síti (
+ in uso	 používán
+ kHz (torna all'ultima frequenza usata sulla banda)	 kHz (vrací se na poslední frekvenci použitou v pásmu)
+ NON aperta sul router	 NENÍ otevřen v routeru
+ non apribile o chiusa: 	 nelze otevřít nebo je zavřen: 
+ non apribile: 	 nelze otevřít: 
+ non raggiungibile da internet: provo la successiva	 není dosažitelný z internetu: zkouším další
+ non raggiungibile: 	 není dosažitelný: 
+ non riuscita: 	 selhalo: 
+ non riuscito: 	 selhalo: 
+ non è raggiungibile da internet; la tengo per la rete locale	 není dosažitelný z internetu; nechávám ho pro místní síť
+ occupata (	 obsazen (
+ per il codice fisso del server.	 na pevný kód serveru.
+ perso dopo 12 tentativi	 ztracen po 12 pokusech
+ programma/i collegato/i	 program(y) připojeny
+ pronta	 připraveno
+ QSO. Il file ADIF va bene per LoTW (TQSL), QRZ, Club Log e gli altri programmi di log.	 QSO. Soubor ADIF se hodí pro LoTW (TQSL), QRZ, Club Log a další deníkové programy.
+ Ricorda di aggiornare anche l'altro PC.	 Nezapomeň aktualizovat i druhý počítač.
+ rifiutata dal router (	 odmítnuto routerem (
+ s): ho tolto il PTT. Rilascialo e premilo di nuovo per trasmettere ancora.	 s): uvolnil jsem PTT. Pusť a stiskni znovu pro nové vysílání.
+ sulla porta del CAT: lo comanda rigctld	 na portu CAT: spravuje ho rigctld
+ tasti già usati da altri programmi	 klávesy již používané jinými programy
+ tasti non registrati	 klávesy nezaregistrovány
+ TCP (controllo)	 TCP (řízení)
+ TCP (controllo)\n• 	 TCP (řízení)\n• 
+ TCP e UDP (audio)	 TCP a UDP (zvuk)
+ tentativi	 pokusů
+ usa la 	 používá 
+ usa la versione 	 používá verzi 
+ usa una versione precedente alla 0.2.3: funziona, ma non dice la sua versione. 	 používá verzi starší než 0.2.3: funguje, ale nehlásí svou verzi. 
+ · abbinato il 	 · spároval ho 
+ · aperte con PCP	 · otevřen přes PCP
+ · ascoltano 	 · posluchač: 
+ · audio cifrato AES-256	 · zvuk šifrovaný AES-256
+ · audio LPCM 16 bit a 	 · zvuk LPCM 16 bitů při 
+ · client del server di 	 · klient serveru u 
+ · client diretto alla radio 	 · přímý klient stanice 
+ · Codice di accesso: 	 · Heslo: 
+ · coincide	 · shodují se
+ · COLLEGAMENTO DIRETTO	 · PŘÍMÉ SPOJENÍ
+ · collegamento diretto	 · přímé spojení
+ · collegamento inverso sulla porta 	 · zpětné spojení na portu 
+ · collegamento inverso sulle porte del client 	 · zpětné spojení na portech klienta 
+ · COLLEGATO ORA	 · PŘIPOJENO NYNÍ
+ · compatibili	 · kompatibilní
+ · controllato ogni 60 s	 · kontrolováno každých 60 s
+ · da internet NON raggiungibili: controlla l'inoltro sul router verso 	 · NENÍ dosažitelný z internetu: zkontroluj přesměrování v routeru na 
+ · dal programma: 	 · z programu: 
+ · dalla sua rete escono solo le porte 	 · z jeho sítě vycházejí jen tyto porty: 
+ · Esc interrompe	 · Esc přeruší
+ · frequenze RX 	 · frekvence RX 
+ · in ascolto: 	 · naslouchá na: 
+ · IN USO	 · POUŽÍVÁN
+ · indirizzo 	 · adresa 
+ · IP esterno 	 · vnější IP 
+ · IP esterno dichiarato dal router: 	 · vnější IP hlášená routerem: 
+ · la sua rete fa uscire solo le porte 	 · jeho síť pouští ven jen tyto porty: 
+ · le comunico al broker MQTT	 · hlásím je brokeru MQTT
+ · massimo 	 · nejvýše 
+ · modello non riconosciuto	 · model nerozpoznán
+ · NON coincide con quello del router: probabile CGNAT o doppio NAT	 · NESHODUJE se s routerem: pravděpodobně CGNAT nebo dvojitý NAT
+ · offset: passo 	 · posun: krok 
+ · PCP non riuscito: firewall IPv6 da aprire a mano	 · PCP selhalo: firewall IPv6 je třeba otevřít ručně
+ · porte 	 · porty 
+ · porte NON raggiungibili da internet	 · porty NEDOSAŽITELNÉ z internetu
+ · profilo 	 · profil 
+ · QSO iniziato alle 	 · QSO zahájeno v 
+ · raggiungibili da internet	 · dosažitelný z internetu
+ · rete locale 	 · místní síť 
+ · server: la radio è collegata qui · audio cifrato AES-256	 · server: stanice je připojena zde · zvuk šifrovaný AES-256
+ · SOLO ASCOLTO	 · JEN POSLECH
+ · tu sei in solo ascolto	 · jen posloucháš
+ · uguale a quello del server: siete sulla stessa rete, provo prima la rete locale	 · stejná jako serveru: jste ve stejné síti, nejprve zkouším místní síť
+ · ultimo uso 	 · naposledy použito 
+ · verifica da internet: 	 · kontrola z internetu: 
+ · versione 	 · verze 
+ è aperta sul router ma non è raggiungibile da internet: la chiudo e ne provo un'altra (	 je otevřen v routeru, ale nedosažitelný z internetu: zavírám ho a zkouším jiný (
+ è chiusa)	 je zavřen)
+ è pronta: si installa da sola e il programma si riavvia appena finisce la sessione.	 je připravena: nainstaluje se sama a program se restartuje, jakmile relace skončí.
+ è raggiungibile da internet	 dosažitelný z internetu
+ è raggiungibile: ora è la porta di controllo del server (la 	 dosažitelný: nyní je to řídicí port serveru (port 
+ → il PC server scarta le connessioni: quasi certamente il firewall di Windows sul server (Impostazioni › Rete › «Consenti nel firewall»)	 → počítač serveru odmítá spojení: téměř jistě brána firewall systému Windows na serveru (Nastavení › Síť › «Povolit ve firewallu»)
+(file assente)\n	(soubor chybí)\n
+(nessuna radio)	(žádná stanice)
+(nessuna)	(žádný)
+(non leggibile: 	(nečitelné: 
+(protezione disattivata 	(ochrana vypnuta 
+(stessa porta del CAT)	(stejný port jako CAT)
+(stessa porta del PTT)	(stejný port jako PTT)
+(… solo l'ultima parte: 	(… jen poslední část: 
+) al tentativo 	) při pokusu 
+) non è scrivibile con il tuo utente: installa la versione nuova a mano	) není zapisovatelná pro tvého uživatele: nainstaluj novou verzi ručně
+) · Ctrl+Alt+F1..F8 da altri programmi · Esc interrompe	) · Ctrl+Alt+F1..F8 z jiných programů · Esc přeruší
+) · IP esterno 	) · vnější IP 
+) · le comunico al broker MQTT	) · hlásím je brokeru MQTT
+) · senza server	) · bez serveru
+), non dal router principale: non lo considero	), ne z hlavního routeru: ignoruji ho
+), non il router che porta a internet: le porte aperte lì non arrivano da fuori. Cerco un altro router UPnP…	), ne router do internetu: porty otevřené tam nepouštějí zvenku dovnitř. Hledám jiný router UPnP…
+), non sul router principale	), ne v hlavním routeru
+), questo PC la 	), tento počítač 
+): abbinamenti e accessi dal browser sospesi per 15 minuti. I client già abbinati si collegano normalmente.	): párování a přístup přes prohlížeč zablokovány na 15 minut. Již spárovaní klienti se připojují normálně.
+): chiudi ARCP-890 o un altro programma KNS; il CAT funziona, l'audio no	): zavři ARCP-890 nebo jiný program KNS; CAT funguje, zvuk ne
+): chiudi l'altro programma TCI o cambia porta	): zavři druhý program TCI nebo změň port
+): chiudi l'altro rigctld o cambia porta	): zavři druhý rigctld nebo změň port
+): la trasmissione remota è bloccata per 	): vzdálené vysílání je zablokováno na 
+): le chiedo al router come porte esterne	): žádám router o ně jako o vnější porty
+): nessuna risposta	): žádná odpověď
+): restano quelle di prima.	): předchozí zůstávají.
+): se è una VPN, spegnila e riavvia il programma.	): pokud je to VPN, vypni ho a restartuj program.
+): visto come 	): viděn jako 
+, audio TCP e UDP 	, zvuk TCP a UDP 
+, audio TCP/UDP 	, zvuk TCP/UDP 
+, audio UDP 	, zvuk UDP 
+, da −50 a +50 kHz, rotella del mouse = un passo	, od −50 do +50 kHz, kolečko myši = jeden krok
+, di altre sessioni 	, z jiných relací 
+, doppioni 	, duplikáty 
+, identificativo 	, ID 
+, in ritardo 	, opožděné 
+, internet non raggiungibile)	, internet nedosažitelný)
+, inviati 	, odesláno 
+, oppure attivare UPnP sul router del client (allora apre le porte il client).\n\nDalla stessa rete locale il collegamento funziona comunque.	, nebo zapni UPnP v routeru klienta (pak porty otevře klient).\n\nZe stejné místní sítě spojení funguje i tak.
+, pronto 	, připraveno 
+, PTT spostato su 	, PTT přesunuto na 
+, verso questo PC 	, na tento počítač 
+. Attiva l'UPnP sul router principale (di solito 192.168.1.1 o 192.168.0.1), oppure scegli due porte in Impostazioni › PORTE APERTE SUL ROUTER e inoltrale a mano	. Zapni UPnP v hlavním routeru (obvykle 192.168.1.1 nebo 192.168.0.1) nebo vyber dva porty v Nastavení › PORTY OTEVŘENÉ V ROUTERU a přesměruj je ručně
+. Clic sulla barra del ROS per sbloccare.	. Klikni na pruh SWR pro odemčení.
+. Indirizzi: 	. Adresy: 
+. Per farlo rientrare servirà un nuovo abbinamento.	. Aby mohl znovu dovnitř, je potřeba nové spárování.
+. Pubblicati su 	. Vydána 
+. Quando si scollega, il primo che si ricollega prende la radio.	. Když se odpojí, stanici převezme první, kdo se znovu připojí.
+. Riprovo da solo tra 30 secondi.	. Zkusím to sám znovu za 30 sekund.
+. Riprovo più tardi, oppure scaricalo dalla pagina.	. Zkusím to později znovu, nebo ji stáhni ze stránky.
+. Scaricala dalla pagina delle release.	. Stáhni ji ze stránky verzí.
+. Tabella delle versioni compatibili: Aiuto › Versioni compatibili.	. Tabulka kompatibilních verzí: Nápověda › Kompatibilní verze.
+/2 senza risposta, riprovo	/2 bez odpovědi, zkouším znovu
+/3: router non trovato (	/3: router nenalezen (
+0,1 kHz in CW	0,1 kHz v CW
+0.2.2 o precedente	0.2.2 nebo starší
+1 kHz in fonia	1 kHz ve fonii
+: aggiunto ai candidati	: přidán mezi kandidáty
+: avvio…	: spouští se…
+: c'è un operatore alla radio. Clic qui per togliere il blocco.	: u stanice je operátor. Klikni sem pro odstranění blokace.
+: chiusura non riuscita (	: zavření selhalo (
+: doppio NAT (davanti c'è un altro router)	: dvojitý NAT (vpředu je ještě další router)
+: funziona, ma mancano alcune funzioni nuove. Conviene aggiornarlo alla 	: funguje, ale některé nové funkce chybí. Lepší je aktualizovat na 
+: già usata da un altro programma di questo PC, torno alle porte automatiche	: již používán jiným programem v tomto počítači, vracím se k automatickým portům
+: il programma può aprire da solo le porte. IP esterno dichiarato dal router: 	: program může porty otevřít sám. Vnější IP hlášená routerem: 
+: il router non apre porte, uso la porta del PC 	: router neotevírá porty, používám port počítače 
+: il router non risponde	: router neodpovídá
+: il router rifiuta tutte le porte	: router odmítá všechny porty
+: IP condiviso dell'operatore (CGNAT)	: sdílená IP poskytovatele (CGNAT)
+: la porta 	: port 
+: macro vuota (usa il pulsante Macro…)	: prázdné makro (použij tlačítko Makro…)
+: nessun dato della cascata (controlla porta, velocità, indirizzo e che la porta sia impostata come CI-V)	: žádná data vodopádu (zkontroluj port, rychlost, adresu a že je port nastaven jako CI-V)
+: nessun dato della cascata, la riaccendo	: žádná data vodopádu, znovu zapínám
+: nessun file assegnato (usa il pulsante File WAV…)	: žádný přiřazený soubor (použij tlačítko Soubory WAV…)
+: nessun router UPnP, porta non aperta	: žádný router UPnP, port neotevřen
+: nessuna in questo momento. Scegli due porte qui sopra (per esempio 47001 e 47002) e inoltrale sul router verso 	: zatím žádné. Vyber nahoře dva porty (například 47001 a 47002) a přesměruj je v routeru na 
+: nessuna porta aperta dopo 	: žádný port neotevřen po 
+: nome non risolto	: název nelze přeložit
+: non disponibile con questa radio (o non ancora letto)	: s touto stanicí nedostupné (nebo ještě nenačteno)
+: panadapter in rete non ancora disponibile	: síťový panadaptér zatím nedostupný
+: porta 	: port 
+: porta esterna 	: vnější port 
+: porta TCP 	: port TCP 
+: porta UDP 	: port UDP 
+: propongo le mie porte	: navrhuji své porty
+: provo con 	: zkouším 
+: provo una sola porta (le altre sarebbero bloccate allo stesso modo)	: zkouším jen jeden port (ostatní by byly zablokovány stejně)
+: riconosciuta come 	: rozpoznáno jako 
+: rilascia il PTT e riprova.	: pusť PTT a zkus to znovu.
+: ripetitore o nodo mesh in modo router, decoder, router in cascata), 	: opakovač nebo uzel mesh v režimu routeru, dekodér, routery v kaskádě), 
+: ripetitore, nodo mesh, decoder o router in cascata), quindi le porte non sono state aperte sul router giusto.	: opakovač, uzel mesh, dekodér nebo router v kaskádě), takže porty nebyly otevřeny ve správném routeru.
+: riprovo le porte	: zkouším porty znovu
+: router senza UPnP, provo la porta locale 	: router bez UPnP, zkouším místní port 
+: router senza UPnP, uso la porta del PC 	: router bez UPnP, používám port počítače 
+: se il client non entra, si passa al ciclo delle porte con il collegamento inverso	: pokud se klient nedostane dovnitř, přejde se na cyklus portů se zpětným spojením
+: serve UPnP, DMZ o un inoltro manuale sul router di questo PC, oppure i due PC sulla stessa rete	: je potřeba UPnP, DMZ nebo ruční přesměrování v routeru tohoto počítače, nebo oba počítače ve stejné síti
+: stesso indirizzo 	: stejná adresa 
+; le porte IPv6 vanno aperte a mano nel router (firewall IPv6)	; porty IPv6 je třeba otevřít v routeru ručně (firewall IPv6)
+a cono (mappatura stabile)	kužel (stabilní přidělování)
+Abbina	Spárovat
+Abbina un altro server	Spárovat jiný server
+Abbina un altro server; quelli già abbinati restano nell'elenco	Spárovat jiný server; již spárované zůstávají v seznamu
+Abbina un nuovo client	Spárovat nového klienta
+Abbinamento	Párování
+ABBINAMENTO (una sola volta per server)\nIl server mostra un NUMERO DI 10 CIFRE (es. 482 913 0571), valido 10 minuti e una sola volta: il client lo scrive\ne preme «Abbina». Il numero non contiene l'indirizzo del server: il client lo riceve cifrato (AES-256-GCM) dal\nbroker MQTT, quindi per abbinare serve almeno un broker raggiungibile. Il calcolo della chiave dal numero è\nvolutamente lento (qualche secondo sul client) e cambia ogni 10 minuti: provare tutti i numeri non serve.\nLa finestra mostra il dialogo con i broker MQTT e con il server: ▶ inviato, ◀ ricevuto, ✗ errore, ✓ completato.\n«Copia registro» mette il testo negli appunti.\nSERVER ABBINATI (client): ogni server abbinato resta in un elenco con la sua chiave. Nel riquadro del server della\nfinestra principale si sceglie a quale collegarsi (uno solo per volta: scegliendone un altro il collegamento in\ncorso si chiude); «Abbina nuovo…» aggiunge un server. In Impostazioni › Abbinamento si rinomina o si toglie un\nserver.\nCLIENT ABBINATI (server): anche il server tiene un elenco di client, ognuno con la sua chiave; un abbinamento nuovo\nnon toglie gli altri. Si collega un client per volta: un secondo client trova «server occupato» con il nominativo\ndi chi opera e riprova da solo ogni 30 secondi. In Impostazioni › Abbinamento si rinomina un client o gli si\ntoglie l'accesso (chiave cancellata, scollegato subito se è collegato).\nCODICE FISSO DEL SERVER: opzione delle Impostazioni (disattivata all'installazione). Un codice di 12 cifre che vale\nfinché non lo cambi: chi lo riceve si abbina quando vuole, scrivendolo al posto del numero. Comodo ma meno sicuro\ndel numero temporaneo: dallo solo a persone fidate e cambialo se è circolato troppo. Cambiarlo non toglie\nl'accesso ai client già abbinati.\nINDIRIZZI CIFRATI: l'indirizzo IP del server passa solo cifrato sui broker MQTT (abbinamento e riconnessioni) e\nnei codici di riserva; i nomi dei canali MQTT sono impronte che non rivelano nulla.	PÁROVÁNÍ (jen jednou pro každý server)\nServer zobrazí 10MÍSTNÉ ČÍSLO (např. 482 913 0571), platné 10 minut a jen jednou: klient ho zadá\na stiskne «Spárovat». Číslo neobsahuje adresu serveru: klient ji dostane zašifrovanou (AES-256-GCM) od\nbrokeru MQTT, takže pro párování je potřeba alespoň jeden dosažitelný broker. Výpočet klíče z čísla je\nzáměrně pomalý (několik sekund v klientovi) a mění se každých 10 minut: zkoušet všechna čísla nemá smysl.\nOkno ukazuje dialog s brokery MQTT a se serverem: ▶ odesláno, ◀ přijato, ✗ chyba, ✓ hotovo.\n«Kopírovat protokol» vloží text do schránky.\nSPÁROVANÉ SERVERY (klient): každý spárovaný server zůstává v seznamu s vlastním klíčem. V poli serveru\nv hlavním okně se vybírá, ke kterému se připojit (jeden najednou: výběr jiného zavře\naktuální spojení); «Spárovat nový…» přidá server. V Nastavení › Párování se server přejmenuje nebo\nodstraní.\nSPÁROVANÍ KLIENTI (server): i server má seznam klientů, každý s vlastním klíčem; nové párování\nneodstraní ostatní. Připojuje se jeden klient najednou: jiný klient dostane «server je obsazen» se značkou\ntoho, kdo ho používá, a sám to zkouší znovu každých 30 sekund. V Nastavení › Párování se klient přejmenuje nebo\nse mu odebere přístup (klíč smazán, pokud je připojen, okamžitě odpojen).\nPEVNÝ KÓD SERVERU: volba v Nastavení (při instalaci vypnuta). 12místný kód platný,\ndokud ho nezměníš: kdo ho dostane, spáruje se, kdy chce, zadáním místo čísla. Pohodlné, ale méně bezpečné\nnež dočasné číslo: dávej ho jen důvěryhodným lidem a změň ho, pokud se příliš rozšířil. Změna neodebere\npřístup již spárovaným klientům.\nŠIFROVANÉ ADRESY: IP adresa serveru putuje jen šifrovaně přes brokery MQTT (párování a opětovná připojení) a\nv záložních kódech; názvy kanálů MQTT jsou otisky, které nic neprozrazují.
+Abbinamento completato. Da ora il collegamento è automatico.	Párování dokončeno. Od teď se spojení navazuje automaticky.
+Abbinamento completato: il client è stato aggiunto all'elenco. Da ora il collegamento è automatico.	Párování dokončeno: klient přidán do seznamu. Od teď se spojení navazuje automaticky.
+Abbinamento con l'altro PC	Párování s druhým počítačem
+abbinamento da 	párování od 
+ABBINAMENTO E REGISTRI	PÁROVÁNÍ A PROTOKOLY
+Abbinamento in corso…	Probíhá párování…
+Abbinamento non riuscito dopo il ciclo delle porte (vedi il registro).	Párování selhalo po cyklu portů (viz protokol).
+abbinamento precedente	předchozí párování
+Abbina…	Spárovat…
+ACCESSO DAL BROWSER	PŘÍSTUP PŘES PROHLÍŽEČ
+ACCESSO DAL BROWSER (SERVER)	PŘÍSTUP PŘES PROHLÍŽEČ (SERVER)
+ACCESSO DAL BROWSER (server, dalla 0.3.1)\nImpostazioni › Accesso dal browser: il server serve una pagina HTTPS (porta 8443) per telefono, tablet e PC, senza\ninstallare niente. Si entra con il codice fisso del server: il codice non passa in rete (sfida e risposta).\nLa pagina «Trova il server» (Impostazioni › «Salva la pagina…», da tenere come file sul telefono o sul PC) chiede\nl'indirizzo ai broker MQTT con il codice fisso: arriva cifrato insieme all'impronta del certificato. Prova prima\nla VPN, poi la rete di casa, poi l'IP pubblico. Da fuori casa serve una VPN (Tailscale, WireGuard…) o la porta\naperta sul router; dietro CGNAT solo la VPN. La prima volta il browser avvisa del certificato fatto dal server:\nsi confronta l'impronta e si accetta (iPhone: si installa il certificato come profilo). Il browser compare\nnell'elenco dei client come «Browser»: lì si sceglie se può trasmettere. Un operatore per volta, come sempre.	PŘÍSTUP PŘES PROHLÍŽEČ (server, od 0.3.1)\nNastavení › Přístup přes prohlížeč: server nabízí stránku HTTPS (port 8443) pro telefon, tablet a počítač, bez\ninstalace čehokoli. Přihlášení pevným kódem serveru: kód nejde po síti (výzva a odpověď).\nStránka «Najít server» (Nastavení › «Uložit stránku…», uchovávaná jako soubor v telefonu nebo počítači) se ptá\nbrokerů MQTT na adresu pomocí pevného kódu: přijde zašifrovaná spolu s otiskem certifikátu. Nejprve zkouší\nVPN, pak domácí síť, pak veřejnou IP. Mimo domov je potřeba VPN (Tailscale, WireGuard…) nebo port\notevřený v routeru; za CGNAT jen VPN. Poprvé prohlížeč varuje před certifikátem vytvořeným serverem:\nporovnej otisk a přijmi (iPhone: nainstaluj certifikát jako profil). Prohlížeč se objeví\nv seznamu klientů jako «Prohlížeč»: tam zvolíš, zda smí vysílat. Jeden operátor najednou, jako vždy.
+Accesso dal browser: pagina web HTTPS della stazione (si entra con il codice fisso)	Přístup přes prohlížeč: webová stránka HTTPS stanice (přihlášení pevným kódem)
+accesso rifiutato (nome utente o password): riprovo	přístup odepřen (uživatelské jméno nebo heslo): zkouším znovu
+accesso rifiutato dalla radio (sessione precedente ancora aperta?): mi ricollego	stanice odepřela přístup (předchozí relace stále otevřená?): připojuji znovu
+accesso rifiutato, riprovo come 	přístup odepřen, zkouším znovu jako 
+accesso riuscito	přístup udělen
+Accetta nuovi client con il codice fisso del server	Přijímat nové klienty s pevným kódem serveru
+AGC: veloce, medio, lento	AGC: rychlé, střední, pomalé
+Aggiorna adesso	Aktualizovat nyní
+AGGIORNAMENTI AUTOMATICI (dalla 0.3.2)\nSe la release è più nuova, il programma scarica il pacchetto adatto a questo PC, ne controlla dimensione e impronta\nSHA-256 e si riavvia nella versione nuova, solo quando non c'è una sessione in corso e non si trasmette: con la\nsessione aperta la versione nuova resta pronta e si installa appena finisce. Il server riparte da solo con le stesse\nimpostazioni; impostazioni, chiavi, abbinamenti e registri non si toccano.\nSi aggiornano da soli: Setup e zip di Windows, tar.gz portatili (Linux, Raspberry Pi, Alpine), AppImage,\nIP-TRX-CTRL.app sul Mac (in Applicazioni o in un'altra cartella scrivibile).\nNON si aggiornano da soli i pacchetti di sistema .deb, .rpm, Arch e Slackware (installati da root in /opt): compare\nsolo la riga della versione nuova; si installa il pacchetto nuovo con lo stesso comando della prima volta.\nCon gli aggiornamenti automatici spenti (Impostazioni › Finestra principale) resta la riga in alto con «Aggiorna\nadesso». La 0.3.0 e la 0.3.1 non si aggiornano da sole: la 0.3.2 si installa a mano una volta.	AUTOMATICKÉ AKTUALIZACE (od 0.3.2)\nPokud je verze novější, program stáhne balíček vhodný pro tento počítač, zkontroluje velikost a otisk SHA-256\na restartuje se v nové verzi, jen když neprobíhá žádná relace a nevysílá se: při\notevřené relaci nová verze čeká připravená a nainstaluje se, jakmile relace skončí. Server se sám restartuje se stejným\nnastavením; nastavení, klíče, párování a protokoly zůstávají nedotčeny.\nAktualizují se samy: Windows Setup a zip, přenosné tar.gz (Linux, Raspberry Pi, Alpine), AppImage,\nIP-TRX-CTRL.app na Macu (v Aplikacích nebo jiné zapisovatelné složce).\nNEaktualizují se samy: systémové balíčky .deb, .rpm, Arch a Slackware (instalované rootem do /opt): zobrazí se jen\nřádek o nové verzi; nový balíček se instaluje stejným příkazem jako poprvé.\nS vypnutými automatickými aktualizacemi (Nastavení › Hlavní okno) zůstává nahoře řádek s «Aktualizovat\nnyní». 0.3.0 a 0.3.1 se samy neaktualizují: 0.3.2 se instaluje ručně jednou.
+Aggiornamenti automatici non disponibili su questo PC: 	Automatické aktualizace nejsou na tomto počítači dostupné: 
+Aggiornamenti automatici: scarica e installa da solo la versione nuova e riavvia il programma, solo quando non c'è una sessione in corso e non si trasmette	Automatické aktualizace: sám stáhne a nainstaluje novou verzi a restartuje program, jen když neprobíhá žádná relace a nevysílá se
+aggiornamento	aktualizace
+Aggiornamento a 	Aktualizace na 
+alcune porte risultavano raggiungibili ma la connessione non è riuscita: controlla il firewall di Windows su entrambi i PC	některé porty byly dosažitelné, ale spojení selhalo: zkontroluj bránu firewall systému Windows na obou počítačích
+All'UPnP non risponde il router che porta a internet ma un altro apparecchio della rete (	Na UPnP neodpovídá router do internetu, ale jiné zařízení v síti (
+All'UPnP risponde un altro apparecchio della rete (	Jiné zařízení v síti odpovídá na UPnP (
+ALSA non disponibile: 	ALSA nedostupná: 
+ALSA: formato 8 kHz non accettato da 	ALSA: formát 8 kHz nepřijímá 
+ALSA: impossibile aprire 	ALSA: nelze otevřít 
+Altoparlante (dalla radio)	Reproduktor (ze stanice)
+Altri client e pagine web possono collegarsi in solo ascolto mentre un operatore usa la radio (fino a 8)	Další klienti a webové stránky se mohou připojit jen k poslechu, zatímco operátor používá stanici (až 8)
+amministratore	správce
+Anche con la barra spaziatrice	Také mezerníkem
+Annulla	Zrušit
+Apertura porte sul router…	Otevírám porty v routeru…
+Apri cartella dati	Otevřít složku dat
+Apri il filtro della radio in CW	Otevřít filtr stanice v CW
+Apri la pagina	Otevřít stránku
+Apri la pagina delle segnalazioni	Otevřít stránku hlášení chyb
+Apri la porta anche sul router (UPnP): accesso da internet senza VPN	Otevřít port i v routeru (UPnP): přístup z internetu bez VPN
+Ascolto F	Poslech F
+Attenuatore: ogni clic passa al valore successivo che la radio accetta, poi spento	Atenuátor: každé kliknutí přejde na další hodnotu přijímanou stanicí, pak vypnuto
+Attiva il TCI nel programma della radio (ExpertSDR: Opzioni › TCI, porta 40001 di serie; Thetis: Setup › Network › TCI). Dal TCI arrivano frequenze, modo, split, potenza, S-meter, potenza in uscita e ROS; il PTT «CAT» diventa il PTT TCI. Con l'audio TCI l'audio di ricezione e trasmissione passa dal WebSocket, senza schede né cavi.	Zapni TCI v programu stanice (ExpertSDR: Options › TCI, výchozí port 40001; Thetis: Setup › Network › TCI). Přes TCI přichází frekvence, druh provozu, split, výkon, S-metr, výstupní výkon a SWR; PTT «CAT» se stává PTT TCI. Se zvukem TCI jde zvuk příjmu i vysílání přes WebSocket, bez zvukových karet a kabelů.
+Attiva il VOX: il PTT parte da solo quando parli e si rilascia dopo la tenuta. Resta attivo finché non lo spegni; alla riapertura del programma è spento. Usa la cuffia. Soglia e tenuta in Impostazioni.	Zapni VOX: PTT se zapne samo, když mluvíš, a uvolní se po době držení. Zůstává zapnutý, dokud ho nevypneš; při novém otevření programu je vypnutý. Používej sluchátka. Práh a držení v Nastavení.
+Attiva UPnP almeno su uno dei due router (meglio su tutti e due), controlla che il server sia acceso, poi riavvia il programma. Ogni giro è scritto nel registro sessioni.log (Impostazioni › Apri cartella dati). Guida: Aiuto › Porte e collegamento.	Zapni UPnP alespoň v jednom ze dvou routerů (nejlépe v obou), zkontroluj, že server běží, a pak restartuj program. Každé kolo se zapisuje do protokolu sessioni.log (Nastavení › Otevřít složku dat). Průvodce: Nápověda › Porty a spojení.
+attivo	aktivní
+Attivo sulla porta 	Aktivní na portu 
+AUDIO\nSempre 8 kHz, 16 bit mono, cifrato AES-256-GCM.	ZVUK\nVždy 8 kHz, 16 bitů mono, šifrováno AES-256-GCM.
+Audio (TCP e UDP)	Zvuk (TCP a UDP)
+Audio dal client · verso la radio	Zvuk od klienta · do stanice
+Audio dal programma (il programma lo usa come USCITA)	Zvuk z programu (program ho používá jako VÝSTUP)
+Audio della radio via TCI (niente schede audio né cavi virtuali sul server)	Zvuk stanice přes TCI (žádné zvukové karty ani virtuální kabely na serveru)
+Audio della radio · verso il client	Zvuk stanice · ke klientovi
+AUDIO OPUS (dalla 0.3.6)\nTra due programmi 0.3.6 o successivi l'audio viaggia compresso con Opus (16 kbit/s, voce a 8 kHz) invece che PCM:\nmeno banda, correzione degli errori (FEC) e riempimento dei buchi quando un pacchetto si perde. Con versioni\nprecedenti e con la pagina web resta PCM a 8 kHz; non c'è niente da impostare.	ZVUK OPUS (od 0.3.6)\nMezi dvěma programy 0.3.6 nebo novějšími jde zvuk komprimovaný Opusem (16 kbit/s, řeč při 8 kHz) místo PCM:\nmenší šířka pásma, oprava chyb (FEC) a vyplňování mezer při ztrátě paketu. Se staršími\nverzemi a s webovou stránkou zůstává PCM 8 kHz; nic se nenastavuje.
+Audio verso il programma (il programma lo usa come INGRESSO)	Zvuk do programu (program ho používá jako VSTUP)
+AUDIO · 8 kHz, 16 bit mono · modalità condivisa	ZVUK · 8 kHz, 16 bitů mono · sdílený režim
+automatico	automaticky
+Avvio…	Spouštím…
+Avviso da ROS	Varování SWR
+BANDE, PASSO E MEMORIE (dalla 0.3.0)\nBande da 160 m a 70 cm: un clic porta all'ultima frequenza usata su quella banda. Passo di sintonia da 1 Hz a\n25 kHz con ◀ ▶ (anche la rotella sopra i pulsanti). Memorie: «Salva…» le mette in questo PC oppure sul server,\ncomuni a tutti i client; «Vai» (o doppio clic) le richiama.	PÁSMA, KROKY A PAMĚTI (od 0.3.0)\nPásma od 160 m do 70 cm: jedno kliknutí přenese na poslední frekvenci použitou v pásmu. Krok ladění od 1 Hz do\n25 kHz tlačítky ◀ ▶ (i kolečkem myši nad tlačítky). Paměti: «Uložit…» je uloží do tohoto počítače nebo na server,\nspolečné pro všechny klienty; «Přejít» (nebo dvojklik) je vyvolá.
+Benvenuto in IP-TRX-CTRL	Vítej v IP-TRX-CTRL
+Blocco da ROS	Blokace SWR
+Blu	Modrá
+blu	modrá
+Boost oltre soglia %	Zisk nad prahem %
+Brevi note tra chi opera e chi ascolta (anche dalla pagina web): «sono sui 40 m in FT8 fino alle 16:30», «dopo il net posso prenderla io?». Restano sul server per un'ora.	Krátké poznámky mezi tím, kdo obsluhuje, a posluchači (i z webové stránky): «jsem na 40 m FT8 do 16:30», «můžu převzít po kolečku?». Zůstávají na serveru hodinu.
+Broker MQTT (uno per riga, host:porta)	Brokery MQTT (jeden na řádek, hostitel:port)
+c'è un operatore alla radio (trasmissione remota bloccata ancora 	u stanice je operátor (vzdálené vysílání stále zablokováno na 
+C'è una sessione in corso: aggiornando, il programma si riavvia e il collegamento si interrompe per qualche secondo. Aggiorno adesso?	Probíhá relace: při aktualizaci se program restartuje a spojení se na několik sekund přeruší. Aktualizovat nyní?
+Cambia codice	Změnit kód
+cambio scheda…	měním zvukové karty…
+Cartella	Složka
+CAT (keyer della radio, send_morse)	CAT (klíčování stanice, send_morse)
+CAT del server non disponibile	CAT serveru nedostupný
+CAT non risponde: 	CAT neodpovídá: 
+CAT ok · rigctld	CAT OK · rigctld
+CAT ok · TCI	CAT OK · TCI
+CAT VIA TCI (ExpertSDR, Thetis e altri SDR)\nImpostazioni › Radio (server) › Collegamento CAT: «TCI», con indirizzo e porta del programma della radio (di serie\n127.0.0.1 e 40001). Frequenze, modo, split, potenza, S-meter, potenza in uscita e ROS arrivano dal TCI; il PTT\n«CAT» diventa il PTT TCI e il testo CW parte con il keyer del programma della radio. Con «Audio della radio via\nTCI» anche l'audio di ricezione e trasmissione passa dal TCI: niente schede audio né cavi virtuali sul server.\nI programmi digitali del client funzionano come con Hamlib. Il pitch CW non arriva dal TCI: va regolato uguale\nnel programma e nella radio.\nFonti usate per il protocollo (confrontate tra loro; dove non concordano il programma legge i dati di ogni blocco):\n- Hamlib TCI Audio Sidechannel Protocol: intestazione audio di 64 byte, formati, TX_CHRONO\n  https://raw.githubusercontent.com/jfrancis42/hamlib-tci-sidecar/HEAD/PROTOCOL.md\n- JTDX, interfaccia TCI: tipi di flusso e comandi vfo, modulation, trx, split_enable, drive\n  https://deepwiki.com/jtdx-project/jtdx/4.1-tci-transceiver-interface\n- PE5JW, panoramica del protocollo TCI: comandi audio, sensori (rx_smeter, tx_sensors) e differenze tra programmi\n  https://github.com/pe5jw/tci-protocol-overview	CAT PŘES TCI (ExpertSDR, Thetis a další SDR)\nNastavení › Stanice (server) › Spojení CAT: «TCI», s adresou a portem programu stanice (výchozí\n127.0.0.1 a 40001). Frekvence, druh provozu, split, výkon, S-metr, výstupní výkon a SWR přicházejí přes TCI; PTT\n«CAT» se stává PTT TCI a text CW odchází klíčováním programu stanice. S volbou «Zvuk stanice přes\nTCI» jde přes TCI i zvuk příjmu a vysílání: žádné zvukové karty ani virtuální kabely na serveru.\nDigitální programy klienta fungují jako s Hamlib. Tón CW přes TCI nepřichází: nastav ho stejně\nv programu i ve stanici.\nZdroje protokolu (porovnané mezi sebou; kde se liší, program čte data v každém bloku):\n- Hamlib TCI Audio Sidechannel Protocol: 64bajtová zvuková hlavička, formáty, TX_CHRONO\n  https://raw.githubusercontent.com/jfrancis42/hamlib-tci-sidecar/HEAD/PROTOCOL.md\n- JTDX, rozhraní TCI: typy proudů a příkazy vfo, modulation, trx, split_enable, drive\n  https://deepwiki.com/jtdx-project/jtdx/4.1-tci-transceiver-interface\n- PE5JW, přehled protokolu TCI: zvukové příkazy, senzory (rx_smeter, tx_sensors) a rozdíly mezi programy\n  https://github.com/pe5jw/tci-protocol-overview
+CAVI creato il cavo virtuale 	KABELY vytvořen virtuální kabel 
+cavi IP-TRX-CTRL RX (il programma ascolta da «Monitor of IP-TRX-CTRL RX») e TX (il programma trasmette su «IP-TRX-CTRL TX»)	kabely IP-TRX-CTRL RX (program poslouchá z «Monitor of IP-TRX-CTRL RX») a TX (program vysílá do «IP-TRX-CTRL TX»)
+CAVI pactl non disponibile: 	KABELY pactl nedostupný: 
+Cerco il server…	Hledám server…
+CGNAT o doppio NAT	CGNAT nebo dvojitý NAT
+Chi ascolta sente anche l'operatore che trasmette (utile per i net; non nei modi dati e in CW)	Posluchači slyší i vysílajícího operátora (užitečné v kroužcích; ne v digitálních druzích provozu a CW)
+Chiaro	Světlá
+chiaro	světlá
+Chiedi al router di aprire le porte IPv6 con PCP (RFC 6887)	Požádat router o otevření portů IPv6 přes PCP (RFC 6887)
+Chiudi	Zavřít
+Chiudi le Impostazioni: si apre la finestra con il numero di abbinamento per il nuovo client. I client già abbinati restano.	Zavři Nastavení: otevře se okno s párovacím číslem pro nového klienta. Již spárovaní klienti zůstávají.
+Chiudi le Impostazioni: si apre la finestra per il numero del nuovo server.	Zavři Nastavení: otevře se okno pro číslo nového serveru.
+Ci sono altre schede di rete attive (	Jsou další aktivní síťové karty (
+Ciclo delle porte: giro 	Cyklus portů: kolo 
+Classico	Klasický
+Clic = sintonia sul punto · rotella = un passo di sintonia · linea rossa = frequenza di ricezione, fascia chiara = filtro	Kliknutí = naladit tam · kolečko = jeden krok ladění · červená čára = frekvence příjmu, světlé pásmo = filtr
+Clic su un segnale nel campo del pitch = pitch su quel segnale · fuori dal pitch = finestra di decodifica in più · F1..F8 mandano le macro CW anche da questa scheda	Kliknutí na signál v oblasti tónu = tón na tento signál · mimo tón = další okno dekódování · F1..F8 posílají makra CW i z této karty
+CLIENT\ncomando la radio da remoto	KLIENT\nřídím stanici na dálku
+CLIENT (OPERATORE REMOTO)	KLIENT (VZDÁLENÝ OPERÁTOR)
+Client (operatore remoto)	Klient (vzdálený operátor)
+Client abbinati (ognuno con la sua chiave; si collega uno per volta, gli altri trovano il server occupato)	Spárovaní klienti (každý s vlastním klíčem; připojuje se jeden najednou, ostatní najdou server obsazený)
+CLIENT DIRETTO\nradio in rete (Icom, Kenwood), senza server	PŘÍMÝ KLIENT\nstanice v síti (Icom, Kenwood), bez serveru
+Client diretto (radio Icom o Kenwood in rete, senza server)	Přímý klient (stanice Icom nebo Kenwood v síti, bez serveru)
+Client diretto: dopo il riavvio apri le Impostazioni e scrivi indirizzo, utente e password della radio Icom nel riquadro «Radio Icom in rete».	Přímý klient: po restartu otevři Nastavení a v poli «Stanice Icom v síti» zadej adresu, uživatele a heslo stanice Icom.
+codice 	kód 
+Codice accettato, mi collego…	Kód přijat, připojuji…
+Codice di abbinamento errato.	Chybný párovací kód.
+Codice di riserva: il punto d'incontro non risponde, dettalo al client	Záložní kód: místo setkání neodpovídá, přečti ho klientovi
+codice fisso	pevný kód
+Codice fisso del server, sempre valido: 	Pevný kód serveru, vždy platný: 
+Codice non valido: controlla di averlo scritto bene.	Neplatný kód: zkontroluj, že jsi ho zadal správně.
+Codice sbagliato.	Chybný kód.
+Collegamento	Spojení
+collegamento a 	spojení s 
+Collegamento CAT	Spojení CAT
+collegamento chiuso durante lo scambio	spojení uzavřeno během výměny
+collegamento diretto	přímé spojení
+Collegamento diretto IPv6 quando entrambi i PC hanno IPv6 (passa anche il CGNAT)	Přímé spojení IPv6, když oba počítače mají IPv6 (projde i přes CGNAT)
+Collegamento interrotto, riconnessione…	Spojení ztraceno, připojuji znovu…
+Collegato	Připojeno
+collegato a 	připojeno k 
+collegato al TS-890S 	připojeno k TS-890S 
+Collegato alla radio (diretto)	Připojeno ke stanici (přímo)
+Collegato da	Připojeno z
+Colori	Barvy
+COMANDI DELLA RADIO (dalla 0.3.0)\nNR, NB, NOTCH (notch automatico ANF), COMP (compressore della radio): acceso/spento. ATT e PRE: ogni clic passa al\nvalore successivo che la radio accetta, poi spento. AGC: veloce, medio, lento. SQL: squelch 0-100 %. Strumenti\nALC e Po accanto al ROS. Sono comandi standard di Hamlib: un pulsante grigio = la radio non lo fornisce.\nCon il CAT via TCI funzionano NR, NB, NOTCH e SQL.	PŘÍKAZY STANICE (od 0.3.0)\nNR, NB, NOTCH (automatický notch ANF), COMP (kompresor stanice): zap/vyp. ATT a PRE: každé kliknutí přejde na\ndalší hodnotu přijímanou stanicí, pak vypnuto. AGC: rychlé, střední, pomalé. SQL: squelch 0-100 %. Měřidla\nALC a Po vedle SWR. Jsou to standardní příkazy Hamlib: šedé tlačítko = stanice to nenabízí.\nS CAT přes TCI fungují NR, NB, NOTCH a SQL.
+Comandi della radio (NR, NB, Notch, ATT, preamplificatore, AGC, compressore, squelch)	Příkazy stanice (NR, NB, Notch, ATT, předzesilovač, AGC, kompresor, squelch)
+Comando non riuscito: 	Příkaz selhal: 
+Compressore 	Kompresor 
+Compressore del microfono della radio (COMP)	Mikrofonní kompresor stanice (COMP)
+Compressore del microfono della radio (Hamlib COMP)	Mikrofonní kompresor stanice (Hamlib COMP)
+Compressore off	Kompresor vypnut
+Con IPv6 non c'è NAT: il server ascolta anche sul suo indirizzo IPv6 con le stesse porte e il client prova prima quello. Se il router non ha PCP, le due porte vanno permesse nel firewall IPv6 del router per questo PC; altrimenti si resta su IPv4 senza perdere tempo.	S IPv6 není NAT: server naslouchá i na své adrese IPv6 se stejnými porty a klient ji zkouší jako první. Pokud router nemá PCP, je třeba oba porty pro tento počítač povolit ve firewallu IPv6 routeru; jinak zůstane IPv4, bez ztráty času.
+Conferma di amministratore annullata: la regola del firewall non è stata aggiunta.	Potvrzení správce bylo zrušeno: pravidlo firewallu nebylo přidáno.
+connessione rifiutata (nessun programma in ascolto su quella porta)	spojení odmítnuto (na tomto portu nenaslouchá žádný program)
+Connetti	Připojit
+Consenti nel firewall di Windows	Povolit v bráně firewall systému Windows
+Continua	Pokračovat
+Contrasto	Kontrast
+Controlla se su GitHub c'è una versione nuova (all'avvio e ogni 6 ore)	Kontrolovat na GitHubu, zda je nová verze (při spuštění a každých 6 hodin)
+Controllo (TCP)	Řízení (TCP)
+Copia codice	Kopírovat kód
+Copia l'elenco	Kopírovat seznam
+Copia nominativo	Kopírovat značku
+Copia numero	Kopírovat číslo
+Copia registro	Kopírovat protokol
+Corrispondente	Protistanice
+Cosa è successo, quando, cosa ti aspettavi (facoltativo)	Co se stalo, kdy, co jsi čekal (nepovinné)
+CTS (contatto con RTS)	CTS (kontakt s RTS)
+CW KEYER · 8 macro di testo	KLÍČOVÁNÍ CW · 8 textových maker
+CW non trasmesso: 	CW neodesláno: 
+CW · cascata e decodifica	CW · vodopád a dekódování
+Da fuori casa questo server non è raggiungibile	Tento server není mimo domov dosažitelný
+Dal browser di telefono, tablet o PC, senza installare niente. La pagina «Trova il server» (si salva qui sotto e si tiene come file) chiede l'indirizzo ai broker MQTT con il codice fisso: arriva cifrato. Da fuori casa il browser raggiunge il server con una VPN (Tailscale, WireGuard…) o con la porta aperta sul router; dietro CGNAT solo con la VPN. La prima volta il browser avvisa del certificato: si confronta l'impronta e si accetta. Sulla rete di casa la pagina si scarica anche da https://<indirizzo del server>:<porta>/trova-server.html.	Z prohlížeče v telefonu, tabletu nebo počítači, bez instalace čehokoli. Stránka «Najít server» (ukládá se níže a uchovává jako soubor) se ptá brokerů MQTT na adresu pomocí pevného kódu: přijde zašifrovaná. Mimo domov se prohlížeč dostane k serveru přes VPN (Tailscale, WireGuard…) nebo s portem otevřeným v routeru; za CGNAT jen přes VPN. Poprvé prohlížeč varuje před certifikátem: porovnej otisk a přijmi. V domácí síti lze stránku stáhnout i z https://<adresa serveru>:<port>/trova-server.html.
+dal client	od klienta
+dal server	ze serveru
+Dalla pagina web non si scambiano i ruoli.	Z webové stránky nelze vyměnit role.
+dBFS · tenuta	dBFS · držení
+DCD (contatto con DTR)	DCD (kontakt s DTR)
+Decodifica	Dekódování
+Decodifica · 	Dekódování · 
+DeepCW (rete neurale)	DeepCW (neuronová síť)
+DeepCW non disponibile: 	DeepCW nedostupný: 
+DeepCW: rete neurale (modello di deepcw-engine, basato su DeepCW di VE3NEA), legge il CW anche sotto il rumore; la larghezza diventa il campo della sintonia fine automatica. Classico: il decodificatore a soglia delle versioni precedenti (usa velocità e soglia).	DeepCW: neuronová síť (model z deepcw-engine, založený na DeepCW od VE3NEA), čte CW i pod šumem; šířka se stává rozsahem automatického jemného doladění. Klasický: prahový dekodér z předchozích verzí (používá rychlost a práh).
+del server	serveru
+Destinazione: radio remota, tramite il server (come in locale)	Cíl: vzdálená stanice, přes server (jako místní)
+Detta questo numero a chi usa il client. Vale 10 minuti e una sola volta; non contiene l'indirizzo del server, che il client riceve cifrato. Dopo l'abbinamento chiavi, porte e riconnessioni sono automatiche.	Přečti toto číslo tomu, kdo používá klienta. Platí 10 minut a jen jednou; neobsahuje adresu serveru, kterou klient dostane zašifrovanou. Po spárování se klíče, porty a opětovná připojení řeší automaticky.
+DIALOGO CON IL SERVER MQTT	DIALOG SE SERVEREM MQTT
+Dichiaro che userò il programma per attività radioamatoriale, nel rispetto della mia licenza.	Prohlašuji, že program používám k radioamatérské činnosti v souladu se svou licencí.
+DIGITALE 	DIGITÁL 
+DIGITALE audio avviato con pacat/parec	DIGITÁLNÍ zvuk spuštěn přes pacat/parec
+DIGITALE audio avviato: 	DIGITÁLNÍ zvuk spuštěn: 
+DIRETTO	PŘÍMO
+disattivato	vypnuto
+Disattivi la protezione ROS? Con il ROS alto la radio continuerà a trasmettere e lo stadio finale potrebbe danneggiarsi.	Vypnout ochranu SWR? Při vysokém SWR bude stanice dál vysílat a koncový stupeň se může poškodit.
+Display X11 non raggiungibile	Displej X11 nedosažitelný
+Dispositivo MIDI	Zařízení MIDI
+dopo 	po 
+dove	kde
+DSR (contatto con DTR)	DSR (kontakt s DTR)
+Elimina	Smazat
+Elimino la memoria «	Mažu paměť «
+errore di rete 	chyba sítě 
+Errore di rete: 	Chyba sítě: 
+ERRORI E REGISTRI\nImpostazioni › «Apri cartella dati»: errori.log (errori imprevisti) e sessioni.log (collegamenti e abbinamento).\nWindows: %APPDATA%\IP-TRX-CTRL · Linux, Raspberry Pi e macOS: ~/.config/IP-TRX-CTRL	CHYBY A PROTOKOLY\nNastavení › «Otevřít složku dat»: errori.log (neočekávané chyby) a sessioni.log (spojení a párování).\nWindows: %APPDATA%\IP-TRX-CTRL · Linux, Raspberry Pi a macOS: ~/.config/IP-TRX-CTRL
+es. 482 913 0571  oppure  4829 1305 7712	např. 482 913 0571  nebo  4829 1305 7712
+Esporta ADIF…	Exportovat ADIF…
+Esporta chiavi e registro per le autorità	Exportovat klíče a protokol pro úřady
+Esporta chiavi per le autorità	Exportovat klíče pro úřady
+Esporta il registro (ADIF)	Exportovat staniční deník (ADIF)
+Fatto: il firewall di Windows ora consente le connessioni in arrivo a IP-TRX-CTRL su tutte le reti.	Hotovo: brána firewall systému Windows nyní povoluje příchozí spojení k IP-TRX-CTRL ve všech sítích.
+File esportato. Conservalo in un luogo sicuro: chi lo possiede può decifrare il traffico.	Soubor exportován. Uchovávej ho bezpečně: kdo ho má, může dešifrovat provoz.
+File WAV	Soubory WAV
+File WAV…	Soubory WAV…
+filtrata: escono solo le porte 	filtrováno: vycházejí jen tyto porty: 
+filtrata: non esce nessuna delle porte provate	filtrováno: žádný z vyzkoušených portů nevychází
+filtro	filtr
+Filtro radio: 	Filtr stanice: 
+Filtro radio: —	Filtr stanice: —
+FINESTRA PRINCIPALE	HLAVNÍ OKNO
+FINESTRA PRINCIPALE (dalla 0.3.0)\nPiù piccola: tre colonne in alto (radio · strumenti e PTT · l'altro PC), panadapter se attivo, schede in basso\n(Keyer, CW in modo CW, Audio, Collegamento). Reti, metodo PTT e schede audio del server sono riquadri richiudibili.\nBande, passo, comandi della radio, memorie, ALC, panadapter e controllo della versione nuova si nascondono da\nImpostazioni › Finestra principale.	HLAVNÍ OKNO (od 0.3.0)\nMenší: tři sloupce nahoře (stanice · měřidla a PTT · druhý počítač), panadaptér pokud je zapnutý, karty dole\n(Klíčování, CW v provozu CW, Zvuk, Spojení). Síť, metoda PTT a zvukové karty serveru jsou sbalitelná pole.\nPásma, kroky, příkazy stanice, paměti, ALC, panadaptér a kontrolu nové verze lze skrýt v\nNastavení › Hlavní okno.
+FIREWALL regola non aggiunta (codice 	Pravidlo FIREWALLU nebylo přidáno (kód 
+frequenza	frekvence
+Frequenza della radio non disponibile: la memoria si salva con la radio collegata.	Frekvence stanice nedostupná: paměť se ukládá s připojenou stanicí.
+Frequenza fuori dal campo dello scopio della radio	Frekvence je mimo rozsah displeje stanice
+FUNZIONI DELLA 0.3.7 (prese da remoteAudio, PiRO, rustyrig, rigcontrol e CAESAR)\n- VOX (client): pulsante «VOX» accanto al PTT. Il PTT parte da solo quando parli e si rilascia dopo la tenuta.\n  Si accende solo con il pulsante ed è spento a ogni avvio. Soglia e tenuta in Impostazioni › VOX, squelch\n  vocale e registrazione. Serve la cuffia.\n- NR neurale (client): scheda Audio › «NR neurale». Rete neurale HamNoise (di e04, la stessa di PiRO) addestrata\n  su segnali HF, con un modello per la fonia (SSB, AM, FM) e uno per il CW; nei modi dati non agisce. Il valore\n  25-100 % dice quanto filtrare: con segnali deboli un valore più basso lascia passare più segnale. ~60 ms di ritardo.\n- Squelch vocale (client): scheda Audio › «Squelch vocale». In SSB, AM e FM toglie il fruscio tra un intervento e\n  l'altro: apre quando riconosce una voce, non con portanti, toni CW o scariche. Nessuna soglia da regolare.\n- Registrazione: scheda Audio › «● Registra» salva un WAV (8 kHz) con ricezione e trasmissione nella cartella\n  «registrazioni»; con l'opzione «Registra l'audio di ogni QSO» parte da sola quando scrivi un nominativo nel\n  Registro e si chiude con «Registra», con il nominativo nel nome del file.\n- Note: scheda «Note». Brevi messaggi tra chi opera e chi ascolta, anche dalla pagina web; restano un'ora.\n- Ascolto della trasmissione: chi è in solo ascolto sente anche l'operatore quando trasmette (net); si toglie in\n  Impostazioni › Sicurezza in trasmissione (server). Non nei modi dati e in CW.\n- Bitrate Opus: da 8 a 32 kbit/s in Impostazioni (16 di serie).\n- IPv6 diretto: se server e client hanno IPv6 pubblico il client prova prima IPv6 (niente NAT, passa il CGNAT).\n  Il server chiede al router con PCP di lasciar passare le sue porte; senza PCP vanno permesse a mano nel firewall\n  IPv6 del router. Se IPv6 non risponde si resta su IPv4.\n- Server senza finestra: «IP-TRX-CTRL --senza-finestra» avvia il server con le impostazioni salvate (Raspberry Pi\n  senza schermo). Con il pacchetto .deb: sudo systemctl enable --now ip-trx-ctrl-server@NOMEUTENTE\n- WinKeyer per i programmi di log (client): Impostazioni › WinKeyer. N1MM, DXLog, TR4W, Win-Test, QLog vedono un\n  WinKeyer e il loro CW parte dalla radio. Windows: coppia di porte com0com; Linux e Mac: porta «virtuale».	FUNKCE 0.3.7 (převzaté z remoteAudio, PiRO, rustyrig, rigcontrol a CAESAR)\n- VOX (klient): tlačítko «VOX» vedle PTT. PTT se zapne samo, když mluvíš, a uvolní se po době držení.\n  Zapíná se jen tlačítkem a při každém spuštění je vypnutý. Práh a držení v Nastavení › VOX, squelch\n  řeči a nahrávání. Jsou potřeba sluchátka.\n- Neuronové NR (klient): karta Zvuk › «Neuronové NR». Neuronová síť HamNoise (od e04, stejná jako PiRO) natrénovaná\n  na signálech KV, s jedním modelem pro fonii (SSB, AM, FM) a jedním pro CW; v digitálních druzích provozu nedělá nic. Hodnota\n  25-100 % určuje, kolik filtruje: u slabých signálů nižší hodnota propustí více signálu. ~60 ms zpoždění.\n- Squelch řeči (klient): karta Zvuk › «Squelch řeči». V SSB, AM a FM odstraní šum mezi dvěma relacemi:\n  otevře se, když rozpozná hlas, ne na nosné, tóny CW ani šum. Žádný práh k nastavení.\n- Nahrávání: karta Zvuk › «● Nahrávat» uloží WAV (8 kHz) s příjmem i vysíláním do složky\n  «registrazioni»; s volbou «Nahrávat zvuk každého QSO» začne samo, když zadáš značku v\n  Deníku, a skončí na «Zapsat», se značkou v názvu souboru.\n- Poznámky: karta «Poznámky». Krátké zprávy mezi obsluhou a posluchači, i z webové stránky; zůstávají hodinu.\n- Příposlech vysílání: kdo jen poslouchá, slyší i operátora, když vysílá (kroužky); vypíná se v\n  Nastavení › Bezpečnost vysílání (server). Ne v digitálních druzích provozu a CW.\n- Datový tok Opus: od 8 do 32 kbit/s v Nastavení (výchozí 16).\n- Přímé IPv6: pokud server i klient mají veřejné IPv6, klient nejprve zkouší IPv6 (žádný NAT, projde přes CGNAT).\n  Server žádá router přes PCP o propuštění svých portů; bez PCP je třeba je ručně povolit ve\n  firewallu IPv6 routeru. Pokud IPv6 neodpovídá, zůstane IPv4.\n- Server bez okna: «IP-TRX-CTRL --senza-finestra» spustí server s uloženým nastavením (Raspberry Pi bez displeje).\n  S balíčkem .deb: sudo systemctl enable --now ip-trx-ctrl-server@UŽIVATEL\n- WinKeyer pro deníkové programy (klient): Nastavení › WinKeyer. N1MM, DXLog, TR4W, Win-Test, QLog vidí\n  WinKeyer a jejich CW odchází ze stanice. Windows: dvojice portů com0com; Linux a Mac: «virtuální» port.
+Genero un codice fisso nuovo? Quello attuale smette subito di valere; i client già abbinati restano.	Vytvořit nový pevný kód? Současný okamžitě přestane platit; již spárovaní klienti zůstávají.
+Giù di un passo (anche la rotella sul pulsante)	O krok dolů (i kolečkem myši na tlačítku)
+Guadagno TX della radio	Zisk TX stanice
+Hamlib (porta seriale o rete)	Hamlib (sériový port nebo síť)
+Hamlib non incluso: imposta il percorso di rigctld.exe nelle Impostazioni.	Hamlib není součástí: uveď cestu k rigctld.exe v Nastavení.
+Hamlib non trovato: installalo con «brew install hamlib» oppure imposta il percorso di rigctld.	Hamlib nenalezen: nainstaluj ho příkazem «brew install hamlib» nebo uveď cestu k rigctld.
+Ho capito	Rozumím
+I client che si abbinano con il codice fisso partono in solo ascolto	Klienti párující pevným kódem začínají v režimu jen poslechu
+i VFO	VFO
+Icom in rete · 	Icom v síti · 
+Icom in rete: attendo il collegamento alla radio	Icom v síti: čekám na spojení se stanicí
+ICOM LAN la radio risponde all'indirizzo CI-V 	ICOM LAN stanice odpovídá na adrese CI-V 
+Icom LAN · audio della radio	Icom LAN · zvuk stanice
+Il browser parte in solo ascolto (poi si abilita nell'elenco dei client)	Prohlížeč začíná v režimu jen poslechu (povolí se pak v seznamu klientů)
+Il CAT passa dal TCI: il panadapter usa il flusso IQ del programma della radio (ExpertSDR, Thetis…), senza altre impostazioni.	CAT jde přes TCI: panadaptér používá proud IQ z programu stanice (ExpertSDR, Thetis…), bez dalšího nastavení.
+il client	klient
+Il client funziona lo stesso se il server ha le porte aperte; senza UPnP però non può proporre le sue porte quando quelle del server non bastano.\n\n	Klient i tak funguje, pokud má server otevřené porty; bez UPnP však nemůže navrhnout vlastní porty, když porty serveru nestačí.\n\n
+Il client ha cambiato le schede audio: ingresso «	Klient změnil zvukové karty: vstup «
+Il client le propone al server per il collegamento inverso (il server si collega a questo PC).	Klient je navrhuje serveru pro zpětné spojení (server se připojí k tomuto počítači).
+il codice di abbinamento non corrisponde	párovací kód nesouhlasí
+Il codice fisso (12 cifre) vale finché non lo cambi o non disattivi l'opzione: chi lo riceve si abbina quando vuole, anche dopo giorni, e poi entra nell'elenco dei client. È comodo ma meno sicuro del numero temporaneo: chi lo scopre può abbinarsi. Dallo solo a persone fidate, cambialo se è circolato troppo e togli dall'elenco i client che non devono più entrare. Cambiare il codice non toglie l'accesso ai client già abbinati.	Pevný kód (12 číslic) platí, dokud ho nezměníš nebo nevypneš volbu: kdo ho dostane, spáruje se, kdy chce, i po dnech, a pak se dostane do seznamu klientů. Pohodlné, ale méně bezpečné než dočasné číslo: kdo ho najde, může se spárovat. Dávej ho jen důvěryhodným lidem, změň ho, pokud se příliš rozšířil, a odstraň ze seznamu klienty, kteří už nemají mít přístup. Změna kódu neodebere přístup již spárovaným klientům.
+Il comando non è partito.	Příkaz se nespustil.
+Il controllo legge la pagina pubblica delle release (api.github.com) e scarica il pacchetto da GitHub, senza account: GitHub vede l'indirizzo IP di chi chiede, come per qualunque pagina web. Nient'altro viene mandato. Impostazioni, chiavi e abbinamenti non si toccano.	Kontrola čte veřejnou stránku verzí (api.github.com) a stahuje balíček z GitHubu, bez účtu: GitHub vidí IP adresu tazatele, jako u každé webové stránky. Nic jiného se neposílá. Nastavení, klíče a párování zůstávají nedotčeny.
+Il dettaglio è nel registro sessioni.log (Impostazioni › Apri cartella dati). Guida: Aiuto › Porte e collegamento.	Podrobnosti v protokolu sessioni.log (Nastavení › Otevřít složku dat). Průvodce: Nápověda › Porty a spojení.
+Il firewall non ha accettato la regola: prova da Sicurezza di Windows › Firewall e protezione rete › Consenti app attraverso il firewall.	Firewall nepřijal pravidlo: zkus to přes Zabezpečení Windows › Firewall a ochrana sítě › Povolit aplikaci přes firewall.
+Il LED verde «UPnP» in alto lampeggia finché il router continua a rispondere (controllo ogni 60 secondi).	Zelená kontrolka «UPnP» nahoře bliká, dokud router odpovídá (kontrola každých 60 sekund).
+Il manipolatore è su questo PC e manda al server i tempi del tasto, come il tasto verticale sulla seriale: il server li ripete con il ritardo fisso impostato qui sopra. Con il tasto in modo tastiera i tasti Ctrl non servono ad altro in questa finestra. Anche nella pagina web funzionano il modo tastiera e il MIDI (Chrome, Edge).	Klíč je v tomto počítači a posílá časy klíčování na server, jako ruční klíč na sériovém portu: server je opakuje s pevným zpožděním nastaveným výše. S klíčem v režimu klávesnice klávesy Ctrl v tomto okně nic jiného nedělají. I na webové stránce funguje režim klávesnice a MIDI (Chrome, Edge).
+Il mio locatore	Můj lokátor
+Il numero è scaduto (vale 10 minuti): premi Riprova per averne uno nuovo.	Číslo vypršelo (platí 10 minut): stiskni Zkusit znovu pro nové.
+Il peer ha rifiutato lo scambio dei ruoli.	Protistanice odmítla výměnu rolí.
+Il programma continua a riprovare da solo. Intanto puoi chiedere a chi sta al server il codice di riserva.	Program to dál zkouší sám. Mezitím můžeš požádat toho, kdo je u serveru, o záložní kód.
+Il programma ha tolto il PTT	Program uvolnil PTT
+Il programma si riavvia con il nuovo ruolo.	Program se restartuje s novou rolí.
+Il rapporto raccoglie versione, sistema, impostazioni principali (senza chiavi né codici) e gli ultimi registri errori.log e sessioni.log. Gli indirizzi IP pubblici diventano [IP-1], [IP-2]…; restano solo gli indirizzi di rete locale. Prima di allegarlo puoi aprirlo e leggerlo.	Zpráva shromažďuje verzi, systém, hlavní nastavení (bez klíčů a kódů) a poslední protokoly errori.log a sessioni.log. Veřejné IP adresy se stanou [IP-1], [IP-2]…; zůstávají jen adresy místní sítě. Než ji přiložíš, můžeš ji otevřít a přečíst.
+Il registro si apre con il pulsante «Registro» in alto. Frequenza, banda, modo e orari si prendono dalla radio; il file ADIF esportato va bene per LoTW, QRZ e Club Log. Porta 2237 = quella di WSJT-X: se WSJT-X è aperto sullo stesso PC, nel programma di log aggiungi una seconda porta o usa l'inoltro (multicast 224.0.0.1).	Deník se otevírá tlačítkem «Deník» nahoře. Frekvence, pásmo, druh provozu a časy se berou ze stanice; exportovaný soubor ADIF se hodí pro LoTW, QRZ a Club Log. Port 2237 = port WSJT-X: pokud je WSJT-X otevřen ve stejném počítači, přidej v deníkovém programu jiný port nebo použij přeposílání (multicast 224.0.0.1).
+Il registro viene salvato anche nel log delle sessioni.	Deník se ukládá i do protokolu relace.
+Il registro è il file registro.adi nella cartella dei dati del programma.	Deník je soubor registro.adi ve složce dat programu.
+Il ROS ha raggiunto 	SWR dosáhl 
+il router del server non accetta altre porte	router serveru nepřijímá další porty
+Il router di questo PC non risponde con UPnP, quindi le porte non sono state aperte.	Router tohoto počítače neodpovídá na UPnP, takže porty nebyly otevřeny.
+il router di questo PC non risponde con UPnP: uso porte del PC, che funzionano solo con DMZ o inoltro manuale. Per inoltrarle a mano scegli due porte fisse in Impostazioni › PORTE APERTE SUL ROUTER	router tohoto počítače neodpovídá na UPnP: používám porty počítače, které fungují jen s DMZ nebo ručním přesměrováním. Chceš-li je přesměrovat ručně, vyber dva pevné porty v Nastavení › PORTY OTEVŘENÉ V ROUTERU
+Il router ha accettato le porte con UPnP, ma da internet non si entra	Router přijal porty přes UPnP, ale z internetu se dovnitř nelze dostat
+il router non ha aperto la nuova porta audio (	router neotevřel nový zvukový port (
+il router non ha aperto porte raggiungibili da internet (	router neotevřel žádný port dosažitelný z internetu (
+il router non può aprire la porta (in uso o politica)	router nemůže port otevřít (používán nebo politika)
+il router non risponde a PCP	router neodpovídá na PCP
+il router non risponde con UPnP (	router neodpovídá na UPnP (
+il router non risponde più a UPnP: ricomincio la ricerca	router přestal odpovídat na UPnP: začínám hledání znovu
+il router rifiuta le porte con 	router odmítá porty s 
+Il router risponde con 	Router odpovídá s 
+il server	server
+Il server ha tolto il PTT	Server uvolnil PTT
+Il server le usa al posto delle porte automatiche, che cambiano a ogni avvio.	Server je používá místo automatických portů, které se mění při každém spuštění.
+Il server sta preparando l'accesso: riprova tra qualche secondo.	Server připravuje přístup: zkus to znovu za několik sekund.
+il server ti ha impostato in solo ascolto	server tě přepnul do režimu jen poslechu
+Il server userà porte locali: vanno bene dalla stessa rete locale, oppure da fuori con una DMZ o un inoltro manuale sul router.\n\n	Server použije místní porty: fungují ze stejné místní sítě nebo zvenku s DMZ či ručním přesměrováním v routeru.\n\n
+il server è dietro CGNAT o un firewall e il router di questo PC non apre porte con UPnP	server je za CGNAT nebo firewallem a router tohoto počítače neotevírá porty přes UPnP
+il server è dietro CGNAT o un firewall e nemmeno le porte di questo PC sono raggiungibili da internet (anche qui CGNAT o firewall)	server je za CGNAT nebo firewallem a ani porty tohoto počítače nejsou dosažitelné z internetu (i zde CGNAT nebo firewall)
+Il server è occupato: è collegato 	Server obsazen, připojen operátor: 
+Il tuo operatore sembra usare il CGNAT: il server potrebbe non essere raggiungibile da internet.	Zdá se, že tvůj poskytovatel používá CGNAT: server nemusí být z internetu dosažitelný.
+Impossibile aprire l'ingresso audio	Nelze otevřít zvukový vstup
+Impossibile aprire l'uscita audio	Nelze otevřít zvukový výstup
+Imposta	Nastavit
+Impostazioni	Nastavení
+Impronta dell'abbinamento	Otisk párování
+in ascolto su HTTPS porta 	naslouchá na portu HTTPS 
+in ascolto su ws://127.0.0.1:	naslouchá na ws://127.0.0.1:
+In attesa dei dati del panadapter…	Čekám na data panadaptéru…
+In attesa del client	Čekám na klienta
+In attesa del client…	Čekám na klienta…
+In attesa dell'abbinamento	Čekám na párování
+In avvio…	Spouští se…
+In questo PC	V tomto počítači
+In SSB gli stessi tasti tornano messaggi WAV	V SSB se stejné klávesy znovu stanou zprávami WAV
+In SSB, AM e FM toglie il fruscio tra un intervento e l'altro: apre solo quando sente una voce, non con portanti o scariche.	V SSB, AM a FM odstraní šum mezi dvěma relacemi: otevře se jen, když slyší hlas, ne na nosné nebo šum.
+IN TRASMISSIONE	VYSÍLÁ
+In trasmissione da 	Vysílá od 
+In trasmissione non cambio 	Během vysílání neměním 
+Indirizzo	Adresa
+indirizzo annunciato dalla radio	adresa hlášená stanicí
+Indirizzo del programma della radio (TCI)	Adresa programu stanice (TCI)
+indirizzo dell'IC-7300	Adresa IC-7300
+indirizzo dell'IC-7300MK2	Adresa IC-7300MK2
+Indirizzo della radio	Adresa stanice
+indirizzo di fabbrica	tovární adresa
+indirizzo pubblico	veřejná adresa
+Informazioni e licenze	O programu a licence
+Ingresso del PTT	Vstup PTT
+Ingresso del tasto CW	Vstup klíče CW
+ingresso seriale	sériový vstup
+Ingresso: audio RX della radio (va al client)	Vstup: zvuk RX stanice (jde ke klientovi)
+Inserisci il nominativo.	Zadej značku.
+installato come Flatpak: per aggiornarlo scarica il file .flatpak nuovo dalla pagina delle versioni e installalo con «flatpak install --user ./IP-TRX-CTRL-…flatpak» (o aprilo con un doppio clic)	nainstalováno jako Flatpak: pro aktualizaci stáhni nový soubor .flatpak ze stránky verzí a nainstaluj ho příkazem «flatpak install --user ./IP-TRX-CTRL-…flatpak» (nebo ho otevři dvojklikem)
+installato con il gestore dei pacchetti del sistema: per aggiornarlo installa il pacchetto nuovo allo stesso modo	nainstalováno správcem balíčků systému: pro aktualizaci nainstaluj nový balíček stejným způsobem
+installato con il pacchetto di Slackware: per aggiornarlo scarica il .txz nuovo e installalo da root con «upgradepkg ip-trx-ctrl-…txz»	nainstalováno balíčkem Slackware: pro aktualizaci stáhni nový .txz a nainstaluj ho jako root příkazem «upgradepkg ip-trx-ctrl-…txz»
+Installazione di IP-TRX-CTRL 	Instalace IP-TRX-CTRL 
+Intensità	Intenzita
+Intensità cascata	Intenzita vodopádu
+Interrotto	Přerušeno
+Inverti ruoli	Vyměnit role
+Invia	Odeslat
+Invio ai programmi di log spento: si accende in Impostazioni › REGISTRO DEI QSO.	Odesílání do deníkových programů je vypnuto: zapni ho v Nastavení › DENÍK QSO.
+Invio CW (testo delle macro dal client)	Odesílání CW (text makra od klienta)
+IP pubblico non verificabile dai servizi esterni	Veřejnou IP nelze ověřit externími službami
+IP pubblico visto da internet: 	Veřejnou IP nelze ověřit externími službami 
+IP server	Veřejná IP viděná z internetu:
+IP-TRX-CTRL abbinamento	Párování IP-TRX-CTRL
+IP-TRX-CTRL abbinamento client	Párování klienta IP-TRX-CTRL
+IP-TRX-CTRL azzurra	IP-TRX-CTRL světle modrá
+IP-TRX-CTRL pagina web	Webová stránka IP-TRX-CTRL
+IP-TRX-CTRL · prima configurazione	IP-TRX-CTRL · první nastavení
+IP-TRX-CTRL · protezione ROS	IP-TRX-CTRL · ochrana SWR
+IP-TRX-CTRL · versioni	IP-TRX-CTRL · verze
+IP-TRX-CTRL – GUIDA RAPIDA	IP-TRX-CTRL – STRUČNÝ PRŮVODCE
+IP-TRX-CTRL.app è in una cartella in cui non puoi scrivere (o è ancora dentro il .dmg): spostalo in Applicazioni	IP-TRX-CTRL.app je ve složce, do které nemůžeš zapisovat (nebo stále v souboru .dmg): přesuň ho do Aplikací
+IPv4 sì (	IPv4 ano (
+IPv6 solo locale (	IPv6 jen místní (
+IPv6 sì (	IPv6 ano (
+Jitter buffer (pre-riempimento): 	Vyrovnávací paměť jitteru (předplnění): 
+KEYER (solo client)\nSSB: F1..F8 trasmettono messaggi WAV (pulsante «File WAV…»). Filtro, compressore e volume come in WavPTT.\nCW: F1..F8 trasmettono testi in CW con il keyer interno della radio (pulsante «Macro…»).\nVariabili: {MYCALL} {CALL} {NR} {RST}. Ctrl+Alt+F1..F8 funzionano anche da altri programmi. Esc interrompe.	KLÍČOVÁNÍ (jen klient)\nSSB: F1..F8 posílají zprávy WAV (tlačítko «Soubory WAV…»). Filtr, kompresor a hlasitost jako ve WavPTT.\nCW: F1..F8 posílají texty CW vestavěným klíčováním stanice (tlačítko «Makro…»).\nProměnné: {MYCALL} {CALL} {NR} {RST}. Ctrl+Alt+F1..F8 fungují i z jiných programů. Esc přeruší.
+keyer della radio via CAT	klíčování stanice přes CAT
+l'altro PC chiede di tornare a TCP	druhý počítač žádá o návrat k TCP
+L'altro PC ha una versione più vecchia	Druhý počítač má starší verzi
+l'altro PC riceve su UDP	druhý počítač přijímá na UDP
+l'operatore si è scollegato: il primo che si ricollega trasmette	operátor se odpojil: vysílá ten, kdo se první znovu připojí
+l'UPnP l'ha dato un altro apparecchio della rete (	UPnP přišlo z jiného zařízení v síti (
+la cartella del programma (	složka programu (
+La chiave del server «	Klíč serveru «
+la frequenza del VFO B	Frekvence VFO B
+la porta CW coincide con quella del CAT (aperta da rigctld): il CW viene inviato via CAT; scegli la seconda porta seriale della radio o un adattatore	Port CW je stejný jako port CAT (otevřený rigctld): CW se posílá přes CAT; vyber druhý sériový port stanice nebo adaptér
+la radio accetta il collegamento, accesso in corso…	stanice přijímá spojení, přihlašuji…
+la radio concede CI-V e audio, apertura dei flussi…	stanice poskytuje CI-V a zvuk, otevírám proudy…
+la radio ha chiuso i flussi di CI-V e audio	stanice zavřela proudy CI-V a zvuku
+la radio ha chiuso il collegamento	stanice zavřela spojení
+la radio ha chiuso la sessione: mi ricollego	stanice zavřela relaci: připojuji znovu
+la radio ha rifiutato il rinnovo dell'accesso: mi ricollego	stanice odmítla opětovné přihlášení: připojuji znovu
+la radio ha tolto CI-V e audio (un altro programma?): mi ricollego	stanice odebrala CI-V a zvuk (jiný program?): připojuji znovu
+La radio non accetta testo CW via CAT (send_morse)	Stanice nepřijímá text CW přes CAT (send_morse)
+La radio non risponde su nessuna porta: controlla cavo, alimentazione e impostazioni CI-V/CAT.	Stanice neodpovídá na žádném portu: zkontroluj kabel, napájení a nastavení CI-V/CAT.
+la radio rifiuta il collegamento: un altro programma (ARCP-890, wfview…) è già collegato, o KNS è spento nel menu	stanice odmítá spojení: jiný program (ARCP-890, wfview…) je již připojen, nebo je KNS v menu vypnuto
+la radio risponde ma non dà l'identificativo	stanice odpovídá, ale nehlásí ID
+la radio risponde, accesso in corso…	stanice odpovídá, přihlašuji…
+la radio risponde, identificativo 	stanice odpovídá, ID 
+La radio è collegata in rete (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705…; Kenwood TS-890S): niente cavi USB al PC	Stanice je připojena k síti (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705…; Kenwood TS-890S): žádné kabely USB do počítače
+la radio è in uso da 	stanici používá 
+La rete di Windows è impostata come «Pubblica»: Windows blocca le risposte del router. Impostazioni › Rete e Internet › proprietà della rete › scegli «Privata», poi riavvia il programma.	Síť Windows je nastavena jako «Veřejná»: Windows blokuje odpovědi routeru. Nastavení › Síť a internet › vlastnosti sítě › vyber «Soukromá», pak restartuj program.
+LAN Icom	Icom LAN
+Larghezza	Šířka
+Lascia bloccata	Nechat zablokované
+Latenza	Zpoždění
+Le impostazioni valgono sul server (è lui che misura il ROS e blocca la trasmissione): vengono mandate al server al salvataggio.	Nastavení platí na serveru (ten měří SWR a blokuje vysílání): při uložení se posílají na server.
+Le impostazioni valgono sul server. Per cambiarle da qui collega il client a un server 0.2.4 o successivo con la radio in funzione.	Nastavení platí na serveru. Chceš-li je měnit odsud, připoj klienta k serveru 0.2.4 nebo novějšímu se zapnutou stanicí.
+Le memorie del server le cambia solo un client che può trasmettere (	Paměti serveru může měnit jen klient, který smí vysílat (
+Le parti nuove si possono nascondere per tenere la finestra più piccola.	Nové části lze skrýt, aby bylo okno menší.
+Leggi dalla radio	Načíst ze stanice
+Leggo l'elenco delle radio da Hamlib…	Načítám seznam stanic z Hamlib…
+libX11 non disponibile: 	libX11 nedostupná: 
+Linux / Raspberry: il programma crea da solo due cavi (IP-TRX-CTRL RX e TX) con pactl.	Linux / Raspberry: program sám vytvoří dva kabely (IP-TRX-CTRL RX a TX) přes pactl.
+Livello	Úroveň
+Livello audio ricevuto dal client	Úroveň zvuku přijatého od klienta
+Livello audio ricevuto dal server	Úroveň zvuku přijatého ze serveru
+Livello audio ricevuto dalla radio	Úroveň zvuku přijatého ze stanice
+Livello Hamlib per il guadagno TX (es. MICGAIN)	Úroveň Hamlib pro zisk TX (např. MICGAIN)
+lo split	split
+Locatore	Lokátor
+Macro CW (F1 – F8)	Makra CW (F1 – F8)
+Manda ogni QSO ai programmi di log con il protocollo UDP di WSJT-X (GridTracker, JTAlert, Log4OM, N1MM…)	Posílat každé QSO deníkovým programům protokolem UDP WSJT-X (GridTracker, JTAlert, Log4OM, N1MM…)
+manipolatore CW	Klíč CW
+Manipolatore iambico, modo A	Jambický klíč, režim A
+Manipolatore iambico, modo B	Jambický klíč, režim B
+Memorie	Paměti
+Memorie (di questo PC e del server)	Paměti (tohoto počítače a serveru)
+Memorie WAV (F1 – F8)	Paměti WAV (F1 – F8)
+messaggio di controllo 	řídicí zpráva 
+metodo non permesso	metoda není povolena
+Metodo PTT e CW	Metoda PTT a CW
+Metti mute	Ztlumit
+Mi scollego da «	Odpojuji se od «
+Microfono (verso la radio)	Mikrofon (do stanice)
+Microfono non disponibile (permesso negato?)	Mikrofon nedostupný (přístup odepřen?)
+MIDI non disponibile sul Mac: usa il modo tastiera. 	MIDI není na Macu dostupné: použij režim klávesnice. 
+minuti	minut
+Mio IP	Moje IP
+Mio IP (client)	Moje IP (klient)
+Mio nominativo	Moje značka
+Modello (Hamlib)	Model (Hamlib)
+modello e indirizzo dell'IC-7300	Model a adresa IC-7300
+modo	druh provozu
+MODO CW\nCascata 0-2000 Hz e decodificatore sul pitch (200-1000 Hz, letto dalla radio). Clic su un segnale nella fascia\ndel pitch per spostare il pitch; clic fuori dalla fascia per aprire una finestra di decodifica in più.\nDecodifica (dalla 0.3.9): «DeepCW (rete neurale)» o «Classico». DeepCW è la rete di deepcw-engine (e04, MIT)\nriscritta in C#: ascolta 25 Hz attorno al segnale e legge anche segnali sotto il rumore; il testo esce con 2-3\nsecondi di ritardo, quando è sicuro. La «Larghezza» diventa il campo in cui la sintonia fine automatica\ncerca il segnale (±25-100 Hz). Il Classico usa soglia e velocità RX come prima.	PROVOZ CW\nVodopád 0-2000 Hz a dekodér na tónu (200-1000 Hz, načteno ze stanice). Klikni na signál v pásmu\ntónu pro posun tónu; klikni mimo pásmo pro otevření dalšího okna dekódování.\nDekódování (od 0.3.9): «DeepCW (neuronová síť)» nebo «Klasický». DeepCW je síť z deepcw-engine (e04, MIT)\npřepsaná do C#: poslouchá 25 Hz kolem signálu a čte i signály pod šumem; text přichází o 2-3\nsekundy později, když je jistý. «Šířka» se stává oblastí, kde automatické jemné doladění\nhledá signál (±25-100 Hz). Klasický používá práh a rychlost RX jako dosud.
+MODO CW: FILTRO E CASCATA\nEntrando in CW il programma chiede alla radio il filtro largo (3000 Hz di serie, scelta 1200-3600 Hz) così la\ncascata mostra tutta la banda 0-2000 Hz; togli «Filtro largo» per tornare al filtro stretto. Il cursore\n«Intensità» abbassa il colore del rumore e fa risaltare i segnali; dalla 0.3.9, come in SkyRoof di VE3NEA, ci\nsono anche «Contrasto» e «Colori» (le tavolozze di SkyRoof, valide anche per il panadapter), ogni riga è riferita\nal suo rumore e i segnali stretti non spariscono quando la cascata è bassa. Dalla 0.2.5 la cascata scorre 3 volte più\nveloce (una colonna ogni 21 ms circa, circa 14 secondi visibili). A destra lo scostamento dal pitch (000 sul\npitch), a sinistra la QRG reale dei segnali; col mouse sulla cascata si legge la QRG precisa del punto.	PROVOZ CW: FILTR A VODOPÁD\nPři přepnutí na CW program požádá stanici o široký filtr (výchozí 3000 Hz, volba 1200-3600 Hz), aby\nvodopád ukazoval celé pásmo 0-2000 Hz; zruš zaškrtnutí «Široký filtr» pro návrat k úzkému filtru. Posuvník\n«Intenzita» snižuje barvu šumu a zvýrazňuje signály; od 0.3.9 jsou, jako v SkyRoof od VE3NEA,\ni «Kontrast» a «Barvy» (palety SkyRoof, platí i pro panadaptér), každý řádek se zobrazuje vzhledem\nk vlastnímu šumu a úzké signály nezmizí, když je vodopád nízký. Od 0.2.5 vodopád roluje 3krát\nrychleji (sloupec přibližně každých 21 ms, viditelných asi 14 sekund). Vpravo odchylka od tónu (000 na\ntónu), vlevo skutečná frekvence signálů; s myší na vodopádu čteš přesnou frekvenci bodu.
+Mute / inibizione: 	Ztlumení / blokace: 
+Mute / inibizione: —	Ztlumení / blokace: —
+Mute dell'ingresso audio del server tolto in automatico.	Ztlumení zvukového vstupu serveru automaticky zrušeno.
+Mute dell'uscita audio del server tolto in automatico.	Ztlumení zvukového výstupu serveru automaticky zrušeno.
+Nel menu della radio: Set › Network › Network Control ON, e un utente in Network User1 (nome e password, al massimo 16 caratteri; IC-705: anche Wi-Fi o rete LAN attiva e collegata). Il programma parla con la radio come RS-BA1, wfview e Hamlib: tre porte UDP (controllo 50001, poi CI-V e audio sulle porte che la radio assegna), audio LPCM 16 bit a 48 kHz ricampionato a 8 kHz. Radio previste: IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705, IC-905. Lascia il modello su «Automatico»: il programma riconosce da solo la radio (dal nome con cui si presenta in rete e dall'identificativo che dà al comando CI-V 19 00) e trova l'indirizzo CI-V che risponde, anche se cambiato nel menu. Kenwood TS-890S: menu KNS acceso con un utente (fino a 32 caratteri), porta 60000; il programma accede con KNS (CAT su TCP 60000, audio VoIP RTP a 16 kHz su UDP 60001) e nel menu della radio l'ingresso audio di trasmissione va messo su LAN. Da fuori casa: VPN (Tailscale, WireGuard) verso la rete della radio, oppure le porte aperte sul router (Icom UDP 50001-50003, Kenwood TCP 60000 e UDP 60001).	V menu stanice: Set › Network › Network Control ON a uživatel v Network User1 (jméno a heslo, nejvýše 16 znaků; IC-705: také Wi-Fi nebo LAN aktivní a připojené). Program se stanicí komunikuje jako RS-BA1, wfview a Hamlib: tři porty UDP (řízení 50001, pak CI-V a zvuk na portech přidělených stanicí), zvuk LPCM 16 bitů při 48 kHz převzorkovaný na 8 kHz. Podporované stanice: IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705, IC-905. Nech model na «Automaticky»: program stanici rozpozná sám (podle názvu, který ukazuje v síti, a ID, které vrací na příkaz CI-V 19 00) a najde odpovídající adresu CI-V, i když byla v menu změněna. Kenwood TS-890S: menu KNS zapnuté s uživatelem (až 32 znaků), port 60000; program se přihlásí přes KNS (CAT na TCP 60000, zvuk VoIP RTP 16 kHz na UDP 60001) a v menu stanice musí být zvukový vstup pro vysílání nastaven na LAN. Mimo domov: VPN (Tailscale, WireGuard) do sítě stanice nebo porty otevřené v routeru (Icom UDP 50001-50003, Kenwood TCP 60000 a UDP 60001).
+Nel programma digitale scegli la radio «TCI Client» (JTDX: Impostazioni › Radio › TCI) con indirizzo 127.0.0.1 e questa porta (di serie 40001): frequenza, modo, split e PTT passano alla radio, l'audio ricevuto arriva al programma e quello che trasmette va alla radio, come per una radio SDR con TCI. Il server ascolta solo su questo PC. Stato: 	V digitálním programu vyber stanici «TCI Client» (JTDX: Settings › Radio › TCI) s adresou 127.0.0.1 a tímto portem (výchozí 40001): frekvence, druh provozu, split a PTT jdou do stanice, přijatý zvuk přichází do programu a to, co program vysílá, jde do stanice, jako u SDR stanice s TCI. Server naslouchá jen v tomto počítači. Stav: 
+Nero	Černá
+nero	černá
+nessun abbinamento	žádné párování
+nessun altro router UPnP: non uso l'apparecchio 	žádný další router UPnP: zařízení nepoužívám 
+nessun broker	žádný broker
+Nessun cavo trovato: installa BlackHole 2ch (brew install blackhole-2ch) e riavvia il programma.	Kabel nenalezen: nainstaluj BlackHole 2ch (brew install blackhole-2ch) a restartuj program.
+Nessun cavo trovato: installa VB-CABLE (lo propone l'installatore) e riavvia il PC.	Kabel nenalezen: nainstaluj VB-CABLE (instalátor ho nabízí) a restartuj počítač.
+Nessun client abbinato.	Žádný spárovaný klient.
+Nessun dispositivo MIDI trovato. 	Zařízení MIDI nenalezeno. 
+Nessun filtro	Žádný filtr
+nessun filtro: escono anche le porte alte	žádný filtr: vycházejí i vysoké porty
+nessun indirizzo del server sul broker	žádná adresa serveru v brokeru
+nessun indirizzo IPv6 pubblico su questo PC	žádná veřejná adresa IPv6 v tomto počítači
+nessun pacchetto UDP da 4 s	žádný paket UDP za 4 s
+nessun server abbinato	žádný spárovaný server
+Nessun server abbinato.	Žádný spárovaný server.
+Nessun server ha risposto a questo codice fisso (cifre sbagliate, codice fisso disattivato o cambiato, server spento).	Na tento pevný kód neodpověděl žádný server (chybné číslice, pevný kód vypnutý nebo změněný, server vypnutý).
+Nessun server ha risposto a questo numero (cifre sbagliate, numero scaduto o broker MQTT irraggiungibili).	Na toto číslo neodpověděl žádný server (chybné číslice, číslo vypršelo nebo brokery MQTT nedosažitelné).
+nessuna memoria	žádné paměti
+Nessuna porta aperta sul router: aspetto le porte del client	Žádný port otevřený v routeru: čekám na porty klienta
+Nessuna porta apribile	Nelze otevřít žádný port
+nessuna porta per il CW: il CW viene inviato via CAT	žádný port pro CW: CW se posílá přes CAT
+Nessuna porta è apribile: io mi spengo perché non riesco a funzionare.	Nelze otevřít žádný port: vypínám se, protože nemohu fungovat.
+nessuna porta è risultata raggiungibile da internet su nessuno dei due lati	žádný port se neukázal jako dosažitelný z internetu na žádné straně
+nessuna risorsa libera	žádné volné prostředky
+nessuna risposta	žádná odpověď
+nessuna risposta (i pacchetti vengono scartati: firewall, router senza inoltro o CGNAT)	žádná odpověď (pakety se zahazují: firewall, router bez přesměrování nebo CGNAT)
+Niente cambi di frequenza, modo, filtro e split durante la trasmissione	Žádné změny frekvence, druhu provozu, filtru a splitu během vysílání
+Nome	Název
+nome del client	název klienta
+nome del server	název serveru
+Nome sul tasto	Název tlačítka
+nome utente (da 1 a 32 caratteri) e password (al massimo 32) dell'utente KNS della radio	uživatelské jméno (1 až 32 znaků) a heslo (nejvýše 32) uživatele KNS stanice
+Nome utente e password della radio: al massimo 	Uživatelské jméno a heslo stanice: nejvýše 
+nome utente e password della radio: al massimo 16 caratteri (come nel menu Network User della radio)	uživatelské jméno a heslo stanice: nejvýše 16 znaků (jako v menu stanice Network User)
+nome utente o password della radio sbagliati	chybné uživatelské jméno nebo heslo stanice
+nome utente o password KNS sbagliati (provati amministratore e utente): controlla il menu KNS della radio	chybné uživatelské jméno nebo heslo KNS (zkoušen správce i uživatel): zkontroluj menu KNS stanice
+Nominativo	Značka
+nominativo	značka
+non autorizzato (PCP disattivato o vietato per questo PC nel router)	neoprávněno (PCP v routeru vypnuto nebo pro tento počítač zakázáno)
+non avviata: 	nespuštěno: 
+Non c'è ancora un abbinamento da esportare.	Zatím není co exportovat.
+Non collegato al server	Nepřipojeno k serveru
+non configurata	nenakonfigurováno
+non disponibile su Windows 32 bit	nedostupné ve 32bitových Windows
+Non disponibile su Windows 32 bit.	Nedostupné ve 32bitových Windows.
+non disponibile: 	nedostupné: 
+Non disponibili nella versione per Windows 32 bit.	Nedostupné ve verzi pro 32bitové Windows.
+non il router che porta a internet: le porte aperte lì non arrivano da fuori.\nAttiva l'UPnP sul router principale (di solito 192.168.1.1 o 192.168.0.1) e, se puoi, spegnilo sull'altro apparecchio. Oppure scegli due porte in Impostazioni › PORTE APERTE SUL ROUTER e inoltrale a mano verso questo PC.	ne router do internetu: porty otevřené tam nepouštějí zvenku dovnitř.\nZapni UPnP v hlavním routeru (obvykle 192.168.1.1 nebo 192.168.0.1) a pokud možno ho vypni v druhém zařízení. Nebo vyber dva porty v Nastavení › PORTY OTEVŘENÉ V ROUTERU a přesměruj je ručně na tento počítač.
+NON raggiungibile	NEDOSAŽITELNÝ
+Non riesco a preparare l'abbinamento: il motivo è nell'ultima riga del registro qui sotto. Poi premi Riprova.	Nemohu připravit párování: důvod je na posledním řádku protokolu níže. Pak stiskni Zkusit znovu.
+Non riesco a salvare: 	Nelze uložit: 
+Non riesco a salvarla: 	Nelze ji uložit: 
+Non riesco a salvarlo: 	Nelze ho uložit: 
+Non riesco a scrivere il registro: 	Nelze zapsat deník: 
+non risponde	neodpovídá
+non sono compatibili. Aggiorna tutti e due i PC alla stessa versione.	nejsou kompatibilní. Aktualizuj oba počítače na stejnou verzi.
+non verificabile	neověřitelný
+non verificabile (portquiz.net non risponde)	neověřitelný (portquiz.net neodpovídá)
+non verificabile (servizi esterni non disponibili): la considero buona	neověřitelný (externí služby nedostupné): považuji ho za dobrý
+Notch automatico (ANF)	Automatický notch (ANF)
+Notch automatico (Hamlib ANF)	Automatický notch (Hamlib ANF)
+Note	Poznámky
+Note (	Poznámky (
+Notte	Noc
+notte	noc
+NOVITÀ DELLA 0.3.9\n- Decodifica CW con la rete neurale DeepCW (scheda CW › «Decodifica»), cascata in stile SkyRoof con «Contrasto»\n  e «Colori»: vedi MODO CW più sotto.\n- Meno RAM: l'eseguibile non è più compresso (26-40 MB in meno mentre il programma è aperto).\n- Ricerca del router (UPnP): il programma chiede prima al router se risponde e solo dopo usa Open.NAT; prima\n  la ricerca poteva occupare fino a tre core per 30 secondi ogni minuto e mezzo.\n- Linux: niente giri a vuoto se la scheda audio USB si stacca.	NOVINKY V 0.3.9\n- Dekódování CW neuronovou sítí DeepCW (karta CW › «Dekódování»), vodopád ve stylu SkyRoof s «Kontrastem»\n  a «Barvami»: viz níže PROVOZ CW.\n- Méně RAM: soubor programu už není komprimovaný (o 26-40 MB méně, když je program otevřený).\n- Hledání routeru (UPnP): program se nejprve zeptá, zda router odpovídá, a teprve pak použije Open.NAT; dříve\n  mohlo hledání zatížit až tři jádra na 30 sekund každou minutu a půl.\n- Linux: žádné prázdné smyčky po odpojení zvukové karty USB.
+NOVITÀ DELLA 0.4.0\n- .NET 10: .NET 8 non riceve più correzioni di sicurezza dal 10 novembre 2026 (Windows 7 resta su .NET 6).\n- Aggiornamenti firmati: l'aggiornamento automatico installa solo versioni firmate dall'autore (SHA256SUMS\n  firmato); un file sostituito su GitHub o una versione senza firma non si installano da soli.\n- Flatpak per Linux (x86_64 e ARM64) con Hamlib e i cavi audio virtuali; Homebrew sui Mac; winget su Windows.\n- Audio Opus con meno memoria temporanea (Concentus 2.2).	NOVINKY V 0.4.0\n- .NET 10: .NET 8 nedostává bezpečnostní opravy od 10. listopadu 2026 (Windows 7 zůstává na .NET 6).\n- Podepsané aktualizace: automatická aktualizace instaluje jen verze podepsané autorem (podepsaný\n  SHA256SUMS); soubor vyměněný na GitHubu nebo verze bez podpisu se automaticky neinstaluje.\n- Flatpak pro Linux (x86_64 a ARM64) s Hamlib a virtuálními zvukovými kabely; Homebrew na Macu; winget ve Windows.\n- Zvuk Opus s menší dočasnou pamětí (Concentus 2.2).
+NR neurale	Neuronové NR
+NR neurale spento: 	Neuronové NR vyp.: 
+Numero	Číslo
+Numero di abbinamento (10 cifre) mostrato dal server, o codice fisso del server (12 cifre)	Párovací číslo (10 číslic) zobrazené serverem, nebo pevný kód serveru (12 číslic)
+Numero di abbinamento da dettare al client (10 minuti, una sola volta)	Párovací číslo k přečtení klientovi (10 minut, jen jednou)
+Numero non valido: servono 	Neplatné číslo: je potřeba 
+numero temporaneo	dočasné číslo
+nuova	nový
+Nuova QRG (Hz)	Nová frekvence (Hz)
+Ogni QSO va anche a 	Každé QSO jde také do 
+Operatore alla radio (	Operátor u stanice (
+pacat/parec non disponibili: 	pacat/parec nedostupné: 
+Pacchetti persi	Ztracené pakety
+PACCHETTO	PAKET
+pactl non disponibile (installa pulseaudio-utils o pipewire-pulse)	pactl nedostupný (nainstaluj pulseaudio-utils nebo pipewire-pulse)
+pagina non trovata	stránka nenalezena
+pagina web	webová stránka
+pagina web da 	webová stránka z 
+Panadapter dallo scopio della radio (comandi CI-V 27 10 e 27 11 sul flusso di rete)	Panadaptér z displeje stanice (příkazy CI-V 27 10 a 27 11 přes síťový proud)
+PANADAPTER DELLA RADIO	PANADAPTÉR STANICE
+PANADAPTER DELLA RADIO (dalla 0.3.0)\nLo spettro della radio, a scelta: sul server Impostazioni › Panadapter (spento all'installazione), su ogni PC\nImpostazioni › Finestra principale. SDR con CAT via TCI: flusso IQ, niente altro da impostare. Icom con scopio:\nuna porta CI-V che Hamlib non usa (per esempio la seconda porta USB impostata come CI-V), velocità e indirizzo\nCI-V della radio. Clic sullo spettro = sintonia lì, rotella = un passo. Funzione nuova: se resta in attesa dei\ndati, la riga di stato e sessioni.log (righe PANADAPTER) dicono cosa manca.\nFonti: Icom CI-V Reference Guide IC-9700 e IC-7300MK2 (comandi 27 00, 27 10, 27 11)\n  https://www.icomfrance.com/uploads/files/produit/not-IC-9700_ENG_CI-V_1-en.pdf\n  https://icomuk.co.uk/files/icom/PDF/productAdditionalFile/IC-7300MK2_ENG_CI-V_0.pdf\n  Libreria TCI github.com/ftl/tci (iq_start, iq_samplerate, dds, rx_nr_enable, rx_nb_enable, rx_anf_enable, sql_enable)\n  https://pkg.go.dev/github.com/ftl/tci/client\n  Manuale di rigctl (funzioni NR, NB, ANF, COMP; livelli ATT, PREAMP, AGC, SQL, ALC)\n  https://hamlib.sourceforge.net/html/rigctl.1.html	PANADAPTÉR STANICE (od 0.3.0)\nSpektrum stanice, volitelné: na serveru Nastavení › Panadaptér (při instalaci vypnutý), na každém počítači\nNastavení › Hlavní okno. SDR s CAT přes TCI: proud IQ, nic dalšího k nastavení. Icom s displejem:\nport CI-V, který Hamlib nepoužívá (například druhý port USB nastavený jako CI-V), rychlost stanice a adresa CI-V.\nKliknutí do spektra = naladit tam, kolečko = jeden krok. Novinka: pokud stále čeká na\ndata, stavový řádek a sessioni.log (řádky PANADAPTER) říkají, co chybí.\nZdroje: Icom CI-V Reference Guide IC-9700 a IC-7300MK2 (příkazy 27 00, 27 10, 27 11)\n  https://www.icomfrance.com/uploads/files/produit/not-IC-9700_ENG_CI-V_1-en.pdf\n  https://icomuk.co.uk/files/icom/PDF/productAdditionalFile/IC-7300MK2_ENG_CI-V_0.pdf\n  Knihovna TCI github.com/ftl/tci (iq_start, iq_samplerate, dds, rx_nr_enable, rx_nb_enable, rx_anf_enable, sql_enable)\n  https://pkg.go.dev/github.com/ftl/tci/client\n  příručka rigctl (funkce NR, NB, ANF, COMP; úrovně ATT, PREAMP, AGC, SQL, ALC)\n  https://hamlib.sourceforge.net/html/rigctl.1.html
+Panadapter della radio (se il server lo fornisce)	Panadaptér stanice (pokud ho server nabízí)
+PANADAPTER DELLA RADIO (SERVER)	PANADAPTÉR STANICE (SERVER)
+Panadapter della radio per i client e per questa finestra	Panadaptér stanice pro klienty a toto okno
+Passo di sintonia	Krok ladění
+PEDALE PTT E TASTO CW (CLIENT)	PEDÁL PTT A KLÍČ CW (KLIENT)
+PEDALE PTT E TASTO CW (client)\nImpostazioni › «Pedale PTT e tasto CW». Collega un pedale tra RTS e CTS e un tasto verticale tra DTR e DSR di una\nporta seriale (anche adattatore USB): il programma alza RTS e DTR e legge CTS/DSR/DCD ogni millisecondo.\nIl tasto viene ripetuto sul server con un ritardo fisso (250 ms di serie) che assorbe i ritardi di internet.\nVa bene anche la porta virtuale di un altro programma: su Windows una coppia com0com (RTS→CTS, DTR→DSR).	PEDÁL PTT A KLÍČ CW (klient)\nNastavení › «Pedál PTT a klíč CW». Připoj pedál mezi RTS a CTS a ruční klíč mezi DTR a DSR na\nsériový port (i adaptér USB): program nastaví RTS a DTR a čte CTS/DSR/DCD každou milisekundu.\nKlíčování se na serveru opakuje s pevným zpožděním (výchozí 250 ms), které pohltí zpoždění internetu.\nFunguje i virtuální port jiného programu: ve Windows dvojice com0com (RTS→CTS, DTR→DSR).
+Per 20 giri il server e il client si sono scambiati sul broker MQTT le porte aperte con UPnP e hanno provato a collegarsi in tutti e due i versi, senza riuscirci.	Během 20 kol si server a klient přes broker MQTT vyměňovali porty otevřené přes UPnP a zkoušeli se spojit oběma směry bez úspěchu.
+Per invertire i ruoli i due programmi devono essere collegati.	K výměně rolí musí být oba programy připojeny.
+Per mandare una nota il client dev'essere collegato al server.	K odeslání poznámky musí být klient připojen k serveru.
+per questo sistema non c'è un pacchetto che si aggiorna da solo	pro tento systém neexistuje balíček, který by se aktualizoval sám
+Per usare il programma serve la dichiarazione d'uso radioamatoriale.	K používání programu je potřeba prohlášení o radioamatérském použití.
+Percorso del programma non disponibile.	Cesta k programu nedostupná.
+Percorso di rigctld	Cesta k rigctld
+Percorso di rigctld (vuoto = automatico)	Cesta k rigctld (prázdné = automaticky)
+perforazione non riuscita dopo 	hole punching selhal po 
+perforazione non riuscita: l'audio resta su TCP	hole punching selhal: zvuk zůstává na TCP
+perforazione riuscita in 	hole punching úspěšný na 
+perforazione riuscita verso 	hole punching úspěšný k 
+PIÙ ASCOLTATORI (server, dalla 0.3.6)\nImpostazioni › Sicurezza in trasmissione (server) › «Altri client e pagine web possono collegarsi in solo ascolto»\n(attiva di serie). Mentre un operatore usa la radio, fino a 8 altri client abbinati o pagine web si collegano lo\nstesso: sentono l'audio della radio e vedono frequenza e strumenti, ma non trasmettono né cambiano nulla. In alto\ncompare «tu sei in solo ascolto: trasmette X»; sul server il riquadro dell'altro PC mostra gli ascoltatori.\nQuando l'operatore si scollega gli ascoltatori vengono scollegati e il primo che si ricollega diventa operatore.	VÍCE POSLUCHAČŮ (server, od 0.3.6)\nNastavení › Bezpečnost vysílání (server) › «Další klienti a webové stránky se mohou připojit jen k poslechu»\n(výchozí zapnuto). Zatímco operátor používá stanici, až 8 dalších spárovaných klientů nebo webových stránek se může přesto\npřipojit: slyší zvuk stanice a vidí frekvenci a měřidla, ale nevysílají a nic nemění. Nahoře\nse zobrazí «jen posloucháš: vysílá X»; na serveru pole druhého počítače ukazuje posluchače.\nKdyž se operátor odpojí, posluchači jsou odpojeni a ten, kdo se první znovu připojí, se stane operátorem.
+Play: ascolto sull'uscita audio locale, senza PTT.	Přehrát: poslech na místním zvukovém výstupu, bez PTT.
+Porta	Port
+porta 	port 
+Porta al pitch (QSY)	Na tón (QSY)
+Porta CI-V	Port CI-V
+porta CI-V non scelta	Port CI-V nevybrán
+Porta CW 	Port CW 
+porta del PC occupata	port počítače obsazen
+Porta di controllo della radio non valida (di solito 50001).	Neplatný řídicí port stanice (obvykle 50001).
+Porta HTTPS	Port HTTPS
+porta nuova del server	nový port pro server
+porta nuova in rete locale	nový port v místní síti
+Porta PTT 	Port PTT 
+Porta seriale	Sériový port
+Porta seriale 	Sériový port 
+Porta seriale del client letta come ingresso: un pedale tra RTS e CTS, un tasto verticale tra DTR e DSR. Va bene anche la porta virtuale di un altro programma (su Windows una coppia com0com).	Sériový port klienta čtený jako vstup: pedál mezi RTS a CTS, ruční klíč mezi DTR a DSR. Funguje i virtuální port jiného programu (ve Windows dvojice com0com).
+Porta seriale per il CW	Sériový port pro CW
+Porta seriale per RTS/DTR	Sériový port pro RTS/DTR
+Porta seriale – DTR	Sériový port – DTR
+Porta seriale – RTS	Sériový port – RTS
+Porta TCI	Port TCI
+Porta UDP	Port UDP
+porta UDP 	Port UDP 
+PORTE 	PORTY 
+Porte 8883 e 8886: collegamento cifrato (TLS) con il certificato verificato; se non riesce il programma usa la 1883 da solo. I messaggi sono comunque cifrati con la chiave dell'abbinamento. Di serie: 	Porty 8883 a 8886: šifrované spojení (TLS) s ověřeným certifikátem; pokud se nepodaří, program sám použije 1883. Zprávy jsou v každém případě šifrovány párovacím klíčem. Výchozí: 
+PORTE APERTE SUL ROUTER	PORTY OTEVŘENÉ V ROUTERU
+Porte automatiche	Automatické porty
+Porte automatiche in uso adesso (cambiano a ogni avvio)	Automatické porty nyní používané (mění se při každém spuštění)
+PORTE con le porte del client non sono riuscito ad aprirne due: torno alle porte casuali	PORTY s porty klienta se nepodařilo otevřít dva: vracím se k náhodným portům
+porte del server non pronte	porty serveru nepřipraveny
+PORTE E COLLEGAMENTO\nIl server apre due porte con UPnP (controllo TCP, audio TCP+UDP) e chiede a un server esterno se sono davvero\nraggiungibili da internet; le prime due porte utili vanno sul broker MQTT. Il client le prova; se non riesce apre\nle sue porte, le verifica e le manda al server sul broker MQTT: il server si collega al client (collegamento\ninverso) oppure cambia le sue porte. Il ciclo si ripete per 20 giri; dopo il ventesimo compare «Nessuna porta è\napribile» e il client si chiude con «Exit». Attiva UPnP su almeno uno dei due router.\nRouter senza UPnP: il server usa comunque due porte locali (vanno bene con DMZ o inoltro manuale, e sempre dalla\nstessa rete locale). Se i due PC sono nella stessa casa il client prova anche l'indirizzo locale del server.\nSe le porte del server non sono raggiungibili da internet compare un avviso con le porte da inoltrare.\nA collegamento fatto l'audio prova anche UDP (STUN e perforazione del NAT); se UDP non passa resta su TCP.\nIl percorso in uso compare nella riga della rete dell'altro PC («audio UDP» o «audio TCP»).\nRETI FILTRATE (dalla 0.2.4): all'avvio il client prova quali porte escono dalla sua rete (443, 80, 8443, 8080…).\nSe la rete le filtra (aziende, alberghi, Wi-Fi pubblici) manda l'elenco al server sul broker MQTT e il server\nchiede al router proprio quelle come porte esterne, inoltrate verso porte libere del PC.\nABBINAMENTO CON IL CICLO DELLE PORTE (dalla 0.2.7): il server dice al client se le sue porte sono raggiungibili da\ninternet (e se è dietro CGNAT). Se i due PC escono con lo stesso IP pubblico il client prova prima la rete locale.\nSe il collegamento diretto non riesce partono fino a 20 giri: in ognuno il client apre una porta NUOVA (a giri\nalterni una comune come 443, 80, 8080 o una a caso), la verifica e la propone al server sul broker; il server\nprova a collegarsi a lei (collegamento inverso), poi apre anche lui una porta nuova, la verifica e la comunica;\nil client la prova subito. Nessuna porta viene provata due volte. Una porta del server raggiungibile da internet\ndiventa la sua porta di controllo. Tutto lo scambio compare riga per riga nella finestra di abbinamento.\nROUTER (dalla 0.2.8): il router si cerca prima con UPnP e solo se non risponde con NAT-PMP. Se rifiuta le porte\nil programma prova l'altro protocollo; se le rifiuta comunque usa una porta del PC (rete locale, DMZ, inoltro\nmanuale) e l'abbinamento continua con il ciclo delle porte e il collegamento inverso.\nPORTE APERTE SUL ROUTER (dalla 0.3.4): in Impostazioni si scrivono due porte, controllo (TCP) e audio\n(TCP e UDP), da inoltrare a mano sul router principale verso il PC con lo stesso numero dentro e fuori. Il server\nle usa al posto di quelle casuali; il client le propone per il collegamento inverso. Sotto c'è l'elenco delle due\nporte da aprire, con «Copia l'elenco». Se all'UPnP risponde un altro apparecchio della rete (ripetitore, nodo\nmesh, router in cascata: il suo IP esterno è nella stessa rete del PC) il programma non lo usa e lo scrive nel\nregistro; con doppio NAT o CGNAT prova una sola porta invece di 6.\nFIREWALL DI WINDOWS: l'installatore consente il programma su tutte le reti; con le versioni portatili usa\nImpostazioni › Rete e audio › «Consenti nel firewall di Windows» (serve soprattutto sul server).	PORTY A SPOJENÍ\nServer otevře přes UPnP dva porty (řízení TCP, zvuk TCP+UDP) a zeptá se externího serveru, zda jsou opravdu\ndosažitelné z internetu; první dva použitelné porty se uloží do brokeru MQTT. Klient je zkouší; pokud neuspěje, otevře\nvlastní porty, ověří je a pošle je serveru přes broker MQTT: server se připojí ke klientovi (zpětné\nspojení) nebo změní své porty. Cyklus se opakuje 20 kol; po dvacátém se zobrazí «Nelze otevřít žádný\nport» a klient se zavře přes «Exit». Zapni UPnP alespoň v jednom ze dvou routerů.\nRouter bez UPnP: server i tak použije dva místní porty (fungují s DMZ nebo ručním přesměrováním a vždy ze\nstejné místní sítě). Pokud jsou oba počítače ve stejném domě, klient zkouší i místní adresu serveru.\nPokud porty serveru nejsou dosažitelné z internetu, zobrazí se zpráva s porty k přesměrování.\nPo navázání spojení zvuk zkouší i UDP (STUN a NAT hole punching); pokud UDP neprojde, zůstává na TCP.\nPoužitá cesta je vidět na síťovém řádku druhého počítače («zvuk UDP» nebo «zvuk TCP»).\nFILTROVANÉ SÍTĚ (od 0.2.4): při spuštění klient zkouší, které porty z jeho sítě vycházejí (443, 80, 8443, 8080…).\nPokud je síť filtruje (firmy, hotely, veřejné Wi-Fi), pošle seznam serveru přes broker MQTT a server\npožádá router právě o tyto porty jako vnější, přesměrované na volné porty počítače.\nPÁROVÁNÍ S CYKLEM PORTŮ (od 0.2.7): server klientovi sdělí, zda jsou jeho porty dosažitelné z\ninternetu (a zda je za CGNAT). Pokud oba počítače vycházejí stejnou veřejnou IP, klient nejprve zkouší místní síť.\nPokud přímé spojení selže, začne až 20 kol: v každém kole klient otevře NOVÝ port (každé druhé\nkolo běžný, jako 443, 80, 8080, nebo náhodný), ověří ho a navrhne serveru přes broker; server\nse k němu zkusí připojit (zpětné spojení), pak sám otevře nový port, ověří ho a ohlásí;\nklient ho hned zkusí. Žádný port se nezkouší dvakrát. Port serveru dosažitelný z internetu\nse stane jeho řídicím portem. Celá výměna se zobrazuje řádek po řádku v okně párování.\nROUTER (od 0.2.8): router se hledá nejprve přes UPnP a jen pokud neodpovídá, přes NAT-PMP. Pokud porty odmítne,\nprogram zkusí druhý protokol; pokud je odmítne i tak, použije port počítače (místní síť, DMZ, ruční\npřesměrování) a párování pokračuje cyklem portů a zpětným spojením.\nPORTY OTEVŘENÉ V ROUTERU (od 0.3.4): v Nastavení se zadají dva porty, řízení (TCP) a zvuk\n(TCP a UDP), ručně přesměrované v hlavním routeru na počítač se stejným číslem uvnitř i venku. Server\nje používá místo náhodných; klient je navrhuje pro zpětné spojení. Níže je seznam dvou\nportů k otevření s «Kopírovat seznam». Pokud na UPnP odpovídá jiné zařízení v síti (opakovač, uzel\nmesh, router v kaskádě: jeho vnější IP je ve stejné síti jako počítač), program ho nepoužije a zapíše to do\nprotokolu; s dvojitým NAT nebo CGNAT zkouší jen jeden port místo 6.\nBRÁNA FIREWALL SYSTÉMU WINDOWS: instalátor program povolí ve všech sítích; u přenosných verzí použij\nNastavení › Síť a zvuk › «Povolit v bráně firewall systému Windows» (potřeba hlavně na serveru).
+PORTE ifconfig.co ha provato 	PORTY ifconfig.co vyzkoušel 
+PORTE ifconfig.co non disponibile: 	PORTY ifconfig.co nedostupný: 
+PORTE ifconfig.co: risposta 	PORTY ifconfig.co: odpověď 
+PORTE il client esce solo da alcune porte (	PORTY klient vychází jen některými porty (
+PORTE la porta 	PORTY port 
+PORTE porta esterna 	PORTY vnější port 
+PORTE porta scelta 	PORTY vybraný port 
+PORTE portchecker.io ha provato la porta 	PORTY portchecker.io vyzkoušel port 
+PORTE portchecker.io non disponibile: 	PORTY portchecker.io nedostupný: 
+PORTE portchecker.io: risposta 	PORTY portchecker.io: odpověď 
+PORTE porte scelte dall'utente tolte: si torna alle porte automatiche	PORTY porty vybrané uživatelem odstraněny: zpět k automatickým portům
+PORTE porte scelte per il client: controllo 	PORTY porty vybrané pro klienta: řízení 
+PORTE prime due porte utili del server: controllo TCP 	PORTY první dva použitelné porty serveru: řízení TCP 
+Porte scelte da aprire sul router	Vybrané porty k otevření v routeru
+PORTE uscita del client: 	PORTY výstup klienta: 
+PORTE uso le porte scelte: controllo TCP 	PORTY používám vybrané porty: řízení TCP 
+PORTE verifica esterna TCP 	PORTY externí kontrola TCP 
+Porte, chiavi e riconnessione sono gestite in automatico.	Porty, klíče a opětovné připojení se řeší automaticky.
+Potenza	Výkon
+POTENZA\nCursore da 1 a 100 W se la radio converte in watt, altrimenti da 1 a 100 %.	VÝKON\nPosuvník od 1 do 100 W, pokud stanice přepočítává na watty, jinak od 1 do 100 %.
+Preamplificatore: ogni clic passa al valore successivo, poi spento	Předzesilovač: každé kliknutí přejde na další hodnotu, pak vypnuto
+Precedenza a chi è alla radio: dopo una trasmissione locale il client non trasmette per	Přednost tomu, kdo je u stanice: po místním vysílání klient nevysílá po dobu
+predefinito	výchozí
+Preparo il numero…	Připravuji číslo…
+previsione porta: provo 32 porte da 	předpověď portů: zkouším 32 portů od 
+Prima di sbloccare controlla antenna, cavo e connettori, l'accordatore e che la frequenza sia nella banda dell'antenna.	Před odemčením zkontroluj anténu, kabel a konektory, anténní ladič a že je frekvence v pásmu antény.
+PROBE ricevuto da 	PROBE přijat od 
+PROGRAMMI DIGITALI (CLIENT)	DIGITÁLNÍ PROGRAMY (KLIENT)
+PROGRAMMI DIGITALI (client, non su Windows 32 bit)\nImpostazioni › «Programmi digitali». Nel programma (WSJT-X, JTDX, JS8Call, fldigi…) scegli la radio Hamlib\n«NET rigctl», indirizzo 127.0.0.1:4532, PTT «CAT». Audio:\n- Windows 64 bit: VB-CABLE (lo propone l'installatore). Con un cavo il programma usa «CABLE Output» come ingresso\n  e «CABLE Input» come uscita; IP-TRX-CTRL fa il contrario e lavora in semi-duplex. Con due cavi uno per direzione.\n- macOS: BlackHole 2ch (brew install blackhole-2ch).\n- Linux / Raspberry: il programma crea da solo i cavi IPTRX_RX e IPTRX_TX con pactl. Nel programma digitale:\n  ingresso «Monitor of IP-TRX-CTRL_RX», uscita «IP-TRX-CTRL_TX».\nQuando il programma chiede il PTT, IP-TRX-CTRL trasmette con l'audio del programma invece del microfono.	DIGITÁLNÍ PROGRAMY (klient, ne ve 32bitových Windows)\nNastavení › «Digitální programy». V programu (WSJT-X, JTDX, JS8Call, fldigi…) vyber stanici Hamlib\n«NET rigctl», adresa 127.0.0.1:4532, PTT «CAT». Zvuk:\n- 64bitové Windows: VB-CABLE (instalátor ho nabízí). S jedním kabelem program používá «CABLE Output» jako vstup\n  a «CABLE Input» jako výstup; IP-TRX-CTRL dělá opak a pracuje v poloduplexu. Se dvěma kabely, jeden pro každý směr.\n- macOS: BlackHole 2ch (brew install blackhole-2ch).\n- Linux / Raspberry: program sám vytvoří kabely IPTRX_RX a IPTRX_TX přes pactl. V digitálním programu:\n  vstup «Monitor of IP-TRX-CTRL_RX», výstup «IP-TRX-CTRL_TX».\nKdyž program požádá o PTT, IP-TRX-CTRL vysílá se zvukem programu místo mikrofonu.
+Programmi digitali: 	Digitální programy: 
+Programmi digitali: audio non avviato (	Digitální programy: zvuk nespuštěn (
+Pronto	Připraveno
+Pronto · F1..F8 (Ctrl+Alt+F1..F8 da altri programmi), Esc interrompe · il microfono è escluso mentre parte un messaggio	Připraveno · F1..F8 (Ctrl+Alt+F1..F8 z jiných programů), Esc přeruší · mikrofon je ztlumen, dokud hraje zpráva
+Pronto · F1..F8 mandano il testo della macro al server, che lo trasmette in CW (	Připraveno · F1..F8 posílají text makra na server, který ho vysílá v CW (
+PROTEZIONE ROS\nIl server legge il ROS (SWR) della radio mentre trasmette. Con ROS da 1.9 in su la barra del ROS lampeggia in\nrosso (avviso). Con ROS da 2.5 in su per due letture di fila (circa un secondo) il server toglie il PTT, ferma\nmessaggi WAV, CW e audio verso la radio e blocca la trasmissione; sul client (e sul server) compare una finestra.\nLa trasmissione resta bloccata finché non premi «Sblocca la trasmissione»: se hai chiuso la finestra, clic sulla\nbarra del ROS per riaprirla. Controlla antenna, cavi, accordatore e banda prima di sbloccare.\nLa protezione è attiva dall'installazione; si disattiva o si cambiano le soglie in Impostazioni › Radio (server),\nanche dal client quando è collegato. Funziona se la radio fornisce il ROS a Hamlib (livello SWR).	OCHRANA SWR\nServer během vysílání čte SWR stanice. Při SWR 1,9 nebo více bliká pruh SWR\nčerveně (varování). Při SWR 2,5 nebo více ve dvou po sobě jdoucích čteních (asi sekunda) server uvolní PTT, zastaví\nzprávy WAV, CW a zvuk do stanice a zablokuje vysílání; na klientovi (i na serveru) se objeví okno.\nVysílání zůstane zablokováno, dokud nestiskneš «Odemknout vysílání»: pokud jsi okno zavřel, klikni na\npruh SWR pro jeho znovuotevření. Před odemčením zkontroluj anténu, kabely, ladič a pásmo.\nOchrana je zapnutá od instalace; vypíná se nebo se mění prahy v Nastavení › Stanice (server),\ni z klienta, když je připojen. Funguje, pokud stanice poskytuje SWR do Hamlib (úroveň SWR).
+Protezione ROS (consigliata, attiva dall'installazione)	Ochrana SWR (doporučená, zapnutá od instalace)
+Prova	Zkusit
+Provo 	Zkusit 
+PTT\nPulsante «premi e tieni» o barra spaziatrice. Il server manda in trasmissione la radio con il metodo scelto:\nCAT, RTS, DTR, VOX o TCI. Per sicurezza il PTT si rilascia se il collegamento cade o la finestra perde il fuoco.\nLa spia RX/TX lampeggia di rosso quando la radio trasmette. Sotto il PTT una riga dice da quanto dura la\ntrasmissione e il tempo massimo, oppure perché la trasmissione non è permessa.	PTT\nTlačítko «stiskni a drž» nebo mezerník. Server přepne stanici na vysílání vybranou metodou:\nCAT, RTS, DTR, VOX nebo TCI. Z bezpečnostních důvodů se PTT uvolní, pokud spojení spadne nebo okno ztratí fokus.\nKontrolka RX/TX bliká červeně, když stanice vysílá. Během PTT řádek ukazuje, jak dlouho\nvysílání trvá a maximální dobu, nebo proč vysílání není povoleno.
+PTT (PREMI E TIENI)	PTT (STISKNI A DRŽ)
+PTT attivo, attendo 	PTT zapnuto, čekám 
+PTT del programma sul server	PTT programu na serveru
+PTT NON PERMESSO	PTT NENÍ POVOLENO
+PTT non riuscito: 	PTT selhalo: 
+PTT verso la radio	PTT do stanice
+Pulisci	Vymazat
+Pulsanti delle bande e passo di sintonia	Tlačítka pásem a krok ladění
+PUNCH da indirizzo nuovo 	PUNCH z nové adresy 
+PUNCH ricevuto	PUNCH přijat
+PUNCH_ACK ricevuto	PUNCH_ACK přijat
+Punto d'incontro MQTT	Místo setkání MQTT
+può trasmettere	smí vysílat
+Può trasmettere (altrimenti solo ascolto)	Smí vysílat (jinak jen poslech)
+Quanto filtrare: con i segnali deboli un valore più basso lascia passare più segnale	Kolik filtruje: u slabých signálů nižší hodnota propustí více signálu
+questo PC	tento počítač
+Questo PC: IP-TRX-CTRL 	Tento počítač: IP-TRX-CTRL 
+RADIO (SOLO SERVER)	STANICE (JEN SERVER)
+RADIO ICOM IN RETE (SERVER)	STANICE ICOM V SÍTI (SERVER)
+RADIO ICOM IN RETE (server, dalla 0.3.6)\nPer IC-7610, IC-9700, IC-705, IC-7300MK2, IC-905 e altre Icom con la rete: il server parla con la radio come\nRS-BA1 e wfview, senza cavi USB e senza un PC accanto alla radio. Sulla radio: Set › Network › Network Control ON\ne un utente in Network User1. Impostazioni › Radio Icom in rete (server): indirizzo della radio, porta 50001,\nutente e password (cifrata su questo PC). Poi: modello Hamlib della radio, PTT «CAT», scheda audio del server\n«Icom LAN · audio della radio» (ricezione e trasmissione a 8 kHz). Il CAT passa da rigctld collegato a un ponte\ninterno verso il flusso CI-V della radio. Protocollo dalle fonti di wfview (GPL 3) e kappanhang.\n  https://gitlab.com/eliggett/wfview   https://github.com/nonoo/kappanhang	STANICE ICOM V SÍTI (server, od 0.3.6)\nPro IC-7610, IC-9700, IC-705, IC-7300MK2, IC-905 a další Icomy se sítí: server se stanicí komunikuje jako\nRS-BA1 a wfview, bez kabelů USB a bez počítače vedle stanice. Na stanici: Set › Network › Network Control ON\na uživatel v Network User1. Nastavení › Stanice Icom v síti (server): adresa stanice, port 50001,\nuživatel a heslo (šifrované v tomto počítači). Pak: model Hamlib stanice, PTT «CAT», zvuková karta serveru\n«Icom LAN · zvuk stanice» (příjem a vysílání při 8 kHz). CAT jde přes rigctld připojený k internímu\nmostu na proud CI-V stanice. Protokol ze zdrojů wfview (GPL 3) a kappanhang.\n  https://gitlab.com/eliggett/wfview   https://github.com/nonoo/kappanhang
+Radio Icom in rete: indirizzo non impostato (Impostazioni › Radio Icom in rete)	Stanice Icom v síti: adresa nezadána (Nastavení › Stanice Icom v síti)
+Radio Icom: serve una porta CI-V che Hamlib non usa, per esempio la seconda porta USB delle radio che la offrono come CI-V, impostata nel menu della radio. Indirizzo CI-V della radio in esadecimale (IC-7300 94, IC-705 A4, IC-9700 A2, IC-7610 98: controlla nel menu della radio). Il programma accende lo scopio e l'uscita dei dati della cascata (comandi CI-V 27 10 e 27 11). Con altre marche, per ora, il panadapter c'è solo via TCI.	Stanice Icom: je potřeba port CI-V, který Hamlib nepoužívá, například druhý port USB u stanic, které ho nabízejí jako CI-V, nastavený v menu stanice. Adresa CI-V stanice šestnáctkově (IC-7300 94, IC-705 A4, IC-9700 A2, IC-7610 98: ověř v menu stanice). Program zapne displej a vysílání dat vodopádu (příkazy CI-V 27 10 a 27 11). U jiných značek je panadaptér zatím jen přes TCI.
+RADIO IN RETE (CLIENT DIRETTO)	STANICE V SÍTI (PŘÍMÝ KLIENT)
+RADIO IN RETE (COLLEGAMENTO DIRETTO)	STANICE V SÍTI (PŘÍMÉ SPOJENÍ)
+RADIO IN RETE · 	STANICE V SÍTI · 
+Radio in rete: 	Stanice v síti: 
+Radio in rete: nome utente e password al massimo 	Stanice v síti: uživatelské jméno a heslo nejvýše 
+Radio non configurata	Stanice nenakonfigurována
+Radio non configurata (Impostazioni)	Stanice nenakonfigurována (Nastavení)
+RADIO REMOTA	VZDÁLENÁ STANICE
+RADIO · IN LOCALE · 	STANICE · MÍSTNÍ · 
+Radio: frequenza non ancora nota (la prende dal CAT)	Stanice: frekvence zatím neznámá (přichází přes CAT)
+Radio: — (pitch non letto)	Stanice: — (tón nenačten)
+RAGGIUNGIBILE	DOSAŽITELNÝ
+raggiungibile	dosažitelný
+Rapporto per segnalare un problema	Zpráva pro nahlášení problému
+RAPPORTO PER UN PROBLEMA E VERSIONE NUOVA (dalla 0.3.0)\nImpostazioni › Abbinamento e registri › «Rapporto per un problema…»: salva un file con versione, sistema,\nimpostazioni principali e gli ultimi registri, con gli indirizzi IP pubblici sostituiti da [IP-1], [IP-2]…; poi\n«Apri la pagina delle segnalazioni» apre le Issue su GitHub, dove si allega il file.\nAll'avvio e ogni 6 ore il programma chiede a GitHub l'ultima release (api.github.com, senza account).	ZPRÁVA O CHYBĚ A NOVÁ VERZE (od 0.3.0)\nNastavení › Párování a protokoly › «Zpráva o chybě…»: uloží soubor s verzí, systémem,\nhlavním nastavením a posledními protokoly, s veřejnými IP adresami nahrazenými [IP-1], [IP-2]…; pak\n«Otevřít stránku hlášení chyb» otevře Issues na GitHubu, kam se soubor přiloží.\nPři spuštění a každých 6 hodin se program ptá GitHubu na nejnovější verzi (api.github.com, bez účtu).
+Rapporto per un problema…	Zpráva o chybě…
+Registra	Zapsat
+Registra l'audio di ogni QSO aperto nel «Registro» (dal nominativo scritto fino a «Registra»)	Nahrávat zvuk každého QSO otevřeného v «Deníku» (od zadané značky po «Zapsat»)
+Registrazione non avviata: 	Nahrávání nezahájeno: 
+registrazioni WAV nella cartella «registrazioni»	Nahrávky WAV ve složce «registrazioni»
+Registro	Deník
+REGISTRO DEI QSO	DENÍK QSO
+Registro dei QSO (ADIF e invio a GridTracker, JTAlert, Log4OM)	Deník QSO (ADIF a odesílání do GridTracker, JTAlert, Log4OM)
+REGISTRO DEI QSO (dalla 0.3.6)\nPulsante «Registro» in alto: nominativo, RST, locatore, nome, QTH e note; frequenza, banda, modo e orari arrivano\ndalla radio. «Registra» salva in registro.adi nella cartella delle impostazioni e, se attivo, manda il QSO ai\nprogrammi di log con il protocollo UDP di WSJT-X (messaggi «QSO Logged» e «Logged ADIF», porta 2237 di serie):\nGridTracker, JTAlert, Log4OM, N1MM, HRD e altri lo registrano come un QSO di WSJT-X. «Esporta ADIF…» salva un file\nper LoTW (TQSL), QRZ e Club Log. Impostazioni › Registro dei QSO: indirizzo, porta, il mio locatore.	DENÍK QSO (od 0.3.6)\nTlačítko «Deník» nahoře: značka, RST, lokátor, jméno, QTH a poznámky; frekvence, pásmo, druh provozu a časy přicházejí\nze stanice. «Zapsat» uloží do registro.adi ve složce nastavení a pokud je to zapnuto, pošle QSO\ndeníkovým programům protokolem UDP WSJT-X (zprávy «QSO Logged» a «Logged ADIF», výchozí port 2237):\nGridTracker, JTAlert, Log4OM, N1MM, HRD a další ho zapíší jako QSO z WSJT-X. «Exportovat ADIF…» uloží soubor\npro LoTW (TQSL), QRZ a Club Log. Nastavení › Deník QSO: adresa, port, můj lokátor.
+Registro esportato: 	Deník exportován: 
+Registro QSO	Deník QSO
+registro verboso acceso	podrobný protokol zapnut
+Registro verboso per il debug (debug.log nella cartella dei dati: pacchetti delle radio in rete, CAT, TCI, statistiche dell'audio)	Podrobný protokol pro diagnostiku (debug.log ve složce dat: pakety síťových stanic, CAT, TCI, statistiky zvuku)
+registro verboso spento	podrobný protokol vypnut
+registro… 	protokol… 
+Rete client	Síť klienta
+RETE E AUDIO	SÍŤ A ZVUK
+Rete filtrata: chiedo al server porte 	Filtrovaná síť: žádám server o porty 
+rete locale	místní síť
+rete locale 	místní síť 
+rete locale —	místní síť —
+Rete server	Síť serveru
+Reti dei due PC	Síť obou počítačů
+ricerca del router: prima UPnP (2 tentativi da 8 s), poi NAT-PMP…	hledání routeru: nejprve UPnP (2 pokusy po 8 s), pak NAT-PMP…
+richiesta non valida	neplatný požadavek
+Riduzione del rumore (Hamlib NR)	Potlačení šumu (Hamlib NR)
+Riduzione del rumore (NR)	Potlačení šumu (NR)
+Riduzione del rumore con la rete neurale HamNoise, addestrata su segnali HF: modello per la fonia in SSB/AM/FM e per il CW. Non agisce nei modi dati. Aggiunge circa 60 ms di ritardo.	Potlačení šumu neuronovou sítí HamNoise natrénovanou na signálech KV: jeden model pro fonii SSB/AM/FM a jeden pro CW. V digitálních druzích provozu nedělá nic. Přidává asi 60 ms zpoždění.
+RIGCTL programma digitale collegato (#	RIGCTL digitální program připojen (#
+RIGCTL programma digitale scollegato (#	RIGCTL digitální program odpojen (#
+rigctld esterno: indirizzo e porta	externí rigctld: adresa a port
+Rileva	Rozpoznat
+Rinomina	Přejmenovat
+Riprova	Zkusit znovu
+risorse esaurite sul router	prostředky routeru vyčerpány
+ritardo 	zpoždění 
+Ritardo fisso del tasto sul server (ms): assorbe i ritardi di internet	Pevné zpoždění klíčování na serveru (ms): pohltí zpoždění internetu
+Ritardo PTT (ms)	Zpoždění PTT (ms)
+ROS	SWR
+Rotella del mouse su una cifra: cambia quella cifra	Kolečko myši na číslici: mění tuto číslici
+router con IP 	router s IP 
+router trovato (	router nalezen (
+router trovato anche con 	router nalezen i s 
+router trovato con 	router nalezen s 
+router UPnP non trovato: 	Router UPnP nenalezen: 
+RST dato	Dané RST
+RST ricevuto	Přijaté RST
+RUOLI\nServer = il PC collegato alla radio (audio, CAT con Hamlib o TCI, PTT).\nClient = il PC dell'operatore. «Inverti ruoli» scambia i ruoli tra i due PC collegati.	ROLE\nServer = počítač připojený ke stanici (zvuk, CAT s Hamlib nebo TCI, PTT).\nKlient = počítač operátora. «Vyměnit role» vymění role mezi dvěma připojenými počítači.
+Ruoli invertiti: questo PC ora è il CLIENT.	Role vyměněny: tento počítač je nyní KLIENT.
+Ruoli invertiti: questo PC ora è il SERVER.	Role vyměněny: tento počítač je nyní SERVER.
+Ruolo di questo PC	Role tohoto počítače
+RX · audio ricevuto	RX · přijatý zvuk
+Salva	Uložit
+Salva copia i file scelti nella cartella WAV del programma.	Uložit zkopíruje vybrané soubory do složky WAV programu.
+Salva il rapporto	Uložit zprávu
+Salva il rapporto…	Uložit zprávu…
+Salva la frequenza e il modo attuali (in questo PC o sul server, comuni a tutti i client)	Uložit aktuální frekvenci a druh provozu (v tomto počítači nebo na serveru, společné pro všechny klienty)
+Salva la pagina «Trova il server»	Uložit stránku «Najít server»
+Salva la pagina «Trova il server»…	Uložit stránku «Najít server»…
+Salva memoria	Uložit paměť
+Salvata. Copiala sul telefono o sul PC e aprila con il browser: chiede il codice fisso del server e trova l'indirizzo.	Uloženo. Zkopíruj ji do telefonu nebo počítače a otevři v prohlížeči: zeptá se na pevný kód serveru a najde adresu.
+Salvato. Apri una segnalazione (Issue) su GitHub e allega il file.	Uloženo. Otevři hlášení chyby (Issue) na GitHubu a přilož soubor.
+Salva…	Uložit…
+Sblocca la trasmissione	Odemknout vysílání
+scaduto	vypršel
+Scambia punto e linea	Prohodit tečku a čárku
+scambio dei ruoli	výměna rolí
+Scarico IP-TRX-CTRL 	Stahuji IP-TRX-CTRL 
+Scegli i cavi in automatico	Vybrat kabely automaticky
+scegli i due cavi nelle impostazioni	vyber oba kabely v Nastavení
+Scegli il file WAV per F	Vyber soubor WAV pro F
+Scegli il ruolo di questo PC. I ruoli si possono invertire in seguito con «Inverti ruoli». Client diretto: questo PC comanda da solo una radio con la presa di rete (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705; Kenwood TS-890S), senza un server in mezzo.	Vyber roli tohoto počítače. Role lze později vyměnit přes «Vyměnit role». Přímý klient: tento počítač sám řídí stanici se síťovou zásuvkou (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705; Kenwood TS-890S), bez serveru mezi nimi.
+Scegli prima il modello di radio.	Nejprve vyber model stanice.
+Scheda d'ingresso del server (audio della radio)	Vstupní zvuková karta serveru (zvuk stanice)
+Scheda d'uscita del server (audio verso la radio)	Výstupní zvuková karta serveru (zvuk do stanice)
+Schede audio del server	Zvukové karty serveru
+SCHEDE AUDIO DEL SERVER\nIl client vede se le schede del server sono silenziate dal sistema operativo e può togliere il mute.\nDal riquadro «Schede audio del server» il client sceglie anche quali schede usa il server (ingresso = audio della\nradio, uscita = audio verso la radio): il server riavvia l'audio sulle schede nuove e, se non si aprono, torna a\nquelle di prima e lo segnala. La scelta resta salvata sul server.	ZVUKOVÉ KARTY SERVERU\nKlient vidí, zda jsou karty serveru ztlumeny operačním systémem, a může ztlumení zrušit.\nZ pole «Zvukové karty serveru» klient také vybírá, které karty server používá (vstup = zvuk\nstanice, výstup = zvuk do stanice): server spustí zvuk na nových kartách, a pokud se neotevřou, vrátí se k\npředchozím a ohlásí to. Volba zůstává uložena na serveru.
+Schede audio del server non apribili (	Zvukové karty serveru nelze otevřít (
+sconosciuto (un solo server STUN)	neznámé (jen jeden server STUN)
+Scrivi due porte diverse tra 1024 e 65535: la prima per il controllo (TCP), la seconda per l'audio (TCP e UDP).	Zadej dva různé porty mezi 1024 a 65535: první pro řízení (TCP), druhý pro zvuk (TCP a UDP).
+Scrivi il nome utente impostato nella radio (Network User1).	Zadej uživatelské jméno nastavené ve stanici (Network User1).
+Scrivi il nominativo del corrispondente.	Zadej značku protistanice.
+Scrivi il numero di 10 cifre che compare sul server (vale 10 minuti) oppure il codice fisso del server (12 cifre). Ogni server abbinato resta nell'elenco del client: dopo si sceglie da lì, senza numero.	Zadej 10místné číslo zobrazené na serveru (platí 10 minut), nebo pevný kód serveru (12 číslic). Každý spárovaný server zůstává v seznamu klienta: pak ho vybereš tam, bez čísla.
+Scrivi l'indirizzo della radio (quello che mostra il menu Network della radio).	Zadej adresu stanice (tu, kterou ukazuje menu Network stanice).
+Scrivi la frequenza in Hz, per esempio 14025000.	Zadej frekvenci v Hz, například 14025000.
+Scrivi una nota e premi Invio	Napiš poznámku a stiskni Enter
+Se non è questo, UPnP è spento sul router: entra nella pagina del router (di solito 192.168.1.1 o 192.168.0.1), cerca la voce «UPnP» (spesso in Rete, NAT, Avanzate o Servizi) e attivala. Sul FRITZ!Box va abilitata anche per il singolo PC (Internet › Abilitazioni, «abilitazione porte automatica»).	Pokud to není tento, je UPnP v routeru vypnuto: otevři stránku routeru (obvykle 192.168.1.1 nebo 192.168.0.1), najdi položku «UPnP» (často v Síť, NAT, Pokročilé nebo Služby) a zapni ji. U FRITZ!Box je třeba ji povolit i pro konkrétní počítač (Internet › Permit Access, «automatické uvolnění portů»).
+Se è la 0.2.0 mancano la scelta delle schede audio del server (0.2.1) e il collegamento sulla rete locale (0.2.2). Conviene aggiornarlo.	Pokud je to 0.2.0, chybí výběr zvukových karet serveru (0.2.1) a spojení v místní síti (0.2.2). Lepší je aktualizovat.
+secondi	sekund
+Sei in solo ascolto: trasmette 	Jen posloucháš · vysílá: 
+sei in solo ascolto: trasmette 	jen posloucháš · vysílá: 
+SERVER\nla radio è collegata a questo PC	SERVER\nstanice je připojena k tomuto počítači
+Server (la radio è collegata qui)	Server (stanice je připojena zde)
+SERVER (STAZIONE RADIO)	SERVER (RADIOSTANICE)
+Server abbinati (il client si collega a uno per volta: si sceglie nella finestra principale)	Spárované servery (klient se připojuje k jednomu najednou: výběr v hlavním okně)
+Server abbinati: scegliendone un altro, il collegamento in corso si chiude	Spárované servery: výběr jiného zavře aktuální spojení
+Server non raggiungibile	Server nedosažitelný
+Server non raggiungibile · giro 	Server nedosažitelný · kolo 
+Server non raggiungibile, riprovo…	Server nedosažitelný, zkouším znovu…
+Server TCI	Server TCI
+SERVER TCI PER JTDX (CLIENT)	SERVER TCI PRO JTDX (KLIENT)
+Server TCI per JTDX, WSJT-X improved, MSHV e gli altri programmi TCI (CAT e audio senza cavi virtuali)	Server TCI pro JTDX, WSJT-X improved, MSHV a další programy TCI (CAT a zvuk bez virtuálních kabelů)
+Servono quando il router non apre le porte da solo (UPnP spento, doppio NAT, ripetitore o nodo mesh che risponde al posto del router): inoltra sul router principale queste due porte verso questo PC, stesso numero dentro e fuori, poi premi «Usa queste porte». 	Jsou potřeba, když router sám porty neotevře (UPnP vypnuto, dvojitý NAT, opakovač nebo uzel mesh odpovídající místo routeru): přesměruj tyto dva porty v hlavním routeru na tento počítač, stejné číslo uvnitř i venku, pak stiskni «Použít tyto porty». 
+Sessione con la radio interrotta, riapro…	Relace se stanicí přerušena, znovu otevírám…
+Si attiva sul server. Da qui puoi salvare la pagina «Trova il server» da tenere sul telefono o su un altro PC.	Zapíná se na serveru. Odsud můžeš uložit stránku «Najít server», abys ji měl v telefonu nebo jiném počítači.
+SICUREZZA DELLA 0.3.8\n- Broker cifrati: il collegamento ai broker usa TLS (broker.hivemq.com:8883, test.mosquitto.org:8886,\n  broker.emqx.io:8883) con il certificato verificato dalle autorità del sistema; se una rete o un PC vecchio non ci\n  riescono si torna da soli alla 1883. I programmi in chiaro e quelli cifrati si trovano lo stesso.\n- Segretezza futura: tra due programmi 0.3.8 ogni sessione ha chiavi effimere (ECDH P-256) oltre alla chiave\n  dell'abbinamento; chi la rubasse un giorno non potrebbe decifrare il traffico registrato prima. Con le versioni\n  precedenti resta l'handshake di prima.\n- Codici: oltre al blocco per indirizzo, dopo 30 codici sbagliati in 10 minuti da qualunque indirizzo abbinamenti\n  e accessi dal browser si sospendono per 15 minuti; i client già abbinati si collegano normalmente.	BEZPEČNOST V 0.3.8\n- Šifrované brokery: spojení s brokery používá TLS (broker.hivemq.com:8883, test.mosquitto.org:8886,\n  broker.emqx.io:8883) s certifikátem ověřeným vydavateli systému; pokud to síť nebo starý počítač\n  nezvládne, sám se vrátí k 1883. Nešifrované a šifrované programy se i tak najdou.\n- Dopředné utajení: mezi dvěma programy 0.3.8 má každá relace krátkodobé klíče (ECDH P-256) navíc k\n  párovacímu klíči; kdo ho jednou ukradne, nedešifruje dříve nahraný provoz. Se staršími\n  verzemi zůstává předchozí handshake.\n- Kódy: kromě blokování podle adresy se párování a přístup přes prohlížeč zablokují na 15 minut po 30 chybných kódech\n  za 10 minut z jakékoli adresy; již spárovaní klienti se připojují normálně.
+SICUREZZA IN TRASMISSIONE	BEZPEČNOST VYSÍLÁNÍ
+SICUREZZA IN TRASMISSIONE (SERVER)	BEZPEČNOST VYSÍLÁNÍ (SERVER)
+SICUREZZA IN TRASMISSIONE (server, dalla 0.3.0)\nImpostazioni › Sicurezza in trasmissione (server), valgono per tutti i client:\n- Tempo massimo di una trasmissione (attivo, 180 s; da 30 a 600): allo scadere il PTT si toglie e resta tolto\n  finché non lo rilasci. 15 secondi prima la riga sotto il PTT diventa rossa.\n- Niente cambi di frequenza, modo, filtro, VFO B e split mentre la radio trasmette (attivo).\n- Precedenza a chi è alla radio (attiva, 3 minuti; da 1 a 30): se la radio trasmette senza che il programma l'abbia\n  comandata, o se si preme il PTT del programma sul server, il client non trasmette per quei minuti. Sul server un\n  clic sulla riga sotto il PTT toglie il blocco. Serve una radio che dica via CAT quando trasmette.\n- Solo ascolto: in Impostazioni › Abbinamento il server sceglie per ogni client «Può trasmettere» o no. Chi si\n  abbina con il codice fisso parte in solo ascolto (opzione attiva di serie).	BEZPEČNOST VYSÍLÁNÍ (server, od 0.3.0)\nNastavení › Bezpečnost vysílání (server), platí pro všechny klienty:\n- Maximální doba vysílání (zapnuto, 180 s; od 30 do 600): po jejím uplynutí se PTT uvolní a zůstane uvolněné,\n  dokud ho nepustíš. 15 sekund předtím zčervená řádek pod PTT.\n- Žádné změny frekvence, druhu provozu, filtru, VFO B a splitu, zatímco stanice vysílá (zapnuto).\n- Přednost tomu, kdo je u stanice (zapnuto, 3 minuty; od 1 do 30): pokud stanice vysílá, aniž by ji program\n  zapnul, nebo pokud se na serveru stiskne PTT programu, klient po tyto minuty nevysílá. Na serveru\n  kliknutí na řádek pod PTT blokaci zruší. Vyžaduje stanici, která přes CAT hlásí, kdy vysílá.\n- Jen poslech: v Nastavení › Párování server pro každého klienta zvolí «Smí vysílat» nebo ne. Kdo\n  se spáruje pevným kódem, začíná v režimu jen poslechu (volba ve výchozím stavu zapnutá).
+simmetrico (porte 	symetrický (porty 
+SINTONIA CON LA ROTELLA\nMouse su una cifra della QRG (VFO A o VFO B) e rotella: quella cifra sale o scende di uno, con riporto sulle\ncifre a sinistra (sulle centinaia di Hz un passo = 100 Hz, sui kHz = 1 kHz…). La radio riceve la frequenza\nmentre giri; il numero mostrato è quello scelto finché la radio non conferma.	LADĚNÍ KOLEČKEM\nMyš na číslici frekvence (VFO A nebo VFO B) a kolečko: tato číslice se zvýší nebo sníží o jednu, s přenosem do\nčíslic vlevo (na stovkách Hz jeden krok = 100 Hz, na kHz = 1 kHz…). Stanice dostává frekvenci\nběhem otáčení; zobrazené číslo je vybrané, dokud stanice nepotvrdí.
+SkyRoof chiara	SkyRoof světlá
+SkyRoof classica	SkyRoof klasická
+SkyRoof fuoco	SkyRoof oheň
+SkyRoof spettro	SkyRoof spektrum
+SkyRoof verde	SkyRoof zelená
+SkyRoof viola	SkyRoof fialová
+Soglia	Práh
+Soglie e attivazione: Impostazioni › Radio (server) › Protezione ROS. Ogni blocco è scritto in sessioni.log.	Prahy a aktivace: Nastavení › Stanice (server) › Ochrana SWR. Každá blokace se zapisuje do sessioni.log.
+solo ascolto	jen poslech
+Sopra la soglia di avviso la barra del ROS lampeggia; sopra la soglia di blocco, per due letture di fila, il PTT si toglie, i messaggi e il CW si fermano e la trasmissione resta bloccata finché l'operatore non la sblocca dalla finestra che compare sul client (e qui).	Nad prahem varování pruh SWR bliká; nad prahem blokace se při dvou po sobě jdoucích čteních uvolní PTT, zprávy a CW se zastaví a vysílání zůstane zablokováno, dokud ho operátor neodemkne v okně, které se objeví na klientovi (i zde).
+spento	vyp.
+spento (Impostazioni › Panadapter)	vyp. (Nastavení › Panadaptér)
+spento nelle Impostazioni	vypnuto v Nastavení
+SPLIT\nVFO B = VFO A + offset, da −50 a +50 kHz; passo 1 kHz in fonia, 0,1 kHz in CW.	SPLIT\nVFO B = VFO A + posun, od −50 do +50 kHz; krok 1 kHz ve fonii, 0,1 kHz v CW.
+SPLIT attivo · RX su VFO A, TX su VFO B	SPLIT zapnut · RX na VFO A, TX na VFO B
+Squelch vocale	Squelch řeči
+Squelch vocale in SSB, AM e FM: apre solo con la voce, non con portanti o scariche	Squelch řeči v SSB, AM a FM: otevře se jen na řeč, ne na nosné nebo šum
+statistiche audio: pacchetti ricevuti 	statistiky zvuku: přijaté pakety 
+Stato	Stav
+stato sconosciuto	neznámý stav
+STAZIONE	STANICE
+stessa porta per PTT e CW: CW su 	stejný port pro PTT a CW: CW na 
+Sto cercando il router: attendi qualche secondo.	Hledám router: počkej několik sekund.
+STRUMENTI	MĚŘIDLA
+Strumento ALC	Měřidlo ALC
+Su di un passo	O krok nahoru
+Su Windows serve una coppia di porte virtuali com0com (per esempio COM10 e COM11): qui scegli una delle due, nel programma di log l'altra come porta del WinKeyer.	Ve Windows je potřeba dvojice virtuálních portů com0com (například COM10 a COM11): vyber jeden zde a druhý v deníkovém programu jako port WinKeyer.
+Sul server (comune a tutti i client)	Na serveru (společné pro všechny klienty)
+Tasti globali non disponibili senza X11 (Wayland)	Globální klávesové zkratky nejsou bez X11 (Wayland) dostupné
+Tasti globali non disponibili: 	Globální klávesové zkratky nedostupné: 
+tasto CW manuale	ruční klíč CW
+Tasto CW manuale: sul server imposta l'invio CW su una linea DTR o RTS	Ruční klíč CW: nastav odesílání CW na serveru na linku DTR nebo RTS
+TASTO CW USB E MIDI	KLÍČ CW USB A MIDI
+TASTO CW USB E MIDI (client, dalla 0.3.6)\nImpostazioni › Tasto CW USB e MIDI. Modo tastiera (VBand, Vail e simili): Ctrl sinistro = punto, Ctrl destro =\nlinea. Manipolatore iambico modo A o B, oppure tasto verticale; velocità 5-60 WPM, scambio punto/linea, tono di\nascolto sul PC al pitch CW. MIDI (Vail in modo MIDI, TinyMIDI): Do = verticale, Do# = punto, Re = linea; Windows\ne Linux (gruppo «audio»), non sul Mac. Il manipolatore è sul client e manda i tempi del tasto al server, che li\nripete con il ritardo fisso del tasto CW. Nella pagina web: Impostazioni › Tasto CW (tastiera; MIDI con Chrome/Edge).	KLÍČ CW USB A MIDI (klient, od 0.3.6)\nNastavení › Klíč CW USB a MIDI. Režim klávesnice (VBand, Vail a podobné): levý Ctrl = tečka, pravý Ctrl =\nčárka. Jambický klíč režim A nebo B, nebo ruční klíč; rychlost 5-60 WPM, prohození tečky/čárky, příposlechový\ntón v počítači s tónem CW. MIDI (Vail v režimu MIDI, TinyMIDI): C = ruční, C# = tečka, D = čárka; Windows\na Linux (skupina «audio»), ne na Macu. Klíč je na klientovi a posílá časy klíčování na server, který\nje opakuje s pevným zpožděním klíče CW. Na webové stránce: Nastavení › Klíč CW (klávesnice; MIDI s Chrome/Edge).
+Tasto MIDI (Vail in modo MIDI, TinyMIDI): nota Do = verticale, Do# = punto, Re = linea	Klíč MIDI (Vail v režimu MIDI, TinyMIDI): nota C = ruční, C# = tečka, D = čárka
+Tasto MIDI non disponibile: 	Klíč MIDI nedostupný: 
+Tasto su linea DTR	Klíč na lince DTR
+Tasto su linea RTS	Klíč na lince RTS
+tasto su porta seriale	klíč na sériovém portu
+Tasto USB in modo tastiera (VBand, Vail): Ctrl sinistro = punto, Ctrl destro = linea	Klíč USB v režimu klávesnice (VBand, Vail): levý Ctrl = tečka, pravý Ctrl = čárka
+Tasto verticale	Ruční klíč
+Tavolozze di SkyRoof (VE3NEA) o quella originale; valgono anche per il panadapter.	Palety SkyRoof (VE3NEA) nebo původní; platí i pro panadaptér.
+TCI (ExpertSDR, Thetis e altri SDR)	TCI (ExpertSDR, Thetis a další SDR)
+TCI non collegato	TCI nepřipojeno
+TCI · audio della radio	TCI · zvuk stanice
+TCI · flusso IQ	TCI · proud IQ
+TCI: collegamento in corso	TCI: připojuji
+Tempo massimo (da 30 a 600 s): conta le trasmissioni comandate dal programma (PTT, messaggi, tasto CW su linea seriale, programmi digitali); allo scadere il PTT si toglie e resta tolto finché l'operatore non lo rilascia. Precedenza: se la radio trasmette senza che il programma l'abbia comandata (microfono o PTT della radio), o se si preme il PTT di questo programma sul server, la trasmissione del client si blocca per i minuti scelti (da 1 a 30); funziona con le radio che dicono via CAT quando sono in trasmissione. Il blocco si toglie prima con un clic sulla riga sotto il PTT.	Maximální doba (od 30 do 600 s): počítá vysílání zapnutá programem (PTT, zprávy, klíč CW na sériové lince, digitální programy); po jejím uplynutí se PTT uvolní a zůstane uvolněné, dokud ho operátor nepustí. Přednost: pokud stanice vysílá, aniž by ji program zapnul (mikrofon nebo PTT stanice), nebo pokud se na serveru stiskne PTT tohoto programu, vysílání klienta se zablokuje na zvolené minuty (od 1 do 30); funguje se stanicemi, které přes CAT hlásí, kdy vysílají. Blokaci lze zrušit dříve kliknutím na řádek pod PTT.
+Tempo massimo di trasmissione (	Maximální doba vysílání (
+Tempo massimo di trasmissione raggiunto: rilascia il PTT per trasmettere di nuovo.	Dosažena maximální doba vysílání: pusť PTT pro nové vysílání.
+Tempo massimo di trasmissione, blocco dei cambi di frequenza in trasmissione, precedenza a chi è alla radio e solo ascolto si impostano sul server: valgono per tutti i client.	Maximální doba vysílání, blokace změn frekvence během vysílání, přednost tomu, kdo je u stanice, a jen poslech se nastavují na serveru: platí pro všechny klienty.
+Tempo massimo di una trasmissione	Maximální doba vysílání
+tentativo 	pokusů 
+tenuta dello squelch	držení squelche
+Testo da trasmettere	Text k odeslání
+Togli accesso	Odebrat přístup
+Togli dall'elenco	Odebrat ze seznamu
+Togli il mute da solo	Zrušit ztlumení automaticky
+Togli mute	Zrušit ztlumení
+Toglie i blocchi del firewall di Windows per questo programma (anche quelli creati premendo «Annulla» alla prima richiesta di Windows) e consente le connessioni in arrivo su tutte le reti. Chiede la conferma di amministratore.	Odstraní blokace brány firewall systému Windows pro tento program (i ty vzniklé stiskem «Zrušit» při první otázce Windows) a povolí příchozí spojení ve všech sítích. Žádá o potvrzení správce.
+Tolgo il blocco della trasmissione remota? Il client potrà trasmettere subito.	Zrušit blokaci vzdáleného vysílání? Klient bude moci vysílat okamžitě.
+Tolgo l'accesso a «	Odebírám přístup «
+Tolgo «	Odebírám «
+Tono di ascolto qui (al pitch CW del programma)	Příposlechový tón zde (s tónem CW programu)
+Trasmissione bloccata per ROS alto: testo CW non inviato	Vysílání zablokováno kvůli vysokému SWR: text CW neodeslán
+Trasmissione bloccata: ROS 	Vysílání zablokováno: SWR 
+trasmissione dalla radio	vysílání ze stanice
+Trasmissione del client bloccata per 	Vysílání klienta zablokováno na 
+Trasmissione non permessa: 	Vysílání není povoleno: 
+Trasmissione sbloccata.	Vysílání odemčeno.
+Trasmissione sbloccata: controlla antenna e cavi prima di trasmettere	Vysílání odemčeno: před vysíláním zkontroluj anténu a kabely
+Troppi codici sbagliati (	Příliš mnoho chybných kódů (
+Troppi tentativi sbagliati: riprova tra qualche minuto.	Příliš mnoho chybných pokusů: zkus to znovu za několik minut.
+Trovata su 	Nalezeno na 
+Trovati 	Nalezeno 
+trovato il router giusto con UPnP · IP esterno dichiarato: 	našel jsem správný router přes UPnP · hlášená vnější IP: 
+Trovato un cavo virtuale: funziona in semi-duplex (ricezione e trasmissione si alternano sullo stesso cavo).	Našel jsem jeden virtuální kabel: funguje v poloduplexu (příjem a vysílání se střídají na stejném kabelu).
+TX e RX su VFO A	TX a RX na VFO A
+TX · audio inviato	TX · vysílaný zvuk
+TX · MESSAGGIO	TX · ZPRÁVA
+UDP bloccato o STUN non raggiungibile	UDP zablokováno nebo STUN nedosažitelný
+ULTIMI QSO	POSLEDNÍ QSO
+Un client in solo ascolto non può cambiare la protezione ROS.	Klient v režimu jen poslechu nemůže měnit ochranu SWR.
+Un client in solo ascolto non può chiedere lo scambio dei ruoli.	Klient v režimu jen poslechu nemůže žádat o výměnu rolí.
+Un client in solo ascolto non può sbloccare la trasmissione.	Klient v režimu jen poslechu nemůže odemknout vysílání.
+UPnP attivo (	UPnP zapnuto (
+UPnP attivo sul router (	UPnP zapnuto v routeru (
+UPnP da un apparecchio della rete (	UPnP ze zařízení v síti (
+UPNP E LED\nAll'avvio (server e client) una finestra dice se il router ha UPnP attivo e, se manca, la causa probabile e cosa\nfare. Il LED «UPnP» in alto è verde lampeggiante finché il router risponde (controllo ogni 60 s), rosso se manca,\ngrigio durante la ricerca. Clic sul LED per riaprire la finestra.	UPNP A KONTROLKA\nPři spuštění (server i klient) okno ukáže, zda má router zapnuté UPnP, a pokud chybí, pravděpodobnou příčinu a co\ndělat. Kontrolka «UPnP» nahoře bliká zeleně, dokud router odpovídá (kontrola každých 60 s), červeně, pokud chybí,\nšedě během hledání. Klikni na kontrolku pro znovuotevření okna.
+UPnP era attivo ma il router ha smesso di rispondere.\n\n	UPnP bylo zapnuté, ale router přestal odpovídat.\n\n
+UPnP non disponibile · 	UPnP nedostupné · 
+UPnP non disponibile: 	UPnP nedostupné: 
+UPnP non risponde: provo NAT-PMP	UPnP neodpovídá: zkouším NAT-PMP
+UPnP non trovato sul router (	UPnP v routeru nenalezeno (
+UPnP non trovato sul router: clic per i dettagli	UPnP v routeru nenalezeno: klikni pro podrobnosti
+UPnP solo su un altro apparecchio della rete (	UPnP jen v jiném zařízení v síti (
+UPnP sul router: ricerca in corso	UPnP v routeru: hledám
+UPnP: ricerca in corso	UPnP: hledám
+UPnP: tentativo 	UPnP: pokus 
+Usa programmi digitali (WSJT-X, JTDX, JS8Call, fldigi…) con questo client	Používat digitální programy (WSJT-X, JTDX, JS8Call, fldigi…) s tímto klientem
+Usa queste porte	Použít tyto porty
+Usa un rigctld esterno già avviato	Použít externí rigctld, který již běží
+Uscita: verso l'ingresso TX della radio	Výstup: do vstupu TX stanice
+Utente	Uživatel
+utente	uživatel
+Vai	Přejít
+Variabili: {MYCALL} mio nominativo · {CALL} corrispondente · {NR} numero progressivo · {RST} rapporto. Prova = ascolto in sidetone locale, senza trasmettere. In trasmissione il testo è inviato con il keyer interno della radio (send_morse).	Proměnné: {MYCALL} moje značka · {CALL} protistanice · {NR} pořadové číslo · {RST} report. Zkusit = poslech s místním příposlechovým tónem, bez vysílání. Při vysílání se text posílá vestavěným klíčováním stanice (send_morse).
+Velocità	Rychlost
+velocità	rychlost
+Velocità RX	Rychlost RX
+Velocità TX	Rychlost TX
+Verde	Zelená
+verde	zelená
+verifico IPv4 / IPv6…	kontroluji IPv4 / IPv6…
+versione non supportata	nepodporovaná verze
+VERSIONI COMPATIBILI\nServer e client devono avere versioni dello stesso «protocollo». La versione di questo PC è nella finestra «Informazioni e licenze».\n  Versioni          Protocollo   Compatibili con\n  0.1.0 – 0.1.3     1            solo 0.1.x\n  0.2.0 – 0.2.8     2            tutte le 0.2.x\n  0.3.0 - 0.4.0     3            solo 0.3.x (numero a 10 cifre, codice fisso, più client, sicurezza TX, panadapter; 0.3.1 browser;\n                                 0.3.2 aggiornamenti automatici)\nDentro la serie 0.2 alcune funzioni servono su tutti e due i PC:\n  scelta delle schede audio del server dal client ......... 0.2.1 o successiva\n  server senza UPnP e collegamento sulla rete locale ...... 0.2.2 o successiva\n  scambio della versione e controllo automatico ........... 0.2.3 o successiva\n  porte in uscita del client comunicate al server ......... 0.2.4 o successiva\n  protezione ROS (avviso e blocco della trasmissione) ..... 0.2.4 o successiva\n  CAT e audio del server via TCI ......................... 0.2.5 sul server\n  ciclo delle porte anche nell'abbinamento ............... 0.2.7 su entrambi i PC\n  numero a 10 cifre ed elenco dei server sul client ....... 0.3.0 su entrambi i PC\n  più client sul server e codice fisso del server ......... 0.3.0 su entrambi i PC\n  sicurezza in trasmissione, comandi radio, panadapter .... 0.3.0 su entrambi i PC\n  accesso dal browser (pagina web HTTPS) .................. 0.3.1 sul server\n  aggiornamenti automatici ............................... 0.3.2 su ciascun PC (ognuno si aggiorna per sé)\nDalla 0.2.3 i due PC si scambiano la versione (sul broker MQTT durante l'abbinamento e all'inizio di ogni\ncollegamento). Se il protocollo è diverso l'abbinamento si ferma e compare una finestra; se l'altro PC è\npiù vecchio compare un avviso. La versione dell'altro PC si vede nella riga della sua rete.	KOMPATIBILNÍ VERZE\nServer a klient musí mít verze stejného «protokolu». Verze tohoto počítače je v okně «O programu a licence».\n  Verze             Protokol     Kompatibilní s\n  0.1.0 – 0.1.3     1            jen 0.1.x\n  0.2.0 – 0.2.8     2            všechny 0.2.x\n  0.3.0 - 0.4.0     3            jen 0.3.x (10místné číslo, pevný kód, více klientů, bezpečnost vysílání, panadaptér; 0.3.1 prohlížeč;\n                                 0.3.2 automatické aktualizace)\nV řadě 0.2 vyžadují některé funkce oba počítače:\n  výběr zvukových karet serveru z klienta ............... 0.2.1 nebo novější\n  server bez UPnP a spojení v místní síti ............... 0.2.2 nebo novější\n  výměna verzí a automatická kontrola ................... 0.2.3 nebo novější\n  odchozí porty klienta hlášené serveru ................. 0.2.4 nebo novější\n  ochrana SWR (varování a blokace vysílání) ............. 0.2.4 nebo novější\n  CAT a zvuk serveru přes TCI ........................... 0.2.5 na serveru\n  cyklus portů i při párování ........................... 0.2.7 na obou počítačích\n  10místné číslo a seznam serverů na klientovi .......... 0.3.0 na obou počítačích\n  více klientů na serveru a pevný kód ................... 0.3.0 na obou počítačích\n  bezpečnost vysílání, příkazy stanice, panadaptér ...... 0.3.0 na obou počítačích\n  přístup přes prohlížeč (webová stránka HTTPS) ......... 0.3.1 na serveru\n  automatické aktualizace ............................... 0.3.2 na každém počítači (každý se aktualizuje sám)\nOd 0.2.3 si oba počítače vyměňují své verze (přes broker MQTT při párování a na začátku každého\nspojení). Pokud se protokol liší, párování se zastaví a objeví se okno; pokud je druhý počítač\nstarší, objeví se varování. Verze druhého počítače je vidět na jeho síťovém řádku.
+Versioni non compatibili	Verze nejsou kompatibilní
+verso il programma: 	do programu: 
+Viola	Fialová
+viola	fialová
+virtuale	virtuální
+VOICE KEYER · 8 messaggi WAV	HLASOVÉ KLÍČOVÁNÍ · 8 zpráv WAV
+Vol. ingr.	Hl. vstup
+Vol. usc.	Hl. výstup
+VOX (nessun comando)	VOX (bez příkazu)
+VOX (si accende solo con il pulsante «VOX» accanto al PTT del client, ed è spento a ogni avvio): soglia in dBFS sul microfono (più bassa = più sensibile, di solito tra -40 e -25) e tenuta in millisecondi dopo l'ultima parola. Serve la cuffia: con l'altoparlante il VOX si accenderebbe con l'audio della radio (il programma prova a riconoscerlo e lo ignora). Opus: banda dell'audio compresso in ciascun verso; 16 kbit/s va bene quasi sempre, 8 kbit/s per il telefono in giro, 24-32 per la musica dei net.	VOX (zapíná se jen tlačítkem «VOX» vedle PTT klienta a při každém spuštění je vypnutý): práh v dBFS na mikrofonu (nižší = citlivější, obvykle mezi -40 a -25) a držení v milisekundách po posledním slově. Jsou potřeba sluchátka: s reproduktorem by se VOX zapínal od zvuku stanice (program se ho snaží rozpoznat a ignorovat). Opus: šířka pásma komprimovaného zvuku v každém směru; 16 kbit/s téměř vždy stačí, 8 kbit/s pro telefon na cestách, 24-32 pro hudbu v kroužcích.
+VOX, SQUELCH VOCALE E REGISTRAZIONE	VOX, SQUELCH ŘEČI A NAHRÁVÁNÍ
+VOX: soglia	VOX: práh
+Vuoi chiedere al peer di invertire i ruoli? Il server diventerà client e viceversa.	Požádat protistanici o výměnu rolí? Server se stane klientem a naopak.
+WEB porta 	Port WEB 
+Windows nega l'accesso al microfono: sbloccalo in Impostazioni › Privacy › Microfono sul server.	Windows odepírá přístup k mikrofonu: povol ho na serveru v Nastavení › Ochrana osobních údajů › Mikrofon.
+WinKeyer non avviato: 	WinKeyer nespuštěn: 
+WINKEYER PER I PROGRAMMI DI LOG (CLIENT)	WINKEYER PRO DENÍKOVÉ PROGRAMY (KLIENT)
+WinKeyer per i programmi di log (N1MM, DXLog, TR4W, Win-Test, QLog…): il CW che mandano parte dalla radio	WinKeyer pro deníkové programy (N1MM, DXLog, TR4W, Win-Test, QLog…): CW, které posílají, odchází ze stanice
+«Aggiorna adesso» la installa e riavvia il programma.	«Aktualizovat nyní» ji nainstaluje a restartuje program.
+«Porta al pitch» sposta il VFO A perché questo segnale cada sul pitch del decodificatore principale.	«Na tón» posune VFO A tak, aby tento signál padl na tón hlavního dekodéru.
+«virtuale» crea una porta seriale finta: nel programma di log indica come porta del WinKeyer il percorso «winkeyer» nella cartella delle impostazioni (	«virtuální» vytvoří simulovaný sériový port: v deníkovém programu uveď jako port WinKeyer cestu «winkeyer» ve složce nastavení (
+»  · Esc interrompe	»  · Esc přeruší
+» dall'elenco e cancello la sua chiave? Per usarlo di nuovo servirà un nuovo numero di abbinamento.	» ze seznamu a smazat jeho klíč? Pro opětovné použití bude potřeba nové párovací číslo.
+» e come PTT «CAT». Non serve la porta seriale. La password resta cifrata su questo PC.	» a jako PTT «CAT». Sériový port není potřeba. Heslo zůstává zašifrované v tomto počítači.
+» e mi collego a «	» a připojuje se k «
+» non si legge: abbinalo di nuovo.	» je nečitelný: spáruj ho znovu.
+», uscita «	», výstup «
+»? Cancello la sua chiave: non potrà più collegarsi	»? Mažu jeho klíč: už se nebude moci připojit
+È disponibile IP-TRX-CTRL 	Dostupná: IP-TRX-CTRL 
+■ Ferma	■ Stop
+▶ inviato · ◀ ricevuto	▶ odesláno · ◀ přijato
+● Registra	● Nahrávat
+Lingua dell'interfaccia. Le scritte non ancora tradotte si vedono in inglese (in italiano per l'inglese). Cambia al riavvio del programma.	Jazyk rozhraní. Dosud nepřeložené texty se zobrazují anglicky. Změna se projeví po restartu programu.
+Ingr.	Vst.
+Porta 	Port 
+Motivo: 	Důvod: 
+Stato: 	Stav: 
+Nominativo: 	Značka: 
+Memoria: 	Paměť: 

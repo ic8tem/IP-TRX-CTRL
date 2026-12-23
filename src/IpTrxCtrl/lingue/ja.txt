@@ -1,0 +1,1133 @@
+# IP-TRX-CTRL - 日本語 (ja) translation of the user interface. UTF-8. Same method as YA-NEC.
+# One entry per line: <Italian key><TAB><translation>. Keys are listed in chiavi.txt (same folder).
+# In both columns the two characters \n mean a line break. Keep the placeholders {MYCALL}, {CALL}, {NR}, {RST}.
+# Keys that start or end with a space or punctuation are pieces of longer sentences: keep those spaces.
+# Lines starting with # are comments. Missing entries are shown in English.
+\n\nIn alternativa: attivare UPnP sul router principale, mettere in DMZ il PC 	\n\nまたは：メインルーターで UPnP を有効にするか、このコンピューターを DMZ に置いてください 
+\n\nPorte da aprire sul router principale verso questo PC (	\n\nメインルーターでこのコンピューターへ転送する必要があるポート（
+\n\nQueste porte cambiano a ogni avvio: per inoltrarle a mano scegline due fisse in Impostazioni › PORTE APERTE SUL ROUTER.	\n\nこれらのポートは起動のたびに変わります：手動で転送するには、設定 › ルーターで開くポート で固定ポートを 2 つ選んでください。
+\n\nSono le porte che hai scelto: controlla che l'inoltro sul router punti a questo PC.	\n\nこれが選択したポートです：ルーターの転送先がこのコンピューターになっているか確認してください。
+\nIP pubblico 	\nグローバル IP 
+\nRete di questo PC: 	\nこのコンピューターのネットワーク： 
+  (si gestisce nelle Impostazioni)	  （設定で管理）
+  HELLO cifrato	  暗号化された HELLO
+  · in coda: 	  · 待機中： 
+ (aperte anche con UPnP)	 （UPnP でも開放済み）
+ (atteso: il server ha verificato che da internet non si entra)	 （想定どおり：インターネットから誰も入れないことをサーバーが確認済み）
+ (funziona con DMZ, inoltro manuale sul router o sulla stessa rete locale)	 （DMZ、ルーターの手動転送、または同じ LAN 内で動作）
+ (inoltro manuale sul router)	 （ルーターの手動転送）
+ (molti router non permettono di rientrare dal proprio IP pubblico)	 （多くのルーターは自分のグローバル IP 経由の折り返しを許可しません）
+ (normale se questo PC non è sulla rete di casa del server)	 （このコンピューターがサーバーの自宅ネットワークにない場合は正常です）
+ (pedale / tasto) non apribile: 	 （ペダル / キー）を開けません： 
+ (porta del PC 	 （コンピューターのポート 
+ (prima 	 （以前： 
+ (protocollo 	 （プロトコル 
+ (questa è la 	 （つまり 
+ (serve DMZ o inoltro manuale)	 （DMZ または手動転送が必要）
+ (soglia di blocco 	 （遮断しきい値 
+ (sorgente 	 （送信元 
+ (spesso è l'IP condiviso dell'operatore, CGNAT).	 （多くはプロバイダーの共有 IP、CGNAT）。
+ (tentativo 	 （試行 
+ (una porta nuova per lato a ogni giro)…	 （各ラウンドで双方が新しいポートを開く）…
+ (vale in rete locale, con DMZ o inoltro manuale)	 （LAN 内で有効、DMZ または手動転送時）
+ (vale in rete locale, con DMZ o inoltro manuale; da fuori serve il collegamento inverso)	 （LAN 内で有効、DMZ または手動転送時；外部からは逆方向接続が必要）
+ aperta sul router	 ルーターで開放済み
+ aperta sul router con 	 ルーターで開放済み、方式 
+ aperta sul router verso la porta 	 ルーターで開放済み、転送先ポート 
+ broker ok	 broker 正常
+ broker. Impronta del certificato: 	 broker。証明書のフィンガープリント： 
+ caratteri, come nel menu della radio (Icom Network User 16, Kenwood KNS 32).	 文字、無線機のメニューと同じ（Icom Network User 16、Kenwood KNS 32）。
+ CAT tramite rigctld con il modello Hamlib scelto sopra (vuoto: quello della radio riconosciuta). Salva, riapri le Impostazioni e come scheda audio del server scegli «	 CAT は上で選んだ Hamlib モデルで rigctld 経由（空欄：認識した無線機のモデル）。保存して設定を開き直し、サーバーのサウンドカードとして選択してください «
+ cavi virtuali: usa un cavo per direzione.	 仮想ケーブル：方向ごとに 1 本ずつ使ってください。
+ chiede di invertire i ruoli. Accetti?	 が役割の交換を求めています。承諾しますか？
+ chiusa sul router	 ルーターで閉鎖済み
+ cifre, o 	 桁、または 
+ client abbinati	 ペアリング済みクライアント
+ collegato	 接続済み
+ collegato con TLS (certificato verificato)	 TLS で接続済み（証明書確認済み）
+ collegato, attendo lo stato della radio	 接続済み、無線機の状態を待っています
+ con 	 使用： 
+ con il protocollo UDP di WSJT-X (GridTracker, JTAlert, Log4OM, N1MM…). Si cambia in Impostazioni › REGISTRO DEI QSO.	 WSJT-X UDP プロトコルで（GridTracker、JTAlert、Log4OM、N1MM…）。設定 › QSO ログ で変更できます。
+ con passo 	 ステップ 
+ dal server (sparisce per tutti i client)?	 をサーバーから削除しますか（すべてのクライアントから消えます）？
+ del client	 クライアントの
+ del PC	 コンピューターの
+ del server precedente, salto	 前のサーバーのもの、無視します
+ diverso da quello visto da internet: CGNAT o doppio NAT	 インターネットから見える IP と異なります：CGNAT または二重 NAT
+ e altri 	 ほか 
+ e fermato messaggi WAV e CW: la radio non trasmette finché non sblocchi.\n\n	 WAV メッセージと CW を停止しました：ロックを解除するまで無線機は送信しません。\n\n
+ e viene scollegato subito	 すぐに切断します
+ giri né il server né il client hanno aperto una porta raggiungibile	 ラウンドの間、サーバーもクライアントも到達可能なポートを開けませんでした
+ Hz, ricampionato a 	 Hz、リサンプリング先 
+ Il CAT passa da rigctld con il modello Hamlib della radio (scelto qui o riconosciuto dall'indirizzo CI-V), l'audio della radio arriva al microfono e all'altoparlante di questo PC, PTT e CW via CAT, panadapter dallo scopio della radio. La password resta cifrata su questo PC.	 CAT は無線機の Hamlib モデル（ここで選択、または CI-V アドレスから認識）で rigctld 経由、無線機の音声はこのコンピューターのマイクとスピーカーで入出力、PTT と CW は CAT 経由、panadapter は無線機の画面から。パスワードはこのコンピューターに暗号化して保存されます。
+ in 10 minuti, ultimo: 	 10 分間に、最後： 
+ in rete (	 ネットワーク上（
+ in uso	 使用中
+ kHz (torna all'ultima frequenza usata sulla banda)	 kHz（そのバンドで最後に使った周波数に戻ります）
+ NON aperta sul router	 ルーターで開放されていません
+ non apribile o chiusa: 	 開けないか閉じています： 
+ non apribile: 	 開けません： 
+ non raggiungibile da internet: provo la successiva	 インターネットから到達できません：次を試します
+ non raggiungibile: 	 到達できません： 
+ non riuscita: 	 失敗： 
+ non riuscito: 	 失敗： 
+ non è raggiungibile da internet; la tengo per la rete locale	 インターネットから到達できません；LAN 用に残します
+ occupata (	 使用中（
+ per il codice fisso del server.	 サーバーの固定コードへ。
+ perso dopo 12 tentativi	 12 回試行後に失われました
+ programma/i collegato/i	 個のプログラムが接続中
+ pronta	 準備完了
+ QSO. Il file ADIF va bene per LoTW (TQSL), QRZ, Club Log e gli altri programmi di log.	 件の QSO。ADIF ファイルは LoTW（TQSL）、QRZ、Club Log などのログソフトで使えます。
+ Ricorda di aggiornare anche l'altro PC.	 もう一方のコンピューターも更新してください。
+ rifiutata dal router (	 ルーターに拒否されました（
+ s): ho tolto il PTT. Rilascialo e premilo di nuovo per trasmettere ancora.	 秒）：PTT を解除しました。離してからもう一度押すと再送信します。
+ sulla porta del CAT: lo comanda rigctld	 CAT ポート上：rigctld が管理
+ tasti già usati da altri programmi	 個のキーは他のプログラムが使用中
+ tasti non registrati	 個のキーが登録されていません
+ TCP (controllo)	 TCP（制御）
+ TCP (controllo)\n• 	 TCP（制御）\n• 
+ TCP e UDP (audio)	 TCP と UDP（音声）
+ tentativi	 回
+ usa la 	 使用中： 
+ usa la versione 	 使用バージョン 
+ usa una versione precedente alla 0.2.3: funziona, ma non dice la sua versione. 	 0.2.3 より古いバージョンを使用しています：動作しますが、バージョンを通知しません。 
+ · abbinato il 	 · がペアリング 
+ · aperte con PCP	 · PCP で開放
+ · ascoltano 	 · 聴取者： 
+ · audio cifrato AES-256	 · AES-256 暗号化音声
+ · audio LPCM 16 bit a 	 · LPCM 音声 16 ビット、 
+ · client del server di 	 · サーバーのクライアント、 
+ · client diretto alla radio 	 · 無線機の直接クライアント 
+ · Codice di accesso: 	 · パスワード： 
+ · coincide	 · 一致
+ · COLLEGAMENTO DIRETTO	 · 直接接続
+ · collegamento diretto	 · 直接接続
+ · collegamento inverso sulla porta 	 · ポートで逆方向接続 
+ · collegamento inverso sulle porte del client 	 · クライアントのポートで逆方向接続 
+ · COLLEGATO ORA	 · 接続中
+ · compatibili	 · 互換
+ · controllato ogni 60 s	 · 60 秒ごとに確認
+ · da internet NON raggiungibili: controlla l'inoltro sul router verso 	 · インターネットから到達できません：ルーターの転送を確認してください、転送先 
+ · dal programma: 	 · プログラムの： 
+ · dalla sua rete escono solo le porte 	 · そのネットワークから出られるのはこれらのポートだけ： 
+ · Esc interrompe	 · Esc で中断
+ · frequenze RX 	 · RX 周波数 
+ · in ascolto: 	 · 待ち受け： 
+ · IN USO	 · 使用中
+ · indirizzo 	 · アドレス 
+ · IP esterno 	 · 外部 IP 
+ · IP esterno dichiarato dal router: 	 · ルーターが通知した外部 IP： 
+ · la sua rete fa uscire solo le porte 	 · そのネットワークはこれらのポートだけを通します： 
+ · le comunico al broker MQTT	 · MQTT broker に通知します
+ · massimo 	 · 最大 
+ · modello non riconosciuto	 · モデル不明
+ · NON coincide con quello del router: probabile CGNAT o doppio NAT	 · ルーターのものと一致しません：CGNAT または二重 NAT の可能性
+ · offset: passo 	 · シフト：ステップ 
+ · PCP non riuscito: firewall IPv6 da aprire a mano	 · PCP 失敗：IPv6 ファイアウォールを手動で開く必要があります
+ · porte 	 · ポート 
+ · porte NON raggiungibili da internet	 · ポートはインターネットから到達できません
+ · profilo 	 · プロファイル 
+ · QSO iniziato alle 	 · QSO 開始 
+ · raggiungibili da internet	 · インターネットから到達可能
+ · rete locale 	 · LAN 
+ · server: la radio è collegata qui · audio cifrato AES-256	 · サーバー：無線機はここに接続 · AES-256 暗号化音声
+ · SOLO ASCOLTO	 · 受信のみ
+ · tu sei in solo ascolto	 · 受信のみ中
+ · uguale a quello del server: siete sulla stessa rete, provo prima la rete locale	 · サーバーと同じ：同じネットワークにいるので、まず LAN を試します
+ · ultimo uso 	 · 最終使用 
+ · verifica da internet: 	 · インターネットからの確認： 
+ · versione 	 · バージョン 
+ è aperta sul router ma non è raggiungibile da internet: la chiudo e ne provo un'altra (	 はルーターで開放されましたがインターネットから到達できません：閉じて別のポートを試します（
+ è chiusa)	 は閉じています）
+ è pronta: si installa da sola e il programma si riavvia appena finisce la sessione.	 の準備ができました：セッション終了後に自動でインストールして再起動します。
+ è raggiungibile da internet	 インターネットから到達可能
+ è raggiungibile: ora è la porta di controllo del server (la 	 到達可能：これがサーバーの制御ポートになりました（ 
+ → il PC server scarta le connessioni: quasi certamente il firewall di Windows sul server (Impostazioni › Rete › «Consenti nel firewall»)	 → サーバーのコンピューターが接続を拒否しています：ほぼ確実にサーバーの Windows ファイアウォールです（設定 › ネットワーク ›「ファイアウォールで許可」）
+(file assente)\n	（ファイルがありません）\n
+(nessuna radio)	（無線機なし）
+(nessuna)	（なし）
+(non leggibile: 	（読み取れません： 
+(protezione disattivata 	（保護無効 
+(stessa porta del CAT)	（CAT と同じポート）
+(stessa porta del PTT)	（PTT と同じポート）
+(… solo l'ultima parte: 	（… 最後の部分のみ： 
+) al tentativo 	）試行回 
+) non è scrivibile con il tuo utente: installa la versione nuova a mano	）に現在のユーザーは書き込めません：新しいバージョンを手動でインストールしてください
+) · Ctrl+Alt+F1..F8 da altri programmi · Esc interrompe	）· 他のプログラムから Ctrl+Alt+F1..F8 · Esc で中断
+) · IP esterno 	）· 外部 IP 
+) · le comunico al broker MQTT	）· MQTT broker に通知します
+) · senza server	）· サーバーなし
+), non dal router principale: non lo considero	）、メインルーターからではありません：無視します
+), non il router che porta a internet: le porte aperte lì non arrivano da fuori. Cerco un altro router UPnP…	）、インターネットにつながるルーターではありません：そこで開いたポートでは外部から入れません。別の UPnP ルーターを探します…
+), non sul router principale	）、メインルーターではありません
+), questo PC la 	）、このコンピューター 
+): abbinamenti e accessi dal browser sospesi per 15 minuti. I client già abbinati si collegano normalmente.	）：ペアリングとブラウザアクセスを 15 分間ブロックしました。ペアリング済みのクライアントは通常どおり接続できます。
+): chiudi ARCP-890 o un altro programma KNS; il CAT funziona, l'audio no	）：ARCP-890 など他の KNS プログラムを閉じてください；CAT は動作、音声は不可
+): chiudi l'altro programma TCI o cambia porta	）：他の TCI プログラムを閉じるかポートを変更してください
+): chiudi l'altro rigctld o cambia porta	）：他の rigctld を閉じるかポートを変更してください
+): la trasmissione remota è bloccata per 	）：リモート送信をブロック、期間 
+): le chiedo al router come porte esterne	）：外部ポートとしてルーターに要求します
+): nessuna risposta	）：応答なし
+): restano quelle di prima.	）：前の設定のままです。
+): se è una VPN, spegnila e riavvia il programma.	）：VPN の場合は無効にしてプログラムを再起動してください。
+): visto come 	）：見え方 
+, audio TCP e UDP 	、音声 TCP と UDP 
+, audio TCP/UDP 	、音声 TCP/UDP 
+, audio UDP 	、音声 UDP 
+, da −50 a +50 kHz, rotella del mouse = un passo	、−50 〜 +50 kHz、マウスホイール = 1 ステップ
+, di altre sessioni 	、他のセッションから 
+, doppioni 	、重複 
+, identificativo 	、ID 
+, in ritardo 	、許可 
+, internet non raggiungibile)	、インターネットに到達できません）
+, inviati 	、送信済み 
+, oppure attivare UPnP sul router del client (allora apre le porte il client).\n\nDalla stessa rete locale il collegamento funziona comunque.	、またはクライアントのルーターで UPnP を有効にしてください（その場合クライアントがポートを開きます）。\n\n同じ LAN 内なら接続はいずれにせよ動作します。
+, pronto 	、準備完了 
+, PTT spostato su 	、PTT の移動先 
+, verso questo PC 	、このコンピューターへ 
+. Attiva l'UPnP sul router principale (di solito 192.168.1.1 o 192.168.0.1), oppure scegli due porte in Impostazioni › PORTE APERTE SUL ROUTER e inoltrale a mano	。メインルーター（通常 192.168.1.1 または 192.168.0.1）で UPnP を有効にするか、設定 › ルーターで開くポート で 2 つのポートを選んで手動で転送してください
+. Clic sulla barra del ROS per sbloccare.	。SWR バーをクリックするとロック解除します。
+. Indirizzi: 	。アドレス： 
+. Per farlo rientrare servirà un nuovo abbinamento.	。再び入れるには新しいペアリングが必要です。
+. Pubblicati su 	。公開日 
+. Quando si scollega, il primo che si ricollega prende la radio.	。切断されると、最初に再接続した人が無線機を使います。
+. Riprovo da solo tra 30 secondi.	。30 秒後に自動で再試行します。
+. Riprovo più tardi, oppure scaricalo dalla pagina.	。後で再試行します。またはページからダウンロードしてください。
+. Scaricala dalla pagina delle release.	。リリースページからダウンロードしてください。
+. Tabella delle versioni compatibili: Aiuto › Versioni compatibili.	。互換バージョン表：ヘルプ › 互換バージョン。
+/2 senza risposta, riprovo	/2 応答なし、再試行中
+/3: router non trovato (	/3：ルーターが見つかりません（
+0,1 kHz in CW	CW では 0.1 kHz
+0.2.2 o precedente	0.2.2 以前
+1 kHz in fonia	電話では 1 kHz
+: aggiunto ai candidati	：候補に追加
+: avvio…	：起動中…
+: c'è un operatore alla radio. Clic qui per togliere il blocco.	：無線機のそばにオペレーターがいます。ここをクリックするとブロックを解除します。
+: chiusura non riuscita (	：閉じるのに失敗（
+: doppio NAT (davanti c'è un altro router)	：二重 NAT（手前にもう 1 台ルーターがあります）
+: funziona, ma mancano alcune funzioni nuove. Conviene aggiornarlo alla 	：動作しますが、いくつかの新機能がありません。更新をお勧めします： 
+: già usata da un altro programma di questo PC, torno alle porte automatiche	：このコンピューターの他のプログラムが使用中、自動ポートに戻します
+: il programma può aprire da solo le porte. IP esterno dichiarato dal router: 	：プログラムが自分でポートを開けます。ルーターが通知した外部 IP： 
+: il router non apre porte, uso la porta del PC 	：ルーターがポートを開かないため、コンピューターのポートを使います 
+: il router non risponde	：ルーターが応答しません
+: il router rifiuta tutte le porte	：ルーターがすべてのポートを拒否します
+: IP condiviso dell'operatore (CGNAT)	：プロバイダーの共有 IP（CGNAT）
+: la porta 	：ポート 
+: macro vuota (usa il pulsante Macro…)	：マクロが空です（「マクロ…」ボタンを使用）
+: nessun dato della cascata (controlla porta, velocità, indirizzo e che la porta sia impostata come CI-V)	：ウォーターフォールのデータがありません（ポート、速度、アドレス、ポートが CI-V に設定されているかを確認）
+: nessun dato della cascata, la riaccendo	：ウォーターフォールのデータがありません、再度有効にします
+: nessun file assegnato (usa il pulsante File WAV…)	：ファイルが割り当てられていません（「WAV ファイル…」ボタンを使用）
+: nessun router UPnP, porta non aperta	：UPnP ルーターなし、ポートは開いていません
+: nessuna in questo momento. Scegli due porte qui sopra (per esempio 47001 e 47002) e inoltrale sul router verso 	：現在なし。上で 2 つのポート（例 47001 と 47002）を選び、ルーターで転送してください、転送先 
+: nessuna porta aperta dopo 	：ポートを開けませんでした、試行 
+: nome non risolto	：名前を解決できません
+: non disponibile con questa radio (o non ancora letto)	：この無線機では使えません（またはまだ読み取っていません）
+: panadapter in rete non ancora disponibile	：ネットワーク panadapter はまだ使えません
+: porta 	：ポート 
+: porta esterna 	：外部ポート 
+: porta TCP 	：TCP ポート 
+: porta UDP 	：UDP ポート 
+: propongo le mie porte	：自分のポートを提案します
+: provo con 	：試行中 
+: provo una sola porta (le altre sarebbero bloccate allo stesso modo)	：1 つのポートだけ試します（もう一方も同様にブロックされるため）
+: riconosciuta come 	：認識結果 
+: rilascia il PTT e riprova.	：PTT を離してからやり直してください。
+: ripetitore o nodo mesh in modo router, decoder, router in cascata), 	：ルーターモードの中継器や mesh ノード、デコーダー、多段ルーター）、 
+: ripetitore, nodo mesh, decoder o router in cascata), quindi le porte non sono state aperte sul router giusto.	：中継器、mesh ノード、デコーダー、または多段ルーター）、そのため正しいルーターでポートが開かれていません。
+: riprovo le porte	：ポートを再試行中
+: router senza UPnP, provo la porta locale 	：UPnP 非対応ルーター、ローカルポートを試します 
+: router senza UPnP, uso la porta del PC 	：UPnP 非対応ルーター、コンピューターのポートを使います 
+: se il client non entra, si passa al ciclo delle porte con il collegamento inverso	：クライアントが入れない場合、逆方向接続付きのポート巡回に移ります
+: serve UPnP, DMZ o un inoltro manuale sul router di questo PC, oppure i due PC sulla stessa rete	：このコンピューターのルーターで UPnP、DMZ、または手動転送が必要です。あるいは両方のコンピューターを同じネットワークに
+: stesso indirizzo 	：同じアドレス 
+; le porte IPv6 vanno aperte a mano nel router (firewall IPv6)	；IPv6 ポートはルーターで手動で開く必要があります（IPv6 ファイアウォール）
+a cono (mappatura stabile)	コーン（安定したマッピング）
+Abbina	ペアリング
+Abbina un altro server	別のサーバーとペアリング
+Abbina un altro server; quelli già abbinati restano nell'elenco	別のサーバーとペアリング；ペアリング済みのものはリストに残ります
+Abbina un nuovo client	新しいクライアントとペアリング
+Abbinamento	ペアリング
+ABBINAMENTO (una sola volta per server)\nIl server mostra un NUMERO DI 10 CIFRE (es. 482 913 0571), valido 10 minuti e una sola volta: il client lo scrive\ne preme «Abbina». Il numero non contiene l'indirizzo del server: il client lo riceve cifrato (AES-256-GCM) dal\nbroker MQTT, quindi per abbinare serve almeno un broker raggiungibile. Il calcolo della chiave dal numero è\nvolutamente lento (qualche secondo sul client) e cambia ogni 10 minuti: provare tutti i numeri non serve.\nLa finestra mostra il dialogo con i broker MQTT e con il server: ▶ inviato, ◀ ricevuto, ✗ errore, ✓ completato.\n«Copia registro» mette il testo negli appunti.\nSERVER ABBINATI (client): ogni server abbinato resta in un elenco con la sua chiave. Nel riquadro del server della\nfinestra principale si sceglie a quale collegarsi (uno solo per volta: scegliendone un altro il collegamento in\ncorso si chiude); «Abbina nuovo…» aggiunge un server. In Impostazioni › Abbinamento si rinomina o si toglie un\nserver.\nCLIENT ABBINATI (server): anche il server tiene un elenco di client, ognuno con la sua chiave; un abbinamento nuovo\nnon toglie gli altri. Si collega un client per volta: un secondo client trova «server occupato» con il nominativo\ndi chi opera e riprova da solo ogni 30 secondi. In Impostazioni › Abbinamento si rinomina un client o gli si\ntoglie l'accesso (chiave cancellata, scollegato subito se è collegato).\nCODICE FISSO DEL SERVER: opzione delle Impostazioni (disattivata all'installazione). Un codice di 12 cifre che vale\nfinché non lo cambi: chi lo riceve si abbina quando vuole, scrivendolo al posto del numero. Comodo ma meno sicuro\ndel numero temporaneo: dallo solo a persone fidate e cambialo se è circolato troppo. Cambiarlo non toglie\nl'accesso ai client già abbinati.\nINDIRIZZI CIFRATI: l'indirizzo IP del server passa solo cifrato sui broker MQTT (abbinamento e riconnessioni) e\nnei codici di riserva; i nomi dei canali MQTT sono impronte che non rivelano nulla.	ペアリング（サーバーごとに 1 回だけ）\nサーバーは 10 桁の番号（例 482 913 0571）を表示します。10 分間・1 回だけ有効です：クライアントがそれを入力して\n「ペアリング」を押します。番号にはサーバーのアドレスは含まれません：クライアントは\nMQTT broker から暗号化（AES-256-GCM）されたアドレスを受け取るため、ペアリングには到達可能な broker が少なくとも 1 つ必要です。番号からの鍵の計算は\n意図的に遅く（クライアントで数秒）、10 分ごとに変わります：総当たりは無意味です。\nウィンドウには MQTT broker とサーバーとのやり取りが表示されます：▶ 送信、◀ 受信、✗ エラー、✓ 完了。\n「ログをコピー」でテキストをクリップボードにコピーします。\nペアリング済みサーバー（クライアント）：ペアリングした各サーバーは独自の鍵とともにリストに残ります。メイン\nウィンドウのサーバー欄で接続先を選びます（一度に 1 台：別のものを選ぶと\n現在の接続が閉じます）；「新規ペアリング…」でサーバーを追加します。設定 › ペアリング で名前の変更や\n削除ができます。\nペアリング済みクライアント（サーバー）：サーバーにもクライアントのリストがあり、それぞれ独自の鍵を持ちます；新しいペアリングで\n他は削除されません。同時に接続できるクライアントは 1 つ：他のクライアントには使用者のコールサイン付きで「サーバー使用中」が表示され、\n30 秒ごとに自動で再試行します。設定 › ペアリング でクライアントの名前変更や\nアクセス取り消し（鍵を削除、接続中なら即切断）ができます。\nサーバーの固定コード：設定のオプション（インストール時はオフ）。12 桁のコードで、\n変更するまで有効です：持っている人は番号の代わりにこれを入力していつでもペアリングできます。便利ですが、\n一時番号より安全性は低い：信頼できる人にだけ渡し、広まりすぎたら変更してください。変更しても\nペアリング済みクライアントのアクセスは取り消されません。\n暗号化アドレス：サーバーの IP アドレスは暗号化された形でのみ MQTT broker（ペアリングと再接続）と\nバックアップコードを通ります；MQTT チャンネル名は何も明かさないフィンガープリントです。
+Abbinamento completato. Da ora il collegamento è automatico.	ペアリング完了。今後は自動で接続します。
+Abbinamento completato: il client è stato aggiunto all'elenco. Da ora il collegamento è automatico.	ペアリング完了：クライアントをリストに追加しました。今後は自動で接続します。
+Abbinamento con l'altro PC	もう一方のコンピューターとのペアリング
+abbinamento da 	ペアリング元 
+ABBINAMENTO E REGISTRI	ペアリングとログ
+Abbinamento in corso…	ペアリング中…
+Abbinamento non riuscito dopo il ciclo delle porte (vedi il registro).	ポート巡回の後、ペアリングに失敗しました（ログを参照）。
+abbinamento precedente	前回のペアリング
+Abbina…	ペアリング…
+ACCESSO DAL BROWSER	ブラウザアクセス
+ACCESSO DAL BROWSER (SERVER)	ブラウザアクセス（サーバー）
+ACCESSO DAL BROWSER (server, dalla 0.3.1)\nImpostazioni › Accesso dal browser: il server serve una pagina HTTPS (porta 8443) per telefono, tablet e PC, senza\ninstallare niente. Si entra con il codice fisso del server: il codice non passa in rete (sfida e risposta).\nLa pagina «Trova il server» (Impostazioni › «Salva la pagina…», da tenere come file sul telefono o sul PC) chiede\nl'indirizzo ai broker MQTT con il codice fisso: arriva cifrato insieme all'impronta del certificato. Prova prima\nla VPN, poi la rete di casa, poi l'IP pubblico. Da fuori casa serve una VPN (Tailscale, WireGuard…) o la porta\naperta sul router; dietro CGNAT solo la VPN. La prima volta il browser avvisa del certificato fatto dal server:\nsi confronta l'impronta e si accetta (iPhone: si installa il certificato come profilo). Il browser compare\nnell'elenco dei client come «Browser»: lì si sceglie se può trasmettere. Un operatore per volta, come sempre.	ブラウザアクセス（サーバー、0.3.1 以降）\n設定 › ブラウザアクセス：サーバーはスマートフォン、タブレット、コンピューター向けに HTTPS ページ（ポート 8443）を提供します。何も\nインストール不要です。サーバーの固定コードでログインします：コードはネットワークを流れません（チャレンジ・レスポンス）。\n「サーバーを探す」ページ（設定 ›「ページを保存…」、スマートフォンやコンピューターにファイルとして保存）は固定コードを使って\nMQTT broker にアドレスを問い合わせます：アドレスは証明書のフィンガープリントとともに暗号化されて届きます。まず\nVPN、次に自宅ネットワーク、次にグローバル IP を試します。外出先では VPN（Tailscale、WireGuard…）またはルーターで\nポートを開く必要があります；CGNAT の背後では VPN のみ。初回はサーバーが作った証明書についてブラウザが警告します：\nフィンガープリントを照合して受け入れてください（iPhone：証明書をプロファイルとしてインストール）。ブラウザは\nクライアントのリストに「ブラウザ」として表示されます：そこで送信を許可するか選びます。オペレーターは常に 1 人ずつです。
+Accesso dal browser: pagina web HTTPS della stazione (si entra con il codice fisso)	ブラウザアクセス：局の HTTPS Web ページ（固定コードでログイン）
+accesso rifiutato (nome utente o password): riprovo	アクセス拒否（ユーザー名またはパスワード）：再試行中
+accesso rifiutato dalla radio (sessione precedente ancora aperta?): mi ricollego	無線機がアクセスを拒否（前のセッションがまだ開いている？）：再接続中
+accesso rifiutato, riprovo come 	アクセス拒否、別のユーザーで再試行： 
+accesso riuscito	アクセス許可
+Accetta nuovi client con il codice fisso del server	サーバーの固定コードで新しいクライアントを受け入れる
+AGC: veloce, medio, lento	AGC：高速、中速、低速
+Aggiorna adesso	今すぐ更新
+AGGIORNAMENTI AUTOMATICI (dalla 0.3.2)\nSe la release è più nuova, il programma scarica il pacchetto adatto a questo PC, ne controlla dimensione e impronta\nSHA-256 e si riavvia nella versione nuova, solo quando non c'è una sessione in corso e non si trasmette: con la\nsessione aperta la versione nuova resta pronta e si installa appena finisce. Il server riparte da solo con le stesse\nimpostazioni; impostazioni, chiavi, abbinamenti e registri non si toccano.\nSi aggiornano da soli: Setup e zip di Windows, tar.gz portatili (Linux, Raspberry Pi, Alpine), AppImage,\nIP-TRX-CTRL.app sul Mac (in Applicazioni o in un'altra cartella scrivibile).\nNON si aggiornano da soli i pacchetti di sistema .deb, .rpm, Arch e Slackware (installati da root in /opt): compare\nsolo la riga della versione nuova; si installa il pacchetto nuovo con lo stesso comando della prima volta.\nCon gli aggiornamenti automatici spenti (Impostazioni › Finestra principale) resta la riga in alto con «Aggiorna\nadesso». La 0.3.0 e la 0.3.1 non si aggiornano da sole: la 0.3.2 si installa a mano una volta.	自動更新（0.3.2 以降）\n新しいバージョンがあると、プログラムはこのコンピューターに合ったパッケージをダウンロードし、サイズと SHA-256\nフィンガープリントを確認して、セッション中でなく送信中でもないときだけ新しいバージョンで再起動します：\nセッションが開いている間は新バージョンが待機し、終了するとすぐにインストールされます。サーバーは同じ\n設定で自動的に再起動します；設定、鍵、ペアリング、ログはそのままです。\n自動更新されるもの：Windows Setup と zip、ポータブル tar.gz（Linux、Raspberry Pi、Alpine）、AppImage、\nMac の IP-TRX-CTRL.app（アプリケーションまたは書き込み可能な他のフォルダー）。\n自動更新されないもの：システムパッケージ .deb、.rpm、Arch、Slackware（root が /opt にインストール）：新しいバージョンの\n行が表示されるだけです；新しいパッケージは初回と同じコマンドでインストールします。\n自動更新を無効にしている場合（設定 › メインウィンドウ）、行は上部に残り「今すぐ\n更新」が付きます。0.3.0 と 0.3.1 は自動更新されません：0.3.2 を一度手動でインストールしてください。
+Aggiornamenti automatici non disponibili su questo PC: 	このコンピューターでは自動更新を使えません： 
+Aggiornamenti automatici: scarica e installa da solo la versione nuova e riavvia il programma, solo quando non c'è una sessione in corso e non si trasmette	自動更新：新しいバージョンを自動でダウンロード・インストールし、セッション中でなく送信中でもないときだけプログラムを再起動します
+aggiornamento	更新
+Aggiornamento a 	更新先 
+alcune porte risultavano raggiungibili ma la connessione non è riuscita: controlla il firewall di Windows su entrambi i PC	一部のポートは到達可能でしたが接続に失敗しました：両方のコンピューターの Windows ファイアウォールを確認してください
+All'UPnP non risponde il router che porta a internet ma un altro apparecchio della rete (	UPnP に応答しているのはインターネット側のルーターではなく、ネットワーク上の別の機器です（
+All'UPnP risponde un altro apparecchio della rete (	ネットワーク上の別の機器が UPnP に応答しています（
+ALSA non disponibile: 	ALSA を使えません： 
+ALSA: formato 8 kHz non accettato da 	ALSA：8 kHz フォーマットが受け付けられません： 
+ALSA: impossibile aprire 	ALSA：開けません 
+Altoparlante (dalla radio)	スピーカー（無線機から）
+Altri client e pagine web possono collegarsi in solo ascolto mentre un operatore usa la radio (fino a 8)	オペレーターが無線機を使っている間、他のクライアントや Web ページが受信のみで接続できます（最大 8）
+amministratore	管理者
+Anche con la barra spaziatrice	スペースキーでも可
+Annulla	キャンセル
+Apertura porte sul router…	ルーターでポートを開く…
+Apri cartella dati	データフォルダーを開く
+Apri il filtro della radio in CW	CW で無線機のフィルターを広げる
+Apri la pagina	ページを開く
+Apri la pagina delle segnalazioni	不具合報告ページを開く
+Apri la porta anche sul router (UPnP): accesso da internet senza VPN	ルーターでもポートを開く（UPnP）：VPN なしでインターネットからアクセス
+Ascolto F	試聴 F
+Attenuatore: ogni clic passa al valore successivo che la radio accetta, poi spento	アッテネーター：クリックごとに無線機が受け付ける次の値へ、その後オフ
+Attiva il TCI nel programma della radio (ExpertSDR: Opzioni › TCI, porta 40001 di serie; Thetis: Setup › Network › TCI). Dal TCI arrivano frequenze, modo, split, potenza, S-meter, potenza in uscita e ROS; il PTT «CAT» diventa il PTT TCI. Con l'audio TCI l'audio di ricezione e trasmissione passa dal WebSocket, senza schede né cavi.	無線機のソフトで TCI を有効にしてください（ExpertSDR：Options › TCI、既定ポート 40001；Thetis：Setup › Network › TCI）。TCI で周波数、モード、split、出力設定、S メーター、出力電力、SWR が届きます；PTT「CAT」は TCI PTT になります。TCI 音声では受信・送信の音声が WebSocket を通り、サウンドカードもケーブルも不要です。
+Attiva il VOX: il PTT parte da solo quando parli e si rilascia dopo la tenuta. Resta attivo finché non lo spegni; alla riapertura del programma è spento. Usa la cuffia. Soglia e tenuta in Impostazioni.	VOX を有効にします：話すと PTT が自動でオンになり、ホールド時間の後に解除されます。オフにするまで有効のままで、プログラムを開き直すとオフです。ヘッドホンを使ってください。しきい値とホールドは設定で。
+Attiva UPnP almeno su uno dei due router (meglio su tutti e due), controlla che il server sia acceso, poi riavvia il programma. Ogni giro è scritto nel registro sessioni.log (Impostazioni › Apri cartella dati). Guida: Aiuto › Porte e collegamento.	2 台のルーターの少なくとも一方（できれば両方）で UPnP を有効にし、サーバーが起動していることを確認してからプログラムを再起動してください。各ラウンドはログ sessioni.log に記録されます（設定 › データフォルダーを開く）。ガイド：ヘルプ › ポートと接続。
+attivo	有効
+Attivo sulla porta 	有効、ポート 
+AUDIO\nSempre 8 kHz, 16 bit mono, cifrato AES-256-GCM.	音声\n常に 8 kHz、16 ビットモノラル、AES-256-GCM で暗号化。
+Audio (TCP e UDP)	音声（TCP と UDP）
+Audio dal client · verso la radio	クライアントからの音声 · 無線機へ
+Audio dal programma (il programma lo usa come USCITA)	プログラムからの音声（プログラムは出力として使用）
+Audio della radio via TCI (niente schede audio né cavi virtuali sul server)	TCI 経由の無線機音声（サーバーにサウンドカードや仮想ケーブル不要）
+Audio della radio · verso il client	無線機の音声 · クライアントへ
+AUDIO OPUS (dalla 0.3.6)\nTra due programmi 0.3.6 o successivi l'audio viaggia compresso con Opus (16 kbit/s, voce a 8 kHz) invece che PCM:\nmeno banda, correzione degli errori (FEC) e riempimento dei buchi quando un pacchetto si perde. Con versioni\nprecedenti e con la pagina web resta PCM a 8 kHz; non c'è niente da impostare.	OPUS 音声（0.3.6 以降）\n0.3.6 以降のプログラム同士では、音声は PCM の代わりに Opus（16 kbit/s、8 kHz 音声）で圧縮されます：\n帯域が少なく、誤り訂正（FEC）があり、パケットを失ったときに欠落を補います。古い\nバージョンや Web ページとの間では 8 kHz の PCM のままです；設定は不要です。
+Audio verso il programma (il programma lo usa come INGRESSO)	プログラムへの音声（プログラムは入力として使用）
+AUDIO · 8 kHz, 16 bit mono · modalità condivisa	音声 · 8 kHz、16 ビットモノラル · 共有モード
+automatico	自動
+Avvio…	起動中…
+Avviso da ROS	SWR 警告
+BANDE, PASSO E MEMORIE (dalla 0.3.0)\nBande da 160 m a 70 cm: un clic porta all'ultima frequenza usata su quella banda. Passo di sintonia da 1 Hz a\n25 kHz con ◀ ▶ (anche la rotella sopra i pulsanti). Memorie: «Salva…» le mette in questo PC oppure sul server,\ncomuni a tutti i client; «Vai» (o doppio clic) le richiama.	バンド、ステップ、メモリー（0.3.0 以降）\n160 m から 70 cm までのバンド：クリックするとそのバンドで最後に使った周波数に移ります。チューニングステップは 1 Hz から\n25 kHz まで ◀ ▶ で（ボタン上のマウスホイールでも可）。メモリー：「保存…」でこのコンピューターかサーバーに保存し、\nサーバーのものは全クライアントで共有；「移動」（またはダブルクリック）で呼び出します。
+Benvenuto in IP-TRX-CTRL	IP-TRX-CTRL へようこそ
+Blocco da ROS	SWR ロック
+Blu	青
+blu	青
+Boost oltre soglia %	しきい値を超えたゲイン %
+Brevi note tra chi opera e chi ascolta (anche dalla pagina web): «sono sui 40 m in FT8 fino alle 16:30», «dopo il net posso prenderla io?». Restano sul server per un'ora.	運用者と聴取者の間の短いメモ（Web ページからも可）：「16:30 まで 40 m FT8 にいます」「このラウンドの後に交代していい？」。サーバーに 1 時間残ります。
+Broker MQTT (uno per riga, host:porta)	MQTT broker（1 行に 1 つ、host:port）
+c'è un operatore alla radio (trasmissione remota bloccata ancora 	無線機のそばにオペレーターがいます（リモート送信はまだブロック中、期間 
+C'è una sessione in corso: aggiornando, il programma si riavvia e il collegamento si interrompe per qualche secondo. Aggiorno adesso?	セッション中です：更新するとプログラムが再起動し、接続が数秒途切れます。今すぐ更新しますか？
+Cambia codice	コードを変更
+cambio scheda…	サウンドカードを変更…
+Cartella	ガイド
+CAT (keyer della radio, send_morse)	CAT（無線機のキーヤー、send_morse）
+CAT del server non disponibile	サーバーの CAT を使えません
+CAT non risponde: 	CAT が応答しません： 
+CAT ok · rigctld	CAT 正常 · rigctld
+CAT ok · TCI	CAT 正常 · TCI
+CAT VIA TCI (ExpertSDR, Thetis e altri SDR)\nImpostazioni › Radio (server) › Collegamento CAT: «TCI», con indirizzo e porta del programma della radio (di serie\n127.0.0.1 e 40001). Frequenze, modo, split, potenza, S-meter, potenza in uscita e ROS arrivano dal TCI; il PTT\n«CAT» diventa il PTT TCI e il testo CW parte con il keyer del programma della radio. Con «Audio della radio via\nTCI» anche l'audio di ricezione e trasmissione passa dal TCI: niente schede audio né cavi virtuali sul server.\nI programmi digitali del client funzionano come con Hamlib. Il pitch CW non arriva dal TCI: va regolato uguale\nnel programma e nella radio.\nFonti usate per il protocollo (confrontate tra loro; dove non concordano il programma legge i dati di ogni blocco):\n- Hamlib TCI Audio Sidechannel Protocol: intestazione audio di 64 byte, formati, TX_CHRONO\n  https://raw.githubusercontent.com/jfrancis42/hamlib-tci-sidecar/HEAD/PROTOCOL.md\n- JTDX, interfaccia TCI: tipi di flusso e comandi vfo, modulation, trx, split_enable, drive\n  https://deepwiki.com/jtdx-project/jtdx/4.1-tci-transceiver-interface\n- PE5JW, panoramica del protocollo TCI: comandi audio, sensori (rx_smeter, tx_sensors) e differenze tra programmi\n  https://github.com/pe5jw/tci-protocol-overview	TCI 経由の CAT（ExpertSDR、Thetis などの SDR）\n設定 › 無線機（サーバー）› CAT 接続：「TCI」、無線機ソフトのアドレスとポート（既定\n127.0.0.1 と 40001）。TCI で周波数、モード、split、出力設定、S メーター、出力電力、SWR が届きます；PTT\n「CAT」は TCI PTT になり、CW テキストは無線機ソフトのキーヤーで送出されます。「TCI 経由の無線機\n音声」を使うと受信・送信の音声も TCI を通ります：サーバーにサウンドカードや仮想ケーブルは不要です。\nクライアントのデジタルソフトは Hamlib のときと同じように動作します。CW のピッチは TCI では届きません：プログラムと\n無線機で同じ値に設定してください。\nプロトコルの出典（相互に照合；食い違う箇所はプログラムが各ブロックのデータを読みます）：\n- Hamlib TCI Audio Sidechannel Protocol：64 バイトの音声ヘッダー、フォーマット、TX_CHRONO\n  https://raw.githubusercontent.com/jfrancis42/hamlib-tci-sidecar/HEAD/PROTOCOL.md\n- JTDX、TCI インターフェース：ストリーム種別とコマンド vfo、modulation、trx、split_enable、drive\n  https://deepwiki.com/jtdx-project/jtdx/4.1-tci-transceiver-interface\n- PE5JW、TCI プロトコル概要：音声コマンド、センサー（rx_smeter、tx_sensors）、ソフト間の違い\n  https://github.com/pe5jw/tci-protocol-overview
+CAVI creato il cavo virtuale 	ケーブル 仮想ケーブルを作成しました 
+cavi IP-TRX-CTRL RX (il programma ascolta da «Monitor of IP-TRX-CTRL RX») e TX (il programma trasmette su «IP-TRX-CTRL TX»)	ケーブル IP-TRX-CTRL RX（プログラムは「Monitor of IP-TRX-CTRL RX」から受信）と TX（プログラムは「IP-TRX-CTRL TX」に送信）
+CAVI pactl non disponibile: 	ケーブル pactl を使えません： 
+Cerco il server…	サーバーを探しています…
+CGNAT o doppio NAT	CGNAT または二重 NAT
+Chi ascolta sente anche l'operatore che trasmette (utile per i net; non nei modi dati e in CW)	聴取者にも送信中のオペレーターの声が聞こえます（ラウンド QSO に便利；デジタルモードと CW では無効）
+Chiaro	ライト
+chiaro	ライト
+Chiedi al router di aprire le porte IPv6 con PCP (RFC 6887)	PCP で IPv6 ポートを開くようルーターに要求（RFC 6887）
+Chiudi	閉じる
+Chiudi le Impostazioni: si apre la finestra con il numero di abbinamento per il nuovo client. I client già abbinati restano.	設定を閉じる：新しいクライアント用のペアリング番号ウィンドウが開きます。ペアリング済みのクライアントは残ります。
+Chiudi le Impostazioni: si apre la finestra per il numero del nuovo server.	設定を閉じる：新しいサーバーの番号を入力するウィンドウが開きます。
+Ci sono altre schede di rete attive (	他にも有効なネットワークアダプターがあります（
+Ciclo delle porte: giro 	ポート巡回：ラウンド 
+Classico	クラシック
+Clic = sintonia sul punto · rotella = un passo di sintonia · linea rossa = frequenza di ricezione, fascia chiara = filtro	クリック = そこに同調 · ホイール = 1 チューニングステップ · 赤線 = 受信周波数、明るい帯 = フィルター
+Clic su un segnale nel campo del pitch = pitch su quel segnale · fuori dal pitch = finestra di decodifica in più · F1..F8 mandano le macro CW anche da questa scheda	ピッチ領域の信号をクリック = その信号にピッチを合わせる · ピッチ外 = 追加のデコードウィンドウ · F1..F8 はこのタブからも CW マクロを送信
+CLIENT\ncomando la radio da remoto	クライアント\n無線機を遠隔操作する
+CLIENT (OPERATORE REMOTO)	クライアント（リモートオペレーター）
+Client (operatore remoto)	クライアント（リモートオペレーター）
+Client abbinati (ognuno con la sua chiave; si collega uno per volta, gli altri trovano il server occupato)	ペアリング済みクライアント（各自の鍵；同時に 1 つだけ接続、他はサーバー使用中になります）
+CLIENT DIRETTO\nradio in rete (Icom, Kenwood), senza server	直接クライアント\nネットワーク上の無線機（Icom、Kenwood）、サーバーなし
+Client diretto (radio Icom o Kenwood in rete, senza server)	直接クライアント（ネットワーク上の Icom または Kenwood の無線機、サーバーなし）
+Client diretto: dopo il riavvio apri le Impostazioni e scrivi indirizzo, utente e password della radio Icom nel riquadro «Radio Icom in rete».	直接クライアント：再起動後に設定を開き、「ネットワーク上の Icom 無線機」欄に Icom 無線機のアドレス、ユーザー、パスワードを入力してください。
+codice 	コード 
+Codice accettato, mi collego…	コードを受け付けました、接続中…
+Codice di abbinamento errato.	ペアリングコードが違います。
+Codice di riserva: il punto d'incontro non risponde, dettalo al client	バックアップコード：待ち合わせ場所が応答しません、クライアントに読み上げてください
+codice fisso	固定コード
+Codice fisso del server, sempre valido: 	サーバーの固定コード、常に有効： 
+Codice non valido: controlla di averlo scritto bene.	無効なコードです：正しく入力したか確認してください。
+Codice sbagliato.	コードが違います。
+Collegamento	接続
+collegamento a 	接続先 
+Collegamento CAT	CAT 接続
+collegamento chiuso durante lo scambio	やり取り中に接続が閉じました
+collegamento diretto	直接接続
+Collegamento diretto IPv6 quando entrambi i PC hanno IPv6 (passa anche il CGNAT)	両方のコンピューターに IPv6 があるときは IPv6 で直接接続（CGNAT も通過）
+Collegamento interrotto, riconnessione…	接続が切れました、再接続中…
+Collegato	接続済み
+collegato a 	接続先： 
+collegato al TS-890S 	TS-890S に接続済み 
+Collegato alla radio (diretto)	無線機に接続済み（直接）
+Collegato da	接続元：
+Colori	色
+COMANDI DELLA RADIO (dalla 0.3.0)\nNR, NB, NOTCH (notch automatico ANF), COMP (compressore della radio): acceso/spento. ATT e PRE: ogni clic passa al\nvalore successivo che la radio accetta, poi spento. AGC: veloce, medio, lento. SQL: squelch 0-100 %. Strumenti\nALC e Po accanto al ROS. Sono comandi standard di Hamlib: un pulsante grigio = la radio non lo fornisce.\nCon il CAT via TCI funzionano NR, NB, NOTCH e SQL.	無線機コマンド（0.3.0 以降）\nNR、NB、NOTCH（オートノッチ ANF）、COMP（無線機のコンプレッサー）：オン/オフ。ATT と PRE：クリックごとに\n無線機が受け付ける次の値へ、その後オフ。AGC：高速、中速、低速。SQL：スケルチ 0-100 %。メーター\nALC と Po は SWR の隣。標準の Hamlib コマンドです：灰色のボタン = 無線機が対応していません。\nTCI 経由の CAT では NR、NB、NOTCH、SQL が使えます。
+Comandi della radio (NR, NB, Notch, ATT, preamplificatore, AGC, compressore, squelch)	無線機コマンド（NR、NB、ノッチ、ATT、プリアンプ、AGC、コンプレッサー、スケルチ）
+Comando non riuscito: 	コマンド失敗： 
+Compressore 	コンプレッサー 
+Compressore del microfono della radio (COMP)	無線機のマイクコンプレッサー（COMP）
+Compressore del microfono della radio (Hamlib COMP)	無線機のマイクコンプレッサー（Hamlib COMP）
+Compressore off	コンプレッサーオフ
+Con IPv6 non c'è NAT: il server ascolta anche sul suo indirizzo IPv6 con le stesse porte e il client prova prima quello. Se il router non ha PCP, le due porte vanno permesse nel firewall IPv6 del router per questo PC; altrimenti si resta su IPv4 senza perdere tempo.	IPv6 には NAT がありません：サーバーは自分の IPv6 アドレスでも同じポートで待ち受け、クライアントはそちらを先に試します。ルーターに PCP がない場合は、ルーターの IPv6 ファイアウォールでこのコンピューターの 2 つのポートを許可する必要があります；そうでなければ時間を無駄にせず IPv4 のままです。
+Conferma di amministratore annullata: la regola del firewall non è stata aggiunta.	管理者の確認がキャンセルされました：ファイアウォールのルールは追加されていません。
+connessione rifiutata (nessun programma in ascolto su quella porta)	接続拒否（そのポートで待ち受けているプログラムがありません）
+Connetti	接続
+Consenti nel firewall di Windows	Windows ファイアウォールで許可
+Continua	続行
+Contrasto	コントラスト
+Controlla se su GitHub c'è una versione nuova (all'avvio e ogni 6 ore)	GitHub で新しいバージョンを確認（起動時と 6 時間ごと）
+Controllo (TCP)	制御（TCP）
+Copia codice	コードをコピー
+Copia l'elenco	リストをコピー
+Copia nominativo	コールサインをコピー
+Copia numero	番号をコピー
+Copia registro	ログをコピー
+Corrispondente	相手局
+Cosa è successo, quando, cosa ti aspettavi (facoltativo)	何が、いつ起きたか、何を期待していたか（任意）
+CTS (contatto con RTS)	CTS（RTS と接点）
+CW KEYER · 8 macro di testo	CW キー · テキストマクロ 8 個
+CW non trasmesso: 	CW を送信できませんでした： 
+CW · cascata e decodifica	CW · ウォーターフォールとデコード
+Da fuori casa questo server non è raggiungibile	このサーバーには自宅の外からアクセスできません
+Dal browser di telefono, tablet o PC, senza installare niente. La pagina «Trova il server» (si salva qui sotto e si tiene come file) chiede l'indirizzo ai broker MQTT con il codice fisso: arriva cifrato. Da fuori casa il browser raggiunge il server con una VPN (Tailscale, WireGuard…) o con la porta aperta sul router; dietro CGNAT solo con la VPN. La prima volta il browser avvisa del certificato: si confronta l'impronta e si accetta. Sulla rete di casa la pagina si scarica anche da https://<indirizzo del server>:<porta>/trova-server.html.	スマートフォン、タブレット、コンピューターのブラウザから、何もインストールせずに使えます。「サーバーを探す」ページ（下で保存し、ファイルとして保管）は固定コードを使って MQTT broker にアドレスを問い合わせます：アドレスは暗号化されて届きます。外出先ではブラウザは VPN（Tailscale、WireGuard…）か、ルーターで開いたポートを通じてサーバーに到達します；CGNAT の背後では VPN のみです。初回はブラウザが証明書について警告します：フィンガープリントを照合して受け入れてください。自宅ネットワークでは https://<サーバーのアドレス>:<ポート>/trova-server.html からもページをダウンロードできます。
+dal client	クライアントから
+dal server	サーバーから
+Dalla pagina web non si scambiano i ruoli.	Web ページからは役割を交換できません。
+dBFS · tenuta	dBFS · ホールド
+DCD (contatto con DTR)	DCD（DTR と接点）
+Decodifica	デコード
+Decodifica · 	デコード · 
+DeepCW (rete neurale)	DeepCW（ニューラルネットワーク）
+DeepCW non disponibile: 	DeepCW を使えません： 
+DeepCW: rete neurale (modello di deepcw-engine, basato su DeepCW di VE3NEA), legge il CW anche sotto il rumore; la larghezza diventa il campo della sintonia fine automatica. Classico: il decodificatore a soglia delle versioni precedenti (usa velocità e soglia).	DeepCW：ニューラルネットワーク（deepcw-engine のモデル、VE3NEA の DeepCW がベース）、ノイズに埋もれた CW も読みます；幅は自動微調整の範囲になります。クラシック：以前のバージョンのしきい値デコーダー（速度としきい値を使用）。
+del server	サーバーの
+Destinazione: radio remota, tramite il server (come in locale)	宛先：リモート無線機、サーバー経由（ローカルと同様）
+Detta questo numero a chi usa il client. Vale 10 minuti e una sola volta; non contiene l'indirizzo del server, che il client riceve cifrato. Dopo l'abbinamento chiavi, porte e riconnessioni sono automatiche.	この番号をクライアントの利用者に読み上げてください。10 分間・1 回だけ有効です；サーバーのアドレスは含まれず、クライアントは暗号化されたアドレスを受け取ります。ペアリング後は鍵、ポート、再接続が自動で行われます。
+DIALOGO CON IL SERVER MQTT	MQTT サーバーとのやり取り
+Dichiaro che userò il programma per attività radioamatoriale, nel rispetto della mia licenza.	私は免許に従いアマチュア無線活動のためにこのプログラムを使用することを宣言します。
+DIGITALE 	デジタル 
+DIGITALE audio avviato con pacat/parec	デジタル音声を pacat/parec で開始しました
+DIGITALE audio avviato: 	デジタル音声の開始： 
+DIRETTO	直接
+disattivato	無効
+Disattivi la protezione ROS? Con il ROS alto la radio continuerà a trasmettere e lo stadio finale potrebbe danneggiarsi.	SWR 保護を無効にしますか？SWR が高いまま無線機が送信を続け、終段が損傷する可能性があります。
+Display X11 non raggiungibile	X11 ディスプレイに接続できません
+Dispositivo MIDI	MIDI デバイス
+dopo 	後 
+dove	場所
+DSR (contatto con DTR)	DSR（DTR と接点）
+Elimina	削除
+Elimino la memoria «	メモリーを削除します «
+errore di rete 	ネットワークエラー 
+Errore di rete: 	ネットワークエラー： 
+ERRORI E REGISTRI\nImpostazioni › «Apri cartella dati»: errori.log (errori imprevisti) e sessioni.log (collegamenti e abbinamento).\nWindows: %APPDATA%\IP-TRX-CTRL · Linux, Raspberry Pi e macOS: ~/.config/IP-TRX-CTRL	エラーとログ\n設定 ›「データフォルダーを開く」：errori.log（予期しないエラー）と sessioni.log（接続とペアリング）。\nWindows：%APPDATA%\IP-TRX-CTRL · Linux、Raspberry Pi、macOS：~/.config/IP-TRX-CTRL
+es. 482 913 0571  oppure  4829 1305 7712	例：482 913 0571  または  4829 1305 7712
+Esporta ADIF…	ADIF をエクスポート…
+Esporta chiavi e registro per le autorità	当局向けに鍵とログをエクスポート
+Esporta chiavi per le autorità	当局向けに鍵をエクスポート
+Esporta il registro (ADIF)	局のログをエクスポート（ADIF）
+Fatto: il firewall di Windows ora consente le connessioni in arrivo a IP-TRX-CTRL su tutte le reti.	完了：Windows ファイアウォールはすべてのネットワークで IP-TRX-CTRL への着信接続を許可するようになりました。
+File esportato. Conservalo in un luogo sicuro: chi lo possiede può decifrare il traffico.	ファイルをエクスポートしました。大切に保管してください：持っている人は通信を復号できます。
+File WAV	WAV ファイル
+File WAV…	WAV ファイル…
+filtrata: escono solo le porte 	フィルタリングあり：出られるのはこれらのポートだけ： 
+filtrata: non esce nessuna delle porte provate	フィルタリングあり：試したポートはどれも出られません
+filtro	フィルター
+Filtro radio: 	無線機のフィルター： 
+Filtro radio: —	無線機のフィルター：—
+FINESTRA PRINCIPALE	メインウィンドウ
+FINESTRA PRINCIPALE (dalla 0.3.0)\nPiù piccola: tre colonne in alto (radio · strumenti e PTT · l'altro PC), panadapter se attivo, schede in basso\n(Keyer, CW in modo CW, Audio, Collegamento). Reti, metodo PTT e schede audio del server sono riquadri richiudibili.\nBande, passo, comandi della radio, memorie, ALC, panadapter e controllo della versione nuova si nascondono da\nImpostazioni › Finestra principale.	メインウィンドウ（0.3.0 以降）\nよりコンパクト：上に 3 列（無線機 · メーターと PTT · もう一方のコンピューター）、有効なら panadapter、下にタブ\n（キー、CW モード時の CW、音声、接続）。ネットワーク、PTT 方式、サーバーのサウンドカードは折りたたみ可能な欄です。\nバンド、ステップ、無線機コマンド、メモリー、ALC、panadapter、新バージョンの確認は\n設定 › メインウィンドウ で非表示にできます。
+FIREWALL regola non aggiunta (codice 	ファイアウォールのルールは追加されていません（コード 
+frequenza	周波数
+Frequenza della radio non disponibile: la memoria si salva con la radio collegata.	無線機の周波数を取得できません：メモリーは無線機が接続されているときに保存されます。
+Frequenza fuori dal campo dello scopio della radio	周波数が無線機の画面範囲外です
+FUNZIONI DELLA 0.3.7 (prese da remoteAudio, PiRO, rustyrig, rigcontrol e CAESAR)\n- VOX (client): pulsante «VOX» accanto al PTT. Il PTT parte da solo quando parli e si rilascia dopo la tenuta.\n  Si accende solo con il pulsante ed è spento a ogni avvio. Soglia e tenuta in Impostazioni › VOX, squelch\n  vocale e registrazione. Serve la cuffia.\n- NR neurale (client): scheda Audio › «NR neurale». Rete neurale HamNoise (di e04, la stessa di PiRO) addestrata\n  su segnali HF, con un modello per la fonia (SSB, AM, FM) e uno per il CW; nei modi dati non agisce. Il valore\n  25-100 % dice quanto filtrare: con segnali deboli un valore più basso lascia passare più segnale. ~60 ms di ritardo.\n- Squelch vocale (client): scheda Audio › «Squelch vocale». In SSB, AM e FM toglie il fruscio tra un intervento e\n  l'altro: apre quando riconosce una voce, non con portanti, toni CW o scariche. Nessuna soglia da regolare.\n- Registrazione: scheda Audio › «● Registra» salva un WAV (8 kHz) con ricezione e trasmissione nella cartella\n  «registrazioni»; con l'opzione «Registra l'audio di ogni QSO» parte da sola quando scrivi un nominativo nel\n  Registro e si chiude con «Registra», con il nominativo nel nome del file.\n- Note: scheda «Note». Brevi messaggi tra chi opera e chi ascolta, anche dalla pagina web; restano un'ora.\n- Ascolto della trasmissione: chi è in solo ascolto sente anche l'operatore quando trasmette (net); si toglie in\n  Impostazioni › Sicurezza in trasmissione (server). Non nei modi dati e in CW.\n- Bitrate Opus: da 8 a 32 kbit/s in Impostazioni (16 di serie).\n- IPv6 diretto: se server e client hanno IPv6 pubblico il client prova prima IPv6 (niente NAT, passa il CGNAT).\n  Il server chiede al router con PCP di lasciar passare le sue porte; senza PCP vanno permesse a mano nel firewall\n  IPv6 del router. Se IPv6 non risponde si resta su IPv4.\n- Server senza finestra: «IP-TRX-CTRL --senza-finestra» avvia il server con le impostazioni salvate (Raspberry Pi\n  senza schermo). Con il pacchetto .deb: sudo systemctl enable --now ip-trx-ctrl-server@NOMEUTENTE\n- WinKeyer per i programmi di log (client): Impostazioni › WinKeyer. N1MM, DXLog, TR4W, Win-Test, QLog vedono un\n  WinKeyer e il loro CW parte dalla radio. Windows: coppia di porte com0com; Linux e Mac: porta «virtuale».	0.3.7 の機能（remoteAudio、PiRO、rustyrig、rigcontrol、CAESAR から）\n- VOX（クライアント）：PTT の隣の「VOX」ボタン。話すと PTT が自動でオンになり、ホールド時間後に解除されます。\n  ボタンでのみ有効になり、起動のたびにオフです。しきい値とホールドは 設定 › VOX、音声\n  スケルチと録音 で。ヘッドホンが必要です。\n- ニューラル NR（クライアント）：音声タブ ›「ニューラル NR」。HF 信号で学習したニューラルネットワーク HamNoise（e04 作、PiRO と同じ）\n  で、電話（SSB、AM、FM）用と CW 用のモデルがあります；デジタルモードでは何もしません。値\n  25-100 % はどれだけ除去するかを示します：弱い信号では値を下げるほど信号が残ります。約 60 ms の遅延。\n- 音声スケルチ（クライアント）：音声タブ ›「音声スケルチ」。SSB、AM、FM で 2 つの送信の間のノイズを消します：\n  声を認識すると開き、キャリア、CW のトーン、ノイズでは開きません。設定するしきい値はありません。\n- 録音：音声タブ ›「● 録音」で受信と送信を WAV（8 kHz）として\n  「registrazioni」フォルダーに保存；「各 QSO の音声を録音」オプションを使うと、\n  ログブックにコールサインを入力すると自動で始まり「ログに記録」で止まり、ファイル名にコールサインが入ります。\n- メモ：「メモ」タブ。運用者と聴取者の間の短いメッセージ、Web ページからも可；1 時間残ります。\n- 送信モニター：受信のみの人も、オペレーターの送信を聞けます（ラウンド QSO）；\n  設定 › 送信の安全（サーバー） で無効にできます。デジタルモードと CW では無効。\n- Opus ビットレート：設定で 8 〜 32 kbit/s（既定 16）。\n- IPv6 直接接続：サーバーとクライアントの両方にグローバル IPv6 があれば、クライアントはまず IPv6 を試します（NAT なし、CGNAT も通過）。\n  サーバーは PCP でルーターにポートの通過を求めます；PCP がない場合はルーターの\n  IPv6 ファイアウォールで手動で許可する必要があります。IPv6 が応答しなければ IPv4 のままです。\n- ウィンドウなしのサーバー：「IP-TRX-CTRL --senza-finestra」で保存済みの設定でサーバーを起動します（画面なしの Raspberry Pi）。\n  .deb パッケージでは：sudo systemctl enable --now ip-trx-ctrl-server@ユーザー名\n- ログソフト用 WinKeyer（クライアント）：設定 › WinKeyer。N1MM、DXLog、TR4W、Win-Test、QLog からは\n  WinKeyer に見え、それらの CW が無線機から送出されます。Windows：com0com のポートペア；Linux と Mac：「仮想」ポート。
+Genero un codice fisso nuovo? Quello attuale smette subito di valere; i client già abbinati restano.	新しい固定コードを作成しますか？現在のコードはすぐに無効になります；ペアリング済みのクライアントは残ります。
+Giù di un passo (anche la rotella sul pulsante)	1 ステップ下げる（ボタン上のマウスホイールでも可）
+Guadagno TX della radio	無線機の TX ゲイン
+Hamlib (porta seriale o rete)	Hamlib（シリアルポートまたはネットワーク）
+Hamlib non incluso: imposta il percorso di rigctld.exe nelle Impostazioni.	Hamlib が同梱されていません：設定で rigctld.exe のパスを指定してください。
+Hamlib non trovato: installalo con «brew install hamlib» oppure imposta il percorso di rigctld.	Hamlib が見つかりません：「brew install hamlib」でインストールするか、rigctld のパスを指定してください。
+Ho capito	了解
+I client che si abbinano con il codice fisso partono in solo ascolto	固定コードでペアリングしたクライアントは受信のみで開始
+i VFO	VFO
+Icom in rete · 	ネットワーク上の Icom · 
+Icom in rete: attendo il collegamento alla radio	ネットワーク上の Icom：無線機との接続を待っています
+ICOM LAN la radio risponde all'indirizzo CI-V 	ICOM LAN 無線機が CI-V アドレスで応答 
+Icom LAN · audio della radio	Icom LAN · 無線機の音声
+Il browser parte in solo ascolto (poi si abilita nell'elenco dei client)	ブラウザは受信のみで開始（後でクライアントのリストで有効化）
+Il CAT passa dal TCI: il panadapter usa il flusso IQ del programma della radio (ExpertSDR, Thetis…), senza altre impostazioni.	CAT は TCI 経由：panadapter は無線機ソフト（ExpertSDR、Thetis…）の IQ ストリームを使い、他の設定は不要です。
+il client	クライアント
+Il client funziona lo stesso se il server ha le porte aperte; senza UPnP però non può proporre le sue porte quando quelle del server non bastano.\n\n	サーバーのポートが開いていればクライアントはいずれにせよ動作します；ただし UPnP がないと、サーバーのポートが使えないときに自分のポートを提案できません。\n\n
+Il client ha cambiato le schede audio: ingresso «	クライアントがサウンドカードを変更しました：入力 «
+Il client le propone al server per il collegamento inverso (il server si collega a questo PC).	クライアントは逆方向接続用にこれらをサーバーに提案します（サーバーがこのコンピューターに接続します）。
+il codice di abbinamento non corrisponde	ペアリングコードが一致しません
+Il codice fisso (12 cifre) vale finché non lo cambi o non disattivi l'opzione: chi lo riceve si abbina quando vuole, anche dopo giorni, e poi entra nell'elenco dei client. È comodo ma meno sicuro del numero temporaneo: chi lo scopre può abbinarsi. Dallo solo a persone fidate, cambialo se è circolato troppo e togli dall'elenco i client che non devono più entrare. Cambiare il codice non toglie l'accesso ai client già abbinati.	固定コード（12 桁）は変更するかオプションをオフにするまで有効です：持っている人は数日後でもいつでもペアリングでき、その後クライアントのリストに入ります。便利ですが一時番号より安全性は低い：見つけた人は誰でもペアリングできます。信頼できる人にだけ渡し、広まりすぎたら変更し、もう入るべきでないクライアントはリストから削除してください。コードを変更してもペアリング済みクライアントのアクセスは取り消されません。
+Il comando non è partito.	コマンドが開始されませんでした。
+Il controllo legge la pagina pubblica delle release (api.github.com) e scarica il pacchetto da GitHub, senza account: GitHub vede l'indirizzo IP di chi chiede, come per qualunque pagina web. Nient'altro viene mandato. Impostazioni, chiavi e abbinamenti non si toccano.	確認では公開のリリースページ（api.github.com）を読み、GitHub からパッケージをダウンロードします。アカウントは不要です：他の Web ページと同様に、GitHub には要求元の IP アドレスが見えます。それ以外は何も送信しません。設定、鍵、ペアリングはそのままです。
+Il dettaglio è nel registro sessioni.log (Impostazioni › Apri cartella dati). Guida: Aiuto › Porte e collegamento.	詳細はログ sessioni.log（設定 › データフォルダーを開く）。ガイド：ヘルプ › ポートと接続。
+Il firewall non ha accettato la regola: prova da Sicurezza di Windows › Firewall e protezione rete › Consenti app attraverso il firewall.	ファイアウォールがルールを受け付けませんでした：Windows セキュリティ › ファイアウォールとネットワーク保護 › ファイアウォールによるアプリケーションの許可 から試してください。
+Il LED verde «UPnP» in alto lampeggia finché il router continua a rispondere (controllo ogni 60 secondi).	上部の緑の「UPnP」ランプはルーターが応答している間点滅します（60 秒ごとに確認）。
+Il manipolatore è su questo PC e manda al server i tempi del tasto, come il tasto verticale sulla seriale: il server li ripete con il ritardo fisso impostato qui sopra. Con il tasto in modo tastiera i tasti Ctrl non servono ad altro in questa finestra. Anche nella pagina web funzionano il modo tastiera e il MIDI (Chrome, Edge).	キーはこのコンピューターにあり、打鍵のタイミングをサーバーに送ります。シリアルポート上のストレートキーと同じです：サーバーは上で設定した固定遅延で再生します。キーがキーボードモードのとき、Ctrl キーはこのウィンドウで他の働きをしません。Web ページでもキーボードモードと MIDI が使えます（Chrome、Edge）。
+Il mio locatore	自局ロケーター
+Il numero è scaduto (vale 10 minuti): premi Riprova per averne uno nuovo.	番号の有効期限が切れました（10 分間有効）：「再試行」を押して新しい番号を取得してください。
+Il peer ha rifiutato lo scambio dei ruoli.	相手局が役割の交換を断りました。
+Il programma continua a riprovare da solo. Intanto puoi chiedere a chi sta al server il codice di riserva.	プログラムは自動で試行を続けます。その間に、サーバーのそばにいる人にバックアップコードを尋ねることができます。
+Il programma ha tolto il PTT	プログラムが PTT を解除しました
+Il programma si riavvia con il nuovo ruolo.	プログラムは新しい役割で再起動します。
+Il rapporto raccoglie versione, sistema, impostazioni principali (senza chiavi né codici) e gli ultimi registri errori.log e sessioni.log. Gli indirizzi IP pubblici diventano [IP-1], [IP-2]…; restano solo gli indirizzi di rete locale. Prima di allegarlo puoi aprirlo e leggerlo.	レポートにはバージョン、システム、主な設定（鍵やコードは除く）、最新のログ errori.log と sessioni.log が含まれます。グローバル IP アドレスは [IP-1]、[IP-2]… に置き換えられ、LAN のアドレスだけが残ります。添付する前に開いて読めます。
+Il registro si apre con il pulsante «Registro» in alto. Frequenza, banda, modo e orari si prendono dalla radio; il file ADIF esportato va bene per LoTW, QRZ e Club Log. Porta 2237 = quella di WSJT-X: se WSJT-X è aperto sullo stesso PC, nel programma di log aggiungi una seconda porta o usa l'inoltro (multicast 224.0.0.1).	ログブックは上部の「ログブック」ボタンで開きます。周波数、バンド、モード、時刻は無線機から取得します；エクスポートした ADIF ファイルは LoTW、QRZ、Club Log で使えます。ポート 2237 = WSJT-X のポート：同じコンピューターで WSJT-X を開いている場合は、ログソフトに別のポートを追加するか転送（マルチキャスト 224.0.0.1）を使ってください。
+Il registro viene salvato anche nel log delle sessioni.	ログブックはセッションログにも保存されます。
+Il registro è il file registro.adi nella cartella dei dati del programma.	ログブックはプログラムのデータフォルダーにある registro.adi ファイルです。
+Il ROS ha raggiunto 	SWR が達しました： 
+il router del server non accetta altre porte	サーバーのルーターがポートを受け付けなくなりました
+Il router di questo PC non risponde con UPnP, quindi le porte non sono state aperte.	このコンピューターのルーターが UPnP に応答しないため、ポートは開かれていません。
+il router di questo PC non risponde con UPnP: uso porte del PC, che funzionano solo con DMZ o inoltro manuale. Per inoltrarle a mano scegli due porte fisse in Impostazioni › PORTE APERTE SUL ROUTER	このコンピューターのルーターが UPnP に応答しません：コンピューターのポートを使いますが、DMZ か手動転送でしか動作しません。手動で転送するには 設定 › ルーターで開くポート で固定ポートを 2 つ選んでください
+Il router ha accettato le porte con UPnP, ma da internet non si entra	ルーターは UPnP でポートを受け付けましたが、インターネットから入れません
+il router non ha aperto la nuova porta audio (	ルーターが新しい音声ポートを開きませんでした（
+il router non ha aperto porte raggiungibili da internet (	ルーターはインターネットから到達できるポートを開きませんでした（
+il router non può aprire la porta (in uso o politica)	ルーターがポートを開けません（使用中またはポリシー）
+il router non risponde a PCP	ルーターが PCP に応答しません
+il router non risponde con UPnP (	ルーターが UPnP に応答しません（
+il router non risponde più a UPnP: ricomincio la ricerca	ルーターが UPnP に応答しなくなりました：最初から検索し直します
+il router rifiuta le porte con 	ルーターがポートを拒否、方式 
+Il router risponde con 	ルーターの応答： 
+il server	サーバー
+Il server ha tolto il PTT	サーバーが PTT を解除しました
+Il server le usa al posto delle porte automatiche, che cambiano a ogni avvio.	サーバーは起動のたびに変わる自動ポートの代わりにこれらを使います。
+Il server sta preparando l'accesso: riprova tra qualche secondo.	サーバーがアクセスを準備中です：数秒後に再試行してください。
+il server ti ha impostato in solo ascolto	サーバーがあなたを受信のみにしました
+Il server userà porte locali: vanno bene dalla stessa rete locale, oppure da fuori con una DMZ o un inoltro manuale sul router.\n\n	サーバーはローカルポートを使います：同じ LAN からか、ルーターで DMZ または手動転送をすれば外部からも使えます。\n\n
+il server è dietro CGNAT o un firewall e il router di questo PC non apre porte con UPnP	サーバーが CGNAT またはファイアウォールの背後にあり、このコンピューターのルーターは UPnP でポートを開きません
+il server è dietro CGNAT o un firewall e nemmeno le porte di questo PC sono raggiungibili da internet (anche qui CGNAT o firewall)	サーバーが CGNAT またはファイアウォールの背後にあり、このコンピューターのポートもインターネットから到達できません（こちらも CGNAT またはファイアウォール）
+Il server è occupato: è collegato 	サーバー使用中、接続中のオペレーター： 
+Il tuo operatore sembra usare il CGNAT: il server potrebbe non essere raggiungibile da internet.	プロバイダーが CGNAT を使っているようです：サーバーにインターネットから到達できない可能性があります。
+Impossibile aprire l'ingresso audio	音声入力を開けません
+Impossibile aprire l'uscita audio	音声出力を開けません
+Imposta	設定
+Impostazioni	設定
+Impronta dell'abbinamento	ペアリングのフィンガープリント
+in ascolto su HTTPS porta 	HTTPS ポートで待ち受け中 
+in ascolto su ws://127.0.0.1:	ws://127.0.0.1: で待ち受け中
+In attesa dei dati del panadapter…	panadapter のデータを待っています…
+In attesa del client	クライアントを待っています
+In attesa del client…	クライアントを待っています…
+In attesa dell'abbinamento	ペアリングを待っています
+In avvio…	起動中…
+In questo PC	このコンピューター上
+In SSB gli stessi tasti tornano messaggi WAV	SSB では同じキーが WAV メッセージに戻ります
+In SSB, AM e FM toglie il fruscio tra un intervento e l'altro: apre solo quando sente una voce, non con portanti o scariche.	SSB、AM、FM で 2 つの送信の間のノイズを消します：声が聞こえたときだけ開き、キャリアやノイズでは開きません。
+IN TRASMISSIONE	送信中
+In trasmissione da 	送信開始 
+In trasmissione non cambio 	送信中は変更しません 
+Indirizzo	アドレス
+indirizzo annunciato dalla radio	無線機が通知したアドレス
+Indirizzo del programma della radio (TCI)	無線機ソフトのアドレス（TCI）
+indirizzo dell'IC-7300	IC-7300 のアドレス
+indirizzo dell'IC-7300MK2	IC-7300MK2 のアドレス
+Indirizzo della radio	無線機のアドレス
+indirizzo di fabbrica	工場出荷時のアドレス
+indirizzo pubblico	グローバルアドレス
+Informazioni e licenze	情報とライセンス
+Ingresso del PTT	PTT 入力
+Ingresso del tasto CW	CW キー入力
+ingresso seriale	シリアル入力
+Ingresso: audio RX della radio (va al client)	入力：無線機の RX 音声（クライアントへ）
+Inserisci il nominativo.	コールサインを入力してください。
+installato come Flatpak: per aggiornarlo scarica il file .flatpak nuovo dalla pagina delle versioni e installalo con «flatpak install --user ./IP-TRX-CTRL-…flatpak» (o aprilo con un doppio clic)	Flatpak でインストール済み：更新するにはリリースページから新しい .flatpak ファイルをダウンロードし、「flatpak install --user ./IP-TRX-CTRL-…flatpak」でインストールしてください（またはダブルクリックで開く）
+installato con il gestore dei pacchetti del sistema: per aggiornarlo installa il pacchetto nuovo allo stesso modo	システムのパッケージマネージャーでインストール済み：更新するには新しいパッケージを同じ方法でインストールしてください
+installato con il pacchetto di Slackware: per aggiornarlo scarica il .txz nuovo e installalo da root con «upgradepkg ip-trx-ctrl-…txz»	Slackware パッケージでインストール済み：更新するには新しい .txz をダウンロードし、root で「upgradepkg ip-trx-ctrl-…txz」を実行してください
+Installazione di IP-TRX-CTRL 	IP-TRX-CTRL のインストール 
+Intensità	強度
+Intensità cascata	ウォーターフォールの強度
+Interrotto	中断
+Inverti ruoli	役割を交換
+Invia	送信
+Invio ai programmi di log spento: si accende in Impostazioni › REGISTRO DEI QSO.	ログソフトへの送信はオフです：設定 › QSO ログ で有効にしてください。
+Invio CW (testo delle macro dal client)	CW 送信（クライアントからのマクロテキスト）
+IP pubblico non verificabile dai servizi esterni	外部サービスでグローバル IP を確認できません
+IP pubblico visto da internet: 	外部サービスでグローバル IP を確認できません 
+IP server	インターネットから見たグローバル IP：
+IP-TRX-CTRL abbinamento	IP-TRX-CTRL ペアリング
+IP-TRX-CTRL abbinamento client	IP-TRX-CTRL クライアントのペアリング
+IP-TRX-CTRL azzurra	IP-TRX-CTRL ライトブルー
+IP-TRX-CTRL pagina web	IP-TRX-CTRL Web ページ
+IP-TRX-CTRL · prima configurazione	IP-TRX-CTRL · 初期設定
+IP-TRX-CTRL · protezione ROS	IP-TRX-CTRL · SWR 保護
+IP-TRX-CTRL · versioni	IP-TRX-CTRL · バージョン
+IP-TRX-CTRL – GUIDA RAPIDA	IP-TRX-CTRL – 簡易ガイド
+IP-TRX-CTRL.app è in una cartella in cui non puoi scrivere (o è ancora dentro il .dmg): spostalo in Applicazioni	IP-TRX-CTRL.app が書き込みできないフォルダー（または .dmg ファイルの中）にあります：アプリケーションに移動してください
+IPv4 sì (	IPv4 あり（
+IPv6 solo locale (	IPv6 ローカルのみ（
+IPv6 sì (	IPv6 あり（
+Jitter buffer (pre-riempimento): 	ジッターバッファー（事前充填）： 
+KEYER (solo client)\nSSB: F1..F8 trasmettono messaggi WAV (pulsante «File WAV…»). Filtro, compressore e volume come in WavPTT.\nCW: F1..F8 trasmettono testi in CW con il keyer interno della radio (pulsante «Macro…»).\nVariabili: {MYCALL} {CALL} {NR} {RST}. Ctrl+Alt+F1..F8 funzionano anche da altri programmi. Esc interrompe.	キー（クライアントのみ）\nSSB：F1..F8 で WAV メッセージを送信（「WAV ファイル…」ボタン）。フィルター、コンプレッサー、音量は WavPTT と同じ。\nCW：F1..F8 で無線機内蔵キーヤーにより CW テキストを送信（「マクロ…」ボタン）。\n変数：{MYCALL} {CALL} {NR} {RST}。Ctrl+Alt+F1..F8 は他のプログラムからも使えます。Esc で中断。
+keyer della radio via CAT	CAT 経由の無線機キーヤー
+l'altro PC chiede di tornare a TCP	もう一方のコンピューターが TCP に戻すよう求めています
+L'altro PC ha una versione più vecchia	もう一方のコンピューターのバージョンが古いです
+l'altro PC riceve su UDP	もう一方のコンピューターは UDP で受信中
+l'operatore si è scollegato: il primo che si ricollega trasmette	オペレーターが切断しました：最初に再接続した人が送信できます
+l'UPnP l'ha dato un altro apparecchio della rete (	UPnP の応答はネットワーク上の別の機器からでした（
+la cartella del programma (	プログラムのフォルダー（
+La chiave del server «	サーバーの鍵 «
+la frequenza del VFO B	VFO B の周波数
+la porta CW coincide con quella del CAT (aperta da rigctld): il CW viene inviato via CAT; scegli la seconda porta seriale della radio o un adattatore	CW ポートが CAT ポート（rigctld が使用中）と同じです：CW は CAT で送信します；無線機のもう一方のシリアルポートかアダプターを選んでください
+la radio accetta il collegamento, accesso in corso…	無線機が接続を受け付けました、ログイン中…
+la radio concede CI-V e audio, apertura dei flussi…	無線機が CI-V と音声を許可、ストリームを開いています…
+la radio ha chiuso i flussi di CI-V e audio	無線機が CI-V と音声のストリームを閉じました
+la radio ha chiuso il collegamento	無線機が接続を閉じました
+la radio ha chiuso la sessione: mi ricollego	無線機がセッションを閉じました：再接続中
+la radio ha rifiutato il rinnovo dell'accesso: mi ricollego	無線機が再ログインを拒否しました：再接続中
+la radio ha tolto CI-V e audio (un altro programma?): mi ricollego	無線機が CI-V と音声を取り下げました（別のプログラム？）：再接続中
+La radio non accetta testo CW via CAT (send_morse)	無線機は CAT 経由の CW テキストを受け付けません（send_morse）
+La radio non risponde su nessuna porta: controlla cavo, alimentazione e impostazioni CI-V/CAT.	無線機がどのポートにも応答しません：ケーブル、電源、CI-V/CAT の設定を確認してください。
+la radio rifiuta il collegamento: un altro programma (ARCP-890, wfview…) è già collegato, o KNS è spento nel menu	無線機が接続を拒否しています：別のプログラム（ARCP-890、wfview…）が接続済みか、メニューで KNS が無効です
+la radio risponde ma non dà l'identificativo	無線機は応答しますが ID を通知しません
+la radio risponde, accesso in corso…	無線機が応答、ログイン中…
+la radio risponde, identificativo 	無線機が応答、ID 
+La radio è collegata in rete (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705…; Kenwood TS-890S): niente cavi USB al PC	無線機はネットワークに接続（Icom IC-9700、IC-7610、IC-7760、IC-7300MK2、IC-705…；Kenwood TS-890S）：コンピューターへの USB ケーブル不要
+la radio è in uso da 	無線機の使用者： 
+La rete di Windows è impostata come «Pubblica»: Windows blocca le risposte del router. Impostazioni › Rete e Internet › proprietà della rete › scegli «Privata», poi riavvia il programma.	Windows のネットワークが「パブリック」に設定されています：Windows がルーターの応答をブロックします。設定 › ネットワークとインターネット › ネットワークのプロパティ ›「プライベート」を選んでから、プログラムを再起動してください。
+LAN Icom	Icom LAN
+Larghezza	幅
+Lascia bloccata	ブロックされたものを許可
+Latenza	遅延
+Le impostazioni valgono sul server (è lui che misura il ROS e blocca la trasmissione): vengono mandate al server al salvataggio.	これらの設定はサーバーで有効です（サーバーが SWR を測定し送信をブロックします）：保存するとサーバーに送られます。
+Le impostazioni valgono sul server. Per cambiarle da qui collega il client a un server 0.2.4 o successivo con la radio in funzione.	これらの設定はサーバーで有効です。ここから変更するには、無線機の電源を入れた状態でクライアントを 0.2.4 以降のサーバーに接続してください。
+Le memorie del server le cambia solo un client che può trasmettere (	サーバーのメモリーを変更できるのは送信を許可されたクライアントだけです（
+Le parti nuove si possono nascondere per tenere la finestra più piccola.	新しい部分は非表示にしてウィンドウを小さく保てます。
+Leggi dalla radio	無線機から読み取る
+Leggo l'elenco delle radio da Hamlib…	Hamlib から無線機のリストを読み取る…
+libX11 non disponibile: 	libX11 を使えません： 
+Linux / Raspberry: il programma crea da solo due cavi (IP-TRX-CTRL RX e TX) con pactl.	Linux / Raspberry：プログラムが pactl で 2 本のケーブル（IP-TRX-CTRL RX と TX）を自動作成します。
+Livello	レベル
+Livello audio ricevuto dal client	クライアントから受け取った音声のレベル
+Livello audio ricevuto dal server	サーバーから受け取った音声のレベル
+Livello audio ricevuto dalla radio	無線機から受け取った音声のレベル
+Livello Hamlib per il guadagno TX (es. MICGAIN)	TX ゲインの Hamlib レベル（例 MICGAIN）
+lo split	split
+Locatore	ロケーター
+Macro CW (F1 – F8)	CW マクロ（F1 – F8）
+Manda ogni QSO ai programmi di log con il protocollo UDP di WSJT-X (GridTracker, JTAlert, Log4OM, N1MM…)	各 QSO を WSJT-X UDP プロトコルでログソフトに送信（GridTracker、JTAlert、Log4OM、N1MM…）
+manipolatore CW	CW キー
+Manipolatore iambico, modo A	エレキー、モード A
+Manipolatore iambico, modo B	エレキー、モード B
+Memorie	メモリー
+Memorie (di questo PC e del server)	メモリー（このコンピューターとサーバー）
+Memorie WAV (F1 – F8)	WAV メモリー（F1 – F8）
+messaggio di controllo 	制御メッセージ 
+metodo non permesso	許可されていないメソッド
+Metodo PTT e CW	PTT と CW の方式
+Metti mute	ミュート
+Mi scollego da «	«
+Microfono (verso la radio)	マイク（無線機へ）
+Microfono non disponibile (permesso negato?)	マイクを使えません（アクセス拒否？）
+MIDI non disponibile sul Mac: usa il modo tastiera. 	Mac では MIDI を使えません：キーボードモードを使ってください。 
+minuti	分
+Mio IP	自分の IP
+Mio IP (client)	自分の IP（クライアント）
+Mio nominativo	自局コールサイン
+Modello (Hamlib)	モデル（Hamlib）
+modello e indirizzo dell'IC-7300	IC-7300 のモデルとアドレス
+modo	モード
+MODO CW\nCascata 0-2000 Hz e decodificatore sul pitch (200-1000 Hz, letto dalla radio). Clic su un segnale nella fascia\ndel pitch per spostare il pitch; clic fuori dalla fascia per aprire una finestra di decodifica in più.\nDecodifica (dalla 0.3.9): «DeepCW (rete neurale)» o «Classico». DeepCW è la rete di deepcw-engine (e04, MIT)\nriscritta in C#: ascolta 25 Hz attorno al segnale e legge anche segnali sotto il rumore; il testo esce con 2-3\nsecondi di ritardo, quando è sicuro. La «Larghezza» diventa il campo in cui la sintonia fine automatica\ncerca il segnale (±25-100 Hz). Il Classico usa soglia e velocità RX come prima.	CW モード\n0-2000 Hz のウォーターフォールとピッチ上のデコーダー（200-1000 Hz、無線機から読み取り）。ピッチ帯内の信号を\nクリックするとピッチを移動；帯の外をクリックすると追加のデコードウィンドウが開きます。\nデコード（0.3.9 以降）：「DeepCW（ニューラルネットワーク）」または「クラシック」。DeepCW は deepcw-engine（e04、MIT）のネットワークを\nC# で書き直したもの：信号の周囲 25 Hz を聴き、ノイズに埋もれた信号も読みます；テキストは確信が持てた 2-3\n秒後に表示されます。「幅」は自動微調整が\n信号を探す範囲になります（±25-100 Hz）。クラシックは以前どおりしきい値と RX 速度を使います。
+MODO CW: FILTRO E CASCATA\nEntrando in CW il programma chiede alla radio il filtro largo (3000 Hz di serie, scelta 1200-3600 Hz) così la\ncascata mostra tutta la banda 0-2000 Hz; togli «Filtro largo» per tornare al filtro stretto. Il cursore\n«Intensità» abbassa il colore del rumore e fa risaltare i segnali; dalla 0.3.9, come in SkyRoof di VE3NEA, ci\nsono anche «Contrasto» e «Colori» (le tavolozze di SkyRoof, valide anche per il panadapter), ogni riga è riferita\nal suo rumore e i segnali stretti non spariscono quando la cascata è bassa. Dalla 0.2.5 la cascata scorre 3 volte più\nveloce (una colonna ogni 21 ms circa, circa 14 secondi visibili). A destra lo scostamento dal pitch (000 sul\npitch), a sinistra la QRG reale dei segnali; col mouse sulla cascata si legge la QRG precisa del punto.	CW モード：フィルターとウォーターフォール\nCW に切り替えると、プログラムは無線機に広いフィルター（既定 3000 Hz、選択 1200-3600 Hz）を要求し、\nウォーターフォールが 0-2000 Hz の帯域全体を表示するようにします；「広いフィルター」のチェックを外すと狭いフィルターに戻ります。スライダー\n「強度」はノイズの色を下げて信号を目立たせます；0.3.9 以降は VE3NEA の SkyRoof と同様に\n「コントラスト」と「色」もあり（SkyRoof のパレット、panadapter にも適用）、各行はそれぞれの\nノイズに対して表示され、ウォーターフォールを低くしても狭い信号が消えません。0.2.5 以降ウォーターフォールの流れは 3 倍\n速くなりました（約 21 ms ごとに 1 列、約 14 秒分が表示）。右側はピッチからのずれ（ピッチ上で\n000）、左側は信号の実際の周波数；ウォーターフォール上にマウスを置くとその点の正確な周波数が読めます。
+Mute / inibizione: 	ミュート / ブロック： 
+Mute / inibizione: —	ミュート / ブロック：—
+Mute dell'ingresso audio del server tolto in automatico.	サーバーの音声入力のミュートを自動で解除しました。
+Mute dell'uscita audio del server tolto in automatico.	サーバーの音声出力のミュートを自動で解除しました。
+Nel menu della radio: Set › Network › Network Control ON, e un utente in Network User1 (nome e password, al massimo 16 caratteri; IC-705: anche Wi-Fi o rete LAN attiva e collegata). Il programma parla con la radio come RS-BA1, wfview e Hamlib: tre porte UDP (controllo 50001, poi CI-V e audio sulle porte che la radio assegna), audio LPCM 16 bit a 48 kHz ricampionato a 8 kHz. Radio previste: IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705, IC-905. Lascia il modello su «Automatico»: il programma riconosce da solo la radio (dal nome con cui si presenta in rete e dall'identificativo che dà al comando CI-V 19 00) e trova l'indirizzo CI-V che risponde, anche se cambiato nel menu. Kenwood TS-890S: menu KNS acceso con un utente (fino a 32 caratteri), porta 60000; il programma accede con KNS (CAT su TCP 60000, audio VoIP RTP a 16 kHz su UDP 60001) e nel menu della radio l'ingresso audio di trasmissione va messo su LAN. Da fuori casa: VPN (Tailscale, WireGuard) verso la rete della radio, oppure le porte aperte sul router (Icom UDP 50001-50003, Kenwood TCP 60000 e UDP 60001).	無線機のメニューで：Set › Network › Network Control ON にし、Network User1 にユーザーを 1 人設定（名前とパスワード、最大 16 文字；IC-705：Wi-Fi または LAN も有効で接続済み）。プログラムは RS-BA1、wfview、Hamlib と同じ方法で無線機と通信します：UDP ポート 3 つ（制御 50001、次に無線機が割り当てるポートで CI-V と音声）、LPCM 音声 16 ビット 48 kHz を 8 kHz にリサンプリング。対応無線機：IC-9700、IC-7610、IC-7760、IC-7300MK2、IC-705、IC-905。モデルは「自動」のままに：プログラムが無線機を自動認識し（ネットワーク上に表示される名前と、CI-V コマンド 19 00 に返す ID から）、メニューで変更されていても応答する CI-V アドレスを見つけます。Kenwood TS-890S：KNS メニューを有効にしてユーザーを設定（最大 32 文字）、ポート 60000；プログラムは KNS でログインし（CAT は TCP 60000、VoIP 音声 RTP 16 kHz は UDP 60001）、無線機のメニューで送信音声入力を LAN に設定する必要があります。外出先では：無線機のネットワークへの VPN（Tailscale、WireGuard）か、ルーターでポートを開放（Icom UDP 50001-50003、Kenwood TCP 60000 と UDP 60001）。
+Nel programma digitale scegli la radio «TCI Client» (JTDX: Impostazioni › Radio › TCI) con indirizzo 127.0.0.1 e questa porta (di serie 40001): frequenza, modo, split e PTT passano alla radio, l'audio ricevuto arriva al programma e quello che trasmette va alla radio, come per una radio SDR con TCI. Il server ascolta solo su questo PC. Stato: 	デジタルソフトで無線機「TCI Client」（JTDX：Settings › Radio › TCI）を選び、アドレス 127.0.0.1 とこのポート（既定 40001）を指定します：周波数、モード、split、PTT は無線機へ、受信音声はソフトへ、ソフトが送信する音声は無線機へ届きます。TCI 対応の SDR 無線機と同じです。サーバーはこのコンピューター上だけで待ち受けます。状態： 
+Nero	黒
+nero	黒
+nessun abbinamento	ペアリングなし
+nessun altro router UPnP: non uso l'apparecchio 	他に UPnP ルーターはありません：その機器は使いません 
+nessun broker	broker なし
+Nessun cavo trovato: installa BlackHole 2ch (brew install blackhole-2ch) e riavvia il programma.	ケーブルが見つかりません：BlackHole 2ch をインストールして（brew install blackhole-2ch）プログラムを再起動してください。
+Nessun cavo trovato: installa VB-CABLE (lo propone l'installatore) e riavvia il PC.	ケーブルが見つかりません：VB-CABLE をインストールして（インストーラーが提案します）コンピューターを再起動してください。
+Nessun client abbinato.	ペアリング済みのクライアントはありません。
+Nessun dispositivo MIDI trovato. 	MIDI デバイスが見つかりません。 
+Nessun filtro	フィルターなし
+nessun filtro: escono anche le porte alte	フィルタリングなし：高いポートも出られます
+nessun indirizzo del server sul broker	broker 上にサーバーのアドレスがありません
+nessun indirizzo IPv6 pubblico su questo PC	このコンピューターにはグローバル IPv6 アドレスがありません
+nessun pacchetto UDP da 4 s	4 秒間 UDP パケットがありません
+nessun server abbinato	ペアリング済みのサーバーはありません
+Nessun server abbinato.	ペアリング済みのサーバーはありません。
+Nessun server ha risposto a questo codice fisso (cifre sbagliate, codice fisso disattivato o cambiato, server spento).	この固定コードに応答したサーバーはありません（数字の誤り、固定コードがオフか変更済み、サーバーの電源オフ）。
+Nessun server ha risposto a questo numero (cifre sbagliate, numero scaduto o broker MQTT irraggiungibili).	この番号に応答したサーバーはありません（数字の誤り、番号の期限切れ、または MQTT broker に到達できない）。
+nessuna memoria	メモリーなし
+Nessuna porta aperta sul router: aspetto le porte del client	ルーターで開いているポートはありません：クライアントのポートを待っています
+Nessuna porta apribile	開けるポートがありません
+nessuna porta per il CW: il CW viene inviato via CAT	CW 用のポートがありません：CW は CAT で送信します
+Nessuna porta è apribile: io mi spengo perché non riesco a funzionare.	開けるポートがありません：動作できないため終了します。
+nessuna porta è risultata raggiungibile da internet su nessuno dei due lati	どちら側でもインターネットから到達できるポートは確認できませんでした
+nessuna risorsa libera	空きリソースがありません
+nessuna risposta	応答なし
+nessuna risposta (i pacchetti vengono scartati: firewall, router senza inoltro o CGNAT)	応答なし（パケットが破棄されています：ファイアウォール、転送設定のないルーター、または CGNAT）
+Niente cambi di frequenza, modo, filtro e split durante la trasmissione	送信中は周波数、モード、フィルター、split を変更しない
+Nome	名前
+nome del client	クライアント名
+nome del server	サーバー名
+Nome sul tasto	ボタン名
+nome utente (da 1 a 32 caratteri) e password (al massimo 32) dell'utente KNS della radio	無線機の KNS ユーザーのユーザー名（1 〜 32 文字）とパスワード（最大 32）
+Nome utente e password della radio: al massimo 	無線機のユーザー名とパスワード：最大 
+nome utente e password della radio: al massimo 16 caratteri (come nel menu Network User della radio)	無線機のユーザー名とパスワード：最大 16 文字（無線機メニューの Network User と同じ）
+nome utente o password della radio sbagliati	無線機のユーザー名またはパスワードが違います
+nome utente o password KNS sbagliati (provati amministratore e utente): controlla il menu KNS della radio	KNS のユーザー名またはパスワードが違います（管理者とユーザーを試行済み）：無線機の KNS メニューを確認してください
+Nominativo	コールサイン
+nominativo	コールサイン
+non autorizzato (PCP disattivato o vietato per questo PC nel router)	許可されていません（PCP がオフ、またはルーターでこのコンピューターに禁止）
+non avviata: 	開始されませんでした： 
+Non c'è ancora un abbinamento da esportare.	エクスポートするペアリングはまだありません。
+Non collegato al server	サーバーに接続されていません
+non configurata	未設定
+non disponibile su Windows 32 bit	32 ビット Windows では使えません
+Non disponibile su Windows 32 bit.	32 ビット Windows では使えません。
+non disponibile: 	使えません： 
+Non disponibili nella versione per Windows 32 bit.	32 ビット Windows 版では使えません。
+non il router che porta a internet: le porte aperte lì non arrivano da fuori.\nAttiva l'UPnP sul router principale (di solito 192.168.1.1 o 192.168.0.1) e, se puoi, spegnilo sull'altro apparecchio. Oppure scegli due porte in Impostazioni › PORTE APERTE SUL ROUTER e inoltrale a mano verso questo PC.	インターネットにつながるルーターではありません：そこで開いたポートでは外部から入れません。\nメインルーター（通常 192.168.1.1 または 192.168.0.1）で UPnP を有効にし、可能ならもう一方の機器では無効にしてください。または 設定 › ルーターで開くポート で 2 つのポートを選び、このコンピューターへ手動で転送してください。
+NON raggiungibile	到達できません
+Non riesco a preparare l'abbinamento: il motivo è nell'ultima riga del registro qui sotto. Poi premi Riprova.	ペアリングを準備できません：理由は下のログの最後の行にあります。その後「再試行」を押してください。
+Non riesco a salvare: 	保存できません： 
+Non riesco a salvarla: 	保存できません： 
+Non riesco a salvarlo: 	保存できません： 
+Non riesco a scrivere il registro: 	ログブックに書き込めません： 
+non risponde	応答しません
+non sono compatibili. Aggiorna tutti e due i PC alla stessa versione.	は互換性がありません。両方のコンピューターを同じバージョンに更新してください。
+non verificabile	確認できません
+non verificabile (portquiz.net non risponde)	確認できません（portquiz.net が応答しません）
+non verificabile (servizi esterni non disponibili): la considero buona	確認できません（外部サービスが使えません）：問題なしとみなします
+Notch automatico (ANF)	オートノッチ（ANF）
+Notch automatico (Hamlib ANF)	オートノッチ（Hamlib ANF）
+Note	メモ
+Note (	メモ（
+Notte	ナイト
+notte	ナイト
+NOVITÀ DELLA 0.3.9\n- Decodifica CW con la rete neurale DeepCW (scheda CW › «Decodifica»), cascata in stile SkyRoof con «Contrasto»\n  e «Colori»: vedi MODO CW più sotto.\n- Meno RAM: l'eseguibile non è più compresso (26-40 MB in meno mentre il programma è aperto).\n- Ricerca del router (UPnP): il programma chiede prima al router se risponde e solo dopo usa Open.NAT; prima\n  la ricerca poteva occupare fino a tre core per 30 secondi ogni minuto e mezzo.\n- Linux: niente giri a vuoto se la scheda audio USB si stacca.	0.3.9 の新機能\n- ニューラルネットワーク DeepCW による CW デコード（CW タブ ›「デコード」）、「コントラスト」と\n  「色」付きの SkyRoof 風ウォーターフォール：下の CW モードを参照。\n- メモリー使用量の削減：プログラムファイルを圧縮しなくなりました（起動中 26-40 MB 少なく）。\n- ルーター検索（UPnP）：プログラムはまずルーターが応答するかを確認してから Open.NAT を使います；以前は\n  検索が 1 分半ごとに最大 3 コアを 30 秒間占有することがありました。\n- Linux：USB サウンドカードを抜いても空回りしません。
+NOVITÀ DELLA 0.4.0\n- .NET 10: .NET 8 non riceve più correzioni di sicurezza dal 10 novembre 2026 (Windows 7 resta su .NET 6).\n- Aggiornamenti firmati: l'aggiornamento automatico installa solo versioni firmate dall'autore (SHA256SUMS\n  firmato); un file sostituito su GitHub o una versione senza firma non si installano da soli.\n- Flatpak per Linux (x86_64 e ARM64) con Hamlib e i cavi audio virtuali; Homebrew sui Mac; winget su Windows.\n- Audio Opus con meno memoria temporanea (Concentus 2.2).	0.4.0 の新機能\n- .NET 10：.NET 8 は 2026 年 11 月 10 日以降セキュリティ修正を受けられません（Windows 7 は .NET 6 のまま）。\n- 署名付き更新：自動更新は作者が署名したバージョン（署名付き\n  SHA256SUMS）だけをインストールします；GitHub で差し替えられたファイルや署名のないバージョンは自動インストールされません。\n- Linux（x86_64 と ARM64）向け Flatpak、Hamlib と仮想音声ケーブル付き；Mac では Homebrew；Windows では winget。\n- 一時メモリーを減らした Opus 音声（Concentus 2.2）。
+NR neurale	ニューラル NR
+NR neurale spento: 	ニューラル NR オフ： 
+Numero	番号
+Numero di abbinamento (10 cifre) mostrato dal server, o codice fisso del server (12 cifre)	サーバーが表示するペアリング番号（10 桁）、またはサーバーの固定コード（12 桁）
+Numero di abbinamento da dettare al client (10 minuti, una sola volta)	クライアントに読み上げるペアリング番号（10 分間、1 回のみ）
+Numero non valido: servono 	無効な番号：必要な桁数 
+numero temporaneo	一時番号
+nuova	新規
+Nuova QRG (Hz)	新しい周波数（Hz）
+Ogni QSO va anche a 	各 QSO は次にも送られます： 
+Operatore alla radio (	無線機のそばのオペレーター（
+pacat/parec non disponibili: 	pacat/parec を使えません： 
+Pacchetti persi	失われたパケット
+PACCHETTO	パケット
+pactl non disponibile (installa pulseaudio-utils o pipewire-pulse)	pactl を使えません（pulseaudio-utils または pipewire-pulse をインストール）
+pagina non trovata	ページが見つかりません
+pagina web	Web ページ
+pagina web da 	Web ページ、接続元 
+Panadapter dallo scopio della radio (comandi CI-V 27 10 e 27 11 sul flusso di rete)	無線機の画面からの panadapter（ネットワークストリーム経由の CI-V コマンド 27 10 と 27 11）
+PANADAPTER DELLA RADIO	無線機の PANADAPTER
+PANADAPTER DELLA RADIO (dalla 0.3.0)\nLo spettro della radio, a scelta: sul server Impostazioni › Panadapter (spento all'installazione), su ogni PC\nImpostazioni › Finestra principale. SDR con CAT via TCI: flusso IQ, niente altro da impostare. Icom con scopio:\nuna porta CI-V che Hamlib non usa (per esempio la seconda porta USB impostata come CI-V), velocità e indirizzo\nCI-V della radio. Clic sullo spettro = sintonia lì, rotella = un passo. Funzione nuova: se resta in attesa dei\ndati, la riga di stato e sessioni.log (righe PANADAPTER) dicono cosa manca.\nFonti: Icom CI-V Reference Guide IC-9700 e IC-7300MK2 (comandi 27 00, 27 10, 27 11)\n  https://www.icomfrance.com/uploads/files/produit/not-IC-9700_ENG_CI-V_1-en.pdf\n  https://icomuk.co.uk/files/icom/PDF/productAdditionalFile/IC-7300MK2_ENG_CI-V_0.pdf\n  Libreria TCI github.com/ftl/tci (iq_start, iq_samplerate, dds, rx_nr_enable, rx_nb_enable, rx_anf_enable, sql_enable)\n  https://pkg.go.dev/github.com/ftl/tci/client\n  Manuale di rigctl (funzioni NR, NB, ANF, COMP; livelli ATT, PREAMP, AGC, SQL, ALC)\n  https://hamlib.sourceforge.net/html/rigctl.1.html	無線機の PANADAPTER（0.3.0 以降）\n無線機のスペクトラム、任意：サーバーでは 設定 › Panadapter（インストール時はオフ）、各コンピューターでは\n設定 › メインウィンドウ。TCI 経由の CAT の SDR：IQ ストリーム、他の設定は不要。画面付きの Icom：\nHamlib が使っていない CI-V ポート（例：CI-V に設定した 2 つ目の USB ポート）、無線機の速度と CI-V\nアドレス。スペクトラムをクリック = そこに同調、ホイール = 1 ステップ。新機能：データを待ち続けている場合、\nステータス行と sessioni.log（PANADAPTER 行）に何が足りないかが表示されます。\n出典：Icom CI-V Reference Guide IC-9700 と IC-7300MK2（コマンド 27 00、27 10、27 11）\n  https://www.icomfrance.com/uploads/files/produit/not-IC-9700_ENG_CI-V_1-en.pdf\n  https://icomuk.co.uk/files/icom/PDF/productAdditionalFile/IC-7300MK2_ENG_CI-V_0.pdf\n  TCI ライブラリ github.com/ftl/tci（iq_start、iq_samplerate、dds、rx_nr_enable、rx_nb_enable、rx_anf_enable、sql_enable）\n  https://pkg.go.dev/github.com/ftl/tci/client\n  rigctl マニュアル（機能 NR、NB、ANF、COMP；レベル ATT、PREAMP、AGC、SQL、ALC）\n  https://hamlib.sourceforge.net/html/rigctl.1.html
+Panadapter della radio (se il server lo fornisce)	無線機の panadapter（サーバーが提供する場合）
+PANADAPTER DELLA RADIO (SERVER)	無線機の PANADAPTER（サーバー）
+Panadapter della radio per i client e per questa finestra	クライアントとこのウィンドウ向けの無線機の panadapter
+Passo di sintonia	チューニングステップ
+PEDALE PTT E TASTO CW (CLIENT)	PTT ペダルと CW キー（クライアント）
+PEDALE PTT E TASTO CW (client)\nImpostazioni › «Pedale PTT e tasto CW». Collega un pedale tra RTS e CTS e un tasto verticale tra DTR e DSR di una\nporta seriale (anche adattatore USB): il programma alza RTS e DTR e legge CTS/DSR/DCD ogni millisecondo.\nIl tasto viene ripetuto sul server con un ritardo fisso (250 ms di serie) che assorbe i ritardi di internet.\nVa bene anche la porta virtuale di un altro programma: su Windows una coppia com0com (RTS→CTS, DTR→DSR).	PTT ペダルと CW キー（クライアント）\n設定 ›「PTT ペダルと CW キー」。シリアルポート（USB アダプターも可）で、ペダルを RTS と CTS の間に、ストレートキーを DTR と DSR の間に\n接続します：プログラムは RTS と DTR を設定し、1 ミリ秒ごとに CTS/DSR/DCD を読みます。\n打鍵はサーバーで固定遅延（既定 250 ms）をかけて再生され、インターネットの遅延を吸収します。\n他のプログラムの仮想ポートも使えます：Windows では com0com のペア（RTS→CTS、DTR→DSR）。
+Per 20 giri il server e il client si sono scambiati sul broker MQTT le porte aperte con UPnP e hanno provato a collegarsi in tutti e due i versi, senza riuscirci.	20 ラウンドの間、サーバーとクライアントは MQTT broker を通じて UPnP で開いたポートを交換し、双方向で接続を試みましたが成功しませんでした。
+Per invertire i ruoli i due programmi devono essere collegati.	役割を交換するには両方のプログラムが接続されている必要があります。
+Per mandare una nota il client dev'essere collegato al server.	メモを送るにはクライアントがサーバーに接続されている必要があります。
+per questo sistema non c'è un pacchetto che si aggiorna da solo	このシステム向けの自動更新パッケージはありません
+Per usare il programma serve la dichiarazione d'uso radioamatoriale.	プログラムを使うにはアマチュア無線での使用の宣言が必要です。
+Percorso del programma non disponibile.	プログラムのパスを取得できません。
+Percorso di rigctld	rigctld のパス
+Percorso di rigctld (vuoto = automatico)	rigctld のパス（空欄 = 自動）
+perforazione non riuscita dopo 	ホールパンチング失敗、試行後： 
+perforazione non riuscita: l'audio resta su TCP	ホールパンチング失敗：音声は TCP のまま
+perforazione riuscita in 	ホールパンチング成功、ポート 
+perforazione riuscita verso 	ホールパンチング成功、宛先 
+PIÙ ASCOLTATORI (server, dalla 0.3.6)\nImpostazioni › Sicurezza in trasmissione (server) › «Altri client e pagine web possono collegarsi in solo ascolto»\n(attiva di serie). Mentre un operatore usa la radio, fino a 8 altri client abbinati o pagine web si collegano lo\nstesso: sentono l'audio della radio e vedono frequenza e strumenti, ma non trasmettono né cambiano nulla. In alto\ncompare «tu sei in solo ascolto: trasmette X»; sul server il riquadro dell'altro PC mostra gli ascoltatori.\nQuando l'operatore si scollega gli ascoltatori vengono scollegati e il primo che si ricollega diventa operatore.	複数の聴取者（サーバー、0.3.6 以降）\n設定 › 送信の安全（サーバー）›「他のクライアントや Web ページが受信のみで接続できる」\n（既定で有効）。オペレーターが無線機を使っている間も、最大 8 つの他のペアリング済みクライアントや Web ページが\n接続できます：無線機の音声を聞き、周波数とメーターを見られますが、送信も変更もできません。上部に\n「受信のみ中：X が送信中」と表示されます；サーバーではもう一方のコンピューターの欄に聴取者が表示されます。\nオペレーターが切断すると聴取者も切断され、最初に再接続した人がオペレーターになります。
+Play: ascolto sull'uscita audio locale, senza PTT.	再生：ローカルの音声出力で試聴、PTT なし。
+Porta	ポート
+porta 	ポート 
+Porta al pitch (QSY)	ピッチへ（QSY）
+Porta CI-V	CI-V ポート
+porta CI-V non scelta	CI-V ポートが選択されていません
+Porta CW 	CW ポート 
+porta del PC occupata	コンピューターのポートが使用中
+Porta di controllo della radio non valida (di solito 50001).	無線機の制御ポートが無効です（通常 50001）。
+Porta HTTPS	HTTPS ポート
+porta nuova del server	サーバーの新しいポート
+porta nuova in rete locale	LAN 上の新しいポート
+Porta PTT 	PTT ポート 
+Porta seriale	シリアルポート
+Porta seriale 	シリアルポート 
+Porta seriale del client letta come ingresso: un pedale tra RTS e CTS, un tasto verticale tra DTR e DSR. Va bene anche la porta virtuale di un altro programma (su Windows una coppia com0com).	クライアントのシリアルポートを入力として読みます：RTS と CTS の間にペダル、DTR と DSR の間にストレートキー。他のプログラムの仮想ポートも使えます（Windows では com0com のペア）。
+Porta seriale per il CW	CW 用シリアルポート
+Porta seriale per RTS/DTR	RTS/DTR 用シリアルポート
+Porta seriale – DTR	シリアルポート – DTR
+Porta seriale – RTS	シリアルポート – RTS
+Porta TCI	TCI ポート
+Porta UDP	UDP ポート
+porta UDP 	UDP ポート 
+PORTE 	ポート 
+Porte 8883 e 8886: collegamento cifrato (TLS) con il certificato verificato; se non riesce il programma usa la 1883 da solo. I messaggi sono comunque cifrati con la chiave dell'abbinamento. Di serie: 	ポート 8883 と 8886：証明書を確認した暗号化接続（TLS）；うまくいかなければプログラムが自動で 1883 を使います。メッセージはいずれにせよペアリングの鍵で暗号化されています。既定： 
+PORTE APERTE SUL ROUTER	ルーターで開くポート
+Porte automatiche	自動ポート
+Porte automatiche in uso adesso (cambiano a ogni avvio)	現在使用中の自動ポート（起動のたびに変わります）
+PORTE con le porte del client non sono riuscito ad aprirne due: torno alle porte casuali	ポート クライアントのポートでは 2 つ開けませんでした：ランダムなポートに戻します
+porte del server non pronte	サーバーのポートの準備ができていません
+PORTE E COLLEGAMENTO\nIl server apre due porte con UPnP (controllo TCP, audio TCP+UDP) e chiede a un server esterno se sono davvero\nraggiungibili da internet; le prime due porte utili vanno sul broker MQTT. Il client le prova; se non riesce apre\nle sue porte, le verifica e le manda al server sul broker MQTT: il server si collega al client (collegamento\ninverso) oppure cambia le sue porte. Il ciclo si ripete per 20 giri; dopo il ventesimo compare «Nessuna porta è\napribile» e il client si chiude con «Exit». Attiva UPnP su almeno uno dei due router.\nRouter senza UPnP: il server usa comunque due porte locali (vanno bene con DMZ o inoltro manuale, e sempre dalla\nstessa rete locale). Se i due PC sono nella stessa casa il client prova anche l'indirizzo locale del server.\nSe le porte del server non sono raggiungibili da internet compare un avviso con le porte da inoltrare.\nA collegamento fatto l'audio prova anche UDP (STUN e perforazione del NAT); se UDP non passa resta su TCP.\nIl percorso in uso compare nella riga della rete dell'altro PC («audio UDP» o «audio TCP»).\nRETI FILTRATE (dalla 0.2.4): all'avvio il client prova quali porte escono dalla sua rete (443, 80, 8443, 8080…).\nSe la rete le filtra (aziende, alberghi, Wi-Fi pubblici) manda l'elenco al server sul broker MQTT e il server\nchiede al router proprio quelle come porte esterne, inoltrate verso porte libere del PC.\nABBINAMENTO CON IL CICLO DELLE PORTE (dalla 0.2.7): il server dice al client se le sue porte sono raggiungibili da\ninternet (e se è dietro CGNAT). Se i due PC escono con lo stesso IP pubblico il client prova prima la rete locale.\nSe il collegamento diretto non riesce partono fino a 20 giri: in ognuno il client apre una porta NUOVA (a giri\nalterni una comune come 443, 80, 8080 o una a caso), la verifica e la propone al server sul broker; il server\nprova a collegarsi a lei (collegamento inverso), poi apre anche lui una porta nuova, la verifica e la comunica;\nil client la prova subito. Nessuna porta viene provata due volte. Una porta del server raggiungibile da internet\ndiventa la sua porta di controllo. Tutto lo scambio compare riga per riga nella finestra di abbinamento.\nROUTER (dalla 0.2.8): il router si cerca prima con UPnP e solo se non risponde con NAT-PMP. Se rifiuta le porte\nil programma prova l'altro protocollo; se le rifiuta comunque usa una porta del PC (rete locale, DMZ, inoltro\nmanuale) e l'abbinamento continua con il ciclo delle porte e il collegamento inverso.\nPORTE APERTE SUL ROUTER (dalla 0.3.4): in Impostazioni si scrivono due porte, controllo (TCP) e audio\n(TCP e UDP), da inoltrare a mano sul router principale verso il PC con lo stesso numero dentro e fuori. Il server\nle usa al posto di quelle casuali; il client le propone per il collegamento inverso. Sotto c'è l'elenco delle due\nporte da aprire, con «Copia l'elenco». Se all'UPnP risponde un altro apparecchio della rete (ripetitore, nodo\nmesh, router in cascata: il suo IP esterno è nella stessa rete del PC) il programma non lo usa e lo scrive nel\nregistro; con doppio NAT o CGNAT prova una sola porta invece di 6.\nFIREWALL DI WINDOWS: l'installatore consente il programma su tutte le reti; con le versioni portatili usa\nImpostazioni › Rete e audio › «Consenti nel firewall di Windows» (serve soprattutto sul server).	ポートと接続\nサーバーは UPnP で 2 つのポート（制御 TCP、音声 TCP+UDP）を開き、外部サーバーに本当に\nインターネットから到達できるかを尋ねます；使える最初の 2 つを MQTT broker に置きます。クライアントがそれを試し、だめなら\n自分のポートを開いて確認し、MQTT broker でサーバーに送ります：サーバーがクライアントに接続する（逆方向\n接続）か、自分のポートを変えます。この巡回を 20 ラウンド繰り返し、20 回目の後に「開けるポートが\nありません」と表示され、クライアントは「Exit」で終了します。2 台のルーターの少なくとも一方で UPnP を有効にしてください。\nUPnP 非対応のルーター：サーバーはいずれにせよローカルポートを 2 つ使います（DMZ か手動転送で、また常に\n同じ LAN から使えます）。2 台のコンピューターが同じ家にあれば、クライアントはサーバーのローカルアドレスも試します。\nサーバーのポートがインターネットから到達できない場合、転送すべきポートを示すメッセージが表示されます。\n接続ができると、音声は UDP（STUN と NAT ホールパンチング）も試します；UDP が通らなければ TCP のままです。\n使われている経路はもう一方のコンピューターのネットワーク行に表示されます（「音声 UDP」または「音声 TCP」）。\nフィルタリングされたネットワーク（0.2.4 以降）：起動時にクライアントは自分のネットワークからどのポートが出られるかを調べます（443、80、8443、8080…）。\nネットワークがフィルタリングしている場合（会社、ホテル、公衆 Wi-Fi）、そのリストを MQTT broker でサーバーに送り、サーバーは\nまさにそのポートを外部ポートとしてルーターに要求し、コンピューターの空きポートへ転送させます。\nポート巡回付きのペアリング（0.2.7 以降）：サーバーはクライアントに、自分のポートが\nインターネットから到達できるか（そして CGNAT の背後か）を伝えます。2 台が同じグローバル IP で出ていれば、クライアントはまず LAN を試します。\n直接接続に失敗すると最大 20 ラウンドが始まります：各ラウンドでクライアントは新しいポートを開き（1 ラウンドおきに\n443、80、8080 などの一般的なポートかランダムなポート）、確認して broker でサーバーに提案します；サーバーは\nそこへの接続を試み（逆方向接続）、次に自分で新しいポートを開いて確認し、通知します；\nクライアントはすぐにそれを試します。同じポートを 2 度試すことはありません。インターネットから到達できるサーバーのポートが\nその制御ポートになります。やり取り全体がペアリングウィンドウに 1 行ずつ表示されます。\nルーター（0.2.8 以降）：ルーターはまず UPnP で探し、応答がない場合にだけ NAT-PMP を使います。ポートを拒否されたら\nもう一方のプロトコルを試し、それでも拒否されたらコンピューターのポート（LAN、DMZ、手動\n転送）を使い、ペアリングはポート巡回と逆方向接続で続きます。\nルーターで開くポート（0.3.4 以降）：設定で制御（TCP）と音声\n（TCP と UDP）の 2 つのポートを入力し、メインルーターで内外同じ番号のままこのコンピューターへ手動で転送します。サーバーは\nランダムなポートの代わりにそれらを使い、クライアントは逆方向接続用に提案します。下には開くべき 2 つの\nポートのリストと「リストをコピー」があります。ネットワーク上の別の機器が UPnP に応答する場合（中継器、mesh\nノード、多段ルーター：その外部 IP がコンピューターと同じネットワーク上にある）、プログラムはそれを使わず\nログに記録します；二重 NAT や CGNAT では 6 つではなく 1 つのポートだけ試します。\nWINDOWS ファイアウォール：インストーラーはすべてのネットワークでプログラムを許可します；ポータブル版では\n設定 › ネットワークと音声 ›「Windows ファイアウォールで許可」を使ってください（特にサーバーで必要）。
+PORTE ifconfig.co ha provato 	ポート ifconfig.co が試行 
+PORTE ifconfig.co non disponibile: 	ポート ifconfig.co を使えません： 
+PORTE ifconfig.co: risposta 	ポート ifconfig.co：応答 
+PORTE il client esce solo da alcune porte (	ポート クライアントは一部のポートからしか出られません（
+PORTE la porta 	ポート ポート 
+PORTE porta esterna 	ポート 外部ポート 
+PORTE porta scelta 	ポート 選択したポート 
+PORTE portchecker.io ha provato la porta 	ポート portchecker.io がポートを試行 
+PORTE portchecker.io non disponibile: 	ポート portchecker.io を使えません： 
+PORTE portchecker.io: risposta 	ポート portchecker.io：応答 
+PORTE porte scelte dall'utente tolte: si torna alle porte automatiche	ポート ユーザーが選んだポートを削除：自動ポートに戻します
+PORTE porte scelte per il client: controllo 	ポート クライアント用に選んだポート：制御 
+PORTE prime due porte utili del server: controllo TCP 	ポート サーバーの使える最初の 2 つのポート：制御 TCP 
+Porte scelte da aprire sul router	ルーターで開くために選んだポート
+PORTE uscita del client: 	ポート クライアントの出口： 
+PORTE uso le porte scelte: controllo TCP 	ポート 選んだポートを使います：制御 TCP 
+PORTE verifica esterna TCP 	ポート 外部 TCP チェック 
+Porte, chiavi e riconnessione sono gestite in automatico.	ポート、鍵、再接続は自動で管理されます。
+Potenza	出力
+POTENZA\nCursore da 1 a 100 W se la radio converte in watt, altrimenti da 1 a 100 %.	出力\n無線機がワットに換算する場合は 1 〜 100 W のスライダー、それ以外は 1 〜 100 %。
+Preamplificatore: ogni clic passa al valore successivo, poi spento	プリアンプ：クリックごとに次の値へ、その後オフ
+Precedenza a chi è alla radio: dopo una trasmissione locale il client non trasmette per	無線機のそばの人を優先：ローカルで送信した後、クライアントは次の時間送信しません：
+predefinito	既定
+Preparo il numero…	番号を準備中…
+previsione porta: provo 32 porte da 	ポート予測：32 個のポートを試します、開始 
+Prima di sbloccare controlla antenna, cavo e connettori, l'accordatore e che la frequenza sia nella banda dell'antenna.	ロックを解除する前に、アンテナ、ケーブルと接続部、アンテナチューナー、周波数がアンテナのバンド内かを確認してください。
+PROBE ricevuto da 	PROBE 受信、送信元 
+PROGRAMMI DIGITALI (CLIENT)	デジタルソフト（クライアント）
+PROGRAMMI DIGITALI (client, non su Windows 32 bit)\nImpostazioni › «Programmi digitali». Nel programma (WSJT-X, JTDX, JS8Call, fldigi…) scegli la radio Hamlib\n«NET rigctl», indirizzo 127.0.0.1:4532, PTT «CAT». Audio:\n- Windows 64 bit: VB-CABLE (lo propone l'installatore). Con un cavo il programma usa «CABLE Output» come ingresso\n  e «CABLE Input» come uscita; IP-TRX-CTRL fa il contrario e lavora in semi-duplex. Con due cavi uno per direzione.\n- macOS: BlackHole 2ch (brew install blackhole-2ch).\n- Linux / Raspberry: il programma crea da solo i cavi IPTRX_RX e IPTRX_TX con pactl. Nel programma digitale:\n  ingresso «Monitor of IP-TRX-CTRL_RX», uscita «IP-TRX-CTRL_TX».\nQuando il programma chiede il PTT, IP-TRX-CTRL trasmette con l'audio del programma invece del microfono.	デジタルソフト（クライアント、32 ビット Windows は非対応）\n設定 ›「デジタルソフト」。ソフト（WSJT-X、JTDX、JS8Call、fldigi…）で Hamlib の無線機\n「NET rigctl」、アドレス 127.0.0.1:4532、PTT「CAT」を選びます。音声：\n- 64 ビット Windows：VB-CABLE（インストーラーが提案します）。ケーブル 1 本ではソフトは「CABLE Output」を入力、\n  「CABLE Input」を出力にします；IP-TRX-CTRL はその逆で、半二重で動作します。2 本なら方向ごとに 1 本。\n- macOS：BlackHole 2ch（brew install blackhole-2ch）。\n- Linux / Raspberry：プログラムが pactl でケーブル IPTRX_RX と IPTRX_TX を自動作成します。デジタルソフトでは：\n  入力「Monitor of IP-TRX-CTRL_RX」、出力「IP-TRX-CTRL_TX」。\nソフトが PTT を要求すると、IP-TRX-CTRL はマイクの代わりにソフトの音声で送信します。
+Programmi digitali: 	デジタルソフト： 
+Programmi digitali: audio non avviato (	デジタルソフト：音声が開始されませんでした（
+Pronto	準備完了
+Pronto · F1..F8 (Ctrl+Alt+F1..F8 da altri programmi), Esc interrompe · il microfono è escluso mentre parte un messaggio	準備完了 · F1..F8（他のプログラムから Ctrl+Alt+F1..F8）、Esc で中断 · メッセージ再生中はマイクがミュートされます
+Pronto · F1..F8 mandano il testo della macro al server, che lo trasmette in CW (	準備完了 · F1..F8 でマクロテキストをサーバーに送り、サーバーが CW で送信します（
+PROTEZIONE ROS\nIl server legge il ROS (SWR) della radio mentre trasmette. Con ROS da 1.9 in su la barra del ROS lampeggia in\nrosso (avviso). Con ROS da 2.5 in su per due letture di fila (circa un secondo) il server toglie il PTT, ferma\nmessaggi WAV, CW e audio verso la radio e blocca la trasmissione; sul client (e sul server) compare una finestra.\nLa trasmissione resta bloccata finché non premi «Sblocca la trasmissione»: se hai chiuso la finestra, clic sulla\nbarra del ROS per riaprirla. Controlla antenna, cavi, accordatore e banda prima di sbloccare.\nLa protezione è attiva dall'installazione; si disattiva o si cambiano le soglie in Impostazioni › Radio (server),\nanche dal client quando è collegato. Funziona se la radio fornisce il ROS a Hamlib (livello SWR).	SWR 保護\nサーバーは送信中に無線機の SWR を読みます。SWR 1.9 以上で SWR バーが\n赤く点滅します（警告）。SWR 2.5 以上が 2 回続けて（約 1 秒）読まれると、サーバーは PTT を解除し、\nWAV メッセージ、CW、無線機への音声を止めて送信をブロックします；クライアント（とサーバー）にウィンドウが表示されます。\n「送信のロックを解除」を押すまで送信はブロックされたままです：ウィンドウを閉じた場合は\nSWR バーをクリックすると再び開きます。ロック解除の前にアンテナ、ケーブル、チューナー、バンドを確認してください。\n保護はインストール時から有効です；無効化やしきい値の変更は 設定 › 無線機（サーバー） で、\n接続中はクライアントからも行えます。無線機が Hamlib に SWR を渡す場合に動作します（レベル SWR）。
+Protezione ROS (consigliata, attiva dall'installazione)	SWR 保護（推奨、インストール時から有効）
+Prova	試聴
+Provo 	試聴 
+PTT\nPulsante «premi e tieni» o barra spaziatrice. Il server manda in trasmissione la radio con il metodo scelto:\nCAT, RTS, DTR, VOX o TCI. Per sicurezza il PTT si rilascia se il collegamento cade o la finestra perde il fuoco.\nLa spia RX/TX lampeggia di rosso quando la radio trasmette. Sotto il PTT una riga dice da quanto dura la\ntrasmissione e il tempo massimo, oppure perché la trasmissione non è permessa.	PTT\n「押し続ける」ボタンまたはスペースキー。サーバーは選んだ方式で無線機を送信状態にします：\nCAT、RTS、DTR、VOX、TCI。安全のため、接続が切れたりウィンドウのフォーカスが外れたりすると PTT は解除されます。\n無線機が送信中は RX/TX ランプが赤く点滅します。PTT 中は、送信が\n続いている時間と最大時間、または送信が許可されない理由を表示する行が出ます。
+PTT (PREMI E TIENI)	PTT（押し続ける）
+PTT attivo, attendo 	PTT オン、お待ちください 
+PTT del programma sul server	サーバー上のプログラムの PTT
+PTT NON PERMESSO	PTT は許可されていません
+PTT non riuscito: 	PTT 失敗： 
+PTT verso la radio	無線機への PTT
+Pulisci	クリア
+Pulsanti delle bande e passo di sintonia	バンドボタンとチューニングステップ
+PUNCH da indirizzo nuovo 	新しいアドレスからの PUNCH 
+PUNCH ricevuto	PUNCH 受信
+PUNCH_ACK ricevuto	PUNCH_ACK 受信
+Punto d'incontro MQTT	MQTT 待ち合わせ場所
+può trasmettere	送信可
+Può trasmettere (altrimenti solo ascolto)	送信可（そうでなければ受信のみ）
+Quanto filtrare: con i segnali deboli un valore più basso lascia passare più segnale	除去量：弱い信号では値を下げるほど信号が残ります
+questo PC	このコンピューター
+Questo PC: IP-TRX-CTRL 	このコンピューター：IP-TRX-CTRL 
+RADIO (SOLO SERVER)	無線機（サーバーのみ）
+RADIO ICOM IN RETE (SERVER)	ネットワーク上の ICOM 無線機（サーバー）
+RADIO ICOM IN RETE (server, dalla 0.3.6)\nPer IC-7610, IC-9700, IC-705, IC-7300MK2, IC-905 e altre Icom con la rete: il server parla con la radio come\nRS-BA1 e wfview, senza cavi USB e senza un PC accanto alla radio. Sulla radio: Set › Network › Network Control ON\ne un utente in Network User1. Impostazioni › Radio Icom in rete (server): indirizzo della radio, porta 50001,\nutente e password (cifrata su questo PC). Poi: modello Hamlib della radio, PTT «CAT», scheda audio del server\n«Icom LAN · audio della radio» (ricezione e trasmissione a 8 kHz). Il CAT passa da rigctld collegato a un ponte\ninterno verso il flusso CI-V della radio. Protocollo dalle fonti di wfview (GPL 3) e kappanhang.\n  https://gitlab.com/eliggett/wfview   https://github.com/nonoo/kappanhang	ネットワーク上の ICOM 無線機（サーバー、0.3.6 以降）\nIC-7610、IC-9700、IC-705、IC-7300MK2、IC-905 などネットワーク対応の Icom 向け：サーバーは\nRS-BA1 や wfview と同じ方法で無線機と通信し、USB ケーブルも無線機のそばのコンピューターも不要です。無線機で：Set › Network › Network Control ON\nにし、Network User1 にユーザーを設定。設定 › ネットワーク上の Icom 無線機（サーバー）：無線機のアドレス、ポート 50001、\nユーザーとパスワード（このコンピューターに暗号化して保存）。次に：無線機の Hamlib モデル、PTT「CAT」、サーバーのサウンドカード\n「Icom LAN · 無線機の音声」（受信・送信とも 8 kHz）。CAT は無線機の CI-V ストリームへの\n内部ブリッジに接続した rigctld を経由します。プロトコルは wfview（GPL 3）と kappanhang のソースによります。\n  https://gitlab.com/eliggett/wfview   https://github.com/nonoo/kappanhang
+Radio Icom in rete: indirizzo non impostato (Impostazioni › Radio Icom in rete)	ネットワーク上の Icom 無線機：アドレスが指定されていません（設定 › ネットワーク上の Icom 無線機）
+Radio Icom: serve una porta CI-V che Hamlib non usa, per esempio la seconda porta USB delle radio che la offrono come CI-V, impostata nel menu della radio. Indirizzo CI-V della radio in esadecimale (IC-7300 94, IC-705 A4, IC-9700 A2, IC-7610 98: controlla nel menu della radio). Il programma accende lo scopio e l'uscita dei dati della cascata (comandi CI-V 27 10 e 27 11). Con altre marche, per ora, il panadapter c'è solo via TCI.	Icom 無線機：Hamlib が使っていない CI-V ポートが必要です。例えば 2 つ目の USB ポートを CI-V として提供する無線機では、無線機のメニューで設定します。無線機の CI-V アドレスは 16 進数（IC-7300 94、IC-705 A4、IC-9700 A2、IC-7610 98：無線機のメニューで確認）。プログラムは画面とウォーターフォールデータの送出を有効にします（CI-V コマンド 27 10 と 27 11）。他のメーカーでは panadapter は今のところ TCI 経由のみです。
+RADIO IN RETE (CLIENT DIRETTO)	ネットワーク上の無線機（直接クライアント）
+RADIO IN RETE (COLLEGAMENTO DIRETTO)	ネットワーク上の無線機（直接接続）
+RADIO IN RETE · 	ネットワーク上の無線機 · 
+Radio in rete: 	ネットワーク上の無線機： 
+Radio in rete: nome utente e password al massimo 	ネットワーク上の無線機：ユーザー名とパスワードは最大 
+Radio non configurata	無線機が未設定
+Radio non configurata (Impostazioni)	無線機が未設定（設定）
+RADIO REMOTA	リモート無線機
+RADIO · IN LOCALE · 	無線機 · ローカル · 
+Radio: frequenza non ancora nota (la prende dal CAT)	無線機：周波数はまだ不明（CAT で取得）
+Radio: — (pitch non letto)	無線機：—（ピッチ未取得）
+RAGGIUNGIBILE	到達可能
+raggiungibile	到達可能
+Rapporto per segnalare un problema	問題を報告するためのレポート
+RAPPORTO PER UN PROBLEMA E VERSIONE NUOVA (dalla 0.3.0)\nImpostazioni › Abbinamento e registri › «Rapporto per un problema…»: salva un file con versione, sistema,\nimpostazioni principali e gli ultimi registri, con gli indirizzi IP pubblici sostituiti da [IP-1], [IP-2]…; poi\n«Apri la pagina delle segnalazioni» apre le Issue su GitHub, dove si allega il file.\nAll'avvio e ogni 6 ore il programma chiede a GitHub l'ultima release (api.github.com, senza account).	エラーレポートと新バージョン（0.3.0 以降）\n設定 › ペアリングとログ ›「エラーレポート…」：バージョン、システム、\n主な設定、最新のログを含むファイルを保存します。グローバル IP アドレスは [IP-1]、[IP-2]… に置き換えられます；その後\n「不具合報告ページを開く」で GitHub の Issues が開くので、そこにファイルを添付してください。\n起動時と 6 時間ごとに、プログラムは GitHub に最新バージョンを問い合わせます（api.github.com、アカウント不要）。
+Rapporto per un problema…	エラーレポート…
+Registra	ログに記録
+Registra l'audio di ogni QSO aperto nel «Registro» (dal nominativo scritto fino a «Registra»)	「ログブック」で開いた各 QSO の音声を録音（コールサイン入力から「ログに記録」まで）
+Registrazione non avviata: 	録音が開始されませんでした： 
+registrazioni WAV nella cartella «registrazioni»	「registrazioni」フォルダーの WAV 録音
+Registro	ログブック
+REGISTRO DEI QSO	QSO ログ
+Registro dei QSO (ADIF e invio a GridTracker, JTAlert, Log4OM)	QSO ログ（ADIF と GridTracker、JTAlert、Log4OM への送信）
+REGISTRO DEI QSO (dalla 0.3.6)\nPulsante «Registro» in alto: nominativo, RST, locatore, nome, QTH e note; frequenza, banda, modo e orari arrivano\ndalla radio. «Registra» salva in registro.adi nella cartella delle impostazioni e, se attivo, manda il QSO ai\nprogrammi di log con il protocollo UDP di WSJT-X (messaggi «QSO Logged» e «Logged ADIF», porta 2237 di serie):\nGridTracker, JTAlert, Log4OM, N1MM, HRD e altri lo registrano come un QSO di WSJT-X. «Esporta ADIF…» salva un file\nper LoTW (TQSL), QRZ e Club Log. Impostazioni › Registro dei QSO: indirizzo, porta, il mio locatore.	QSO ログ（0.3.6 以降）\n上部の「ログブック」ボタン：コールサイン、RST、ロケーター、名前、QTH、メモ；周波数、バンド、モード、時刻は\n無線機から取得します。「ログに記録」で設定フォルダーの registro.adi に保存し、有効なら QSO を\nWSJT-X UDP プロトコルでログソフトに送ります（メッセージ「QSO Logged」と「Logged ADIF」、既定ポート 2237）：\nGridTracker、JTAlert、Log4OM、N1MM、HRD などは WSJT-X からの QSO と同様に記録します。「ADIF をエクスポート…」で\nLoTW（TQSL）、QRZ、Club Log 用のファイルを保存します。設定 › QSO ログ：アドレス、ポート、自局ロケーター。
+Registro esportato: 	ログブックをエクスポートしました： 
+Registro QSO	QSO ログ
+registro verboso acceso	詳細ログ オン
+Registro verboso per il debug (debug.log nella cartella dei dati: pacchetti delle radio in rete, CAT, TCI, statistiche dell'audio)	診断用の詳細ログ（データフォルダーの debug.log：ネットワーク無線機のパケット、CAT、TCI、音声統計）
+registro verboso spento	詳細ログ オフ
+registro… 	ログ… 
+Rete client	クライアントのネットワーク
+RETE E AUDIO	ネットワークと音声
+Rete filtrata: chiedo al server porte 	フィルタリングされたネットワーク：サーバーにポートを要求します 
+rete locale	LAN
+rete locale 	LAN 
+rete locale —	LAN —
+Rete server	サーバーのネットワーク
+Reti dei due PC	2 台のコンピューターのネットワーク
+ricerca del router: prima UPnP (2 tentativi da 8 s), poi NAT-PMP…	ルーター検索：まず UPnP（8 秒を 2 回）、次に NAT-PMP…
+richiesta non valida	無効な要求
+Riduzione del rumore (Hamlib NR)	ノイズリダクション（Hamlib NR）
+Riduzione del rumore (NR)	ノイズリダクション（NR）
+Riduzione del rumore con la rete neurale HamNoise, addestrata su segnali HF: modello per la fonia in SSB/AM/FM e per il CW. Non agisce nei modi dati. Aggiunge circa 60 ms di ritardo.	HF 信号で学習したニューラルネットワーク HamNoise によるノイズリダクション：SSB/AM/FM の電話用と CW 用のモデル。デジタルモードでは何もしません。約 60 ms の遅延が加わります。
+RIGCTL programma digitale collegato (#	RIGCTL デジタルソフト接続（#
+RIGCTL programma digitale scollegato (#	RIGCTL デジタルソフト切断（#
+rigctld esterno: indirizzo e porta	外部 rigctld：アドレスとポート
+Rileva	認識
+Rinomina	名前を変更
+Riprova	再試行
+risorse esaurite sul router	ルーターのリソースが不足
+ritardo 	遅延 
+Ritardo fisso del tasto sul server (ms): assorbe i ritardi di internet	サーバーでの打鍵の固定遅延（ms）：インターネットの遅延を吸収します
+Ritardo PTT (ms)	PTT 遅延（ms）
+ROS	SWR
+Rotella del mouse su una cifra: cambia quella cifra	桁の上でマウスホイール：その桁を変更
+router con IP 	ルーター IP 
+router trovato (	ルーターが見つかりました（
+router trovato anche con 	ルーターも見つかりました、方式 
+router trovato con 	ルーターが見つかりました、方式 
+router UPnP non trovato: 	UPnP ルーターが見つかりません： 
+RST dato	送った RST
+RST ricevuto	受けた RST
+RUOLI\nServer = il PC collegato alla radio (audio, CAT con Hamlib o TCI, PTT).\nClient = il PC dell'operatore. «Inverti ruoli» scambia i ruoli tra i due PC collegati.	役割\nサーバー = 無線機に接続したコンピューター（音声、Hamlib または TCI による CAT、PTT）。\nクライアント = オペレーターのコンピューター。「役割を交換」で接続中の 2 台の役割を入れ替えます。
+Ruoli invertiti: questo PC ora è il CLIENT.	役割を交換しました：このコンピューターはクライアントになりました。
+Ruoli invertiti: questo PC ora è il SERVER.	役割を交換しました：このコンピューターはサーバーになりました。
+Ruolo di questo PC	このコンピューターの役割
+RX · audio ricevuto	RX · 受信音声
+Salva	保存
+Salva copia i file scelti nella cartella WAV del programma.	保存すると選んだファイルをプログラムの WAV フォルダーにコピーします。
+Salva il rapporto	レポートを保存
+Salva il rapporto…	レポートを保存…
+Salva la frequenza e il modo attuali (in questo PC o sul server, comuni a tutti i client)	現在の周波数とモードを保存（このコンピューターまたはサーバーに、サーバーのものは全クライアントで共有）
+Salva la pagina «Trova il server»	「サーバーを探す」ページを保存
+Salva la pagina «Trova il server»…	「サーバーを探す」ページを保存…
+Salva memoria	メモリーを保存
+Salvata. Copiala sul telefono o sul PC e aprila con il browser: chiede il codice fisso del server e trova l'indirizzo.	保存しました。スマートフォンやコンピューターにコピーしてブラウザで開いてください：サーバーの固定コードを尋ねてアドレスを見つけます。
+Salvato. Apri una segnalazione (Issue) su GitHub e allega il file.	保存しました。GitHub で報告（Issue）を作成し、ファイルを添付してください。
+Salva…	保存…
+Sblocca la trasmissione	送信のロックを解除
+scaduto	期限切れ
+Scambia punto e linea	短点と長点を入れ替え
+scambio dei ruoli	役割の交換
+Scarico IP-TRX-CTRL 	IP-TRX-CTRL をダウンロード 
+Scegli i cavi in automatico	ケーブルを自動選択
+scegli i due cavi nelle impostazioni	設定で 2 本のケーブルを選んでください
+Scegli il file WAV per F	WAV ファイルを選択、対象 F
+Scegli il ruolo di questo PC. I ruoli si possono invertire in seguito con «Inverti ruoli». Client diretto: questo PC comanda da solo una radio con la presa di rete (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705; Kenwood TS-890S), senza un server in mezzo.	このコンピューターの役割を選んでください。役割は後で「役割を交換」で入れ替えられます。直接クライアント：このコンピューターだけでネットワーク接続付きの無線機（Icom IC-9700、IC-7610、IC-7760、IC-7300MK2、IC-705；Kenwood TS-890S）を操作し、間にサーバーは入りません。
+Scegli prima il modello di radio.	先に無線機のモデルを選んでください。
+Scheda d'ingresso del server (audio della radio)	サーバーの入力サウンドカード（無線機の音声）
+Scheda d'uscita del server (audio verso la radio)	サーバーの出力サウンドカード（無線機への音声）
+Schede audio del server	サーバーのサウンドカード
+SCHEDE AUDIO DEL SERVER\nIl client vede se le schede del server sono silenziate dal sistema operativo e può togliere il mute.\nDal riquadro «Schede audio del server» il client sceglie anche quali schede usa il server (ingresso = audio della\nradio, uscita = audio verso la radio): il server riavvia l'audio sulle schede nuove e, se non si aprono, torna a\nquelle di prima e lo segnala. La scelta resta salvata sul server.	サーバーのサウンドカード\nクライアントはサーバーのカードが OS によってミュートされているかを見て、ミュートを解除できます。\n「サーバーのサウンドカード」欄からクライアントはサーバーが使うカードも選べます（入力 = 無線機の\n音声、出力 = 無線機への音声）：サーバーは新しいカードで音声を再開し、開けなければ\n前のカードに戻して通知します。選択はサーバーに保存されます。
+Schede audio del server non apribili (	サーバーのサウンドカードを開けません（
+sconosciuto (un solo server STUN)	不明（STUN サーバーが 1 つだけ）
+Scrivi due porte diverse tra 1024 e 65535: la prima per il controllo (TCP), la seconda per l'audio (TCP e UDP).	1024 〜 65535 の異なる 2 つのポートを入力してください：1 つ目は制御（TCP）、2 つ目は音声（TCP と UDP）用です。
+Scrivi il nome utente impostato nella radio (Network User1).	無線機に設定したユーザー名（Network User1）を入力してください。
+Scrivi il nominativo del corrispondente.	相手局のコールサインを入力してください。
+Scrivi il numero di 10 cifre che compare sul server (vale 10 minuti) oppure il codice fisso del server (12 cifre). Ogni server abbinato resta nell'elenco del client: dopo si sceglie da lì, senza numero.	サーバーに表示された 10 桁の番号（10 分間有効）、またはサーバーの固定コード（12 桁）を入力してください。ペアリングした各サーバーはクライアントのリストに残ります：次からはそこで選ぶだけで、番号は不要です。
+Scrivi l'indirizzo della radio (quello che mostra il menu Network della radio).	無線機のアドレス（無線機の Network メニューに表示されるもの）を入力してください。
+Scrivi la frequenza in Hz, per esempio 14025000.	周波数を Hz で入力してください。例：14025000。
+Scrivi una nota e premi Invio	メモを書いて Enter を押してください
+Se non è questo, UPnP è spento sul router: entra nella pagina del router (di solito 192.168.1.1 o 192.168.0.1), cerca la voce «UPnP» (spesso in Rete, NAT, Avanzate o Servizi) e attivala. Sul FRITZ!Box va abilitata anche per il singolo PC (Internet › Abilitazioni, «abilitazione porte automatica»).	これでない場合、ルーターの UPnP が無効です：ルーターのページ（通常 192.168.1.1 または 192.168.0.1）を開き、「UPnP」の項目（多くはネットワーク、NAT、詳細設定、サービスの下）を探して有効にしてください。FRITZ!Box では該当するコンピューターに対しても許可が必要です（Internet › Permit Access、「自動ポート開放」）。
+Se è la 0.2.0 mancano la scelta delle schede audio del server (0.2.1) e il collegamento sulla rete locale (0.2.2). Conviene aggiornarlo.	0.2.0 の場合、サーバーのサウンドカード選択（0.2.1）と LAN での接続（0.2.2）がありません。更新をお勧めします。
+secondi	秒
+Sei in solo ascolto: trasmette 	受信のみ中 · 送信中： 
+sei in solo ascolto: trasmette 	受信のみ中 · 送信中： 
+SERVER\nla radio è collegata a questo PC	サーバー\n無線機はこのコンピューターに接続
+Server (la radio è collegata qui)	サーバー（無線機はここに接続）
+SERVER (STAZIONE RADIO)	サーバー（無線局）
+Server abbinati (il client si collega a uno per volta: si sceglie nella finestra principale)	ペアリング済みサーバー（クライアントは一度に 1 台に接続：メインウィンドウで選択）
+Server abbinati: scegliendone un altro, il collegamento in corso si chiude	ペアリング済みサーバー：別のものを選ぶと現在の接続が閉じます
+Server non raggiungibile	サーバーに到達できません
+Server non raggiungibile · giro 	サーバーに到達できません · ラウンド 
+Server non raggiungibile, riprovo…	サーバーに到達できません、再試行中…
+Server TCI	TCI サーバー
+SERVER TCI PER JTDX (CLIENT)	JTDX 用 TCI サーバー（クライアント）
+Server TCI per JTDX, WSJT-X improved, MSHV e gli altri programmi TCI (CAT e audio senza cavi virtuali)	JTDX、WSJT-X improved、MSHV などの TCI ソフト用 TCI サーバー（仮想ケーブルなしで CAT と音声）
+Servono quando il router non apre le porte da solo (UPnP spento, doppio NAT, ripetitore o nodo mesh che risponde al posto del router): inoltra sul router principale queste due porte verso questo PC, stesso numero dentro e fuori, poi premi «Usa queste porte». 	ルーターが自分でポートを開かない場合に必要です（UPnP オフ、二重 NAT、ルーターの代わりに応答する中継器や mesh ノード）：メインルーターでこの 2 つのポートを、内外同じ番号のままこのコンピューターへ転送し、「これらのポートを使う」を押してください。 
+Sessione con la radio interrotta, riapro…	無線機とのセッションが中断しました、開き直しています…
+Si attiva sul server. Da qui puoi salvare la pagina «Trova il server» da tenere sul telefono o su un altro PC.	サーバーで有効にします。ここから「サーバーを探す」ページを保存して、スマートフォンや別のコンピューターに入れておけます。
+SICUREZZA DELLA 0.3.8\n- Broker cifrati: il collegamento ai broker usa TLS (broker.hivemq.com:8883, test.mosquitto.org:8886,\n  broker.emqx.io:8883) con il certificato verificato dalle autorità del sistema; se una rete o un PC vecchio non ci\n  riescono si torna da soli alla 1883. I programmi in chiaro e quelli cifrati si trovano lo stesso.\n- Segretezza futura: tra due programmi 0.3.8 ogni sessione ha chiavi effimere (ECDH P-256) oltre alla chiave\n  dell'abbinamento; chi la rubasse un giorno non potrebbe decifrare il traffico registrato prima. Con le versioni\n  precedenti resta l'handshake di prima.\n- Codici: oltre al blocco per indirizzo, dopo 30 codici sbagliati in 10 minuti da qualunque indirizzo abbinamenti\n  e accessi dal browser si sospendono per 15 minuti; i client già abbinati si collegano normalmente.	0.3.8 のセキュリティ\n- 暗号化 broker：broker との接続は TLS を使用（broker.hivemq.com:8883、test.mosquitto.org:8886、\n  broker.emqx.io:8883）、証明書はシステムの発行元で確認；ネットワークや古いコンピューターが\n  対応していなければ自動で 1883 に戻ります。暗号化と非暗号化のプログラムはいずれにせよ互いを見つけられます。\n- 前方秘匿性：0.3.8 同士では、ペアリングの鍵に加えて各セッションに一時的な鍵（ECDH P-256）があります；\n  いつか鍵を盗まれても、以前に記録された通信は復号できません。古い\n  バージョンとの間では以前のハンドシェイクのままです。\n- コード：アドレスごとのブロックに加え、どのアドレスからでも 10 分間に 30 回コードを間違えると、ペアリングとブラウザアクセスが\n  15 分間ブロックされます；ペアリング済みのクライアントは通常どおり接続できます。
+SICUREZZA IN TRASMISSIONE	送信の安全
+SICUREZZA IN TRASMISSIONE (SERVER)	送信の安全（サーバー）
+SICUREZZA IN TRASMISSIONE (server, dalla 0.3.0)\nImpostazioni › Sicurezza in trasmissione (server), valgono per tutti i client:\n- Tempo massimo di una trasmissione (attivo, 180 s; da 30 a 600): allo scadere il PTT si toglie e resta tolto\n  finché non lo rilasci. 15 secondi prima la riga sotto il PTT diventa rossa.\n- Niente cambi di frequenza, modo, filtro, VFO B e split mentre la radio trasmette (attivo).\n- Precedenza a chi è alla radio (attiva, 3 minuti; da 1 a 30): se la radio trasmette senza che il programma l'abbia\n  comandata, o se si preme il PTT del programma sul server, il client non trasmette per quei minuti. Sul server un\n  clic sulla riga sotto il PTT toglie il blocco. Serve una radio che dica via CAT quando trasmette.\n- Solo ascolto: in Impostazioni › Abbinamento il server sceglie per ogni client «Può trasmettere» o no. Chi si\n  abbina con il codice fisso parte in solo ascolto (opzione attiva di serie).	送信の安全（サーバー、0.3.0 以降）\n設定 › 送信の安全（サーバー）、全クライアントに適用：\n- 1 回の送信の最大時間（有効、180 秒；30 〜 600）：時間が来ると PTT が解除され、\n  あなたが離すまで解除されたままです。15 秒前に PTT の下の行が赤くなります。\n- 無線機の送信中は周波数、モード、フィルター、VFO B、split を変更しない（有効）。\n- 無線機のそばの人を優先（有効、3 分；1 〜 30）：プログラムがオンにしていないのに無線機が\n  送信した場合や、サーバーでプログラムの PTT が押された場合、クライアントはその間送信しません。サーバーで\n  PTT の下の行をクリックするとブロックを解除します。送信中であることを CAT で通知する無線機が必要です。\n- 受信のみ：設定 › ペアリング で、サーバーはクライアントごとに「送信可」かどうかを選びます。固定コードで\n  ペアリングした人は受信のみで開始します（オプションは既定で有効）。
+simmetrico (porte 	対称（ポート 
+SINTONIA CON LA ROTELLA\nMouse su una cifra della QRG (VFO A o VFO B) e rotella: quella cifra sale o scende di uno, con riporto sulle\ncifre a sinistra (sulle centinaia di Hz un passo = 100 Hz, sui kHz = 1 kHz…). La radio riceve la frequenza\nmentre giri; il numero mostrato è quello scelto finché la radio non conferma.	ホイールでチューニング\n周波数（VFO A または VFO B）の桁にマウスを置いてホイールを回すと、その桁が 1 つ増減し、\n左の桁へ繰り上がります（100 Hz の桁では 1 ステップ = 100 Hz、kHz の桁では = 1 kHz…）。回している間に\n無線機に周波数が送られ、表示される数字は無線機が確認するまで選んだ値です。
+SkyRoof chiara	SkyRoof ライト
+SkyRoof classica	SkyRoof クラシック
+SkyRoof fuoco	SkyRoof ファイア
+SkyRoof spettro	SkyRoof スペクトラム
+SkyRoof verde	SkyRoof グリーン
+SkyRoof viola	SkyRoof バイオレット
+Soglia	しきい値
+Soglie e attivazione: Impostazioni › Radio (server) › Protezione ROS. Ogni blocco è scritto in sessioni.log.	しきい値と有効化：設定 › 無線機（サーバー）› SWR 保護。ロックのたびに sessioni.log に記録されます。
+solo ascolto	受信のみ
+Sopra la soglia di avviso la barra del ROS lampeggia; sopra la soglia di blocco, per due letture di fila, il PTT si toglie, i messaggi e il CW si fermano e la trasmissione resta bloccata finché l'operatore non la sblocca dalla finestra che compare sul client (e qui).	警告しきい値を超えると SWR バーが点滅します；ロックしきい値を 2 回続けて超えると PTT が解除され、メッセージと CW が止まり、クライアント（とここ）に表示されるウィンドウでオペレーターがロックを解除するまで送信はブロックされます。
+spento	オフ
+spento (Impostazioni › Panadapter)	オフ（設定 › Panadapter）
+spento nelle Impostazioni	設定でオフ
+SPLIT\nVFO B = VFO A + offset, da −50 a +50 kHz; passo 1 kHz in fonia, 0,1 kHz in CW.	SPLIT\nVFO B = VFO A + シフト、−50 〜 +50 kHz；電話では 1 kHz ステップ、CW では 0.1 kHz。
+SPLIT attivo · RX su VFO A, TX su VFO B	SPLIT オン · RX は VFO A、TX は VFO B
+Squelch vocale	音声スケルチ
+Squelch vocale in SSB, AM e FM: apre solo con la voce, non con portanti o scariche	SSB、AM、FM の音声スケルチ：声のときだけ開き、キャリアやノイズでは開きません
+statistiche audio: pacchetti ricevuti 	音声統計：受信パケット 
+Stato	状態
+stato sconosciuto	状態不明
+STAZIONE	局
+stessa porta per PTT e CW: CW su 	PTT と CW に同じポート：CW の場所 
+Sto cercando il router: attendi qualche secondo.	ルーターを探しています：数秒お待ちください。
+STRUMENTI	メーター
+Strumento ALC	ALC メーター
+Su di un passo	1 ステップ上げる
+Su Windows serve una coppia di porte virtuali com0com (per esempio COM10 e COM11): qui scegli una delle due, nel programma di log l'altra come porta del WinKeyer.	Windows では com0com の仮想ポートのペア（例 COM10 と COM11）が必要です：ここで一方を選び、ログソフトでもう一方を WinKeyer ポートとして指定してください。
+Sul server (comune a tutti i client)	サーバー上（全クライアントで共有）
+Tasti globali non disponibili senza X11 (Wayland)	X11 がない環境（Wayland）ではグローバルショートカットを使えません
+Tasti globali non disponibili: 	グローバルショートカットを使えません： 
+tasto CW manuale	手動 CW キー
+Tasto CW manuale: sul server imposta l'invio CW su una linea DTR o RTS	手動 CW キー：サーバーの CW 送出を DTR または RTS 線に設定
+TASTO CW USB E MIDI	USB と MIDI の CW キー
+TASTO CW USB E MIDI (client, dalla 0.3.6)\nImpostazioni › Tasto CW USB e MIDI. Modo tastiera (VBand, Vail e simili): Ctrl sinistro = punto, Ctrl destro =\nlinea. Manipolatore iambico modo A o B, oppure tasto verticale; velocità 5-60 WPM, scambio punto/linea, tono di\nascolto sul PC al pitch CW. MIDI (Vail in modo MIDI, TinyMIDI): Do = verticale, Do# = punto, Re = linea; Windows\ne Linux (gruppo «audio»), non sul Mac. Il manipolatore è sul client e manda i tempi del tasto al server, che li\nripete con il ritardo fisso del tasto CW. Nella pagina web: Impostazioni › Tasto CW (tastiera; MIDI con Chrome/Edge).	USB と MIDI の CW キー（クライアント、0.3.6 以降）\n設定 › USB と MIDI の CW キー。キーボードモード（VBand、Vail など）：左 Ctrl = 短点、右 Ctrl =\n長点。エレキーのモード A または B、またはストレートキー；速度 5-60 WPM、短点/長点の入れ替え、コンピューター上で\nCW ピッチのモニター音。MIDI（MIDI モードの Vail、TinyMIDI）：C = ストレート、C# = 短点、D = 長点；Windows\nと Linux（「audio」グループ）、Mac は非対応。キーはクライアントにあり、打鍵のタイミングをサーバーに送り、サーバーは\nCW キーの固定遅延で再生します。Web ページでは：設定 › CW キー（キーボード；MIDI は Chrome/Edge）。
+Tasto MIDI (Vail in modo MIDI, TinyMIDI): nota Do = verticale, Do# = punto, Re = linea	MIDI キー（MIDI モードの Vail、TinyMIDI）：ノート C = ストレート、C# = 短点、D = 長点
+Tasto MIDI non disponibile: 	MIDI キーを使えません： 
+Tasto su linea DTR	DTR 線で打鍵
+Tasto su linea RTS	RTS 線で打鍵
+tasto su porta seriale	シリアルポートで打鍵
+Tasto USB in modo tastiera (VBand, Vail): Ctrl sinistro = punto, Ctrl destro = linea	キーボードモードの USB キー（VBand、Vail）：左 Ctrl = 短点、右 Ctrl = 長点
+Tasto verticale	ストレートキー
+Tavolozze di SkyRoof (VE3NEA) o quella originale; valgono anche per il panadapter.	SkyRoof（VE3NEA）のパレットまたは元のパレット；panadapter にも適用されます。
+TCI (ExpertSDR, Thetis e altri SDR)	TCI（ExpertSDR、Thetis などの SDR）
+TCI non collegato	TCI 未接続
+TCI · audio della radio	TCI · 無線機の音声
+TCI · flusso IQ	TCI · IQ ストリーム
+TCI: collegamento in corso	TCI：接続中
+Tempo massimo (da 30 a 600 s): conta le trasmissioni comandate dal programma (PTT, messaggi, tasto CW su linea seriale, programmi digitali); allo scadere il PTT si toglie e resta tolto finché l'operatore non lo rilascia. Precedenza: se la radio trasmette senza che il programma l'abbia comandata (microfono o PTT della radio), o se si preme il PTT di questo programma sul server, la trasmissione del client si blocca per i minuti scelti (da 1 a 30); funziona con le radio che dicono via CAT quando sono in trasmissione. Il blocco si toglie prima con un clic sulla riga sotto il PTT.	最大時間（30 〜 600 秒）：プログラムがオンにした送信（PTT、メッセージ、シリアル線の CW キー、デジタルソフト）を数えます；時間が来ると PTT が解除され、オペレーターが離すまで解除されたままです。優先：プログラムがオンにしていないのに無線機が送信した場合（無線機のマイクや PTT）、またはサーバーでこのプログラムの PTT が押された場合、クライアントの送信は選んだ分数（1 〜 30）ブロックされます；送信中を CAT で通知する無線機で動作します。PTT の下の行をクリックすると早めに解除できます。
+Tempo massimo di trasmissione (	最大送信時間（
+Tempo massimo di trasmissione raggiunto: rilascia il PTT per trasmettere di nuovo.	最大送信時間に達しました：再び送信するには PTT を離してください。
+Tempo massimo di trasmissione, blocco dei cambi di frequenza in trasmissione, precedenza a chi è alla radio e solo ascolto si impostano sul server: valgono per tutti i client.	最大送信時間、送信中の周波数変更のブロック、無線機のそばの人の優先、受信のみはサーバーで設定します：全クライアントに適用されます。
+Tempo massimo di una trasmissione	1 回の送信の最大時間
+tentativo 	回 
+tenuta dello squelch	スケルチのホールド時間
+Testo da trasmettere	送信するテキスト
+Togli accesso	アクセスを取り消す
+Togli dall'elenco	リストから削除
+Togli il mute da solo	ミュートを自動解除
+Togli mute	ミュートを解除
+Toglie i blocchi del firewall di Windows per questo programma (anche quelli creati premendo «Annulla» alla prima richiesta di Windows) e consente le connessioni in arrivo su tutte le reti. Chiede la conferma di amministratore.	このプログラムに対する Windows ファイアウォールのブロック（Windows の最初の質問で「キャンセル」を押したことによるものを含む）を削除し、すべてのネットワークで着信接続を許可します。管理者の確認を求めます。
+Tolgo il blocco della trasmissione remota? Il client potrà trasmettere subito.	リモート送信のブロックを解除しますか？クライアントはすぐに送信できるようになります。
+Tolgo l'accesso a «	アクセスを取り消します «
+Tolgo «	削除します «
+Tono di ascolto qui (al pitch CW del programma)	ここでモニター音（プログラムの CW ピッチで）
+Trasmissione bloccata per ROS alto: testo CW non inviato	SWR が高いため送信ブロック中：CW テキストは送信されません
+Trasmissione bloccata: ROS 	送信ブロック中：SWR 
+trasmissione dalla radio	無線機からの送信
+Trasmissione del client bloccata per 	クライアントの送信をブロック、期間 
+Trasmissione non permessa: 	送信は許可されていません： 
+Trasmissione sbloccata.	送信のロックを解除しました。
+Trasmissione sbloccata: controlla antenna e cavi prima di trasmettere	送信のロックを解除しました：送信前にアンテナとケーブルを確認してください
+Troppi codici sbagliati (	コードの誤りが多すぎます（
+Troppi tentativi sbagliati: riprova tra qualche minuto.	誤った試行が多すぎます：数分後に再試行してください。
+Trovata su 	検出場所： 
+Trovati 	検出 
+trovato il router giusto con UPnP · IP esterno dichiarato: 	UPnP で正しいルーターを見つけました · 通知された外部 IP： 
+Trovato un cavo virtuale: funziona in semi-duplex (ricezione e trasmissione si alternano sullo stesso cavo).	仮想ケーブルが 1 本だけ見つかりました：半二重で動作します（受信と送信が同じケーブルを交互に使用）。
+TX e RX su VFO A	TX と RX は VFO A
+TX · audio inviato	TX · 送信音声
+TX · MESSAGGIO	TX · メッセージ
+UDP bloccato o STUN non raggiungibile	UDP がブロックされているか STUN に到達できません
+ULTIMI QSO	最近の QSO
+Un client in solo ascolto non può cambiare la protezione ROS.	受信のみのクライアントは SWR 保護を変更できません。
+Un client in solo ascolto non può chiedere lo scambio dei ruoli.	受信のみのクライアントは役割の交換を求められません。
+Un client in solo ascolto non può sbloccare la trasmissione.	受信のみのクライアントは送信のロックを解除できません。
+UPnP attivo (	UPnP 有効（
+UPnP attivo sul router (	ルーターで UPnP 有効（
+UPnP da un apparecchio della rete (	ネットワーク上の機器からの UPnP（
+UPNP E LED\nAll'avvio (server e client) una finestra dice se il router ha UPnP attivo e, se manca, la causa probabile e cosa\nfare. Il LED «UPnP» in alto è verde lampeggiante finché il router risponde (controllo ogni 60 s), rosso se manca,\ngrigio durante la ricerca. Clic sul LED per riaprire la finestra.	UPNP とランプ\n起動時（サーバーとクライアント）に、ルーターで UPnP が有効かどうか、ない場合は考えられる原因と\n対処法をウィンドウで表示します。上部の「UPnP」ランプはルーターが応答している間緑に点滅し（60 秒ごとに確認）、ないと赤、\n検索中は灰色です。ランプをクリックするとウィンドウを再び開きます。
+UPnP era attivo ma il router ha smesso di rispondere.\n\n	UPnP は有効でしたが、ルーターが応答しなくなりました。\n\n
+UPnP non disponibile · 	UPnP を使えません · 
+UPnP non disponibile: 	UPnP を使えません： 
+UPnP non risponde: provo NAT-PMP	UPnP が応答しません：NAT-PMP を試します
+UPnP non trovato sul router (	ルーターに UPnP が見つかりません（
+UPnP non trovato sul router: clic per i dettagli	ルーターに UPnP が見つかりません：クリックで詳細
+UPnP solo su un altro apparecchio della rete (	UPnP はネットワーク上の別の機器にのみあります（
+UPnP sul router: ricerca in corso	ルーターの UPnP：検索中
+UPnP: ricerca in corso	UPnP：検索中
+UPnP: tentativo 	UPnP：試行 
+Usa programmi digitali (WSJT-X, JTDX, JS8Call, fldigi…) con questo client	このクライアントでデジタルソフト（WSJT-X、JTDX、JS8Call、fldigi…）を使う
+Usa queste porte	これらのポートを使う
+Usa un rigctld esterno già avviato	すでに動作中の外部 rigctld を使う
+Uscita: verso l'ingresso TX della radio	出力：無線機の TX 入力へ
+Utente	ユーザー
+utente	ユーザー
+Vai	移動
+Variabili: {MYCALL} mio nominativo · {CALL} corrispondente · {NR} numero progressivo · {RST} rapporto. Prova = ascolto in sidetone locale, senza trasmettere. In trasmissione il testo è inviato con il keyer interno della radio (send_morse).	変数：{MYCALL} 自局コールサイン · {CALL} 相手局 · {NR} シリアル番号 · {RST} レポート。試聴 = 送信せずにローカルのモニター音で聴く。送信時はテキストを無線機内蔵キーヤーで送ります（send_morse）。
+Velocità	速度
+velocità	速度
+Velocità RX	RX 速度
+Velocità TX	TX 速度
+Verde	緑
+verde	緑
+verifico IPv4 / IPv6…	IPv4 / IPv6 を確認中…
+versione non supportata	未対応のバージョン
+VERSIONI COMPATIBILI\nServer e client devono avere versioni dello stesso «protocollo». La versione di questo PC è nella finestra «Informazioni e licenze».\n  Versioni          Protocollo   Compatibili con\n  0.1.0 – 0.1.3     1            solo 0.1.x\n  0.2.0 – 0.2.8     2            tutte le 0.2.x\n  0.3.0 - 0.4.0     3            solo 0.3.x (numero a 10 cifre, codice fisso, più client, sicurezza TX, panadapter; 0.3.1 browser;\n                                 0.3.2 aggiornamenti automatici)\nDentro la serie 0.2 alcune funzioni servono su tutti e due i PC:\n  scelta delle schede audio del server dal client ......... 0.2.1 o successiva\n  server senza UPnP e collegamento sulla rete locale ...... 0.2.2 o successiva\n  scambio della versione e controllo automatico ........... 0.2.3 o successiva\n  porte in uscita del client comunicate al server ......... 0.2.4 o successiva\n  protezione ROS (avviso e blocco della trasmissione) ..... 0.2.4 o successiva\n  CAT e audio del server via TCI ......................... 0.2.5 sul server\n  ciclo delle porte anche nell'abbinamento ............... 0.2.7 su entrambi i PC\n  numero a 10 cifre ed elenco dei server sul client ....... 0.3.0 su entrambi i PC\n  più client sul server e codice fisso del server ......... 0.3.0 su entrambi i PC\n  sicurezza in trasmissione, comandi radio, panadapter .... 0.3.0 su entrambi i PC\n  accesso dal browser (pagina web HTTPS) .................. 0.3.1 sul server\n  aggiornamenti automatici ............................... 0.3.2 su ciascun PC (ognuno si aggiorna per sé)\nDalla 0.2.3 i due PC si scambiano la versione (sul broker MQTT durante l'abbinamento e all'inizio di ogni\ncollegamento). Se il protocollo è diverso l'abbinamento si ferma e compare una finestra; se l'altro PC è\npiù vecchio compare un avviso. La versione dell'altro PC si vede nella riga della sua rete.	互換バージョン\nサーバーとクライアントは同じ「プロトコル」のバージョンである必要があります。このコンピューターのバージョンは「情報とライセンス」ウィンドウにあります。\n  バージョン        プロトコル   互換性\n  0.1.0 – 0.1.3     1            0.1.x のみ\n  0.2.0 – 0.2.8     2            すべての 0.2.x\n  0.3.0 - 0.4.0     3            0.3.x のみ（10 桁の番号、固定コード、複数クライアント、送信の安全、panadapter；0.3.1 ブラウザ；\n                                 0.3.2 自動更新）\n0.2 系では一部の機能に両方のコンピューターの対応が必要です：\n  クライアントからサーバーのサウンドカード選択 ... 0.2.1 以降\n  UPnP なしのサーバーと LAN 接続 ................. 0.2.2 以降\n  バージョン交換と自動確認 ....................... 0.2.3 以降\n  クライアントの送信ポートをサーバーに通知 ....... 0.2.4 以降\n  SWR 保護（警告と送信ブロック） .................. 0.2.4 以降\n  サーバーの CAT と音声を TCI 経由で ............... サーバーで 0.2.5\n  ペアリング時もポート巡回 ....................... 両方で 0.2.7\n  10 桁の番号とクライアントのサーバーリスト ....... 両方で 0.3.0\n  サーバーの複数クライアントと固定コード ......... 両方で 0.3.0\n  送信の安全、無線機コマンド、panadapter ........... 両方で 0.3.0\n  ブラウザアクセス（HTTPS Web ページ） .............. サーバーで 0.3.1\n  自動更新 ....................................... 各コンピューターで 0.3.2（それぞれが自身を更新）\n0.2.3 以降、2 台のコンピューターはバージョンを交換します（ペアリング時と各接続の開始時に MQTT broker 経由）。\nプロトコルが違うとペアリングは止まりウィンドウが表示されます；もう一方のコンピューターが\n古い場合は警告が表示されます。もう一方のコンピューターのバージョンはそのネットワーク行に表示されます。
+Versioni non compatibili	バージョンに互換性がありません
+verso il programma: 	プログラムへ： 
+Viola	紫
+viola	紫
+virtuale	仮想
+VOICE KEYER · 8 messaggi WAV	ボイスキーヤー · WAV メッセージ 8 個
+Vol. ingr.	入力音量
+Vol. usc.	出力音量
+VOX (nessun comando)	VOX（コマンドなし）
+VOX (si accende solo con il pulsante «VOX» accanto al PTT del client, ed è spento a ogni avvio): soglia in dBFS sul microfono (più bassa = più sensibile, di solito tra -40 e -25) e tenuta in millisecondi dopo l'ultima parola. Serve la cuffia: con l'altoparlante il VOX si accenderebbe con l'audio della radio (il programma prova a riconoscerlo e lo ignora). Opus: banda dell'audio compresso in ciascun verso; 16 kbit/s va bene quasi sempre, 8 kbit/s per il telefono in giro, 24-32 per la musica dei net.	VOX（クライアントの PTT の隣の「VOX」ボタンでのみ有効になり、起動のたびにオフ）：マイクのしきい値（dBFS、低いほど敏感、通常 -40 〜 -25）と、最後の言葉の後のホールド時間（ミリ秒）。ヘッドホンが必要です：スピーカーだと無線機の音声で VOX がオンになります（プログラムはそれを認識して無視しようとします）。Opus：各方向の圧縮音声の帯域；16 kbit/s でほぼ十分、移動中のスマートフォンには 8 kbit/s、ラウンド QSO で音楽を流すなら 24-32。
+VOX, SQUELCH VOCALE E REGISTRAZIONE	VOX、音声スケルチ、録音
+VOX: soglia	VOX：しきい値
+Vuoi chiedere al peer di invertire i ruoli? Il server diventerà client e viceversa.	相手局に役割の交換を求めますか？サーバーがクライアントに、クライアントがサーバーになります。
+WEB porta 	WEB ポート 
+Windows nega l'accesso al microfono: sbloccalo in Impostazioni › Privacy › Microfono sul server.	Windows がマイクへのアクセスを拒否しています：サーバーで 設定 › プライバシー › マイク から許可してください。
+WinKeyer non avviato: 	WinKeyer が開始されませんでした： 
+WINKEYER PER I PROGRAMMI DI LOG (CLIENT)	ログソフト用 WINKEYER（クライアント）
+WinKeyer per i programmi di log (N1MM, DXLog, TR4W, Win-Test, QLog…): il CW che mandano parte dalla radio	ログソフト用 WinKeyer（N1MM、DXLog、TR4W、Win-Test、QLog…）：それらが送る CW が無線機から送出されます
+«Aggiorna adesso» la installa e riavvia il programma.	「今すぐ更新」でインストールしてプログラムを再起動します。
+«Porta al pitch» sposta il VFO A perché questo segnale cada sul pitch del decodificatore principale.	「ピッチへ」で VFO A を動かし、この信号がメインデコーダーのピッチに来るようにします。
+«virtuale» crea una porta seriale finta: nel programma di log indica come porta del WinKeyer il percorso «winkeyer» nella cartella delle impostazioni (	「仮想」は模擬シリアルポートを作ります：ログソフトで WinKeyer ポートとして設定フォルダー内のパス「winkeyer」を指定してください（
+»  · Esc interrompe	»  · Esc で中断
+» dall'elenco e cancello la sua chiave? Per usarlo di nuovo servirà un nuovo numero di abbinamento.	» をリストから削除して鍵を消去しますか？再び使うには新しいペアリング番号が必要です。
+» e come PTT «CAT». Non serve la porta seriale. La password resta cifrata su questo PC.	» を、PTT は「CAT」を選んでください。シリアルポートは不要です。パスワードはこのコンピューターに暗号化して保存されます。
+» e mi collego a «	» から切断し、接続先 «
+» non si legge: abbinalo di nuovo.	» を読み取れません：再ペアリングしてください。
+», uscita «	»、出力 «
+»? Cancello la sua chiave: non potrà più collegarsi	»？鍵を削除します：もう接続できなくなります
+È disponibile IP-TRX-CTRL 	入手可能：IP-TRX-CTRL 
+■ Ferma	■ 停止
+▶ inviato · ◀ ricevuto	▶ 送信 · ◀ 受信
+● Registra	● 録音
+Lingua dell'interfaccia. Le scritte non ancora tradotte si vedono in inglese (in italiano per l'inglese). Cambia al riavvio del programma.	インターフェースの言語。まだ翻訳されていないテキストは英語で表示されます。変更はプログラムの再起動後に有効になります。
+Ingr.	入力
+Porta 	ポート 
+Motivo: 	理由： 
+Stato: 	状態： 
+Nominativo: 	コールサイン： 
+Memoria: 	メモリー： 

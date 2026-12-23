@@ -228,6 +228,7 @@ namespace IpTrxCtrl.UI
                 TextWrapping = TextWrapping.Wrap,
                 LineHeight = 24
             };
+            Lang.NonTradurre(_out);   // 0.6.0: testo decodificato, non si traduce
             var box = new Border
             {
                 Height = 170,

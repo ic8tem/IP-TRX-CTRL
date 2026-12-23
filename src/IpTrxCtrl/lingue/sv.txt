@@ -1,0 +1,1133 @@
+# IP-TRX-CTRL - Svenska (sv) translation of the user interface. UTF-8. Same method as YA-NEC.
+# One entry per line: <Italian key><TAB><translation>. Keys are listed in chiavi.txt (same folder).
+# In both columns the two characters \n mean a line break. Keep the placeholders {MYCALL}, {CALL}, {NR}, {RST}.
+# Keys that start or end with a space or punctuation are pieces of longer sentences: keep those spaces.
+# Lines starting with # are comments. Missing entries are shown in English.
+\n\nIn alternativa: attivare UPnP sul router principale, mettere in DMZ il PC 	\n\nAlternativt: aktivera UPnP i huvudroutern, placera den här datorn i DMZ 
+\n\nPorte da aprire sul router principale verso questo PC (	\n\nPortar att vidarebefordra i huvudroutern till den här datorn (
+\n\nQueste porte cambiano a ogni avvio: per inoltrarle a mano scegline due fisse in Impostazioni › PORTE APERTE SUL ROUTER.	\n\nDe här portarna ändras vid varje start: för att vidarebefordra dem för hand, välj två fasta i Inställningar › PORTAR ÖPPNADE I ROUTERN.
+\n\nSono le porte che hai scelto: controlla che l'inoltro sul router punti a questo PC.	\n\nDet här är portarna du valde: kontrollera att vidarebefordran i routern pekar på den här datorn.
+\nIP pubblico 	\nOffentlig IP 
+\nRete di questo PC: 	\nDen här datorns nät: 
+  (si gestisce nelle Impostazioni)	  (hanteras i Inställningar)
+  HELLO cifrato	  krypterad HELLO
+  · in coda: 	  · i kö: 
+ (aperte anche con UPnP)	 (öppnade även med UPnP)
+ (atteso: il server ha verificato che da internet non si entra)	 (väntat: servern har kontrollerat att ingen kommer in från internet)
+ (funziona con DMZ, inoltro manuale sul router o sulla stessa rete locale)	 (fungerar med DMZ, manuell vidarebefordran i routern eller i samma lokala nät)
+ (inoltro manuale sul router)	 (manuell vidarebefordran i routern)
+ (molti router non permettono di rientrare dal proprio IP pubblico)	 (många routrar tillåter inte att man kommer tillbaka in via sin egen offentliga IP)
+ (normale se questo PC non è sulla rete di casa del server)	 (normalt om den här datorn inte är på serverns hemnät)
+ (pedale / tasto) non apribile: 	 (pedal / nyckel) kan inte öppnas: 
+ (porta del PC 	 (datorns port 
+ (prima 	 (tidigare 
+ (protocollo 	 (protokoll 
+ (questa è la 	 (det här är 
+ (serve DMZ o inoltro manuale)	 (kräver DMZ eller manuell vidarebefordran)
+ (soglia di blocco 	 (spärrgräns 
+ (sorgente 	 (källa 
+ (spesso è l'IP condiviso dell'operatore, CGNAT).	 (ofta operatörens delade IP, CGNAT).
+ (tentativo 	 (försök 
+ (una porta nuova per lato a ogni giro)…	 (en ny port på varje sida varje varv)…
+ (vale in rete locale, con DMZ o inoltro manuale)	 (gäller i lokala nätet, med DMZ eller manuell vidarebefordran)
+ (vale in rete locale, con DMZ o inoltro manuale; da fuori serve il collegamento inverso)	 (gäller i lokala nätet, med DMZ eller manuell vidarebefordran; utifrån krävs den omvända anslutningen)
+ aperta sul router	 öppen i routern
+ aperta sul router con 	 öppen i routern med 
+ aperta sul router verso la porta 	 öppen i routern mot port 
+ broker ok	 broker OK
+ broker. Impronta del certificato: 	 broker. Certifikatets fingeravtryck: 
+ caratteri, come nel menu della radio (Icom Network User 16, Kenwood KNS 32).	 tecken, som i radions meny (Icom Network User 16, Kenwood KNS 32).
+ CAT tramite rigctld con il modello Hamlib scelto sopra (vuoto: quello della radio riconosciuta). Salva, riapri le Impostazioni e come scheda audio del server scegli «	 CAT via rigctld med Hamlib-modellen vald ovan (tomt: den igenkända radions). Spara, öppna Inställningar igen och välj som serverns ljudkort «
+ cavi virtuali: usa un cavo per direzione.	 virtuella kablar: använd en kabel per riktning.
+ chiede di invertire i ruoli. Accetti?	 ber att få byta roller. Godkänner du?
+ chiusa sul router	 stängd i routern
+ cifre, o 	 siffror, eller 
+ client abbinati	 parkopplade klienter
+ collegato	 ansluten
+ collegato con TLS (certificato verificato)	 ansluten med TLS (certifikat kontrollerat)
+ collegato, attendo lo stato della radio	 ansluten, väntar på radions status
+ con 	 med 
+ con il protocollo UDP di WSJT-X (GridTracker, JTAlert, Log4OM, N1MM…). Si cambia in Impostazioni › REGISTRO DEI QSO.	 med WSJT-X:s UDP-protokoll (GridTracker, JTAlert, Log4OM, N1MM…). Ändras i Inställningar › QSO-LOGG.
+ con passo 	 med steg 
+ dal server (sparisce per tutti i client)?	 från servern (försvinner för alla klienter)?
+ del client	 klientens
+ del PC	 datorns
+ del server precedente, salto	 den förra serverns, hoppar över
+ diverso da quello visto da internet: CGNAT o doppio NAT	 annan än den som syns från internet: CGNAT eller dubbel NAT
+ e altri 	 och andra 
+ e fermato messaggi WAV e CW: la radio non trasmette finché non sblocchi.\n\n	 och stoppat WAV-meddelanden och CW: radion sänder inte förrän du låser upp.\n\n
+ e viene scollegato subito	 och kopplas bort direkt
+ giri né il server né il client hanno aperto una porta raggiungibile	 varv har varken servern eller klienten öppnat en nåbar port
+ Hz, ricampionato a 	 Hz, omsamplat till 
+ Il CAT passa da rigctld con il modello Hamlib della radio (scelto qui o riconosciuto dall'indirizzo CI-V), l'audio della radio arriva al microfono e all'altoparlante di questo PC, PTT e CW via CAT, panadapter dallo scopio della radio. La password resta cifrata su questo PC.	 CAT går via rigctld med radions Hamlib-modell (vald här eller igenkänd från CI-V-adressen), radions ljud kommer till den här datorns mikrofon och högtalare, PTT och CW via CAT, panadapter från radions scope. Lösenordet förblir krypterat på den här datorn.
+ in 10 minuti, ultimo: 	 på 10 minuter, senast: 
+ in rete (	 i nätet (
+ in uso	 upptagen
+ kHz (torna all'ultima frequenza usata sulla banda)	 kHz (går tillbaka till den senast använda frekvensen på bandet)
+ NON aperta sul router	 INTE öppen i routern
+ non apribile o chiusa: 	 kan inte öppnas eller är stängd: 
+ non apribile: 	 kan inte öppnas: 
+ non raggiungibile da internet: provo la successiva	 inte nåbar från internet: jag provar nästa
+ non raggiungibile: 	 inte nåbar: 
+ non riuscita: 	 misslyckades: 
+ non riuscito: 	 misslyckades: 
+ non è raggiungibile da internet; la tengo per la rete locale	 är inte nåbar från internet; jag behåller den för det lokala nätet
+ occupata (	 upptagen (
+ per il codice fisso del server.	 för serverns fasta kod.
+ perso dopo 12 tentativi	 förlorad efter 12 försök
+ programma/i collegato/i	 program anslutna
+ pronta	 klar
+ QSO. Il file ADIF va bene per LoTW (TQSL), QRZ, Club Log e gli altri programmi di log.	 QSO. ADIF-filen passar för LoTW (TQSL), QRZ, Club Log och andra loggprogram.
+ Ricorda di aggiornare anche l'altro PC.	 Kom ihåg att uppdatera den andra datorn också.
+ rifiutata dal router (	 avvisad av routern (
+ s): ho tolto il PTT. Rilascialo e premilo di nuovo per trasmettere ancora.	 s): jag släppte PTT. Släpp den och tryck igen för att sända igen.
+ sulla porta del CAT: lo comanda rigctld	 på CAT-porten: rigctld styr den
+ tasti già usati da altri programmi	 tangenter redan använda av andra program
+ tasti non registrati	 tangenter inte registrerade
+ TCP (controllo)	 TCP (styrning)
+ TCP (controllo)\n• 	 TCP (styrning)\n• 
+ TCP e UDP (audio)	 TCP och UDP (ljud)
+ tentativi	 försök
+ usa la 	 använder 
+ usa la versione 	 använder version 
+ usa una versione precedente alla 0.2.3: funziona, ma non dice la sua versione. 	 använder en version äldre än 0.2.3: den fungerar, men anger inte sin version. 
+ · abbinato il 	 · parkopplad den 
+ · aperte con PCP	 · öppnade med PCP
+ · ascoltano 	 · lyssnar: 
+ · audio cifrato AES-256	 · AES-256-krypterat ljud
+ · audio LPCM 16 bit a 	 · LPCM-ljud 16 bitar med 
+ · client del server di 	 · klient till servern hos 
+ · client diretto alla radio 	 · direkt klient till radion 
+ · Codice di accesso: 	 · Åtkomstkod: 
+ · coincide	 · stämmer
+ · COLLEGAMENTO DIRETTO	 · DIREKT ANSLUTNING
+ · collegamento diretto	 · direkt anslutning
+ · collegamento inverso sulla porta 	 · omvänd anslutning på port 
+ · collegamento inverso sulle porte del client 	 · omvänd anslutning på klientens portar 
+ · COLLEGATO ORA	 · ANSLUTEN NU
+ · compatibili	 · kompatibla
+ · controllato ogni 60 s	 · kontrolleras var 60:e s
+ · da internet NON raggiungibili: controlla l'inoltro sul router verso 	 · INTE nåbara från internet: kontrollera vidarebefordran i routern till 
+ · dal programma: 	 · från programmet: 
+ · dalla sua rete escono solo le porte 	 · från dess nät går bara de här portarna ut: 
+ · Esc interrompe	 · Esc avbryter
+ · frequenze RX 	 · RX-frekvenser 
+ · in ascolto: 	 · lyssnar på: 
+ · IN USO	 · ANVÄNDS
+ · indirizzo 	 · adress 
+ · IP esterno 	 · extern IP 
+ · IP esterno dichiarato dal router: 	 · extern IP angiven av routern: 
+ · la sua rete fa uscire solo le porte 	 · dess nät släpper bara ut de här portarna: 
+ · le comunico al broker MQTT	 · jag meddelar dem till MQTT-brokern
+ · massimo 	 · högst 
+ · modello non riconosciuto	 · modell inte igenkänd
+ · NON coincide con quello del router: probabile CGNAT o doppio NAT	 · stämmer INTE med routerns: troligen CGNAT eller dubbel NAT
+ · offset: passo 	 · förskjutning: steg 
+ · PCP non riuscito: firewall IPv6 da aprire a mano	 · PCP misslyckades: IPv6-brandväggen måste öppnas för hand
+ · porte 	 · portar 
+ · porte NON raggiungibili da internet	 · portar INTE nåbara från internet
+ · profilo 	 · profil 
+ · QSO iniziato alle 	 · QSO påbörjat kl. 
+ · raggiungibili da internet	 · nåbara från internet
+ · rete locale 	 · lokalt nät 
+ · server: la radio è collegata qui · audio cifrato AES-256	 · server: radion är ansluten här · AES-256-krypterat ljud
+ · SOLO ASCOLTO	 · ENDAST LYSSNING
+ · tu sei in solo ascolto	 · du lyssnar bara
+ · uguale a quello del server: siete sulla stessa rete, provo prima la rete locale	 · samma som serverns: ni är på samma nät, jag provar det lokala nätet först
+ · ultimo uso 	 · senast använd 
+ · verifica da internet: 	 · kontroll från internet: 
+ · versione 	 · version 
+ è aperta sul router ma non è raggiungibile da internet: la chiudo e ne provo un'altra (	 är öppen i routern men inte nåbar från internet: jag stänger den och provar en annan (
+ è chiusa)	 är stängd)
+ è pronta: si installa da sola e il programma si riavvia appena finisce la sessione.	 är klar: den installeras av sig själv och programmet startar om så fort sessionen slutar.
+ è raggiungibile da internet	 är nåbar från internet
+ è raggiungibile: ora è la porta di controllo del server (la 	 är nåbar: den är nu serverns styrport (den 
+ → il PC server scarta le connessioni: quasi certamente il firewall di Windows sul server (Impostazioni › Rete › «Consenti nel firewall»)	 → serverdatorn kastar anslutningarna: nästan säkert Windows-brandväggen på servern (Inställningar › Nät › «Tillåt i brandväggen»)
+(file assente)\n	(filen saknas)\n
+(nessuna radio)	(ingen radio)
+(nessuna)	(ingen)
+(non leggibile: 	(oläslig: 
+(protezione disattivata 	(skyddet avstängt 
+(stessa porta del CAT)	(samma port som CAT)
+(stessa porta del PTT)	(samma port som PTT)
+(… solo l'ultima parte: 	(… bara sista delen: 
+) al tentativo 	) vid försök 
+) non è scrivibile con il tuo utente: installa la versione nuova a mano	) är inte skrivbar för din användare: installera den nya versionen för hand
+) · Ctrl+Alt+F1..F8 da altri programmi · Esc interrompe	) · Ctrl+Alt+F1..F8 från andra program · Esc avbryter
+) · IP esterno 	) · extern IP 
+) · le comunico al broker MQTT	) · jag meddelar dem till MQTT-brokern
+) · senza server	) · utan server
+), non dal router principale: non lo considero	), inte från huvudroutern: jag bortser från den
+), non il router che porta a internet: le porte aperte lì non arrivano da fuori. Cerco un altro router UPnP…	), inte routern mot internet: portar öppnade där når inte in utifrån. Jag letar efter en annan UPnP-router…
+), non sul router principale	), inte i huvudroutern
+), questo PC la 	), den här datorn 
+): abbinamenti e accessi dal browser sospesi per 15 minuti. I client già abbinati si collegano normalmente.	): parkoppling och åtkomst via webbläsaren spärrade i 15 minuter. Redan parkopplade klienter ansluter som vanligt.
+): chiudi ARCP-890 o un altro programma KNS; il CAT funziona, l'audio no	): stäng ARCP-890 eller ett annat KNS-program; CAT fungerar, ljudet inte
+): chiudi l'altro programma TCI o cambia porta	): stäng det andra TCI-programmet eller byt port
+): chiudi l'altro rigctld o cambia porta	): stäng den andra rigctld eller byt port
+): la trasmissione remota è bloccata per 	): fjärrsändning är spärrad i 
+): le chiedo al router come porte esterne	): jag begär dem av routern som externa portar
+): nessuna risposta	): inget svar
+): restano quelle di prima.	): de tidigare blir kvar.
+): se è una VPN, spegnila e riavvia il programma.	): om det är ett VPN, stäng av det och starta om programmet.
+): visto come 	): sedd som 
+, audio TCP e UDP 	, ljud TCP och UDP 
+, audio TCP/UDP 	, ljud TCP/UDP 
+, audio UDP 	, ljud UDP 
+, da −50 a +50 kHz, rotella del mouse = un passo	, från −50 till +50 kHz, mushjul = ett steg
+, di altre sessioni 	, från andra sessioner 
+, doppioni 	, dubbletter 
+, identificativo 	, identitet 
+, in ritardo 	, försenade 
+, internet non raggiungibile)	, internet inte nåbart)
+, inviati 	, skickade 
+, oppure attivare UPnP sul router del client (allora apre le porte il client).\n\nDalla stessa rete locale il collegamento funziona comunque.	, eller aktivera UPnP i klientens router (då öppnar klienten portarna).\n\nFrån samma lokala nät fungerar anslutningen ändå.
+, pronto 	, klar 
+, PTT spostato su 	, PTT flyttad till 
+, verso questo PC 	, till den här datorn 
+. Attiva l'UPnP sul router principale (di solito 192.168.1.1 o 192.168.0.1), oppure scegli due porte in Impostazioni › PORTE APERTE SUL ROUTER e inoltrale a mano	. Aktivera UPnP i huvudroutern (oftast 192.168.1.1 eller 192.168.0.1), eller välj två portar i Inställningar › PORTAR ÖPPNADE I ROUTERN och vidarebefordra dem för hand
+. Clic sulla barra del ROS per sbloccare.	. Klicka på SWR-stapeln för att låsa upp.
+. Indirizzi: 	. Adresser: 
+. Per farlo rientrare servirà un nuovo abbinamento.	. För att släppa in den igen krävs en ny parkoppling.
+. Pubblicati su 	. Publicerad på 
+. Quando si scollega, il primo che si ricollega prende la radio.	. När den kopplar ner tar den första som ansluter igen över radion.
+. Riprovo da solo tra 30 secondi.	. Jag försöker igen själv om 30 sekunder.
+. Riprovo più tardi, oppure scaricalo dalla pagina.	. Jag försöker igen senare, eller ladda ner den från sidan.
+. Scaricala dalla pagina delle release.	. Ladda ner den från versionssidan.
+. Tabella delle versioni compatibili: Aiuto › Versioni compatibili.	. Tabell över kompatibla versioner: Hjälp › Kompatibla versioner.
+/2 senza risposta, riprovo	/2 utan svar, försöker igen
+/3: router non trovato (	/3: routern hittades inte (
+0,1 kHz in CW	0,1 kHz i CW
+0.2.2 o precedente	0.2.2 eller äldre
+1 kHz in fonia	1 kHz i telefoni
+: aggiunto ai candidati	: tillagd bland kandidaterna
+: avvio…	: startar…
+: c'è un operatore alla radio. Clic qui per togliere il blocco.	: det finns en operatör vid radion. Klicka här för att ta bort spärren.
+: chiusura non riuscita (	: stängning misslyckades (
+: doppio NAT (davanti c'è un altro router)	: dubbel NAT (det finns en till router framför)
+: funziona, ma mancano alcune funzioni nuove. Conviene aggiornarlo alla 	: fungerar, men några nya funktioner saknas. Bäst att uppdatera till 
+: già usata da un altro programma di questo PC, torno alle porte automatiche	: används redan av ett annat program på den här datorn, går tillbaka till automatiska portar
+: il programma può aprire da solo le porte. IP esterno dichiarato dal router: 	: programmet kan öppna portarna själv. Extern IP angiven av routern: 
+: il router non apre porte, uso la porta del PC 	: routern öppnar inga portar, jag använder datorns port 
+: il router non risponde	: routern svarar inte
+: il router rifiuta tutte le porte	: routern avvisar alla portar
+: IP condiviso dell'operatore (CGNAT)	: operatörens delade IP (CGNAT)
+: la porta 	: port 
+: macro vuota (usa il pulsante Macro…)	: tomt makro (använd knappen Makro…)
+: nessun dato della cascata (controlla porta, velocità, indirizzo e che la porta sia impostata come CI-V)	: inga vattenfallsdata (kontrollera port, hastighet, adress och att porten är inställd som CI-V)
+: nessun dato della cascata, la riaccendo	: inga vattenfallsdata, jag slår på det igen
+: nessun file assegnato (usa il pulsante File WAV…)	: ingen fil tilldelad (använd knappen WAV-filer…)
+: nessun router UPnP, porta non aperta	: ingen UPnP-router, porten inte öppnad
+: nessuna in questo momento. Scegli due porte qui sopra (per esempio 47001 e 47002) e inoltrale sul router verso 	: inga just nu. Välj två portar här ovanför (till exempel 47001 och 47002) och vidarebefordra dem i routern till 
+: nessuna porta aperta dopo 	: ingen port öppnad efter 
+: nome non risolto	: namnet kunde inte slås upp
+: non disponibile con questa radio (o non ancora letto)	: inte tillgängligt med den här radion (eller inte läst än)
+: panadapter in rete non ancora disponibile	: nätverkspanadapter inte tillgänglig än
+: porta 	: port 
+: porta esterna 	: extern port 
+: porta TCP 	: TCP-port 
+: porta UDP 	: UDP-port 
+: propongo le mie porte	: jag föreslår mina portar
+: provo con 	: jag provar 
+: provo una sola porta (le altre sarebbero bloccate allo stesso modo)	: jag provar bara en port (de andra skulle spärras på samma sätt)
+: riconosciuta come 	: igenkänd som 
+: rilascia il PTT e riprova.	: släpp PTT och försök igen.
+: ripetitore o nodo mesh in modo router, decoder, router in cascata), 	: repeater eller mesh-nod i routerläge, avkodare, routrar i kaskad), 
+: ripetitore, nodo mesh, decoder o router in cascata), quindi le porte non sono state aperte sul router giusto.	: repeater, mesh-nod, avkodare eller router i kaskad), så portarna öppnades inte i rätt router.
+: riprovo le porte	: jag provar portarna igen
+: router senza UPnP, provo la porta locale 	: router utan UPnP, jag provar den lokala porten 
+: router senza UPnP, uso la porta del PC 	: router utan UPnP, jag använder datorns port 
+: se il client non entra, si passa al ciclo delle porte con il collegamento inverso	: om klienten inte kommer in går man vidare till portcykeln med den omvända anslutningen
+: serve UPnP, DMZ o un inoltro manuale sul router di questo PC, oppure i due PC sulla stessa rete	: UPnP, DMZ eller manuell vidarebefordran i den här datorns router krävs, eller båda datorerna på samma nät
+: stesso indirizzo 	: samma adress 
+; le porte IPv6 vanno aperte a mano nel router (firewall IPv6)	; IPv6-portar måste öppnas för hand i routern (IPv6-brandvägg)
+a cono (mappatura stabile)	kon (stabil mappning)
+Abbina	Parkoppla
+Abbina un altro server	Parkoppla en annan server
+Abbina un altro server; quelli già abbinati restano nell'elenco	Parkoppla en annan server; de redan parkopplade blir kvar i listan
+Abbina un nuovo client	Parkoppla en ny klient
+Abbinamento	Parkoppling
+ABBINAMENTO (una sola volta per server)\nIl server mostra un NUMERO DI 10 CIFRE (es. 482 913 0571), valido 10 minuti e una sola volta: il client lo scrive\ne preme «Abbina». Il numero non contiene l'indirizzo del server: il client lo riceve cifrato (AES-256-GCM) dal\nbroker MQTT, quindi per abbinare serve almeno un broker raggiungibile. Il calcolo della chiave dal numero è\nvolutamente lento (qualche secondo sul client) e cambia ogni 10 minuti: provare tutti i numeri non serve.\nLa finestra mostra il dialogo con i broker MQTT e con il server: ▶ inviato, ◀ ricevuto, ✗ errore, ✓ completato.\n«Copia registro» mette il testo negli appunti.\nSERVER ABBINATI (client): ogni server abbinato resta in un elenco con la sua chiave. Nel riquadro del server della\nfinestra principale si sceglie a quale collegarsi (uno solo per volta: scegliendone un altro il collegamento in\ncorso si chiude); «Abbina nuovo…» aggiunge un server. In Impostazioni › Abbinamento si rinomina o si toglie un\nserver.\nCLIENT ABBINATI (server): anche il server tiene un elenco di client, ognuno con la sua chiave; un abbinamento nuovo\nnon toglie gli altri. Si collega un client per volta: un secondo client trova «server occupato» con il nominativo\ndi chi opera e riprova da solo ogni 30 secondi. In Impostazioni › Abbinamento si rinomina un client o gli si\ntoglie l'accesso (chiave cancellata, scollegato subito se è collegato).\nCODICE FISSO DEL SERVER: opzione delle Impostazioni (disattivata all'installazione). Un codice di 12 cifre che vale\nfinché non lo cambi: chi lo riceve si abbina quando vuole, scrivendolo al posto del numero. Comodo ma meno sicuro\ndel numero temporaneo: dallo solo a persone fidate e cambialo se è circolato troppo. Cambiarlo non toglie\nl'accesso ai client già abbinati.\nINDIRIZZI CIFRATI: l'indirizzo IP del server passa solo cifrato sui broker MQTT (abbinamento e riconnessioni) e\nnei codici di riserva; i nomi dei canali MQTT sono impronte che non rivelano nulla.	PARKOPPLING (bara en gång per server)\nServern visar ett 10-SIFFRIGT NUMMER (t.ex. 482 913 0571), giltigt i 10 minuter och bara en gång: klienten skriver in det\noch trycker på «Parkoppla». Numret innehåller inte serverns adress: klienten får den krypterad (AES-256-GCM) från\nMQTT-brokern, så för att parkoppla krävs minst en nåbar broker. Beräkningen av nyckeln från numret är\nmedvetet långsam (några sekunder på klienten) och ändras var 10:e minut: att prova alla nummer är meningslöst.\nFönstret visar dialogen med MQTT-brokrarna och med servern: ▶ skickat, ◀ mottaget, ✗ fel, ✓ klart.\n«Kopiera loggen» lägger texten i urklipp.\nPARKOPPLADE SERVRAR (klient): varje parkopplad server finns kvar i en lista med sin egen nyckel. I serverrutan i\nhuvudfönstret väljer man vilken man ansluter till (en i taget: väljer man en annan stängs den\npågående anslutningen); «Parkoppla ny…» lägger till en server. I Inställningar › Parkoppling byter man namn på eller tar bort en\nserver.\nPARKOPPLADE KLIENTER (server): även servern har en lista över klienter, var och en med sin egen nyckel; en ny parkoppling\ntar inte bort de andra. En klient ansluter i taget: en andra klient får «servern upptagen» med anropssignalen\nför den som kör och försöker igen själv var 30:e sekund. I Inställningar › Parkoppling byter man namn på en klient eller\ntar bort dess åtkomst (nyckeln raderad, frånkopplad direkt om den är ansluten).\nSERVERNS FASTA KOD: alternativ i Inställningar (avstängt vid installationen). En 12-siffrig kod som gäller\ntills du ändrar den: den som får den parkopplar när den vill genom att skriva den i stället för numret. Bekvämt men mindre säkert\nän det tillfälliga numret: ge den bara till personer du litar på och ändra den om den har spridits för mycket. Att ändra den tar inte bort\nåtkomsten för redan parkopplade klienter.\nKRYPTERADE ADRESSER: serverns IP-adress går bara krypterad via MQTT-brokrarna (parkoppling och återanslutningar) och\ni reservkoderna; namnen på MQTT-kanalerna är fingeravtryck som inte avslöjar något.
+Abbinamento completato. Da ora il collegamento è automatico.	Parkopplingen klar. Från och med nu sker anslutningen automatiskt.
+Abbinamento completato: il client è stato aggiunto all'elenco. Da ora il collegamento è automatico.	Parkopplingen klar: klienten har lagts till i listan. Från och med nu sker anslutningen automatiskt.
+Abbinamento con l'altro PC	Parkoppling med den andra datorn
+abbinamento da 	parkoppling från 
+ABBINAMENTO E REGISTRI	PARKOPPLING OCH LOGGAR
+Abbinamento in corso…	Parkoppling pågår…
+Abbinamento non riuscito dopo il ciclo delle porte (vedi il registro).	Parkopplingen misslyckades efter portcykeln (se loggen).
+abbinamento precedente	tidigare parkoppling
+Abbina…	Parkoppla…
+ACCESSO DAL BROWSER	ÅTKOMST VIA WEBBLÄSAREN
+ACCESSO DAL BROWSER (SERVER)	ÅTKOMST VIA WEBBLÄSAREN (SERVER)
+ACCESSO DAL BROWSER (server, dalla 0.3.1)\nImpostazioni › Accesso dal browser: il server serve una pagina HTTPS (porta 8443) per telefono, tablet e PC, senza\ninstallare niente. Si entra con il codice fisso del server: il codice non passa in rete (sfida e risposta).\nLa pagina «Trova il server» (Impostazioni › «Salva la pagina…», da tenere come file sul telefono o sul PC) chiede\nl'indirizzo ai broker MQTT con il codice fisso: arriva cifrato insieme all'impronta del certificato. Prova prima\nla VPN, poi la rete di casa, poi l'IP pubblico. Da fuori casa serve una VPN (Tailscale, WireGuard…) o la porta\naperta sul router; dietro CGNAT solo la VPN. La prima volta il browser avvisa del certificato fatto dal server:\nsi confronta l'impronta e si accetta (iPhone: si installa il certificato come profilo). Il browser compare\nnell'elenco dei client come «Browser»: lì si sceglie se può trasmettere. Un operatore per volta, come sempre.	ÅTKOMST VIA WEBBLÄSAREN (server, sedan 0.3.1)\nInställningar › Åtkomst via webbläsaren: servern erbjuder en HTTPS-sida (port 8443) för telefon, surfplatta och dator, utan\natt installera något. Man loggar in med serverns fasta kod: koden går inte över nätet (utmaning och svar).\nSidan «Hitta servern» (Inställningar › «Spara sidan…», att ha som fil på telefonen eller datorn) frågar\nMQTT-brokrarna efter adressen med den fasta koden: den kommer krypterad tillsammans med certifikatets fingeravtryck. Den provar först\nVPN, sedan hemnätet, sedan den offentliga IP:n. Utanför hemmet krävs ett VPN (Tailscale, WireGuard…) eller porten\nöppen i routern; bakom CGNAT bara VPN. Första gången varnar webbläsaren för certifikatet som servern har gjort:\nman jämför fingeravtrycket och godkänner (iPhone: installera certifikatet som profil). Webbläsaren syns\ni klientlistan som «Browser»: där väljer man om den får sända. En operatör i taget, som alltid.
+Accesso dal browser: pagina web HTTPS della stazione (si entra con il codice fisso)	Åtkomst via webbläsaren: stationens HTTPS-webbsida (inloggning med den fasta koden)
+accesso rifiutato (nome utente o password): riprovo	åtkomst nekad (användarnamn eller lösenord): försöker igen
+accesso rifiutato dalla radio (sessione precedente ancora aperta?): mi ricollego	åtkomst nekad av radion (förra sessionen fortfarande öppen?): ansluter igen
+accesso rifiutato, riprovo come 	åtkomst nekad, försöker igen som 
+accesso riuscito	åtkomst beviljad
+Accetta nuovi client con il codice fisso del server	Ta emot nya klienter med serverns fasta kod
+AGC: veloce, medio, lento	AGC: snabb, mellan, långsam
+Aggiorna adesso	Uppdatera nu
+AGGIORNAMENTI AUTOMATICI (dalla 0.3.2)\nSe la release è più nuova, il programma scarica il pacchetto adatto a questo PC, ne controlla dimensione e impronta\nSHA-256 e si riavvia nella versione nuova, solo quando non c'è una sessione in corso e non si trasmette: con la\nsessione aperta la versione nuova resta pronta e si installa appena finisce. Il server riparte da solo con le stesse\nimpostazioni; impostazioni, chiavi, abbinamenti e registri non si toccano.\nSi aggiornano da soli: Setup e zip di Windows, tar.gz portatili (Linux, Raspberry Pi, Alpine), AppImage,\nIP-TRX-CTRL.app sul Mac (in Applicazioni o in un'altra cartella scrivibile).\nNON si aggiornano da soli i pacchetti di sistema .deb, .rpm, Arch e Slackware (installati da root in /opt): compare\nsolo la riga della versione nuova; si installa il pacchetto nuovo con lo stesso comando della prima volta.\nCon gli aggiornamenti automatici spenti (Impostazioni › Finestra principale) resta la riga in alto con «Aggiorna\nadesso». La 0.3.0 e la 0.3.1 non si aggiornano da sole: la 0.3.2 si installa a mano una volta.	AUTOMATISKA UPPDATERINGAR (sedan 0.3.2)\nOm versionen är nyare laddar programmet ner paketet som passar den här datorn, kontrollerar storlek och SHA-256-\nfingeravtryck och startar om i den nya versionen, bara när ingen session pågår och ingen sändning sker: med\nöppen session ligger den nya versionen klar och installeras så fort den slutar. Servern startar om själv med samma\ninställningar; inställningar, nycklar, parkopplingar och loggar rörs inte.\nUppdateras själva: Windows Setup och zip, portabla tar.gz (Linux, Raspberry Pi, Alpine), AppImage,\nIP-TRX-CTRL.app på Mac (i Program eller en annan skrivbar mapp).\nUppdateras INTE själva: systempaketen .deb, .rpm, Arch och Slackware (installerade av root i /opt): bara\nraden om den nya versionen visas; det nya paketet installeras med samma kommando som första gången.\nMed automatiska uppdateringar avstängda (Inställningar › Huvudfönster) finns raden högst upp med «Uppdatera\nnu» kvar. 0.3.0 och 0.3.1 uppdateras inte själva: 0.3.2 installeras för hand en gång.
+Aggiornamenti automatici non disponibili su questo PC: 	Automatiska uppdateringar inte tillgängliga på den här datorn: 
+Aggiornamenti automatici: scarica e installa da solo la versione nuova e riavvia il programma, solo quando non c'è una sessione in corso e non si trasmette	Automatiska uppdateringar: laddar ner och installerar den nya versionen själv och startar om programmet, bara när ingen session pågår och ingen sändning sker
+aggiornamento	uppdatering
+Aggiornamento a 	Uppdatering till 
+alcune porte risultavano raggiungibili ma la connessione non è riuscita: controlla il firewall di Windows su entrambi i PC	några portar var nåbara men anslutningen misslyckades: kontrollera Windows-brandväggen på båda datorerna
+All'UPnP non risponde il router che porta a internet ma un altro apparecchio della rete (	På UPnP svarar inte routern mot internet utan en annan enhet i nätet (
+All'UPnP risponde un altro apparecchio della rete (	En annan enhet i nätet svarar på UPnP (
+ALSA non disponibile: 	ALSA inte tillgängligt: 
+ALSA: formato 8 kHz non accettato da 	ALSA: 8 kHz-format accepteras inte av 
+ALSA: impossibile aprire 	ALSA: kan inte öppna 
+Altoparlante (dalla radio)	Högtalare (från radion)
+Altri client e pagine web possono collegarsi in solo ascolto mentre un operatore usa la radio (fino a 8)	Andra klienter och webbsidor kan ansluta för endast lyssning medan en operatör använder radion (upp till 8)
+amministratore	administratör
+Anche con la barra spaziatrice	Även med mellanslagstangenten
+Annulla	Avbryt
+Apertura porte sul router…	Öppnar portar i routern…
+Apri cartella dati	Öppna datamappen
+Apri il filtro della radio in CW	Öppna radions filter i CW
+Apri la pagina	Öppna sidan
+Apri la pagina delle segnalazioni	Öppna sidan för felrapporter
+Apri la porta anche sul router (UPnP): accesso da internet senza VPN	Öppna porten även i routern (UPnP): åtkomst från internet utan VPN
+Ascolto F	Lyssna F
+Attenuatore: ogni clic passa al valore successivo che la radio accetta, poi spento	Dämpare: varje klick går till nästa värde som radion godtar, sedan av
+Attiva il TCI nel programma della radio (ExpertSDR: Opzioni › TCI, porta 40001 di serie; Thetis: Setup › Network › TCI). Dal TCI arrivano frequenze, modo, split, potenza, S-meter, potenza in uscita e ROS; il PTT «CAT» diventa il PTT TCI. Con l'audio TCI l'audio di ricezione e trasmissione passa dal WebSocket, senza schede né cavi.	Aktivera TCI i radions program (ExpertSDR: Alternativ › TCI, port 40001 som standard; Thetis: Setup › Network › TCI). Via TCI kommer frekvens, trafiksätt, split, effekt, S-meter, uteffekt och SWR; PTT «CAT» blir TCI-PTT. Med TCI-ljud går mottagnings- och sändningsljud via WebSocket, utan ljudkort eller kablar.
+Attiva il VOX: il PTT parte da solo quando parli e si rilascia dopo la tenuta. Resta attivo finché non lo spegni; alla riapertura del programma è spento. Usa la cuffia. Soglia e tenuta in Impostazioni.	Slå på VOX: PTT slår till av sig själv när du talar och släpper efter hålltiden. Den är på tills du stänger av den; när programmet öppnas igen är den av. Använd hörlurar. Tröskel och hålltid i Inställningar.
+Attiva UPnP almeno su uno dei due router (meglio su tutti e due), controlla che il server sia acceso, poi riavvia il programma. Ogni giro è scritto nel registro sessioni.log (Impostazioni › Apri cartella dati). Guida: Aiuto › Porte e collegamento.	Aktivera UPnP i minst en av de två routrarna (helst båda), kontrollera att servern är påslagen och starta sedan om programmet. Varje varv skrivs i loggen sessioni.log (Inställningar › Öppna datamappen). Guide: Hjälp › Portar och anslutning.
+attivo	aktiv
+Attivo sulla porta 	Aktiv på port 
+AUDIO\nSempre 8 kHz, 16 bit mono, cifrato AES-256-GCM.	LJUD\nAlltid 8 kHz, 16 bitar mono, krypterat med AES-256-GCM.
+Audio (TCP e UDP)	Ljud (TCP och UDP)
+Audio dal client · verso la radio	Ljud från klienten · till radion
+Audio dal programma (il programma lo usa come USCITA)	Ljud från programmet (programmet använder det som UTGÅNG)
+Audio della radio via TCI (niente schede audio né cavi virtuali sul server)	Radions ljud via TCI (inga ljudkort eller virtuella kablar på servern)
+Audio della radio · verso il client	Radions ljud · till klienten
+AUDIO OPUS (dalla 0.3.6)\nTra due programmi 0.3.6 o successivi l'audio viaggia compresso con Opus (16 kbit/s, voce a 8 kHz) invece che PCM:\nmeno banda, correzione degli errori (FEC) e riempimento dei buchi quando un pacchetto si perde. Con versioni\nprecedenti e con la pagina web resta PCM a 8 kHz; non c'è niente da impostare.	OPUS-LJUD (sedan 0.3.6)\nMellan två program 0.3.6 eller nyare går ljudet komprimerat med Opus (16 kbit/s, tal med 8 kHz) i stället för PCM:\nmindre bandbredd, felkorrigering (FEC) och utfyllnad av luckor när ett paket försvinner. Med äldre\nversioner och med webbsidan förblir det PCM med 8 kHz; det finns inget att ställa in.
+Audio verso il programma (il programma lo usa come INGRESSO)	Ljud till programmet (programmet använder det som INGÅNG)
+AUDIO · 8 kHz, 16 bit mono · modalità condivisa	LJUD · 8 kHz, 16 bitar mono · delat läge
+automatico	automatisk
+Avvio…	Startar…
+Avviso da ROS	SWR-varning
+BANDE, PASSO E MEMORIE (dalla 0.3.0)\nBande da 160 m a 70 cm: un clic porta all'ultima frequenza usata su quella banda. Passo di sintonia da 1 Hz a\n25 kHz con ◀ ▶ (anche la rotella sopra i pulsanti). Memorie: «Salva…» le mette in questo PC oppure sul server,\ncomuni a tutti i client; «Vai» (o doppio clic) le richiama.	BAND, STEG OCH MINNEN (sedan 0.3.0)\nBand från 160 m till 70 cm: ett klick tar dig till den senast använda frekvensen på bandet. Avstämningssteg från 1 Hz till\n25 kHz med ◀ ▶ (även mushjulet över knapparna). Minnen: «Spara…» lägger dem på den här datorn eller på servern,\ngemensamma för alla klienter; «Gå» (eller dubbelklick) hämtar dem.
+Benvenuto in IP-TRX-CTRL	Välkommen till IP-TRX-CTRL
+Blocco da ROS	SWR-spärr
+Blu	Blå
+blu	blå
+Boost oltre soglia %	Förstärkning över tröskeln %
+Brevi note tra chi opera e chi ascolta (anche dalla pagina web): «sono sui 40 m in FT8 fino alle 16:30», «dopo il net posso prenderla io?». Restano sul server per un'ora.	Korta anteckningar mellan den som kör och de som lyssnar (även från webbsidan): «jag är på 40 m FT8 till 16:30», «får jag ta den efter ronden?». De ligger kvar på servern i en timme.
+Broker MQTT (uno per riga, host:porta)	MQTT-brokrar (en per rad, värd:port)
+c'è un operatore alla radio (trasmissione remota bloccata ancora 	det finns en operatör vid radion (fjärrsändning fortfarande spärrad i 
+C'è una sessione in corso: aggiornando, il programma si riavvia e il collegamento si interrompe per qualche secondo. Aggiorno adesso?	En session pågår: vid uppdatering startar programmet om och anslutningen bryts några sekunder. Uppdatera nu?
+Cambia codice	Byt kod
+cambio scheda…	byter ljudkort…
+Cartella	Mapp
+CAT (keyer della radio, send_morse)	CAT (radions nyckling, send_morse)
+CAT del server non disponibile	Serverns CAT inte tillgänglig
+CAT non risponde: 	CAT svarar inte: 
+CAT ok · rigctld	CAT OK · rigctld
+CAT ok · TCI	CAT OK · TCI
+CAT VIA TCI (ExpertSDR, Thetis e altri SDR)\nImpostazioni › Radio (server) › Collegamento CAT: «TCI», con indirizzo e porta del programma della radio (di serie\n127.0.0.1 e 40001). Frequenze, modo, split, potenza, S-meter, potenza in uscita e ROS arrivano dal TCI; il PTT\n«CAT» diventa il PTT TCI e il testo CW parte con il keyer del programma della radio. Con «Audio della radio via\nTCI» anche l'audio di ricezione e trasmissione passa dal TCI: niente schede audio né cavi virtuali sul server.\nI programmi digitali del client funzionano come con Hamlib. Il pitch CW non arriva dal TCI: va regolato uguale\nnel programma e nella radio.\nFonti usate per il protocollo (confrontate tra loro; dove non concordano il programma legge i dati di ogni blocco):\n- Hamlib TCI Audio Sidechannel Protocol: intestazione audio di 64 byte, formati, TX_CHRONO\n  https://raw.githubusercontent.com/jfrancis42/hamlib-tci-sidecar/HEAD/PROTOCOL.md\n- JTDX, interfaccia TCI: tipi di flusso e comandi vfo, modulation, trx, split_enable, drive\n  https://deepwiki.com/jtdx-project/jtdx/4.1-tci-transceiver-interface\n- PE5JW, panoramica del protocollo TCI: comandi audio, sensori (rx_smeter, tx_sensors) e differenze tra programmi\n  https://github.com/pe5jw/tci-protocol-overview	CAT VIA TCI (ExpertSDR, Thetis och andra SDR)\nInställningar › Radio (server) › CAT-anslutning: «TCI», med adress och port för radions program (standard\n127.0.0.1 och 40001). Frekvens, trafiksätt, split, effekt, S-meter, uteffekt och SWR kommer via TCI; PTT\n«CAT» blir TCI-PTT och CW-text går ut med nycklingen i radions program. Med «Radions ljud via\nTCI» går även mottagnings- och sändningsljud via TCI: inga ljudkort eller virtuella kablar på servern.\nKlientens digitalprogram fungerar som med Hamlib. CW-tonhöjden kommer inte via TCI: ställ in den lika\ni programmet och i radion.\nKällor för protokollet (jämförda med varandra; där de skiljer sig läser programmet data från varje block):\n- Hamlib TCI Audio Sidechannel Protocol: 64-byte ljudhuvud, format, TX_CHRONO\n  https://raw.githubusercontent.com/jfrancis42/hamlib-tci-sidecar/HEAD/PROTOCOL.md\n- JTDX, TCI-gränssnitt: strömtyper och kommandona vfo, modulation, trx, split_enable, drive\n  https://deepwiki.com/jtdx-project/jtdx/4.1-tci-transceiver-interface\n- PE5JW, översikt över TCI-protokollet: ljudkommandon, sensorer (rx_smeter, tx_sensors) och skillnader mellan program\n  https://github.com/pe5jw/tci-protocol-overview
+CAVI creato il cavo virtuale 	KABLAR skapade den virtuella kabeln 
+cavi IP-TRX-CTRL RX (il programma ascolta da «Monitor of IP-TRX-CTRL RX») e TX (il programma trasmette su «IP-TRX-CTRL TX»)	kablar IP-TRX-CTRL RX (programmet lyssnar från «Monitor of IP-TRX-CTRL RX») och TX (programmet sänder på «IP-TRX-CTRL TX»)
+CAVI pactl non disponibile: 	KABLAR pactl inte tillgängligt: 
+Cerco il server…	Letar efter servern…
+CGNAT o doppio NAT	CGNAT eller dubbel NAT
+Chi ascolta sente anche l'operatore che trasmette (utile per i net; non nei modi dati e in CW)	De som lyssnar hör också operatören som sänder (bra för ronder; inte i datatrafiksätt och CW)
+Chiaro	Ljus
+chiaro	ljus
+Chiedi al router di aprire le porte IPv6 con PCP (RFC 6887)	Be routern öppna IPv6-portarna med PCP (RFC 6887)
+Chiudi	Stäng
+Chiudi le Impostazioni: si apre la finestra con il numero di abbinamento per il nuovo client. I client già abbinati restano.	Stäng Inställningar: fönstret med parkopplingsnumret för den nya klienten öppnas. Redan parkopplade klienter blir kvar.
+Chiudi le Impostazioni: si apre la finestra per il numero del nuovo server.	Stäng Inställningar: fönstret för den nya serverns nummer öppnas.
+Ci sono altre schede di rete attive (	Det finns andra aktiva nätverkskort (
+Ciclo delle porte: giro 	Portcykel: varv 
+Classico	Klassisk
+Clic = sintonia sul punto · rotella = un passo di sintonia · linea rossa = frequenza di ricezione, fascia chiara = filtro	Klick = stäm av där · hjul = ett avstämningssteg · röd linje = mottagningsfrekvens, ljust band = filter
+Clic su un segnale nel campo del pitch = pitch su quel segnale · fuori dal pitch = finestra di decodifica in più · F1..F8 mandano le macro CW anche da questa scheda	Klick på en signal i tonhöjdsområdet = tonhöjd på den signalen · utanför tonhöjden = extra avkodningsfönster · F1..F8 skickar CW-makrona även från den här fliken
+CLIENT\ncomando la radio da remoto	KLIENT\njag styr radion på distans
+CLIENT (OPERATORE REMOTO)	KLIENT (FJÄRROPERATÖR)
+Client (operatore remoto)	Klient (fjärroperatör)
+Client abbinati (ognuno con la sua chiave; si collega uno per volta, gli altri trovano il server occupato)	Parkopplade klienter (var och en med sin nyckel; en ansluter i taget, de andra får servern upptagen)
+CLIENT DIRETTO\nradio in rete (Icom, Kenwood), senza server	DIREKT KLIENT\nradio i nätet (Icom, Kenwood), utan server
+Client diretto (radio Icom o Kenwood in rete, senza server)	Direkt klient (Icom- eller Kenwood-radio i nätet, utan server)
+Client diretto: dopo il riavvio apri le Impostazioni e scrivi indirizzo, utente e password della radio Icom nel riquadro «Radio Icom in rete».	Direkt klient: efter omstarten, öppna Inställningar och skriv in adress, användare och lösenord för Icom-radion i rutan «Icom-radio i nätet».
+codice 	kod 
+Codice accettato, mi collego…	Koden godkänd, ansluter…
+Codice di abbinamento errato.	Fel parkopplingskod.
+Codice di riserva: il punto d'incontro non risponde, dettalo al client	Reservkod: mötesplatsen svarar inte, läs upp den för klienten
+codice fisso	fast kod
+Codice fisso del server, sempre valido: 	Serverns fasta kod, alltid giltig: 
+Codice non valido: controlla di averlo scritto bene.	Ogiltig kod: kontrollera att du skrev rätt.
+Codice sbagliato.	Fel kod.
+Collegamento	Anslutning
+collegamento a 	anslutning till 
+Collegamento CAT	CAT-anslutning
+collegamento chiuso durante lo scambio	anslutningen stängdes under utbytet
+collegamento diretto	direkt anslutning
+Collegamento diretto IPv6 quando entrambi i PC hanno IPv6 (passa anche il CGNAT)	Direkt IPv6-anslutning när båda datorerna har IPv6 (kommer även igenom CGNAT)
+Collegamento interrotto, riconnessione…	Anslutningen bröts, återansluter…
+Collegato	Ansluten
+collegato a 	ansluten till 
+collegato al TS-890S 	ansluten till TS-890S 
+Collegato alla radio (diretto)	Ansluten till radion (direkt)
+Collegato da	Ansluten från
+Colori	Färger
+COMANDI DELLA RADIO (dalla 0.3.0)\nNR, NB, NOTCH (notch automatico ANF), COMP (compressore della radio): acceso/spento. ATT e PRE: ogni clic passa al\nvalore successivo che la radio accetta, poi spento. AGC: veloce, medio, lento. SQL: squelch 0-100 %. Strumenti\nALC e Po accanto al ROS. Sono comandi standard di Hamlib: un pulsante grigio = la radio non lo fornisce.\nCon il CAT via TCI funzionano NR, NB, NOTCH e SQL.	RADIOKOMMANDON (sedan 0.3.0)\nNR, NB, NOTCH (automatiskt notch ANF), COMP (radions kompressor): på/av. ATT och PRE: varje klick går till\nnästa värde som radion godtar, sedan av. AGC: snabb, mellan, långsam. SQL: brusspärr 0-100 %. Instrument\nALC och Po bredvid SWR. Det är standardkommandon i Hamlib: en grå knapp = radion erbjuder det inte.\nMed CAT via TCI fungerar NR, NB, NOTCH och SQL.
+Comandi della radio (NR, NB, Notch, ATT, preamplificatore, AGC, compressore, squelch)	Radiokommandon (NR, NB, Notch, ATT, förförstärkare, AGC, kompressor, brusspärr)
+Comando non riuscito: 	Kommandot misslyckades: 
+Compressore 	Kompressor 
+Compressore del microfono della radio (COMP)	Radions mikrofonkompressor (COMP)
+Compressore del microfono della radio (Hamlib COMP)	Radions mikrofonkompressor (Hamlib COMP)
+Compressore off	Kompressor av
+Con IPv6 non c'è NAT: il server ascolta anche sul suo indirizzo IPv6 con le stesse porte e il client prova prima quello. Se il router non ha PCP, le due porte vanno permesse nel firewall IPv6 del router per questo PC; altrimenti si resta su IPv4 senza perdere tempo.	Med IPv6 finns ingen NAT: servern lyssnar även på sin IPv6-adress med samma portar och klienten provar den först. Om routern saknar PCP måste de två portarna tillåtas i routerns IPv6-brandvägg för den här datorn; annars blir det IPv4 utan tidsförlust.
+Conferma di amministratore annullata: la regola del firewall non è stata aggiunta.	Administratörsbekräftelsen avbröts: brandväggsregeln lades inte till.
+connessione rifiutata (nessun programma in ascolto su quella porta)	anslutningen nekades (inget program lyssnar på den porten)
+Connetti	Anslut
+Consenti nel firewall di Windows	Tillåt i Windows-brandväggen
+Continua	Fortsätt
+Contrasto	Kontrast
+Controlla se su GitHub c'è una versione nuova (all'avvio e ogni 6 ore)	Kontrollera på GitHub om det finns en ny version (vid start och var 6:e timme)
+Controllo (TCP)	Styrning (TCP)
+Copia codice	Kopiera koden
+Copia l'elenco	Kopiera listan
+Copia nominativo	Kopiera anropssignalen
+Copia numero	Kopiera numret
+Copia registro	Kopiera loggen
+Corrispondente	Motstation
+Cosa è successo, quando, cosa ti aspettavi (facoltativo)	Vad hände, när, vad förväntade du dig (frivilligt)
+CTS (contatto con RTS)	CTS (kontakt med RTS)
+CW KEYER · 8 macro di testo	CW-NYCKLING · 8 textmakron
+CW non trasmesso: 	CW inte sänt: 
+CW · cascata e decodifica	CW · vattenfall och avkodning
+Da fuori casa questo server non è raggiungibile	Den här servern går inte att nå utanför hemmet
+Dal browser di telefono, tablet o PC, senza installare niente. La pagina «Trova il server» (si salva qui sotto e si tiene come file) chiede l'indirizzo ai broker MQTT con il codice fisso: arriva cifrato. Da fuori casa il browser raggiunge il server con una VPN (Tailscale, WireGuard…) o con la porta aperta sul router; dietro CGNAT solo con la VPN. La prima volta il browser avvisa del certificato: si confronta l'impronta e si accetta. Sulla rete di casa la pagina si scarica anche da https://<indirizzo del server>:<porta>/trova-server.html.	Från webbläsaren i telefon, surfplatta eller dator, utan att installera något. Sidan «Hitta servern» (sparas här nedan och behålls som fil) frågar MQTT-brokrarna efter adressen med den fasta koden: den kommer krypterad. Utanför hemmet når webbläsaren servern via ett VPN (Tailscale, WireGuard…) eller med porten öppen i routern; bakom CGNAT bara med VPN. Första gången varnar webbläsaren för certifikatet: jämför fingeravtrycket och godkänn. På hemnätet kan sidan även laddas ner från https://<serverns adress>:<port>/trova-server.html.
+dal client	från klienten
+dal server	från servern
+Dalla pagina web non si scambiano i ruoli.	Från webbsidan kan man inte byta roller.
+dBFS · tenuta	dBFS · hålltid
+DCD (contatto con DTR)	DCD (kontakt med DTR)
+Decodifica	Avkodning
+Decodifica · 	Avkodning · 
+DeepCW (rete neurale)	DeepCW (neuralt nät)
+DeepCW non disponibile: 	DeepCW inte tillgängligt: 
+DeepCW: rete neurale (modello di deepcw-engine, basato su DeepCW di VE3NEA), legge il CW anche sotto il rumore; la larghezza diventa il campo della sintonia fine automatica. Classico: il decodificatore a soglia delle versioni precedenti (usa velocità e soglia).	DeepCW: neuralt nät (modell från deepcw-engine, baserad på DeepCW av VE3NEA), läser CW även under bruset; bredden blir intervallet för den automatiska finavstämningen. Klassisk: tröskelavkodaren från tidigare versioner (använder hastighet och tröskel).
+del server	serverns
+Destinazione: radio remota, tramite il server (come in locale)	Mål: fjärradio, via servern (som lokalt)
+Detta questo numero a chi usa il client. Vale 10 minuti e una sola volta; non contiene l'indirizzo del server, che il client riceve cifrato. Dopo l'abbinamento chiavi, porte e riconnessioni sono automatiche.	Läs upp det här numret för den som använder klienten. Det gäller i 10 minuter och bara en gång; det innehåller inte serverns adress, som klienten får krypterad. Efter parkopplingen sköts nycklar, portar och återanslutningar automatiskt.
+DIALOGO CON IL SERVER MQTT	DIALOG MED MQTT-SERVERN
+Dichiaro che userò il programma per attività radioamatoriale, nel rispetto della mia licenza.	Jag intygar att jag använder programmet för amatörradioverksamhet, enligt mitt tillstånd.
+DIGITALE 	DIGITAL 
+DIGITALE audio avviato con pacat/parec	DIGITALT ljud startat med pacat/parec
+DIGITALE audio avviato: 	DIGITALT ljud startat: 
+DIRETTO	DIREKT
+disattivato	avstängd
+Disattivi la protezione ROS? Con il ROS alto la radio continuerà a trasmettere e lo stadio finale potrebbe danneggiarsi.	Stänga av SWR-skyddet? Vid högt SWR fortsätter radion att sända och slutsteget kan skadas.
+Display X11 non raggiungibile	X11-skärmen går inte att nå
+Dispositivo MIDI	MIDI-enhet
+dopo 	efter 
+dove	var
+DSR (contatto con DTR)	DSR (kontakt med DTR)
+Elimina	Ta bort
+Elimino la memoria «	Jag tar bort minnet «
+errore di rete 	nätverksfel 
+Errore di rete: 	Nätverksfel: 
+ERRORI E REGISTRI\nImpostazioni › «Apri cartella dati»: errori.log (errori imprevisti) e sessioni.log (collegamenti e abbinamento).\nWindows: %APPDATA%\IP-TRX-CTRL · Linux, Raspberry Pi e macOS: ~/.config/IP-TRX-CTRL	FEL OCH LOGGAR\nInställningar › «Öppna datamappen»: errori.log (oväntade fel) och sessioni.log (anslutningar och parkoppling).\nWindows: %APPDATA%\IP-TRX-CTRL · Linux, Raspberry Pi och macOS: ~/.config/IP-TRX-CTRL
+es. 482 913 0571  oppure  4829 1305 7712	t.ex. 482 913 0571  eller  4829 1305 7712
+Esporta ADIF…	Exportera ADIF…
+Esporta chiavi e registro per le autorità	Exportera nycklar och logg till myndigheterna
+Esporta chiavi per le autorità	Exportera nycklar till myndigheterna
+Esporta il registro (ADIF)	Exportera loggboken (ADIF)
+Fatto: il firewall di Windows ora consente le connessioni in arrivo a IP-TRX-CTRL su tutte le reti.	Klart: Windows-brandväggen tillåter nu inkommande anslutningar till IP-TRX-CTRL på alla nät.
+File esportato. Conservalo in un luogo sicuro: chi lo possiede può decifrare il traffico.	Filen exporterad. Förvara den säkert: den som har den kan dekryptera trafiken.
+File WAV	WAV-filer
+File WAV…	WAV-filer…
+filtrata: escono solo le porte 	filtrerad: bara de här portarna går ut: 
+filtrata: non esce nessuna delle porte provate	filtrerad: ingen av de provade portarna går ut
+filtro	filter
+Filtro radio: 	Radions filter: 
+Filtro radio: —	Radions filter: —
+FINESTRA PRINCIPALE	HUVUDFÖNSTER
+FINESTRA PRINCIPALE (dalla 0.3.0)\nPiù piccola: tre colonne in alto (radio · strumenti e PTT · l'altro PC), panadapter se attivo, schede in basso\n(Keyer, CW in modo CW, Audio, Collegamento). Reti, metodo PTT e schede audio del server sono riquadri richiudibili.\nBande, passo, comandi della radio, memorie, ALC, panadapter e controllo della versione nuova si nascondono da\nImpostazioni › Finestra principale.	HUVUDFÖNSTER (sedan 0.3.0)\nMindre: tre kolumner överst (radio · instrument och PTT · den andra datorn), panadapter om den är på, flikar nederst\n(Nyckling, CW i CW-läge, Ljud, Anslutning). Nät, PTT-metod och serverns ljudkort är fällbara rutor.\nBand, steg, radiokommandon, minnen, ALC, panadapter och kontroll av ny version kan döljas i\nInställningar › Huvudfönster.
+FIREWALL regola non aggiunta (codice 	BRANDVÄGGSregel inte tillagd (kod 
+frequenza	frekvens
+Frequenza della radio non disponibile: la memoria si salva con la radio collegata.	Radions frekvens inte tillgänglig: minnet sparas med radion ansluten.
+Frequenza fuori dal campo dello scopio della radio	Frekvensen ligger utanför radions scope-område
+FUNZIONI DELLA 0.3.7 (prese da remoteAudio, PiRO, rustyrig, rigcontrol e CAESAR)\n- VOX (client): pulsante «VOX» accanto al PTT. Il PTT parte da solo quando parli e si rilascia dopo la tenuta.\n  Si accende solo con il pulsante ed è spento a ogni avvio. Soglia e tenuta in Impostazioni › VOX, squelch\n  vocale e registrazione. Serve la cuffia.\n- NR neurale (client): scheda Audio › «NR neurale». Rete neurale HamNoise (di e04, la stessa di PiRO) addestrata\n  su segnali HF, con un modello per la fonia (SSB, AM, FM) e uno per il CW; nei modi dati non agisce. Il valore\n  25-100 % dice quanto filtrare: con segnali deboli un valore più basso lascia passare più segnale. ~60 ms di ritardo.\n- Squelch vocale (client): scheda Audio › «Squelch vocale». In SSB, AM e FM toglie il fruscio tra un intervento e\n  l'altro: apre quando riconosce una voce, non con portanti, toni CW o scariche. Nessuna soglia da regolare.\n- Registrazione: scheda Audio › «● Registra» salva un WAV (8 kHz) con ricezione e trasmissione nella cartella\n  «registrazioni»; con l'opzione «Registra l'audio di ogni QSO» parte da sola quando scrivi un nominativo nel\n  Registro e si chiude con «Registra», con il nominativo nel nome del file.\n- Note: scheda «Note». Brevi messaggi tra chi opera e chi ascolta, anche dalla pagina web; restano un'ora.\n- Ascolto della trasmissione: chi è in solo ascolto sente anche l'operatore quando trasmette (net); si toglie in\n  Impostazioni › Sicurezza in trasmissione (server). Non nei modi dati e in CW.\n- Bitrate Opus: da 8 a 32 kbit/s in Impostazioni (16 di serie).\n- IPv6 diretto: se server e client hanno IPv6 pubblico il client prova prima IPv6 (niente NAT, passa il CGNAT).\n  Il server chiede al router con PCP di lasciar passare le sue porte; senza PCP vanno permesse a mano nel firewall\n  IPv6 del router. Se IPv6 non risponde si resta su IPv4.\n- Server senza finestra: «IP-TRX-CTRL --senza-finestra» avvia il server con le impostazioni salvate (Raspberry Pi\n  senza schermo). Con il pacchetto .deb: sudo systemctl enable --now ip-trx-ctrl-server@NOMEUTENTE\n- WinKeyer per i programmi di log (client): Impostazioni › WinKeyer. N1MM, DXLog, TR4W, Win-Test, QLog vedono un\n  WinKeyer e il loro CW parte dalla radio. Windows: coppia di porte com0com; Linux e Mac: porta «virtuale».	FUNKTIONER I 0.3.7 (hämtade från remoteAudio, PiRO, rustyrig, rigcontrol och CAESAR)\n- VOX (klient): knappen «VOX» bredvid PTT. PTT slår till av sig själv när du talar och släpper efter hålltiden.\n  Den slås bara på med knappen och är av vid varje start. Tröskel och hålltid i Inställningar › VOX, tal-\n  brusspärr och inspelning. Hörlurar krävs.\n- Neural NR (klient): fliken Ljud › «Neural NR». Neuralt nät HamNoise (från e04, samma som i PiRO) tränat\n  på HF-signaler, med en modell för telefoni (SSB, AM, FM) och en för CW; i datatrafiksätt gör det inget. Värdet\n  25-100 % anger hur mycket som filtreras: med svaga signaler släpper ett lägre värde igenom mer signal. ~60 ms fördröjning.\n- Talbrusspärr (klient): fliken Ljud › «Talbrusspärr». I SSB, AM och FM tar den bort bruset mellan två sändningar:\n  den öppnar när den känner igen en röst, inte vid bärvågor, CW-toner eller störningar. Ingen tröskel att ställa in.\n- Inspelning: fliken Ljud › «● Spela in» sparar en WAV (8 kHz) med mottagning och sändning i mappen\n  «registrazioni»; med alternativet «Spela in ljudet för varje QSO» startar den själv när du skriver en anropssignal i\n  Loggboken och stängs med «Logga», med anropssignalen i filnamnet.\n- Anteckningar: fliken «Anteckningar». Korta meddelanden mellan den som kör och de som lyssnar, även från webbsidan; de ligger kvar en timme.\n- Medhörning av sändningen: den som bara lyssnar hör också operatören när den sänder (ronder); stängs av i\n  Inställningar › Sändsäkerhet (server). Inte i datatrafiksätt och CW.\n- Opus-bithastighet: från 8 till 32 kbit/s i Inställningar (16 som standard).\n- Direkt IPv6: om server och klient har offentlig IPv6 provar klienten IPv6 först (ingen NAT, kommer igenom CGNAT).\n  Servern ber routern med PCP att släppa igenom dess portar; utan PCP måste de tillåtas för hand i routerns\n  IPv6-brandvägg. Svarar inte IPv6 blir det IPv4.\n- Server utan fönster: «IP-TRX-CTRL --senza-finestra» startar servern med de sparade inställningarna (Raspberry Pi utan skärm).\n  Med .deb-paketet: sudo systemctl enable --now ip-trx-ctrl-server@ANVÄNDARNAMN\n- WinKeyer för loggprogram (klient): Inställningar › WinKeyer. N1MM, DXLog, TR4W, Win-Test, QLog ser en\n  WinKeyer och deras CW går ut från radion. Windows: com0com-portpar; Linux och Mac: «virtuell» port.
+Genero un codice fisso nuovo? Quello attuale smette subito di valere; i client già abbinati restano.	Skapa en ny fast kod? Den nuvarande slutar gälla direkt; redan parkopplade klienter blir kvar.
+Giù di un passo (anche la rotella sul pulsante)	Ett steg ner (även mushjulet på knappen)
+Guadagno TX della radio	Radions TX-förstärkning
+Hamlib (porta seriale o rete)	Hamlib (seriell port eller nätverk)
+Hamlib non incluso: imposta il percorso di rigctld.exe nelle Impostazioni.	Hamlib ingår inte: ange sökvägen till rigctld.exe i Inställningar.
+Hamlib non trovato: installalo con «brew install hamlib» oppure imposta il percorso di rigctld.	Hamlib hittades inte: installera det med «brew install hamlib» eller ange sökvägen till rigctld.
+Ho capito	Uppfattat
+I client che si abbinano con il codice fisso partono in solo ascolto	Klienter som parkopplar med den fasta koden startar i endast lyssning
+i VFO	VFO:erna
+Icom in rete · 	Icom i nätet · 
+Icom in rete: attendo il collegamento alla radio	Icom i nätet: väntar på anslutningen till radion
+ICOM LAN la radio risponde all'indirizzo CI-V 	ICOM LAN radion svarar på CI-V-adress 
+Icom LAN · audio della radio	Icom LAN · radions ljud
+Il browser parte in solo ascolto (poi si abilita nell'elenco dei client)	Webbläsaren startar i endast lyssning (aktiveras sedan i klientlistan)
+Il CAT passa dal TCI: il panadapter usa il flusso IQ del programma della radio (ExpertSDR, Thetis…), senza altre impostazioni.	CAT går via TCI: panadaptern använder IQ-strömmen från radions program (ExpertSDR, Thetis…), utan andra inställningar.
+il client	klienten
+Il client funziona lo stesso se il server ha le porte aperte; senza UPnP però non può proporre le sue porte quando quelle del server non bastano.\n\n	Klienten fungerar ändå om servern har öppna portar; utan UPnP kan den dock inte föreslå egna portar när serverns inte räcker.\n\n
+Il client ha cambiato le schede audio: ingresso «	Klienten bytte ljudkort: ingång «
+Il client le propone al server per il collegamento inverso (il server si collega a questo PC).	Klienten föreslår dem för servern för den omvända anslutningen (servern ansluter till den här datorn).
+il codice di abbinamento non corrisponde	parkopplingskoden stämmer inte
+Il codice fisso (12 cifre) vale finché non lo cambi o non disattivi l'opzione: chi lo riceve si abbina quando vuole, anche dopo giorni, e poi entra nell'elenco dei client. È comodo ma meno sicuro del numero temporaneo: chi lo scopre può abbinarsi. Dallo solo a persone fidate, cambialo se è circolato troppo e togli dall'elenco i client che non devono più entrare. Cambiare il codice non toglie l'accesso ai client già abbinati.	Den fasta koden (12 siffror) gäller tills du ändrar den eller stänger av alternativet: den som får den parkopplar när den vill, även dagar senare, och hamnar sedan i klientlistan. Bekvämt men mindre säkert än det tillfälliga numret: den som kommer på den kan parkoppla. Ge den bara till personer du litar på, ändra den om den har spridits för mycket och ta bort klienter som inte längre ska komma in ur listan. Att ändra koden tar inte bort åtkomsten för redan parkopplade klienter.
+Il comando non è partito.	Kommandot startade inte.
+Il controllo legge la pagina pubblica delle release (api.github.com) e scarica il pacchetto da GitHub, senza account: GitHub vede l'indirizzo IP di chi chiede, come per qualunque pagina web. Nient'altro viene mandato. Impostazioni, chiavi e abbinamenti non si toccano.	Kontrollen läser den offentliga versionssidan (api.github.com) och laddar ner paketet från GitHub, utan konto: GitHub ser IP-adressen för den som frågar, som för vilken webbsida som helst. Inget annat skickas. Inställningar, nycklar och parkopplingar rörs inte.
+Il dettaglio è nel registro sessioni.log (Impostazioni › Apri cartella dati). Guida: Aiuto › Porte e collegamento.	Detaljerna finns i loggen sessioni.log (Inställningar › Öppna datamappen). Guide: Hjälp › Portar och anslutning.
+Il firewall non ha accettato la regola: prova da Sicurezza di Windows › Firewall e protezione rete › Consenti app attraverso il firewall.	Brandväggen godtog inte regeln: försök via Windows-säkerhet › Brandvägg och nätverksskydd › Tillåt en app genom brandväggen.
+Il LED verde «UPnP» in alto lampeggia finché il router continua a rispondere (controllo ogni 60 secondi).	Den gröna lampan «UPnP» överst blinkar så länge routern svarar (kontroll var 60:e sekund).
+Il manipolatore è su questo PC e manda al server i tempi del tasto, come il tasto verticale sulla seriale: il server li ripete con il ritardo fisso impostato qui sopra. Con il tasto in modo tastiera i tasti Ctrl non servono ad altro in questa finestra. Anche nella pagina web funzionano il modo tastiera e il MIDI (Chrome, Edge).	Nyckeln sitter på den här datorn och skickar nycklingens tider till servern, som den raka nyckeln på serieporten: servern upprepar dem med den fasta fördröjningen inställd ovan. Med nyckeln i tangentbordsläge gör Ctrl-tangenterna inget annat i det här fönstret. Även på webbsidan fungerar tangentbordsläge och MIDI (Chrome, Edge).
+Il mio locatore	Min lokator
+Il numero è scaduto (vale 10 minuti): premi Riprova per averne uno nuovo.	Numret har gått ut (det gäller 10 minuter): tryck Försök igen för att få ett nytt.
+Il peer ha rifiutato lo scambio dei ruoli.	Motparten avböjde rollbytet.
+Il programma continua a riprovare da solo. Intanto puoi chiedere a chi sta al server il codice di riserva.	Programmet fortsätter att försöka själv. Under tiden kan du be den som sitter vid servern om reservkoden.
+Il programma ha tolto il PTT	Programmet släppte PTT
+Il programma si riavvia con il nuovo ruolo.	Programmet startar om med den nya rollen.
+Il rapporto raccoglie versione, sistema, impostazioni principali (senza chiavi né codici) e gli ultimi registri errori.log e sessioni.log. Gli indirizzi IP pubblici diventano [IP-1], [IP-2]…; restano solo gli indirizzi di rete locale. Prima di allegarlo puoi aprirlo e leggerlo.	Rapporten samlar version, system, viktigaste inställningar (utan nycklar eller koder) och de senaste loggarna errori.log och sessioni.log. Offentliga IP-adresser blir [IP-1], [IP-2]…; bara lokala nätadresser blir kvar. Innan du bifogar den kan du öppna och läsa den.
+Il registro si apre con il pulsante «Registro» in alto. Frequenza, banda, modo e orari si prendono dalla radio; il file ADIF esportato va bene per LoTW, QRZ e Club Log. Porta 2237 = quella di WSJT-X: se WSJT-X è aperto sullo stesso PC, nel programma di log aggiungi una seconda porta o usa l'inoltro (multicast 224.0.0.1).	Loggboken öppnas med knappen «Loggbok» överst. Frekvens, band, trafiksätt och tider hämtas från radion; den exporterade ADIF-filen passar för LoTW, QRZ och Club Log. Port 2237 = WSJT-X:s: om WSJT-X är öppet på samma dator, lägg till en andra port i loggprogrammet eller använd vidarebefordran (multicast 224.0.0.1).
+Il registro viene salvato anche nel log delle sessioni.	Loggboken sparas även i sessionsloggen.
+Il registro è il file registro.adi nella cartella dei dati del programma.	Loggboken är filen registro.adi i programmets datamapp.
+Il ROS ha raggiunto 	SWR nådde 
+il router del server non accetta altre porte	serverns router godtar inga fler portar
+Il router di questo PC non risponde con UPnP, quindi le porte non sono state aperte.	Den här datorns router svarar inte på UPnP, så portarna öppnades inte.
+il router di questo PC non risponde con UPnP: uso porte del PC, che funzionano solo con DMZ o inoltro manuale. Per inoltrarle a mano scegli due porte fisse in Impostazioni › PORTE APERTE SUL ROUTER	den här datorns router svarar inte på UPnP: jag använder datorns portar, som bara fungerar med DMZ eller manuell vidarebefordran. För att vidarebefordra dem för hand, välj två fasta portar i Inställningar › PORTAR ÖPPNADE I ROUTERN
+Il router ha accettato le porte con UPnP, ma da internet non si entra	Routern godtog portarna med UPnP, men från internet kommer man inte in
+il router non ha aperto la nuova porta audio (	routern öppnade inte den nya ljudporten (
+il router non ha aperto porte raggiungibili da internet (	routern öppnade inga portar nåbara från internet (
+il router non può aprire la porta (in uso o politica)	routern kan inte öppna porten (upptagen eller policy)
+il router non risponde a PCP	routern svarar inte på PCP
+il router non risponde con UPnP (	routern svarar inte på UPnP (
+il router non risponde più a UPnP: ricomincio la ricerca	routern svarar inte längre på UPnP: jag börjar söka igen
+il router rifiuta le porte con 	routern avvisar portarna med 
+Il router risponde con 	Routern svarar med 
+il server	servern
+Il server ha tolto il PTT	Servern släppte PTT
+Il server le usa al posto delle porte automatiche, che cambiano a ogni avvio.	Servern använder dem i stället för de automatiska portarna, som ändras vid varje start.
+Il server sta preparando l'accesso: riprova tra qualche secondo.	Servern förbereder åtkomsten: försök igen om några sekunder.
+il server ti ha impostato in solo ascolto	servern har satt dig i endast lyssning
+Il server userà porte locali: vanno bene dalla stessa rete locale, oppure da fuori con una DMZ o un inoltro manuale sul router.\n\n	Servern kommer att använda lokala portar: de fungerar från samma lokala nät, eller utifrån med DMZ eller manuell vidarebefordran i routern.\n\n
+il server è dietro CGNAT o un firewall e il router di questo PC non apre porte con UPnP	servern är bakom CGNAT eller en brandvägg och den här datorns router öppnar inga portar med UPnP
+il server è dietro CGNAT o un firewall e nemmeno le porte di questo PC sono raggiungibili da internet (anche qui CGNAT o firewall)	servern är bakom CGNAT eller en brandvägg och inte heller den här datorns portar är nåbara från internet (även här CGNAT eller brandvägg)
+Il server è occupato: è collegato 	Servern är upptagen, operatör ansluten: 
+Il tuo operatore sembra usare il CGNAT: il server potrebbe non essere raggiungibile da internet.	Din operatör verkar använda CGNAT: servern kanske inte går att nå från internet.
+Impossibile aprire l'ingresso audio	Kan inte öppna ljudingången
+Impossibile aprire l'uscita audio	Kan inte öppna ljudutgången
+Imposta	Ställ in
+Impostazioni	Inställningar
+Impronta dell'abbinamento	Parkopplingens fingeravtryck
+in ascolto su HTTPS porta 	lyssnar på HTTPS-port 
+in ascolto su ws://127.0.0.1:	lyssnar på ws://127.0.0.1:
+In attesa dei dati del panadapter…	Väntar på panadapterdata…
+In attesa del client	Väntar på klienten
+In attesa del client…	Väntar på klienten…
+In attesa dell'abbinamento	Väntar på parkopplingen
+In avvio…	Startar…
+In questo PC	På den här datorn
+In SSB gli stessi tasti tornano messaggi WAV	I SSB blir samma tangenter WAV-meddelanden igen
+In SSB, AM e FM toglie il fruscio tra un intervento e l'altro: apre solo quando sente una voce, non con portanti o scariche.	I SSB, AM och FM tar den bort bruset mellan två sändningar: den öppnar bara när den hör en röst, inte vid bärvågor eller störningar.
+IN TRASMISSIONE	SÄNDER
+In trasmissione da 	Sänder sedan 
+In trasmissione non cambio 	Under sändning ändrar jag inte 
+Indirizzo	Adress
+indirizzo annunciato dalla radio	adress som radion anger
+Indirizzo del programma della radio (TCI)	Adress till radions program (TCI)
+indirizzo dell'IC-7300	IC-7300:s adress
+indirizzo dell'IC-7300MK2	IC-7300MK2:s adress
+Indirizzo della radio	Radions adress
+indirizzo di fabbrica	fabriksadress
+indirizzo pubblico	offentlig adress
+Informazioni e licenze	Om och licenser
+Ingresso del PTT	PTT-ingång
+Ingresso del tasto CW	CW-nyckelns ingång
+ingresso seriale	seriell ingång
+Ingresso: audio RX della radio (va al client)	Ingång: radions RX-ljud (går till klienten)
+Inserisci il nominativo.	Skriv in anropssignalen.
+installato come Flatpak: per aggiornarlo scarica il file .flatpak nuovo dalla pagina delle versioni e installalo con «flatpak install --user ./IP-TRX-CTRL-…flatpak» (o aprilo con un doppio clic)	installerat som Flatpak: för att uppdatera, ladda ner den nya .flatpak-filen från versionssidan och installera den med «flatpak install --user ./IP-TRX-CTRL-…flatpak» (eller öppna den med dubbelklick)
+installato con il gestore dei pacchetti del sistema: per aggiornarlo installa il pacchetto nuovo allo stesso modo	installerat med systemets pakethanterare: för att uppdatera, installera det nya paketet på samma sätt
+installato con il pacchetto di Slackware: per aggiornarlo scarica il .txz nuovo e installalo da root con «upgradepkg ip-trx-ctrl-…txz»	installerat med Slackware-paketet: för att uppdatera, ladda ner den nya .txz och installera den som root med «upgradepkg ip-trx-ctrl-…txz»
+Installazione di IP-TRX-CTRL 	Installation av IP-TRX-CTRL 
+Intensità	Intensitet
+Intensità cascata	Vattenfallets intensitet
+Interrotto	Avbruten
+Inverti ruoli	Byt roller
+Invia	Skicka
+Invio ai programmi di log spento: si accende in Impostazioni › REGISTRO DEI QSO.	Sändning till loggprogram är avstängd: slå på den i Inställningar › QSO-LOGG.
+Invio CW (testo delle macro dal client)	CW-sändning (makrotext från klienten)
+IP pubblico non verificabile dai servizi esterni	Offentlig IP kan inte kontrolleras av externa tjänster
+IP pubblico visto da internet: 	Offentlig IP kan inte kontrolleras av externa tjänster 
+IP server	Offentlig IP sedd från internet:
+IP-TRX-CTRL abbinamento	IP-TRX-CTRL parkoppling
+IP-TRX-CTRL abbinamento client	IP-TRX-CTRL klientparkoppling
+IP-TRX-CTRL azzurra	IP-TRX-CTRL ljusblå
+IP-TRX-CTRL pagina web	IP-TRX-CTRL webbsida
+IP-TRX-CTRL · prima configurazione	IP-TRX-CTRL · första inställning
+IP-TRX-CTRL · protezione ROS	IP-TRX-CTRL · SWR-skydd
+IP-TRX-CTRL · versioni	IP-TRX-CTRL · versioner
+IP-TRX-CTRL – GUIDA RAPIDA	IP-TRX-CTRL – SNABBGUIDE
+IP-TRX-CTRL.app è in una cartella in cui non puoi scrivere (o è ancora dentro il .dmg): spostalo in Applicazioni	IP-TRX-CTRL.app ligger i en mapp där du inte kan skriva (eller fortfarande i .dmg-filen): flytta den till Program
+IPv4 sì (	IPv4 ja (
+IPv6 solo locale (	IPv6 bara lokalt (
+IPv6 sì (	IPv6 ja (
+Jitter buffer (pre-riempimento): 	Jitterbuffert (förfyllnad): 
+KEYER (solo client)\nSSB: F1..F8 trasmettono messaggi WAV (pulsante «File WAV…»). Filtro, compressore e volume come in WavPTT.\nCW: F1..F8 trasmettono testi in CW con il keyer interno della radio (pulsante «Macro…»).\nVariabili: {MYCALL} {CALL} {NR} {RST}. Ctrl+Alt+F1..F8 funzionano anche da altri programmi. Esc interrompe.	NYCKLING (bara klient)\nSSB: F1..F8 sänder WAV-meddelanden (knappen «WAV-filer…»). Filter, kompressor och volym som i WavPTT.\nCW: F1..F8 sänder CW-texter med radions inbyggda nyckling (knappen «Makro…»).\nVariabler: {MYCALL} {CALL} {NR} {RST}. Ctrl+Alt+F1..F8 fungerar även från andra program. Esc avbryter.
+keyer della radio via CAT	radions nyckling via CAT
+l'altro PC chiede di tornare a TCP	den andra datorn ber att gå tillbaka till TCP
+L'altro PC ha una versione più vecchia	Den andra datorn har en äldre version
+l'altro PC riceve su UDP	den andra datorn tar emot på UDP
+l'operatore si è scollegato: il primo che si ricollega trasmette	operatören kopplade ner: den som ansluter först igen sänder
+l'UPnP l'ha dato un altro apparecchio della rete (	UPnP kom från en annan enhet i nätet (
+la cartella del programma (	programmappen (
+La chiave del server «	Serverns nyckel «
+la frequenza del VFO B	VFO B:s frekvens
+la porta CW coincide con quella del CAT (aperta da rigctld): il CW viene inviato via CAT; scegli la seconda porta seriale della radio o un adattatore	CW-porten är samma som CAT-porten (öppnad av rigctld): CW skickas via CAT; välj radions andra seriella port eller en adapter
+la radio accetta il collegamento, accesso in corso…	radion godtar anslutningen, loggar in…
+la radio concede CI-V e audio, apertura dei flussi…	radion beviljar CI-V och ljud, öppnar strömmarna…
+la radio ha chiuso i flussi di CI-V e audio	radion stängde CI-V- och ljudströmmarna
+la radio ha chiuso il collegamento	radion stängde anslutningen
+la radio ha chiuso la sessione: mi ricollego	radion stängde sessionen: ansluter igen
+la radio ha rifiutato il rinnovo dell'accesso: mi ricollego	radion nekade förnyad inloggning: ansluter igen
+la radio ha tolto CI-V e audio (un altro programma?): mi ricollego	radion drog tillbaka CI-V och ljud (ett annat program?): ansluter igen
+La radio non accetta testo CW via CAT (send_morse)	Radion godtar inte CW-text via CAT (send_morse)
+La radio non risponde su nessuna porta: controlla cavo, alimentazione e impostazioni CI-V/CAT.	Radion svarar inte på någon port: kontrollera kabel, strömförsörjning och CI-V/CAT-inställningar.
+la radio rifiuta il collegamento: un altro programma (ARCP-890, wfview…) è già collegato, o KNS è spento nel menu	radion nekar anslutningen: ett annat program (ARCP-890, wfview…) är redan anslutet, eller KNS är avstängt i menyn
+la radio risponde ma non dà l'identificativo	radion svarar men anger ingen identitet
+la radio risponde, accesso in corso…	radion svarar, loggar in…
+la radio risponde, identificativo 	radion svarar, identitet 
+La radio è collegata in rete (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705…; Kenwood TS-890S): niente cavi USB al PC	Radion är ansluten till nätet (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705…; Kenwood TS-890S): inga USB-kablar till datorn
+la radio è in uso da 	radion används av 
+La rete di Windows è impostata come «Pubblica»: Windows blocca le risposte del router. Impostazioni › Rete e Internet › proprietà della rete › scegli «Privata», poi riavvia il programma.	Windows-nätet är inställt som «Offentligt»: Windows blockerar routerns svar. Inställningar › Nätverk och Internet › nätverkets egenskaper › välj «Privat» och starta sedan om programmet.
+LAN Icom	Icom LAN
+Larghezza	Bredd
+Lascia bloccata	Låt vara spärrad
+Latenza	Latens
+Le impostazioni valgono sul server (è lui che misura il ROS e blocca la trasmissione): vengono mandate al server al salvataggio.	Inställningarna gäller på servern (den mäter SWR och spärrar sändningen): de skickas till servern när du sparar.
+Le impostazioni valgono sul server. Per cambiarle da qui collega il client a un server 0.2.4 o successivo con la radio in funzione.	Inställningarna gäller på servern. För att ändra dem härifrån, anslut klienten till en server 0.2.4 eller nyare med radion igång.
+Le memorie del server le cambia solo un client che può trasmettere (	Serverns minnen kan bara ändras av en klient som får sända (
+Le parti nuove si possono nascondere per tenere la finestra più piccola.	De nya delarna kan döljas för att hålla fönstret mindre.
+Leggi dalla radio	Läs från radion
+Leggo l'elenco delle radio da Hamlib…	Läser listan över radioapparater från Hamlib…
+libX11 non disponibile: 	libX11 inte tillgängligt: 
+Linux / Raspberry: il programma crea da solo due cavi (IP-TRX-CTRL RX e TX) con pactl.	Linux / Raspberry: programmet skapar själv två kablar (IP-TRX-CTRL RX och TX) med pactl.
+Livello	Nivå
+Livello audio ricevuto dal client	Ljudnivå mottagen från klienten
+Livello audio ricevuto dal server	Ljudnivå mottagen från servern
+Livello audio ricevuto dalla radio	Ljudnivå mottagen från radion
+Livello Hamlib per il guadagno TX (es. MICGAIN)	Hamlib-nivå för TX-förstärkning (t.ex. MICGAIN)
+lo split	split
+Locatore	Lokator
+Macro CW (F1 – F8)	CW-makron (F1 – F8)
+Manda ogni QSO ai programmi di log con il protocollo UDP di WSJT-X (GridTracker, JTAlert, Log4OM, N1MM…)	Skicka varje QSO till loggprogram med WSJT-X:s UDP-protokoll (GridTracker, JTAlert, Log4OM, N1MM…)
+manipolatore CW	CW-nyckel
+Manipolatore iambico, modo A	Jambisk nyckel, läge A
+Manipolatore iambico, modo B	Jambisk nyckel, läge B
+Memorie	Minnen
+Memorie (di questo PC e del server)	Minnen (den här datorns och serverns)
+Memorie WAV (F1 – F8)	WAV-minnen (F1 – F8)
+messaggio di controllo 	styrmeddelande 
+metodo non permesso	metoden inte tillåten
+Metodo PTT e CW	PTT- och CW-metod
+Metti mute	Tysta
+Mi scollego da «	Jag kopplar ner från «
+Microfono (verso la radio)	Mikrofon (till radion)
+Microfono non disponibile (permesso negato?)	Mikrofonen inte tillgänglig (behörighet nekad?)
+MIDI non disponibile sul Mac: usa il modo tastiera. 	MIDI inte tillgängligt på Mac: använd tangentbordsläget. 
+minuti	minuter
+Mio IP	Min IP
+Mio IP (client)	Min IP (klient)
+Mio nominativo	Min anropssignal
+Modello (Hamlib)	Modell (Hamlib)
+modello e indirizzo dell'IC-7300	IC-7300:s modell och adress
+modo	trafiksätt
+MODO CW\nCascata 0-2000 Hz e decodificatore sul pitch (200-1000 Hz, letto dalla radio). Clic su un segnale nella fascia\ndel pitch per spostare il pitch; clic fuori dalla fascia per aprire una finestra di decodifica in più.\nDecodifica (dalla 0.3.9): «DeepCW (rete neurale)» o «Classico». DeepCW è la rete di deepcw-engine (e04, MIT)\nriscritta in C#: ascolta 25 Hz attorno al segnale e legge anche segnali sotto il rumore; il testo esce con 2-3\nsecondi di ritardo, quando è sicuro. La «Larghezza» diventa il campo in cui la sintonia fine automatica\ncerca il segnale (±25-100 Hz). Il Classico usa soglia e velocità RX come prima.	CW-LÄGE\nVattenfall 0-2000 Hz och avkodare på tonhöjden (200-1000 Hz, läst från radion). Klicka på en signal i tonhöjds-\nbandet för att flytta tonhöjden; klicka utanför bandet för att öppna ett extra avkodningsfönster.\nAvkodning (sedan 0.3.9): «DeepCW (neuralt nät)» eller «Klassisk». DeepCW är nätet från deepcw-engine (e04, MIT)\nomskrivet i C#: det lyssnar 25 Hz runt signalen och läser även signaler under bruset; texten kommer 2-3\nsekunder senare, när den är säker. «Bredd» blir intervallet där den automatiska finavstämningen\nletar efter signalen (±25-100 Hz). Klassisk använder tröskel och RX-hastighet som förut.
+MODO CW: FILTRO E CASCATA\nEntrando in CW il programma chiede alla radio il filtro largo (3000 Hz di serie, scelta 1200-3600 Hz) così la\ncascata mostra tutta la banda 0-2000 Hz; togli «Filtro largo» per tornare al filtro stretto. Il cursore\n«Intensità» abbassa il colore del rumore e fa risaltare i segnali; dalla 0.3.9, come in SkyRoof di VE3NEA, ci\nsono anche «Contrasto» e «Colori» (le tavolozze di SkyRoof, valide anche per il panadapter), ogni riga è riferita\nal suo rumore e i segnali stretti non spariscono quando la cascata è bassa. Dalla 0.2.5 la cascata scorre 3 volte più\nveloce (una colonna ogni 21 ms circa, circa 14 secondi visibili). A destra lo scostamento dal pitch (000 sul\npitch), a sinistra la QRG reale dei segnali; col mouse sulla cascata si legge la QRG precisa del punto.	CW-LÄGE: FILTER OCH VATTENFALL\nVid byte till CW ber programmet radion om det breda filtret (3000 Hz som standard, val 1200-3600 Hz) så att\nvattenfallet visar hela bandet 0-2000 Hz; avmarkera «Brett filter» för att gå tillbaka till det smala filtret. Reglaget\n«Intensitet» sänker brusets färg och får signalerna att framträda; sedan 0.3.9 finns, som i SkyRoof av VE3NEA,\näven «Kontrast» och «Färger» (SkyRoofs paletter, gäller även panadaptern), varje rad relateras\ntill sitt eget brus och smala signaler försvinner inte när vattenfallet är lågt. Sedan 0.2.5 rullar vattenfallet 3 gånger\nsnabbare (en kolumn ungefär var 21:a ms, ungefär 14 sekunder synliga). Till höger avvikelsen från tonhöjden (000 på\ntonhöjden), till vänster signalernas verkliga frekvens; med musen på vattenfallet läser man punktens exakta frekvens.
+Mute / inibizione: 	Tyst / spärr: 
+Mute / inibizione: —	Tyst / spärr: —
+Mute dell'ingresso audio del server tolto in automatico.	Tystningen av serverns ljudingång togs bort automatiskt.
+Mute dell'uscita audio del server tolto in automatico.	Tystningen av serverns ljudutgång togs bort automatiskt.
+Nel menu della radio: Set › Network › Network Control ON, e un utente in Network User1 (nome e password, al massimo 16 caratteri; IC-705: anche Wi-Fi o rete LAN attiva e collegata). Il programma parla con la radio come RS-BA1, wfview e Hamlib: tre porte UDP (controllo 50001, poi CI-V e audio sulle porte che la radio assegna), audio LPCM 16 bit a 48 kHz ricampionato a 8 kHz. Radio previste: IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705, IC-905. Lascia il modello su «Automatico»: il programma riconosce da solo la radio (dal nome con cui si presenta in rete e dall'identificativo che dà al comando CI-V 19 00) e trova l'indirizzo CI-V che risponde, anche se cambiato nel menu. Kenwood TS-890S: menu KNS acceso con un utente (fino a 32 caratteri), porta 60000; il programma accede con KNS (CAT su TCP 60000, audio VoIP RTP a 16 kHz su UDP 60001) e nel menu della radio l'ingresso audio di trasmissione va messo su LAN. Da fuori casa: VPN (Tailscale, WireGuard) verso la rete della radio, oppure le porte aperte sul router (Icom UDP 50001-50003, Kenwood TCP 60000 e UDP 60001).	I radions meny: Set › Network › Network Control ON och en användare i Network User1 (namn och lösenord, högst 16 tecken; IC-705: även Wi-Fi eller LAN aktivt och anslutet). Programmet talar med radion som RS-BA1, wfview och Hamlib: tre UDP-portar (styrning 50001, sedan CI-V och ljud på portarna som radion tilldelar), LPCM-ljud 16 bitar med 48 kHz omsamplat till 8 kHz. Stödda radioapparater: IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705, IC-905. Låt modellen stå på «Automatisk»: programmet känner själv igen radion (på namnet den visar i nätet och på identiteten den ger på CI-V-kommandot 19 00) och hittar den CI-V-adress som svarar, även om den har ändrats i menyn. Kenwood TS-890S: KNS-menyn på med en användare (upp till 32 tecken), port 60000; programmet loggar in med KNS (CAT på TCP 60000, VoIP-ljud RTP med 16 kHz på UDP 60001) och i radions meny ska ljudingången för sändning stå på LAN. Utanför hemmet: VPN (Tailscale, WireGuard) till radions nät, eller portarna öppna i routern (Icom UDP 50001-50003, Kenwood TCP 60000 och UDP 60001).
+Nel programma digitale scegli la radio «TCI Client» (JTDX: Impostazioni › Radio › TCI) con indirizzo 127.0.0.1 e questa porta (di serie 40001): frequenza, modo, split e PTT passano alla radio, l'audio ricevuto arriva al programma e quello che trasmette va alla radio, come per una radio SDR con TCI. Il server ascolta solo su questo PC. Stato: 	I digitalprogrammet, välj radion «TCI Client» (JTDX: Inställningar › Radio › TCI) med adress 127.0.0.1 och den här porten (40001 som standard): frekvens, trafiksätt, split och PTT går till radion, det mottagna ljudet kommer till programmet och det som det sänder går till radion, som för en SDR-radio med TCI. Servern lyssnar bara på den här datorn. Status: 
+Nero	Svart
+nero	svart
+nessun abbinamento	ingen parkoppling
+nessun altro router UPnP: non uso l'apparecchio 	ingen annan UPnP-router: jag använder inte enheten 
+nessun broker	ingen broker
+Nessun cavo trovato: installa BlackHole 2ch (brew install blackhole-2ch) e riavvia il programma.	Ingen kabel hittades: installera BlackHole 2ch (brew install blackhole-2ch) och starta om programmet.
+Nessun cavo trovato: installa VB-CABLE (lo propone l'installatore) e riavvia il PC.	Ingen kabel hittades: installera VB-CABLE (installationsprogrammet erbjuder det) och starta om datorn.
+Nessun client abbinato.	Ingen parkopplad klient.
+Nessun dispositivo MIDI trovato. 	Ingen MIDI-enhet hittades. 
+Nessun filtro	Inget filter
+nessun filtro: escono anche le porte alte	inget filter: även höga portar går ut
+nessun indirizzo del server sul broker	ingen serveradress på brokern
+nessun indirizzo IPv6 pubblico su questo PC	ingen offentlig IPv6-adress på den här datorn
+nessun pacchetto UDP da 4 s	inget UDP-paket på 4 s
+nessun server abbinato	ingen parkopplad server
+Nessun server abbinato.	Ingen parkopplad server.
+Nessun server ha risposto a questo codice fisso (cifre sbagliate, codice fisso disattivato o cambiato, server spento).	Ingen server svarade på den här fasta koden (fel siffror, fast kod avstängd eller ändrad, server avstängd).
+Nessun server ha risposto a questo numero (cifre sbagliate, numero scaduto o broker MQTT irraggiungibili).	Ingen server svarade på det här numret (fel siffror, numret har gått ut eller MQTT-brokrarna går inte att nå).
+nessuna memoria	inga minnen
+Nessuna porta aperta sul router: aspetto le porte del client	Ingen port öppen i routern: väntar på klientens portar
+Nessuna porta apribile	Ingen port kan öppnas
+nessuna porta per il CW: il CW viene inviato via CAT	ingen port för CW: CW skickas via CAT
+Nessuna porta è apribile: io mi spengo perché non riesco a funzionare.	Ingen port kan öppnas: jag stänger av eftersom jag inte kan fungera.
+nessuna porta è risultata raggiungibile da internet su nessuno dei due lati	ingen port visade sig nåbar från internet på någon av sidorna
+nessuna risorsa libera	inga lediga resurser
+nessuna risposta	inget svar
+nessuna risposta (i pacchetti vengono scartati: firewall, router senza inoltro o CGNAT)	inget svar (paketen kastas: brandvägg, router utan vidarebefordran eller CGNAT)
+Niente cambi di frequenza, modo, filtro e split durante la trasmissione	Inga ändringar av frekvens, trafiksätt, filter och split under sändning
+Nome	Namn
+nome del client	klientens namn
+nome del server	serverns namn
+Nome sul tasto	Namn på knappen
+nome utente (da 1 a 32 caratteri) e password (al massimo 32) dell'utente KNS della radio	användarnamn (1 till 32 tecken) och lösenord (högst 32) för radions KNS-användare
+Nome utente e password della radio: al massimo 	Radions användarnamn och lösenord: högst 
+nome utente e password della radio: al massimo 16 caratteri (come nel menu Network User della radio)	radions användarnamn och lösenord: högst 16 tecken (som i radions meny Network User)
+nome utente o password della radio sbagliati	fel användarnamn eller lösenord för radion
+nome utente o password KNS sbagliati (provati amministratore e utente): controlla il menu KNS della radio	fel KNS-användarnamn eller lösenord (administratör och användare provade): kontrollera radions KNS-meny
+Nominativo	Anropssignal
+nominativo	anropssignal
+non autorizzato (PCP disattivato o vietato per questo PC nel router)	inte behörig (PCP avstängt eller förbjudet för den här datorn i routern)
+non avviata: 	inte startad: 
+Non c'è ancora un abbinamento da esportare.	Det finns ingen parkoppling att exportera än.
+Non collegato al server	Inte ansluten till servern
+non configurata	inte konfigurerad
+non disponibile su Windows 32 bit	inte tillgängligt på 32-bitars Windows
+Non disponibile su Windows 32 bit.	Inte tillgängligt på 32-bitars Windows.
+non disponibile: 	inte tillgängligt: 
+Non disponibili nella versione per Windows 32 bit.	Inte tillgängliga i versionen för 32-bitars Windows.
+non il router che porta a internet: le porte aperte lì non arrivano da fuori.\nAttiva l'UPnP sul router principale (di solito 192.168.1.1 o 192.168.0.1) e, se puoi, spegnilo sull'altro apparecchio. Oppure scegli due porte in Impostazioni › PORTE APERTE SUL ROUTER e inoltrale a mano verso questo PC.	inte routern mot internet: portar öppnade där når inte in utifrån.\nAktivera UPnP i huvudroutern (oftast 192.168.1.1 eller 192.168.0.1) och stäng om möjligt av det i den andra enheten. Eller välj två portar i Inställningar › PORTAR ÖPPNADE I ROUTERN och vidarebefordra dem för hand till den här datorn.
+NON raggiungibile	INTE nåbar
+Non riesco a preparare l'abbinamento: il motivo è nell'ultima riga del registro qui sotto. Poi premi Riprova.	Jag kan inte förbereda parkopplingen: orsaken står på sista raden i loggen nedan. Tryck sedan Försök igen.
+Non riesco a salvare: 	Kan inte spara: 
+Non riesco a salvarla: 	Kan inte spara den: 
+Non riesco a salvarlo: 	Kan inte spara den: 
+Non riesco a scrivere il registro: 	Kan inte skriva loggboken: 
+non risponde	svarar inte
+non sono compatibili. Aggiorna tutti e due i PC alla stessa versione.	är inte kompatibla. Uppdatera båda datorerna till samma version.
+non verificabile	kan inte kontrolleras
+non verificabile (portquiz.net non risponde)	kan inte kontrolleras (portquiz.net svarar inte)
+non verificabile (servizi esterni non disponibili): la considero buona	kan inte kontrolleras (externa tjänster inte tillgängliga): jag räknar den som bra
+Notch automatico (ANF)	Automatiskt notch (ANF)
+Notch automatico (Hamlib ANF)	Automatiskt notch (Hamlib ANF)
+Note	Anteckningar
+Note (	Anteckningar (
+Notte	Natt
+notte	natt
+NOVITÀ DELLA 0.3.9\n- Decodifica CW con la rete neurale DeepCW (scheda CW › «Decodifica»), cascata in stile SkyRoof con «Contrasto»\n  e «Colori»: vedi MODO CW più sotto.\n- Meno RAM: l'eseguibile non è più compresso (26-40 MB in meno mentre il programma è aperto).\n- Ricerca del router (UPnP): il programma chiede prima al router se risponde e solo dopo usa Open.NAT; prima\n  la ricerca poteva occupare fino a tre core per 30 secondi ogni minuto e mezzo.\n- Linux: niente giri a vuoto se la scheda audio USB si stacca.	NYTT I 0.3.9\n- CW-avkodning med det neurala nätet DeepCW (fliken CW › «Avkodning»), vattenfall i SkyRoof-stil med «Kontrast»\n  och «Färger»: se CW-LÄGE längre ner.\n- Mindre RAM: programfilen är inte längre komprimerad (26-40 MB mindre medan programmet är öppet).\n- Routersökning (UPnP): programmet frågar först om routern svarar och använder först därefter Open.NAT; tidigare\n  kunde sökningen belasta upp till tre kärnor i 30 sekunder varannan och en halv minut.\n- Linux: inga tomma loopar om USB-ljudkortet kopplas ur.
+NOVITÀ DELLA 0.4.0\n- .NET 10: .NET 8 non riceve più correzioni di sicurezza dal 10 novembre 2026 (Windows 7 resta su .NET 6).\n- Aggiornamenti firmati: l'aggiornamento automatico installa solo versioni firmate dall'autore (SHA256SUMS\n  firmato); un file sostituito su GitHub o una versione senza firma non si installano da soli.\n- Flatpak per Linux (x86_64 e ARM64) con Hamlib e i cavi audio virtuali; Homebrew sui Mac; winget su Windows.\n- Audio Opus con meno memoria temporanea (Concentus 2.2).	NYTT I 0.4.0\n- .NET 10: .NET 8 får inga säkerhetsuppdateringar sedan den 10 november 2026 (Windows 7 stannar på .NET 6).\n- Signerade uppdateringar: den automatiska uppdateringen installerar bara versioner signerade av upphovsmannen (signerad\n  SHA256SUMS); en fil som bytts ut på GitHub eller en version utan signatur installeras inte av sig själv.\n- Flatpak för Linux (x86_64 och ARM64) med Hamlib och de virtuella ljudkablarna; Homebrew på Mac; winget på Windows.\n- Opus-ljud med mindre tillfälligt minne (Concentus 2.2).
+NR neurale	Neural NR
+NR neurale spento: 	Neural NR av: 
+Numero	Nummer
+Numero di abbinamento (10 cifre) mostrato dal server, o codice fisso del server (12 cifre)	Parkopplingsnummer (10 siffror) som servern visar, eller serverns fasta kod (12 siffror)
+Numero di abbinamento da dettare al client (10 minuti, una sola volta)	Parkopplingsnummer att läsa upp för klienten (10 minuter, bara en gång)
+Numero non valido: servono 	Ogiltigt nummer: det krävs 
+numero temporaneo	tillfälligt nummer
+nuova	ny
+Nuova QRG (Hz)	Ny frekvens (Hz)
+Ogni QSO va anche a 	Varje QSO går även till 
+Operatore alla radio (	Operatör vid radion (
+pacat/parec non disponibili: 	pacat/parec inte tillgängliga: 
+Pacchetti persi	Förlorade paket
+PACCHETTO	PAKET
+pactl non disponibile (installa pulseaudio-utils o pipewire-pulse)	pactl inte tillgängligt (installera pulseaudio-utils eller pipewire-pulse)
+pagina non trovata	sidan hittades inte
+pagina web	webbsida
+pagina web da 	webbsida från 
+Panadapter dallo scopio della radio (comandi CI-V 27 10 e 27 11 sul flusso di rete)	Panadapter från radions scope (CI-V-kommandon 27 10 och 27 11 via nätströmmen)
+PANADAPTER DELLA RADIO	RADIONS PANADAPTER
+PANADAPTER DELLA RADIO (dalla 0.3.0)\nLo spettro della radio, a scelta: sul server Impostazioni › Panadapter (spento all'installazione), su ogni PC\nImpostazioni › Finestra principale. SDR con CAT via TCI: flusso IQ, niente altro da impostare. Icom con scopio:\nuna porta CI-V che Hamlib non usa (per esempio la seconda porta USB impostata come CI-V), velocità e indirizzo\nCI-V della radio. Clic sullo spettro = sintonia lì, rotella = un passo. Funzione nuova: se resta in attesa dei\ndati, la riga di stato e sessioni.log (righe PANADAPTER) dicono cosa manca.\nFonti: Icom CI-V Reference Guide IC-9700 e IC-7300MK2 (comandi 27 00, 27 10, 27 11)\n  https://www.icomfrance.com/uploads/files/produit/not-IC-9700_ENG_CI-V_1-en.pdf\n  https://icomuk.co.uk/files/icom/PDF/productAdditionalFile/IC-7300MK2_ENG_CI-V_0.pdf\n  Libreria TCI github.com/ftl/tci (iq_start, iq_samplerate, dds, rx_nr_enable, rx_nb_enable, rx_anf_enable, sql_enable)\n  https://pkg.go.dev/github.com/ftl/tci/client\n  Manuale di rigctl (funzioni NR, NB, ANF, COMP; livelli ATT, PREAMP, AGC, SQL, ALC)\n  https://hamlib.sourceforge.net/html/rigctl.1.html	RADIONS PANADAPTER (sedan 0.3.0)\nRadions spektrum, valfritt: på servern Inställningar › Panadapter (av vid installationen), på varje dator\nInställningar › Huvudfönster. SDR med CAT via TCI: IQ-ström, inget annat att ställa in. Icom med scope:\nen CI-V-port som Hamlib inte använder (till exempel den andra USB-porten inställd som CI-V), radions hastighet och CI-V-\nadress. Klick på spektrumet = stäm av där, hjul = ett steg. Ny funktion: om den fortsätter att vänta på\ndata säger statusraden och sessioni.log (rader PANADAPTER) vad som saknas.\nKällor: Icom CI-V Reference Guide IC-9700 och IC-7300MK2 (kommandon 27 00, 27 10, 27 11)\n  https://www.icomfrance.com/uploads/files/produit/not-IC-9700_ENG_CI-V_1-en.pdf\n  https://icomuk.co.uk/files/icom/PDF/productAdditionalFile/IC-7300MK2_ENG_CI-V_0.pdf\n  TCI-bibliotek github.com/ftl/tci (iq_start, iq_samplerate, dds, rx_nr_enable, rx_nb_enable, rx_anf_enable, sql_enable)\n  https://pkg.go.dev/github.com/ftl/tci/client\n  rigctl-manualen (funktioner NR, NB, ANF, COMP; nivåer ATT, PREAMP, AGC, SQL, ALC)\n  https://hamlib.sourceforge.net/html/rigctl.1.html
+Panadapter della radio (se il server lo fornisce)	Radions panadapter (om servern erbjuder den)
+PANADAPTER DELLA RADIO (SERVER)	RADIONS PANADAPTER (SERVER)
+Panadapter della radio per i client e per questa finestra	Radions panadapter för klienterna och för det här fönstret
+Passo di sintonia	Avstämningssteg
+PEDALE PTT E TASTO CW (CLIENT)	PTT-PEDAL OCH CW-NYCKEL (KLIENT)
+PEDALE PTT E TASTO CW (client)\nImpostazioni › «Pedale PTT e tasto CW». Collega un pedale tra RTS e CTS e un tasto verticale tra DTR e DSR di una\nporta seriale (anche adattatore USB): il programma alza RTS e DTR e legge CTS/DSR/DCD ogni millisecondo.\nIl tasto viene ripetuto sul server con un ritardo fisso (250 ms di serie) che assorbe i ritardi di internet.\nVa bene anche la porta virtuale di un altro programma: su Windows una coppia com0com (RTS→CTS, DTR→DSR).	PTT-PEDAL OCH CW-NYCKEL (klient)\nInställningar › «PTT-pedal och CW-nyckel». Anslut en pedal mellan RTS och CTS och en rak nyckel mellan DTR och DSR på en\nseriell port (även USB-adapter): programmet sätter RTS och DTR och läser CTS/DSR/DCD varje millisekund.\nNycklingen upprepas på servern med en fast fördröjning (250 ms som standard) som tar upp internets fördröjningar.\nÄven ett annat programs virtuella port fungerar: på Windows ett com0com-par (RTS→CTS, DTR→DSR).
+Per 20 giri il server e il client si sono scambiati sul broker MQTT le porte aperte con UPnP e hanno provato a collegarsi in tutti e due i versi, senza riuscirci.	I 20 varv har servern och klienten utbytt de med UPnP öppnade portarna via MQTT-brokern och försökt ansluta i båda riktningarna, utan att lyckas.
+Per invertire i ruoli i due programmi devono essere collegati.	För att byta roller måste de två programmen vara anslutna.
+Per mandare una nota il client dev'essere collegato al server.	För att skicka en anteckning måste klienten vara ansluten till servern.
+per questo sistema non c'è un pacchetto che si aggiorna da solo	för det här systemet finns inget paket som uppdaterar sig självt
+Per usare il programma serve la dichiarazione d'uso radioamatoriale.	För att använda programmet krävs intyget om amatörradioanvändning.
+Percorso del programma non disponibile.	Programmets sökväg inte tillgänglig.
+Percorso di rigctld	Sökväg till rigctld
+Percorso di rigctld (vuoto = automatico)	Sökväg till rigctld (tom = automatisk)
+perforazione non riuscita dopo 	hålslagning misslyckades efter 
+perforazione non riuscita: l'audio resta su TCP	hålslagning misslyckades: ljudet stannar på TCP
+perforazione riuscita in 	hålslagning lyckades på 
+perforazione riuscita verso 	hålslagning lyckades till 
+PIÙ ASCOLTATORI (server, dalla 0.3.6)\nImpostazioni › Sicurezza in trasmissione (server) › «Altri client e pagine web possono collegarsi in solo ascolto»\n(attiva di serie). Mentre un operatore usa la radio, fino a 8 altri client abbinati o pagine web si collegano lo\nstesso: sentono l'audio della radio e vedono frequenza e strumenti, ma non trasmettono né cambiano nulla. In alto\ncompare «tu sei in solo ascolto: trasmette X»; sul server il riquadro dell'altro PC mostra gli ascoltatori.\nQuando l'operatore si scollega gli ascoltatori vengono scollegati e il primo che si ricollega diventa operatore.	FLERA LYSSNARE (server, sedan 0.3.6)\nInställningar › Sändsäkerhet (server) › «Andra klienter och webbsidor kan ansluta för endast lyssning»\n(på som standard). Medan en operatör använder radion kan upp till 8 andra parkopplade klienter eller webbsidor ansluta\nändå: de hör radions ljud och ser frekvens och instrument, men sänder inte och ändrar inget. Överst\nvisas «du lyssnar bara: X sänder»; på servern visar rutan för den andra datorn lyssnarna.\nNär operatören kopplar ner kopplas lyssnarna bort och den som ansluter först igen blir operatör.
+Play: ascolto sull'uscita audio locale, senza PTT.	Play: lyssna på den lokala ljudutgången, utan PTT.
+Porta	Port
+porta 	port 
+Porta al pitch (QSY)	Till tonhöjden (QSY)
+Porta CI-V	CI-V-port
+porta CI-V non scelta	CI-V-port inte vald
+Porta CW 	CW-port 
+porta del PC occupata	datorns port upptagen
+Porta di controllo della radio non valida (di solito 50001).	Ogiltig styrport för radion (oftast 50001).
+Porta HTTPS	HTTPS-port
+porta nuova del server	ny port för servern
+porta nuova in rete locale	ny port i lokala nätet
+Porta PTT 	PTT-port 
+Porta seriale	Seriell port
+Porta seriale 	Seriell port 
+Porta seriale del client letta come ingresso: un pedale tra RTS e CTS, un tasto verticale tra DTR e DSR. Va bene anche la porta virtuale di un altro programma (su Windows una coppia com0com).	Klientens seriella port läst som ingång: en pedal mellan RTS och CTS, en rak nyckel mellan DTR och DSR. Även ett annat programs virtuella port fungerar (på Windows ett com0com-par).
+Porta seriale per il CW	Seriell port för CW
+Porta seriale per RTS/DTR	Seriell port för RTS/DTR
+Porta seriale – DTR	Seriell port – DTR
+Porta seriale – RTS	Seriell port – RTS
+Porta TCI	TCI-port
+Porta UDP	UDP-port
+porta UDP 	UDP-port 
+PORTE 	PORTAR 
+Porte 8883 e 8886: collegamento cifrato (TLS) con il certificato verificato; se non riesce il programma usa la 1883 da solo. I messaggi sono comunque cifrati con la chiave dell'abbinamento. Di serie: 	Portarna 8883 och 8886: krypterad anslutning (TLS) med kontrollerat certifikat; lyckas den inte använder programmet själv 1883. Meddelandena är ändå krypterade med parkopplingsnyckeln. Standard: 
+PORTE APERTE SUL ROUTER	PORTAR ÖPPNADE I ROUTERN
+Porte automatiche	Automatiska portar
+Porte automatiche in uso adesso (cambiano a ogni avvio)	Automatiska portar som används nu (ändras vid varje start)
+PORTE con le porte del client non sono riuscito ad aprirne due: torno alle porte casuali	PORTAR med klientens portar kunde jag inte öppna två: går tillbaka till slumpmässiga portar
+porte del server non pronte	serverns portar inte klara
+PORTE E COLLEGAMENTO\nIl server apre due porte con UPnP (controllo TCP, audio TCP+UDP) e chiede a un server esterno se sono davvero\nraggiungibili da internet; le prime due porte utili vanno sul broker MQTT. Il client le prova; se non riesce apre\nle sue porte, le verifica e le manda al server sul broker MQTT: il server si collega al client (collegamento\ninverso) oppure cambia le sue porte. Il ciclo si ripete per 20 giri; dopo il ventesimo compare «Nessuna porta è\napribile» e il client si chiude con «Exit». Attiva UPnP su almeno uno dei due router.\nRouter senza UPnP: il server usa comunque due porte locali (vanno bene con DMZ o inoltro manuale, e sempre dalla\nstessa rete locale). Se i due PC sono nella stessa casa il client prova anche l'indirizzo locale del server.\nSe le porte del server non sono raggiungibili da internet compare un avviso con le porte da inoltrare.\nA collegamento fatto l'audio prova anche UDP (STUN e perforazione del NAT); se UDP non passa resta su TCP.\nIl percorso in uso compare nella riga della rete dell'altro PC («audio UDP» o «audio TCP»).\nRETI FILTRATE (dalla 0.2.4): all'avvio il client prova quali porte escono dalla sua rete (443, 80, 8443, 8080…).\nSe la rete le filtra (aziende, alberghi, Wi-Fi pubblici) manda l'elenco al server sul broker MQTT e il server\nchiede al router proprio quelle come porte esterne, inoltrate verso porte libere del PC.\nABBINAMENTO CON IL CICLO DELLE PORTE (dalla 0.2.7): il server dice al client se le sue porte sono raggiungibili da\ninternet (e se è dietro CGNAT). Se i due PC escono con lo stesso IP pubblico il client prova prima la rete locale.\nSe il collegamento diretto non riesce partono fino a 20 giri: in ognuno il client apre una porta NUOVA (a giri\nalterni una comune come 443, 80, 8080 o una a caso), la verifica e la propone al server sul broker; il server\nprova a collegarsi a lei (collegamento inverso), poi apre anche lui una porta nuova, la verifica e la comunica;\nil client la prova subito. Nessuna porta viene provata due volte. Una porta del server raggiungibile da internet\ndiventa la sua porta di controllo. Tutto lo scambio compare riga per riga nella finestra di abbinamento.\nROUTER (dalla 0.2.8): il router si cerca prima con UPnP e solo se non risponde con NAT-PMP. Se rifiuta le porte\nil programma prova l'altro protocollo; se le rifiuta comunque usa una porta del PC (rete locale, DMZ, inoltro\nmanuale) e l'abbinamento continua con il ciclo delle porte e il collegamento inverso.\nPORTE APERTE SUL ROUTER (dalla 0.3.4): in Impostazioni si scrivono due porte, controllo (TCP) e audio\n(TCP e UDP), da inoltrare a mano sul router principale verso il PC con lo stesso numero dentro e fuori. Il server\nle usa al posto di quelle casuali; il client le propone per il collegamento inverso. Sotto c'è l'elenco delle due\nporte da aprire, con «Copia l'elenco». Se all'UPnP risponde un altro apparecchio della rete (ripetitore, nodo\nmesh, router in cascata: il suo IP esterno è nella stessa rete del PC) il programma non lo usa e lo scrive nel\nregistro; con doppio NAT o CGNAT prova una sola porta invece di 6.\nFIREWALL DI WINDOWS: l'installatore consente il programma su tutte le reti; con le versioni portatili usa\nImpostazioni › Rete e audio › «Consenti nel firewall di Windows» (serve soprattutto sul server).	PORTAR OCH ANSLUTNING\nServern öppnar två portar med UPnP (styrning TCP, ljud TCP+UDP) och frågar en extern server om de verkligen är\nnåbara från internet; de två första användbara portarna läggs på MQTT-brokern. Klienten provar dem; lyckas den inte öppnar den\nsina egna portar, kontrollerar dem och skickar dem till servern via MQTT-brokern: servern ansluter till klienten (omvänd\nanslutning) eller byter sina portar. Cykeln upprepas i 20 varv; efter det tjugonde visas «Ingen port kan\nöppnas» och klienten stängs med «Exit». Aktivera UPnP i minst en av de två routrarna.\nRouter utan UPnP: servern använder ändå två lokala portar (fungerar med DMZ eller manuell vidarebefordran, och alltid från\nsamma lokala nät). Om de två datorerna är i samma hus provar klienten även serverns lokala adress.\nOm serverns portar inte är nåbara från internet visas ett meddelande med portarna som ska vidarebefordras.\nNär anslutningen är klar provar ljudet även UDP (STUN och NAT-hålslagning); kommer UDP inte igenom stannar det på TCP.\nVägen som används syns på den andra datorns nätrad («ljud UDP» eller «ljud TCP»).\nFILTRERADE NÄT (sedan 0.2.4): vid start provar klienten vilka portar som går ut från dess nät (443, 80, 8443, 8080…).\nOm nätet filtrerar dem (företag, hotell, offentligt Wi-Fi) skickar den listan till servern via MQTT-brokern och servern\nber routern om exakt de portarna som externa portar, vidarebefordrade till lediga portar på datorn.\nPARKOPPLING MED PORTCYKELN (sedan 0.2.7): servern talar om för klienten om dess portar är nåbara från\ninternet (och om den är bakom CGNAT). Om båda datorerna går ut med samma offentliga IP provar klienten det lokala nätet först.\nOm den direkta anslutningen misslyckas startar upp till 20 varv: i varje varv öppnar klienten en NY port (varannat\nvarv en vanlig som 443, 80, 8080 eller en slumpmässig), kontrollerar den och föreslår den för servern via brokern; servern\nförsöker ansluta till den (omvänd anslutning), öppnar sedan själv en ny port, kontrollerar den och meddelar den;\nklienten provar den genast. Ingen port provas två gånger. En serverport som är nåbar från internet\nblir dess styrport. Hela utbytet visas rad för rad i parkopplingsfönstret.\nROUTER (sedan 0.2.8): routern söks först med UPnP och bara om den inte svarar med NAT-PMP. Avvisar den portarna\nprovar programmet det andra protokollet; avvisar den dem ändå använder det en port på datorn (lokalt nät, DMZ, manuell\nvidarebefordran) och parkopplingen fortsätter med portcykeln och den omvända anslutningen.\nPORTAR ÖPPNADE I ROUTERN (sedan 0.3.4): i Inställningar anger man två portar, styrning (TCP) och ljud\n(TCP och UDP), som vidarebefordras för hand i huvudroutern till datorn med samma nummer innanför och utanför. Servern\nanvänder dem i stället för de slumpmässiga; klienten föreslår dem för den omvända anslutningen. Nedanför finns listan över de två\nportarna att öppna, med «Kopiera listan». Om en annan enhet i nätet svarar på UPnP (repeater, mesh-\nnod, router i kaskad: dess externa IP ligger i samma nät som datorn) använder programmet den inte och skriver det i\nloggen; med dubbel NAT eller CGNAT provar det bara en port i stället för 6.\nWINDOWS-BRANDVÄGGEN: installationsprogrammet tillåter programmet på alla nät; med de portabla versionerna, använd\nInställningar › Nät och ljud › «Tillåt i Windows-brandväggen» (behövs framför allt på servern).
+PORTE ifconfig.co ha provato 	PORTAR ifconfig.co provade 
+PORTE ifconfig.co non disponibile: 	PORTAR ifconfig.co inte tillgängligt: 
+PORTE ifconfig.co: risposta 	PORTAR ifconfig.co: svar 
+PORTE il client esce solo da alcune porte (	PORTAR klienten går bara ut genom vissa portar (
+PORTE la porta 	PORTAR porten 
+PORTE porta esterna 	PORTAR extern port 
+PORTE porta scelta 	PORTAR vald port 
+PORTE portchecker.io ha provato la porta 	PORTAR portchecker.io provade porten 
+PORTE portchecker.io non disponibile: 	PORTAR portchecker.io inte tillgängligt: 
+PORTE portchecker.io: risposta 	PORTAR portchecker.io: svar 
+PORTE porte scelte dall'utente tolte: si torna alle porte automatiche	PORTAR portar valda av användaren borttagna: tillbaka till automatiska portar
+PORTE porte scelte per il client: controllo 	PORTAR portar valda för klienten: styrning 
+PORTE prime due porte utili del server: controllo TCP 	PORTAR serverns två första användbara portar: styrning TCP 
+Porte scelte da aprire sul router	Valda portar att öppna i routern
+PORTE uscita del client: 	PORTAR klientens utgång: 
+PORTE uso le porte scelte: controllo TCP 	PORTAR jag använder de valda portarna: styrning TCP 
+PORTE verifica esterna TCP 	PORTAR extern TCP-kontroll 
+Porte, chiavi e riconnessione sono gestite in automatico.	Portar, nycklar och återanslutning sköts automatiskt.
+Potenza	Effekt
+POTENZA\nCursore da 1 a 100 W se la radio converte in watt, altrimenti da 1 a 100 %.	EFFEKT\nReglage från 1 till 100 W om radion räknar om till watt, annars från 1 till 100 %.
+Preamplificatore: ogni clic passa al valore successivo, poi spento	Förförstärkare: varje klick går till nästa värde, sedan av
+Precedenza a chi è alla radio: dopo una trasmissione locale il client non trasmette per	Företräde för den som är vid radion: efter en lokal sändning sänder klienten inte under
+predefinito	standard
+Preparo il numero…	Förbereder numret…
+previsione porta: provo 32 porte da 	portförutsägelse: jag provar 32 portar från 
+Prima di sbloccare controlla antenna, cavo e connettori, l'accordatore e che la frequenza sia nella banda dell'antenna.	Innan du låser upp, kontrollera antenn, kabel och kontakter, antennavstämmaren och att frekvensen ligger inom antennens band.
+PROBE ricevuto da 	PROBE mottagen från 
+PROGRAMMI DIGITALI (CLIENT)	DIGITALPROGRAM (KLIENT)
+PROGRAMMI DIGITALI (client, non su Windows 32 bit)\nImpostazioni › «Programmi digitali». Nel programma (WSJT-X, JTDX, JS8Call, fldigi…) scegli la radio Hamlib\n«NET rigctl», indirizzo 127.0.0.1:4532, PTT «CAT». Audio:\n- Windows 64 bit: VB-CABLE (lo propone l'installatore). Con un cavo il programma usa «CABLE Output» come ingresso\n  e «CABLE Input» come uscita; IP-TRX-CTRL fa il contrario e lavora in semi-duplex. Con due cavi uno per direzione.\n- macOS: BlackHole 2ch (brew install blackhole-2ch).\n- Linux / Raspberry: il programma crea da solo i cavi IPTRX_RX e IPTRX_TX con pactl. Nel programma digitale:\n  ingresso «Monitor of IP-TRX-CTRL_RX», uscita «IP-TRX-CTRL_TX».\nQuando il programma chiede il PTT, IP-TRX-CTRL trasmette con l'audio del programma invece del microfono.	DIGITALPROGRAM (klient, inte på 32-bitars Windows)\nInställningar › «Digitalprogram». I programmet (WSJT-X, JTDX, JS8Call, fldigi…) väljer du Hamlib-radion\n«NET rigctl», adress 127.0.0.1:4532, PTT «CAT». Ljud:\n- 64-bitars Windows: VB-CABLE (installationsprogrammet erbjuder det). Med en kabel använder programmet «CABLE Output» som ingång\n  och «CABLE Input» som utgång; IP-TRX-CTRL gör tvärtom och arbetar i halv duplex. Med två kablar, en per riktning.\n- macOS: BlackHole 2ch (brew install blackhole-2ch).\n- Linux / Raspberry: programmet skapar själv kablarna IPTRX_RX och IPTRX_TX med pactl. I digitalprogrammet:\n  ingång «Monitor of IP-TRX-CTRL_RX», utgång «IP-TRX-CTRL_TX».\nNär programmet begär PTT sänder IP-TRX-CTRL med programmets ljud i stället för mikrofonen.
+Programmi digitali: 	Digitalprogram: 
+Programmi digitali: audio non avviato (	Digitalprogram: ljudet inte startat (
+Pronto	Klar
+Pronto · F1..F8 (Ctrl+Alt+F1..F8 da altri programmi), Esc interrompe · il microfono è escluso mentre parte un messaggio	Klar · F1..F8 (Ctrl+Alt+F1..F8 från andra program), Esc avbryter · mikrofonen är avstängd medan ett meddelande spelas
+Pronto · F1..F8 mandano il testo della macro al server, che lo trasmette in CW (	Klar · F1..F8 skickar makrotexten till servern, som sänder den i CW (
+PROTEZIONE ROS\nIl server legge il ROS (SWR) della radio mentre trasmette. Con ROS da 1.9 in su la barra del ROS lampeggia in\nrosso (avviso). Con ROS da 2.5 in su per due letture di fila (circa un secondo) il server toglie il PTT, ferma\nmessaggi WAV, CW e audio verso la radio e blocca la trasmissione; sul client (e sul server) compare una finestra.\nLa trasmissione resta bloccata finché non premi «Sblocca la trasmissione»: se hai chiuso la finestra, clic sulla\nbarra del ROS per riaprirla. Controlla antenna, cavi, accordatore e banda prima di sbloccare.\nLa protezione è attiva dall'installazione; si disattiva o si cambiano le soglie in Impostazioni › Radio (server),\nanche dal client quando è collegato. Funziona se la radio fornisce il ROS a Hamlib (livello SWR).	SWR-SKYDD\nServern läser radions SWR under sändning. Vid SWR 1,9 eller mer blinkar SWR-stapeln\nrött (varning). Vid SWR 2,5 eller mer två avläsningar i rad (ungefär en sekund) släpper servern PTT, stoppar\nWAV-meddelanden, CW och ljud till radion och spärrar sändningen; på klienten (och på servern) visas ett fönster.\nSändningen förblir spärrad tills du trycker «Lås upp sändningen»: om du har stängt fönstret, klicka på\nSWR-stapeln för att öppna det igen. Kontrollera antenn, kablar, antennavstämmare och band innan du låser upp.\nSkyddet är på från installationen; det stängs av eller trösklarna ändras i Inställningar › Radio (server),\näven från klienten när den är ansluten. Det fungerar om radion ger SWR till Hamlib (nivå SWR).
+Protezione ROS (consigliata, attiva dall'installazione)	SWR-skydd (rekommenderas, på från installationen)
+Prova	Prova
+Provo 	Provar 
+PTT\nPulsante «premi e tieni» o barra spaziatrice. Il server manda in trasmissione la radio con il metodo scelto:\nCAT, RTS, DTR, VOX o TCI. Per sicurezza il PTT si rilascia se il collegamento cade o la finestra perde il fuoco.\nLa spia RX/TX lampeggia di rosso quando la radio trasmette. Sotto il PTT una riga dice da quanto dura la\ntrasmissione e il tempo massimo, oppure perché la trasmissione non è permessa.	PTT\nKnappen «tryck och håll» eller mellanslag. Servern slår över radion på sändning med den valda metoden:\nCAT, RTS, DTR, VOX eller TCI. För säkerhets skull släpper PTT om anslutningen bryts eller fönstret tappar fokus.\nRX/TX-lampan blinkar rött när radion sänder. Under PTT visar en rad hur länge\nsändningen har pågått och maxtiden, eller varför sändning inte är tillåten.
+PTT (PREMI E TIENI)	PTT (TRYCK OCH HÅLL)
+PTT attivo, attendo 	PTT på, väntar 
+PTT del programma sul server	Programmets PTT på servern
+PTT NON PERMESSO	PTT INTE TILLÅTEN
+PTT non riuscito: 	PTT misslyckades: 
+PTT verso la radio	PTT till radion
+Pulisci	Rensa
+Pulsanti delle bande e passo di sintonia	Bandknappar och avstämningssteg
+PUNCH da indirizzo nuovo 	PUNCH från ny adress 
+PUNCH ricevuto	PUNCH mottagen
+PUNCH_ACK ricevuto	PUNCH_ACK mottagen
+Punto d'incontro MQTT	MQTT-mötesplats
+può trasmettere	får sända
+Può trasmettere (altrimenti solo ascolto)	Får sända (annars endast lyssning)
+Quanto filtrare: con i segnali deboli un valore più basso lascia passare più segnale	Hur mycket som filtreras: med svaga signaler släpper ett lägre värde igenom mer signal
+questo PC	den här datorn
+Questo PC: IP-TRX-CTRL 	Den här datorn: IP-TRX-CTRL 
+RADIO (SOLO SERVER)	RADIO (BARA SERVER)
+RADIO ICOM IN RETE (SERVER)	ICOM-RADIO I NÄTET (SERVER)
+RADIO ICOM IN RETE (server, dalla 0.3.6)\nPer IC-7610, IC-9700, IC-705, IC-7300MK2, IC-905 e altre Icom con la rete: il server parla con la radio come\nRS-BA1 e wfview, senza cavi USB e senza un PC accanto alla radio. Sulla radio: Set › Network › Network Control ON\ne un utente in Network User1. Impostazioni › Radio Icom in rete (server): indirizzo della radio, porta 50001,\nutente e password (cifrata su questo PC). Poi: modello Hamlib della radio, PTT «CAT», scheda audio del server\n«Icom LAN · audio della radio» (ricezione e trasmissione a 8 kHz). Il CAT passa da rigctld collegato a un ponte\ninterno verso il flusso CI-V della radio. Protocollo dalle fonti di wfview (GPL 3) e kappanhang.\n  https://gitlab.com/eliggett/wfview   https://github.com/nonoo/kappanhang	ICOM-RADIO I NÄTET (server, sedan 0.3.6)\nFör IC-7610, IC-9700, IC-705, IC-7300MK2, IC-905 och andra Icom med nätverk: servern talar med radion som\nRS-BA1 och wfview, utan USB-kablar och utan en dator bredvid radion. På radion: Set › Network › Network Control ON\noch en användare i Network User1. Inställningar › Icom-radio i nätet (server): radions adress, port 50001,\nanvändare och lösenord (krypterat på den här datorn). Sedan: radions Hamlib-modell, PTT «CAT», serverns ljudkort\n«Icom LAN · radions ljud» (mottagning och sändning med 8 kHz). CAT går via rigctld anslutet till en intern\nbrygga mot radions CI-V-ström. Protokollet från källorna till wfview (GPL 3) och kappanhang.\n  https://gitlab.com/eliggett/wfview   https://github.com/nonoo/kappanhang
+Radio Icom in rete: indirizzo non impostato (Impostazioni › Radio Icom in rete)	Icom-radio i nätet: adress inte inställd (Inställningar › Icom-radio i nätet)
+Radio Icom: serve una porta CI-V che Hamlib non usa, per esempio la seconda porta USB delle radio che la offrono come CI-V, impostata nel menu della radio. Indirizzo CI-V della radio in esadecimale (IC-7300 94, IC-705 A4, IC-9700 A2, IC-7610 98: controlla nel menu della radio). Il programma accende lo scopio e l'uscita dei dati della cascata (comandi CI-V 27 10 e 27 11). Con altre marche, per ora, il panadapter c'è solo via TCI.	Icom-radio: det krävs en CI-V-port som Hamlib inte använder, till exempel den andra USB-porten på radioapparater som erbjuder den som CI-V, inställd i radions meny. Radions CI-V-adress hexadecimalt (IC-7300 94, IC-705 A4, IC-9700 A2, IC-7610 98: kontrollera i radions meny). Programmet slår på scopet och utmatningen av vattenfallsdata (CI-V-kommandon 27 10 och 27 11). Med andra märken finns panadaptern tills vidare bara via TCI.
+RADIO IN RETE (CLIENT DIRETTO)	RADIO I NÄTET (DIREKT KLIENT)
+RADIO IN RETE (COLLEGAMENTO DIRETTO)	RADIO I NÄTET (DIREKT ANSLUTNING)
+RADIO IN RETE · 	RADIO I NÄTET · 
+Radio in rete: 	Radio i nätet: 
+Radio in rete: nome utente e password al massimo 	Radio i nätet: användarnamn och lösenord högst 
+Radio non configurata	Radion inte konfigurerad
+Radio non configurata (Impostazioni)	Radion inte konfigurerad (Inställningar)
+RADIO REMOTA	FJÄRRADIO
+RADIO · IN LOCALE · 	RADIO · LOKALT · 
+Radio: frequenza non ancora nota (la prende dal CAT)	Radio: frekvensen inte känd än (hämtas via CAT)
+Radio: — (pitch non letto)	Radio: — (tonhöjden inte läst)
+RAGGIUNGIBILE	NÅBAR
+raggiungibile	nåbar
+Rapporto per segnalare un problema	Rapport för att anmäla ett problem
+RAPPORTO PER UN PROBLEMA E VERSIONE NUOVA (dalla 0.3.0)\nImpostazioni › Abbinamento e registri › «Rapporto per un problema…»: salva un file con versione, sistema,\nimpostazioni principali e gli ultimi registri, con gli indirizzi IP pubblici sostituiti da [IP-1], [IP-2]…; poi\n«Apri la pagina delle segnalazioni» apre le Issue su GitHub, dove si allega il file.\nAll'avvio e ogni 6 ore il programma chiede a GitHub l'ultima release (api.github.com, senza account).	FELRAPPORT OCH NY VERSION (sedan 0.3.0)\nInställningar › Parkoppling och loggar › «Felrapport…»: sparar en fil med version, system,\nviktigaste inställningar och de senaste loggarna, med offentliga IP-adresser ersatta av [IP-1], [IP-2]…; sedan\nöppnar «Öppna sidan för felrapporter» Issues på GitHub, där man bifogar filen.\nVid start och var 6:e timme frågar programmet GitHub efter den senaste versionen (api.github.com, utan konto).
+Rapporto per un problema…	Felrapport…
+Registra	Logga
+Registra l'audio di ogni QSO aperto nel «Registro» (dal nominativo scritto fino a «Registra»)	Spela in ljudet för varje QSO som öppnas i «Loggboken» (från den inskrivna anropssignalen till «Logga»)
+Registrazione non avviata: 	Inspelningen inte startad: 
+registrazioni WAV nella cartella «registrazioni»	WAV-inspelningar i mappen «registrazioni»
+Registro	Loggbok
+REGISTRO DEI QSO	QSO-LOGG
+Registro dei QSO (ADIF e invio a GridTracker, JTAlert, Log4OM)	QSO-logg (ADIF och sändning till GridTracker, JTAlert, Log4OM)
+REGISTRO DEI QSO (dalla 0.3.6)\nPulsante «Registro» in alto: nominativo, RST, locatore, nome, QTH e note; frequenza, banda, modo e orari arrivano\ndalla radio. «Registra» salva in registro.adi nella cartella delle impostazioni e, se attivo, manda il QSO ai\nprogrammi di log con il protocollo UDP di WSJT-X (messaggi «QSO Logged» e «Logged ADIF», porta 2237 di serie):\nGridTracker, JTAlert, Log4OM, N1MM, HRD e altri lo registrano come un QSO di WSJT-X. «Esporta ADIF…» salva un file\nper LoTW (TQSL), QRZ e Club Log. Impostazioni › Registro dei QSO: indirizzo, porta, il mio locatore.	QSO-LOGG (sedan 0.3.6)\nKnappen «Loggbok» överst: anropssignal, RST, lokator, namn, QTH och anteckningar; frekvens, band, trafiksätt och tider kommer\nfrån radion. «Logga» sparar i registro.adi i inställningsmappen och skickar, om det är på, QSO:t till\nloggprogram med WSJT-X:s UDP-protokoll (meddelandena «QSO Logged» och «Logged ADIF», port 2237 som standard):\nGridTracker, JTAlert, Log4OM, N1MM, HRD och andra loggar det som ett QSO från WSJT-X. «Exportera ADIF…» sparar en fil\nför LoTW (TQSL), QRZ och Club Log. Inställningar › QSO-logg: adress, port, min lokator.
+Registro esportato: 	Loggboken exporterad: 
+Registro QSO	QSO-logg
+registro verboso acceso	utförlig logg på
+Registro verboso per il debug (debug.log nella cartella dei dati: pacchetti delle radio in rete, CAT, TCI, statistiche dell'audio)	Utförlig logg för felsökning (debug.log i datamappen: paket från nätverksradioapparater, CAT, TCI, ljudstatistik)
+registro verboso spento	utförlig logg av
+registro… 	logg… 
+Rete client	Klientens nät
+RETE E AUDIO	NÄT OCH LJUD
+Rete filtrata: chiedo al server porte 	Filtrerat nät: jag ber servern om portar 
+rete locale	lokalt nät
+rete locale 	lokalt nät 
+rete locale —	lokalt nät —
+Rete server	Serverns nät
+Reti dei due PC	De två datorernas nät
+ricerca del router: prima UPnP (2 tentativi da 8 s), poi NAT-PMP…	routersökning: först UPnP (2 försök à 8 s), sedan NAT-PMP…
+richiesta non valida	ogiltig begäran
+Riduzione del rumore (Hamlib NR)	Brusreducering (Hamlib NR)
+Riduzione del rumore (NR)	Brusreducering (NR)
+Riduzione del rumore con la rete neurale HamNoise, addestrata su segnali HF: modello per la fonia in SSB/AM/FM e per il CW. Non agisce nei modi dati. Aggiunge circa 60 ms di ritardo.	Brusreducering med det neurala nätet HamNoise, tränat på HF-signaler: en modell för telefoni i SSB/AM/FM och en för CW. Det gör inget i datatrafiksätt. Det lägger till ungefär 60 ms fördröjning.
+RIGCTL programma digitale collegato (#	RIGCTL digitalprogram anslutet (#
+RIGCTL programma digitale scollegato (#	RIGCTL digitalprogram frånkopplat (#
+rigctld esterno: indirizzo e porta	extern rigctld: adress och port
+Rileva	Identifiera
+Rinomina	Byt namn
+Riprova	Försök igen
+risorse esaurite sul router	resurserna i routern slut
+ritardo 	fördröjning 
+Ritardo fisso del tasto sul server (ms): assorbe i ritardi di internet	Fast nycklingsfördröjning på servern (ms): tar upp internets fördröjningar
+Ritardo PTT (ms)	PTT-fördröjning (ms)
+ROS	SWR
+Rotella del mouse su una cifra: cambia quella cifra	Mushjul på en siffra: ändrar den siffran
+router con IP 	router med IP 
+router trovato (	router hittad (
+router trovato anche con 	router hittad även med 
+router trovato con 	router hittad med 
+router UPnP non trovato: 	UPnP-router hittades inte: 
+RST dato	RST givet
+RST ricevuto	RST mottaget
+RUOLI\nServer = il PC collegato alla radio (audio, CAT con Hamlib o TCI, PTT).\nClient = il PC dell'operatore. «Inverti ruoli» scambia i ruoli tra i due PC collegati.	ROLLER\nServer = datorn som är ansluten till radion (ljud, CAT med Hamlib eller TCI, PTT).\nKlient = operatörens dator. «Byt roller» byter roller mellan de två anslutna datorerna.
+Ruoli invertiti: questo PC ora è il CLIENT.	Rollerna bytta: den här datorn är nu KLIENTEN.
+Ruoli invertiti: questo PC ora è il SERVER.	Rollerna bytta: den här datorn är nu SERVERN.
+Ruolo di questo PC	Den här datorns roll
+RX · audio ricevuto	RX · mottaget ljud
+Salva	Spara
+Salva copia i file scelti nella cartella WAV del programma.	Spara kopierar de valda filerna till programmets WAV-mapp.
+Salva il rapporto	Spara rapporten
+Salva il rapporto…	Spara rapporten…
+Salva la frequenza e il modo attuali (in questo PC o sul server, comuni a tutti i client)	Spara aktuell frekvens och trafiksätt (på den här datorn eller på servern, gemensamt för alla klienter)
+Salva la pagina «Trova il server»	Spara sidan «Hitta servern»
+Salva la pagina «Trova il server»…	Spara sidan «Hitta servern»…
+Salva memoria	Spara minne
+Salvata. Copiala sul telefono o sul PC e aprila con il browser: chiede il codice fisso del server e trova l'indirizzo.	Sparad. Kopiera den till telefonen eller datorn och öppna den med webbläsaren: den frågar efter serverns fasta kod och hittar adressen.
+Salvato. Apri una segnalazione (Issue) su GitHub e allega il file.	Sparad. Öppna en felrapport (Issue) på GitHub och bifoga filen.
+Salva…	Spara…
+Sblocca la trasmissione	Lås upp sändningen
+scaduto	utgått
+Scambia punto e linea	Byt punkt och streck
+scambio dei ruoli	rollbyte
+Scarico IP-TRX-CTRL 	Laddar ner IP-TRX-CTRL 
+Scegli i cavi in automatico	Välj kablarna automatiskt
+scegli i due cavi nelle impostazioni	välj de två kablarna i Inställningar
+Scegli il file WAV per F	Välj WAV-filen för F
+Scegli il ruolo di questo PC. I ruoli si possono invertire in seguito con «Inverti ruoli». Client diretto: questo PC comanda da solo una radio con la presa di rete (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705; Kenwood TS-890S), senza un server in mezzo.	Välj den här datorns roll. Rollerna kan bytas senare med «Byt roller». Direkt klient: den här datorn styr ensam en radio med nätverksuttag (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705; Kenwood TS-890S), utan server emellan.
+Scegli prima il modello di radio.	Välj först radiomodell.
+Scheda d'ingresso del server (audio della radio)	Serverns ingångsljudkort (radions ljud)
+Scheda d'uscita del server (audio verso la radio)	Serverns utgångsljudkort (ljud till radion)
+Schede audio del server	Serverns ljudkort
+SCHEDE AUDIO DEL SERVER\nIl client vede se le schede del server sono silenziate dal sistema operativo e può togliere il mute.\nDal riquadro «Schede audio del server» il client sceglie anche quali schede usa il server (ingresso = audio della\nradio, uscita = audio verso la radio): il server riavvia l'audio sulle schede nuove e, se non si aprono, torna a\nquelle di prima e lo segnala. La scelta resta salvata sul server.	SERVERNS LJUDKORT\nKlienten ser om serverns kort är tystade av operativsystemet och kan ta bort tystningen.\nFrån rutan «Serverns ljudkort» väljer klienten även vilka kort servern använder (ingång = radions\nljud, utgång = ljud till radion): servern startar om ljudet på de nya korten och går, om de inte öppnas, tillbaka till\nde tidigare och meddelar det. Valet förblir sparat på servern.
+Schede audio del server non apribili (	Serverns ljudkort kan inte öppnas (
+sconosciuto (un solo server STUN)	okänd (bara en STUN-server)
+Scrivi due porte diverse tra 1024 e 65535: la prima per il controllo (TCP), la seconda per l'audio (TCP e UDP).	Skriv två olika portar mellan 1024 och 65535: den första för styrning (TCP), den andra för ljud (TCP och UDP).
+Scrivi il nome utente impostato nella radio (Network User1).	Skriv användarnamnet som är inställt i radion (Network User1).
+Scrivi il nominativo del corrispondente.	Skriv motstationens anropssignal.
+Scrivi il numero di 10 cifre che compare sul server (vale 10 minuti) oppure il codice fisso del server (12 cifre). Ogni server abbinato resta nell'elenco del client: dopo si sceglie da lì, senza numero.	Skriv det 10-siffriga numret som visas på servern (gäller i 10 minuter) eller serverns fasta kod (12 siffror). Varje parkopplad server finns kvar i klientens lista: sedan väljer man den där, utan nummer.
+Scrivi l'indirizzo della radio (quello che mostra il menu Network della radio).	Skriv radions adress (den som radions Network-meny visar).
+Scrivi la frequenza in Hz, per esempio 14025000.	Skriv frekvensen i Hz, till exempel 14025000.
+Scrivi una nota e premi Invio	Skriv en anteckning och tryck Enter
+Se non è questo, UPnP è spento sul router: entra nella pagina del router (di solito 192.168.1.1 o 192.168.0.1), cerca la voce «UPnP» (spesso in Rete, NAT, Avanzate o Servizi) e attivala. Sul FRITZ!Box va abilitata anche per il singolo PC (Internet › Abilitazioni, «abilitazione porte automatica»).	Om det inte är den här är UPnP avstängt i routern: öppna routerns sida (oftast 192.168.1.1 eller 192.168.0.1), leta efter alternativet «UPnP» (ofta under Nätverk, NAT, Avancerat eller Tjänster) och aktivera det. På FRITZ!Box måste det även tillåtas för den enskilda datorn (Internet › Tillstånd, «automatisk portfrigivning»).
+Se è la 0.2.0 mancano la scelta delle schede audio del server (0.2.1) e il collegamento sulla rete locale (0.2.2). Conviene aggiornarlo.	Om det är 0.2.0 saknas valet av serverns ljudkort (0.2.1) och anslutningen i det lokala nätet (0.2.2). Bäst att uppdatera.
+secondi	sekunder
+Sei in solo ascolto: trasmette 	Du lyssnar bara · sänder: 
+sei in solo ascolto: trasmette 	du lyssnar bara · sänder: 
+SERVER\nla radio è collegata a questo PC	SERVER\nradion är ansluten till den här datorn
+Server (la radio è collegata qui)	Server (radion är ansluten här)
+SERVER (STAZIONE RADIO)	SERVER (RADIOSTATION)
+Server abbinati (il client si collega a uno per volta: si sceglie nella finestra principale)	Parkopplade servrar (klienten ansluter till en i taget: väljs i huvudfönstret)
+Server abbinati: scegliendone un altro, il collegamento in corso si chiude	Parkopplade servrar: väljer man en annan stängs den pågående anslutningen
+Server non raggiungibile	Servern går inte att nå
+Server non raggiungibile · giro 	Servern går inte att nå · varv 
+Server non raggiungibile, riprovo…	Servern går inte att nå, försöker igen…
+Server TCI	TCI-server
+SERVER TCI PER JTDX (CLIENT)	TCI-SERVER FÖR JTDX (KLIENT)
+Server TCI per JTDX, WSJT-X improved, MSHV e gli altri programmi TCI (CAT e audio senza cavi virtuali)	TCI-server för JTDX, WSJT-X improved, MSHV och andra TCI-program (CAT och ljud utan virtuella kablar)
+Servono quando il router non apre le porte da solo (UPnP spento, doppio NAT, ripetitore o nodo mesh che risponde al posto del router): inoltra sul router principale queste due porte verso questo PC, stesso numero dentro e fuori, poi premi «Usa queste porte». 	De behövs när routern inte öppnar portarna själv (UPnP avstängt, dubbel NAT, repeater eller mesh-nod som svarar i stället för routern): vidarebefordra de här två portarna i huvudroutern till den här datorn, samma nummer innanför och utanför, och tryck sedan «Använd de här portarna». 
+Sessione con la radio interrotta, riapro…	Sessionen med radion avbröts, öppnar igen…
+Si attiva sul server. Da qui puoi salvare la pagina «Trova il server» da tenere sul telefono o su un altro PC.	Aktiveras på servern. Härifrån kan du spara sidan «Hitta servern» för att ha den på telefonen eller en annan dator.
+SICUREZZA DELLA 0.3.8\n- Broker cifrati: il collegamento ai broker usa TLS (broker.hivemq.com:8883, test.mosquitto.org:8886,\n  broker.emqx.io:8883) con il certificato verificato dalle autorità del sistema; se una rete o un PC vecchio non ci\n  riescono si torna da soli alla 1883. I programmi in chiaro e quelli cifrati si trovano lo stesso.\n- Segretezza futura: tra due programmi 0.3.8 ogni sessione ha chiavi effimere (ECDH P-256) oltre alla chiave\n  dell'abbinamento; chi la rubasse un giorno non potrebbe decifrare il traffico registrato prima. Con le versioni\n  precedenti resta l'handshake di prima.\n- Codici: oltre al blocco per indirizzo, dopo 30 codici sbagliati in 10 minuti da qualunque indirizzo abbinamenti\n  e accessi dal browser si sospendono per 15 minuti; i client già abbinati si collegano normalmente.	SÄKERHET I 0.3.8\n- Krypterade brokrar: anslutningen till brokrarna använder TLS (broker.hivemq.com:8883, test.mosquitto.org:8886,\n  broker.emqx.io:8883) med certifikatet kontrollerat av systemets utfärdare; om ett nät eller en gammal dator inte\n  klarar det går det själv tillbaka till 1883. Okrypterade och krypterade program hittar varandra ändå.\n- Framåtsekretess: mellan två program 0.3.8 har varje session tillfälliga nycklar (ECDH P-256) utöver\n  parkopplingsnyckeln; den som en dag stjäl den kan inte dekryptera trafik som spelats in tidigare. Med äldre\n  versioner blir den tidigare handskakningen kvar.\n- Koder: utöver spärren per adress stängs parkoppling och åtkomst via webbläsaren av i 15 minuter efter 30 felaktiga koder\n  på 10 minuter från valfri adress; redan parkopplade klienter ansluter som vanligt.
+SICUREZZA IN TRASMISSIONE	SÄNDSÄKERHET
+SICUREZZA IN TRASMISSIONE (SERVER)	SÄNDSÄKERHET (SERVER)
+SICUREZZA IN TRASMISSIONE (server, dalla 0.3.0)\nImpostazioni › Sicurezza in trasmissione (server), valgono per tutti i client:\n- Tempo massimo di una trasmissione (attivo, 180 s; da 30 a 600): allo scadere il PTT si toglie e resta tolto\n  finché non lo rilasci. 15 secondi prima la riga sotto il PTT diventa rossa.\n- Niente cambi di frequenza, modo, filtro, VFO B e split mentre la radio trasmette (attivo).\n- Precedenza a chi è alla radio (attiva, 3 minuti; da 1 a 30): se la radio trasmette senza che il programma l'abbia\n  comandata, o se si preme il PTT del programma sul server, il client non trasmette per quei minuti. Sul server un\n  clic sulla riga sotto il PTT toglie il blocco. Serve una radio che dica via CAT quando trasmette.\n- Solo ascolto: in Impostazioni › Abbinamento il server sceglie per ogni client «Può trasmettere» o no. Chi si\n  abbina con il codice fisso parte in solo ascolto (opzione attiva di serie).	SÄNDSÄKERHET (server, sedan 0.3.0)\nInställningar › Sändsäkerhet (server), gäller alla klienter:\n- Maxtid för en sändning (på, 180 s; från 30 till 600): när den löper ut släpper PTT och förblir släppt\n  tills du släpper den. 15 sekunder innan blir raden under PTT röd.\n- Inga ändringar av frekvens, trafiksätt, filter, VFO B och split medan radion sänder (på).\n- Företräde för den som är vid radion (på, 3 minuter; från 1 till 30): om radion sänder utan att programmet har\n  slagit på den, eller om programmets PTT trycks på servern, sänder klienten inte under de minuterna. På servern tar ett\n  klick på raden under PTT bort spärren. Det krävs en radio som via CAT talar om när den sänder.\n- Endast lyssning: i Inställningar › Parkoppling väljer servern för varje klient «Får sända» eller inte. Den som\n  parkopplar med den fasta koden startar i endast lyssning (alternativet på som standard).
+simmetrico (porte 	symmetrisk (portar 
+SINTONIA CON LA ROTELLA\nMouse su una cifra della QRG (VFO A o VFO B) e rotella: quella cifra sale o scende di uno, con riporto sulle\ncifre a sinistra (sulle centinaia di Hz un passo = 100 Hz, sui kHz = 1 kHz…). La radio riceve la frequenza\nmentre giri; il numero mostrato è quello scelto finché la radio non conferma.	AVSTÄMNING MED HJULET\nMusen på en siffra i frekvensen (VFO A eller VFO B) och hjulet: den siffran går upp eller ner med ett, med överföring till\nsiffrorna till vänster (på hundratalen Hz ett steg = 100 Hz, på kHz = 1 kHz…). Radion får frekvensen\nmedan du vrider; det visade numret är det valda tills radion bekräftar.
+SkyRoof chiara	SkyRoof ljus
+SkyRoof classica	SkyRoof klassisk
+SkyRoof fuoco	SkyRoof eld
+SkyRoof spettro	SkyRoof spektrum
+SkyRoof verde	SkyRoof grön
+SkyRoof viola	SkyRoof violett
+Soglia	Tröskel
+Soglie e attivazione: Impostazioni › Radio (server) › Protezione ROS. Ogni blocco è scritto in sessioni.log.	Trösklar och aktivering: Inställningar › Radio (server) › SWR-skydd. Varje spärr skrivs i sessioni.log.
+solo ascolto	endast lyssning
+Sopra la soglia di avviso la barra del ROS lampeggia; sopra la soglia di blocco, per due letture di fila, il PTT si toglie, i messaggi e il CW si fermano e la trasmissione resta bloccata finché l'operatore non la sblocca dalla finestra che compare sul client (e qui).	Över varningströskeln blinkar SWR-stapeln; över spärrtröskeln släpper PTT vid två avläsningar i rad, meddelanden och CW stoppas och sändningen förblir spärrad tills operatören låser upp den i fönstret som visas på klienten (och här).
+spento	av
+spento (Impostazioni › Panadapter)	av (Inställningar › Panadapter)
+spento nelle Impostazioni	avstängt i Inställningar
+SPLIT\nVFO B = VFO A + offset, da −50 a +50 kHz; passo 1 kHz in fonia, 0,1 kHz in CW.	SPLIT\nVFO B = VFO A + förskjutning, från −50 till +50 kHz; steg 1 kHz i telefoni, 0,1 kHz i CW.
+SPLIT attivo · RX su VFO A, TX su VFO B	SPLIT på · RX på VFO A, TX på VFO B
+Squelch vocale	Talbrusspärr
+Squelch vocale in SSB, AM e FM: apre solo con la voce, non con portanti o scariche	Talbrusspärr i SSB, AM och FM: öppnar bara vid tal, inte vid bärvågor eller störningar
+statistiche audio: pacchetti ricevuti 	ljudstatistik: mottagna paket 
+Stato	Status
+stato sconosciuto	okänd status
+STAZIONE	STATION
+stessa porta per PTT e CW: CW su 	samma port för PTT och CW: CW på 
+Sto cercando il router: attendi qualche secondo.	Letar efter routern: vänta några sekunder.
+STRUMENTI	INSTRUMENT
+Strumento ALC	ALC-instrument
+Su di un passo	Ett steg upp
+Su Windows serve una coppia di porte virtuali com0com (per esempio COM10 e COM11): qui scegli una delle due, nel programma di log l'altra come porta del WinKeyer.	På Windows krävs ett par virtuella com0com-portar (till exempel COM10 och COM11): välj den ena här och den andra i loggprogrammet som WinKeyer-port.
+Sul server (comune a tutti i client)	På servern (gemensamt för alla klienter)
+Tasti globali non disponibili senza X11 (Wayland)	Globala kortkommandon inte tillgängliga utan X11 (Wayland)
+Tasti globali non disponibili: 	Globala kortkommandon inte tillgängliga: 
+tasto CW manuale	manuell CW-nyckel
+Tasto CW manuale: sul server imposta l'invio CW su una linea DTR o RTS	Manuell CW-nyckel: ställ in CW-sändning på servern på en DTR- eller RTS-ledning
+TASTO CW USB E MIDI	USB- OCH MIDI-CW-NYCKEL
+TASTO CW USB E MIDI (client, dalla 0.3.6)\nImpostazioni › Tasto CW USB e MIDI. Modo tastiera (VBand, Vail e simili): Ctrl sinistro = punto, Ctrl destro =\nlinea. Manipolatore iambico modo A o B, oppure tasto verticale; velocità 5-60 WPM, scambio punto/linea, tono di\nascolto sul PC al pitch CW. MIDI (Vail in modo MIDI, TinyMIDI): Do = verticale, Do# = punto, Re = linea; Windows\ne Linux (gruppo «audio»), non sul Mac. Il manipolatore è sul client e manda i tempi del tasto al server, che li\nripete con il ritardo fisso del tasto CW. Nella pagina web: Impostazioni › Tasto CW (tastiera; MIDI con Chrome/Edge).	USB- OCH MIDI-CW-NYCKEL (klient, sedan 0.3.6)\nInställningar › USB- och MIDI-CW-nyckel. Tangentbordsläge (VBand, Vail och liknande): vänster Ctrl = punkt, höger Ctrl =\nstreck. Jambisk nyckel läge A eller B, eller rak nyckel; hastighet 5-60 WPM, byt punkt/streck, medhörnings-\nton på datorn med CW-tonhöjden. MIDI (Vail i MIDI-läge, TinyMIDI): C = rak, C# = punkt, D = streck; Windows\noch Linux (gruppen «audio»), inte på Mac. Nyckeln sitter på klienten och skickar nycklingens tider till servern, som\nupprepar dem med CW-nyckelns fasta fördröjning. På webbsidan: Inställningar › CW-nyckel (tangentbord; MIDI med Chrome/Edge).
+Tasto MIDI (Vail in modo MIDI, TinyMIDI): nota Do = verticale, Do# = punto, Re = linea	MIDI-nyckel (Vail i MIDI-läge, TinyMIDI): ton C = rak, C# = punkt, D = streck
+Tasto MIDI non disponibile: 	MIDI-nyckel inte tillgänglig: 
+Tasto su linea DTR	Nyckel på DTR-ledning
+Tasto su linea RTS	Nyckel på RTS-ledning
+tasto su porta seriale	nyckel på seriell port
+Tasto USB in modo tastiera (VBand, Vail): Ctrl sinistro = punto, Ctrl destro = linea	USB-nyckel i tangentbordsläge (VBand, Vail): vänster Ctrl = punkt, höger Ctrl = streck
+Tasto verticale	Rak nyckel
+Tavolozze di SkyRoof (VE3NEA) o quella originale; valgono anche per il panadapter.	SkyRoofs paletter (VE3NEA) eller originalet; de gäller även panadaptern.
+TCI (ExpertSDR, Thetis e altri SDR)	TCI (ExpertSDR, Thetis och andra SDR)
+TCI non collegato	TCI inte anslutet
+TCI · audio della radio	TCI · radions ljud
+TCI · flusso IQ	TCI · IQ-ström
+TCI: collegamento in corso	TCI: ansluter
+Tempo massimo (da 30 a 600 s): conta le trasmissioni comandate dal programma (PTT, messaggi, tasto CW su linea seriale, programmi digitali); allo scadere il PTT si toglie e resta tolto finché l'operatore non lo rilascia. Precedenza: se la radio trasmette senza che il programma l'abbia comandata (microfono o PTT della radio), o se si preme il PTT di questo programma sul server, la trasmissione del client si blocca per i minuti scelti (da 1 a 30); funziona con le radio che dicono via CAT quando sono in trasmissione. Il blocco si toglie prima con un clic sulla riga sotto il PTT.	Maxtid (från 30 till 600 s): räknar sändningar som programmet slagit på (PTT, meddelanden, CW-nyckel på seriell ledning, digitalprogram); när den löper ut släpper PTT och förblir släppt tills operatören släpper den. Företräde: om radion sänder utan att programmet har slagit på den (radions mikrofon eller PTT), eller om det här programmets PTT trycks på servern, spärras klientens sändning de valda minuterna (från 1 till 30); det fungerar med radioapparater som via CAT talar om när de sänder. Spärren tas bort tidigare med ett klick på raden under PTT.
+Tempo massimo di trasmissione (	Maximal sändningstid (
+Tempo massimo di trasmissione raggiunto: rilascia il PTT per trasmettere di nuovo.	Maximal sändningstid uppnådd: släpp PTT för att sända igen.
+Tempo massimo di trasmissione, blocco dei cambi di frequenza in trasmissione, precedenza a chi è alla radio e solo ascolto si impostano sul server: valgono per tutti i client.	Maximal sändningstid, spärr av frekvensändringar under sändning, företräde för den som är vid radion och endast lyssning ställs in på servern: de gäller alla klienter.
+Tempo massimo di una trasmissione	Maxtid för en sändning
+tentativo 	försök 
+tenuta dello squelch	brusspärrens hålltid
+Testo da trasmettere	Text att sända
+Togli accesso	Ta bort åtkomst
+Togli dall'elenco	Ta bort ur listan
+Togli il mute da solo	Ta bort tystningen själv
+Togli mute	Ta bort tystning
+Toglie i blocchi del firewall di Windows per questo programma (anche quelli creati premendo «Annulla» alla prima richiesta di Windows) e consente le connessioni in arrivo su tutte le reti. Chiede la conferma di amministratore.	Tar bort Windows-brandväggens spärrar för det här programmet (även de som skapats genom att trycka «Avbryt» vid Windows första fråga) och tillåter inkommande anslutningar på alla nät. Ber om administratörsbekräftelse.
+Tolgo il blocco della trasmissione remota? Il client potrà trasmettere subito.	Ta bort spärren för fjärrsändning? Klienten kan sända direkt.
+Tolgo l'accesso a «	Jag tar bort åtkomsten för «
+Tolgo «	Jag tar bort «
+Tono di ascolto qui (al pitch CW del programma)	Medhörningston här (med programmets CW-tonhöjd)
+Trasmissione bloccata per ROS alto: testo CW non inviato	Sändningen spärrad på grund av högt SWR: CW-texten inte skickad
+Trasmissione bloccata: ROS 	Sändningen spärrad: SWR 
+trasmissione dalla radio	sändning från radion
+Trasmissione del client bloccata per 	Klientens sändning spärrad i 
+Trasmissione non permessa: 	Sändning inte tillåten: 
+Trasmissione sbloccata.	Sändningen upplåst.
+Trasmissione sbloccata: controlla antenna e cavi prima di trasmettere	Sändningen upplåst: kontrollera antenn och kablar innan du sänder
+Troppi codici sbagliati (	För många felaktiga koder (
+Troppi tentativi sbagliati: riprova tra qualche minuto.	För många felaktiga försök: försök igen om några minuter.
+Trovata su 	Hittad på 
+Trovati 	Hittade 
+trovato il router giusto con UPnP · IP esterno dichiarato: 	hittade rätt router med UPnP · angiven extern IP: 
+Trovato un cavo virtuale: funziona in semi-duplex (ricezione e trasmissione si alternano sullo stesso cavo).	Hittade en virtuell kabel: den fungerar i halv duplex (mottagning och sändning växlar på samma kabel).
+TX e RX su VFO A	TX och RX på VFO A
+TX · audio inviato	TX · skickat ljud
+TX · MESSAGGIO	TX · MEDDELANDE
+UDP bloccato o STUN non raggiungibile	UDP spärrat eller STUN inte nåbart
+ULTIMI QSO	SENASTE QSO
+Un client in solo ascolto non può cambiare la protezione ROS.	En klient i endast lyssning kan inte ändra SWR-skyddet.
+Un client in solo ascolto non può chiedere lo scambio dei ruoli.	En klient i endast lyssning kan inte begära rollbyte.
+Un client in solo ascolto non può sbloccare la trasmissione.	En klient i endast lyssning kan inte låsa upp sändningen.
+UPnP attivo (	UPnP på (
+UPnP attivo sul router (	UPnP på i routern (
+UPnP da un apparecchio della rete (	UPnP från en enhet i nätet (
+UPNP E LED\nAll'avvio (server e client) una finestra dice se il router ha UPnP attivo e, se manca, la causa probabile e cosa\nfare. Il LED «UPnP» in alto è verde lampeggiante finché il router risponde (controllo ogni 60 s), rosso se manca,\ngrigio durante la ricerca. Clic sul LED per riaprire la finestra.	UPNP OCH LAMPA\nVid start (server och klient) visar ett fönster om routern har UPnP på och, om det saknas, den troliga orsaken och vad\nman ska göra. Lampan «UPnP» överst blinkar grönt så länge routern svarar (kontroll var 60:e s), rött om det saknas,\ngrått under sökningen. Klicka på lampan för att öppna fönstret igen.
+UPnP era attivo ma il router ha smesso di rispondere.\n\n	UPnP var på men routern har slutat svara.\n\n
+UPnP non disponibile · 	UPnP inte tillgängligt · 
+UPnP non disponibile: 	UPnP inte tillgängligt: 
+UPnP non risponde: provo NAT-PMP	UPnP svarar inte: jag provar NAT-PMP
+UPnP non trovato sul router (	UPnP hittades inte i routern (
+UPnP non trovato sul router: clic per i dettagli	UPnP hittades inte i routern: klicka för detaljer
+UPnP solo su un altro apparecchio della rete (	UPnP bara i en annan enhet i nätet (
+UPnP sul router: ricerca in corso	UPnP i routern: söker
+UPnP: ricerca in corso	UPnP: söker
+UPnP: tentativo 	UPnP: försök 
+Usa programmi digitali (WSJT-X, JTDX, JS8Call, fldigi…) con questo client	Använd digitalprogram (WSJT-X, JTDX, JS8Call, fldigi…) med den här klienten
+Usa queste porte	Använd de här portarna
+Usa un rigctld esterno già avviato	Använd en extern rigctld som redan körs
+Uscita: verso l'ingresso TX della radio	Utgång: till radions TX-ingång
+Utente	Användare
+utente	användare
+Vai	Gå
+Variabili: {MYCALL} mio nominativo · {CALL} corrispondente · {NR} numero progressivo · {RST} rapporto. Prova = ascolto in sidetone locale, senza trasmettere. In trasmissione il testo è inviato con il keyer interno della radio (send_morse).	Variabler: {MYCALL} min anropssignal · {CALL} motstation · {NR} löpnummer · {RST} rapport. Prova = lyssna med lokal medhörning, utan att sända. Vid sändning skickas texten med radions inbyggda nyckling (send_morse).
+Velocità	Hastighet
+velocità	hastighet
+Velocità RX	RX-hastighet
+Velocità TX	TX-hastighet
+Verde	Grön
+verde	grön
+verifico IPv4 / IPv6…	kontrollerar IPv4 / IPv6…
+versione non supportata	version som inte stöds
+VERSIONI COMPATIBILI\nServer e client devono avere versioni dello stesso «protocollo». La versione di questo PC è nella finestra «Informazioni e licenze».\n  Versioni          Protocollo   Compatibili con\n  0.1.0 – 0.1.3     1            solo 0.1.x\n  0.2.0 – 0.2.8     2            tutte le 0.2.x\n  0.3.0 - 0.4.0     3            solo 0.3.x (numero a 10 cifre, codice fisso, più client, sicurezza TX, panadapter; 0.3.1 browser;\n                                 0.3.2 aggiornamenti automatici)\nDentro la serie 0.2 alcune funzioni servono su tutti e due i PC:\n  scelta delle schede audio del server dal client ......... 0.2.1 o successiva\n  server senza UPnP e collegamento sulla rete locale ...... 0.2.2 o successiva\n  scambio della versione e controllo automatico ........... 0.2.3 o successiva\n  porte in uscita del client comunicate al server ......... 0.2.4 o successiva\n  protezione ROS (avviso e blocco della trasmissione) ..... 0.2.4 o successiva\n  CAT e audio del server via TCI ......................... 0.2.5 sul server\n  ciclo delle porte anche nell'abbinamento ............... 0.2.7 su entrambi i PC\n  numero a 10 cifre ed elenco dei server sul client ....... 0.3.0 su entrambi i PC\n  più client sul server e codice fisso del server ......... 0.3.0 su entrambi i PC\n  sicurezza in trasmissione, comandi radio, panadapter .... 0.3.0 su entrambi i PC\n  accesso dal browser (pagina web HTTPS) .................. 0.3.1 sul server\n  aggiornamenti automatici ............................... 0.3.2 su ciascun PC (ognuno si aggiorna per sé)\nDalla 0.2.3 i due PC si scambiano la versione (sul broker MQTT durante l'abbinamento e all'inizio di ogni\ncollegamento). Se il protocollo è diverso l'abbinamento si ferma e compare una finestra; se l'altro PC è\npiù vecchio compare un avviso. La versione dell'altro PC si vede nella riga della sua rete.	KOMPATIBLA VERSIONER\nServer och klient måste ha versioner av samma «protokoll». Den här datorns version finns i fönstret «Om och licenser».\n  Versioner         Protokoll    Kompatibla med\n  0.1.0 – 0.1.3     1            bara 0.1.x\n  0.2.0 – 0.2.8     2            alla 0.2.x\n  0.3.0 - 0.4.0     3            bara 0.3.x (10-siffrigt nummer, fast kod, flera klienter, sändsäkerhet, panadapter; 0.3.1 webbläsare;\n                                 0.3.2 automatiska uppdateringar)\nInom serie 0.2 behövs vissa funktioner på båda datorerna:\n  val av serverns ljudkort från klienten ................. 0.2.1 eller nyare\n  server utan UPnP och anslutning i lokala nätet .......... 0.2.2 eller nyare\n  versionsutbyte och automatisk kontroll ................. 0.2.3 eller nyare\n  klientens utgående portar meddelade till servern ....... 0.2.4 eller nyare\n  SWR-skydd (varning och sändspärr) ...................... 0.2.4 eller nyare\n  serverns CAT och ljud via TCI .......................... 0.2.5 på servern\n  portcykel även vid parkoppling ......................... 0.2.7 på båda datorerna\n  10-siffrigt nummer och serverlista på klienten ......... 0.3.0 på båda datorerna\n  flera klienter på servern och fast kod ................. 0.3.0 på båda datorerna\n  sändsäkerhet, radiokommandon, panadapter ............... 0.3.0 på båda datorerna\n  åtkomst via webbläsaren (HTTPS-webbsida) ............... 0.3.1 på servern\n  automatiska uppdateringar .............................. 0.3.2 på varje dator (var och en uppdaterar sig själv)\nSedan 0.2.3 utbyter de två datorerna sina versioner (via MQTT-brokern vid parkopplingen och i början av varje\nanslutning). Om protokollet skiljer sig stoppas parkopplingen och ett fönster visas; om den andra datorn är\näldre visas en varning. Den andra datorns version syns på dess nätrad.
+Versioni non compatibili	Versionerna är inte kompatibla
+verso il programma: 	till programmet: 
+Viola	Violett
+viola	violett
+virtuale	virtuell
+VOICE KEYER · 8 messaggi WAV	RÖSTNYCKLING · 8 WAV-meddelanden
+Vol. ingr.	Vol. in
+Vol. usc.	Vol. ut
+VOX (nessun comando)	VOX (inget kommando)
+VOX (si accende solo con il pulsante «VOX» accanto al PTT del client, ed è spento a ogni avvio): soglia in dBFS sul microfono (più bassa = più sensibile, di solito tra -40 e -25) e tenuta in millisecondi dopo l'ultima parola. Serve la cuffia: con l'altoparlante il VOX si accenderebbe con l'audio della radio (il programma prova a riconoscerlo e lo ignora). Opus: banda dell'audio compresso in ciascun verso; 16 kbit/s va bene quasi sempre, 8 kbit/s per il telefono in giro, 24-32 per la musica dei net.	VOX (slås bara på med knappen «VOX» bredvid klientens PTT, och är av vid varje start): tröskel i dBFS på mikrofonen (lägre = känsligare, oftast mellan -40 och -25) och hålltid i millisekunder efter sista ordet. Hörlurar krävs: med högtalaren skulle VOX slå till på radions ljud (programmet försöker känna igen det och bortser från det). Opus: bandbredd för det komprimerade ljudet i varje riktning; 16 kbit/s räcker nästan alltid, 8 kbit/s för telefonen på resande fot, 24-32 för musik i ronder.
+VOX, SQUELCH VOCALE E REGISTRAZIONE	VOX, TALBRUSSPÄRR OCH INSPELNING
+VOX: soglia	VOX: tröskel
+Vuoi chiedere al peer di invertire i ruoli? Il server diventerà client e viceversa.	Vill du be motparten att byta roller? Servern blir klient och tvärtom.
+WEB porta 	WEB port 
+Windows nega l'accesso al microfono: sbloccalo in Impostazioni › Privacy › Microfono sul server.	Windows nekar åtkomst till mikrofonen: lås upp den på servern i Inställningar › Sekretess › Mikrofon.
+WinKeyer non avviato: 	WinKeyer inte startad: 
+WINKEYER PER I PROGRAMMI DI LOG (CLIENT)	WINKEYER FÖR LOGGPROGRAM (KLIENT)
+WinKeyer per i programmi di log (N1MM, DXLog, TR4W, Win-Test, QLog…): il CW che mandano parte dalla radio	WinKeyer för loggprogram (N1MM, DXLog, TR4W, Win-Test, QLog…): CW som de skickar går ut från radion
+«Aggiorna adesso» la installa e riavvia il programma.	«Uppdatera nu» installerar den och startar om programmet.
+«Porta al pitch» sposta il VFO A perché questo segnale cada sul pitch del decodificatore principale.	«Till tonhöjden» flyttar VFO A så att den här signalen hamnar på huvudavkodarens tonhöjd.
+«virtuale» crea una porta seriale finta: nel programma di log indica come porta del WinKeyer il percorso «winkeyer» nella cartella delle impostazioni (	«virtuell» skapar en simulerad seriell port: i loggprogrammet anger du som WinKeyer-port sökvägen «winkeyer» i inställningsmappen (
+»  · Esc interrompe	»  · Esc avbryter
+» dall'elenco e cancello la sua chiave? Per usarlo di nuovo servirà un nuovo numero di abbinamento.	» ur listan och radera dess nyckel? För att använda den igen krävs ett nytt parkopplingsnummer.
+» e come PTT «CAT». Non serve la porta seriale. La password resta cifrata su questo PC.	» och som PTT «CAT». Den seriella porten behövs inte. Lösenordet förblir krypterat på den här datorn.
+» e mi collego a «	» och ansluter till «
+» non si legge: abbinalo di nuovo.	» kan inte läsas: parkoppla den igen.
+», uscita «	», utgång «
+»? Cancello la sua chiave: non potrà più collegarsi	»? Jag raderar dess nyckel: den kommer inte att kunna ansluta längre
+È disponibile IP-TRX-CTRL 	Tillgänglig: IP-TRX-CTRL 
+■ Ferma	■ Stopp
+▶ inviato · ◀ ricevuto	▶ skickat · ◀ mottaget
+● Registra	● Spela in
+Lingua dell'interfaccia. Le scritte non ancora tradotte si vedono in inglese (in italiano per l'inglese). Cambia al riavvio del programma.	Gränssnittets språk. Texter som inte är översatta än visas på engelska. Ändringen gäller när programmet startas om.
+Ingr.	In
+Porta 	Port 
+Motivo: 	Orsak: 
+Stato: 	Status: 
+Nominativo: 	Anropssignal: 
+Memoria: 	Minne: 
