@@ -33,7 +33,7 @@ jobs:
           # Alpine e altri Linux con musl
           - { os: ubuntu-latest,    rid: linux-musl-x64 }
           - { os: ubuntu-24.04-arm, rid: linux-musl-arm64 }
-          - { os: macos-latest,     rid: osx-arm64 }
+          - { os: macos-15-intel,   rid: osx-arm64 }   # compilato per arm64 sul runner Intel (i runner arm64 non hanno capacità)
           - { os: macos-15-intel,   rid: osx-x64 }   # runner Intel: i macos-latest (arm64) restano in coda per mancanza di capacità
 
     steps:
