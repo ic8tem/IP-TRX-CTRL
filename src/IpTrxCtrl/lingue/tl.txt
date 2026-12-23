@@ -1,0 +1,1133 @@
+# IP-TRX-CTRL - Tagalog (tl) translation of the user interface. UTF-8. Same method as YA-NEC.
+# One entry per line: <Italian key><TAB><translation>. Keys are listed in chiavi.txt (same folder).
+# In both columns the two characters \n mean a line break. Keep the placeholders {MYCALL}, {CALL}, {NR}, {RST}.
+# Keys that start or end with a space or punctuation are pieces of longer sentences: keep those spaces.
+# Lines starting with # are comments. Missing entries are shown in English.
+\n\nIn alternativa: attivare UPnP sul router principale, mettere in DMZ il PC 	\n\nO kaya: i-on ang UPnP sa pangunahing router, ilagay ang computer na ito sa DMZ 
+\n\nPorte da aprire sul router principale verso questo PC (	\n\nMga port na dapat i-forward sa pangunahing router papunta sa computer na ito (
+\n\nQueste porte cambiano a ogni avvio: per inoltrarle a mano scegline due fisse in Impostazioni › PORTE APERTE SUL ROUTER.	\n\nNagbabago ang mga port na ito sa bawat pagsisimula: para i-forward nang mano-mano, pumili ng dalawang nakapirming port sa Mga Setting › MGA PORT NA BUKAS SA ROUTER.
+\n\nSono le porte che hai scelto: controlla che l'inoltro sul router punti a questo PC.	\n\nIto ang mga port na pinili mo: tiyaking nakaturo sa computer na ito ang forwarding sa router.
+\nIP pubblico 	\nPampublikong IP 
+\nRete di questo PC: 	\nNetwork ng computer na ito: 
+  (si gestisce nelle Impostazioni)	  (pinamamahalaan sa Mga Setting)
+  HELLO cifrato	  naka-encrypt na HELLO
+  · in coda: 	  · nakapila: 
+ (aperte anche con UPnP)	 (binuksan din sa UPnP)
+ (atteso: il server ha verificato che da internet non si entra)	 (inaasahan: tiniyak ng server na walang nakakapasok mula sa internet)
+ (funziona con DMZ, inoltro manuale sul router o sulla stessa rete locale)	 (gumagana sa DMZ, mano-manong forwarding sa router o mula sa parehong lokal na network)
+ (inoltro manuale sul router)	 (mano-manong forwarding sa router)
+ (molti router non permettono di rientrare dal proprio IP pubblico)	 (maraming router ang hindi pumapayag na bumalik sa sarili nilang pampublikong IP)
+ (normale se questo PC non è sulla rete di casa del server)	 (normal kung wala ang computer na ito sa home network ng server)
+ (pedale / tasto) non apribile: 	 (pedal / key) hindi mabuksan: 
+ (porta del PC 	 (port ng computer 
+ (prima 	 (bago ang 
+ (protocollo 	 (protocol 
+ (questa è la 	 (ito ay 
+ (serve DMZ o inoltro manuale)	 (kailangan ng DMZ o mano-manong forwarding)
+ (soglia di blocco 	 (threshold ng pag-block 
+ (sorgente 	 (pinagmulan 
+ (spesso è l'IP condiviso dell'operatore, CGNAT).	 (madalas na shared IP ng provider, CGNAT).
+ (tentativo 	 (pagsubok 
+ (una porta nuova per lato a ogni giro)…	 (bagong port sa magkabilang panig bawat round)…
+ (vale in rete locale, con DMZ o inoltro manuale)	 (gumagana sa lokal na network, may DMZ o mano-manong forwarding)
+ (vale in rete locale, con DMZ o inoltro manuale; da fuori serve il collegamento inverso)	 (gumagana sa lokal na network, may DMZ o mano-manong forwarding; mula sa labas kailangan ang reverse connection)
+ aperta sul router	 bukas sa router
+ aperta sul router con 	 bukas sa router gamit ang 
+ aperta sul router verso la porta 	 bukas sa router papunta sa port 
+ broker ok	 broker OK
+ broker. Impronta del certificato: 	 broker. Fingerprint ng certificate: 
+ caratteri, come nel menu della radio (Icom Network User 16, Kenwood KNS 32).	 character, gaya ng nasa menu ng radyo (Icom Network User 16, Kenwood KNS 32).
+ CAT tramite rigctld con il modello Hamlib scelto sopra (vuoto: quello della radio riconosciuta). Salva, riapri le Impostazioni e come scheda audio del server scegli «	 CAT sa pamamagitan ng rigctld gamit ang Hamlib model na pinili sa itaas (blangko: ang sa nakilalang radyo). I-save, buksan muli ang Mga Setting at piliin bilang sound card ng server ang «
+ cavi virtuali: usa un cavo per direzione.	 mga virtual cable: gumamit ng isang cable bawat direksyon.
+ chiede di invertire i ruoli. Accetti?	 ay humihiling na magpalitan ng papel. Tinatanggap mo ba?
+ chiusa sul router	 sarado sa router
+ cifre, o 	 digit, o 
+ client abbinati	 mga naka-pair na client
+ collegato	 nakakonekta
+ collegato con TLS (certificato verificato)	 nakakonekta sa TLS (beripikado ang certificate)
+ collegato, attendo lo stato della radio	 nakakonekta, hinihintay ang status ng radyo
+ con 	 gamit ang 
+ con il protocollo UDP di WSJT-X (GridTracker, JTAlert, Log4OM, N1MM…). Si cambia in Impostazioni › REGISTRO DEI QSO.	 gamit ang UDP protocol ng WSJT-X (GridTracker, JTAlert, Log4OM, N1MM…). Baguhin sa Mga Setting › QSO LOG.
+ con passo 	 na may hakbang 
+ dal server (sparisce per tutti i client)?	 mula sa server (mawawala sa lahat ng client)?
+ del client	 ng client
+ del PC	 ng computer
+ del server precedente, salto	 mula sa naunang server, binabalewala
+ diverso da quello visto da internet: CGNAT o doppio NAT	 iba sa nakikita mula sa internet: CGNAT o double NAT
+ e altri 	 at iba pa 
+ e fermato messaggi WAV e CW: la radio non trasmette finché non sblocchi.\n\n	 at itinigil ang mga WAV message at CW: hindi magta-transmit ang radyo hangga't hindi mo ina-unlock.\n\n
+ e viene scollegato subito	 at idiskonekta agad
+ giri né il server né il client hanno aperto una porta raggiungibile	 round, ni ang server ni ang client ay hindi nakapagbukas ng naaabot na port
+ Hz, ricampionato a 	 Hz, ni-resample sa 
+ Il CAT passa da rigctld con il modello Hamlib della radio (scelto qui o riconosciuto dall'indirizzo CI-V), l'audio della radio arriva al microfono e all'altoparlante di questo PC, PTT e CW via CAT, panadapter dallo scopio della radio. La password resta cifrata su questo PC.	 Dumadaan ang CAT sa rigctld gamit ang Hamlib model ng radyo (pinili dito o nakilala mula sa CI-V address), lumalabas ang audio ng radyo sa mikropono at speaker ng computer na ito, PTT at CW sa CAT, panadapter mula sa screen ng radyo. Nananatiling naka-encrypt ang password sa computer na ito.
+ in 10 minuti, ultimo: 	 sa loob ng 10 minuto, huli: 
+ in rete (	 sa network (
+ in uso	 ginagamit
+ kHz (torna all'ultima frequenza usata sulla banda)	 kHz (bumabalik sa huling frequency na ginamit sa band)
+ NON aperta sul router	 HINDI bukas sa router
+ non apribile o chiusa: 	 hindi mabuksan o sarado: 
+ non apribile: 	 hindi mabuksan: 
+ non raggiungibile da internet: provo la successiva	 hindi naaabot mula sa internet: susubukan ang susunod
+ non raggiungibile: 	 hindi naaabot: 
+ non riuscita: 	 nabigo: 
+ non riuscito: 	 nabigo: 
+ non è raggiungibile da internet; la tengo per la rete locale	 hindi naaabot mula sa internet; itatabi para sa lokal na network
+ occupata (	 abala (
+ per il codice fisso del server.	 sa nakapirming code ng server.
+ perso dopo 12 tentativi	 nawala pagkatapos ng 12 pagsubok
+ programma/i collegato/i	 program na nakakonekta
+ pronta	 handa
+ QSO. Il file ADIF va bene per LoTW (TQSL), QRZ, Club Log e gli altri programmi di log.	 QSO. Ang ADIF file ay angkop sa LoTW (TQSL), QRZ, Club Log at iba pang log program.
+ Ricorda di aggiornare anche l'altro PC.	 Huwag kalimutang i-update din ang kabilang computer.
+ rifiutata dal router (	 tinanggihan ng router (
+ s): ho tolto il PTT. Rilascialo e premilo di nuovo per trasmettere ancora.	 s): binitawan ko ang PTT. Bitawan at pindutin ulit para mag-transmit muli.
+ sulla porta del CAT: lo comanda rigctld	 sa CAT port: hinahawakan ito ng rigctld
+ tasti già usati da altri programmi	 mga key na ginagamit na ng ibang program
+ tasti non registrati	 mga key na hindi nairehistro
+ TCP (controllo)	 TCP (kontrol)
+ TCP (controllo)\n• 	 TCP (kontrol)\n• 
+ TCP e UDP (audio)	 TCP at UDP (audio)
+ tentativi	 pagsubok
+ usa la 	 gumagamit ng 
+ usa la versione 	 gumagamit ng bersyon 
+ usa una versione precedente alla 0.2.3: funziona, ma non dice la sua versione. 	 gumagamit ng bersyong mas luma sa 0.2.3: gumagana, pero hindi idinedeklara ang bersyon nito. 
+ · abbinato il 	 · nag-pair nito 
+ · aperte con PCP	 · binuksan gamit ang PCP
+ · ascoltano 	 · nakikinig: 
+ · audio cifrato AES-256	 · audio na naka-encrypt sa AES-256
+ · audio LPCM 16 bit a 	 · LPCM audio 16 bit sa 
+ · client del server di 	 · client ng server sa 
+ · client diretto alla radio 	 · direktang client ng radyo 
+ · Codice di accesso: 	 · Password: 
+ · coincide	 · tugma
+ · COLLEGAMENTO DIRETTO	 · DIREKTANG KONEKSYON
+ · collegamento diretto	 · direktang koneksyon
+ · collegamento inverso sulla porta 	 · reverse connection sa port 
+ · collegamento inverso sulle porte del client 	 · reverse connection sa mga port ng client 
+ · COLLEGATO ORA	 · NAKAKONEKTA NA
+ · compatibili	 · compatible
+ · controllato ogni 60 s	 · sinusuri bawat 60 s
+ · da internet NON raggiungibili: controlla l'inoltro sul router verso 	 · HINDI naaabot mula sa internet: suriin ang forwarding sa router papunta sa 
+ · dal programma: 	 · ng program: 
+ · dalla sua rete escono solo le porte 	 · mula sa network nito ang mga port lang na ito ang lumalabas: 
+ · Esc interrompe	 · Esc para huminto
+ · frequenze RX 	 · mga frequency ng RX 
+ · in ascolto: 	 · nakikinig sa: 
+ · IN USO	 · GINAGAMIT
+ · indirizzo 	 · address 
+ · IP esterno 	 · external IP 
+ · IP esterno dichiarato dal router: 	 · external IP na idineklara ng router: 
+ · la sua rete fa uscire solo le porte 	 · ang network nito ay nagpapalabas lang ng mga port na ito: 
+ · le comunico al broker MQTT	 · idinedeklara ko sa MQTT broker
+ · massimo 	 · pinakamarami 
+ · modello non riconosciuto	 · hindi nakilala ang model
+ · NON coincide con quello del router: probabile CGNAT o doppio NAT	 · HINDI tugma sa sa router: malamang CGNAT o double NAT
+ · offset: passo 	 · shift: hakbang 
+ · PCP non riuscito: firewall IPv6 da aprire a mano	 · nabigo ang PCP: kailangang buksan nang mano-mano ang IPv6 firewall
+ · porte 	 · mga port 
+ · porte NON raggiungibili da internet	 · mga port na HINDI naaabot mula sa internet
+ · profilo 	 · profile 
+ · QSO iniziato alle 	 · nagsimula ang QSO noong 
+ · raggiungibili da internet	 · naaabot mula sa internet
+ · rete locale 	 · lokal na network 
+ · server: la radio è collegata qui · audio cifrato AES-256	 · server: dito nakakonekta ang radyo · audio na naka-encrypt sa AES-256
+ · SOLO ASCOLTO	 · PAKIKINIG LANG
+ · tu sei in solo ascolto	 · nakikinig ka lang
+ · uguale a quello del server: siete sulla stessa rete, provo prima la rete locale	 · kapareho ng sa server: nasa parehong network kayo, susubukan muna ang lokal na network
+ · ultimo uso 	 · huling ginamit 
+ · verifica da internet: 	 · pagsusuri mula sa internet: 
+ · versione 	 · bersyon 
+ è aperta sul router ma non è raggiungibile da internet: la chiudo e ne provo un'altra (	 bukas sa router pero hindi naaabot mula sa internet: isasara ko ito at susubok ng iba (
+ è chiusa)	 sarado)
+ è pronta: si installa da sola e il programma si riavvia appena finisce la sessione.	 ay handa na: kusang mag-i-install at magre-restart ang program pagkatapos ng session.
+ è raggiungibile da internet	 naaabot mula sa internet
+ è raggiungibile: ora è la porta di controllo del server (la 	 naaabot: ito na ngayon ang control port ng server (ito ay 
+ → il PC server scarta le connessioni: quasi certamente il firewall di Windows sul server (Impostazioni › Rete › «Consenti nel firewall»)	 → tinatanggihan ng computer ng server ang mga koneksyon: halos tiyak na ang Windows firewall sa server (Mga Setting › Network › «Payagan sa firewall»)
+(file assente)\n	(walang file)\n
+(nessuna radio)	(walang radyo)
+(nessuna)	(wala)
+(non leggibile: 	(hindi mabasa: 
+(protezione disattivata 	(naka-off ang proteksyon 
+(stessa porta del CAT)	(parehong port ng CAT)
+(stessa porta del PTT)	(parehong port ng PTT)
+(… solo l'ultima parte: 	(… ang huling bahagi lang: 
+) al tentativo 	) sa pagsubok 
+) non è scrivibile con il tuo utente: installa la versione nuova a mano	) hindi masulatan ng iyong user: i-install nang mano-mano ang bagong bersyon
+) · Ctrl+Alt+F1..F8 da altri programmi · Esc interrompe	) · Ctrl+Alt+F1..F8 mula sa ibang program · Esc para huminto
+) · IP esterno 	) · external IP 
+) · le comunico al broker MQTT	) · idinedeklara ko sa MQTT broker
+) · senza server	) · walang server
+), non dal router principale: non lo considero	), hindi mula sa pangunahing router: binabalewala
+), non il router che porta a internet: le porte aperte lì non arrivano da fuori. Cerco un altro router UPnP…	), hindi ang router papunta sa internet: ang mga port na binuksan doon ay hindi nagpapapasok mula sa labas. Naghahanap ng ibang UPnP router…
+), non sul router principale	), wala sa pangunahing router
+), questo PC la 	), ang computer na ito 
+): abbinamenti e accessi dal browser sospesi per 15 minuti. I client già abbinati si collegano normalmente.	): naka-block ang pag-pair at access mula sa browser nang 15 minuto. Ang mga naka-pair na client ay kumokonekta gaya ng dati.
+): chiudi ARCP-890 o un altro programma KNS; il CAT funziona, l'audio no	): isara ang ARCP-890 o ibang KNS program; gumagana ang CAT, ang audio hindi
+): chiudi l'altro programma TCI o cambia porta	): isara ang ibang TCI program o palitan ang port
+): chiudi l'altro rigctld o cambia porta	): isara ang ibang rigctld o palitan ang port
+): la trasmissione remota è bloccata per 	): naka-block ang remote transmission nang 
+): le chiedo al router come porte esterne	): hinihingi ko sa router bilang external port
+): nessuna risposta	): walang sagot
+): restano quelle di prima.	): nananatili ang nauna.
+): se è una VPN, spegnila e riavvia il programma.	): kung VPN ito, i-off at i-restart ang program.
+): visto come 	): nakita bilang 
+, audio TCP e UDP 	, audio TCP at UDP 
+, audio TCP/UDP 	, audio TCP/UDP 
+, audio UDP 	, audio UDP 
+, da −50 a +50 kHz, rotella del mouse = un passo	, mula −50 hanggang +50 kHz, mouse wheel = isang hakbang
+, di altre sessioni 	, mula sa ibang session 
+, doppioni 	, mga duplicate 
+, identificativo 	, ID 
+, in ritardo 	, hayaan 
+, internet non raggiungibile)	, hindi maabot ang internet)
+, inviati 	, naipadala 
+, oppure attivare UPnP sul router del client (allora apre le porte il client).\n\nDalla stessa rete locale il collegamento funziona comunque.	, o i-on ang UPnP sa router ng client (saka bubuksan ng client ang mga port).\n\nMula sa parehong lokal na network gumagana ang koneksyon kahit ano pa.
+, pronto 	, handa 
+, PTT spostato su 	, inilipat ang PTT sa 
+, verso questo PC 	, papunta sa computer na ito 
+. Attiva l'UPnP sul router principale (di solito 192.168.1.1 o 192.168.0.1), oppure scegli due porte in Impostazioni › PORTE APERTE SUL ROUTER e inoltrale a mano	. I-on ang UPnP sa pangunahing router (karaniwang 192.168.1.1 o 192.168.0.1), o pumili ng dalawang port sa Mga Setting › MGA PORT NA BUKAS SA ROUTER at i-forward nang mano-mano
+. Clic sulla barra del ROS per sbloccare.	. I-click ang SWR bar para i-unlock.
+. Indirizzi: 	. Mga address: 
+. Per farlo rientrare servirà un nuovo abbinamento.	. Para papasukin ulit, kailangan ng bagong pag-pair.
+. Pubblicati su 	. Inilabas noong 
+. Quando si scollega, il primo che si ricollega prende la radio.	. Kapag nadiskonekta ito, ang unang muling kumonekta ang hahawak ng radyo.
+. Riprovo da solo tra 30 secondi.	. Kusa akong susubok ulit sa loob ng 30 segundo.
+. Riprovo più tardi, oppure scaricalo dalla pagina.	. Susubok ulit ako mamaya, o i-download ito mula sa page.
+. Scaricala dalla pagina delle release.	. I-download ito mula sa page ng mga bersyon.
+. Tabella delle versioni compatibili: Aiuto › Versioni compatibili.	. Talaan ng mga compatible na bersyon: Tulong › Mga compatible na bersyon.
+/2 senza risposta, riprovo	/2 walang sagot, sumusubok ulit
+/3: router non trovato (	/3: hindi nakita ang router (
+0,1 kHz in CW	0.1 kHz sa CW
+0.2.2 o precedente	0.2.2 o mas luma
+1 kHz in fonia	1 kHz sa phone
+: aggiunto ai candidati	: idinagdag sa mga kandidato
+: avvio…	: nagsisimula…
+: c'è un operatore alla radio. Clic qui per togliere il blocco.	: may operator sa radyo. I-click dito para alisin ang pag-block.
+: chiusura non riuscita (	: nabigong isara (
+: doppio NAT (davanti c'è un altro router)	: double NAT (may isa pang router sa harap)
+: funziona, ma mancano alcune funzioni nuove. Conviene aggiornarlo alla 	: gumagana, pero kulang ang ilang bagong feature. Mas mabuting mag-update sa 
+: già usata da un altro programma di questo PC, torno alle porte automatiche	: ginagamit na ng ibang program sa computer na ito, babalik sa awtomatikong port
+: il programma può aprire da solo le porte. IP esterno dichiarato dal router: 	: kayang buksan ng program ang mga port. External IP na idineklara ng router: 
+: il router non apre porte, uso la porta del PC 	: hindi nagbubukas ng port ang router, gagamitin ko ang port ng computer 
+: il router non risponde	: hindi sumasagot ang router
+: il router rifiuta tutte le porte	: tinatanggihan ng router ang lahat ng port
+: IP condiviso dell'operatore (CGNAT)	: shared IP ng provider (CGNAT)
+: la porta 	: port 
+: macro vuota (usa il pulsante Macro…)	: walang laman na macro (gamitin ang button na Macro…)
+: nessun dato della cascata (controlla porta, velocità, indirizzo e che la porta sia impostata come CI-V)	: walang data ng waterfall (suriin ang port, bilis, address at na naka-set bilang CI-V ang port)
+: nessun dato della cascata, la riaccendo	: walang data ng waterfall, ino-on ko ulit
+: nessun file assegnato (usa il pulsante File WAV…)	: walang nakatakdang file (gamitin ang button na Mga WAV file…)
+: nessun router UPnP, porta non aperta	: walang UPnP router, hindi nabuksan ang port
+: nessuna in questo momento. Scegli due porte qui sopra (per esempio 47001 e 47002) e inoltrale sul router verso 	: wala pa sa ngayon. Pumili sa itaas ng dalawang port (halimbawa 47001 at 47002) at i-forward sa router papunta sa 
+: nessuna porta aperta dopo 	: walang port na nabuksan pagkatapos ng 
+: nome non risolto	: hindi ma-resolve ang pangalan
+: non disponibile con questa radio (o non ancora letto)	: hindi available sa radyong ito (o hindi pa nababasa)
+: panadapter in rete non ancora disponibile	: hindi pa available ang network panadapter
+: porta 	: port 
+: porta esterna 	: external port 
+: porta TCP 	: TCP port 
+: porta UDP 	: UDP port 
+: propongo le mie porte	: imumungkahi ko ang mga port ko
+: provo con 	: sinusubukan 
+: provo una sola porta (le altre sarebbero bloccate allo stesso modo)	: isang port lang ang susubukan ko (iba-block din sa parehong paraan ang isa)
+: riconosciuta come 	: nakilala bilang 
+: rilascia il PTT e riprova.	: bitawan ang PTT at subukan ulit.
+: ripetitore o nodo mesh in modo router, decoder, router in cascata), 	: repeater o mesh node sa router mode, decoder, magkakasunod na router), 
+: ripetitore, nodo mesh, decoder o router in cascata), quindi le porte non sono state aperte sul router giusto.	: repeater, mesh node, decoder o magkakasunod na router), kaya hindi nabuksan ang mga port sa tamang router.
+: riprovo le porte	: sinusubukan ulit ang mga port
+: router senza UPnP, provo la porta locale 	: router na walang UPnP, susubukan ang lokal na port 
+: router senza UPnP, uso la porta del PC 	: router na walang UPnP, gagamitin ang port ng computer 
+: se il client non entra, si passa al ciclo delle porte con il collegamento inverso	: kung hindi makapasok ang client, lilipat tayo sa port cycle na may reverse connection
+: serve UPnP, DMZ o un inoltro manuale sul router di questo PC, oppure i due PC sulla stessa rete	: kailangan ng UPnP, DMZ o mano-manong forwarding sa router ng computer na ito, o ang dalawang computer sa parehong network
+: stesso indirizzo 	: parehong address 
+; le porte IPv6 vanno aperte a mano nel router (firewall IPv6)	; ang mga IPv6 port ay dapat buksan nang mano-mano sa router (IPv6 firewall)
+a cono (mappatura stabile)	cone (stable na mapping)
+Abbina	I-pair
+Abbina un altro server	Mag-pair ng ibang server
+Abbina un altro server; quelli già abbinati restano nell'elenco	Mag-pair ng ibang server; nananatili sa listahan ang mga naka-pair na
+Abbina un nuovo client	Mag-pair ng bagong client
+Abbinamento	Pag-pair
+ABBINAMENTO (una sola volta per server)\nIl server mostra un NUMERO DI 10 CIFRE (es. 482 913 0571), valido 10 minuti e una sola volta: il client lo scrive\ne preme «Abbina». Il numero non contiene l'indirizzo del server: il client lo riceve cifrato (AES-256-GCM) dal\nbroker MQTT, quindi per abbinare serve almeno un broker raggiungibile. Il calcolo della chiave dal numero è\nvolutamente lento (qualche secondo sul client) e cambia ogni 10 minuti: provare tutti i numeri non serve.\nLa finestra mostra il dialogo con i broker MQTT e con il server: ▶ inviato, ◀ ricevuto, ✗ errore, ✓ completato.\n«Copia registro» mette il testo negli appunti.\nSERVER ABBINATI (client): ogni server abbinato resta in un elenco con la sua chiave. Nel riquadro del server della\nfinestra principale si sceglie a quale collegarsi (uno solo per volta: scegliendone un altro il collegamento in\ncorso si chiude); «Abbina nuovo…» aggiunge un server. In Impostazioni › Abbinamento si rinomina o si toglie un\nserver.\nCLIENT ABBINATI (server): anche il server tiene un elenco di client, ognuno con la sua chiave; un abbinamento nuovo\nnon toglie gli altri. Si collega un client per volta: un secondo client trova «server occupato» con il nominativo\ndi chi opera e riprova da solo ogni 30 secondi. In Impostazioni › Abbinamento si rinomina un client o gli si\ntoglie l'accesso (chiave cancellata, scollegato subito se è collegato).\nCODICE FISSO DEL SERVER: opzione delle Impostazioni (disattivata all'installazione). Un codice di 12 cifre che vale\nfinché non lo cambi: chi lo riceve si abbina quando vuole, scrivendolo al posto del numero. Comodo ma meno sicuro\ndel numero temporaneo: dallo solo a persone fidate e cambialo se è circolato troppo. Cambiarlo non toglie\nl'accesso ai client già abbinati.\nINDIRIZZI CIFRATI: l'indirizzo IP del server passa solo cifrato sui broker MQTT (abbinamento e riconnessioni) e\nnei codici di riserva; i nomi dei canali MQTT sono impronte che non rivelano nulla.	PAG-PAIR (isang beses lang bawat server)\nNagpapakita ang server ng 10-DIGIT NA NUMERO (hal. 482 913 0571), valid nang 10 minuto at isang beses lang: ita-type ito ng client\nat pipindutin ang «I-pair». Wala sa numero ang address ng server: natatanggap ito ng client nang naka-encrypt (AES-256-GCM) mula sa\nMQTT broker, kaya kailangan ng kahit isang naaabot na broker para makapag-pair. Ang pagkalkula ng key mula sa numero ay\nsadyang mabagal (ilang segundo sa client) at nagbabago bawat 10 minuto: walang silbi ang subukan ang lahat ng numero.\nIpinapakita ng window ang usapan sa mga MQTT broker at sa server: ▶ naipadala, ◀ natanggap, ✗ error, ✓ tapos.\nInilalagay ng «Kopyahin ang log» ang teksto sa clipboard.\nMGA NAKA-PAIR NA SERVER (client): bawat naka-pair na server ay nasa listahan na may sariling key. Sa field ng server ng\npangunahing window pinipili kung saan kokonekta (isa-isa: ang pagpili ng iba ay nagsasara ng\nkasalukuyang koneksyon); nagdadagdag ng server ang «Mag-pair ng bago…». Sa Mga Setting › Pag-pair pinapalitan ang pangalan o inaalis ang\nserver.\nMGA NAKA-PAIR NA CLIENT (server): may listahan din ng client ang server, bawat isa may sariling key; ang bagong pag-pair\nay hindi nag-aalis sa iba. Isang client lang ang nakakonekta sa isang pagkakataon: ang ibang client ay nakakatanggap ng «abala ang server» kasama ang callsign\nng gumagamit, at kusang sumusubok ulit bawat 30 segundo. Sa Mga Setting › Pag-pair pinapalitan ang pangalan ng client o\nbinabawi ang access nito (binura ang key, agad na dinidiskonekta kung nakakonekta).\nNAKAPIRMING CODE NG SERVER: opsyon sa Mga Setting (naka-off sa pag-install). 12-digit na code na valid\nhangga't hindi mo pinapalitan: ang may hawak nito ay makaka-pair kailan man niya gusto sa pag-type nito sa halip na ang numero. Komportable, pero hindi kasing-ligtas\nng pansamantalang numero: ibigay lang sa mga taong pinagkakatiwalaan mo at palitan kung masyado nang kumalat. Ang pagpapalit nito ay hindi nag-aalis\nng access ng mga naka-pair nang client.\nMGA NAKA-ENCRYPT NA ADDRESS: ang IP address ng server ay dumadaan lang nang naka-encrypt sa mga MQTT broker (pag-pair at muling pagkonekta) at\nsa mga backup code; ang mga pangalan ng MQTT channel ay mga fingerprint na walang ibinubunyag.
+Abbinamento completato. Da ora il collegamento è automatico.	Tapos na ang pag-pair. Mula ngayon awtomatiko na ang koneksyon.
+Abbinamento completato: il client è stato aggiunto all'elenco. Da ora il collegamento è automatico.	Tapos na ang pag-pair: idinagdag ang client sa listahan. Mula ngayon awtomatiko na ang koneksyon.
+Abbinamento con l'altro PC	Pag-pair sa kabilang computer
+abbinamento da 	pag-pair mula sa 
+ABBINAMENTO E REGISTRI	PAG-PAIR AT MGA LOG
+Abbinamento in corso…	Ginagawa ang pag-pair…
+Abbinamento non riuscito dopo il ciclo delle porte (vedi il registro).	Nabigo ang pag-pair pagkatapos ng port cycle (tingnan ang log).
+abbinamento precedente	naunang pag-pair
+Abbina…	I-pair…
+ACCESSO DAL BROWSER	ACCESS MULA SA BROWSER
+ACCESSO DAL BROWSER (SERVER)	ACCESS MULA SA BROWSER (SERVER)
+ACCESSO DAL BROWSER (server, dalla 0.3.1)\nImpostazioni › Accesso dal browser: il server serve una pagina HTTPS (porta 8443) per telefono, tablet e PC, senza\ninstallare niente. Si entra con il codice fisso del server: il codice non passa in rete (sfida e risposta).\nLa pagina «Trova il server» (Impostazioni › «Salva la pagina…», da tenere come file sul telefono o sul PC) chiede\nl'indirizzo ai broker MQTT con il codice fisso: arriva cifrato insieme all'impronta del certificato. Prova prima\nla VPN, poi la rete di casa, poi l'IP pubblico. Da fuori casa serve una VPN (Tailscale, WireGuard…) o la porta\naperta sul router; dietro CGNAT solo la VPN. La prima volta il browser avvisa del certificato fatto dal server:\nsi confronta l'impronta e si accetta (iPhone: si installa il certificato come profilo). Il browser compare\nnell'elenco dei client come «Browser»: lì si sceglie se può trasmettere. Un operatore per volta, come sempre.	ACCESS MULA SA BROWSER (server, mula 0.3.1)\nMga Setting › Access mula sa browser: nag-aalok ang server ng HTTPS page (port 8443) para sa phone, tablet at computer, nang walang\nini-install. Pumapasok gamit ang nakapirming code ng server: hindi dumadaan sa network ang code (challenge at sagot).\nAng page na «Hanapin ang server» (Mga Setting › «I-save ang page…», itinatago bilang file sa phone o computer) ay humihingi sa\nmga MQTT broker ng address gamit ang nakapirming code: dumarating ito nang naka-encrypt kasama ang fingerprint ng certificate. Sinusubukan muna\nang VPN, saka ang home network, saka ang pampublikong IP. Sa labas ng bahay kailangan ng VPN (Tailscale, WireGuard…) o ang port\nna bukas sa router; sa likod ng CGNAT VPN lang. Sa unang pagkakataon nagbababala ang browser tungkol sa certificate na ginawa ng server:\nihambing ang fingerprint at tanggapin (iPhone: i-install ang certificate bilang profile). Lumalabas ang browser\nsa listahan ng client bilang «Browser»: doon pinipili kung puwede itong mag-transmit. Isang operator sa isang pagkakataon, gaya ng dati.
+Accesso dal browser: pagina web HTTPS della stazione (si entra con il codice fisso)	Access mula sa browser: ang HTTPS web page ng istasyon (pagpasok gamit ang nakapirming code)
+accesso rifiutato (nome utente o password): riprovo	tinanggihan ang access (username o password): sumusubok ulit
+accesso rifiutato dalla radio (sessione precedente ancora aperta?): mi ricollego	tinanggihan ng radyo ang access (bukas pa ang naunang session?): kumokonekta ulit
+accesso rifiutato, riprovo come 	tinanggihan ang access, sumusubok ulit bilang 
+accesso riuscito	pinayagan ang access
+Accetta nuovi client con il codice fisso del server	Tanggapin ang mga bagong client gamit ang nakapirming code ng server
+AGC: veloce, medio, lento	AGC: mabilis, katamtaman, mabagal
+Aggiorna adesso	Mag-update ngayon
+AGGIORNAMENTI AUTOMATICI (dalla 0.3.2)\nSe la release è più nuova, il programma scarica il pacchetto adatto a questo PC, ne controlla dimensione e impronta\nSHA-256 e si riavvia nella versione nuova, solo quando non c'è una sessione in corso e non si trasmette: con la\nsessione aperta la versione nuova resta pronta e si installa appena finisce. Il server riparte da solo con le stesse\nimpostazioni; impostazioni, chiavi, abbinamenti e registri non si toccano.\nSi aggiornano da soli: Setup e zip di Windows, tar.gz portatili (Linux, Raspberry Pi, Alpine), AppImage,\nIP-TRX-CTRL.app sul Mac (in Applicazioni o in un'altra cartella scrivibile).\nNON si aggiornano da soli i pacchetti di sistema .deb, .rpm, Arch e Slackware (installati da root in /opt): compare\nsolo la riga della versione nuova; si installa il pacchetto nuovo con lo stesso comando della prima volta.\nCon gli aggiornamenti automatici spenti (Impostazioni › Finestra principale) resta la riga in alto con «Aggiorna\nadesso». La 0.3.0 e la 0.3.1 non si aggiornano da sole: la 0.3.2 si installa a mano una volta.	AWTOMATIKONG UPDATE (mula 0.3.2)\nKung mas bago ang bersyon, dina-download ng program ang package na angkop sa computer na ito, sinusuri ang laki at SHA-256\nfingerprint at nagre-restart sa bagong bersyon kapag walang session na tumatakbo at hindi nagta-transmit: kapag\nmay bukas na session, naghihintay nang handa ang bagong bersyon at mai-install pagkatapos nito. Kusang nagre-restart ang server sa parehong\nmga setting; hindi nagagalaw ang mga setting, key, pag-pair at log.\nKusang nag-a-update: Windows Setup at zip, portable na tar.gz (Linux, Raspberry Pi, Alpine), AppImage,\nIP-TRX-CTRL.app sa Mac (sa Applications o ibang folder na nasusulatan).\nHINDI kusang nag-a-update: ang mga system package na .deb, .rpm, Arch at Slackware (in-install ng root sa /opt): ang\nlinya lang tungkol sa bagong bersyon ang lumalabas; ini-install ang bagong package sa parehong command gaya ng una.\nKapag naka-off ang awtomatikong update (Mga Setting › Pangunahing window) nananatili ang linya sa itaas na may «Mag-update\nngayon». Ang 0.3.0 at 0.3.1 ay hindi kusang nag-a-update: mano-manong ini-install ang 0.3.2 nang isang beses.
+Aggiornamenti automatici non disponibili su questo PC: 	Hindi available ang awtomatikong update sa computer na ito: 
+Aggiornamenti automatici: scarica e installa da solo la versione nuova e riavvia il programma, solo quando non c'è una sessione in corso e non si trasmette	Awtomatikong update: kusang dina-download at ini-install ang bagong bersyon at nire-restart ang program kapag walang session na tumatakbo at hindi nagta-transmit
+aggiornamento	update
+Aggiornamento a 	Update sa 
+alcune porte risultavano raggiungibili ma la connessione non è riuscita: controlla il firewall di Windows su entrambi i PC	naaabot ang ilang port pero nabigo ang koneksyon: suriin ang Windows firewall sa dalawang computer
+All'UPnP non risponde il router che porta a internet ma un altro apparecchio della rete (	Sa UPnP hindi ang router papunta sa internet ang sumasagot, kundi ibang device sa network (
+All'UPnP risponde un altro apparecchio della rete (	Ibang device sa network ang sumasagot sa UPnP (
+ALSA non disponibile: 	Hindi available ang ALSA: 
+ALSA: formato 8 kHz non accettato da 	ALSA: hindi tinanggap ang 8 kHz na format ng 
+ALSA: impossibile aprire 	ALSA: hindi mabuksan 
+Altoparlante (dalla radio)	Speaker (mula sa radyo)
+Altri client e pagine web possono collegarsi in solo ascolto mentre un operatore usa la radio (fino a 8)	Puwedeng kumonekta para makinig lang ang ibang client at web page habang may operator na gumagamit ng radyo (hanggang 8)
+amministratore	administrator
+Anche con la barra spaziatrice	Pati sa space bar
+Annulla	Kanselahin
+Apertura porte sul router…	Buksan ang mga port sa router…
+Apri cartella dati	Buksan ang data folder
+Apri il filtro della radio in CW	Buksan ang filter ng radyo sa CW
+Apri la pagina	Buksan ang page
+Apri la pagina delle segnalazioni	Buksan ang page ng mga ulat
+Apri la porta anche sul router (UPnP): accesso da internet senza VPN	Buksan din ang port sa router (UPnP): access mula sa internet nang walang VPN
+Ascolto F	Pakinggan F
+Attenuatore: ogni clic passa al valore successivo che la radio accetta, poi spento	Attenuator: bawat click ay papunta sa susunod na halagang tinatanggap ng radyo, saka off
+Attiva il TCI nel programma della radio (ExpertSDR: Opzioni › TCI, porta 40001 di serie; Thetis: Setup › Network › TCI). Dal TCI arrivano frequenze, modo, split, potenza, S-meter, potenza in uscita e ROS; il PTT «CAT» diventa il PTT TCI. Con l'audio TCI l'audio di ricezione e trasmissione passa dal WebSocket, senza schede né cavi.	I-on ang TCI sa program ng radyo (ExpertSDR: Options › TCI, port 40001 bilang default; Thetis: Setup › Network › TCI). Sa TCI dumarating ang frequency, mode, split, power, S-meter, output power at SWR; ang PTT «CAT» ay nagiging TCI PTT. Sa TCI audio, dumadaan sa WebSocket ang audio ng pagtanggap at pag-transmit, nang walang sound card o cable.
+Attiva il VOX: il PTT parte da solo quando parli e si rilascia dopo la tenuta. Resta attivo finché non lo spegni; alla riapertura del programma è spento. Usa la cuffia. Soglia e tenuta in Impostazioni.	I-on ang VOX: kusang bumubukas ang PTT kapag nagsasalita ka at bumibitaw pagkatapos ng hold time. Nananatiling on hanggang i-off mo; kapag binuksan ulit ang program, naka-off ito. Gumamit ng headphone. Threshold at hold time sa Mga Setting.
+Attiva UPnP almeno su uno dei due router (meglio su tutti e due), controlla che il server sia acceso, poi riavvia il programma. Ogni giro è scritto nel registro sessioni.log (Impostazioni › Apri cartella dati). Guida: Aiuto › Porte e collegamento.	I-on ang UPnP sa kahit isa sa dalawang router (mas mabuti kung pareho), tiyaking naka-on ang server, saka i-restart ang program. Bawat round ay isinusulat sa log na sessioni.log (Mga Setting › Buksan ang data folder). Gabay: Tulong › Mga port at koneksyon.
+attivo	aktibo
+Attivo sulla porta 	Aktibo sa port 
+AUDIO\nSempre 8 kHz, 16 bit mono, cifrato AES-256-GCM.	AUDIO\nLaging 8 kHz, 16 bit mono, naka-encrypt sa AES-256-GCM.
+Audio (TCP e UDP)	Audio (TCP at UDP)
+Audio dal client · verso la radio	Audio mula sa client · papunta sa radyo
+Audio dal programma (il programma lo usa come USCITA)	Audio mula sa program (ginagamit ito ng program bilang OUTPUT)
+Audio della radio via TCI (niente schede audio né cavi virtuali sul server)	Audio ng radyo sa TCI (walang sound card o virtual cable sa server)
+Audio della radio · verso il client	Audio ng radyo · papunta sa client
+AUDIO OPUS (dalla 0.3.6)\nTra due programmi 0.3.6 o successivi l'audio viaggia compresso con Opus (16 kbit/s, voce a 8 kHz) invece che PCM:\nmeno banda, correzione degli errori (FEC) e riempimento dei buchi quando un pacchetto si perde. Con versioni\nprecedenti e con la pagina web resta PCM a 8 kHz; non c'è niente da impostare.	OPUS AUDIO (mula 0.3.6)\nSa pagitan ng dalawang program na 0.3.6 o mas bago, naka-compress sa Opus ang audio (16 kbit/s, boses sa 8 kHz) sa halip na PCM:\nmas maliit na bandwidth, pagwawasto ng error (FEC) at pagpuno ng puwang kapag may nawalang packet. Sa mas lumang\nbersyon at sa web page nananatili itong PCM sa 8 kHz; walang kailangang i-set.
+Audio verso il programma (il programma lo usa come INGRESSO)	Audio papunta sa program (ginagamit ito ng program bilang INPUT)
+AUDIO · 8 kHz, 16 bit mono · modalità condivisa	AUDIO · 8 kHz, 16 bit mono · shared mode
+automatico	awtomatiko
+Avvio…	Nagsisimula…
+Avviso da ROS	Babala sa SWR
+BANDE, PASSO E MEMORIE (dalla 0.3.0)\nBande da 160 m a 70 cm: un clic porta all'ultima frequenza usata su quella banda. Passo di sintonia da 1 Hz a\n25 kHz con ◀ ▶ (anche la rotella sopra i pulsanti). Memorie: «Salva…» le mette in questo PC oppure sul server,\ncomuni a tutti i client; «Vai» (o doppio clic) le richiama.	MGA BAND, HAKBANG AT MEMORY (mula 0.3.0)\nMga band mula 160 m hanggang 70 cm: isang click ay magdadala sa huling frequency na ginamit sa band. Hakbang ng pag-tune mula 1 Hz hanggang\n25 kHz gamit ang ◀ ▶ (pati ang mouse wheel sa ibabaw ng mga button). Mga memory: inilalagay ng «I-save…» sa computer na ito o sa server,\nnakabahagi sa lahat ng client; tinatawag ito ng «Pumunta» (o double-click).
+Benvenuto in IP-TRX-CTRL	Maligayang pagdating sa IP-TRX-CTRL
+Blocco da ROS	Pag-block dahil sa SWR
+Blu	Asul
+blu	asul
+Boost oltre soglia %	Gain na lampas sa threshold %
+Brevi note tra chi opera e chi ascolta (anche dalla pagina web): «sono sui 40 m in FT8 fino alle 16:30», «dopo il net posso prenderla io?». Restano sul server per un'ora.	Maiikling tala sa pagitan ng nagtatrabaho at nakikinig (pati mula sa web page): «nasa 40 m FT8 ako hanggang 16:30», «puwede akong pumalit pagkatapos ng round?». Isang oras silang nananatili sa server.
+Broker MQTT (uno per riga, host:porta)	Mga MQTT broker (isa bawat linya, host:port)
+c'è un operatore alla radio (trasmissione remota bloccata ancora 	may operator sa radyo (naka-block pa ang remote transmission nang 
+C'è una sessione in corso: aggiornando, il programma si riavvia e il collegamento si interrompe per qualche secondo. Aggiorno adesso?	May session na tumatakbo: sa update magre-restart ang program at mawawala ang koneksyon nang ilang segundo. Mag-update na ngayon?
+Cambia codice	Palitan ang code
+cambio scheda…	palitan ang mga sound card…
+Cartella	Gabay
+CAT (keyer della radio, send_morse)	CAT (keyer ng radyo, send_morse)
+CAT del server non disponibile	Hindi available ang CAT ng server
+CAT non risponde: 	Hindi sumasagot ang CAT: 
+CAT ok · rigctld	CAT OK · rigctld
+CAT ok · TCI	CAT OK · TCI
+CAT VIA TCI (ExpertSDR, Thetis e altri SDR)\nImpostazioni › Radio (server) › Collegamento CAT: «TCI», con indirizzo e porta del programma della radio (di serie\n127.0.0.1 e 40001). Frequenze, modo, split, potenza, S-meter, potenza in uscita e ROS arrivano dal TCI; il PTT\n«CAT» diventa il PTT TCI e il testo CW parte con il keyer del programma della radio. Con «Audio della radio via\nTCI» anche l'audio di ricezione e trasmissione passa dal TCI: niente schede audio né cavi virtuali sul server.\nI programmi digitali del client funzionano come con Hamlib. Il pitch CW non arriva dal TCI: va regolato uguale\nnel programma e nella radio.\nFonti usate per il protocollo (confrontate tra loro; dove non concordano il programma legge i dati di ogni blocco):\n- Hamlib TCI Audio Sidechannel Protocol: intestazione audio di 64 byte, formati, TX_CHRONO\n  https://raw.githubusercontent.com/jfrancis42/hamlib-tci-sidecar/HEAD/PROTOCOL.md\n- JTDX, interfaccia TCI: tipi di flusso e comandi vfo, modulation, trx, split_enable, drive\n  https://deepwiki.com/jtdx-project/jtdx/4.1-tci-transceiver-interface\n- PE5JW, panoramica del protocollo TCI: comandi audio, sensori (rx_smeter, tx_sensors) e differenze tra programmi\n  https://github.com/pe5jw/tci-protocol-overview	CAT SA TCI (ExpertSDR, Thetis at iba pang SDR)\nMga Setting › Radyo (server) › Koneksyon ng CAT: «TCI», gamit ang address at port ng program ng radyo (default\n127.0.0.1 at 40001). Sa TCI dumarating ang frequency, mode, split, power, S-meter, output power at SWR; ang PTT\n«CAT» ay nagiging TCI PTT at lumalabas ang CW na teksto gamit ang keyer ng program ng radyo. Sa «Audio ng radyo sa\nTCI» dumadaan din sa TCI ang audio ng pagtanggap at pag-transmit: walang sound card o virtual cable sa server.\nGumagana ang mga digital program ng client gaya ng sa Hamlib. Hindi dumarating sa TCI ang tono ng CW: i-set ito nang pareho\nsa program at sa radyo.\nMga pinagmulan ng protocol (pinaghambing; kung saan magkaiba, binabasa ng program ang data sa bawat block):\n- Hamlib TCI Audio Sidechannel Protocol: 64-byte na audio header, mga format, TX_CHRONO\n  https://raw.githubusercontent.com/jfrancis42/hamlib-tci-sidecar/HEAD/PROTOCOL.md\n- JTDX, TCI interface: mga uri ng stream at ang mga command na vfo, modulation, trx, split_enable, drive\n  https://deepwiki.com/jtdx-project/jtdx/4.1-tci-transceiver-interface\n- PE5JW, buod ng TCI protocol: mga audio command, sensor (rx_smeter, tx_sensors) at pagkakaiba ng mga program\n  https://github.com/pe5jw/tci-protocol-overview
+CAVI creato il cavo virtuale 	CABLE ginawa ang virtual cable 
+cavi IP-TRX-CTRL RX (il programma ascolta da «Monitor of IP-TRX-CTRL RX») e TX (il programma trasmette su «IP-TRX-CTRL TX»)	mga cable na IP-TRX-CTRL RX (nakikinig ang program mula sa «Monitor of IP-TRX-CTRL RX») at TX (nagta-transmit ang program sa «IP-TRX-CTRL TX»)
+CAVI pactl non disponibile: 	CABLE hindi available ang pactl: 
+Cerco il server…	Hinahanap ang server…
+CGNAT o doppio NAT	CGNAT o double NAT
+Chi ascolta sente anche l'operatore che trasmette (utile per i net; non nei modi dati e in CW)	Naririnig din ng nakikinig ang operator na nagta-transmit (kapaki-pakinabang sa mga round; hindi sa digital mode at CW)
+Chiaro	Maliwanag
+chiaro	maliwanag
+Chiedi al router di aprire le porte IPv6 con PCP (RFC 6887)	Hilingin sa router na buksan ang mga IPv6 port gamit ang PCP (RFC 6887)
+Chiudi	Isara
+Chiudi le Impostazioni: si apre la finestra con il numero di abbinamento per il nuovo client. I client già abbinati restano.	Isara ang Mga Setting: bubukas ang window ng numero ng pag-pair para sa bagong client. Nananatili ang mga naka-pair na client.
+Chiudi le Impostazioni: si apre la finestra per il numero del nuovo server.	Isara ang Mga Setting: bubukas ang window para sa numero ng bagong server.
+Ci sono altre schede di rete attive (	May iba pang aktibong network card (
+Ciclo delle porte: giro 	Port cycle: round 
+Classico	Klasiko
+Clic = sintonia sul punto · rotella = un passo di sintonia · linea rossa = frequenza di ricezione, fascia chiara = filtro	Click = mag-tune doon · wheel = isang hakbang ng pag-tune · pulang linya = frequency ng pagtanggap, maliwanag na banda = filter
+Clic su un segnale nel campo del pitch = pitch su quel segnale · fuori dal pitch = finestra di decodifica in più · F1..F8 mandano le macro CW anche da questa scheda	Click sa signal sa lugar ng tono = tono sa signal na iyon · labas sa tono = karagdagang decode window · F1..F8 nagpapadala ng CW macro mula rin sa tab na ito
+CLIENT\ncomando la radio da remoto	CLIENT\nkinokontrol ko ang radyo mula sa malayo
+CLIENT (OPERATORE REMOTO)	CLIENT (REMOTE NA OPERATOR)
+Client (operatore remoto)	Client (remote na operator)
+Client abbinati (ognuno con la sua chiave; si collega uno per volta, gli altri trovano il server occupato)	Mga naka-pair na client (bawat isa may sariling key; isa ang nakakonekta sa isang pagkakataon, abala ang server para sa iba)
+CLIENT DIRETTO\nradio in rete (Icom, Kenwood), senza server	DIREKTANG CLIENT\nradyo sa network (Icom, Kenwood), walang server
+Client diretto (radio Icom o Kenwood in rete, senza server)	Direktang client (Icom o Kenwood na radyo sa network, walang server)
+Client diretto: dopo il riavvio apri le Impostazioni e scrivi indirizzo, utente e password della radio Icom nel riquadro «Radio Icom in rete».	Direktang client: pagkatapos ng restart, buksan ang Mga Setting at i-type ang address, user at password ng Icom na radyo sa field na «Icom na radyo sa network».
+codice 	code 
+Codice accettato, mi collego…	Tinanggap ang code, kumokonekta…
+Codice di abbinamento errato.	Maling code ng pag-pair.
+Codice di riserva: il punto d'incontro non risponde, dettalo al client	Backup code: hindi sumasagot ang tagpuan, basahin ito sa client
+codice fisso	nakapirming code
+Codice fisso del server, sempre valido: 	Nakapirming code ng server, laging valid: 
+Codice non valido: controlla di averlo scritto bene.	Hindi valid ang code: tiyaking tama ang pagkaka-type mo.
+Codice sbagliato.	Maling code.
+Collegamento	Koneksyon
+collegamento a 	koneksyon sa 
+Collegamento CAT	Koneksyon ng CAT
+collegamento chiuso durante lo scambio	nagsara ang koneksyon habang nagpapalitan
+collegamento diretto	direktang koneksyon
+Collegamento diretto IPv6 quando entrambi i PC hanno IPv6 (passa anche il CGNAT)	Direktang IPv6 na koneksyon kapag may IPv6 ang dalawang computer (dumadaan din sa CGNAT)
+Collegamento interrotto, riconnessione…	Nawala ang koneksyon, kumokonekta ulit…
+Collegato	Nakakonekta
+collegato a 	nakakonekta sa 
+collegato al TS-890S 	nakakonekta sa TS-890S 
+Collegato alla radio (diretto)	Nakakonekta sa radyo (direkta)
+Collegato da	Nakakonekta mula sa
+Colori	Mga kulay
+COMANDI DELLA RADIO (dalla 0.3.0)\nNR, NB, NOTCH (notch automatico ANF), COMP (compressore della radio): acceso/spento. ATT e PRE: ogni clic passa al\nvalore successivo che la radio accetta, poi spento. AGC: veloce, medio, lento. SQL: squelch 0-100 %. Strumenti\nALC e Po accanto al ROS. Sono comandi standard di Hamlib: un pulsante grigio = la radio non lo fornisce.\nCon il CAT via TCI funzionano NR, NB, NOTCH e SQL.	MGA COMMAND NG RADYO (mula 0.3.0)\nNR, NB, NOTCH (awtomatikong notch ANF), COMP (compressor ng radyo): on/off. ATT at PRE: bawat click ay papunta sa\nsusunod na halagang tinatanggap ng radyo, saka off. AGC: mabilis, katamtaman, mabagal. SQL: squelch 0-100 %. Mga meter na\nALC at Po katabi ng SWR. Mga karaniwang Hamlib command ito: kulay-abong button = hindi ito inaalok ng radyo.\nSa CAT sa TCI gumagana ang NR, NB, NOTCH at SQL.
+Comandi della radio (NR, NB, Notch, ATT, preamplificatore, AGC, compressore, squelch)	Mga command ng radyo (NR, NB, Notch, ATT, preamp, AGC, compressor, squelch)
+Comando non riuscito: 	Nabigo ang command: 
+Compressore 	Compressor 
+Compressore del microfono della radio (COMP)	Compressor ng mikropono ng radyo (COMP)
+Compressore del microfono della radio (Hamlib COMP)	Compressor ng mikropono ng radyo (Hamlib COMP)
+Compressore off	Naka-off ang compressor
+Con IPv6 non c'è NAT: il server ascolta anche sul suo indirizzo IPv6 con le stesse porte e il client prova prima quello. Se il router non ha PCP, le due porte vanno permesse nel firewall IPv6 del router per questo PC; altrimenti si resta su IPv4 senza perdere tempo.	Sa IPv6 walang NAT: nakikinig din ang server sa IPv6 address nito sa parehong mga port at ito muna ang sinusubukan ng client. Kung walang PCP ang router, dapat payagan ang dalawang port para sa computer na ito sa IPv6 firewall ng router; kung hindi, mananatili sa IPv4, nang walang nasasayang na oras.
+Conferma di amministratore annullata: la regola del firewall non è stata aggiunta.	Kinansela ang kumpirmasyon ng administrator: hindi naidagdag ang patakaran sa firewall.
+connessione rifiutata (nessun programma in ascolto su quella porta)	tinanggihan ang koneksyon (walang program na nakikinig sa port na iyon)
+Connetti	Kumonekta
+Consenti nel firewall di Windows	Payagan sa Windows firewall
+Continua	Magpatuloy
+Contrasto	Contrast
+Controlla se su GitHub c'è una versione nuova (all'avvio e ogni 6 ore)	Tingnan sa GitHub kung may bagong bersyon (sa pagsisimula at bawat 6 na oras)
+Controllo (TCP)	Kontrol (TCP)
+Copia codice	Kopyahin ang code
+Copia l'elenco	Kopyahin ang listahan
+Copia nominativo	Kopyahin ang callsign
+Copia numero	Kopyahin ang numero
+Copia registro	Kopyahin ang log
+Corrispondente	Kausap
+Cosa è successo, quando, cosa ti aspettavi (facoltativo)	Ano ang nangyari, kailan, ano ang inaasahan mo (opsyonal)
+CTS (contatto con RTS)	CTS (contact sa RTS)
+CW KEYER · 8 macro di testo	CW KEY · 8 text macro
+CW non trasmesso: 	Hindi naipadala ang CW: 
+CW · cascata e decodifica	CW · waterfall at pag-decode
+Da fuori casa questo server non è raggiungibile	Hindi naaabot ang server na ito mula sa labas ng bahay
+Dal browser di telefono, tablet o PC, senza installare niente. La pagina «Trova il server» (si salva qui sotto e si tiene come file) chiede l'indirizzo ai broker MQTT con il codice fisso: arriva cifrato. Da fuori casa il browser raggiunge il server con una VPN (Tailscale, WireGuard…) o con la porta aperta sul router; dietro CGNAT solo con la VPN. La prima volta il browser avvisa del certificato: si confronta l'impronta e si accetta. Sulla rete di casa la pagina si scarica anche da https://<indirizzo del server>:<porta>/trova-server.html.	Mula sa browser sa phone, tablet o computer, nang walang ini-install. Ang page na «Hanapin ang server» (sine-save sa ibaba at itinatago bilang file) ay humihingi sa mga MQTT broker ng address gamit ang nakapirming code: dumarating ito nang naka-encrypt. Sa labas ng bahay naaabot ng browser ang server sa pamamagitan ng VPN (Tailscale, WireGuard…) o gamit ang port na bukas sa router; sa likod ng CGNAT sa VPN lang. Sa unang pagkakataon nagbababala ang browser tungkol sa certificate: ihambing ang fingerprint at tanggapin. Sa home network maaari ring i-download ang page mula sa https://<address ng server>:<port>/trova-server.html.
+dal client	mula sa client
+dal server	mula sa server
+Dalla pagina web non si scambiano i ruoli.	Hindi maaaring magpalitan ng papel mula sa web page.
+dBFS · tenuta	dBFS · hold
+DCD (contatto con DTR)	DCD (contact sa DTR)
+Decodifica	Pag-decode
+Decodifica · 	Pag-decode · 
+DeepCW (rete neurale)	DeepCW (neural network)
+DeepCW non disponibile: 	Hindi available ang DeepCW: 
+DeepCW: rete neurale (modello di deepcw-engine, basato su DeepCW di VE3NEA), legge il CW anche sotto il rumore; la larghezza diventa il campo della sintonia fine automatica. Classico: il decodificatore a soglia delle versioni precedenti (usa velocità e soglia).	DeepCW: neural network (model mula sa deepcw-engine, batay sa DeepCW ni VE3NEA), nakakabasa ng CW kahit nasa ilalim ng ingay; ang lapad ay nagiging saklaw ng awtomatikong fine tuning. Klasiko: ang threshold decoder ng mga naunang bersyon (gumagamit ng bilis at threshold).
+del server	ng server
+Destinazione: radio remota, tramite il server (come in locale)	Destinasyon: remote na radyo, sa pamamagitan ng server (gaya ng lokal)
+Detta questo numero a chi usa il client. Vale 10 minuti e una sola volta; non contiene l'indirizzo del server, che il client riceve cifrato. Dopo l'abbinamento chiavi, porte e riconnessioni sono automatiche.	Basahin ang numerong ito sa gumagamit ng client. Valid ito nang 10 minuto at isang beses lang; wala rito ang address ng server, na natatanggap ng client nang naka-encrypt. Pagkatapos ng pag-pair, awtomatiko na ang mga key, port at muling pagkonekta.
+DIALOGO CON IL SERVER MQTT	USAPAN SA MQTT SERVER
+Dichiaro che userò il programma per attività radioamatoriale, nel rispetto della mia licenza.	Idinedeklara kong ginagamit ko ang program para sa amateur radio alinsunod sa aking lisensya.
+DIGITALE 	DIGITAL 
+DIGITALE audio avviato con pacat/parec	sinimulan ang DIGITAL na audio gamit ang pacat/parec
+DIGITALE audio avviato: 	pagsisimula ng DIGITAL na audio: 
+DIRETTO	DIREKTA
+disattivato	naka-disable
+Disattivi la protezione ROS? Con il ROS alto la radio continuerà a trasmettere e lo stadio finale potrebbe danneggiarsi.	I-disable ang proteksyon sa SWR? Sa mataas na SWR patuloy na magta-transmit ang radyo at puwedeng masira ang final stage.
+Display X11 non raggiungibile	hindi maabot ang X11 display
+Dispositivo MIDI	MIDI device
+dopo 	pagkatapos ng 
+dove	kung saan
+DSR (contatto con DTR)	DSR (contact sa DTR)
+Elimina	Burahin
+Elimino la memoria «	Binubura ko ang memory na «
+errore di rete 	error sa network 
+Errore di rete: 	Error sa network: 
+ERRORI E REGISTRI\nImpostazioni › «Apri cartella dati»: errori.log (errori imprevisti) e sessioni.log (collegamenti e abbinamento).\nWindows: %APPDATA%\IP-TRX-CTRL · Linux, Raspberry Pi e macOS: ~/.config/IP-TRX-CTRL	MGA ERROR AT LOG\nMga Setting › «Buksan ang data folder»: errori.log (hindi inaasahang error) at sessioni.log (mga koneksyon at pag-pair).\nWindows: %APPDATA%\IP-TRX-CTRL · Linux, Raspberry Pi at macOS: ~/.config/IP-TRX-CTRL
+es. 482 913 0571  oppure  4829 1305 7712	hal. 482 913 0571  o  4829 1305 7712
+Esporta ADIF…	I-export ang ADIF…
+Esporta chiavi e registro per le autorità	I-export ang mga key at log para sa awtoridad
+Esporta chiavi per le autorità	I-export ang mga key para sa awtoridad
+Esporta il registro (ADIF)	I-export ang log ng istasyon (ADIF)
+Fatto: il firewall di Windows ora consente le connessioni in arrivo a IP-TRX-CTRL su tutte le reti.	Tapos: pinapayagan na ngayon ng Windows firewall ang mga papasok na koneksyon sa IP-TRX-CTRL sa lahat ng network.
+File esportato. Conservalo in un luogo sicuro: chi lo possiede può decifrare il traffico.	Na-export ang file. Itago ito nang ligtas: ang may hawak nito ay makaka-decrypt ng trapiko.
+File WAV	Mga WAV file
+File WAV…	Mga WAV file…
+filtrata: escono solo le porte 	na-filter: ang mga port lang na ito ang lumalabas: 
+filtrata: non esce nessuna delle porte provate	na-filter: walang sinubukang port ang lumalabas
+filtro	filter
+Filtro radio: 	Filter ng radyo: 
+Filtro radio: —	Filter ng radyo: —
+FINESTRA PRINCIPALE	PANGUNAHING WINDOW
+FINESTRA PRINCIPALE (dalla 0.3.0)\nPiù piccola: tre colonne in alto (radio · strumenti e PTT · l'altro PC), panadapter se attivo, schede in basso\n(Keyer, CW in modo CW, Audio, Collegamento). Reti, metodo PTT e schede audio del server sono riquadri richiudibili.\nBande, passo, comandi della radio, memorie, ALC, panadapter e controllo della versione nuova si nascondono da\nImpostazioni › Finestra principale.	PANGUNAHING WINDOW (mula 0.3.0)\nMas maliit: tatlong column sa itaas (radyo · mga meter at PTT · kabilang computer), panadapter kung naka-on, mga tab sa ibaba\n(Key, CW sa CW mode, Audio, Koneksyon). Ang network, paraan ng PTT at mga sound card ng server ay mga natitiklop na field.\nAng mga band, hakbang, command ng radyo, memory, ALC, panadapter at pagsusuri ng bagong bersyon ay maitatago sa\nMga Setting › Pangunahing window.
+FIREWALL regola non aggiunta (codice 	hindi naidagdag ang patakaran sa FIREWALL (code 
+frequenza	frequency
+Frequenza della radio non disponibile: la memoria si salva con la radio collegata.	Hindi available ang frequency ng radyo: sine-save ang memory kapag nakakonekta ang radyo.
+Frequenza fuori dal campo dello scopio della radio	Nasa labas ng saklaw ng screen ng radyo ang frequency
+FUNZIONI DELLA 0.3.7 (prese da remoteAudio, PiRO, rustyrig, rigcontrol e CAESAR)\n- VOX (client): pulsante «VOX» accanto al PTT. Il PTT parte da solo quando parli e si rilascia dopo la tenuta.\n  Si accende solo con il pulsante ed è spento a ogni avvio. Soglia e tenuta in Impostazioni › VOX, squelch\n  vocale e registrazione. Serve la cuffia.\n- NR neurale (client): scheda Audio › «NR neurale». Rete neurale HamNoise (di e04, la stessa di PiRO) addestrata\n  su segnali HF, con un modello per la fonia (SSB, AM, FM) e uno per il CW; nei modi dati non agisce. Il valore\n  25-100 % dice quanto filtrare: con segnali deboli un valore più basso lascia passare più segnale. ~60 ms di ritardo.\n- Squelch vocale (client): scheda Audio › «Squelch vocale». In SSB, AM e FM toglie il fruscio tra un intervento e\n  l'altro: apre quando riconosce una voce, non con portanti, toni CW o scariche. Nessuna soglia da regolare.\n- Registrazione: scheda Audio › «● Registra» salva un WAV (8 kHz) con ricezione e trasmissione nella cartella\n  «registrazioni»; con l'opzione «Registra l'audio di ogni QSO» parte da sola quando scrivi un nominativo nel\n  Registro e si chiude con «Registra», con il nominativo nel nome del file.\n- Note: scheda «Note». Brevi messaggi tra chi opera e chi ascolta, anche dalla pagina web; restano un'ora.\n- Ascolto della trasmissione: chi è in solo ascolto sente anche l'operatore quando trasmette (net); si toglie in\n  Impostazioni › Sicurezza in trasmissione (server). Non nei modi dati e in CW.\n- Bitrate Opus: da 8 a 32 kbit/s in Impostazioni (16 di serie).\n- IPv6 diretto: se server e client hanno IPv6 pubblico il client prova prima IPv6 (niente NAT, passa il CGNAT).\n  Il server chiede al router con PCP di lasciar passare le sue porte; senza PCP vanno permesse a mano nel firewall\n  IPv6 del router. Se IPv6 non risponde si resta su IPv4.\n- Server senza finestra: «IP-TRX-CTRL --senza-finestra» avvia il server con le impostazioni salvate (Raspberry Pi\n  senza schermo). Con il pacchetto .deb: sudo systemctl enable --now ip-trx-ctrl-server@NOMEUTENTE\n- WinKeyer per i programmi di log (client): Impostazioni › WinKeyer. N1MM, DXLog, TR4W, Win-Test, QLog vedono un\n  WinKeyer e il loro CW parte dalla radio. Windows: coppia di porte com0com; Linux e Mac: porta «virtuale».	MGA FEATURE NG 0.3.7 (mula sa remoteAudio, PiRO, rustyrig, rigcontrol at CAESAR)\n- VOX (client): ang button na «VOX» katabi ng PTT. Kusang bumubukas ang PTT kapag nagsasalita ka at bumibitaw pagkatapos ng hold time.\n  Sa button lang ino-on at naka-off sa bawat pagsisimula. Threshold at hold time sa Mga Setting › VOX, voice\n  squelch at pagre-record. Kailangan ng headphone.\n- Neural NR (client): tab na Audio › «Neural NR». Neural network na HamNoise (mula kay e04, kapareho ng PiRO) na sinanay\n  sa mga HF signal, may isang model para sa phone (SSB, AM, FM) at isa para sa CW; sa digital mode walang ginagawa. Ang halagang\n  25-100 % ay nagsasabi kung gaano karami ang sinasala: sa mahihinang signal mas maraming signal ang dumadaan sa mas mababang halaga. ~60 ms na latency.\n- Voice squelch (client): tab na Audio › «Voice squelch». Sa SSB, AM at FM inaalis ang ingay sa pagitan ng dalawang transmission:\n  bumubukas kapag nakakilala ng boses, hindi sa carrier, tono ng CW o ingay. Walang threshold na ise-set.\n- Pagre-record: tab na Audio › «● I-record» nagsi-save ng WAV (8 kHz) na may pagtanggap at pag-transmit sa folder na\n  «registrazioni»; sa opsyong «I-record ang audio ng bawat QSO» kusang nagsisimula kapag nag-type ka ng callsign sa\n  Logbook at humihinto sa «I-log», kasama ang callsign sa pangalan ng file.\n- Mga tala: tab na «Mga tala». Maiikling mensahe sa pagitan ng nagtatrabaho at nakikinig, pati mula sa web page; isang oras silang nananatili.\n- Monitor ng transmission: ang nakikinig lang ay nakakarinig din sa operator kapag nagta-transmit (mga round); dini-disable sa\n  Mga Setting › Kaligtasan sa pag-transmit (server). Hindi sa digital mode at CW.\n- Opus bitrate: mula 8 hanggang 32 kbit/s sa Mga Setting (16 bilang default).\n- Direktang IPv6: kung may pampublikong IPv6 ang server at client, IPv6 muna ang sinusubukan ng client (walang NAT, dumadaan sa CGNAT).\n  Hinihiling ng server sa router gamit ang PCP na padaanin ang mga port nito; kung walang PCP dapat payagan nang mano-mano sa\n  IPv6 firewall ng router. Kung hindi sumagot ang IPv6, mananatili sa IPv4.\n- Server na walang window: «IP-TRX-CTRL --senza-finestra» nagsisimula ng server gamit ang naka-save na setting (Raspberry Pi na walang screen).\n  Sa .deb package: sudo systemctl enable --now ip-trx-ctrl-server@USERNAME\n- WinKeyer para sa mga log program (client): Mga Setting › WinKeyer. Nakakakita ng\n  WinKeyer ang N1MM, DXLog, TR4W, Win-Test, QLog at lumalabas sa radyo ang kanilang CW. Windows: pares ng com0com port; Linux at Mac: «virtual» na port.
+Genero un codice fisso nuovo? Quello attuale smette subito di valere; i client già abbinati restano.	Gumawa ng bagong nakapirming code? Agad na hindi na valid ang kasalukuyan; nananatili ang mga naka-pair na client.
+Giù di un passo (anche la rotella sul pulsante)	Isang hakbang pababa (pati mouse wheel sa button)
+Guadagno TX della radio	TX gain ng radyo
+Hamlib (porta seriale o rete)	Hamlib (serial port o network)
+Hamlib non incluso: imposta il percorso di rigctld.exe nelle Impostazioni.	Hindi kasama ang Hamlib: ituro ang path ng rigctld.exe sa Mga Setting.
+Hamlib non trovato: installalo con «brew install hamlib» oppure imposta il percorso di rigctld.	Hindi nakita ang Hamlib: i-install ito gamit ang «brew install hamlib», o ituro ang path ng rigctld.
+Ho capito	Naintindihan ko
+I client che si abbinano con il codice fisso partono in solo ascolto	Ang mga client na nag-pair gamit ang nakapirming code ay nagsisimula sa pakikinig lang
+i VFO	ang mga VFO
+Icom in rete · 	Icom sa network · 
+Icom in rete: attendo il collegamento alla radio	Icom sa network: hinihintay ang koneksyon sa radyo
+ICOM LAN la radio risponde all'indirizzo CI-V 	ICOM LAN sumasagot ang radyo sa CI-V address 
+Icom LAN · audio della radio	Icom LAN · audio ng radyo
+Il browser parte in solo ascolto (poi si abilita nell'elenco dei client)	Nagsisimula ang browser sa pakikinig lang (ina-activate pagkatapos sa listahan ng client)
+Il CAT passa dal TCI: il panadapter usa il flusso IQ del programma della radio (ExpertSDR, Thetis…), senza altre impostazioni.	Dumadaan sa TCI ang CAT: ginagamit ng panadapter ang IQ stream ng program ng radyo (ExpertSDR, Thetis…), nang walang ibang setting.
+il client	ang client
+Il client funziona lo stesso se il server ha le porte aperte; senza UPnP però non può proporre le sue porte quando quelle del server non bastano.\n\n	Gumagana pa rin ang client kung may bukas na port ang server; pero kung walang UPnP hindi ito makapagmumungkahi ng sariling port kapag hindi gumagana ang sa server.\n\n
+Il client ha cambiato le schede audio: ingresso «	Nagpalit ng sound card ang client: input «
+Il client le propone al server per il collegamento inverso (il server si collega a questo PC).	Iminumungkahi ito ng client sa server para sa reverse connection (kumokonekta ang server sa computer na ito).
+il codice di abbinamento non corrisponde	hindi tugma ang code ng pag-pair
+Il codice fisso (12 cifre) vale finché non lo cambi o non disattivi l'opzione: chi lo riceve si abbina quando vuole, anche dopo giorni, e poi entra nell'elenco dei client. È comodo ma meno sicuro del numero temporaneo: chi lo scopre può abbinarsi. Dallo solo a persone fidate, cambialo se è circolato troppo e togli dall'elenco i client che non devono più entrare. Cambiare il codice non toglie l'accesso ai client già abbinati.	Valid ang nakapirming code (12 digit) hangga't hindi mo pinapalitan o ino-off ang opsyon: ang may hawak nito ay makaka-pair kailan man, kahit makalipas ang ilang araw, at saka papasok sa listahan ng client. Komportable, pero hindi kasing-ligtas ng pansamantalang numero: ang makakita nito ay makaka-pair. Ibigay lang sa mga taong pinagkakatiwalaan mo, palitan kung masyado nang kumalat, at alisin sa listahan ang mga client na hindi na dapat pumasok. Ang pagpapalit ng code ay hindi nag-aalis ng access ng mga naka-pair nang client.
+Il comando non è partito.	Hindi nagsimula ang command.
+Il controllo legge la pagina pubblica delle release (api.github.com) e scarica il pacchetto da GitHub, senza account: GitHub vede l'indirizzo IP di chi chiede, come per qualunque pagina web. Nient'altro viene mandato. Impostazioni, chiavi e abbinamenti non si toccano.	Binabasa ng pagsusuri ang pampublikong page ng mga bersyon (api.github.com) at dina-download ang package mula sa GitHub, nang walang account: nakikita ng GitHub ang IP address ng humihiling, gaya sa anumang web page. Walang ibang ipinapadala. Hindi nagagalaw ang mga setting, key at pag-pair.
+Il dettaglio è nel registro sessioni.log (Impostazioni › Apri cartella dati). Guida: Aiuto › Porte e collegamento.	Mga detalye sa log na sessioni.log (Mga Setting › Buksan ang data folder). Gabay: Tulong › Mga port at koneksyon.
+Il firewall non ha accettato la regola: prova da Sicurezza di Windows › Firewall e protezione rete › Consenti app attraverso il firewall.	Hindi tinanggap ng firewall ang patakaran: subukan sa Windows Security › Firewall at proteksyon ng network › Payagan ang app sa firewall.
+Il LED verde «UPnP» in alto lampeggia finché il router continua a rispondere (controllo ogni 60 secondi).	Kumikislap ang berdeng ilaw na «UPnP» sa itaas habang sumasagot ang router (pagsusuri bawat 60 segundo).
+Il manipolatore è su questo PC e manda al server i tempi del tasto, come il tasto verticale sulla seriale: il server li ripete con il ritardo fisso impostato qui sopra. Con il tasto in modo tastiera i tasti Ctrl non servono ad altro in questa finestra. Anche nella pagina web funzionano il modo tastiera e il MIDI (Chrome, Edge).	Nasa computer na ito ang key at ipinapadala ang mga oras ng keying sa server, gaya ng straight key sa serial port: inuulit ito ng server nang may nakapirming delay na itinakda sa itaas. Kapag nasa keyboard mode ang key, walang ibang ginagawa ang mga Ctrl key sa window na ito. Gumagana rin sa web page ang keyboard mode at MIDI (Chrome, Edge).
+Il mio locatore	Aking locator
+Il numero è scaduto (vale 10 minuti): premi Riprova per averne uno nuovo.	Nag-expire ang numero (valid nang 10 minuto): pindutin ang Subukan ulit para makakuha ng bago.
+Il peer ha rifiutato lo scambio dei ruoli.	Tinanggihan ng kausap ang pagpapalitan ng papel.
+Il programma continua a riprovare da solo. Intanto puoi chiedere a chi sta al server il codice di riserva.	Kusang patuloy na sumusubok ang program. Samantala puwede mong hingin ang backup code sa nasa tabi ng server.
+Il programma ha tolto il PTT	Binitawan ng program ang PTT
+Il programma si riavvia con il nuovo ruolo.	Magre-restart ang program sa bagong papel.
+Il rapporto raccoglie versione, sistema, impostazioni principali (senza chiavi né codici) e gli ultimi registri errori.log e sessioni.log. Gli indirizzi IP pubblici diventano [IP-1], [IP-2]…; restano solo gli indirizzi di rete locale. Prima di allegarlo puoi aprirlo e leggerlo.	Kinokolekta ng ulat ang bersyon, system, pangunahing setting (walang key o code) at ang pinakabagong log na errori.log at sessioni.log. Ang mga pampublikong IP address ay nagiging [IP-1], [IP-2]…; ang mga lokal na address lang ang nananatili. Bago ilakip, puwede mo itong buksan at basahin.
+Il registro si apre con il pulsante «Registro» in alto. Frequenza, banda, modo e orari si prendono dalla radio; il file ADIF esportato va bene per LoTW, QRZ e Club Log. Porta 2237 = quella di WSJT-X: se WSJT-X è aperto sullo stesso PC, nel programma di log aggiungi una seconda porta o usa l'inoltro (multicast 224.0.0.1).	Binubuksan ang logbook gamit ang button na «Logbook» sa itaas. Kinukuha mula sa radyo ang frequency, band, mode at oras; angkop sa LoTW, QRZ at Club Log ang na-export na ADIF file. Port 2237 = ang sa WSJT-X: kung bukas ang WSJT-X sa parehong computer, magdagdag ng ibang port sa log program o gumamit ng forwarding (multicast 224.0.0.1).
+Il registro viene salvato anche nel log delle sessioni.	Sine-save din ang logbook sa log ng session.
+Il registro è il file registro.adi nella cartella dei dati del programma.	Ang logbook ay ang file na registro.adi sa data folder ng program.
+Il ROS ha raggiunto 	Umabot ang SWR sa 
+il router del server non accetta altre porte	hindi na tumatanggap ng port ang router ng server
+Il router di questo PC non risponde con UPnP, quindi le porte non sono state aperte.	Hindi sumasagot sa UPnP ang router ng computer na ito, kaya hindi nabuksan ang mga port.
+il router di questo PC non risponde con UPnP: uso porte del PC, che funzionano solo con DMZ o inoltro manuale. Per inoltrarle a mano scegli due porte fisse in Impostazioni › PORTE APERTE SUL ROUTER	hindi sumasagot sa UPnP ang router ng computer na ito: gagamitin ko ang mga port ng computer, na gumagana lang sa DMZ o mano-manong forwarding. Para i-forward nang mano-mano, pumili ng dalawang nakapirming port sa Mga Setting › MGA PORT NA BUKAS SA ROUTER
+Il router ha accettato le porte con UPnP, ma da internet non si entra	Tinanggap ng router ang mga port gamit ang UPnP, pero hindi makapasok mula sa internet
+il router non ha aperto la nuova porta audio (	hindi binuksan ng router ang bagong audio port (
+il router non ha aperto porte raggiungibili da internet (	walang binuksang port ang router na naaabot mula sa internet (
+il router non può aprire la porta (in uso o politica)	hindi mabuksan ng router ang port (ginagamit o patakaran)
+il router non risponde a PCP	hindi sumasagot sa PCP ang router
+il router non risponde con UPnP (	hindi sumasagot sa UPnP ang router (
+il router non risponde più a UPnP: ricomincio la ricerca	hindi na sumasagot sa UPnP ang router: sisimulan ko ulit ang paghahanap
+il router rifiuta le porte con 	tinatanggihan ng router ang mga port gamit ang 
+Il router risponde con 	Sumasagot ang router ng 
+il server	ang server
+Il server ha tolto il PTT	Binitawan ng server ang PTT
+Il server le usa al posto delle porte automatiche, che cambiano a ogni avvio.	Ginagamit ito ng server sa halip na ang mga awtomatikong port, na nagbabago sa bawat pagsisimula.
+Il server sta preparando l'accesso: riprova tra qualche secondo.	Inihahanda ng server ang access: subukan ulit pagkalipas ng ilang segundo.
+il server ti ha impostato in solo ascolto	inilagay ka ng server sa pakikinig lang
+Il server userà porte locali: vanno bene dalla stessa rete locale, oppure da fuori con una DMZ o un inoltro manuale sul router.\n\n	Gagamit ang server ng mga lokal na port: gumagana mula sa parehong lokal na network o mula sa labas na may DMZ o mano-manong forwarding sa router.\n\n
+il server è dietro CGNAT o un firewall e il router di questo PC non apre porte con UPnP	nasa likod ng CGNAT o firewall ang server at hindi nagbubukas ng port gamit ang UPnP ang router ng computer na ito
+il server è dietro CGNAT o un firewall e nemmeno le porte di questo PC sono raggiungibili da internet (anche qui CGNAT o firewall)	nasa likod ng CGNAT o firewall ang server at hindi rin naaabot mula sa internet ang mga port ng computer na ito (dito rin CGNAT o firewall)
+Il server è occupato: è collegato 	Abala ang server, may nakakonektang operator: 
+Il tuo operatore sembra usare il CGNAT: il server potrebbe non essere raggiungibile da internet.	Mukhang gumagamit ng CGNAT ang iyong provider: maaaring hindi maaabot ang server mula sa internet.
+Impossibile aprire l'ingresso audio	Hindi mabuksan ang audio input
+Impossibile aprire l'uscita audio	Hindi mabuksan ang audio output
+Imposta	I-set
+Impostazioni	Mga Setting
+Impronta dell'abbinamento	Fingerprint ng pag-pair
+in ascolto su HTTPS porta 	nakikinig sa HTTPS port 
+in ascolto su ws://127.0.0.1:	nakikinig sa ws://127.0.0.1:
+In attesa dei dati del panadapter…	Hinihintay ang data ng panadapter…
+In attesa del client	Hinihintay ang client
+In attesa del client…	Hinihintay ang client…
+In attesa dell'abbinamento	Hinihintay ang pag-pair
+In avvio…	Nagsisimula…
+In questo PC	Sa computer na ito
+In SSB gli stessi tasti tornano messaggi WAV	Sa SSB nagiging WAV message ulit ang parehong mga key
+In SSB, AM e FM toglie il fruscio tra un intervento e l'altro: apre solo quando sente una voce, non con portanti o scariche.	Sa SSB, AM at FM inaalis ang ingay sa pagitan ng dalawang transmission: bumubukas lang kapag nakarinig ng boses, hindi sa carrier o ingay.
+IN TRASMISSIONE	NAGTA-TRANSMIT
+In trasmissione da 	Nagta-transmit mula 
+In trasmissione non cambio 	Habang nagta-transmit hindi ko binabago 
+Indirizzo	Address
+indirizzo annunciato dalla radio	address na idineklara ng radyo
+Indirizzo del programma della radio (TCI)	Address ng program ng radyo (TCI)
+indirizzo dell'IC-7300	Address ng IC-7300
+indirizzo dell'IC-7300MK2	Address ng IC-7300MK2
+Indirizzo della radio	Address ng radyo
+indirizzo di fabbrica	factory address
+indirizzo pubblico	pampublikong address
+Informazioni e licenze	Tungkol at mga lisensya
+Ingresso del PTT	Input ng PTT
+Ingresso del tasto CW	Input ng CW key
+ingresso seriale	serial input
+Ingresso: audio RX della radio (va al client)	Input: ang RX audio ng radyo (papunta sa client)
+Inserisci il nominativo.	Ilagay ang callsign.
+installato come Flatpak: per aggiornarlo scarica il file .flatpak nuovo dalla pagina delle versioni e installalo con «flatpak install --user ./IP-TRX-CTRL-…flatpak» (o aprilo con un doppio clic)	naka-install bilang Flatpak: para mag-update, i-download ang bagong .flatpak file mula sa page ng mga bersyon at i-install gamit ang «flatpak install --user ./IP-TRX-CTRL-…flatpak» (o buksan sa double-click)
+installato con il gestore dei pacchetti del sistema: per aggiornarlo installa il pacchetto nuovo allo stesso modo	naka-install gamit ang package manager ng system: para mag-update, i-install ang bagong package sa parehong paraan
+installato con il pacchetto di Slackware: per aggiornarlo scarica il .txz nuovo e installalo da root con «upgradepkg ip-trx-ctrl-…txz»	naka-install gamit ang Slackware package: para mag-update, i-download ang bagong .txz at i-install bilang root gamit ang «upgradepkg ip-trx-ctrl-…txz»
+Installazione di IP-TRX-CTRL 	Pag-install ng IP-TRX-CTRL 
+Intensità	Intensidad
+Intensità cascata	Intensidad ng waterfall
+Interrotto	Ihinto
+Inverti ruoli	Magpalitan ng papel
+Invia	Ipadala
+Invio ai programmi di log spento: si accende in Impostazioni › REGISTRO DEI QSO.	Naka-off ang pagpapadala sa mga log program: i-on ito sa Mga Setting › QSO LOG.
+Invio CW (testo delle macro dal client)	Pagpapadala ng CW (macro na teksto mula sa client)
+IP pubblico non verificabile dai servizi esterni	Hindi mabe-verify ang pampublikong IP gamit ang external na serbisyo
+IP pubblico visto da internet: 	Hindi mabe-verify ang pampublikong IP gamit ang external na serbisyo 
+IP server	Pampublikong IP ayon sa nakikita mula sa internet:
+IP-TRX-CTRL abbinamento	Pag-pair ng IP-TRX-CTRL
+IP-TRX-CTRL abbinamento client	Pag-pair ng client ng IP-TRX-CTRL
+IP-TRX-CTRL azzurra	IP-TRX-CTRL mapusyaw na asul
+IP-TRX-CTRL pagina web	Web page ng IP-TRX-CTRL
+IP-TRX-CTRL · prima configurazione	IP-TRX-CTRL · unang setup
+IP-TRX-CTRL · protezione ROS	IP-TRX-CTRL · proteksyon sa SWR
+IP-TRX-CTRL · versioni	IP-TRX-CTRL · mga bersyon
+IP-TRX-CTRL – GUIDA RAPIDA	IP-TRX-CTRL – MAIKLING GABAY
+IP-TRX-CTRL.app è in una cartella in cui non puoi scrivere (o è ancora dentro il .dmg): spostalo in Applicazioni	Ang IP-TRX-CTRL.app ay nasa folder na hindi mo masusulatan (o nasa loob pa ng .dmg file): ilipat ito sa Applications
+IPv4 sì (	IPv4 oo (
+IPv6 solo locale (	IPv6 lokal lang (
+IPv6 sì (	IPv6 oo (
+Jitter buffer (pre-riempimento): 	Jitter buffer (pre-fill): 
+KEYER (solo client)\nSSB: F1..F8 trasmettono messaggi WAV (pulsante «File WAV…»). Filtro, compressore e volume come in WavPTT.\nCW: F1..F8 trasmettono testi in CW con il keyer interno della radio (pulsante «Macro…»).\nVariabili: {MYCALL} {CALL} {NR} {RST}. Ctrl+Alt+F1..F8 funzionano anche da altri programmi. Esc interrompe.	KEY (client lang)\nSSB: F1..F8 nagpapadala ng mga WAV message (button na «Mga WAV file…»). Filter, compressor at volume gaya ng sa WavPTT.\nCW: F1..F8 nagpapadala ng CW na teksto gamit ang built-in na keyer ng radyo (button na «Macro…»).\nMga variable: {MYCALL} {CALL} {NR} {RST}. Gumagana rin ang Ctrl+Alt+F1..F8 mula sa ibang program. Esc para huminto.
+keyer della radio via CAT	ang keyer ng radyo sa CAT
+l'altro PC chiede di tornare a TCP	humihiling ang kabilang computer na bumalik sa TCP
+L'altro PC ha una versione più vecchia	Mas luma ang bersyon ng kabilang computer
+l'altro PC riceve su UDP	tumatanggap sa UDP ang kabilang computer
+l'operatore si è scollegato: il primo che si ricollega trasmette	nadiskonekta ang operator: ang unang muling kumonekta ang magta-transmit
+l'UPnP l'ha dato un altro apparecchio della rete (	Nagmula ang UPnP sa ibang device sa network (
+la cartella del programma (	ang folder ng program (
+La chiave del server «	Ang key ng server na «
+la frequenza del VFO B	Frequency ng VFO B
+la porta CW coincide con quella del CAT (aperta da rigctld): il CW viene inviato via CAT; scegli la seconda porta seriale della radio o un adattatore	Pareho ang CW port at CAT port (binuksan ng rigctld): ipinapadala ang CW sa CAT; pumili ng ibang serial port ng radyo o adapter
+la radio accetta il collegamento, accesso in corso…	tinatanggap ng radyo ang koneksyon, nagla-log in…
+la radio concede CI-V e audio, apertura dei flussi…	ibinibigay ng radyo ang CI-V at audio, binubuksan ang mga stream…
+la radio ha chiuso i flussi di CI-V e audio	isinara ng radyo ang mga stream ng CI-V at audio
+la radio ha chiuso il collegamento	isinara ng radyo ang koneksyon
+la radio ha chiuso la sessione: mi ricollego	isinara ng radyo ang session: kumokonekta ulit
+la radio ha rifiutato il rinnovo dell'accesso: mi ricollego	tinanggihan ng radyo ang muling pag-log in: kumokonekta ulit
+la radio ha tolto CI-V e audio (un altro programma?): mi ricollego	binawi ng radyo ang CI-V at audio (ibang program?): kumokonekta ulit
+La radio non accetta testo CW via CAT (send_morse)	Hindi tumatanggap ang radyo ng CW na teksto sa CAT (send_morse)
+La radio non risponde su nessuna porta: controlla cavo, alimentazione e impostazioni CI-V/CAT.	Walang sagot ang radyo sa anumang port: suriin ang cable, kuryente at mga setting ng CI-V/CAT.
+la radio rifiuta il collegamento: un altro programma (ARCP-890, wfview…) è già collegato, o KNS è spento nel menu	tinatanggihan ng radyo ang koneksyon: may ibang program (ARCP-890, wfview…) na nakakonekta na, o naka-off ang KNS sa menu
+la radio risponde ma non dà l'identificativo	sumasagot ang radyo pero hindi nagdedeklara ng ID
+la radio risponde, accesso in corso…	sumasagot ang radyo, nagla-log in…
+la radio risponde, identificativo 	sumasagot ang radyo, ID 
+La radio è collegata in rete (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705…; Kenwood TS-890S): niente cavi USB al PC	Nakakonekta sa network ang radyo (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705…; Kenwood TS-890S): walang USB cable papunta sa computer
+la radio è in uso da 	ginagamit ang radyo ni 
+La rete di Windows è impostata come «Pubblica»: Windows blocca le risposte del router. Impostazioni › Rete e Internet › proprietà della rete › scegli «Privata», poi riavvia il programma.	Naka-set na «Public» ang Windows network: bina-block ng Windows ang mga sagot ng router. Mga Setting › Network at internet › mga katangian ng network › piliin ang «Private», saka i-restart ang program.
+LAN Icom	Icom LAN
+Larghezza	Lapad
+Lascia bloccata	Payagan ang mga naka-block
+Latenza	Delay
+Le impostazioni valgono sul server (è lui che misura il ROS e blocca la trasmissione): vengono mandate al server al salvataggio.	Sa server umiiral ang mga setting (sinusukat nito ang SWR at bina-block ang pag-transmit): ipinapadala sa server kapag nag-save ka.
+Le impostazioni valgono sul server. Per cambiarle da qui collega il client a un server 0.2.4 o successivo con la radio in funzione.	Sa server umiiral ang mga setting. Para baguhin mula rito, ikonekta ang client sa server na 0.2.4 o mas bago habang naka-on ang radyo.
+Le memorie del server le cambia solo un client che può trasmettere (	Ang mga memory ng server ay mababago lang ng client na pinapayagang mag-transmit (
+Le parti nuove si possono nascondere per tenere la finestra più piccola.	Maitatago ang mga bagong bahagi para manatiling maliit ang window.
+Leggi dalla radio	Basahin mula sa radyo
+Leggo l'elenco delle radio da Hamlib…	Basahin ang listahan ng radyo mula sa Hamlib…
+libX11 non disponibile: 	Hindi available ang libX11: 
+Linux / Raspberry: il programma crea da solo due cavi (IP-TRX-CTRL RX e TX) con pactl.	Linux / Raspberry: kusang gumagawa ang program ng dalawang cable (IP-TRX-CTRL RX at TX) gamit ang pactl.
+Livello	Antas
+Livello audio ricevuto dal client	Antas ng audio na natanggap mula sa client
+Livello audio ricevuto dal server	Antas ng audio na natanggap mula sa server
+Livello audio ricevuto dalla radio	Antas ng audio na natanggap mula sa radyo
+Livello Hamlib per il guadagno TX (es. MICGAIN)	Antas ng Hamlib para sa TX gain (hal. MICGAIN)
+lo split	split
+Locatore	Locator
+Macro CW (F1 – F8)	Mga CW macro (F1 – F8)
+Manda ogni QSO ai programmi di log con il protocollo UDP di WSJT-X (GridTracker, JTAlert, Log4OM, N1MM…)	Ipadala ang bawat QSO sa mga log program gamit ang UDP protocol ng WSJT-X (GridTracker, JTAlert, Log4OM, N1MM…)
+manipolatore CW	CW key
+Manipolatore iambico, modo A	Iambic key, mode A
+Manipolatore iambico, modo B	Iambic key, mode B
+Memorie	Mga memory
+Memorie (di questo PC e del server)	Mga memory (ng computer na ito at ng server)
+Memorie WAV (F1 – F8)	Mga WAV memory (F1 – F8)
+messaggio di controllo 	mensahe ng kontrol 
+metodo non permesso	hindi pinapayagang paraan
+Metodo PTT e CW	Paraan ng PTT at CW
+Metti mute	I-mute
+Mi scollego da «	Dinidiskonekta ko ang «
+Microfono (verso la radio)	Mikropono (papunta sa radyo)
+Microfono non disponibile (permesso negato?)	Hindi available ang mikropono (tinanggihan ang access?)
+MIDI non disponibile sul Mac: usa il modo tastiera. 	Hindi available ang MIDI sa Mac: gamitin ang keyboard mode. 
+minuti	minuto
+Mio IP	Aking IP
+Mio IP (client)	Aking IP (client)
+Mio nominativo	Aking callsign
+Modello (Hamlib)	Model (Hamlib)
+modello e indirizzo dell'IC-7300	Model at address ng IC-7300
+modo	mode
+MODO CW\nCascata 0-2000 Hz e decodificatore sul pitch (200-1000 Hz, letto dalla radio). Clic su un segnale nella fascia\ndel pitch per spostare il pitch; clic fuori dalla fascia per aprire una finestra di decodifica in più.\nDecodifica (dalla 0.3.9): «DeepCW (rete neurale)» o «Classico». DeepCW è la rete di deepcw-engine (e04, MIT)\nriscritta in C#: ascolta 25 Hz attorno al segnale e legge anche segnali sotto il rumore; il testo esce con 2-3\nsecondi di ritardo, quando è sicuro. La «Larghezza» diventa il campo in cui la sintonia fine automatica\ncerca il segnale (±25-100 Hz). Il Classico usa soglia e velocità RX come prima.	CW MODE\nWaterfall 0-2000 Hz at decoder sa tono (200-1000 Hz, binasa mula sa radyo). I-click ang signal sa banda ng\ntono para ilipat ang tono; i-click sa labas ng banda para magbukas ng karagdagang decode window.\nPag-decode (mula 0.3.9): «DeepCW (neural network)» o «Klasiko». Ang DeepCW ay ang network mula sa deepcw-engine (e04, MIT)\nna isinulat muli sa C#: nakikinig ito ng 25 Hz sa paligid ng signal at nakakabasa rin ng mga signal sa ilalim ng ingay; dumarating ang teksto 2-3\nsegundo pagkatapos, kapag sigurado na. Ang «Lapad» ay nagiging lugar kung saan naghahanap ng signal ang awtomatikong\nfine tuning (±25-100 Hz). Ang Klasiko ay gumagamit ng threshold at bilis ng RX gaya ng dati.
+MODO CW: FILTRO E CASCATA\nEntrando in CW il programma chiede alla radio il filtro largo (3000 Hz di serie, scelta 1200-3600 Hz) così la\ncascata mostra tutta la banda 0-2000 Hz; togli «Filtro largo» per tornare al filtro stretto. Il cursore\n«Intensità» abbassa il colore del rumore e fa risaltare i segnali; dalla 0.3.9, come in SkyRoof di VE3NEA, ci\nsono anche «Contrasto» e «Colori» (le tavolozze di SkyRoof, valide anche per il panadapter), ogni riga è riferita\nal suo rumore e i segnali stretti non spariscono quando la cascata è bassa. Dalla 0.2.5 la cascata scorre 3 volte più\nveloce (una colonna ogni 21 ms circa, circa 14 secondi visibili). A destra lo scostamento dal pitch (000 sul\npitch), a sinistra la QRG reale dei segnali; col mouse sulla cascata si legge la QRG precisa del punto.	CW MODE: FILTER AT WATERFALL\nPaglipat sa CW, hinihingi ng program sa radyo ang malapad na filter (3000 Hz bilang default, pagpipilian 1200-3600 Hz), para\nipakita ng waterfall ang buong banda 0-2000 Hz; alisin ang tsek sa «Malapad na filter» para bumalik sa makitid. Ang slider na\n«Intensidad» ay nagpapababa ng kulay ng ingay at nagpapalitaw sa mga signal; mula 0.3.9, gaya ng sa SkyRoof ni VE3NEA, mayroon\nding «Contrast» at «Mga kulay» (mga palette ng SkyRoof, umiiral din sa panadapter), bawat linya ay ipinapakita kaugnay ng sarili nitong\ningay at hindi nawawala ang makikitid na signal kapag mababa ang waterfall. Mula 0.2.5 ang waterfall ay umaagos nang 3 beses\nna mas mabilis (isang column bawat mga 21 ms, mga 14 segundo ang nakikita). Sa kanan ang paglihis mula sa tono (000 sa\ntono), sa kaliwa ang tunay na frequency ng mga signal; sa mouse sa waterfall mababasa ang eksaktong frequency ng punto.
+Mute / inibizione: 	Mute / block: 
+Mute / inibizione: —	Mute / block: —
+Mute dell'ingresso audio del server tolto in automatico.	Awtomatikong inalis ang mute ng audio input ng server.
+Mute dell'uscita audio del server tolto in automatico.	Awtomatikong inalis ang mute ng audio output ng server.
+Nel menu della radio: Set › Network › Network Control ON, e un utente in Network User1 (nome e password, al massimo 16 caratteri; IC-705: anche Wi-Fi o rete LAN attiva e collegata). Il programma parla con la radio come RS-BA1, wfview e Hamlib: tre porte UDP (controllo 50001, poi CI-V e audio sulle porte che la radio assegna), audio LPCM 16 bit a 48 kHz ricampionato a 8 kHz. Radio previste: IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705, IC-905. Lascia il modello su «Automatico»: il programma riconosce da solo la radio (dal nome con cui si presenta in rete e dall'identificativo che dà al comando CI-V 19 00) e trova l'indirizzo CI-V che risponde, anche se cambiato nel menu. Kenwood TS-890S: menu KNS acceso con un utente (fino a 32 caratteri), porta 60000; il programma accede con KNS (CAT su TCP 60000, audio VoIP RTP a 16 kHz su UDP 60001) e nel menu della radio l'ingresso audio di trasmissione va messo su LAN. Da fuori casa: VPN (Tailscale, WireGuard) verso la rete della radio, oppure le porte aperte sul router (Icom UDP 50001-50003, Kenwood TCP 60000 e UDP 60001).	Sa menu ng radyo: Set › Network › Network Control ON at isang user sa Network User1 (pangalan at password, hanggang 16 character; IC-705: aktibo at nakakonekta rin ang Wi-Fi o LAN). Nakikipag-usap ang program sa radyo gaya ng RS-BA1, wfview at Hamlib: tatlong UDP port (kontrol 50001, saka CI-V at audio sa mga port na itinakda ng radyo), LPCM audio 16 bit sa 48 kHz na ni-resample sa 8 kHz. Mga suportadong radyo: IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705, IC-905. Iwan ang model sa «Awtomatiko»: kusang nakikilala ng program ang radyo (mula sa pangalang ipinapakita nito sa network at sa ID na ibinibigay nito sa CI-V command 19 00) at hinahanap ang CI-V address na sumasagot, kahit binago sa menu. Kenwood TS-890S: naka-on ang KNS menu na may user (hanggang 32 character), port 60000; nagla-log in ang program gamit ang KNS (CAT sa TCP 60000, VoIP RTP audio sa 16 kHz sa UDP 60001), at sa menu ng radyo dapat naka-set sa LAN ang audio input ng pag-transmit. Sa labas ng bahay: VPN (Tailscale, WireGuard) papunta sa network ng radyo o mga port na bukas sa router (Icom UDP 50001-50003, Kenwood TCP 60000 at UDP 60001).
+Nel programma digitale scegli la radio «TCI Client» (JTDX: Impostazioni › Radio › TCI) con indirizzo 127.0.0.1 e questa porta (di serie 40001): frequenza, modo, split e PTT passano alla radio, l'audio ricevuto arriva al programma e quello che trasmette va alla radio, come per una radio SDR con TCI. Il server ascolta solo su questo PC. Stato: 	Sa digital program piliin ang radyong «TCI Client» (JTDX: Settings › Radio › TCI) na may address na 127.0.0.1 at ang port na ito (40001 bilang default): napupunta sa radyo ang frequency, mode, split at PTT, dumarating sa program ang natanggap na audio, at ang tina-transmit ng program ay napupunta sa radyo, gaya ng sa SDR na radyo na may TCI. Sa computer na ito lang nakikinig ang server. Status: 
+Nero	Itim
+nero	itim
+nessun abbinamento	walang pag-pair
+nessun altro router UPnP: non uso l'apparecchio 	walang ibang UPnP router: hindi ko ginagamit ang device 
+nessun broker	walang broker
+Nessun cavo trovato: installa BlackHole 2ch (brew install blackhole-2ch) e riavvia il programma.	Walang nakitang cable: i-install ang BlackHole 2ch (brew install blackhole-2ch) at i-restart ang program.
+Nessun cavo trovato: installa VB-CABLE (lo propone l'installatore) e riavvia il PC.	Walang nakitang cable: i-install ang VB-CABLE (iniaalok ng installer) at i-restart ang computer.
+Nessun client abbinato.	Walang naka-pair na client.
+Nessun dispositivo MIDI trovato. 	Walang nakitang MIDI device. 
+Nessun filtro	Walang filter
+nessun filtro: escono anche le porte alte	walang filter: lumalabas din ang matataas na port
+nessun indirizzo del server sul broker	walang address ng server sa broker
+nessun indirizzo IPv6 pubblico su questo PC	walang pampublikong IPv6 address sa computer na ito
+nessun pacchetto UDP da 4 s	walang UDP packet sa loob ng 4 s
+nessun server abbinato	walang naka-pair na server
+Nessun server abbinato.	Walang naka-pair na server.
+Nessun server ha risposto a questo codice fisso (cifre sbagliate, codice fisso disattivato o cambiato, server spento).	Walang server na sumagot sa nakapirming code na ito (maling digit, naka-off o napalitan ang nakapirming code, naka-off ang server).
+Nessun server ha risposto a questo numero (cifre sbagliate, numero scaduto o broker MQTT irraggiungibili).	Walang server na sumagot sa numerong ito (maling digit, nag-expire ang numero o hindi maabot ang mga MQTT broker).
+nessuna memoria	walang memory
+Nessuna porta aperta sul router: aspetto le porte del client	Walang port na bukas sa router: hinihintay ang mga port ng client
+Nessuna porta apribile	Walang port na mabubuksan
+nessuna porta per il CW: il CW viene inviato via CAT	walang port para sa CW: ipinapadala ang CW sa CAT
+Nessuna porta è apribile: io mi spengo perché non riesco a funzionare.	Walang port na mabubuksan: magsasara ako dahil hindi ako makagana.
+nessuna porta è risultata raggiungibile da internet su nessuno dei due lati	walang port na napatunayang naaabot mula sa internet sa alinmang panig
+nessuna risorsa libera	walang bakanteng resource
+nessuna risposta	walang sagot
+nessuna risposta (i pacchetti vengono scartati: firewall, router senza inoltro o CGNAT)	walang sagot (itinatapon ang mga packet: firewall, router na walang forwarding o CGNAT)
+Niente cambi di frequenza, modo, filtro e split durante la trasmissione	Walang pagbabago sa frequency, mode, filter at split habang nagta-transmit
+Nome	Pangalan
+nome del client	pangalan ng client
+nome del server	pangalan ng server
+Nome sul tasto	Pangalan ng button
+nome utente (da 1 a 32 caratteri) e password (al massimo 32) dell'utente KNS della radio	username (1 hanggang 32 character) at password (hanggang 32) ng KNS user ng radyo
+Nome utente e password della radio: al massimo 	Username at password ng radyo: hanggang 
+nome utente e password della radio: al massimo 16 caratteri (come nel menu Network User della radio)	username at password ng radyo: hanggang 16 character (gaya ng nasa menu ng radyo Network User)
+nome utente o password della radio sbagliati	maling username o password ng radyo
+nome utente o password KNS sbagliati (provati amministratore e utente): controlla il menu KNS della radio	maling KNS username o password (sinubukan ang administrator at user): suriin ang KNS menu ng radyo
+Nominativo	Callsign
+nominativo	callsign
+non autorizzato (PCP disattivato o vietato per questo PC nel router)	hindi awtorisado (naka-off ang PCP o bawal para sa computer na ito sa router)
+non avviata: 	hindi nagsimula: 
+Non c'è ancora un abbinamento da esportare.	Wala pang pag-pair na mai-e-export.
+Non collegato al server	Hindi nakakonekta sa server
+non configurata	hindi naka-set
+non disponibile su Windows 32 bit	hindi available sa 32-bit na Windows
+Non disponibile su Windows 32 bit.	Hindi available sa 32-bit na Windows.
+non disponibile: 	hindi available: 
+Non disponibili nella versione per Windows 32 bit.	Hindi available sa bersyon para sa 32-bit na Windows.
+non il router che porta a internet: le porte aperte lì non arrivano da fuori.\nAttiva l'UPnP sul router principale (di solito 192.168.1.1 o 192.168.0.1) e, se puoi, spegnilo sull'altro apparecchio. Oppure scegli due porte in Impostazioni › PORTE APERTE SUL ROUTER e inoltrale a mano verso questo PC.	hindi ang router papunta sa internet: ang mga port na binuksan doon ay hindi nagpapapasok mula sa labas.\nI-on ang UPnP sa pangunahing router (karaniwang 192.168.1.1 o 192.168.0.1) at, kung maaari, i-off ito sa kabilang device. O pumili ng dalawang port sa Mga Setting › MGA PORT NA BUKAS SA ROUTER at i-forward nang mano-mano papunta sa computer na ito.
+NON raggiungibile	HINDI naaabot
+Non riesco a preparare l'abbinamento: il motivo è nell'ultima riga del registro qui sotto. Poi premi Riprova.	Hindi ko maihanda ang pag-pair: nasa huling linya ng log sa ibaba ang dahilan. Saka pindutin ang Subukan ulit.
+Non riesco a salvare: 	Hindi ma-save: 
+Non riesco a salvarla: 	Hindi ito ma-save: 
+Non riesco a salvarlo: 	Hindi ito ma-save: 
+Non riesco a scrivere il registro: 	Hindi masulatan ang logbook: 
+non risponde	hindi sumasagot
+non sono compatibili. Aggiorna tutti e due i PC alla stessa versione.	ay hindi compatible. I-update ang dalawang computer sa parehong bersyon.
+non verificabile	hindi mabe-verify
+non verificabile (portquiz.net non risponde)	hindi mabe-verify (hindi sumasagot ang portquiz.net)
+non verificabile (servizi esterni non disponibili): la considero buona	hindi mabe-verify (hindi available ang external na serbisyo): itinuturing kong maayos
+Notch automatico (ANF)	Awtomatikong notch (ANF)
+Notch automatico (Hamlib ANF)	Awtomatikong notch (Hamlib ANF)
+Note	Mga tala
+Note (	Mga tala (
+Notte	Gabi
+notte	gabi
+NOVITÀ DELLA 0.3.9\n- Decodifica CW con la rete neurale DeepCW (scheda CW › «Decodifica»), cascata in stile SkyRoof con «Contrasto»\n  e «Colori»: vedi MODO CW più sotto.\n- Meno RAM: l'eseguibile non è più compresso (26-40 MB in meno mentre il programma è aperto).\n- Ricerca del router (UPnP): il programma chiede prima al router se risponde e solo dopo usa Open.NAT; prima\n  la ricerca poteva occupare fino a tre core per 30 secondi ogni minuto e mezzo.\n- Linux: niente giri a vuoto se la scheda audio USB si stacca.	BAGO SA 0.3.9\n- Pag-decode ng CW gamit ang neural network na DeepCW (tab na CW › «Pag-decode»), waterfall na istilong SkyRoof na may «Contrast»\n  at «Mga kulay»: tingnan ang CW MODE sa ibaba.\n- Mas kaunting RAM: hindi na naka-compress ang file ng program (26-40 MB na mas kaunti habang bukas ang program).\n- Paghahanap ng router (UPnP): tinatanong muna ng program kung sumasagot ang router at saka lang gumagamit ng Open.NAT; dati\n  puwedeng gumamit ang paghahanap ng hanggang tatlong core nang 30 segundo bawat isa't kalahating minuto.\n- Linux: walang walang-lamang loop kapag tinanggal ang USB sound card.
+NOVITÀ DELLA 0.4.0\n- .NET 10: .NET 8 non riceve più correzioni di sicurezza dal 10 novembre 2026 (Windows 7 resta su .NET 6).\n- Aggiornamenti firmati: l'aggiornamento automatico installa solo versioni firmate dall'autore (SHA256SUMS\n  firmato); un file sostituito su GitHub o una versione senza firma non si installano da soli.\n- Flatpak per Linux (x86_64 e ARM64) con Hamlib e i cavi audio virtuali; Homebrew sui Mac; winget su Windows.\n- Audio Opus con meno memoria temporanea (Concentus 2.2).	BAGO SA 0.4.0\n- .NET 10: hindi na tumatanggap ng security fix ang .NET 8 mula Nobyembre 10, 2026 (nananatili sa .NET 6 ang Windows 7).\n- Mga update na may pirma: ini-install lang ng awtomatikong update ang mga bersyong pinirmahan ng may-akda (pinirmahang\n  SHA256SUMS); ang file na pinalitan sa GitHub o bersyong walang pirma ay hindi kusang mai-install.\n- Flatpak para sa Linux (x86_64 at ARM64) na may Hamlib at mga virtual audio cable; Homebrew sa Mac; winget sa Windows.\n- Opus audio na may mas kaunting pansamantalang memory (Concentus 2.2).
+NR neurale	Neural NR
+NR neurale spento: 	Naka-off ang neural NR: 
+Numero	Numero
+Numero di abbinamento (10 cifre) mostrato dal server, o codice fisso del server (12 cifre)	Numero ng pag-pair (10 digit) na ipinapakita ng server, o ang nakapirming code ng server (12 digit)
+Numero di abbinamento da dettare al client (10 minuti, una sola volta)	Numero ng pag-pair na babasahin sa client (10 minuto, isang beses lang)
+Numero non valido: servono 	Hindi valid na numero: kailangan ng 
+numero temporaneo	pansamantalang numero
+nuova	bago
+Nuova QRG (Hz)	Bagong frequency (Hz)
+Ogni QSO va anche a 	Napupunta rin ang bawat QSO sa 
+Operatore alla radio (	Operator sa radyo (
+pacat/parec non disponibili: 	Hindi available ang pacat/parec: 
+Pacchetti persi	Mga nawalang packet
+PACCHETTO	PACKET
+pactl non disponibile (installa pulseaudio-utils o pipewire-pulse)	hindi available ang pactl (i-install ang pulseaudio-utils o pipewire-pulse)
+pagina non trovata	hindi nakita ang page
+pagina web	web page
+pagina web da 	web page mula sa 
+Panadapter dallo scopio della radio (comandi CI-V 27 10 e 27 11 sul flusso di rete)	Panadapter mula sa screen ng radyo (CI-V command 27 10 at 27 11 sa network stream)
+PANADAPTER DELLA RADIO	PANADAPTER NG RADYO
+PANADAPTER DELLA RADIO (dalla 0.3.0)\nLo spettro della radio, a scelta: sul server Impostazioni › Panadapter (spento all'installazione), su ogni PC\nImpostazioni › Finestra principale. SDR con CAT via TCI: flusso IQ, niente altro da impostare. Icom con scopio:\nuna porta CI-V che Hamlib non usa (per esempio la seconda porta USB impostata come CI-V), velocità e indirizzo\nCI-V della radio. Clic sullo spettro = sintonia lì, rotella = un passo. Funzione nuova: se resta in attesa dei\ndati, la riga di stato e sessioni.log (righe PANADAPTER) dicono cosa manca.\nFonti: Icom CI-V Reference Guide IC-9700 e IC-7300MK2 (comandi 27 00, 27 10, 27 11)\n  https://www.icomfrance.com/uploads/files/produit/not-IC-9700_ENG_CI-V_1-en.pdf\n  https://icomuk.co.uk/files/icom/PDF/productAdditionalFile/IC-7300MK2_ENG_CI-V_0.pdf\n  Libreria TCI github.com/ftl/tci (iq_start, iq_samplerate, dds, rx_nr_enable, rx_nb_enable, rx_anf_enable, sql_enable)\n  https://pkg.go.dev/github.com/ftl/tci/client\n  Manuale di rigctl (funzioni NR, NB, ANF, COMP; livelli ATT, PREAMP, AGC, SQL, ALC)\n  https://hamlib.sourceforge.net/html/rigctl.1.html	PANADAPTER NG RADYO (mula 0.3.0)\nAng spectrum ng radyo, opsyonal: sa server Mga Setting › Panadapter (naka-off sa pag-install), sa bawat computer\nMga Setting › Pangunahing window. SDR na may CAT sa TCI: IQ stream, wala nang ibang ise-set. Icom na may screen:\nisang CI-V port na hindi ginagamit ng Hamlib (halimbawa ang pangalawang USB port na naka-set bilang CI-V), ang bilis at CI-V\naddress ng radyo. Click sa spectrum = mag-tune doon, wheel = isang hakbang. Bago: kung patuloy itong naghihintay ng\ndata, sinasabi ng status line at sessioni.log (mga linyang PANADAPTER) kung ano ang kulang.\nMga pinagmulan: Icom CI-V Reference Guide IC-9700 at IC-7300MK2 (command 27 00, 27 10, 27 11)\n  https://www.icomfrance.com/uploads/files/produit/not-IC-9700_ENG_CI-V_1-en.pdf\n  https://icomuk.co.uk/files/icom/PDF/productAdditionalFile/IC-7300MK2_ENG_CI-V_0.pdf\n  TCI library github.com/ftl/tci (iq_start, iq_samplerate, dds, rx_nr_enable, rx_nb_enable, rx_anf_enable, sql_enable)\n  https://pkg.go.dev/github.com/ftl/tci/client\n  Manwal ng rigctl (function na NR, NB, ANF, COMP; level na ATT, PREAMP, AGC, SQL, ALC)\n  https://hamlib.sourceforge.net/html/rigctl.1.html
+Panadapter della radio (se il server lo fornisce)	Panadapter ng radyo (kung iniaalok ng server)
+PANADAPTER DELLA RADIO (SERVER)	PANADAPTER NG RADYO (SERVER)
+Panadapter della radio per i client e per questa finestra	Panadapter ng radyo para sa mga client at sa window na ito
+Passo di sintonia	Hakbang ng pag-tune
+PEDALE PTT E TASTO CW (CLIENT)	PTT PEDAL AT CW KEY (CLIENT)
+PEDALE PTT E TASTO CW (client)\nImpostazioni › «Pedale PTT e tasto CW». Collega un pedale tra RTS e CTS e un tasto verticale tra DTR e DSR di una\nporta seriale (anche adattatore USB): il programma alza RTS e DTR e legge CTS/DSR/DCD ogni millisecondo.\nIl tasto viene ripetuto sul server con un ritardo fisso (250 ms di serie) che assorbe i ritardi di internet.\nVa bene anche la porta virtuale di un altro programma: su Windows una coppia com0com (RTS→CTS, DTR→DSR).	PTT PEDAL AT CW KEY (client)\nMga Setting › «PTT pedal at CW key». Ikabit ang pedal sa pagitan ng RTS at CTS at ang straight key sa pagitan ng DTR at DSR sa\nserial port (pati USB adapter): sine-set ng program ang RTS at DTR at binabasa ang CTS/DSR/DCD bawat millisecond.\nInuulit sa server ang keying nang may nakapirming delay (250 ms bilang default) na sumisipsip sa mga delay ng internet.\nGumagana rin ang virtual port ng ibang program: sa Windows isang pares ng com0com (RTS→CTS, DTR→DSR).
+Per 20 giri il server e il client si sono scambiati sul broker MQTT le porte aperte con UPnP e hanno provato a collegarsi in tutti e due i versi, senza riuscirci.	Sa loob ng 20 round nagpalitan ang server at client sa pamamagitan ng MQTT broker ng mga port na binuksan gamit ang UPnP at sinubukang kumonekta sa magkabilang direksyon nang walang tagumpay.
+Per invertire i ruoli i due programmi devono essere collegati.	Para magpalitan ng papel, dapat nakakonekta ang dalawang program.
+Per mandare una nota il client dev'essere collegato al server.	Para magpadala ng tala, dapat nakakonekta ang client sa server.
+per questo sistema non c'è un pacchetto che si aggiorna da solo	para sa system na ito walang package na kusang nag-a-update
+Per usare il programma serve la dichiarazione d'uso radioamatoriale.	Para magamit ang program, kailangan ang deklarasyon ng paggamit sa amateur radio.
+Percorso del programma non disponibile.	Hindi available ang path ng program.
+Percorso di rigctld	Path ng rigctld
+Percorso di rigctld (vuoto = automatico)	Path ng rigctld (blangko = awtomatiko)
+perforazione non riuscita dopo 	nabigo ang hole punching pagkatapos ng 
+perforazione non riuscita: l'audio resta su TCP	nabigo ang hole punching: nananatili sa TCP ang audio
+perforazione riuscita in 	nagtagumpay ang hole punching sa 
+perforazione riuscita verso 	nagtagumpay ang hole punching papunta sa 
+PIÙ ASCOLTATORI (server, dalla 0.3.6)\nImpostazioni › Sicurezza in trasmissione (server) › «Altri client e pagine web possono collegarsi in solo ascolto»\n(attiva di serie). Mentre un operatore usa la radio, fino a 8 altri client abbinati o pagine web si collegano lo\nstesso: sentono l'audio della radio e vedono frequenza e strumenti, ma non trasmettono né cambiano nulla. In alto\ncompare «tu sei in solo ascolto: trasmette X»; sul server il riquadro dell'altro PC mostra gli ascoltatori.\nQuando l'operatore si scollega gli ascoltatori vengono scollegati e il primo che si ricollega diventa operatore.	MARAMING NAKIKINIG (server, mula 0.3.6)\nMga Setting › Kaligtasan sa pag-transmit (server) › «Puwedeng kumonekta para makinig lang ang ibang client at web page»\n(naka-on bilang default). Habang gumagamit ng radyo ang operator, hanggang 8 iba pang naka-pair na client o web page ang puwede pa ring\nkumonekta: naririnig nila ang audio ng radyo at nakikita ang frequency at meter, pero hindi sila nagta-transmit at walang binabago. Sa itaas\nlumalabas ang «nakikinig ka lang: si X ang nagta-transmit»; sa server ipinapakita ng field ng kabilang computer ang mga nakikinig.\nKapag nadiskonekta ang operator, dinidiskonekta ang mga nakikinig at ang unang muling kumonekta ang nagiging operator.
+Play: ascolto sull'uscita audio locale, senza PTT.	I-play: pakinggan sa lokal na audio output, nang walang PTT.
+Porta	Port
+porta 	port 
+Porta al pitch (QSY)	Sa tono (QSY)
+Porta CI-V	CI-V port
+porta CI-V non scelta	Hindi napili ang CI-V port
+Porta CW 	CW port 
+porta del PC occupata	abala ang port ng computer
+Porta di controllo della radio non valida (di solito 50001).	Hindi valid ang control port ng radyo (karaniwang 50001).
+Porta HTTPS	HTTPS port
+porta nuova del server	bagong port para sa server
+porta nuova in rete locale	bagong port sa lokal na network
+Porta PTT 	PTT port 
+Porta seriale	Serial port
+Porta seriale 	Serial port 
+Porta seriale del client letta come ingresso: un pedale tra RTS e CTS, un tasto verticale tra DTR e DSR. Va bene anche la porta virtuale di un altro programma (su Windows una coppia com0com).	Binabasa bilang input ang serial port ng client: pedal sa pagitan ng RTS at CTS, straight key sa pagitan ng DTR at DSR. Gumagana rin ang virtual port ng ibang program (sa Windows isang pares ng com0com).
+Porta seriale per il CW	Serial port para sa CW
+Porta seriale per RTS/DTR	Serial port para sa RTS/DTR
+Porta seriale – DTR	Serial port – DTR
+Porta seriale – RTS	Serial port – RTS
+Porta TCI	TCI port
+Porta UDP	UDP port
+porta UDP 	UDP port 
+PORTE 	MGA PORT 
+Porte 8883 e 8886: collegamento cifrato (TLS) con il certificato verificato; se non riesce il programma usa la 1883 da solo. I messaggi sono comunque cifrati con la chiave dell'abbinamento. Di serie: 	Port 8883 at 8886: naka-encrypt na koneksyon (TLS) na may beripikadong certificate; kung hindi magtagumpay, kusang gagamit ang program ng 1883. Naka-encrypt pa rin ang mga mensahe gamit ang key ng pag-pair. Default: 
+PORTE APERTE SUL ROUTER	MGA PORT NA BUKAS SA ROUTER
+Porte automatiche	Mga awtomatikong port
+Porte automatiche in uso adesso (cambiano a ogni avvio)	Mga awtomatikong port na ginagamit ngayon (nagbabago sa bawat pagsisimula)
+PORTE con le porte del client non sono riuscito ad aprirne due: torno alle porte casuali	MGA PORT sa mga port ng client hindi ako nakabukas ng dalawa: babalik sa random na port
+porte del server non pronte	hindi pa handa ang mga port ng server
+PORTE E COLLEGAMENTO\nIl server apre due porte con UPnP (controllo TCP, audio TCP+UDP) e chiede a un server esterno se sono davvero\nraggiungibili da internet; le prime due porte utili vanno sul broker MQTT. Il client le prova; se non riesce apre\nle sue porte, le verifica e le manda al server sul broker MQTT: il server si collega al client (collegamento\ninverso) oppure cambia le sue porte. Il ciclo si ripete per 20 giri; dopo il ventesimo compare «Nessuna porta è\napribile» e il client si chiude con «Exit». Attiva UPnP su almeno uno dei due router.\nRouter senza UPnP: il server usa comunque due porte locali (vanno bene con DMZ o inoltro manuale, e sempre dalla\nstessa rete locale). Se i due PC sono nella stessa casa il client prova anche l'indirizzo locale del server.\nSe le porte del server non sono raggiungibili da internet compare un avviso con le porte da inoltrare.\nA collegamento fatto l'audio prova anche UDP (STUN e perforazione del NAT); se UDP non passa resta su TCP.\nIl percorso in uso compare nella riga della rete dell'altro PC («audio UDP» o «audio TCP»).\nRETI FILTRATE (dalla 0.2.4): all'avvio il client prova quali porte escono dalla sua rete (443, 80, 8443, 8080…).\nSe la rete le filtra (aziende, alberghi, Wi-Fi pubblici) manda l'elenco al server sul broker MQTT e il server\nchiede al router proprio quelle come porte esterne, inoltrate verso porte libere del PC.\nABBINAMENTO CON IL CICLO DELLE PORTE (dalla 0.2.7): il server dice al client se le sue porte sono raggiungibili da\ninternet (e se è dietro CGNAT). Se i due PC escono con lo stesso IP pubblico il client prova prima la rete locale.\nSe il collegamento diretto non riesce partono fino a 20 giri: in ognuno il client apre una porta NUOVA (a giri\nalterni una comune come 443, 80, 8080 o una a caso), la verifica e la propone al server sul broker; il server\nprova a collegarsi a lei (collegamento inverso), poi apre anche lui una porta nuova, la verifica e la comunica;\nil client la prova subito. Nessuna porta viene provata due volte. Una porta del server raggiungibile da internet\ndiventa la sua porta di controllo. Tutto lo scambio compare riga per riga nella finestra di abbinamento.\nROUTER (dalla 0.2.8): il router si cerca prima con UPnP e solo se non risponde con NAT-PMP. Se rifiuta le porte\nil programma prova l'altro protocollo; se le rifiuta comunque usa una porta del PC (rete locale, DMZ, inoltro\nmanuale) e l'abbinamento continua con il ciclo delle porte e il collegamento inverso.\nPORTE APERTE SUL ROUTER (dalla 0.3.4): in Impostazioni si scrivono due porte, controllo (TCP) e audio\n(TCP e UDP), da inoltrare a mano sul router principale verso il PC con lo stesso numero dentro e fuori. Il server\nle usa al posto di quelle casuali; il client le propone per il collegamento inverso. Sotto c'è l'elenco delle due\nporte da aprire, con «Copia l'elenco». Se all'UPnP risponde un altro apparecchio della rete (ripetitore, nodo\nmesh, router in cascata: il suo IP esterno è nella stessa rete del PC) il programma non lo usa e lo scrive nel\nregistro; con doppio NAT o CGNAT prova una sola porta invece di 6.\nFIREWALL DI WINDOWS: l'installatore consente il programma su tutte le reti; con le versioni portatili usa\nImpostazioni › Rete e audio › «Consenti nel firewall di Windows» (serve soprattutto sul server).	MGA PORT AT KONEKSYON\nNagbubukas ang server ng dalawang port gamit ang UPnP (kontrol TCP, audio TCP+UDP) at nagtatanong sa external na server kung talagang\nnaaabot ang mga ito mula sa internet; inilalagay sa MQTT broker ang unang dalawang magagamit. Sinusubukan ito ng client; kung hindi magtagumpay, nagbubukas ito\nng sariling port, sinusuri at ipinapadala sa server sa pamamagitan ng MQTT broker: kumokonekta ang server sa client (reverse\nconnection) o pinapalitan ang mga port nito. Inuulit ang cycle nang 20 round; pagkatapos ng ika-20 lumalabas ang «Walang port na\nmabubuksan» at nagsasara ang client gamit ang «Exit». I-on ang UPnP sa kahit isa sa dalawang router.\nRouter na walang UPnP: gumagamit pa rin ang server ng dalawang lokal na port (gumagana sa DMZ o mano-manong forwarding at laging mula sa\nparehong lokal na network). Kung nasa iisang bahay ang dalawang computer, sinusubukan din ng client ang lokal na address ng server.\nKung hindi naaabot mula sa internet ang mga port ng server, lumalabas ang mensaheng may mga port na dapat i-forward.\nKapag naitatag ang koneksyon, sinusubukan din ng audio ang UDP (STUN at NAT hole punching); kung hindi makadaan ang UDP, nananatili sa TCP.\nNakikita ang ginamit na ruta sa network line ng kabilang computer («audio UDP» o «audio TCP»).\nMGA NA-FILTER NA NETWORK (mula 0.2.4): sa pagsisimula sinusubok ng client kung aling mga port ang lumalabas mula sa network nito (443, 80, 8443, 8080…).\nKung sinasala ng network ang mga ito (kumpanya, hotel, pampublikong Wi-Fi), ipinapadala nito ang listahan sa server sa pamamagitan ng MQTT broker, at ang server\nay humihingi sa router ng eksaktong mga port na iyon bilang external port, naka-forward sa mga bakanteng port ng computer.\nPAG-PAIR NA MAY PORT CYCLE (mula 0.2.7): sinasabi ng server sa client kung naaabot mula sa\ninternet ang mga port nito (at kung nasa likod ito ng CGNAT). Kung lumalabas ang dalawang computer sa parehong pampublikong IP, lokal na network muna ang sinusubukan ng client.\nKung nabigo ang direktang koneksyon, magsisimula ang hanggang 20 round: sa bawat round nagbubukas ang client ng BAGONG port (bawat ikalawang\nround isang karaniwan gaya ng 443, 80, 8080 o random), sinusuri ito at iminumungkahi sa server sa pamamagitan ng broker; sinusubukan ng\nserver na kumonekta rito (reverse connection), saka nagbubukas ito ng sariling bagong port, sinusuri at idinedeklara;\nagad itong sinusubukan ng client. Walang port na sinusubukan nang dalawang beses. Ang port ng server na naaabot mula sa internet\nay nagiging control port nito. Ipinapakita linya-linya ang buong palitan sa window ng pag-pair.\nROUTER (mula 0.2.8): hinahanap muna ang router gamit ang UPnP at kung hindi sumagot saka sa NAT-PMP. Kung tinanggihan nito ang mga port,\nsinusubukan ng program ang kabilang protocol; kung tinatanggihan pa rin, gumagamit ito ng port sa computer (lokal na network, DMZ, mano-manong\nforwarding), at nagpapatuloy ang pag-pair gamit ang port cycle at reverse connection.\nMGA PORT NA BUKAS SA ROUTER (mula 0.3.4): sa Mga Setting nagta-type ka ng dalawang port, kontrol (TCP) at audio\n(TCP at UDP), na mano-manong naka-forward sa pangunahing router papunta sa computer na may parehong numero sa loob at labas. Ginagamit\nito ng server sa halip na ang random; iminumungkahi ito ng client para sa reverse connection. Sa ibaba ang listahan ng dalawang\nport na bubuksan, may «Kopyahin ang listahan». Kung may ibang device sa network na sumasagot sa UPnP (repeater, mesh\nnode, magkakasunod na router: ang external IP nito ay nasa parehong network ng computer), hindi ito ginagamit ng program at isinusulat sa\nlog; sa double NAT o CGNAT isang port lang ang sinusubukan sa halip na 6.\nWINDOWS FIREWALL: pinapayagan ng installer ang program sa lahat ng network; sa mga portable na bersyon gamitin ang\nMga Setting › Network at audio › «Payagan sa Windows firewall» (lalo na kailangan sa server).
+PORTE ifconfig.co ha provato 	MGA PORT sinubukan ng ifconfig.co 
+PORTE ifconfig.co non disponibile: 	MGA PORT hindi available ang ifconfig.co: 
+PORTE ifconfig.co: risposta 	MGA PORT ifconfig.co: sagot 
+PORTE il client esce solo da alcune porte (	MGA PORT ilang port lang ang nilalabasan ng client (
+PORTE la porta 	MGA PORT ang port 
+PORTE porta esterna 	MGA PORT external port 
+PORTE porta scelta 	MGA PORT napiling port 
+PORTE portchecker.io ha provato la porta 	MGA PORT sinubukan ng portchecker.io ang port 
+PORTE portchecker.io non disponibile: 	MGA PORT hindi available ang portchecker.io: 
+PORTE portchecker.io: risposta 	MGA PORT portchecker.io: sagot 
+PORTE porte scelte dall'utente tolte: si torna alle porte automatiche	MGA PORT inalis ang mga port na pinili ng user: balik sa awtomatikong port
+PORTE porte scelte per il client: controllo 	MGA PORT mga port na pinili para sa client: kontrol 
+PORTE prime due porte utili del server: controllo TCP 	MGA PORT unang dalawang magagamit na port ng server: kontrol TCP 
+Porte scelte da aprire sul router	Mga port na pinili para buksan sa router
+PORTE uscita del client: 	MGA PORT labasan ng client: 
+PORTE uso le porte scelte: controllo TCP 	MGA PORT ginagamit ko ang mga napiling port: kontrol TCP 
+PORTE verifica esterna TCP 	MGA PORT external na TCP check 
+Porte, chiavi e riconnessione sono gestite in automatico.	Awtomatikong pinamamahalaan ang mga port, key at muling pagkonekta.
+Potenza	Power
+POTENZA\nCursore da 1 a 100 W se la radio converte in watt, altrimenti da 1 a 100 %.	POWER\nSlider mula 1 hanggang 100 W kung kino-convert ng radyo sa watt, kung hindi mula 1 hanggang 100 %.
+Preamplificatore: ogni clic passa al valore successivo, poi spento	Preamp: bawat click ay papunta sa susunod na halaga, saka off
+Precedenza a chi è alla radio: dopo una trasmissione locale il client non trasmette per	Prayoridad sa nasa radyo: pagkatapos ng lokal na transmission hindi magta-transmit ang client nang
+predefinito	default
+Preparo il numero…	Inihahanda ang numero…
+previsione porta: provo 32 porte da 	hula ng port: sumusubok ng 32 port simula sa 
+Prima di sbloccare controlla antenna, cavo e connettori, l'accordatore e che la frequenza sia nella banda dell'antenna.	Bago mag-unlock, suriin ang antenna, cable at koneksyon, ang antenna tuner, at na nasa loob ng band ng antenna ang frequency.
+PROBE ricevuto da 	PROBE natanggap mula sa 
+PROGRAMMI DIGITALI (CLIENT)	MGA DIGITAL PROGRAM (CLIENT)
+PROGRAMMI DIGITALI (client, non su Windows 32 bit)\nImpostazioni › «Programmi digitali». Nel programma (WSJT-X, JTDX, JS8Call, fldigi…) scegli la radio Hamlib\n«NET rigctl», indirizzo 127.0.0.1:4532, PTT «CAT». Audio:\n- Windows 64 bit: VB-CABLE (lo propone l'installatore). Con un cavo il programma usa «CABLE Output» come ingresso\n  e «CABLE Input» come uscita; IP-TRX-CTRL fa il contrario e lavora in semi-duplex. Con due cavi uno per direzione.\n- macOS: BlackHole 2ch (brew install blackhole-2ch).\n- Linux / Raspberry: il programma crea da solo i cavi IPTRX_RX e IPTRX_TX con pactl. Nel programma digitale:\n  ingresso «Monitor of IP-TRX-CTRL_RX», uscita «IP-TRX-CTRL_TX».\nQuando il programma chiede il PTT, IP-TRX-CTRL trasmette con l'audio del programma invece del microfono.	MGA DIGITAL PROGRAM (client, hindi sa 32-bit na Windows)\nMga Setting › «Mga digital program». Sa program (WSJT-X, JTDX, JS8Call, fldigi…) piliin ang Hamlib radio na\n«NET rigctl», address 127.0.0.1:4532, PTT «CAT». Audio:\n- 64-bit na Windows: VB-CABLE (iniaalok ng installer). Sa isang cable ginagamit ng program ang «CABLE Output» bilang input\n  at «CABLE Input» bilang output; kabaligtaran ang ginagawa ng IP-TRX-CTRL at gumagana sa half duplex. Sa dalawang cable, isa bawat direksyon.\n- macOS: BlackHole 2ch (brew install blackhole-2ch).\n- Linux / Raspberry: kusang gumagawa ang program ng mga cable na IPTRX_RX at IPTRX_TX gamit ang pactl. Sa digital program:\n  input «Monitor of IP-TRX-CTRL_RX», output «IP-TRX-CTRL_TX».\nKapag humingi ng PTT ang program, nagta-transmit ang IP-TRX-CTRL gamit ang audio ng program sa halip na ang mikropono.
+Programmi digitali: 	Mga digital program: 
+Programmi digitali: audio non avviato (	Mga digital program: hindi nagsimula ang audio (
+Pronto	Handa
+Pronto · F1..F8 (Ctrl+Alt+F1..F8 da altri programmi), Esc interrompe · il microfono è escluso mentre parte un messaggio	Handa · F1..F8 (Ctrl+Alt+F1..F8 mula sa ibang program), Esc para huminto · naka-mute ang mikropono habang tumutugtog ang mensahe
+Pronto · F1..F8 mandano il testo della macro al server, che lo trasmette in CW (	Handa · F1..F8 nagpapadala ng macro na teksto sa server, na nagta-transmit nito sa CW (
+PROTEZIONE ROS\nIl server legge il ROS (SWR) della radio mentre trasmette. Con ROS da 1.9 in su la barra del ROS lampeggia in\nrosso (avviso). Con ROS da 2.5 in su per due letture di fila (circa un secondo) il server toglie il PTT, ferma\nmessaggi WAV, CW e audio verso la radio e blocca la trasmissione; sul client (e sul server) compare una finestra.\nLa trasmissione resta bloccata finché non premi «Sblocca la trasmissione»: se hai chiuso la finestra, clic sulla\nbarra del ROS per riaprirla. Controlla antenna, cavi, accordatore e banda prima di sbloccare.\nLa protezione è attiva dall'installazione; si disattiva o si cambiano le soglie in Impostazioni › Radio (server),\nanche dal client quando è collegato. Funziona se la radio fornisce il ROS a Hamlib (livello SWR).	PROTEKSYON SA SWR\nBinabasa ng server ang SWR ng radyo habang nagta-transmit. Sa SWR 1.9 o higit pa kumikislap nang pula ang SWR bar\n(babala). Sa SWR 2.5 o higit pa sa dalawang magkasunod na pagbasa (mga isang segundo) binibitawan ng server ang PTT, itinitigil ang\nmga WAV message, CW at audio papunta sa radyo at bina-block ang pag-transmit; may lalabas na window sa client (at sa server).\nNananatiling naka-block ang pag-transmit hanggang pindutin mo ang «I-unlock ang pag-transmit»: kung naisara mo ang window, i-click ang\nSWR bar para buksan ulit. Bago mag-unlock, suriin ang antenna, cable, tuner at band.\nNaka-on ang proteksyon mula sa pag-install; dini-disable o pinapalitan ang mga threshold sa Mga Setting › Radyo (server),\npati mula sa client kapag nakakonekta. Gumagana ito kung ibinibigay ng radyo ang SWR sa Hamlib (level na SWR).
+Protezione ROS (consigliata, attiva dall'installazione)	Proteksyon sa SWR (inirerekomenda, naka-on mula sa pag-install)
+Prova	Subukan
+Provo 	Subukan 
+PTT\nPulsante «premi e tieni» o barra spaziatrice. Il server manda in trasmissione la radio con il metodo scelto:\nCAT, RTS, DTR, VOX o TCI. Per sicurezza il PTT si rilascia se il collegamento cade o la finestra perde il fuoco.\nLa spia RX/TX lampeggia di rosso quando la radio trasmette. Sotto il PTT una riga dice da quanto dura la\ntrasmissione e il tempo massimo, oppure perché la trasmissione non è permessa.	PTT\nAng button na «pindutin at diinan» o ang space bar. Inilalagay ng server ang radyo sa pag-transmit gamit ang napiling paraan:\nCAT, RTS, DTR, VOX o TCI. Para sa kaligtasan, bumibitaw ang PTT kung naputol ang koneksyon o nawalan ng focus ang window.\nKumikislap nang pula ang RX/TX na ilaw kapag nagta-transmit ang radyo. Habang naka-PTT, may linyang nagpapakita kung gaano na katagal\nang transmission at ang pinakamahabang oras, o kung bakit hindi pinapayagan ang pag-transmit.
+PTT (PREMI E TIENI)	PTT (PINDUTIN AT DIINAN)
+PTT attivo, attendo 	Naka-on ang PTT, maghintay 
+PTT del programma sul server	PTT ng program sa server
+PTT NON PERMESSO	HINDI PINAPAYAGAN ANG PTT
+PTT non riuscito: 	Nabigo ang PTT: 
+PTT verso la radio	PTT papunta sa radyo
+Pulisci	Linisin
+Pulsanti delle bande e passo di sintonia	Mga button ng band at hakbang ng pag-tune
+PUNCH da indirizzo nuovo 	PUNCH mula sa bagong address 
+PUNCH ricevuto	Natanggap ang PUNCH
+PUNCH_ACK ricevuto	Natanggap ang PUNCH_ACK
+Punto d'incontro MQTT	MQTT na tagpuan
+può trasmettere	puwedeng mag-transmit
+Può trasmettere (altrimenti solo ascolto)	Puwedeng mag-transmit (kung hindi, pakikinig lang)
+Quanto filtrare: con i segnali deboli un valore più basso lascia passare più segnale	Gaano karami ang sasalain: sa mahihinang signal mas maraming signal ang dumadaan sa mas mababang halaga
+questo PC	ang computer na ito
+Questo PC: IP-TRX-CTRL 	Ang computer na ito: IP-TRX-CTRL 
+RADIO (SOLO SERVER)	RADYO (SERVER LANG)
+RADIO ICOM IN RETE (SERVER)	ICOM NA RADYO SA NETWORK (SERVER)
+RADIO ICOM IN RETE (server, dalla 0.3.6)\nPer IC-7610, IC-9700, IC-705, IC-7300MK2, IC-905 e altre Icom con la rete: il server parla con la radio come\nRS-BA1 e wfview, senza cavi USB e senza un PC accanto alla radio. Sulla radio: Set › Network › Network Control ON\ne un utente in Network User1. Impostazioni › Radio Icom in rete (server): indirizzo della radio, porta 50001,\nutente e password (cifrata su questo PC). Poi: modello Hamlib della radio, PTT «CAT», scheda audio del server\n«Icom LAN · audio della radio» (ricezione e trasmissione a 8 kHz). Il CAT passa da rigctld collegato a un ponte\ninterno verso il flusso CI-V della radio. Protocollo dalle fonti di wfview (GPL 3) e kappanhang.\n  https://gitlab.com/eliggett/wfview   https://github.com/nonoo/kappanhang	ICOM NA RADYO SA NETWORK (server, mula 0.3.6)\nPara sa IC-7610, IC-9700, IC-705, IC-7300MK2, IC-905 at iba pang Icom na may network: nakikipag-usap ang server sa radyo gaya ng\nRS-BA1 at wfview, nang walang USB cable at walang computer sa tabi ng radyo. Sa radyo: Set › Network › Network Control ON\nat isang user sa Network User1. Mga Setting › Icom na radyo sa network (server): address ng radyo, port 50001,\nuser at password (naka-encrypt sa computer na ito). Saka: ang Hamlib model ng radyo, PTT «CAT», ang sound card ng server na\n«Icom LAN · audio ng radyo» (pagtanggap at pag-transmit sa 8 kHz). Dumadaan ang CAT sa rigctld na nakakonekta sa isang panloob\nna tulay papunta sa CI-V stream ng radyo. Ang protocol ay mula sa mga source ng wfview (GPL 3) at kappanhang.\n  https://gitlab.com/eliggett/wfview   https://github.com/nonoo/kappanhang
+Radio Icom in rete: indirizzo non impostato (Impostazioni › Radio Icom in rete)	Icom na radyo sa network: hindi nakatakda ang address (Mga Setting › Icom na radyo sa network)
+Radio Icom: serve una porta CI-V che Hamlib non usa, per esempio la seconda porta USB delle radio che la offrono come CI-V, impostata nel menu della radio. Indirizzo CI-V della radio in esadecimale (IC-7300 94, IC-705 A4, IC-9700 A2, IC-7610 98: controlla nel menu della radio). Il programma accende lo scopio e l'uscita dei dati della cascata (comandi CI-V 27 10 e 27 11). Con altre marche, per ora, il panadapter c'è solo via TCI.	Icom na radyo: kailangan ng CI-V port na hindi ginagamit ng Hamlib, halimbawa ang pangalawang USB port sa mga radyong nag-aalok nito bilang CI-V, naka-set sa menu ng radyo. Ang CI-V address ng radyo sa hexadecimal (IC-7300 94, IC-705 A4, IC-9700 A2, IC-7610 98: suriin sa menu ng radyo). Ino-on ng program ang screen at ang pagpapadala ng data ng waterfall (CI-V command 27 10 at 27 11). Sa ibang brand, sa ngayon sa TCI lang ang panadapter.
+RADIO IN RETE (CLIENT DIRETTO)	RADYO SA NETWORK (DIREKTANG CLIENT)
+RADIO IN RETE (COLLEGAMENTO DIRETTO)	RADYO SA NETWORK (DIREKTANG KONEKSYON)
+RADIO IN RETE · 	RADYO SA NETWORK · 
+Radio in rete: 	Radyo sa network: 
+Radio in rete: nome utente e password al massimo 	Radyo sa network: username at password hanggang 
+Radio non configurata	Hindi naka-set ang radyo
+Radio non configurata (Impostazioni)	Hindi naka-set ang radyo (Mga Setting)
+RADIO REMOTA	REMOTE NA RADYO
+RADIO · IN LOCALE · 	RADYO · LOKAL · 
+Radio: frequenza non ancora nota (la prende dal CAT)	Radyo: hindi pa alam ang frequency (dumarating sa CAT)
+Radio: — (pitch non letto)	Radyo: — (hindi nabasa ang tono)
+RAGGIUNGIBILE	NAAABOT
+raggiungibile	naaabot
+Rapporto per segnalare un problema	Ulat para mag-report ng problema
+RAPPORTO PER UN PROBLEMA E VERSIONE NUOVA (dalla 0.3.0)\nImpostazioni › Abbinamento e registri › «Rapporto per un problema…»: salva un file con versione, sistema,\nimpostazioni principali e gli ultimi registri, con gli indirizzi IP pubblici sostituiti da [IP-1], [IP-2]…; poi\n«Apri la pagina delle segnalazioni» apre le Issue su GitHub, dove si allega il file.\nAll'avvio e ogni 6 ore il programma chiede a GitHub l'ultima release (api.github.com, senza account).	ULAT NG ERROR AT BAGONG BERSYON (mula 0.3.0)\nMga Setting › Pag-pair at mga log › «Ulat ng error…»: nagsi-save ng file na may bersyon, system,\npangunahing setting at pinakabagong log, na pinalitan ng [IP-1], [IP-2]… ang mga pampublikong IP address; saka\nbinubuksan ng «Buksan ang page ng mga ulat» ang Issues sa GitHub, kung saan mo ilalakip ang file.\nSa pagsisimula at bawat 6 na oras tinatanong ng program sa GitHub ang pinakabagong bersyon (api.github.com, walang account).
+Rapporto per un problema…	Ulat ng error…
+Registra	I-log
+Registra l'audio di ogni QSO aperto nel «Registro» (dal nominativo scritto fino a «Registra»)	I-record ang audio ng bawat QSO na binuksan sa «Logbook» (mula sa na-type na callsign hanggang «I-log»)
+Registrazione non avviata: 	Hindi nagsimula ang pagre-record: 
+registrazioni WAV nella cartella «registrazioni»	Mga WAV recording sa folder na «registrazioni»
+Registro	Logbook
+REGISTRO DEI QSO	QSO LOG
+Registro dei QSO (ADIF e invio a GridTracker, JTAlert, Log4OM)	QSO log (ADIF at pagpapadala sa GridTracker, JTAlert, Log4OM)
+REGISTRO DEI QSO (dalla 0.3.6)\nPulsante «Registro» in alto: nominativo, RST, locatore, nome, QTH e note; frequenza, banda, modo e orari arrivano\ndalla radio. «Registra» salva in registro.adi nella cartella delle impostazioni e, se attivo, manda il QSO ai\nprogrammi di log con il protocollo UDP di WSJT-X (messaggi «QSO Logged» e «Logged ADIF», porta 2237 di serie):\nGridTracker, JTAlert, Log4OM, N1MM, HRD e altri lo registrano come un QSO di WSJT-X. «Esporta ADIF…» salva un file\nper LoTW (TQSL), QRZ e Club Log. Impostazioni › Registro dei QSO: indirizzo, porta, il mio locatore.	QSO LOG (mula 0.3.6)\nAng button na «Logbook» sa itaas: callsign, RST, locator, pangalan, QTH at mga tala; ang frequency, band, mode at oras ay nagmumula\nsa radyo. Nagsi-save ang «I-log» sa registro.adi sa folder ng setting at, kung naka-on, ipinapadala ang QSO sa\nmga log program gamit ang UDP protocol ng WSJT-X (mga mensaheng «QSO Logged» at «Logged ADIF», port 2237 bilang default):\nini-log ito ng GridTracker, JTAlert, Log4OM, N1MM, HRD at iba pa gaya ng QSO mula sa WSJT-X. Nagsi-save ng file ang «I-export ang ADIF…»\npara sa LoTW (TQSL), QRZ at Club Log. Mga Setting › QSO log: address, port, aking locator.
+Registro esportato: 	Na-export ang logbook: 
+Registro QSO	QSO log
+registro verboso acceso	naka-on ang detalyadong log
+Registro verboso per il debug (debug.log nella cartella dei dati: pacchetti delle radio in rete, CAT, TCI, statistiche dell'audio)	Detalyadong log para sa diagnosis (debug.log sa data folder: mga packet ng network radio, CAT, TCI, istatistika ng audio)
+registro verboso spento	naka-off ang detalyadong log
+registro… 	log… 
+Rete client	Network ng client
+RETE E AUDIO	NETWORK AT AUDIO
+Rete filtrata: chiedo al server porte 	Na-filter na network: humihingi ako ng port sa server 
+rete locale	lokal na network
+rete locale 	lokal na network 
+rete locale —	lokal na network —
+Rete server	Network ng server
+Reti dei due PC	Network ng dalawang computer
+ricerca del router: prima UPnP (2 tentativi da 8 s), poi NAT-PMP…	paghahanap ng router: UPnP muna (2 pagsubok na 8 s), saka NAT-PMP…
+richiesta non valida	hindi valid na kahilingan
+Riduzione del rumore (Hamlib NR)	Pagbawas ng ingay (Hamlib NR)
+Riduzione del rumore (NR)	Pagbawas ng ingay (NR)
+Riduzione del rumore con la rete neurale HamNoise, addestrata su segnali HF: modello per la fonia in SSB/AM/FM e per il CW. Non agisce nei modi dati. Aggiunge circa 60 ms di ritardo.	Pagbawas ng ingay gamit ang neural network na HamNoise, sinanay sa mga HF signal: isang model para sa phone sa SSB/AM/FM at isa para sa CW. Walang ginagawa sa digital mode. Nagdadagdag ng mga 60 ms na latency.
+RIGCTL programma digitale collegato (#	RIGCTL nakakonekta ang digital program (#
+RIGCTL programma digitale scollegato (#	RIGCTL nadiskonekta ang digital program (#
+rigctld esterno: indirizzo e porta	external na rigctld: address at port
+Rileva	Kilalanin
+Rinomina	Palitan ang pangalan
+Riprova	Subukan ulit
+risorse esaurite sul router	naubos ang resource ng router
+ritardo 	delay 
+Ritardo fisso del tasto sul server (ms): assorbe i ritardi di internet	Nakapirming delay ng keying sa server (ms): sumisipsip sa mga delay ng internet
+Ritardo PTT (ms)	Delay ng PTT (ms)
+ROS	SWR
+Rotella del mouse su una cifra: cambia quella cifra	Mouse wheel sa isang digit: binabago ang digit na iyon
+router con IP 	router na may IP 
+router trovato (	nakita ang router (
+router trovato anche con 	nakita rin ang router gamit ang 
+router trovato con 	nakita ang router gamit ang 
+router UPnP non trovato: 	Hindi nakita ang UPnP router: 
+RST dato	Ibinigay na RST
+RST ricevuto	Natanggap na RST
+RUOLI\nServer = il PC collegato alla radio (audio, CAT con Hamlib o TCI, PTT).\nClient = il PC dell'operatore. «Inverti ruoli» scambia i ruoli tra i due PC collegati.	MGA PAPEL\nServer = ang computer na nakakonekta sa radyo (audio, CAT gamit ang Hamlib o TCI, PTT).\nClient = ang computer ng operator. Pinagpapalit ng «Magpalitan ng papel» ang mga papel ng dalawang nakakonektang computer.
+Ruoli invertiti: questo PC ora è il CLIENT.	Nagpalitan ng papel: CLIENT na ngayon ang computer na ito.
+Ruoli invertiti: questo PC ora è il SERVER.	Nagpalitan ng papel: SERVER na ngayon ang computer na ito.
+Ruolo di questo PC	Papel ng computer na ito
+RX · audio ricevuto	RX · natanggap na audio
+Salva	I-save
+Salva copia i file scelti nella cartella WAV del programma.	Kinokopya ng I-save ang mga napiling file sa WAV folder ng program.
+Salva il rapporto	I-save ang ulat
+Salva il rapporto…	I-save ang ulat…
+Salva la frequenza e il modo attuali (in questo PC o sul server, comuni a tutti i client)	I-save ang kasalukuyang frequency at mode (sa computer na ito o sa server, nakabahagi sa lahat ng client)
+Salva la pagina «Trova il server»	I-save ang page na «Hanapin ang server»
+Salva la pagina «Trova il server»…	I-save ang page na «Hanapin ang server»…
+Salva memoria	I-save ang memory
+Salvata. Copiala sul telefono o sul PC e aprila con il browser: chiede il codice fisso del server e trova l'indirizzo.	Na-save. Kopyahin ito sa phone o computer at buksan gamit ang browser: hihingin nito ang nakapirming code ng server at hahanapin ang address.
+Salvato. Apri una segnalazione (Issue) su GitHub e allega il file.	Na-save. Magbukas ng ulat (Issue) sa GitHub at ilakip ang file.
+Salva…	I-save…
+Sblocca la trasmissione	I-unlock ang pag-transmit
+scaduto	nag-expire
+Scambia punto e linea	Pagpalitin ang tuldok at gitling
+scambio dei ruoli	pagpapalitan ng papel
+Scarico IP-TRX-CTRL 	I-download ang IP-TRX-CTRL 
+Scegli i cavi in automatico	Awtomatikong pumili ng mga cable
+scegli i due cavi nelle impostazioni	piliin ang dalawang cable sa Mga Setting
+Scegli il file WAV per F	Piliin ang WAV file para sa F
+Scegli il ruolo di questo PC. I ruoli si possono invertire in seguito con «Inverti ruoli». Client diretto: questo PC comanda da solo una radio con la presa di rete (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705; Kenwood TS-890S), senza un server in mezzo.	Piliin ang papel ng computer na ito. Mapapalitan ang mga papel mamaya gamit ang «Magpalitan ng papel». Direktang client: kinokontrol ng computer na ito nang mag-isa ang radyong may koneksyon sa network (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705; Kenwood TS-890S), nang walang server sa gitna.
+Scegli prima il modello di radio.	Piliin muna ang model ng radyo.
+Scheda d'ingresso del server (audio della radio)	Input sound card ng server (audio ng radyo)
+Scheda d'uscita del server (audio verso la radio)	Output sound card ng server (audio papunta sa radyo)
+Schede audio del server	Mga sound card ng server
+SCHEDE AUDIO DEL SERVER\nIl client vede se le schede del server sono silenziate dal sistema operativo e può togliere il mute.\nDal riquadro «Schede audio del server» il client sceglie anche quali schede usa il server (ingresso = audio della\nradio, uscita = audio verso la radio): il server riavvia l'audio sulle schede nuove e, se non si aprono, torna a\nquelle di prima e lo segnala. La scelta resta salvata sul server.	MGA SOUND CARD NG SERVER\nNakikita ng client kung naka-mute ng operating system ang mga card ng server at maaari nitong alisin ang mute.\nMula sa field na «Mga sound card ng server» pinipili rin ng client kung aling mga card ang gagamitin ng server (input = audio ng\nradyo, output = audio papunta sa radyo): sinisimulan ulit ng server ang audio sa mga bagong card at, kung hindi mabuksan, bumabalik sa\nmga nauna at nag-uulat. Nananatiling naka-save sa server ang pagpili.
+Schede audio del server non apribili (	Hindi mabuksan ang mga sound card ng server (
+sconosciuto (un solo server STUN)	hindi alam (isang STUN server lang)
+Scrivi due porte diverse tra 1024 e 65535: la prima per il controllo (TCP), la seconda per l'audio (TCP e UDP).	Mag-type ng dalawang magkaibang port sa pagitan ng 1024 at 65535: ang una para sa kontrol (TCP), ang pangalawa para sa audio (TCP at UDP).
+Scrivi il nome utente impostato nella radio (Network User1).	I-type ang username na naka-set sa radyo (Network User1).
+Scrivi il nominativo del corrispondente.	I-type ang callsign ng kausap.
+Scrivi il numero di 10 cifre che compare sul server (vale 10 minuti) oppure il codice fisso del server (12 cifre). Ogni server abbinato resta nell'elenco del client: dopo si sceglie da lì, senza numero.	I-type ang 10-digit na numerong ipinapakita sa server (valid nang 10 minuto), o ang nakapirming code ng server (12 digit). Bawat naka-pair na server ay nananatili sa listahan ng client: pagkatapos ay pipiliin mo ito roon, nang walang numero.
+Scrivi l'indirizzo della radio (quello che mostra il menu Network della radio).	I-type ang address ng radyo (ang ipinapakita ng Network menu ng radyo).
+Scrivi la frequenza in Hz, per esempio 14025000.	I-type ang frequency sa Hz, halimbawa 14025000.
+Scrivi una nota e premi Invio	Sumulat ng tala at pindutin ang Enter
+Se non è questo, UPnP è spento sul router: entra nella pagina del router (di solito 192.168.1.1 o 192.168.0.1), cerca la voce «UPnP» (spesso in Rete, NAT, Avanzate o Servizi) e attivala. Sul FRITZ!Box va abilitata anche per il singolo PC (Internet › Abilitazioni, «abilitazione porte automatica»).	Kung hindi ito, naka-off ang UPnP sa router: buksan ang page ng router (karaniwang 192.168.1.1 o 192.168.0.1), hanapin ang item na «UPnP» (madalas sa ilalim ng Network, NAT, Advanced o Services) at i-on ito. Sa FRITZ!Box dapat din itong payagan para sa tinutukoy na computer (Internet › Permit Access, «awtomatikong port release»).
+Se è la 0.2.0 mancano la scelta delle schede audio del server (0.2.1) e il collegamento sulla rete locale (0.2.2). Conviene aggiornarlo.	Kung 0.2.0 ito, kulang ang pagpili ng sound card ng server (0.2.1) at ang koneksyon sa lokal na network (0.2.2). Mas mabuting mag-update.
+secondi	segundo
+Sei in solo ascolto: trasmette 	Nakikinig ka lang · nagta-transmit: 
+sei in solo ascolto: trasmette 	nakikinig ka lang · nagta-transmit: 
+SERVER\nla radio è collegata a questo PC	SERVER\nnakakonekta sa computer na ito ang radyo
+Server (la radio è collegata qui)	Server (dito nakakonekta ang radyo)
+SERVER (STAZIONE RADIO)	SERVER (ISTASYON NG RADYO)
+Server abbinati (il client si collega a uno per volta: si sceglie nella finestra principale)	Mga naka-pair na server (isa-isang kumokonekta ang client: pinipili sa pangunahing window)
+Server abbinati: scegliendone un altro, il collegamento in corso si chiude	Mga naka-pair na server: ang pagpili ng iba ay nagsasara ng kasalukuyang koneksyon
+Server non raggiungibile	Hindi maabot ang server
+Server non raggiungibile · giro 	Hindi maabot ang server · round 
+Server non raggiungibile, riprovo…	Hindi maabot ang server, sumusubok ulit…
+Server TCI	TCI server
+SERVER TCI PER JTDX (CLIENT)	TCI SERVER PARA SA JTDX (CLIENT)
+Server TCI per JTDX, WSJT-X improved, MSHV e gli altri programmi TCI (CAT e audio senza cavi virtuali)	TCI server para sa JTDX, WSJT-X improved, MSHV at iba pang TCI program (CAT at audio nang walang virtual cable)
+Servono quando il router non apre le porte da solo (UPnP spento, doppio NAT, ripetitore o nodo mesh che risponde al posto del router): inoltra sul router principale queste due porte verso questo PC, stesso numero dentro e fuori, poi premi «Usa queste porte». 	Kailangan kapag hindi kusang nagbubukas ng port ang router (naka-off ang UPnP, double NAT, repeater o mesh node na sumasagot sa halip na ang router): i-forward ang dalawang port na ito sa pangunahing router papunta sa computer na ito, parehong numero sa loob at labas, saka pindutin ang «Gamitin ang mga port na ito». 
+Sessione con la radio interrotta, riapro…	Naputol ang session sa radyo, binubuksan ulit…
+Si attiva sul server. Da qui puoi salvare la pagina «Trova il server» da tenere sul telefono o su un altro PC.	Ino-on ito sa server. Mula rito puwede mong i-save ang page na «Hanapin ang server» para mailagay sa phone o ibang computer.
+SICUREZZA DELLA 0.3.8\n- Broker cifrati: il collegamento ai broker usa TLS (broker.hivemq.com:8883, test.mosquitto.org:8886,\n  broker.emqx.io:8883) con il certificato verificato dalle autorità del sistema; se una rete o un PC vecchio non ci\n  riescono si torna da soli alla 1883. I programmi in chiaro e quelli cifrati si trovano lo stesso.\n- Segretezza futura: tra due programmi 0.3.8 ogni sessione ha chiavi effimere (ECDH P-256) oltre alla chiave\n  dell'abbinamento; chi la rubasse un giorno non potrebbe decifrare il traffico registrato prima. Con le versioni\n  precedenti resta l'handshake di prima.\n- Codici: oltre al blocco per indirizzo, dopo 30 codici sbagliati in 10 minuti da qualunque indirizzo abbinamenti\n  e accessi dal browser si sospendono per 15 minuti; i client già abbinati si collegano normalmente.	SEGURIDAD SA 0.3.8\n- Mga naka-encrypt na broker: gumagamit ng TLS ang koneksyon sa mga broker (broker.hivemq.com:8883, test.mosquitto.org:8886,\n  broker.emqx.io:8883) na may certificate na beripikado ng mga issuer ng system; kung hindi ito kaya ng isang network o lumang computer,\n  kusang bumabalik sa 1883. Nagkakahanapan pa rin ang mga naka-encrypt at hindi naka-encrypt na program.\n- Forward secrecy: sa pagitan ng dalawang program na 0.3.8 may pansamantalang key ang bawat session (ECDH P-256) bukod sa\n  key ng pag-pair; ang magnanakaw nito balang araw ay hindi makaka-decrypt ng trapikong na-record noon. Sa mas lumang\n  bersyon nananatili ang dating handshake.\n- Mga code: bukod sa pag-block ayon sa address, naka-block ang pag-pair at access mula sa browser nang 15 minuto pagkatapos ng 30 maling code\n  sa loob ng 10 minuto mula sa anumang address; ang mga naka-pair na client ay kumokonekta gaya ng dati.
+SICUREZZA IN TRASMISSIONE	KALIGTASAN SA PAG-TRANSMIT
+SICUREZZA IN TRASMISSIONE (SERVER)	KALIGTASAN SA PAG-TRANSMIT (SERVER)
+SICUREZZA IN TRASMISSIONE (server, dalla 0.3.0)\nImpostazioni › Sicurezza in trasmissione (server), valgono per tutti i client:\n- Tempo massimo di una trasmissione (attivo, 180 s; da 30 a 600): allo scadere il PTT si toglie e resta tolto\n  finché non lo rilasci. 15 secondi prima la riga sotto il PTT diventa rossa.\n- Niente cambi di frequenza, modo, filtro, VFO B e split mentre la radio trasmette (attivo).\n- Precedenza a chi è alla radio (attiva, 3 minuti; da 1 a 30): se la radio trasmette senza che il programma l'abbia\n  comandata, o se si preme il PTT del programma sul server, il client non trasmette per quei minuti. Sul server un\n  clic sulla riga sotto il PTT toglie il blocco. Serve una radio che dica via CAT quando trasmette.\n- Solo ascolto: in Impostazioni › Abbinamento il server sceglie per ogni client «Può trasmettere» o no. Chi si\n  abbina con il codice fisso parte in solo ascolto (opzione attiva di serie).	KALIGTASAN SA PAG-TRANSMIT (server, mula 0.3.0)\nMga Setting › Kaligtasan sa pag-transmit (server), umiiral sa lahat ng client:\n- Pinakamahabang oras ng isang transmission (naka-on, 180 s; mula 30 hanggang 600): pagkalipas nito bumibitaw ang PTT at nananatiling nakabitaw\n  hanggang bitawan mo ito. 15 segundo bago nito nagiging pula ang linya sa ilalim ng PTT.\n- Walang pagbabago sa frequency, mode, filter, VFO B at split habang nagta-transmit ang radyo (naka-on).\n- Prayoridad sa nasa radyo (naka-on, 3 minuto; mula 1 hanggang 30): kung nagta-transmit ang radyo nang hindi ito\n  in-on ng program, o kung pinindot ang PTT ng program sa server, hindi magta-transmit ang client sa mga minutong iyon. Sa server\n  ang click sa linya sa ilalim ng PTT ay nag-aalis ng pag-block. Kailangan ng radyong nag-uulat sa CAT kapag nagta-transmit.\n- Pakikinig lang: sa Mga Setting › Pag-pair pinipili ng server para sa bawat client ang «Puwedeng mag-transmit» o hindi. Ang\n  nag-pair gamit ang nakapirming code ay nagsisimula sa pakikinig lang (naka-on ang opsyon bilang default).
+simmetrico (porte 	simetriko (mga port 
+SINTONIA CON LA ROTELLA\nMouse su una cifra della QRG (VFO A o VFO B) e rotella: quella cifra sale o scende di uno, con riporto sulle\ncifre a sinistra (sulle centinaia di Hz un passo = 100 Hz, sui kHz = 1 kHz…). La radio riceve la frequenza\nmentre giri; il numero mostrato è quello scelto finché la radio non conferma.	PAG-TUNE SA WHEEL\nAng mouse sa isang digit ng frequency (VFO A o VFO B) at ang wheel: tataas o bababa nang isa ang digit na iyon, na may dala sa\nmga digit sa kaliwa (sa daan-daang Hz isang hakbang = 100 Hz, sa kHz = 1 kHz…). Natatanggap ng radyo ang frequency\nhabang umiikot ka; ang ipinapakitang numero ay ang napili hanggang kumpirmahin ng radyo.
+SkyRoof chiara	SkyRoof maliwanag
+SkyRoof classica	SkyRoof klasiko
+SkyRoof fuoco	SkyRoof apoy
+SkyRoof spettro	SkyRoof spectrum
+SkyRoof verde	SkyRoof berde
+SkyRoof viola	SkyRoof lila
+Soglia	Threshold
+Soglie e attivazione: Impostazioni › Radio (server) › Protezione ROS. Ogni blocco è scritto in sessioni.log.	Mga threshold at pag-activate: Mga Setting › Radyo (server) › Proteksyon sa SWR. Bawat pag-block ay isinusulat sa sessioni.log.
+solo ascolto	pakikinig lang
+Sopra la soglia di avviso la barra del ROS lampeggia; sopra la soglia di blocco, per due letture di fila, il PTT si toglie, i messaggi e il CW si fermano e la trasmissione resta bloccata finché l'operatore non la sblocca dalla finestra che compare sul client (e qui).	Sa itaas ng threshold ng babala kumikislap ang SWR bar; sa itaas ng threshold ng pag-block bumibitaw ang PTT sa dalawang magkasunod na pagbasa, humihinto ang mga mensahe at CW, at nananatiling naka-block ang pag-transmit hanggang i-unlock ito ng operator sa window na lumalabas sa client (at dito).
+spento	naka-off
+spento (Impostazioni › Panadapter)	naka-off (Mga Setting › Panadapter)
+spento nelle Impostazioni	naka-off sa Mga Setting
+SPLIT\nVFO B = VFO A + offset, da −50 a +50 kHz; passo 1 kHz in fonia, 0,1 kHz in CW.	SPLIT\nVFO B = VFO A + shift, mula −50 hanggang +50 kHz; hakbang na 1 kHz sa phone, 0.1 kHz sa CW.
+SPLIT attivo · RX su VFO A, TX su VFO B	SPLIT naka-on · RX sa VFO A, TX sa VFO B
+Squelch vocale	Voice squelch
+Squelch vocale in SSB, AM e FM: apre solo con la voce, non con portanti o scariche	Voice squelch sa SSB, AM at FM: bumubukas lang sa pananalita, hindi sa carrier o ingay
+statistiche audio: pacchetti ricevuti 	istatistika ng audio: natanggap na packet 
+Stato	Status
+stato sconosciuto	hindi alam na status
+STAZIONE	ISTASYON
+stessa porta per PTT e CW: CW su 	parehong port para sa PTT at CW: CW sa 
+Sto cercando il router: attendi qualche secondo.	Hinahanap ang router: maghintay ng ilang segundo.
+STRUMENTI	MGA METER
+Strumento ALC	ALC meter
+Su di un passo	Isang hakbang pataas
+Su Windows serve una coppia di porte virtuali com0com (per esempio COM10 e COM11): qui scegli una delle due, nel programma di log l'altra come porta del WinKeyer.	Sa Windows kailangan ng isang pares ng virtual na com0com port (halimbawa COM10 at COM11): pumili ng isa rito at ang isa pa sa log program bilang WinKeyer port.
+Sul server (comune a tutti i client)	Sa server (nakabahagi sa lahat ng client)
+Tasti globali non disponibili senza X11 (Wayland)	Hindi available ang global shortcut nang walang X11 (Wayland)
+Tasti globali non disponibili: 	Hindi available ang global shortcut: 
+tasto CW manuale	mano-manong CW key
+Tasto CW manuale: sul server imposta l'invio CW su una linea DTR o RTS	Mano-manong CW key: i-set ang pagpapadala ng CW sa server sa DTR o RTS na linya
+TASTO CW USB E MIDI	USB AT MIDI CW KEY
+TASTO CW USB E MIDI (client, dalla 0.3.6)\nImpostazioni › Tasto CW USB e MIDI. Modo tastiera (VBand, Vail e simili): Ctrl sinistro = punto, Ctrl destro =\nlinea. Manipolatore iambico modo A o B, oppure tasto verticale; velocità 5-60 WPM, scambio punto/linea, tono di\nascolto sul PC al pitch CW. MIDI (Vail in modo MIDI, TinyMIDI): Do = verticale, Do# = punto, Re = linea; Windows\ne Linux (gruppo «audio»), non sul Mac. Il manipolatore è sul client e manda i tempi del tasto al server, che li\nripete con il ritardo fisso del tasto CW. Nella pagina web: Impostazioni › Tasto CW (tastiera; MIDI con Chrome/Edge).	USB AT MIDI CW KEY (client, mula 0.3.6)\nMga Setting › USB at MIDI CW key. Keyboard mode (VBand, Vail at katulad): kaliwang Ctrl = tuldok, kanang Ctrl =\ngitling. Iambic key mode A o B, o straight key; bilis 5-60 WPM, pagpalitin ang tuldok/gitling, monitor\nna tono sa computer gamit ang tono ng CW. MIDI (Vail sa MIDI mode, TinyMIDI): C = straight, C# = tuldok, D = gitling; Windows\nat Linux (grupong «audio»), hindi sa Mac. Nasa client ang key at ipinapadala ang mga oras ng keying sa server, na\nnag-uulit nito nang may nakapirming delay ng CW key. Sa web page: Mga Setting › CW key (keyboard; MIDI gamit ang Chrome/Edge).
+Tasto MIDI (Vail in modo MIDI, TinyMIDI): nota Do = verticale, Do# = punto, Re = linea	MIDI key (Vail sa MIDI mode, TinyMIDI): nota C = straight, C# = tuldok, D = gitling
+Tasto MIDI non disponibile: 	Hindi available ang MIDI key: 
+Tasto su linea DTR	Keying sa DTR na linya
+Tasto su linea RTS	Keying sa RTS na linya
+tasto su porta seriale	keying sa serial port
+Tasto USB in modo tastiera (VBand, Vail): Ctrl sinistro = punto, Ctrl destro = linea	USB key sa keyboard mode (VBand, Vail): kaliwang Ctrl = tuldok, kanang Ctrl = gitling
+Tasto verticale	Straight key
+Tavolozze di SkyRoof (VE3NEA) o quella originale; valgono anche per il panadapter.	Mga palette ng SkyRoof (VE3NEA) o ang orihinal; umiiral din sa panadapter.
+TCI (ExpertSDR, Thetis e altri SDR)	TCI (ExpertSDR, Thetis at iba pang SDR)
+TCI non collegato	Hindi nakakonekta ang TCI
+TCI · audio della radio	TCI · audio ng radyo
+TCI · flusso IQ	TCI · IQ stream
+TCI: collegamento in corso	TCI: kumokonekta
+Tempo massimo (da 30 a 600 s): conta le trasmissioni comandate dal programma (PTT, messaggi, tasto CW su linea seriale, programmi digitali); allo scadere il PTT si toglie e resta tolto finché l'operatore non lo rilascia. Precedenza: se la radio trasmette senza che il programma l'abbia comandata (microfono o PTT della radio), o se si preme il PTT di questo programma sul server, la trasmissione del client si blocca per i minuti scelti (da 1 a 30); funziona con le radio che dicono via CAT quando sono in trasmissione. Il blocco si toglie prima con un clic sulla riga sotto il PTT.	Pinakamahabang oras (mula 30 hanggang 600 s): binibilang ang mga transmission na in-on ng program (PTT, mensahe, CW key sa serial na linya, digital program); pagkalipas nito bumibitaw ang PTT at nananatiling nakabitaw hanggang bitawan ito ng operator. Prayoridad: kung nagta-transmit ang radyo nang hindi in-on ng program (ang mikropono o PTT ng radyo), o kung pinindot ang PTT ng program na ito sa server, bina-block ang pag-transmit ng client sa mga napiling minuto (mula 1 hanggang 30); gumagana sa mga radyong nag-uulat sa CAT kapag nagta-transmit. Maaaring alisin nang mas maaga ang pag-block sa pag-click sa linya sa ilalim ng PTT.
+Tempo massimo di trasmissione (	Pinakamahabang oras ng pag-transmit (
+Tempo massimo di trasmissione raggiunto: rilascia il PTT per trasmettere di nuovo.	Naabot ang pinakamahabang oras ng pag-transmit: bitawan ang PTT para mag-transmit muli.
+Tempo massimo di trasmissione, blocco dei cambi di frequenza in trasmissione, precedenza a chi è alla radio e solo ascolto si impostano sul server: valgono per tutti i client.	Ang pinakamahabang oras ng pag-transmit, pag-block ng pagbabago ng frequency habang nagta-transmit, prayoridad sa nasa radyo at pakikinig lang ay sine-set sa server: umiiral sa lahat ng client.
+Tempo massimo di una trasmissione	Pinakamahabang oras ng isang transmission
+tentativo 	pagsubok 
+tenuta dello squelch	hold time ng squelch
+Testo da trasmettere	Tekstong ipapadala
+Togli accesso	Bawiin ang access
+Togli dall'elenco	Alisin sa listahan
+Togli il mute da solo	Awtomatikong alisin ang mute
+Togli mute	Alisin ang mute
+Toglie i blocchi del firewall di Windows per questo programma (anche quelli creati premendo «Annulla» alla prima richiesta di Windows) e consente le connessioni in arrivo su tutte le reti. Chiede la conferma di amministratore.	Inaalis ang mga block ng Windows firewall para sa program na ito (pati ang mga nagmula sa pagpindot ng «Kanselahin» sa unang tanong ng Windows) at pinapayagan ang mga papasok na koneksyon sa lahat ng network. Humihingi ng kumpirmasyon ng administrator.
+Tolgo il blocco della trasmissione remota? Il client potrà trasmettere subito.	Alisin ang pag-block ng remote transmission? Agad na makakapag-transmit ang client.
+Tolgo l'accesso a «	Binabawi ko ang access ni «
+Tolgo «	Inaalis ko si «
+Tono di ascolto qui (al pitch CW del programma)	Monitor na tono dito (gamit ang tono ng CW ng program)
+Trasmissione bloccata per ROS alto: testo CW non inviato	Naka-block ang pag-transmit dahil sa mataas na SWR: hindi naipadala ang CW na teksto
+Trasmissione bloccata: ROS 	Naka-block ang pag-transmit: SWR 
+trasmissione dalla radio	pag-transmit mula sa radyo
+Trasmissione del client bloccata per 	Naka-block ang pag-transmit ng client nang 
+Trasmissione non permessa: 	Hindi pinapayagan ang pag-transmit: 
+Trasmissione sbloccata.	Na-unlock ang pag-transmit.
+Trasmissione sbloccata: controlla antenna e cavi prima di trasmettere	Na-unlock ang pag-transmit: suriin ang antenna at mga cable bago mag-transmit
+Troppi codici sbagliati (	Sobrang daming maling code (
+Troppi tentativi sbagliati: riprova tra qualche minuto.	Sobrang daming maling pagsubok: subukan ulit pagkalipas ng ilang minuto.
+Trovata su 	Nakita sa 
+Trovati 	Nakita 
+trovato il router giusto con UPnP · IP esterno dichiarato: 	nakita ang tamang router gamit ang UPnP · idinedeklarang external IP: 
+Trovato un cavo virtuale: funziona in semi-duplex (ricezione e trasmissione si alternano sullo stesso cavo).	Isang virtual cable ang nakita: gumagana sa half duplex (nagsasalitan ang pagtanggap at pag-transmit sa parehong cable).
+TX e RX su VFO A	TX at RX sa VFO A
+TX · audio inviato	TX · ipinadalang audio
+TX · MESSAGGIO	TX · MENSAHE
+UDP bloccato o STUN non raggiungibile	Naka-block ang UDP o hindi maabot ang STUN
+ULTIMI QSO	MGA HULING QSO
+Un client in solo ascolto non può cambiare la protezione ROS.	Ang client na pakikinig lang ay hindi makakapagbago ng proteksyon sa SWR.
+Un client in solo ascolto non può chiedere lo scambio dei ruoli.	Ang client na pakikinig lang ay hindi makakahiling ng pagpapalitan ng papel.
+Un client in solo ascolto non può sbloccare la trasmissione.	Ang client na pakikinig lang ay hindi makakapag-unlock ng pag-transmit.
+UPnP attivo (	Naka-on ang UPnP (
+UPnP attivo sul router (	Naka-on ang UPnP sa router (
+UPnP da un apparecchio della rete (	UPnP mula sa isang device sa network (
+UPNP E LED\nAll'avvio (server e client) una finestra dice se il router ha UPnP attivo e, se manca, la causa probabile e cosa\nfare. Il LED «UPnP» in alto è verde lampeggiante finché il router risponde (controllo ogni 60 s), rosso se manca,\ngrigio durante la ricerca. Clic sul LED per riaprire la finestra.	UPNP AT ILAW\nSa pagsisimula (server at client) ipinapakita ng isang window kung naka-on ang UPnP sa router at, kung wala, ang malamang na dahilan at ang\ndapat gawin. Kumikislap nang berde ang ilaw na «UPnP» sa itaas habang sumasagot ang router (pagsusuri bawat 60 s), pula kung wala,\nkulay-abo habang naghahanap. I-click ang ilaw para buksan ulit ang window.
+UPnP era attivo ma il router ha smesso di rispondere.\n\n	Naka-on ang UPnP pero huminto sa pagsagot ang router.\n\n
+UPnP non disponibile · 	Hindi available ang UPnP · 
+UPnP non disponibile: 	Hindi available ang UPnP: 
+UPnP non risponde: provo NAT-PMP	Hindi sumasagot ang UPnP: susubukan ang NAT-PMP
+UPnP non trovato sul router (	Hindi nakita ang UPnP sa router (
+UPnP non trovato sul router: clic per i dettagli	Hindi nakita ang UPnP sa router: i-click para sa detalye
+UPnP solo su un altro apparecchio della rete (	UPnP lang sa ibang device sa network (
+UPnP sul router: ricerca in corso	UPnP sa router: naghahanap
+UPnP: ricerca in corso	UPnP: naghahanap
+UPnP: tentativo 	UPnP: pagsubok 
+Usa programmi digitali (WSJT-X, JTDX, JS8Call, fldigi…) con questo client	Gumamit ng mga digital program (WSJT-X, JTDX, JS8Call, fldigi…) sa client na ito
+Usa queste porte	Gamitin ang mga port na ito
+Usa un rigctld esterno già avviato	Gumamit ng external na rigctld na tumatakbo na
+Uscita: verso l'ingresso TX della radio	Output: papunta sa TX input ng radyo
+Utente	User
+utente	user
+Vai	Pumunta
+Variabili: {MYCALL} mio nominativo · {CALL} corrispondente · {NR} numero progressivo · {RST} rapporto. Prova = ascolto in sidetone locale, senza trasmettere. In trasmissione il testo è inviato con il keyer interno della radio (send_morse).	Mga variable: {MYCALL} aking callsign · {CALL} kausap · {NR} sunod-sunod na numero · {RST} ulat. Subukan = pakinggan gamit ang lokal na monitor na tono, nang hindi nagta-transmit. Sa pag-transmit, ipinapadala ang teksto gamit ang built-in na keyer ng radyo (send_morse).
+Velocità	Bilis
+velocità	bilis
+Velocità RX	Bilis ng RX
+Velocità TX	Bilis ng TX
+Verde	Berde
+verde	berde
+verifico IPv4 / IPv6…	sinusuri ang IPv4 / IPv6…
+versione non supportata	hindi suportadong bersyon
+VERSIONI COMPATIBILI\nServer e client devono avere versioni dello stesso «protocollo». La versione di questo PC è nella finestra «Informazioni e licenze».\n  Versioni          Protocollo   Compatibili con\n  0.1.0 – 0.1.3     1            solo 0.1.x\n  0.2.0 – 0.2.8     2            tutte le 0.2.x\n  0.3.0 - 0.4.0     3            solo 0.3.x (numero a 10 cifre, codice fisso, più client, sicurezza TX, panadapter; 0.3.1 browser;\n                                 0.3.2 aggiornamenti automatici)\nDentro la serie 0.2 alcune funzioni servono su tutti e due i PC:\n  scelta delle schede audio del server dal client ......... 0.2.1 o successiva\n  server senza UPnP e collegamento sulla rete locale ...... 0.2.2 o successiva\n  scambio della versione e controllo automatico ........... 0.2.3 o successiva\n  porte in uscita del client comunicate al server ......... 0.2.4 o successiva\n  protezione ROS (avviso e blocco della trasmissione) ..... 0.2.4 o successiva\n  CAT e audio del server via TCI ......................... 0.2.5 sul server\n  ciclo delle porte anche nell'abbinamento ............... 0.2.7 su entrambi i PC\n  numero a 10 cifre ed elenco dei server sul client ....... 0.3.0 su entrambi i PC\n  più client sul server e codice fisso del server ......... 0.3.0 su entrambi i PC\n  sicurezza in trasmissione, comandi radio, panadapter .... 0.3.0 su entrambi i PC\n  accesso dal browser (pagina web HTTPS) .................. 0.3.1 sul server\n  aggiornamenti automatici ............................... 0.3.2 su ciascun PC (ognuno si aggiorna per sé)\nDalla 0.2.3 i due PC si scambiano la versione (sul broker MQTT durante l'abbinamento e all'inizio di ogni\ncollegamento). Se il protocollo è diverso l'abbinamento si ferma e compare una finestra; se l'altro PC è\npiù vecchio compare un avviso. La versione dell'altro PC si vede nella riga della sua rete.	MGA COMPATIBLE NA BERSYON\nDapat magkapareho ang «protocol» ng bersyon ng server at client. Nasa window na «Tungkol at mga lisensya» ang bersyon ng computer na ito.\n  Mga bersyon       Protocol     Compatible sa\n  0.1.0 – 0.1.3     1            0.1.x lang\n  0.2.0 – 0.2.8     2            lahat ng 0.2.x\n  0.3.0 - 0.4.0     3            0.3.x lang (10-digit na numero, nakapirming code, maraming client, kaligtasan sa pag-transmit, panadapter; 0.3.1 browser;\n                                 0.3.2 awtomatikong update)\nSa serye ng 0.2 kailangan ang ilang feature sa dalawang computer:\n  pagpili ng sound card ng server mula sa client .... 0.2.1 o mas bago\n  server na walang UPnP at koneksyon sa lokal na network 0.2.2 o mas bago\n  palitan ng bersyon at awtomatikong pagsusuri ...... 0.2.3 o mas bago\n  palabas na port ng client iniulat sa server ....... 0.2.4 o mas bago\n  proteksyon sa SWR (babala at pag-block) ............ 0.2.4 o mas bago\n  CAT at audio ng server sa TCI ...................... 0.2.5 sa server\n  port cycle pati sa pag-pair ........................ 0.2.7 sa dalawang computer\n  10-digit na numero at listahan ng server sa client . 0.3.0 sa dalawang computer\n  maraming client sa server at nakapirming code ...... 0.3.0 sa dalawang computer\n  kaligtasan sa pag-transmit, command ng radyo, panadapter 0.3.0 sa dalawang computer\n  access mula sa browser (HTTPS web page) ............ 0.3.1 sa server\n  awtomatikong update ................................ 0.3.2 sa bawat computer (bawat isa ay nag-a-update ng sarili)\nMula 0.2.3 nagpapalitan ng bersyon ang dalawang computer (sa pamamagitan ng MQTT broker sa pag-pair at sa simula ng bawat\nkoneksyon). Kung magkaiba ang protocol, humihinto ang pag-pair at may lalabas na window; kung mas luma ang kabilang\ncomputer, may lalabas na babala. Nakikita ang bersyon ng kabilang computer sa network line nito.
+Versioni non compatibili	Hindi compatible ang mga bersyon
+verso il programma: 	papunta sa program: 
+Viola	Lila
+viola	lila
+virtuale	virtual
+VOICE KEYER · 8 messaggi WAV	VOICE KEY · 8 WAV na mensahe
+Vol. ingr.	Vol. in
+Vol. usc.	Vol. out
+VOX (nessun comando)	VOX (walang command)
+VOX (si accende solo con il pulsante «VOX» accanto al PTT del client, ed è spento a ogni avvio): soglia in dBFS sul microfono (più bassa = più sensibile, di solito tra -40 e -25) e tenuta in millisecondi dopo l'ultima parola. Serve la cuffia: con l'altoparlante il VOX si accenderebbe con l'audio della radio (il programma prova a riconoscerlo e lo ignora). Opus: banda dell'audio compresso in ciascun verso; 16 kbit/s va bene quasi sempre, 8 kbit/s per il telefono in giro, 24-32 per la musica dei net.	VOX (ino-on lang gamit ang button na «VOX» katabi ng PTT ng client at naka-off sa bawat pagsisimula): threshold sa dBFS sa mikropono (mas mababa = mas sensitibo, karaniwan sa pagitan ng -40 at -25) at hold time sa millisecond pagkatapos ng huling salita. Kailangan ng headphone: sa speaker magbubukas ang VOX sa audio ng radyo (sinusubukan ng program na kilalanin at balewalain ito). Opus: bandwidth ng naka-compress na audio sa bawat direksyon; halos palaging sapat ang 16 kbit/s, 8 kbit/s para sa phone habang nasa biyahe, 24-32 para sa musika sa mga round.
+VOX, SQUELCH VOCALE E REGISTRAZIONE	VOX, VOICE SQUELCH AT PAGRE-RECORD
+VOX: soglia	VOX: threshold
+Vuoi chiedere al peer di invertire i ruoli? Il server diventerà client e viceversa.	Hilingin sa kausap na magpalitan ng papel? Magiging client ang server at kabaligtaran.
+WEB porta 	WEB port 
+Windows nega l'accesso al microfono: sbloccalo in Impostazioni › Privacy › Microfono sul server.	Tinatanggihan ng Windows ang access sa mikropono: payagan ito sa server sa Mga Setting › Privacy › Mikropono.
+WinKeyer non avviato: 	Hindi nagsimula ang WinKeyer: 
+WINKEYER PER I PROGRAMMI DI LOG (CLIENT)	WINKEYER PARA SA MGA LOG PROGRAM (CLIENT)
+WinKeyer per i programmi di log (N1MM, DXLog, TR4W, Win-Test, QLog…): il CW che mandano parte dalla radio	WinKeyer para sa mga log program (N1MM, DXLog, TR4W, Win-Test, QLog…): lumalabas sa radyo ang CW na ipinapadala nila
+«Aggiorna adesso» la installa e riavvia il programma.	Ini-install ito ng «Mag-update ngayon» at nire-restart ang program.
+«Porta al pitch» sposta il VFO A perché questo segnale cada sul pitch del decodificatore principale.	Inililipat ng «Sa tono» ang VFO A para tumama ang signal na ito sa tono ng pangunahing decoder.
+«virtuale» crea una porta seriale finta: nel programma di log indica come porta del WinKeyer il percorso «winkeyer» nella cartella delle impostazioni (	Gumagawa ang «virtual» ng simulated na serial port: sa log program ituro bilang WinKeyer port ang path na «winkeyer» sa folder ng setting (
+»  · Esc interrompe	»  · Esc para huminto
+» dall'elenco e cancello la sua chiave? Per usarlo di nuovo servirà un nuovo numero di abbinamento.	» sa listahan at burahin ang key nito? Para gamitin ulit, kailangan ng bagong numero ng pag-pair.
+» e come PTT «CAT». Non serve la porta seriale. La password resta cifrata su questo PC.	» at bilang PTT «CAT». Hindi kailangan ang serial port. Nananatiling naka-encrypt ang password sa computer na ito.
+» e mi collego a «	» at kumonekta sa «
+» non si legge: abbinalo di nuovo.	» ay hindi mabasa: i-pair ulit.
+», uscita «	», output «
+»? Cancello la sua chiave: non potrà più collegarsi	»? Buburahin ko ang key nito: hindi na ito makakakonekta
+È disponibile IP-TRX-CTRL 	Available: IP-TRX-CTRL 
+■ Ferma	■ Ihinto
+▶ inviato · ◀ ricevuto	▶ naipadala · ◀ natanggap
+● Registra	● I-record
+Lingua dell'interfaccia. Le scritte non ancora tradotte si vedono in inglese (in italiano per l'inglese). Cambia al riavvio del programma.	Wika ng interface. Ang mga tekstong hindi pa naisasalin ay ipinapakita sa Ingles. Magkakabisa ang pagbabago kapag na-restart ang program.
+Ingr.	In
+Porta 	Port 
+Motivo: 	Dahilan: 
+Stato: 	Status: 
+Nominativo: 	Callsign: 
+Memoria: 	Memory: 
