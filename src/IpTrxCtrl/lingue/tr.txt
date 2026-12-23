@@ -1,0 +1,1133 @@
+# IP-TRX-CTRL - Türkçe (tr) translation of the user interface. UTF-8. Same method as YA-NEC.
+# One entry per line: <Italian key><TAB><translation>. Keys are listed in chiavi.txt (same folder).
+# In both columns the two characters \n mean a line break. Keep the placeholders {MYCALL}, {CALL}, {NR}, {RST}.
+# Keys that start or end with a space or punctuation are pieces of longer sentences: keep those spaces.
+# Lines starting with # are comments. Missing entries are shown in English.
+\n\nIn alternativa: attivare UPnP sul router principale, mettere in DMZ il PC 	\n\nAlternatif olarak: ana yönlendiricide UPnP'yi aç, bu bilgisayarı DMZ'ye koy 
+\n\nPorte da aprire sul router principale verso questo PC (	\n\nAna yönlendiricide bu bilgisayara yönlendirilecek portlar (
+\n\nQueste porte cambiano a ogni avvio: per inoltrarle a mano scegline due fisse in Impostazioni › PORTE APERTE SUL ROUTER.	\n\nBu portlar her başlatmada değişir: elle yönlendirmek için Ayarlar › YÖNLENDİRİCİDE AÇIK PORTLAR bölümünden iki sabit port seç.
+\n\nSono le porte che hai scelto: controlla che l'inoltro sul router punti a questo PC.	\n\nBunlar senin seçtiğin portlar: yönlendiricideki yönlendirmenin bu bilgisayarı gösterdiğini kontrol et.
+\nIP pubblico 	\nGenel IP 
+\nRete di questo PC: 	\nBu bilgisayarın ağı: 
+  (si gestisce nelle Impostazioni)	  (Ayarlar'dan yönetilir)
+  HELLO cifrato	  şifreli HELLO
+  · in coda: 	  · sırada: 
+ (aperte anche con UPnP)	 (UPnP ile de açıldı)
+ (atteso: il server ha verificato che da internet non si entra)	 (beklenen: sunucu internetten kimsenin giremediğini kontrol etti)
+ (funziona con DMZ, inoltro manuale sul router o sulla stessa rete locale)	 (DMZ, yönlendiricide elle yönlendirme veya aynı yerel ağ ile çalışır)
+ (inoltro manuale sul router)	 (yönlendiricide elle yönlendirme)
+ (molti router non permettono di rientrare dal proprio IP pubblico)	 (birçok yönlendirici kendi genel IP'si üzerinden geri girmeye izin vermez)
+ (normale se questo PC non è sulla rete di casa del server)	 (bu bilgisayar sunucunun ev ağında değilse normaldir)
+ (pedale / tasto) non apribile: 	 (pedal / anahtar) açılamıyor: 
+ (porta del PC 	 (bilgisayarın portu 
+ (prima 	 (önce 
+ (protocollo 	 (protokol 
+ (questa è la 	 (bu 
+ (serve DMZ o inoltro manuale)	 (DMZ veya elle yönlendirme gerekir)
+ (soglia di blocco 	 (engelleme eşiği 
+ (sorgente 	 (kaynak 
+ (spesso è l'IP condiviso dell'operatore, CGNAT).	 (genellikle sağlayıcının paylaşımlı IP'si, CGNAT).
+ (tentativo 	 (deneme 
+ (una porta nuova per lato a ogni giro)…	 (her turda iki tarafta da yeni port)…
+ (vale in rete locale, con DMZ o inoltro manuale)	 (yerel ağda, DMZ veya elle yönlendirmeyle geçerli)
+ (vale in rete locale, con DMZ o inoltro manuale; da fuori serve il collegamento inverso)	 (yerel ağda, DMZ veya elle yönlendirmeyle geçerli; dışarıdan ters bağlantı gerekir)
+ aperta sul router	 yönlendiricide açık
+ aperta sul router con 	 yönlendiricide şununla açık: 
+ aperta sul router verso la porta 	 yönlendiricide şu porta açık: 
+ broker ok	 broker OK
+ broker. Impronta del certificato: 	 broker. Sertifika parmak izi: 
+ caratteri, come nel menu della radio (Icom Network User 16, Kenwood KNS 32).	 karakter, telsizin menüsündeki gibi (Icom Network User 16, Kenwood KNS 32).
+ CAT tramite rigctld con il modello Hamlib scelto sopra (vuoto: quello della radio riconosciuta). Salva, riapri le Impostazioni e come scheda audio del server scegli «	 Yukarıda seçilen Hamlib modeliyle rigctld üzerinden CAT (boş: tanınan telsizinki). Kaydet, Ayarlar'ı yeniden aç ve sunucunun ses kartı olarak şunu seç: «
+ cavi virtuali: usa un cavo per direzione.	 sanal kablolar: her yön için bir kablo kullan.
+ chiede di invertire i ruoli. Accetti?	 rol değişimi istiyor. Kabul ediyor musun?
+ chiusa sul router	 yönlendiricide kapalı
+ cifre, o 	 haneli veya 
+ client abbinati	 eşleştirilmiş istemciler
+ collegato	 bağlandı
+ collegato con TLS (certificato verificato)	 TLS ile bağlandı (sertifika doğrulandı)
+ collegato, attendo lo stato della radio	 bağlandı, telsizin durumunu bekliyorum
+ con 	 ile 
+ con il protocollo UDP di WSJT-X (GridTracker, JTAlert, Log4OM, N1MM…). Si cambia in Impostazioni › REGISTRO DEI QSO.	 WSJT-X UDP protokolüyle (GridTracker, JTAlert, Log4OM, N1MM…). Ayarlar › QSO KAYDI bölümünden değiştirilir.
+ con passo 	 adımıyla 
+ dal server (sparisce per tutti i client)?	 sunucudan (tüm istemciler için kaybolur)?
+ del client	 istemcinin
+ del PC	 bilgisayarın
+ del server precedente, salto	 önceki sunucunun, atlıyorum
+ diverso da quello visto da internet: CGNAT o doppio NAT	 internetten görülenden farklı: CGNAT veya çift NAT
+ e altri 	 ve diğerleri 
+ e fermato messaggi WAV e CW: la radio non trasmette finché non sblocchi.\n\n	 ve WAV mesajlarını ve CW'yi durdurdum: kilidi açana kadar telsiz yayın yapmaz.\n\n
+ e viene scollegato subito	 ve hemen bağlantıyı keser
+ giri né il server né il client hanno aperto una porta raggiungibile	 tur boyunca ne sunucu ne istemci erişilebilir bir port açtı
+ Hz, ricampionato a 	 Hz, şuna yeniden örneklendi: 
+ Il CAT passa da rigctld con il modello Hamlib della radio (scelto qui o riconosciuto dall'indirizzo CI-V), l'audio della radio arriva al microfono e all'altoparlante di questo PC, PTT e CW via CAT, panadapter dallo scopio della radio. La password resta cifrata su questo PC.	 CAT, telsizin Hamlib modeliyle (burada seçilen veya CI-V adresinden tanınan) rigctld üzerinden gider, telsizin sesi bu bilgisayarın mikrofonuna ve hoparlörüne gelir, PTT ve CW CAT ile, panadapter telsizin ekranından. Parola bu bilgisayarda şifreli kalır.
+ in 10 minuti, ultimo: 	 10 dakikada, son: 
+ in rete (	 ağda (
+ in uso	 kullanımda
+ kHz (torna all'ultima frequenza usata sulla banda)	 kHz (bantta en son kullanılan frekansa döner)
+ NON aperta sul router	 yönlendiricide açık DEĞİL
+ non apribile o chiusa: 	 açılamıyor veya kapalı: 
+ non apribile: 	 açılamıyor: 
+ non raggiungibile da internet: provo la successiva	 internetten erişilemiyor: sonrakini deniyorum
+ non raggiungibile: 	 erişilemiyor: 
+ non riuscita: 	 başarısız: 
+ non riuscito: 	 başarısız: 
+ non è raggiungibile da internet; la tengo per la rete locale	 internetten erişilemiyor; yerel ağ için tutuyorum
+ occupata (	 meşgul (
+ per il codice fisso del server.	 sunucunun sabit koduna.
+ perso dopo 12 tentativi	 12 denemeden sonra kayboldu
+ programma/i collegato/i	 program bağlı
+ pronta	 hazır
+ QSO. Il file ADIF va bene per LoTW (TQSL), QRZ, Club Log e gli altri programmi di log.	 QSO. ADIF dosyası LoTW (TQSL), QRZ, Club Log ve diğer kayıt programları için uygundur.
+ Ricorda di aggiornare anche l'altro PC.	 Diğer bilgisayarı da güncellemeyi unutma.
+ rifiutata dal router (	 yönlendirici reddetti (
+ s): ho tolto il PTT. Rilascialo e premilo di nuovo per trasmettere ancora.	 sn): PTT'yi bıraktım. Tekrar yayın yapmak için bırak ve yeniden bas.
+ sulla porta del CAT: lo comanda rigctld	 CAT portunda: rigctld yönetiyor
+ tasti già usati da altri programmi	 tuşlar zaten başka programlarca kullanılıyor
+ tasti non registrati	 tuşlar kayıtlı değil
+ TCP (controllo)	 TCP (kontrol)
+ TCP (controllo)\n• 	 TCP (kontrol)\n• 
+ TCP e UDP (audio)	 TCP ve UDP (ses)
+ tentativi	 deneme
+ usa la 	 kullanıyor 
+ usa la versione 	 şu sürümü kullanıyor: 
+ usa una versione precedente alla 0.2.3: funziona, ma non dice la sua versione. 	 0.2.3'ten eski bir sürüm kullanıyor: çalışır ama sürümünü bildirmez. 
+ · abbinato il 	 · eşleştirdi 
+ · aperte con PCP	 · PCP ile açıldı
+ · ascoltano 	 · dinleyici: 
+ · audio cifrato AES-256	 · AES-256 şifreli ses
+ · audio LPCM 16 bit a 	 · LPCM ses 16 bit, 
+ · client del server di 	 · sunucunun istemcisi, şurada: 
+ · client diretto alla radio 	 · telsizin doğrudan istemcisi 
+ · Codice di accesso: 	 · Parola: 
+ · coincide	 · eşleşiyor
+ · COLLEGAMENTO DIRETTO	 · DOĞRUDAN BAĞLANTI
+ · collegamento diretto	 · doğrudan bağlantı
+ · collegamento inverso sulla porta 	 · şu portta ters bağlantı: 
+ · collegamento inverso sulle porte del client 	 · istemcinin portlarında ters bağlantı 
+ · COLLEGATO ORA	 · ŞU AN BAĞLI
+ · compatibili	 · uyumlu
+ · controllato ogni 60 s	 · her 60 sn'de kontrol edilir
+ · da internet NON raggiungibili: controlla l'inoltro sul router verso 	 · internetten erişilemiyor: yönlendiricideki yönlendirmeyi kontrol et: 
+ · dal programma: 	 · programdan: 
+ · dalla sua rete escono solo le porte 	 · ağından yalnızca şu portlar çıkıyor: 
+ · Esc interrompe	 · Esc durdurur
+ · frequenze RX 	 · RX frekansları 
+ · in ascolto: 	 · dinliyor: 
+ · IN USO	 · KULLANIMDA
+ · indirizzo 	 · adres 
+ · IP esterno 	 · dış IP 
+ · IP esterno dichiarato dal router: 	 · yönlendiricinin bildirdiği dış IP: 
+ · la sua rete fa uscire solo le porte 	 · ağı yalnızca şu portları dışarı bırakıyor: 
+ · le comunico al broker MQTT	 · MQTT broker'a bildiriyorum
+ · massimo 	 · en fazla 
+ · modello non riconosciuto	 · model tanınmadı
+ · NON coincide con quello del router: probabile CGNAT o doppio NAT	 · yönlendiricininkiyle eşleşmiyor: muhtemelen CGNAT veya çift NAT
+ · offset: passo 	 · kaydırma: adım 
+ · PCP non riuscito: firewall IPv6 da aprire a mano	 · PCP başarısız: IPv6 güvenlik duvarı elle açılmalı
+ · porte 	 · portlar 
+ · porte NON raggiungibili da internet	 · internetten erişilemeyen portlar
+ · profilo 	 · profil 
+ · QSO iniziato alle 	 · QSO başlangıcı: 
+ · raggiungibili da internet	 · internetten erişilebilir
+ · rete locale 	 · yerel ağ 
+ · server: la radio è collegata qui · audio cifrato AES-256	 · sunucu: telsiz burada bağlı · AES-256 şifreli ses
+ · SOLO ASCOLTO	 · YALNIZCA DİNLEME
+ · tu sei in solo ascolto	 · yalnızca dinliyorsun
+ · uguale a quello del server: siete sulla stessa rete, provo prima la rete locale	 · sunucununkiyle aynı: aynı ağdasınız, önce yerel ağı deniyorum
+ · ultimo uso 	 · en son kullanılan 
+ · verifica da internet: 	 · internetten kontrol: 
+ · versione 	 · sürüm 
+ è aperta sul router ma non è raggiungibile da internet: la chiudo e ne provo un'altra (	 yönlendiricide açık ama internetten erişilemiyor: kapatıp başka birini deniyorum (
+ è chiusa)	 kapalı)
+ è pronta: si installa da sola e il programma si riavvia appena finisce la sessione.	 hazır: kendiliğinden kurulacak ve oturum biter bitmez program yeniden başlayacak.
+ è raggiungibile da internet	 internetten erişilebilir
+ è raggiungibile: ora è la porta di controllo del server (la 	 erişilebilir: artık sunucunun kontrol portu (port 
+ → il PC server scarta le connessioni: quasi certamente il firewall di Windows sul server (Impostazioni › Rete › «Consenti nel firewall»)	 → sunucu bilgisayarı bağlantıları reddediyor: neredeyse kesin sunucudaki Windows Güvenlik Duvarı (Ayarlar › Ağ › «Güvenlik duvarında izin ver»)
+(file assente)\n	(dosya eksik)\n
+(nessuna radio)	(telsiz yok)
+(nessuna)	(yok)
+(non leggibile: 	(okunamıyor: 
+(protezione disattivata 	(koruma kapalı 
+(stessa porta del CAT)	(CAT ile aynı port)
+(stessa porta del PTT)	(PTT ile aynı port)
+(… solo l'ultima parte: 	(… yalnızca son kısım: 
+) al tentativo 	) şu denemede: 
+) non è scrivibile con il tuo utente: installa la versione nuova a mano	) kullanıcın için yazılabilir değil: yeni sürümü elle kur
+) · Ctrl+Alt+F1..F8 da altri programmi · Esc interrompe	) · diğer programlardan Ctrl+Alt+F1..F8 · Esc durdurur
+) · IP esterno 	) · dış IP 
+) · le comunico al broker MQTT	) · MQTT broker'a bildiriyorum
+) · senza server	) · sunucusuz
+), non dal router principale: non lo considero	), ana yönlendiriciden değil: yok sayıyorum
+), non il router che porta a internet: le porte aperte lì non arrivano da fuori. Cerco un altro router UPnP…	), internete bakan yönlendirici değil: orada açılan portlar dışarıdan girişe izin vermez. Başka bir UPnP yönlendirici arıyorum…
+), non sul router principale	), ana yönlendiricide değil
+), questo PC la 	), bu bilgisayar 
+): abbinamenti e accessi dal browser sospesi per 15 minuti. I client già abbinati si collegano normalmente.	): eşleştirme ve tarayıcıdan erişim 15 dakika engellendi. Zaten eşleştirilmiş istemciler normal bağlanır.
+): chiudi ARCP-890 o un altro programma KNS; il CAT funziona, l'audio no	): ARCP-890'ı veya başka bir KNS programını kapat; CAT çalışıyor, ses çalışmıyor
+): chiudi l'altro programma TCI o cambia porta	): diğer TCI programını kapat veya portu değiştir
+): chiudi l'altro rigctld o cambia porta	): diğer rigctld'yi kapat veya portu değiştir
+): la trasmissione remota è bloccata per 	): uzaktan yayın şu süre engelli: 
+): le chiedo al router come porte esterne	): yönlendiriciden bunları dış port olarak istiyorum
+): nessuna risposta	): yanıt yok
+): restano quelle di prima.	): öncekiler kalır.
+): se è una VPN, spegnila e riavvia il programma.	): bir VPN ise kapat ve programı yeniden başlat.
+): visto come 	): şöyle görünüyor: 
+, audio TCP e UDP 	, ses TCP ve UDP 
+, audio TCP/UDP 	, ses TCP/UDP 
+, audio UDP 	, ses UDP 
+, da −50 a +50 kHz, rotella del mouse = un passo	, −50 ile +50 kHz arası, fare tekerleği = bir adım
+, di altre sessioni 	, diğer oturumlardan 
+, doppioni 	, yinelenenler 
+, identificativo 	, ID 
+, in ritardo 	, gecikenler 
+, internet non raggiungibile)	, internete erişilemiyor)
+, inviati 	, gönderildi 
+, oppure attivare UPnP sul router del client (allora apre le porte il client).\n\nDalla stessa rete locale il collegamento funziona comunque.	, veya istemcinin yönlendiricisinde UPnP'yi aç (o zaman portları istemci açar).\n\nAynı yerel ağdan bağlantı yine de çalışır.
+, pronto 	, hazır 
+, PTT spostato su 	, PTT şuraya taşındı: 
+, verso questo PC 	, bu bilgisayara 
+. Attiva l'UPnP sul router principale (di solito 192.168.1.1 o 192.168.0.1), oppure scegli due porte in Impostazioni › PORTE APERTE SUL ROUTER e inoltrale a mano	. Ana yönlendiricide UPnP'yi aç (genellikle 192.168.1.1 veya 192.168.0.1) veya Ayarlar › YÖNLENDİRİCİDE AÇIK PORTLAR bölümünden iki port seçip elle yönlendir
+. Clic sulla barra del ROS per sbloccare.	. Kilidi açmak için SWR çubuğuna tıkla.
+. Indirizzi: 	. Adresler: 
+. Per farlo rientrare servirà un nuovo abbinamento.	. Tekrar içeri almak için yeni bir eşleştirme gerekir.
+. Pubblicati su 	. Yayın tarihi: 
+. Quando si scollega, il primo che si ricollega prende la radio.	. Bağlantısı kesildiğinde telsizi yeniden ilk bağlanan alır.
+. Riprovo da solo tra 30 secondi.	. 30 saniye sonra kendim tekrar deneyeceğim.
+. Riprovo più tardi, oppure scaricalo dalla pagina.	. Daha sonra tekrar deneyeceğim veya sayfadan indir.
+. Scaricala dalla pagina delle release.	. Sürümler sayfasından indir.
+. Tabella delle versioni compatibili: Aiuto › Versioni compatibili.	. Uyumlu sürümler tablosu: Yardım › Uyumlu sürümler.
+/2 senza risposta, riprovo	/2 yanıtsız, tekrar deniyorum
+/3: router non trovato (	/3: yönlendirici bulunamadı (
+0,1 kHz in CW	CW'de 0,1 kHz
+0.2.2 o precedente	0.2.2 veya daha eski
+1 kHz in fonia	fonide 1 kHz
+: aggiunto ai candidati	: adaylara eklendi
+: avvio…	: başlıyor…
+: c'è un operatore alla radio. Clic qui per togliere il blocco.	: telsizin başında bir operatör var. Engeli kaldırmak için buraya tıkla.
+: chiusura non riuscita (	: kapatma başarısız (
+: doppio NAT (davanti c'è un altro router)	: çift NAT (önde bir yönlendirici daha var)
+: funziona, ma mancano alcune funzioni nuove. Conviene aggiornarlo alla 	: çalışıyor ama bazı yeni özellikler eksik. Şuna güncellemek daha iyi: 
+: già usata da un altro programma di questo PC, torno alle porte automatiche	: bu bilgisayarda zaten başka bir program kullanıyor, otomatik portlara dönüyorum
+: il programma può aprire da solo le porte. IP esterno dichiarato dal router: 	: program portları kendisi açabilir. Yönlendiricinin bildirdiği dış IP: 
+: il router non apre porte, uso la porta del PC 	: yönlendirici port açmıyor, bilgisayarın portunu kullanıyorum 
+: il router non risponde	: yönlendirici yanıt vermiyor
+: il router rifiuta tutte le porte	: yönlendirici tüm portları reddediyor
+: IP condiviso dell'operatore (CGNAT)	: sağlayıcının paylaşımlı IP'si (CGNAT)
+: la porta 	: port 
+: macro vuota (usa il pulsante Macro…)	: boş makro (Makro… düğmesini kullan)
+: nessun dato della cascata (controlla porta, velocità, indirizzo e che la porta sia impostata come CI-V)	: şelale verisi yok (portu, hızı, adresi ve portun CI-V olarak ayarlandığını kontrol et)
+: nessun dato della cascata, la riaccendo	: şelale verisi yok, yeniden açıyorum
+: nessun file assegnato (usa il pulsante File WAV…)	: atanmış dosya yok (WAV dosyaları… düğmesini kullan)
+: nessun router UPnP, porta non aperta	: UPnP yönlendirici yok, port açılmadı
+: nessuna in questo momento. Scegli due porte qui sopra (per esempio 47001 e 47002) e inoltrale sul router verso 	: şimdilik yok. Yukarıdan iki port seç (örneğin 47001 ve 47002) ve yönlendiricide şuraya yönlendir: 
+: nessuna porta aperta dopo 	: şundan sonra hiçbir port açılmadı: 
+: nome non risolto	: ad çözümlenemiyor
+: non disponibile con questa radio (o non ancora letto)	: bu telsizle kullanılamaz (veya henüz okunmadı)
+: panadapter in rete non ancora disponibile	: ağ panadapter'ı henüz kullanılamıyor
+: porta 	: port 
+: porta esterna 	: dış port 
+: porta TCP 	: TCP portu 
+: porta UDP 	: UDP portu 
+: propongo le mie porte	: kendi portlarımı öneriyorum
+: provo con 	: deniyorum 
+: provo una sola porta (le altre sarebbero bloccate allo stesso modo)	: yalnızca bir port deniyorum (diğerleri de aynı şekilde engellenirdi)
+: riconosciuta come 	: şöyle tanındı: 
+: rilascia il PTT e riprova.	: PTT'yi bırak ve tekrar dene.
+: ripetitore o nodo mesh in modo router, decoder, router in cascata), 	: yönlendirici modunda tekrarlayıcı veya mesh düğümü, kod çözücü, art arda yönlendiriciler), 
+: ripetitore, nodo mesh, decoder o router in cascata), quindi le porte non sono state aperte sul router giusto.	: tekrarlayıcı, mesh düğümü, kod çözücü veya art arda yönlendirici), bu yüzden portlar doğru yönlendiricide açılmadı.
+: riprovo le porte	: portları tekrar deniyorum
+: router senza UPnP, provo la porta locale 	: UPnP'siz yönlendirici, yerel portu deniyorum 
+: router senza UPnP, uso la porta del PC 	: UPnP'siz yönlendirici, bilgisayarın portunu kullanıyorum 
+: se il client non entra, si passa al ciclo delle porte con il collegamento inverso	: istemci giremezse ters bağlantılı port döngüsüne geçilir
+: serve UPnP, DMZ o un inoltro manuale sul router di questo PC, oppure i due PC sulla stessa rete	: bu bilgisayarın yönlendiricisinde UPnP, DMZ veya elle yönlendirme ya da iki bilgisayarın aynı ağda olması gerekir
+: stesso indirizzo 	: aynı adres 
+; le porte IPv6 vanno aperte a mano nel router (firewall IPv6)	; IPv6 portları yönlendiricide elle açılmalı (IPv6 güvenlik duvarı)
+a cono (mappatura stabile)	koni (kararlı atama)
+Abbina	Eşleştir
+Abbina un altro server	Başka bir sunucu eşleştir
+Abbina un altro server; quelli già abbinati restano nell'elenco	Başka bir sunucu eşleştir; zaten eşleştirilmişler listede kalır
+Abbina un nuovo client	Yeni istemci eşleştir
+Abbinamento	Eşleştirme
+ABBINAMENTO (una sola volta per server)\nIl server mostra un NUMERO DI 10 CIFRE (es. 482 913 0571), valido 10 minuti e una sola volta: il client lo scrive\ne preme «Abbina». Il numero non contiene l'indirizzo del server: il client lo riceve cifrato (AES-256-GCM) dal\nbroker MQTT, quindi per abbinare serve almeno un broker raggiungibile. Il calcolo della chiave dal numero è\nvolutamente lento (qualche secondo sul client) e cambia ogni 10 minuti: provare tutti i numeri non serve.\nLa finestra mostra il dialogo con i broker MQTT e con il server: ▶ inviato, ◀ ricevuto, ✗ errore, ✓ completato.\n«Copia registro» mette il testo negli appunti.\nSERVER ABBINATI (client): ogni server abbinato resta in un elenco con la sua chiave. Nel riquadro del server della\nfinestra principale si sceglie a quale collegarsi (uno solo per volta: scegliendone un altro il collegamento in\ncorso si chiude); «Abbina nuovo…» aggiunge un server. In Impostazioni › Abbinamento si rinomina o si toglie un\nserver.\nCLIENT ABBINATI (server): anche il server tiene un elenco di client, ognuno con la sua chiave; un abbinamento nuovo\nnon toglie gli altri. Si collega un client per volta: un secondo client trova «server occupato» con il nominativo\ndi chi opera e riprova da solo ogni 30 secondi. In Impostazioni › Abbinamento si rinomina un client o gli si\ntoglie l'accesso (chiave cancellata, scollegato subito se è collegato).\nCODICE FISSO DEL SERVER: opzione delle Impostazioni (disattivata all'installazione). Un codice di 12 cifre che vale\nfinché non lo cambi: chi lo riceve si abbina quando vuole, scrivendolo al posto del numero. Comodo ma meno sicuro\ndel numero temporaneo: dallo solo a persone fidate e cambialo se è circolato troppo. Cambiarlo non toglie\nl'accesso ai client già abbinati.\nINDIRIZZI CIFRATI: l'indirizzo IP del server passa solo cifrato sui broker MQTT (abbinamento e riconnessioni) e\nnei codici di riserva; i nomi dei canali MQTT sono impronte che non rivelano nulla.	EŞLEŞTİRME (her sunucu için yalnızca bir kez)\nSunucu 10 HANELİ BİR NUMARA gösterir (ör. 482 913 0571), 10 dakika ve yalnızca bir kez geçerli: istemci bunu yazar\nve «Eşleştir»e basar. Numara sunucunun adresini içermez: istemci adresi MQTT broker'dan şifreli (AES-256-GCM) olarak\nalır, bu yüzden eşleştirme için en az bir erişilebilir broker gerekir. Anahtarın numaradan hesaplanması\nbilerek yavaştır (istemcide birkaç saniye) ve her 10 dakikada değişir: tüm numaraları denemek işe yaramaz.\nPencere MQTT broker'larla ve sunucuyla diyaloğu gösterir: ▶ gönderildi, ◀ alındı, ✗ hata, ✓ tamam.\n«Kaydı kopyala» metni panoya koyar.\nEŞLEŞTİRİLMİŞ SUNUCULAR (istemci): eşleştirilen her sunucu kendi anahtarıyla bir listede kalır. Ana pencerenin\nsunucu alanında hangisine bağlanacağını seçersin (bir seferde biri: başka birini seçmek mevcut\nbağlantıyı kapatır); «Yeni eşleştir…» sunucu ekler. Ayarlar › Eşleştirme bölümünden sunucu yeniden adlandırılır veya\nkaldırılır.\nEŞLEŞTİRİLMİŞ İSTEMCİLER (sunucu): sunucunun da her biri kendi anahtarına sahip bir istemci listesi var; yeni bir eşleştirme\ndiğerlerini kaldırmaz. Bir seferde bir istemci bağlanır: başka bir istemci, kullanan kişinin çağrı işaretiyle «sunucu meşgul»\nalır ve her 30 saniyede kendisi tekrar dener. Ayarlar › Eşleştirme bölümünden istemci yeniden adlandırılır veya\nerişimi kaldırılır (anahtar silinir, bağlıysa hemen bağlantısı kesilir).\nSUNUCUNUN SABİT KODU: Ayarlar'da bir seçenek (kurulumda kapalı). 12 haneli bir kod,\nsen değiştirene kadar geçerli: kim alırsa numara yerine bunu yazarak istediği zaman eşleştirir. Pratik ama geçici numaradan\ndaha az güvenli: yalnızca güvendiğin kişilere ver ve çok yayıldıysa değiştir. Değiştirmek, zaten eşleştirilmiş\nistemcilerin erişimini kaldırmaz.\nŞİFRELİ ADRESLER: sunucunun IP adresi MQTT broker'lar üzerinden yalnızca şifreli geçer (eşleştirme ve yeniden bağlanmalar) ve\nyedek kodlarda; MQTT kanal adları hiçbir şey açığa çıkarmayan parmak izleridir.
+Abbinamento completato. Da ora il collegamento è automatico.	Eşleştirme tamamlandı. Bundan sonra bağlantı otomatik kurulur.
+Abbinamento completato: il client è stato aggiunto all'elenco. Da ora il collegamento è automatico.	Eşleştirme tamamlandı: istemci listeye eklendi. Bundan sonra bağlantı otomatik kurulur.
+Abbinamento con l'altro PC	Diğer bilgisayarla eşleştirme
+abbinamento da 	şuradan eşleştirme: 
+ABBINAMENTO E REGISTRI	EŞLEŞTİRME VE KAYITLAR
+Abbinamento in corso…	Eşleştirme sürüyor…
+Abbinamento non riuscito dopo il ciclo delle porte (vedi il registro).	Port döngüsünden sonra eşleştirme başarısız oldu (kayda bak).
+abbinamento precedente	önceki eşleştirme
+Abbina…	Eşleştir…
+ACCESSO DAL BROWSER	TARAYICIDAN ERİŞİM
+ACCESSO DAL BROWSER (SERVER)	TARAYICIDAN ERİŞİM (SUNUCU)
+ACCESSO DAL BROWSER (server, dalla 0.3.1)\nImpostazioni › Accesso dal browser: il server serve una pagina HTTPS (porta 8443) per telefono, tablet e PC, senza\ninstallare niente. Si entra con il codice fisso del server: il codice non passa in rete (sfida e risposta).\nLa pagina «Trova il server» (Impostazioni › «Salva la pagina…», da tenere come file sul telefono o sul PC) chiede\nl'indirizzo ai broker MQTT con il codice fisso: arriva cifrato insieme all'impronta del certificato. Prova prima\nla VPN, poi la rete di casa, poi l'IP pubblico. Da fuori casa serve una VPN (Tailscale, WireGuard…) o la porta\naperta sul router; dietro CGNAT solo la VPN. La prima volta il browser avvisa del certificato fatto dal server:\nsi confronta l'impronta e si accetta (iPhone: si installa il certificato come profilo). Il browser compare\nnell'elenco dei client come «Browser»: lì si sceglie se può trasmettere. Un operatore per volta, come sempre.	TARAYICIDAN ERİŞİM (sunucu, 0.3.1'den beri)\nAyarlar › Tarayıcıdan erişim: sunucu telefon, tablet ve bilgisayar için bir HTTPS sayfası (port 8443) sunar, hiçbir şey\nkurmadan. Sunucunun sabit koduyla girilir: kod ağdan geçmez (sınama ve yanıt).\n«Sunucuyu bul» sayfası (Ayarlar › «Sayfayı kaydet…», telefonda veya bilgisayarda dosya olarak saklanır) sabit kodla\nMQTT broker'lardan adresi ister: sertifika parmak iziyle birlikte şifreli gelir. Önce\nVPN'i, sonra ev ağını, sonra genel IP'yi dener. Evin dışında VPN (Tailscale, WireGuard…) veya yönlendiricide\naçık port gerekir; CGNAT arkasında yalnızca VPN. İlk seferde tarayıcı sunucunun oluşturduğu sertifika hakkında uyarır:\nparmak izini karşılaştır ve kabul et (iPhone: sertifikayı profil olarak kur). Tarayıcı\nistemci listesinde «Tarayıcı» olarak görünür: orada yayın yapıp yapamayacağını seçersin. Her zamanki gibi bir seferde bir operatör.
+Accesso dal browser: pagina web HTTPS della stazione (si entra con il codice fisso)	Tarayıcıdan erişim: istasyonun HTTPS web sayfası (sabit kodla giriş)
+accesso rifiutato (nome utente o password): riprovo	erişim reddedildi (kullanıcı adı veya parola): tekrar deniyorum
+accesso rifiutato dalla radio (sessione precedente ancora aperta?): mi ricollego	telsiz erişimi reddetti (önceki oturum hâlâ açık mı?): yeniden bağlanıyorum
+accesso rifiutato, riprovo come 	erişim reddedildi, şu olarak tekrar deniyorum: 
+accesso riuscito	erişim verildi
+Accetta nuovi client con il codice fisso del server	Sunucunun sabit koduyla yeni istemcileri kabul et
+AGC: veloce, medio, lento	AGC: hızlı, orta, yavaş
+Aggiorna adesso	Şimdi güncelle
+AGGIORNAMENTI AUTOMATICI (dalla 0.3.2)\nSe la release è più nuova, il programma scarica il pacchetto adatto a questo PC, ne controlla dimensione e impronta\nSHA-256 e si riavvia nella versione nuova, solo quando non c'è una sessione in corso e non si trasmette: con la\nsessione aperta la versione nuova resta pronta e si installa appena finisce. Il server riparte da solo con le stesse\nimpostazioni; impostazioni, chiavi, abbinamenti e registri non si toccano.\nSi aggiornano da soli: Setup e zip di Windows, tar.gz portatili (Linux, Raspberry Pi, Alpine), AppImage,\nIP-TRX-CTRL.app sul Mac (in Applicazioni o in un'altra cartella scrivibile).\nNON si aggiornano da soli i pacchetti di sistema .deb, .rpm, Arch e Slackware (installati da root in /opt): compare\nsolo la riga della versione nuova; si installa il pacchetto nuovo con lo stesso comando della prima volta.\nCon gli aggiornamenti automatici spenti (Impostazioni › Finestra principale) resta la riga in alto con «Aggiorna\nadesso». La 0.3.0 e la 0.3.1 non si aggiornano da sole: la 0.3.2 si installa a mano una volta.	OTOMATİK GÜNCELLEMELER (0.3.2'den beri)\nSürüm daha yeniyse program bu bilgisayara uygun paketi indirir, boyutu ve SHA-256\nparmak izini kontrol eder ve yalnızca devam eden oturum ve yayın yokken yeni sürümde yeniden başlar:\noturum açıkken yeni sürüm hazır bekler ve oturum biter bitmez kurulur. Sunucu aynı ayarlarla kendiliğinden\nyeniden başlar; ayarlar, anahtarlar, eşleştirmeler ve kayıtlara dokunulmaz.\nKendiliğinden güncellenir: Windows Setup ve zip, taşınabilir tar.gz (Linux, Raspberry Pi, Alpine), AppImage,\nMac'te IP-TRX-CTRL.app (Uygulamalar'da veya başka yazılabilir bir klasörde).\nKendiliğinden GÜNCELLENMEZ: .deb, .rpm, Arch ve Slackware sistem paketleri (root tarafından /opt'a kurulmuş): yalnızca\nyeni sürüm satırı görünür; yeni paket ilk seferdeki komutla kurulur.\nOtomatik güncellemeler kapalıyken (Ayarlar › Ana pencere) üstte «Şimdi\ngüncelle» satırı kalır. 0.3.0 ve 0.3.1 kendiliğinden güncellenmez: 0.3.2 bir kez elle kurulur.
+Aggiornamenti automatici non disponibili su questo PC: 	Bu bilgisayarda otomatik güncellemeler kullanılamaz: 
+Aggiornamenti automatici: scarica e installa da solo la versione nuova e riavvia il programma, solo quando non c'è una sessione in corso e non si trasmette	Otomatik güncellemeler: yeni sürümü kendisi indirip kurar ve yalnızca devam eden oturum ve yayın yokken programı yeniden başlatır
+aggiornamento	güncelleme
+Aggiornamento a 	Şuna güncelleme: 
+alcune porte risultavano raggiungibili ma la connessione non è riuscita: controlla il firewall di Windows su entrambi i PC	bazı portlara erişilebildi ama bağlantı başarısız oldu: iki bilgisayarda da Windows Güvenlik Duvarı'nı kontrol et
+All'UPnP non risponde il router che porta a internet ma un altro apparecchio della rete (	UPnP'ye internete bakan yönlendirici değil, ağdaki başka bir cihaz yanıt veriyor (
+All'UPnP risponde un altro apparecchio della rete (	Ağdaki başka bir cihaz UPnP'ye yanıt veriyor (
+ALSA non disponibile: 	ALSA kullanılamıyor: 
+ALSA: formato 8 kHz non accettato da 	ALSA: 8 kHz biçimi şunun tarafından kabul edilmiyor: 
+ALSA: impossibile aprire 	ALSA: açılamıyor 
+Altoparlante (dalla radio)	Hoparlör (telsizden)
+Altri client e pagine web possono collegarsi in solo ascolto mentre un operatore usa la radio (fino a 8)	Bir operatör telsizi kullanırken diğer istemciler ve web sayfaları yalnızca dinleme için bağlanabilir (en fazla 8)
+amministratore	yönetici
+Anche con la barra spaziatrice	Boşluk tuşuyla da
+Annulla	İptal
+Apertura porte sul router…	Yönlendiricide portları açıyorum…
+Apri cartella dati	Veri klasörünü aç
+Apri il filtro della radio in CW	CW'de telsizin filtresini aç
+Apri la pagina	Sayfayı aç
+Apri la pagina delle segnalazioni	Hata bildirim sayfasını aç
+Apri la porta anche sul router (UPnP): accesso da internet senza VPN	Portu yönlendiricide de aç (UPnP): VPN'siz internetten erişim
+Ascolto F	Dinle F
+Attenuatore: ogni clic passa al valore successivo che la radio accetta, poi spento	Zayıflatıcı: her tıklama telsizin kabul ettiği sonraki değere geçer, sonra kapalı
+Attiva il TCI nel programma della radio (ExpertSDR: Opzioni › TCI, porta 40001 di serie; Thetis: Setup › Network › TCI). Dal TCI arrivano frequenze, modo, split, potenza, S-meter, potenza in uscita e ROS; il PTT «CAT» diventa il PTT TCI. Con l'audio TCI l'audio di ricezione e trasmissione passa dal WebSocket, senza schede né cavi.	Telsizin programında TCI'yi aç (ExpertSDR: Options › TCI, varsayılan port 40001; Thetis: Setup › Network › TCI). TCI üzerinden frekans, mod, split, güç, S-metre, çıkış gücü ve SWR gelir; «CAT» PTT'si TCI PTT'si olur. TCI sesiyle alım ve yayın sesi ses kartı ve kablo olmadan WebSocket üzerinden gider.
+Attiva il VOX: il PTT parte da solo quando parli e si rilascia dopo la tenuta. Resta attivo finché non lo spegni; alla riapertura del programma è spento. Usa la cuffia. Soglia e tenuta in Impostazioni.	VOX'u aç: konuştuğunda PTT kendiliğinden açılır ve bekleme süresinden sonra bırakılır. Sen kapatana kadar açık kalır; program yeniden açıldığında kapalıdır. Kulaklık kullan. Eşik ve bekleme Ayarlar'da.
+Attiva UPnP almeno su uno dei due router (meglio su tutti e due), controlla che il server sia acceso, poi riavvia il programma. Ogni giro è scritto nel registro sessioni.log (Impostazioni › Apri cartella dati). Guida: Aiuto › Porte e collegamento.	İki yönlendiriciden en az birinde (tercihen ikisinde) UPnP'yi aç, sunucunun açık olduğunu kontrol et, sonra programı yeniden başlat. Her tur sessioni.log kaydına yazılır (Ayarlar › Veri klasörünü aç). Kılavuz: Yardım › Portlar ve bağlantı.
+attivo	etkin
+Attivo sulla porta 	Şu portta etkin: 
+AUDIO\nSempre 8 kHz, 16 bit mono, cifrato AES-256-GCM.	SES\nHer zaman 8 kHz, 16 bit mono, AES-256-GCM ile şifreli.
+Audio (TCP e UDP)	Ses (TCP ve UDP)
+Audio dal client · verso la radio	İstemciden ses · telsize
+Audio dal programma (il programma lo usa come USCITA)	Programdan ses (program bunu ÇIKIŞ olarak kullanır)
+Audio della radio via TCI (niente schede audio né cavi virtuali sul server)	TCI üzerinden telsizin sesi (sunucuda ses kartı veya sanal kablo yok)
+Audio della radio · verso il client	Telsizin sesi · istemciye
+AUDIO OPUS (dalla 0.3.6)\nTra due programmi 0.3.6 o successivi l'audio viaggia compresso con Opus (16 kbit/s, voce a 8 kHz) invece che PCM:\nmeno banda, correzione degli errori (FEC) e riempimento dei buchi quando un pacchetto si perde. Con versioni\nprecedenti e con la pagina web resta PCM a 8 kHz; non c'è niente da impostare.	OPUS SES (0.3.6'dan beri)\n0.3.6 veya daha yeni iki program arasında ses PCM yerine Opus ile sıkıştırılmış gider (16 kbit/s, 8 kHz'de ses):\ndaha az bant genişliği, hata düzeltme (FEC) ve bir paket kaybolduğunda boşluk doldurma. Eski\nsürümlerle ve web sayfasıyla 8 kHz PCM kalır; ayarlanacak bir şey yok.
+Audio verso il programma (il programma lo usa come INGRESSO)	Programa ses (program bunu GİRİŞ olarak kullanır)
+AUDIO · 8 kHz, 16 bit mono · modalità condivisa	SES · 8 kHz, 16 bit mono · paylaşımlı mod
+automatico	otomatik
+Avvio…	Başlatıyorum…
+Avviso da ROS	SWR uyarısı
+BANDE, PASSO E MEMORIE (dalla 0.3.0)\nBande da 160 m a 70 cm: un clic porta all'ultima frequenza usata su quella banda. Passo di sintonia da 1 Hz a\n25 kHz con ◀ ▶ (anche la rotella sopra i pulsanti). Memorie: «Salva…» le mette in questo PC oppure sul server,\ncomuni a tutti i client; «Vai» (o doppio clic) le richiama.	BANTLAR, ADIMLAR VE HAFIZALAR (0.3.0'dan beri)\n160 m'den 70 cm'ye bantlar: bir tıklama bantta en son kullanılan frekansa götürür. 1 Hz'den\n25 kHz'e kadar ayar adımı ◀ ▶ ile (düğmelerin üzerinde fare tekerleğiyle de). Hafızalar: «Kaydet…» bunları bu bilgisayara veya sunucuya koyar,\ntüm istemciler için ortak; «Git» (veya çift tıklama) bunları çağırır.
+Benvenuto in IP-TRX-CTRL	IP-TRX-CTRL'ye hoş geldin
+Blocco da ROS	SWR engeli
+Blu	Mavi
+blu	mavi
+Boost oltre soglia %	Eşik üstü kazanç %
+Brevi note tra chi opera e chi ascolta (anche dalla pagina web): «sono sui 40 m in FT8 fino alle 16:30», «dopo il net posso prenderla io?». Restano sul server per un'ora.	Telsizi kullananla dinleyenler arasında kısa notlar (web sayfasından da): «16:30'a kadar 40 m FT8'deyim», «turdan sonra devralabilir miyim?». Sunucuda bir saat kalır.
+Broker MQTT (uno per riga, host:porta)	MQTT broker'lar (satır başına bir, host:port)
+c'è un operatore alla radio (trasmissione remota bloccata ancora 	telsizin başında bir operatör var (uzaktan yayın hâlâ şu süre engelli: 
+C'è una sessione in corso: aggiornando, il programma si riavvia e il collegamento si interrompe per qualche secondo. Aggiorno adesso?	Bir oturum sürüyor: güncellemede program yeniden başlar ve bağlantı birkaç saniye kesilir. Şimdi güncellensin mi?
+Cambia codice	Kodu değiştir
+cambio scheda…	ses kartlarını değiştiriyorum…
+Cartella	Klasör
+CAT (keyer della radio, send_morse)	CAT (telsizin manipülatörü, send_morse)
+CAT del server non disponibile	Sunucunun CAT'i kullanılamıyor
+CAT non risponde: 	CAT yanıt vermiyor: 
+CAT ok · rigctld	CAT OK · rigctld
+CAT ok · TCI	CAT OK · TCI
+CAT VIA TCI (ExpertSDR, Thetis e altri SDR)\nImpostazioni › Radio (server) › Collegamento CAT: «TCI», con indirizzo e porta del programma della radio (di serie\n127.0.0.1 e 40001). Frequenze, modo, split, potenza, S-meter, potenza in uscita e ROS arrivano dal TCI; il PTT\n«CAT» diventa il PTT TCI e il testo CW parte con il keyer del programma della radio. Con «Audio della radio via\nTCI» anche l'audio di ricezione e trasmissione passa dal TCI: niente schede audio né cavi virtuali sul server.\nI programmi digitali del client funzionano come con Hamlib. Il pitch CW non arriva dal TCI: va regolato uguale\nnel programma e nella radio.\nFonti usate per il protocollo (confrontate tra loro; dove non concordano il programma legge i dati di ogni blocco):\n- Hamlib TCI Audio Sidechannel Protocol: intestazione audio di 64 byte, formati, TX_CHRONO\n  https://raw.githubusercontent.com/jfrancis42/hamlib-tci-sidecar/HEAD/PROTOCOL.md\n- JTDX, interfaccia TCI: tipi di flusso e comandi vfo, modulation, trx, split_enable, drive\n  https://deepwiki.com/jtdx-project/jtdx/4.1-tci-transceiver-interface\n- PE5JW, panoramica del protocollo TCI: comandi audio, sensori (rx_smeter, tx_sensors) e differenze tra programmi\n  https://github.com/pe5jw/tci-protocol-overview	TCI ÜZERİNDEN CAT (ExpertSDR, Thetis ve diğer SDR'ler)\nAyarlar › Telsiz (sunucu) › CAT bağlantısı: «TCI», telsiz programının adresi ve portuyla (varsayılan\n127.0.0.1 ve 40001). Frekans, mod, split, güç, S-metre, çıkış gücü ve SWR TCI üzerinden gelir; «CAT»\nPTT'si TCI PTT'si olur ve CW metni telsiz programının manipülatörüyle çıkar. «TCI üzerinden telsizin\nsesi» ile alım ve yayın sesi de TCI üzerinden gider: sunucuda ses kartı veya sanal kablo yok.\nİstemcinin dijital programları Hamlib'deki gibi çalışır. CW tonu TCI üzerinden gelmez: programda ve telsizde\naynı şekilde ayarla.\nProtokol kaynakları (birbiriyle karşılaştırıldı; farklı oldukları yerde program her bloktaki veriyi okur):\n- Hamlib TCI Audio Sidechannel Protocol: 64 baytlık ses başlığı, biçimler, TX_CHRONO\n  https://raw.githubusercontent.com/jfrancis42/hamlib-tci-sidecar/HEAD/PROTOCOL.md\n- JTDX, TCI arayüzü: akış türleri ve vfo, modulation, trx, split_enable, drive komutları\n  https://deepwiki.com/jtdx-project/jtdx/4.1-tci-transceiver-interface\n- PE5JW, TCI protokolüne genel bakış: ses komutları, sensörler (rx_smeter, tx_sensors) ve programlar arasındaki farklar\n  https://github.com/pe5jw/tci-protocol-overview
+CAVI creato il cavo virtuale 	KABLOLAR sanal kabloyu oluşturdu 
+cavi IP-TRX-CTRL RX (il programma ascolta da «Monitor of IP-TRX-CTRL RX») e TX (il programma trasmette su «IP-TRX-CTRL TX»)	kablolar IP-TRX-CTRL RX (program «Monitor of IP-TRX-CTRL RX»den dinler) ve TX (program «IP-TRX-CTRL TX»e gönderir)
+CAVI pactl non disponibile: 	KABLOLAR pactl kullanılamıyor: 
+Cerco il server…	Sunucuyu arıyorum…
+CGNAT o doppio NAT	CGNAT veya çift NAT
+Chi ascolta sente anche l'operatore che trasmette (utile per i net; non nei modi dati e in CW)	Dinleyenler yayın yapan operatörü de duyar (turlarda faydalı; dijital modlarda ve CW'de değil)
+Chiaro	Açık
+chiaro	açık
+Chiedi al router di aprire le porte IPv6 con PCP (RFC 6887)	Yönlendiriciden PCP ile IPv6 portlarını açmasını iste (RFC 6887)
+Chiudi	Kapat
+Chiudi le Impostazioni: si apre la finestra con il numero di abbinamento per il nuovo client. I client già abbinati restano.	Ayarlar'ı kapat: yeni istemcinin eşleştirme numarasının olduğu pencere açılır. Zaten eşleştirilmiş istemciler kalır.
+Chiudi le Impostazioni: si apre la finestra per il numero del nuovo server.	Ayarlar'ı kapat: yeni sunucunun numarası için pencere açılır.
+Ci sono altre schede di rete attive (	Başka etkin ağ kartları var (
+Ciclo delle porte: giro 	Port döngüsü: tur 
+Classico	Klasik
+Clic = sintonia sul punto · rotella = un passo di sintonia · linea rossa = frequenza di ricezione, fascia chiara = filtro	Tıklama = oraya ayarla · tekerlek = bir ayar adımı · kırmızı çizgi = alım frekansı, açık bant = filtre
+Clic su un segnale nel campo del pitch = pitch su quel segnale · fuori dal pitch = finestra di decodifica in più · F1..F8 mandano le macro CW anche da questa scheda	Ton bölgesinde bir sinyale tıklama = o sinyale ton · ton dışında = ek kod çözme penceresi · F1..F8 bu sekmeden de CW makrolarını gönderir
+CLIENT\ncomando la radio da remoto	İSTEMCİ\ntelsizi uzaktan kullanıyorum
+CLIENT (OPERATORE REMOTO)	İSTEMCİ (UZAK OPERATÖR)
+Client (operatore remoto)	İstemci (uzak operatör)
+Client abbinati (ognuno con la sua chiave; si collega uno per volta, gli altri trovano il server occupato)	Eşleştirilmiş istemciler (her biri kendi anahtarıyla; bir seferde biri bağlanır, diğerleri sunucuyu meşgul bulur)
+CLIENT DIRETTO\nradio in rete (Icom, Kenwood), senza server	DOĞRUDAN İSTEMCİ\nağdaki telsiz (Icom, Kenwood), sunucusuz
+Client diretto (radio Icom o Kenwood in rete, senza server)	Doğrudan istemci (ağdaki Icom veya Kenwood telsiz, sunucusuz)
+Client diretto: dopo il riavvio apri le Impostazioni e scrivi indirizzo, utente e password della radio Icom nel riquadro «Radio Icom in rete».	Doğrudan istemci: yeniden başlattıktan sonra Ayarlar'ı aç ve «Ağdaki Icom telsiz» alanına Icom telsizin adresini, kullanıcısını ve parolasını yaz.
+codice 	kod 
+Codice accettato, mi collego…	Kod kabul edildi, bağlanıyorum…
+Codice di abbinamento errato.	Yanlış eşleştirme kodu.
+Codice di riserva: il punto d'incontro non risponde, dettalo al client	Yedek kod: buluşma noktası yanıt vermiyor, istemciye oku
+codice fisso	sabit kod
+Codice fisso del server, sempre valido: 	Sunucunun sabit kodu, her zaman geçerli: 
+Codice non valido: controlla di averlo scritto bene.	Geçersiz kod: doğru yazdığını kontrol et.
+Codice sbagliato.	Yanlış kod.
+Collegamento	Bağlantı
+collegamento a 	şuna bağlantı: 
+Collegamento CAT	CAT bağlantısı
+collegamento chiuso durante lo scambio	bağlantı değişim sırasında kapandı
+collegamento diretto	doğrudan bağlantı
+Collegamento diretto IPv6 quando entrambi i PC hanno IPv6 (passa anche il CGNAT)	İki bilgisayarda da IPv6 varsa doğrudan IPv6 bağlantısı (CGNAT'tan da geçer)
+Collegamento interrotto, riconnessione…	Bağlantı koptu, yeniden bağlanıyorum…
+Collegato	Bağlandı
+collegato a 	şuna bağlandı: 
+collegato al TS-890S 	TS-890S'e bağlandı 
+Collegato alla radio (diretto)	Telsize bağlandı (doğrudan)
+Collegato da	Şuradan bağlandı:
+Colori	Renkler
+COMANDI DELLA RADIO (dalla 0.3.0)\nNR, NB, NOTCH (notch automatico ANF), COMP (compressore della radio): acceso/spento. ATT e PRE: ogni clic passa al\nvalore successivo che la radio accetta, poi spento. AGC: veloce, medio, lento. SQL: squelch 0-100 %. Strumenti\nALC e Po accanto al ROS. Sono comandi standard di Hamlib: un pulsante grigio = la radio non lo fornisce.\nCon il CAT via TCI funzionano NR, NB, NOTCH e SQL.	TELSİZ KOMUTLARI (0.3.0'dan beri)\nNR, NB, NOTCH (otomatik notch ANF), COMP (telsizin kompresörü): açık/kapalı. ATT ve PRE: her tıklama telsizin kabul ettiği\nsonraki değere geçer, sonra kapalı. AGC: hızlı, orta, yavaş. SQL: susturucu 0-100 %. ALC ve Po\ngöstergeleri SWR'nin yanında. Bunlar standart Hamlib komutlarıdır: gri düğme = telsiz bunu sunmuyor.\nTCI üzerinden CAT ile NR, NB, NOTCH ve SQL çalışır.
+Comandi della radio (NR, NB, Notch, ATT, preamplificatore, AGC, compressore, squelch)	Telsiz komutları (NR, NB, Notch, ATT, ön yükselteç, AGC, kompresör, susturucu)
+Comando non riuscito: 	Komut başarısız: 
+Compressore 	Kompresör 
+Compressore del microfono della radio (COMP)	Telsizin mikrofon kompresörü (COMP)
+Compressore del microfono della radio (Hamlib COMP)	Telsizin mikrofon kompresörü (Hamlib COMP)
+Compressore off	Kompresör kapalı
+Con IPv6 non c'è NAT: il server ascolta anche sul suo indirizzo IPv6 con le stesse porte e il client prova prima quello. Se il router non ha PCP, le due porte vanno permesse nel firewall IPv6 del router per questo PC; altrimenti si resta su IPv4 senza perdere tempo.	IPv6 ile NAT yoktur: sunucu aynı portlarla IPv6 adresinde de dinler ve istemci önce onu dener. Yönlendiricide PCP yoksa iki portun bu bilgisayar için yönlendiricinin IPv6 güvenlik duvarında izinli olması gerekir; aksi takdirde zaman kaybı olmadan IPv4 kalır.
+Conferma di amministratore annullata: la regola del firewall non è stata aggiunta.	Yönetici onayı iptal edildi: güvenlik duvarı kuralı eklenmedi.
+connessione rifiutata (nessun programma in ascolto su quella porta)	bağlantı reddedildi (o portta dinleyen program yok)
+Connetti	Bağlan
+Consenti nel firewall di Windows	Windows Güvenlik Duvarı'nda izin ver
+Continua	Devam
+Contrasto	Kontrast
+Controlla se su GitHub c'è una versione nuova (all'avvio e ogni 6 ore)	GitHub'da yeni sürüm olup olmadığını kontrol et (başlangıçta ve her 6 saatte)
+Controllo (TCP)	Kontrol (TCP)
+Copia codice	Kodu kopyala
+Copia l'elenco	Listeyi kopyala
+Copia nominativo	Çağrı işaretini kopyala
+Copia numero	Numarayı kopyala
+Copia registro	Kaydı kopyala
+Corrispondente	Karşı istasyon
+Cosa è successo, quando, cosa ti aspettavi (facoltativo)	Ne oldu, ne zaman, ne bekliyordun (isteğe bağlı)
+CTS (contatto con RTS)	CTS (RTS ile kontak)
+CW KEYER · 8 macro di testo	CW MANİPÜLASYONU · 8 metin makrosu
+CW non trasmesso: 	CW gönderilmedi: 
+CW · cascata e decodifica	CW · şelale ve kod çözme
+Da fuori casa questo server non è raggiungibile	Bu sunucuya ev dışından erişilemiyor
+Dal browser di telefono, tablet o PC, senza installare niente. La pagina «Trova il server» (si salva qui sotto e si tiene come file) chiede l'indirizzo ai broker MQTT con il codice fisso: arriva cifrato. Da fuori casa il browser raggiunge il server con una VPN (Tailscale, WireGuard…) o con la porta aperta sul router; dietro CGNAT solo con la VPN. La prima volta il browser avvisa del certificato: si confronta l'impronta e si accetta. Sulla rete di casa la pagina si scarica anche da https://<indirizzo del server>:<porta>/trova-server.html.	Telefon, tablet veya bilgisayar tarayıcısından, hiçbir şey kurmadan. «Sunucuyu bul» sayfası (aşağıdan kaydedilir ve dosya olarak saklanır) sabit kodla MQTT broker'lardan adresi ister: şifreli gelir. Evin dışında tarayıcı sunucuya VPN (Tailscale, WireGuard…) üzerinden veya yönlendiricide açık portla ulaşır; CGNAT arkasında yalnızca VPN ile. İlk seferde tarayıcı sertifika hakkında uyarır: parmak izini karşılaştır ve kabul et. Ev ağında sayfa https://<sunucu adresi>:<port>/trova-server.html adresinden de indirilebilir.
+dal client	istemciden
+dal server	sunucudan
+Dalla pagina web non si scambiano i ruoli.	Web sayfasından rol değiştirilemez.
+dBFS · tenuta	dBFS · bekleme
+DCD (contatto con DTR)	DCD (DTR ile kontak)
+Decodifica	Kod çözme
+Decodifica · 	Kod çözme · 
+DeepCW (rete neurale)	DeepCW (sinir ağı)
+DeepCW non disponibile: 	DeepCW kullanılamıyor: 
+DeepCW: rete neurale (modello di deepcw-engine, basato su DeepCW di VE3NEA), legge il CW anche sotto il rumore; la larghezza diventa il campo della sintonia fine automatica. Classico: il decodificatore a soglia delle versioni precedenti (usa velocità e soglia).	DeepCW: sinir ağı (deepcw-engine modeli, VE3NEA'nın DeepCW'sine dayalı), CW'yi gürültünün altında bile okur; genişlik otomatik ince ayarın aralığı olur. Klasik: önceki sürümlerin eşik kod çözücüsü (hız ve eşik kullanır).
+del server	sunucunun
+Destinazione: radio remota, tramite il server (come in locale)	Hedef: uzak telsiz, sunucu üzerinden (yerel gibi)
+Detta questo numero a chi usa il client. Vale 10 minuti e una sola volta; non contiene l'indirizzo del server, che il client riceve cifrato. Dopo l'abbinamento chiavi, porte e riconnessioni sono automatiche.	Bu numarayı istemciyi kullanan kişiye oku. 10 dakika ve yalnızca bir kez geçerlidir; istemcinin şifreli aldığı sunucu adresini içermez. Eşleştirmeden sonra anahtarlar, portlar ve yeniden bağlanmalar otomatiktir.
+DIALOGO CON IL SERVER MQTT	MQTT SUNUCUSUYLA DİYALOG
+Dichiaro che userò il programma per attività radioamatoriale, nel rispetto della mia licenza.	Programı lisansıma uygun olarak amatör telsiz faaliyeti için kullandığımı beyan ederim.
+DIGITALE 	DİJİTAL 
+DIGITALE audio avviato con pacat/parec	DİJİTAL ses pacat/parec ile başlatıldı
+DIGITALE audio avviato: 	DİJİTAL ses başlatıldı: 
+DIRETTO	DOĞRUDAN
+disattivato	kapalı
+Disattivi la protezione ROS? Con il ROS alto la radio continuerà a trasmettere e lo stadio finale potrebbe danneggiarsi.	SWR koruması kapatılsın mı? Yüksek SWR'de telsiz yayına devam eder ve son kat zarar görebilir.
+Display X11 non raggiungibile	X11 ekranına erişilemiyor
+Dispositivo MIDI	MIDI cihazı
+dopo 	sonra 
+dove	nerede
+DSR (contatto con DTR)	DSR (DTR ile kontak)
+Elimina	Sil
+Elimino la memoria «	Hafızayı siliyorum «
+errore di rete 	ağ hatası 
+Errore di rete: 	Ağ hatası: 
+ERRORI E REGISTRI\nImpostazioni › «Apri cartella dati»: errori.log (errori imprevisti) e sessioni.log (collegamenti e abbinamento).\nWindows: %APPDATA%\IP-TRX-CTRL · Linux, Raspberry Pi e macOS: ~/.config/IP-TRX-CTRL	HATALAR VE KAYITLAR\nAyarlar › «Veri klasörünü aç»: errori.log (beklenmeyen hatalar) ve sessioni.log (bağlantılar ve eşleştirme).\nWindows: %APPDATA%\IP-TRX-CTRL · Linux, Raspberry Pi ve macOS: ~/.config/IP-TRX-CTRL
+es. 482 913 0571  oppure  4829 1305 7712	ör. 482 913 0571  veya  4829 1305 7712
+Esporta ADIF…	ADIF dışa aktar…
+Esporta chiavi e registro per le autorità	Anahtarları ve kaydı yetkililer için dışa aktar
+Esporta chiavi per le autorità	Anahtarları yetkililer için dışa aktar
+Esporta il registro (ADIF)	İstasyon defterini dışa aktar (ADIF)
+Fatto: il firewall di Windows ora consente le connessioni in arrivo a IP-TRX-CTRL su tutte le reti.	Tamam: Windows Güvenlik Duvarı artık tüm ağlarda IP-TRX-CTRL'ye gelen bağlantılara izin veriyor.
+File esportato. Conservalo in un luogo sicuro: chi lo possiede può decifrare il traffico.	Dosya dışa aktarıldı. Güvenli sakla: kimde varsa trafiği çözebilir.
+File WAV	WAV dosyaları
+File WAV…	WAV dosyaları…
+filtrata: escono solo le porte 	filtreli: yalnızca şu portlar çıkıyor: 
+filtrata: non esce nessuna delle porte provate	filtreli: denenen portların hiçbiri çıkmıyor
+filtro	filtre
+Filtro radio: 	Telsizin filtresi: 
+Filtro radio: —	Telsizin filtresi: —
+FINESTRA PRINCIPALE	ANA PENCERE
+FINESTRA PRINCIPALE (dalla 0.3.0)\nPiù piccola: tre colonne in alto (radio · strumenti e PTT · l'altro PC), panadapter se attivo, schede in basso\n(Keyer, CW in modo CW, Audio, Collegamento). Reti, metodo PTT e schede audio del server sono riquadri richiudibili.\nBande, passo, comandi della radio, memorie, ALC, panadapter e controllo della versione nuova si nascondono da\nImpostazioni › Finestra principale.	ANA PENCERE (0.3.0'dan beri)\nDaha küçük: üstte üç sütun (telsiz · göstergeler ve PTT · diğer bilgisayar), açıksa panadapter, altta sekmeler\n(Manipülasyon, CW modunda CW, Ses, Bağlantı). Ağ, PTT yöntemi ve sunucunun ses kartları daraltılabilir alanlardır.\nBantlar, adımlar, telsiz komutları, hafızalar, ALC, panadapter ve yeni sürüm kontrolü şuradan gizlenebilir:\nAyarlar › Ana pencere.
+FIREWALL regola non aggiunta (codice 	GÜVENLİK DUVARI kuralı eklenmedi (kod 
+frequenza	frekans
+Frequenza della radio non disponibile: la memoria si salva con la radio collegata.	Telsizin frekansı kullanılamıyor: hafıza telsiz bağlıyken kaydedilir.
+Frequenza fuori dal campo dello scopio della radio	Frekans telsizin ekranının aralığı dışında
+FUNZIONI DELLA 0.3.7 (prese da remoteAudio, PiRO, rustyrig, rigcontrol e CAESAR)\n- VOX (client): pulsante «VOX» accanto al PTT. Il PTT parte da solo quando parli e si rilascia dopo la tenuta.\n  Si accende solo con il pulsante ed è spento a ogni avvio. Soglia e tenuta in Impostazioni › VOX, squelch\n  vocale e registrazione. Serve la cuffia.\n- NR neurale (client): scheda Audio › «NR neurale». Rete neurale HamNoise (di e04, la stessa di PiRO) addestrata\n  su segnali HF, con un modello per la fonia (SSB, AM, FM) e uno per il CW; nei modi dati non agisce. Il valore\n  25-100 % dice quanto filtrare: con segnali deboli un valore più basso lascia passare più segnale. ~60 ms di ritardo.\n- Squelch vocale (client): scheda Audio › «Squelch vocale». In SSB, AM e FM toglie il fruscio tra un intervento e\n  l'altro: apre quando riconosce una voce, non con portanti, toni CW o scariche. Nessuna soglia da regolare.\n- Registrazione: scheda Audio › «● Registra» salva un WAV (8 kHz) con ricezione e trasmissione nella cartella\n  «registrazioni»; con l'opzione «Registra l'audio di ogni QSO» parte da sola quando scrivi un nominativo nel\n  Registro e si chiude con «Registra», con il nominativo nel nome del file.\n- Note: scheda «Note». Brevi messaggi tra chi opera e chi ascolta, anche dalla pagina web; restano un'ora.\n- Ascolto della trasmissione: chi è in solo ascolto sente anche l'operatore quando trasmette (net); si toglie in\n  Impostazioni › Sicurezza in trasmissione (server). Non nei modi dati e in CW.\n- Bitrate Opus: da 8 a 32 kbit/s in Impostazioni (16 di serie).\n- IPv6 diretto: se server e client hanno IPv6 pubblico il client prova prima IPv6 (niente NAT, passa il CGNAT).\n  Il server chiede al router con PCP di lasciar passare le sue porte; senza PCP vanno permesse a mano nel firewall\n  IPv6 del router. Se IPv6 non risponde si resta su IPv4.\n- Server senza finestra: «IP-TRX-CTRL --senza-finestra» avvia il server con le impostazioni salvate (Raspberry Pi\n  senza schermo). Con il pacchetto .deb: sudo systemctl enable --now ip-trx-ctrl-server@NOMEUTENTE\n- WinKeyer per i programmi di log (client): Impostazioni › WinKeyer. N1MM, DXLog, TR4W, Win-Test, QLog vedono un\n  WinKeyer e il loro CW parte dalla radio. Windows: coppia di porte com0com; Linux e Mac: porta «virtuale».	0.3.7 ÖZELLİKLERİ (remoteAudio, PiRO, rustyrig, rigcontrol ve CAESAR'dan alındı)\n- VOX (istemci): PTT'nin yanındaki «VOX» düğmesi. Konuştuğunda PTT kendiliğinden açılır ve bekleme süresinden sonra bırakılır.\n  Yalnızca düğmeyle açılır ve her başlatmada kapalıdır. Eşik ve bekleme Ayarlar › VOX, konuşma\n  susturucusu ve kayıt bölümünde. Kulaklık gerekir.\n- Sinirsel NR (istemci): Ses sekmesi › «Sinirsel NR». KD sinyalleriyle eğitilmiş HamNoise sinir ağı (e04'ten, PiRO'dakiyle aynı),\n  fonide (SSB, AM, FM) bir model ve CW için bir modelle; dijital modlarda hiçbir şey yapmaz. 25-100 %\n  değeri ne kadar filtrelediğini söyler: zayıf sinyallerde daha düşük bir değer daha fazla sinyali geçirir. ~60 ms gecikme.\n- Konuşma susturucusu (istemci): Ses sekmesi › «Konuşma susturucusu». SSB, AM ve FM'de iki yayın arasındaki hışırtıyı kaldırır:\n  bir sesi tanıdığında açılır, taşıyıcıya, CW tonlarına veya gürültüye değil. Ayarlanacak eşik yok.\n- Kayıt: Ses sekmesi › «● Kayıt al» alım ve yayını içeren bir WAV'ı (8 kHz)\n  «registrazioni» klasörüne kaydeder; «Her QSO'nun sesini kaydet» seçeneğiyle Defter'e bir çağrı işareti yazdığında kendiliğinden başlar\n  ve «Deftere yaz» ile durur, dosya adında çağrı işaretiyle.\n- Notlar: «Notlar» sekmesi. Telsizi kullananla dinleyenler arasında kısa mesajlar, web sayfasından da; bir saat kalır.\n- Yayını dinleme: yalnızca dinleyenler operatörü yayın yaparken de duyar (turlar); şuradan kapatılır:\n  Ayarlar › Yayın güvenliği (sunucu). Dijital modlarda ve CW'de değil.\n- Opus bit hızı: Ayarlar'da 8 ile 32 kbit/s arası (varsayılan 16).\n- Doğrudan IPv6: sunucu ve istemcide genel IPv6 varsa istemci önce IPv6'yı dener (NAT yok, CGNAT'tan geçer).\n  Sunucu PCP ile yönlendiriciden portlarını geçirmesini ister; PCP yoksa yönlendiricinin IPv6 güvenlik\n  duvarında elle izin verilmeleri gerekir. IPv6 yanıt vermezse IPv4 kalır.\n- Penceresiz sunucu: «IP-TRX-CTRL --senza-finestra» sunucuyu kayıtlı ayarlarla başlatır (ekransız Raspberry Pi).\n  .deb paketiyle: sudo systemctl enable --now ip-trx-ctrl-server@KULLANICIADI\n- Kayıt programları için WinKeyer (istemci): Ayarlar › WinKeyer. N1MM, DXLog, TR4W, Win-Test, QLog bir\n  WinKeyer görür ve CW'leri telsizden çıkar. Windows: com0com port çifti; Linux ve Mac: «sanal» port.
+Genero un codice fisso nuovo? Quello attuale smette subito di valere; i client già abbinati restano.	Yeni bir sabit kod oluşturulsun mu? Mevcut olan hemen geçersiz olur; zaten eşleştirilmiş istemciler kalır.
+Giù di un passo (anche la rotella sul pulsante)	Bir adım aşağı (düğmede fare tekerleğiyle de)
+Guadagno TX della radio	Telsizin TX kazancı
+Hamlib (porta seriale o rete)	Hamlib (seri port veya ağ)
+Hamlib non incluso: imposta il percorso di rigctld.exe nelle Impostazioni.	Hamlib dahil değil: Ayarlar'da rigctld.exe yolunu belirt.
+Hamlib non trovato: installalo con «brew install hamlib» oppure imposta il percorso di rigctld.	Hamlib bulunamadı: «brew install hamlib» ile kur veya rigctld yolunu belirt.
+Ho capito	Anladım
+I client che si abbinano con il codice fisso partono in solo ascolto	Sabit kodla eşleştiren istemciler yalnızca dinlemeyle başlar
+i VFO	VFO'ları
+Icom in rete · 	Ağdaki Icom · 
+Icom in rete: attendo il collegamento alla radio	Ağdaki Icom: telsizle bağlantıyı bekliyorum
+ICOM LAN la radio risponde all'indirizzo CI-V 	ICOM LAN telsiz şu CI-V adresinde yanıt veriyor: 
+Icom LAN · audio della radio	Icom LAN · telsizin sesi
+Il browser parte in solo ascolto (poi si abilita nell'elenco dei client)	Tarayıcı yalnızca dinlemeyle başlar (sonra istemci listesinden etkinleştirilir)
+Il CAT passa dal TCI: il panadapter usa il flusso IQ del programma della radio (ExpertSDR, Thetis…), senza altre impostazioni.	CAT TCI üzerinden gidiyor: panadapter telsiz programının IQ akışını kullanır (ExpertSDR, Thetis…), başka ayar gerekmez.
+il client	istemci
+Il client funziona lo stesso se il server ha le porte aperte; senza UPnP però non può proporre le sue porte quando quelle del server non bastano.\n\n	Sunucunun açık portları varsa istemci yine de çalışır; ancak UPnP olmadan sunucunun portları işe yaramadığında kendi portlarını öneremez.\n\n
+Il client ha cambiato le schede audio: ingresso «	İstemci ses kartlarını değiştirdi: giriş «
+Il client le propone al server per il collegamento inverso (il server si collega a questo PC).	İstemci bunları ters bağlantı için sunucuya önerir (sunucu bu bilgisayara bağlanır).
+il codice di abbinamento non corrisponde	eşleştirme kodu uyuşmuyor
+Il codice fisso (12 cifre) vale finché non lo cambi o non disattivi l'opzione: chi lo riceve si abbina quando vuole, anche dopo giorni, e poi entra nell'elenco dei client. È comodo ma meno sicuro del numero temporaneo: chi lo scopre può abbinarsi. Dallo solo a persone fidate, cambialo se è circolato troppo e togli dall'elenco i client che non devono più entrare. Cambiare il codice non toglie l'accesso ai client già abbinati.	Sabit kod (12 hane) sen değiştirene veya seçeneği kapatana kadar geçerlidir: kim alırsa istediği zaman, günler sonra bile eşleştirir ve o zaman istemci listesine girer. Pratik ama geçici numaradan daha az güvenli: kim bulursa eşleştirebilir. Yalnızca güvendiğin kişilere ver, çok yayıldıysa değiştir ve artık girmemesi gereken istemcileri listeden kaldır. Kodu değiştirmek, zaten eşleştirilmiş istemcilerin erişimini kaldırmaz.
+Il comando non è partito.	Komut başlamadı.
+Il controllo legge la pagina pubblica delle release (api.github.com) e scarica il pacchetto da GitHub, senza account: GitHub vede l'indirizzo IP di chi chiede, come per qualunque pagina web. Nient'altro viene mandato. Impostazioni, chiavi e abbinamenti non si toccano.	Kontrol, genel sürümler sayfasını (api.github.com) okur ve paketi hesap olmadan GitHub'dan indirir: GitHub, her web sayfasında olduğu gibi isteyenin IP adresini görür. Başka hiçbir şey gönderilmez. Ayarlar, anahtarlar ve eşleştirmelere dokunulmaz.
+Il dettaglio è nel registro sessioni.log (Impostazioni › Apri cartella dati). Guida: Aiuto › Porte e collegamento.	Ayrıntılar sessioni.log kaydında (Ayarlar › Veri klasörünü aç). Kılavuz: Yardım › Portlar ve bağlantı.
+Il firewall non ha accettato la regola: prova da Sicurezza di Windows › Firewall e protezione rete › Consenti app attraverso il firewall.	Güvenlik duvarı kuralı kabul etmedi: Windows Güvenliği › Güvenlik duvarı ve ağ koruması › Bir uygulamaya güvenlik duvarından izin ver yolunu dene.
+Il LED verde «UPnP» in alto lampeggia finché il router continua a rispondere (controllo ogni 60 secondi).	Üstteki yeşil «UPnP» ışığı yönlendirici yanıt verdiği sürece yanıp söner (her 60 saniyede kontrol).
+Il manipolatore è su questo PC e manda al server i tempi del tasto, come il tasto verticale sulla seriale: il server li ripete con il ritardo fisso impostato qui sopra. Con il tasto in modo tastiera i tasti Ctrl non servono ad altro in questa finestra. Anche nella pagina web funzionano il modo tastiera e il MIDI (Chrome, Edge).	Anahtar bu bilgisayarda ve manipülasyon zamanlarını sunucuya gönderir, seri porttaki düz anahtar gibi: sunucu bunları yukarıda ayarlanan sabit gecikmeyle tekrarlar. Anahtar klavye modundayken Ctrl tuşları bu pencerede başka bir şey yapmaz. Web sayfasında da klavye modu ve MIDI çalışır (Chrome, Edge).
+Il mio locatore	Lokatörüm
+Il numero è scaduto (vale 10 minuti): premi Riprova per averne uno nuovo.	Numaranın süresi doldu (10 dakika geçerli): yenisini almak için Tekrar dene'ye bas.
+Il peer ha rifiutato lo scambio dei ruoli.	Karşı taraf rol değişimini reddetti.
+Il programma continua a riprovare da solo. Intanto puoi chiedere a chi sta al server il codice di riserva.	Program kendisi denemeye devam ediyor. Bu arada sunucunun başındaki kişiden yedek kodu isteyebilirsin.
+Il programma ha tolto il PTT	Program PTT'yi bıraktı
+Il programma si riavvia con il nuovo ruolo.	Program yeni rolle yeniden başlıyor.
+Il rapporto raccoglie versione, sistema, impostazioni principali (senza chiavi né codici) e gli ultimi registri errori.log e sessioni.log. Gli indirizzi IP pubblici diventano [IP-1], [IP-2]…; restano solo gli indirizzi di rete locale. Prima di allegarlo puoi aprirlo e leggerlo.	Rapor sürümü, sistemi, ana ayarları (anahtar veya kod olmadan) ve son errori.log ile sessioni.log kayıtlarını toplar. Genel IP adresleri [IP-1], [IP-2]… olur; yalnızca yerel ağ adresleri kalır. Eklemeden önce açıp okuyabilirsin.
+Il registro si apre con il pulsante «Registro» in alto. Frequenza, banda, modo e orari si prendono dalla radio; il file ADIF esportato va bene per LoTW, QRZ e Club Log. Porta 2237 = quella di WSJT-X: se WSJT-X è aperto sullo stesso PC, nel programma di log aggiungi una seconda porta o usa l'inoltro (multicast 224.0.0.1).	Defter üstteki «Defter» düğmesiyle açılır. Frekans, bant, mod ve saatler telsizden alınır; dışa aktarılan ADIF dosyası LoTW, QRZ ve Club Log için uygundur. Port 2237 = WSJT-X'in portu: WSJT-X aynı bilgisayarda açıksa kayıt programına başka bir port ekle veya iletmeyi kullan (multicast 224.0.0.1).
+Il registro viene salvato anche nel log delle sessioni.	Defter oturum kaydına da kaydedilir.
+Il registro è il file registro.adi nella cartella dei dati del programma.	Defter, programın veri klasöründeki registro.adi dosyasıdır.
+Il ROS ha raggiunto 	SWR şuna ulaştı: 
+il router del server non accetta altre porte	sunucunun yönlendiricisi daha fazla port kabul etmiyor
+Il router di questo PC non risponde con UPnP, quindi le porte non sono state aperte.	Bu bilgisayarın yönlendiricisi UPnP'ye yanıt vermiyor, bu yüzden portlar açılmadı.
+il router di questo PC non risponde con UPnP: uso porte del PC, che funzionano solo con DMZ o inoltro manuale. Per inoltrarle a mano scegli due porte fisse in Impostazioni › PORTE APERTE SUL ROUTER	bu bilgisayarın yönlendiricisi UPnP'ye yanıt vermiyor: yalnızca DMZ veya elle yönlendirmeyle çalışan bilgisayar portlarını kullanıyorum. Elle yönlendirmek için Ayarlar › YÖNLENDİRİCİDE AÇIK PORTLAR bölümünden iki sabit port seç
+Il router ha accettato le porte con UPnP, ma da internet non si entra	Yönlendirici portları UPnP ile kabul etti ama internetten girilemiyor
+il router non ha aperto la nuova porta audio (	yönlendirici yeni ses portunu açmadı (
+il router non ha aperto porte raggiungibili da internet (	yönlendirici internetten erişilebilir hiçbir port açmadı (
+il router non può aprire la porta (in uso o politica)	yönlendirici portu açamıyor (kullanımda veya politika)
+il router non risponde a PCP	yönlendirici PCP'ye yanıt vermiyor
+il router non risponde con UPnP (	yönlendirici UPnP'ye yanıt vermiyor (
+il router non risponde più a UPnP: ricomincio la ricerca	yönlendirici artık UPnP'ye yanıt vermiyor: aramayı baştan başlatıyorum
+il router rifiuta le porte con 	yönlendirici portları şununla reddediyor: 
+Il router risponde con 	Yönlendirici şununla yanıt veriyor: 
+il server	sunucu
+Il server ha tolto il PTT	Sunucu PTT'yi bıraktı
+Il server le usa al posto delle porte automatiche, che cambiano a ogni avvio.	Sunucu bunları her başlatmada değişen otomatik portlar yerine kullanır.
+Il server sta preparando l'accesso: riprova tra qualche secondo.	Sunucu erişimi hazırlıyor: birkaç saniye sonra tekrar dene.
+il server ti ha impostato in solo ascolto	sunucu seni yalnızca dinlemeye aldı
+Il server userà porte locali: vanno bene dalla stessa rete locale, oppure da fuori con una DMZ o un inoltro manuale sul router.\n\n	Sunucu yerel portları kullanacak: aynı yerel ağdan veya dışarıdan DMZ ya da yönlendiricide elle yönlendirmeyle çalışırlar.\n\n
+il server è dietro CGNAT o un firewall e il router di questo PC non apre porte con UPnP	sunucu CGNAT veya güvenlik duvarı arkasında ve bu bilgisayarın yönlendiricisi UPnP ile port açmıyor
+il server è dietro CGNAT o un firewall e nemmeno le porte di questo PC sono raggiungibili da internet (anche qui CGNAT o firewall)	sunucu CGNAT veya güvenlik duvarı arkasında ve bu bilgisayarın portlarına da internetten erişilemiyor (burada da CGNAT veya güvenlik duvarı)
+Il server è occupato: è collegato 	Sunucu meşgul, bağlı operatör: 
+Il tuo operatore sembra usare il CGNAT: il server potrebbe non essere raggiungibile da internet.	Sağlayıcın CGNAT kullanıyor gibi görünüyor: sunucuya internetten erişilemeyebilir.
+Impossibile aprire l'ingresso audio	Ses girişi açılamıyor
+Impossibile aprire l'uscita audio	Ses çıkışı açılamıyor
+Imposta	Ayarla
+Impostazioni	Ayarlar
+Impronta dell'abbinamento	Eşleştirme parmak izi
+in ascolto su HTTPS porta 	HTTPS portunda dinliyor 
+in ascolto su ws://127.0.0.1:	şurada dinliyor: ws://127.0.0.1:
+In attesa dei dati del panadapter…	Panadapter verilerini bekliyorum…
+In attesa del client	İstemciyi bekliyorum
+In attesa del client…	İstemciyi bekliyorum…
+In attesa dell'abbinamento	Eşleştirmeyi bekliyorum
+In avvio…	Başlıyor…
+In questo PC	Bu bilgisayarda
+In SSB gli stessi tasti tornano messaggi WAV	SSB'de aynı tuşlar yeniden WAV mesajları olur
+In SSB, AM e FM toglie il fruscio tra un intervento e l'altro: apre solo quando sente una voce, non con portanti o scariche.	SSB, AM ve FM'de iki yayın arasındaki hışırtıyı kaldırır: yalnızca bir ses duyduğunda açılır, taşıyıcıya veya gürültüye değil.
+IN TRASMISSIONE	YAYINDA
+In trasmissione da 	Yayın süresi: 
+In trasmissione non cambio 	Yayın sırasında değiştirmiyorum: 
+Indirizzo	Adres
+indirizzo annunciato dalla radio	telsizin bildirdiği adres
+Indirizzo del programma della radio (TCI)	Telsiz programının adresi (TCI)
+indirizzo dell'IC-7300	IC-7300'ün adresi
+indirizzo dell'IC-7300MK2	IC-7300MK2'nin adresi
+Indirizzo della radio	Telsizin adresi
+indirizzo di fabbrica	fabrika adresi
+indirizzo pubblico	genel adres
+Informazioni e licenze	Hakkında ve lisanslar
+Ingresso del PTT	PTT girişi
+Ingresso del tasto CW	CW anahtarı girişi
+ingresso seriale	seri giriş
+Ingresso: audio RX della radio (va al client)	Giriş: telsizin RX sesi (istemciye gider)
+Inserisci il nominativo.	Çağrı işaretini yaz.
+installato come Flatpak: per aggiornarlo scarica il file .flatpak nuovo dalla pagina delle versioni e installalo con «flatpak install --user ./IP-TRX-CTRL-…flatpak» (o aprilo con un doppio clic)	Flatpak olarak kurulu: güncellemek için sürümler sayfasından yeni .flatpak dosyasını indir ve «flatpak install --user ./IP-TRX-CTRL-…flatpak» ile kur (veya çift tıklayarak aç)
+installato con il gestore dei pacchetti del sistema: per aggiornarlo installa il pacchetto nuovo allo stesso modo	sistemin paket yöneticisiyle kurulu: güncellemek için yeni paketi aynı şekilde kur
+installato con il pacchetto di Slackware: per aggiornarlo scarica il .txz nuovo e installalo da root con «upgradepkg ip-trx-ctrl-…txz»	Slackware paketiyle kurulu: güncellemek için yeni .txz'yi indir ve root olarak «upgradepkg ip-trx-ctrl-…txz» ile kur
+Installazione di IP-TRX-CTRL 	IP-TRX-CTRL kurulumu 
+Intensità	Yoğunluk
+Intensità cascata	Şelalenin yoğunluğu
+Interrotto	Kesildi
+Inverti ruoli	Rol değiştir
+Invia	Gönder
+Invio ai programmi di log spento: si accende in Impostazioni › REGISTRO DEI QSO.	Kayıt programlarına gönderim kapalı: Ayarlar › QSO KAYDI bölümünden aç.
+Invio CW (testo delle macro dal client)	CW gönderimi (istemciden makro metni)
+IP pubblico non verificabile dai servizi esterni	Genel IP dış hizmetlerle doğrulanamıyor
+IP pubblico visto da internet: 	Genel IP dış hizmetlerle doğrulanamıyor 
+IP server	İnternetten görülen genel IP:
+IP-TRX-CTRL abbinamento	IP-TRX-CTRL eşleştirme
+IP-TRX-CTRL abbinamento client	IP-TRX-CTRL istemci eşleştirmesi
+IP-TRX-CTRL azzurra	IP-TRX-CTRL açık mavi
+IP-TRX-CTRL pagina web	IP-TRX-CTRL web sayfası
+IP-TRX-CTRL · prima configurazione	IP-TRX-CTRL · ilk kurulum
+IP-TRX-CTRL · protezione ROS	IP-TRX-CTRL · SWR koruması
+IP-TRX-CTRL · versioni	IP-TRX-CTRL · sürümler
+IP-TRX-CTRL – GUIDA RAPIDA	IP-TRX-CTRL – KISA KILAVUZ
+IP-TRX-CTRL.app è in una cartella in cui non puoi scrivere (o è ancora dentro il .dmg): spostalo in Applicazioni	IP-TRX-CTRL.app yazamadığın bir klasörde (veya hâlâ .dmg dosyasında): Uygulamalar'a taşı
+IPv4 sì (	IPv4 evet (
+IPv6 solo locale (	IPv6 yalnızca yerel (
+IPv6 sì (	IPv6 evet (
+Jitter buffer (pre-riempimento): 	Titreşim tamponu (ön doldurma): 
+KEYER (solo client)\nSSB: F1..F8 trasmettono messaggi WAV (pulsante «File WAV…»). Filtro, compressore e volume come in WavPTT.\nCW: F1..F8 trasmettono testi in CW con il keyer interno della radio (pulsante «Macro…»).\nVariabili: {MYCALL} {CALL} {NR} {RST}. Ctrl+Alt+F1..F8 funzionano anche da altri programmi. Esc interrompe.	MANİPÜLASYON (yalnızca istemci)\nSSB: F1..F8 WAV mesajları gönderir («WAV dosyaları…» düğmesi). Filtre, kompresör ve ses düzeyi WavPTT'deki gibi.\nCW: F1..F8 telsizin dahili manipülatörüyle CW metinleri gönderir («Makro…» düğmesi).\nDeğişkenler: {MYCALL} {CALL} {NR} {RST}. Ctrl+Alt+F1..F8 diğer programlardan da çalışır. Esc durdurur.
+keyer della radio via CAT	CAT üzerinden telsizin manipülatörü
+l'altro PC chiede di tornare a TCP	diğer bilgisayar TCP'ye dönmeyi istiyor
+L'altro PC ha una versione più vecchia	Diğer bilgisayarda daha eski bir sürüm var
+l'altro PC riceve su UDP	diğer bilgisayar UDP'den alıyor
+l'operatore si è scollegato: il primo che si ricollega trasmette	operatör bağlantıyı kesti: ilk yeniden bağlanan yayın yapar
+l'UPnP l'ha dato un altro apparecchio della rete (	UPnP ağdaki başka bir cihazdan geldi (
+la cartella del programma (	programın klasörü (
+La chiave del server «	Sunucunun anahtarı «
+la frequenza del VFO B	VFO B frekansı
+la porta CW coincide con quella del CAT (aperta da rigctld): il CW viene inviato via CAT; scegli la seconda porta seriale della radio o un adattatore	CW portu CAT portuyla aynı (rigctld tarafından açılmış): CW CAT üzerinden gönderilir; telsizin diğer seri portunu veya bir adaptör seç
+la radio accetta il collegamento, accesso in corso…	telsiz bağlantıyı kabul ediyor, giriş yapıyorum…
+la radio concede CI-V e audio, apertura dei flussi…	telsiz CI-V ve ses veriyor, akışları açıyorum…
+la radio ha chiuso i flussi di CI-V e audio	telsiz CI-V ve ses akışlarını kapattı
+la radio ha chiuso il collegamento	telsiz bağlantıyı kapattı
+la radio ha chiuso la sessione: mi ricollego	telsiz oturumu kapattı: yeniden bağlanıyorum
+la radio ha rifiutato il rinnovo dell'accesso: mi ricollego	telsiz yeniden girişi reddetti: yeniden bağlanıyorum
+la radio ha tolto CI-V e audio (un altro programma?): mi ricollego	telsiz CI-V ve sesi geri aldı (başka program?): yeniden bağlanıyorum
+La radio non accetta testo CW via CAT (send_morse)	Telsiz CAT üzerinden CW metni kabul etmiyor (send_morse)
+La radio non risponde su nessuna porta: controlla cavo, alimentazione e impostazioni CI-V/CAT.	Telsiz hiçbir portta yanıt vermiyor: kabloyu, güç kaynağını ve CI-V/CAT ayarlarını kontrol et.
+la radio rifiuta il collegamento: un altro programma (ARCP-890, wfview…) è già collegato, o KNS è spento nel menu	telsiz bağlantıyı reddediyor: başka bir program (ARCP-890, wfview…) zaten bağlı veya KNS menüde kapalı
+la radio risponde ma non dà l'identificativo	telsiz yanıt veriyor ama ID bildirmiyor
+la radio risponde, accesso in corso…	telsiz yanıt veriyor, giriş yapıyorum…
+la radio risponde, identificativo 	telsiz yanıt veriyor, ID 
+La radio è collegata in rete (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705…; Kenwood TS-890S): niente cavi USB al PC	Telsiz ağa bağlı (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705…; Kenwood TS-890S): bilgisayara USB kablo yok
+la radio è in uso da 	telsizi kullanan: 
+La rete di Windows è impostata come «Pubblica»: Windows blocca le risposte del router. Impostazioni › Rete e Internet › proprietà della rete › scegli «Privata», poi riavvia il programma.	Windows ağı «Ortak» olarak ayarlı: Windows yönlendiricinin yanıtlarını engelliyor. Ayarlar › Ağ ve İnternet › ağ özellikleri › «Özel»i seç, sonra programı yeniden başlat.
+LAN Icom	Icom LAN
+Larghezza	Genişlik
+Lascia bloccata	Engelli bırak
+Latenza	Gecikme
+Le impostazioni valgono sul server (è lui che misura il ROS e blocca la trasmissione): vengono mandate al server al salvataggio.	Ayarlar sunucuda geçerlidir (SWR'yi ölçen ve yayını engelleyen odur): kaydedildiğinde sunucuya gönderilir.
+Le impostazioni valgono sul server. Per cambiarle da qui collega il client a un server 0.2.4 o successivo con la radio in funzione.	Ayarlar sunucuda geçerlidir. Bunları buradan değiştirmek için istemciyi telsiz açıkken 0.2.4 veya daha yeni bir sunucuya bağla.
+Le memorie del server le cambia solo un client che può trasmettere (	Sunucunun hafızalarını yalnızca yayın yapmasına izin verilen bir istemci değiştirebilir (
+Le parti nuove si possono nascondere per tenere la finestra più piccola.	Pencereyi daha küçük tutmak için yeni kısımlar gizlenebilir.
+Leggi dalla radio	Telsizden oku
+Leggo l'elenco delle radio da Hamlib…	Hamlib'den telsiz listesini okuyorum…
+libX11 non disponibile: 	libX11 kullanılamıyor: 
+Linux / Raspberry: il programma crea da solo due cavi (IP-TRX-CTRL RX e TX) con pactl.	Linux / Raspberry: program pactl ile iki kabloyu (IP-TRX-CTRL RX ve TX) kendisi oluşturur.
+Livello	Düzey
+Livello audio ricevuto dal client	İstemciden alınan ses düzeyi
+Livello audio ricevuto dal server	Sunucudan alınan ses düzeyi
+Livello audio ricevuto dalla radio	Telsizden alınan ses düzeyi
+Livello Hamlib per il guadagno TX (es. MICGAIN)	TX kazancı için Hamlib düzeyi (ör. MICGAIN)
+lo split	split
+Locatore	Lokatör
+Macro CW (F1 – F8)	CW makroları (F1 – F8)
+Manda ogni QSO ai programmi di log con il protocollo UDP di WSJT-X (GridTracker, JTAlert, Log4OM, N1MM…)	Her QSO'yu WSJT-X UDP protokolüyle kayıt programlarına gönder (GridTracker, JTAlert, Log4OM, N1MM…)
+manipolatore CW	CW anahtarı
+Manipolatore iambico, modo A	İyambik anahtar, mod A
+Manipolatore iambico, modo B	İyambik anahtar, mod B
+Memorie	Hafızalar
+Memorie (di questo PC e del server)	Hafızalar (bu bilgisayarın ve sunucunun)
+Memorie WAV (F1 – F8)	WAV hafızaları (F1 – F8)
+messaggio di controllo 	kontrol mesajı 
+metodo non permesso	yönteme izin verilmiyor
+Metodo PTT e CW	PTT ve CW yöntemi
+Metti mute	Sessiz
+Mi scollego da «	Bağlantıyı kesiyorum «
+Microfono (verso la radio)	Mikrofon (telsize)
+Microfono non disponibile (permesso negato?)	Mikrofon kullanılamıyor (erişim reddedildi mi?)
+MIDI non disponibile sul Mac: usa il modo tastiera. 	MIDI Mac'te kullanılamıyor: klavye modunu kullan. 
+minuti	dakika
+Mio IP	IP'im
+Mio IP (client)	IP'im (istemci)
+Mio nominativo	Çağrı işaretim
+Modello (Hamlib)	Model (Hamlib)
+modello e indirizzo dell'IC-7300	IC-7300'ün modeli ve adresi
+modo	mod
+MODO CW\nCascata 0-2000 Hz e decodificatore sul pitch (200-1000 Hz, letto dalla radio). Clic su un segnale nella fascia\ndel pitch per spostare il pitch; clic fuori dalla fascia per aprire una finestra di decodifica in più.\nDecodifica (dalla 0.3.9): «DeepCW (rete neurale)» o «Classico». DeepCW è la rete di deepcw-engine (e04, MIT)\nriscritta in C#: ascolta 25 Hz attorno al segnale e legge anche segnali sotto il rumore; il testo esce con 2-3\nsecondi di ritardo, quando è sicuro. La «Larghezza» diventa il campo in cui la sintonia fine automatica\ncerca il segnale (±25-100 Hz). Il Classico usa soglia e velocità RX come prima.	CW MODU\n0-2000 Hz şelale ve tonda kod çözücü (200-1000 Hz, telsizden okunur). Tonu kaydırmak için ton bandındaki bir sinyale\ntıkla; ek bir kod çözme penceresi açmak için bandın dışına tıkla.\nKod çözme (0.3.9'dan beri): «DeepCW (sinir ağı)» veya «Klasik». DeepCW, C#'a yeniden yazılmış deepcw-engine (e04, MIT)\nağıdır: sinyalin çevresinde 25 Hz dinler ve gürültünün altındaki sinyalleri de okur; metin emin olduğunda 2-3\nsaniye sonra gelir. «Genişlik», otomatik ince ayarın sinyali aradığı bölge\nolur (±25-100 Hz). Klasik, eskisi gibi eşik ve RX hızını kullanır.
+MODO CW: FILTRO E CASCATA\nEntrando in CW il programma chiede alla radio il filtro largo (3000 Hz di serie, scelta 1200-3600 Hz) così la\ncascata mostra tutta la banda 0-2000 Hz; togli «Filtro largo» per tornare al filtro stretto. Il cursore\n«Intensità» abbassa il colore del rumore e fa risaltare i segnali; dalla 0.3.9, come in SkyRoof di VE3NEA, ci\nsono anche «Contrasto» e «Colori» (le tavolozze di SkyRoof, valide anche per il panadapter), ogni riga è riferita\nal suo rumore e i segnali stretti non spariscono quando la cascata è bassa. Dalla 0.2.5 la cascata scorre 3 volte più\nveloce (una colonna ogni 21 ms circa, circa 14 secondi visibili). A destra lo scostamento dal pitch (000 sul\npitch), a sinistra la QRG reale dei segnali; col mouse sulla cascata si legge la QRG precisa del punto.	CW MODU: FİLTRE VE ŞELALE\nCW'ye geçildiğinde program telsizden geniş filtreyi ister (varsayılan 3000 Hz, seçenek 1200-3600 Hz), böylece\nşelale 0-2000 Hz bandının tamamını gösterir; dar filtreye dönmek için «Geniş filtre» işaretini kaldır. «Yoğunluk»\nkaydırıcısı gürültünün rengini düşürür ve sinyalleri öne çıkarır; 0.3.9'dan beri VE3NEA'nın SkyRoof'undaki gibi\n«Kontrast» ve «Renkler» de var (SkyRoof paletleri, panadapter için de geçerli), her satır kendi gürültüsüne göre\ngörünür ve şelale düşükken dar sinyaller kaybolmaz. 0.2.5'ten beri şelale 3 kat\ndaha hızlı kayar (yaklaşık her 21 ms'de bir sütun, yaklaşık 14 saniye görünür). Sağda tondan sapma (tonda\n000), solda sinyallerin gerçek frekansı; fareyi şelalenin üzerine getirince noktanın tam frekansını okursun.
+Mute / inibizione: 	Sessiz / engel: 
+Mute / inibizione: —	Sessiz / engel: —
+Mute dell'ingresso audio del server tolto in automatico.	Sunucunun ses girişinin sessiz durumu otomatik kaldırıldı.
+Mute dell'uscita audio del server tolto in automatico.	Sunucunun ses çıkışının sessiz durumu otomatik kaldırıldı.
+Nel menu della radio: Set › Network › Network Control ON, e un utente in Network User1 (nome e password, al massimo 16 caratteri; IC-705: anche Wi-Fi o rete LAN attiva e collegata). Il programma parla con la radio come RS-BA1, wfview e Hamlib: tre porte UDP (controllo 50001, poi CI-V e audio sulle porte che la radio assegna), audio LPCM 16 bit a 48 kHz ricampionato a 8 kHz. Radio previste: IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705, IC-905. Lascia il modello su «Automatico»: il programma riconosce da solo la radio (dal nome con cui si presenta in rete e dall'identificativo che dà al comando CI-V 19 00) e trova l'indirizzo CI-V che risponde, anche se cambiato nel menu. Kenwood TS-890S: menu KNS acceso con un utente (fino a 32 caratteri), porta 60000; il programma accede con KNS (CAT su TCP 60000, audio VoIP RTP a 16 kHz su UDP 60001) e nel menu della radio l'ingresso audio di trasmissione va messo su LAN. Da fuori casa: VPN (Tailscale, WireGuard) verso la rete della radio, oppure le porte aperte sul router (Icom UDP 50001-50003, Kenwood TCP 60000 e UDP 60001).	Telsizin menüsünde: Set › Network › Network Control ON ve Network User1'de bir kullanıcı (ad ve parola, en fazla 16 karakter; IC-705: Wi-Fi veya LAN da etkin ve bağlı). Program telsizle RS-BA1, wfview ve Hamlib gibi konuşur: üç UDP portu (kontrol 50001, sonra telsizin atadığı portlarda CI-V ve ses), 48 kHz'de 16 bit LPCM ses 8 kHz'e yeniden örneklenir. Desteklenen telsizler: IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705, IC-905. Modeli «Otomatik» bırak: program telsizi kendisi tanır (ağda gösterdiği ad ve CI-V 19 00 komutuna verdiği ID ile) ve menüde değiştirilmiş olsa bile yanıt veren CI-V adresini bulur. Kenwood TS-890S: KNS menüsü bir kullanıcıyla açık (en fazla 32 karakter), port 60000; program KNS ile giriş yapar (TCP 60000'de CAT, UDP 60001'de 16 kHz RTP VoIP ses) ve telsizin menüsünde yayın ses girişi LAN olarak ayarlanmalıdır. Evin dışında: telsizin ağına VPN (Tailscale, WireGuard) veya yönlendiricide açık portlar (Icom UDP 50001-50003, Kenwood TCP 60000 ve UDP 60001).
+Nel programma digitale scegli la radio «TCI Client» (JTDX: Impostazioni › Radio › TCI) con indirizzo 127.0.0.1 e questa porta (di serie 40001): frequenza, modo, split e PTT passano alla radio, l'audio ricevuto arriva al programma e quello che trasmette va alla radio, come per una radio SDR con TCI. Il server ascolta solo su questo PC. Stato: 	Dijital programda «TCI Client» telsizini seç (JTDX: Settings › Radio › TCI), adres 127.0.0.1 ve bu port (varsayılan 40001): frekans, mod, split ve PTT telsize gider, alınan ses programa gelir ve programın gönderdiği telsize gider, TCI'li bir SDR telsiz için olduğu gibi. Sunucu yalnızca bu bilgisayarda dinler. Durum: 
+Nero	Siyah
+nero	siyah
+nessun abbinamento	eşleştirme yok
+nessun altro router UPnP: non uso l'apparecchio 	başka UPnP yönlendirici yok: cihazı kullanmıyorum 
+nessun broker	broker yok
+Nessun cavo trovato: installa BlackHole 2ch (brew install blackhole-2ch) e riavvia il programma.	Kablo bulunamadı: BlackHole 2ch'yi kur (brew install blackhole-2ch) ve programı yeniden başlat.
+Nessun cavo trovato: installa VB-CABLE (lo propone l'installatore) e riavvia il PC.	Kablo bulunamadı: VB-CABLE'ı kur (kurulum programı önerir) ve bilgisayarı yeniden başlat.
+Nessun client abbinato.	Eşleştirilmiş istemci yok.
+Nessun dispositivo MIDI trovato. 	MIDI cihazı bulunamadı. 
+Nessun filtro	Filtre yok
+nessun filtro: escono anche le porte alte	filtre yok: yüksek portlar da çıkıyor
+nessun indirizzo del server sul broker	broker'da sunucu adresi yok
+nessun indirizzo IPv6 pubblico su questo PC	bu bilgisayarda genel IPv6 adresi yok
+nessun pacchetto UDP da 4 s	4 sn'de UDP paketi yok
+nessun server abbinato	eşleştirilmiş sunucu yok
+Nessun server abbinato.	Eşleştirilmiş sunucu yok.
+Nessun server ha risposto a questo codice fisso (cifre sbagliate, codice fisso disattivato o cambiato, server spento).	Bu sabit koda hiçbir sunucu yanıt vermedi (yanlış haneler, sabit kod kapalı veya değiştirilmiş, sunucu kapalı).
+Nessun server ha risposto a questo numero (cifre sbagliate, numero scaduto o broker MQTT irraggiungibili).	Bu numaraya hiçbir sunucu yanıt vermedi (yanlış haneler, numaranın süresi doldu veya MQTT broker'lara erişilemiyor).
+nessuna memoria	hafıza yok
+Nessuna porta aperta sul router: aspetto le porte del client	Yönlendiricide açık port yok: istemcinin portlarını bekliyorum
+Nessuna porta apribile	Hiçbir port açılamıyor
+nessuna porta per il CW: il CW viene inviato via CAT	CW için port yok: CW CAT üzerinden gönderilir
+Nessuna porta è apribile: io mi spengo perché non riesco a funzionare.	Hiçbir port açılamıyor: çalışamadığım için kapanıyorum.
+nessuna porta è risultata raggiungibile da internet su nessuno dei due lati	hiçbir tarafta hiçbir portun internetten erişilebilir olduğu görülmedi
+nessuna risorsa libera	boş kaynak yok
+nessuna risposta	yanıt yok
+nessuna risposta (i pacchetti vengono scartati: firewall, router senza inoltro o CGNAT)	yanıt yok (paketler atılıyor: güvenlik duvarı, yönlendirmesiz yönlendirici veya CGNAT)
+Niente cambi di frequenza, modo, filtro e split durante la trasmissione	Yayın sırasında frekans, mod, filtre ve split değişikliği yok
+Nome	Ad
+nome del client	istemcinin adı
+nome del server	sunucunun adı
+Nome sul tasto	Düğmenin adı
+nome utente (da 1 a 32 caratteri) e password (al massimo 32) dell'utente KNS della radio	telsizin KNS kullanıcısının kullanıcı adı (1-32 karakter) ve parolası (en fazla 32)
+Nome utente e password della radio: al massimo 	Telsizin kullanıcı adı ve parolası: en fazla 
+nome utente e password della radio: al massimo 16 caratteri (come nel menu Network User della radio)	telsizin kullanıcı adı ve parolası: en fazla 16 karakter (telsizin Network User menüsündeki gibi)
+nome utente o password della radio sbagliati	telsizin kullanıcı adı veya parolası yanlış
+nome utente o password KNS sbagliati (provati amministratore e utente): controlla il menu KNS della radio	KNS kullanıcı adı veya parolası yanlış (yönetici ve kullanıcı denendi): telsizin KNS menüsünü kontrol et
+Nominativo	Çağrı işareti
+nominativo	çağrı işareti
+non autorizzato (PCP disattivato o vietato per questo PC nel router)	yetkisiz (yönlendiricide PCP kapalı veya bu bilgisayar için yasak)
+non avviata: 	başlatılmadı: 
+Non c'è ancora un abbinamento da esportare.	Henüz dışa aktarılacak eşleştirme yok.
+Non collegato al server	Sunucuya bağlı değil
+non configurata	yapılandırılmadı
+non disponibile su Windows 32 bit	32 bit Windows'ta kullanılamaz
+Non disponibile su Windows 32 bit.	32 bit Windows'ta kullanılamaz.
+non disponibile: 	kullanılamıyor: 
+Non disponibili nella versione per Windows 32 bit.	32 bit Windows sürümünde kullanılamaz.
+non il router che porta a internet: le porte aperte lì non arrivano da fuori.\nAttiva l'UPnP sul router principale (di solito 192.168.1.1 o 192.168.0.1) e, se puoi, spegnilo sull'altro apparecchio. Oppure scegli due porte in Impostazioni › PORTE APERTE SUL ROUTER e inoltrale a mano verso questo PC.	internete bakan yönlendirici değil: orada açılan portlar dışarıdan girişe izin vermez.\nAna yönlendiricide UPnP'yi aç (genellikle 192.168.1.1 veya 192.168.0.1) ve mümkünse diğer cihazda kapat. Veya Ayarlar › YÖNLENDİRİCİDE AÇIK PORTLAR bölümünden iki port seçip bu bilgisayara elle yönlendir.
+NON raggiungibile	ERİŞİLEMİYOR
+Non riesco a preparare l'abbinamento: il motivo è nell'ultima riga del registro qui sotto. Poi premi Riprova.	Eşleştirmeyi hazırlayamıyorum: neden aşağıdaki kaydın son satırında. Sonra Tekrar dene'ye bas.
+Non riesco a salvare: 	Kaydedilemiyor: 
+Non riesco a salvarla: 	Kaydedilemiyor: 
+Non riesco a salvarlo: 	Kaydedilemiyor: 
+Non riesco a scrivere il registro: 	Defter yazılamıyor: 
+non risponde	yanıt vermiyor
+non sono compatibili. Aggiorna tutti e due i PC alla stessa versione.	uyumlu değil. İki bilgisayarı da aynı sürüme güncelle.
+non verificabile	doğrulanamıyor
+non verificabile (portquiz.net non risponde)	doğrulanamıyor (portquiz.net yanıt vermiyor)
+non verificabile (servizi esterni non disponibili): la considero buona	doğrulanamıyor (dış hizmetler kullanılamıyor): iyi kabul ediyorum
+Notch automatico (ANF)	Otomatik notch (ANF)
+Notch automatico (Hamlib ANF)	Otomatik notch (Hamlib ANF)
+Note	Notlar
+Note (	Notlar (
+Notte	Gece
+notte	gece
+NOVITÀ DELLA 0.3.9\n- Decodifica CW con la rete neurale DeepCW (scheda CW › «Decodifica»), cascata in stile SkyRoof con «Contrasto»\n  e «Colori»: vedi MODO CW più sotto.\n- Meno RAM: l'eseguibile non è più compresso (26-40 MB in meno mentre il programma è aperto).\n- Ricerca del router (UPnP): il programma chiede prima al router se risponde e solo dopo usa Open.NAT; prima\n  la ricerca poteva occupare fino a tre core per 30 secondi ogni minuto e mezzo.\n- Linux: niente giri a vuoto se la scheda audio USB si stacca.	0.3.9'DA YENİLER\n- DeepCW sinir ağıyla CW kod çözme (CW sekmesi › «Kod çözme»), «Kontrast» ve «Renkler» ile SkyRoof tarzı şelale:\n  aşağıda CW MODU'na bak.\n- Daha az RAM: program dosyası artık sıkıştırılmış değil (program açıkken 26-40 MB daha az).\n- Yönlendirici arama (UPnP): program önce yönlendiricinin yanıt verip vermediğini sorar ve ancak sonra Open.NAT kullanır; önceden\n  arama her bir buçuk dakikada 30 saniye boyunca üç çekirdeğe kadar yük bindirebiliyordu.\n- Linux: USB ses kartı çıkarılırsa boş döngü yok.
+NOVITÀ DELLA 0.4.0\n- .NET 10: .NET 8 non riceve più correzioni di sicurezza dal 10 novembre 2026 (Windows 7 resta su .NET 6).\n- Aggiornamenti firmati: l'aggiornamento automatico installa solo versioni firmate dall'autore (SHA256SUMS\n  firmato); un file sostituito su GitHub o una versione senza firma non si installano da soli.\n- Flatpak per Linux (x86_64 e ARM64) con Hamlib e i cavi audio virtuali; Homebrew sui Mac; winget su Windows.\n- Audio Opus con meno memoria temporanea (Concentus 2.2).	0.4.0'DA YENİLER\n- .NET 10: .NET 8, 10 Kasım 2026'dan beri güvenlik düzeltmesi almıyor (Windows 7 .NET 6'da kalır).\n- İmzalı güncellemeler: otomatik güncelleme yalnızca yazarın imzaladığı sürümleri kurar (imzalı\n  SHA256SUMS); GitHub'da değiştirilmiş bir dosya veya imzasız bir sürüm kendiliğinden kurulmaz.\n- Hamlib ve sanal ses kablolarıyla Linux için Flatpak (x86_64 ve ARM64); Mac'te Homebrew; Windows'ta winget.\n- Daha az geçici bellekle Opus ses (Concentus 2.2).
+NR neurale	Sinirsel NR
+NR neurale spento: 	Sinirsel NR kapalı: 
+Numero	Numara
+Numero di abbinamento (10 cifre) mostrato dal server, o codice fisso del server (12 cifre)	Sunucunun gösterdiği eşleştirme numarası (10 hane) veya sunucunun sabit kodu (12 hane)
+Numero di abbinamento da dettare al client (10 minuti, una sola volta)	İstemciye okunacak eşleştirme numarası (10 dakika, yalnızca bir kez)
+Numero non valido: servono 	Geçersiz numara: şu kadar gerekir: 
+numero temporaneo	geçici numara
+nuova	yeni
+Nuova QRG (Hz)	Yeni frekans (Hz)
+Ogni QSO va anche a 	Her QSO ayrıca şuraya gider: 
+Operatore alla radio (	Telsizin başında operatör (
+pacat/parec non disponibili: 	pacat/parec kullanılamıyor: 
+Pacchetti persi	Kayıp paketler
+PACCHETTO	PAKET
+pactl non disponibile (installa pulseaudio-utils o pipewire-pulse)	pactl kullanılamıyor (pulseaudio-utils veya pipewire-pulse kur)
+pagina non trovata	sayfa bulunamadı
+pagina web	web sayfası
+pagina web da 	şuradan web sayfası: 
+Panadapter dallo scopio della radio (comandi CI-V 27 10 e 27 11 sul flusso di rete)	Telsizin ekranından panadapter (ağ akışı üzerinden CI-V komutları 27 10 ve 27 11)
+PANADAPTER DELLA RADIO	TELSİZİN PANADAPTER'I
+PANADAPTER DELLA RADIO (dalla 0.3.0)\nLo spettro della radio, a scelta: sul server Impostazioni › Panadapter (spento all'installazione), su ogni PC\nImpostazioni › Finestra principale. SDR con CAT via TCI: flusso IQ, niente altro da impostare. Icom con scopio:\nuna porta CI-V che Hamlib non usa (per esempio la seconda porta USB impostata come CI-V), velocità e indirizzo\nCI-V della radio. Clic sullo spettro = sintonia lì, rotella = un passo. Funzione nuova: se resta in attesa dei\ndati, la riga di stato e sessioni.log (righe PANADAPTER) dicono cosa manca.\nFonti: Icom CI-V Reference Guide IC-9700 e IC-7300MK2 (comandi 27 00, 27 10, 27 11)\n  https://www.icomfrance.com/uploads/files/produit/not-IC-9700_ENG_CI-V_1-en.pdf\n  https://icomuk.co.uk/files/icom/PDF/productAdditionalFile/IC-7300MK2_ENG_CI-V_0.pdf\n  Libreria TCI github.com/ftl/tci (iq_start, iq_samplerate, dds, rx_nr_enable, rx_nb_enable, rx_anf_enable, sql_enable)\n  https://pkg.go.dev/github.com/ftl/tci/client\n  Manuale di rigctl (funzioni NR, NB, ANF, COMP; livelli ATT, PREAMP, AGC, SQL, ALC)\n  https://hamlib.sourceforge.net/html/rigctl.1.html	TELSİZİN PANADAPTER'I (0.3.0'dan beri)\nTelsizin spektrumu, isteğe bağlı: sunucuda Ayarlar › Panadapter (kurulumda kapalı), her bilgisayarda\nAyarlar › Ana pencere. TCI üzerinden CAT'li SDR: IQ akışı, başka ayar gerekmez. Ekranlı Icom:\nHamlib'in kullanmadığı bir CI-V portu (örneğin CI-V olarak ayarlanmış ikinci USB portu), telsizin hızı ve CI-V\nadresi. Spektruma tıklama = oraya ayarla, tekerlek = bir adım. Yeni: veri beklemeye devam ederse\ndurum satırı ve sessioni.log (PANADAPTER satırları) neyin eksik olduğunu söyler.\nKaynaklar: Icom CI-V Reference Guide IC-9700 ve IC-7300MK2 (komutlar 27 00, 27 10, 27 11)\n  https://www.icomfrance.com/uploads/files/produit/not-IC-9700_ENG_CI-V_1-en.pdf\n  https://icomuk.co.uk/files/icom/PDF/productAdditionalFile/IC-7300MK2_ENG_CI-V_0.pdf\n  TCI kütüphanesi github.com/ftl/tci (iq_start, iq_samplerate, dds, rx_nr_enable, rx_nb_enable, rx_anf_enable, sql_enable)\n  https://pkg.go.dev/github.com/ftl/tci/client\n  rigctl kılavuzu (NR, NB, ANF, COMP işlevleri; ATT, PREAMP, AGC, SQL, ALC düzeyleri)\n  https://hamlib.sourceforge.net/html/rigctl.1.html
+Panadapter della radio (se il server lo fornisce)	Telsizin panadapter'ı (sunucu sunuyorsa)
+PANADAPTER DELLA RADIO (SERVER)	TELSİZİN PANADAPTER'I (SUNUCU)
+Panadapter della radio per i client e per questa finestra	İstemciler ve bu pencere için telsizin panadapter'ı
+Passo di sintonia	Ayar adımı
+PEDALE PTT E TASTO CW (CLIENT)	PTT PEDALI VE CW ANAHTARI (İSTEMCİ)
+PEDALE PTT E TASTO CW (client)\nImpostazioni › «Pedale PTT e tasto CW». Collega un pedale tra RTS e CTS e un tasto verticale tra DTR e DSR di una\nporta seriale (anche adattatore USB): il programma alza RTS e DTR e legge CTS/DSR/DCD ogni millisecondo.\nIl tasto viene ripetuto sul server con un ritardo fisso (250 ms di serie) che assorbe i ritardi di internet.\nVa bene anche la porta virtuale di un altro programma: su Windows una coppia com0com (RTS→CTS, DTR→DSR).	PTT PEDALI VE CW ANAHTARI (istemci)\nAyarlar › «PTT pedalı ve CW anahtarı». Bir seri portta (USB adaptör de olur) RTS ile CTS arasına bir pedal, DTR ile DSR arasına\nbir düz anahtar bağla: program RTS ve DTR'yi ayarlar ve CTS/DSR/DCD'yi her milisaniyede okur.\nManipülasyon sunucuda internet gecikmelerini emen sabit bir gecikmeyle (varsayılan 250 ms) tekrarlanır.\nBaşka bir programın sanal portu da çalışır: Windows'ta bir com0com çifti (RTS→CTS, DTR→DSR).
+Per 20 giri il server e il client si sono scambiati sul broker MQTT le porte aperte con UPnP e hanno provato a collegarsi in tutti e due i versi, senza riuscirci.	20 tur boyunca sunucu ve istemci MQTT broker üzerinden UPnP ile açılan portları değiştirdi ve iki yönde de başarısız bağlanmayı denedi.
+Per invertire i ruoli i due programmi devono essere collegati.	Rol değiştirmek için iki programın bağlı olması gerekir.
+Per mandare una nota il client dev'essere collegato al server.	Not göndermek için istemcinin sunucuya bağlı olması gerekir.
+per questo sistema non c'è un pacchetto che si aggiorna da solo	bu sistem için kendiliğinden güncellenen bir paket yok
+Per usare il programma serve la dichiarazione d'uso radioamatoriale.	Programı kullanmak için amatör telsiz kullanımı beyanı gerekir.
+Percorso del programma non disponibile.	Programın yolu kullanılamıyor.
+Percorso di rigctld	rigctld yolu
+Percorso di rigctld (vuoto = automatico)	rigctld yolu (boş = otomatik)
+perforazione non riuscita dopo 	hole punching şundan sonra başarısız: 
+perforazione non riuscita: l'audio resta su TCP	hole punching başarısız: ses TCP'de kalıyor
+perforazione riuscita in 	hole punching başarılı, şurada: 
+perforazione riuscita verso 	hole punching başarılı, şuraya: 
+PIÙ ASCOLTATORI (server, dalla 0.3.6)\nImpostazioni › Sicurezza in trasmissione (server) › «Altri client e pagine web possono collegarsi in solo ascolto»\n(attiva di serie). Mentre un operatore usa la radio, fino a 8 altri client abbinati o pagine web si collegano lo\nstesso: sentono l'audio della radio e vedono frequenza e strumenti, ma non trasmettono né cambiano nulla. In alto\ncompare «tu sei in solo ascolto: trasmette X»; sul server il riquadro dell'altro PC mostra gli ascoltatori.\nQuando l'operatore si scollega gli ascoltatori vengono scollegati e il primo che si ricollega diventa operatore.	BİRDEN FAZLA DİNLEYİCİ (sunucu, 0.3.6'dan beri)\nAyarlar › Yayın güvenliği (sunucu) › «Diğer istemciler ve web sayfaları yalnızca dinleme için bağlanabilir»\n(varsayılan açık). Bir operatör telsizi kullanırken en fazla 8 diğer eşleştirilmiş istemci veya web sayfası yine de\nbağlanabilir: telsizin sesini duyar, frekansı ve göstergeleri görür ama yayın yapmaz ve hiçbir şeyi değiştirmez. Üstte\n«yalnızca dinliyorsun: X yayında» görünür; sunucuda diğer bilgisayarın alanı dinleyicileri gösterir.\nOperatör bağlantıyı kesince dinleyicilerin bağlantısı kesilir ve ilk yeniden bağlanan operatör olur.
+Play: ascolto sull'uscita audio locale, senza PTT.	Oynat: yerel ses çıkışında dinle, PTT olmadan.
+Porta	Port
+porta 	port 
+Porta al pitch (QSY)	Tona (QSY)
+Porta CI-V	CI-V portu
+porta CI-V non scelta	CI-V portu seçilmedi
+Porta CW 	CW portu 
+porta del PC occupata	bilgisayarın portu meşgul
+Porta di controllo della radio non valida (di solito 50001).	Geçersiz telsiz kontrol portu (genellikle 50001).
+Porta HTTPS	HTTPS portu
+porta nuova del server	sunucu için yeni port
+porta nuova in rete locale	yerel ağda yeni port
+Porta PTT 	PTT portu 
+Porta seriale	Seri port
+Porta seriale 	Seri port 
+Porta seriale del client letta come ingresso: un pedale tra RTS e CTS, un tasto verticale tra DTR e DSR. Va bene anche la porta virtuale di un altro programma (su Windows una coppia com0com).	İstemcinin seri portu giriş olarak okunur: RTS ile CTS arasında pedal, DTR ile DSR arasında düz anahtar. Başka bir programın sanal portu da çalışır (Windows'ta bir com0com çifti).
+Porta seriale per il CW	CW için seri port
+Porta seriale per RTS/DTR	RTS/DTR için seri port
+Porta seriale – DTR	Seri port – DTR
+Porta seriale – RTS	Seri port – RTS
+Porta TCI	TCI portu
+Porta UDP	UDP portu
+porta UDP 	UDP portu 
+PORTE 	PORTLAR 
+Porte 8883 e 8886: collegamento cifrato (TLS) con il certificato verificato; se non riesce il programma usa la 1883 da solo. I messaggi sono comunque cifrati con la chiave dell'abbinamento. Di serie: 	Port 8883 ve 8886: doğrulanmış sertifikalı şifreli bağlantı (TLS); başarılı olmazsa program kendisi 1883'ü kullanır. Mesajlar her durumda eşleştirme anahtarıyla şifrelidir. Varsayılan: 
+PORTE APERTE SUL ROUTER	YÖNLENDİRİCİDE AÇIK PORTLAR
+Porte automatiche	Otomatik portlar
+Porte automatiche in uso adesso (cambiano a ogni avvio)	Şu an kullanılan otomatik portlar (her başlatmada değişir)
+PORTE con le porte del client non sono riuscito ad aprirne due: torno alle porte casuali	PORTLAR istemcinin portlarıyla iki tane açamadım: rastgele portlara dönüyorum
+porte del server non pronte	sunucunun portları hazır değil
+PORTE E COLLEGAMENTO\nIl server apre due porte con UPnP (controllo TCP, audio TCP+UDP) e chiede a un server esterno se sono davvero\nraggiungibili da internet; le prime due porte utili vanno sul broker MQTT. Il client le prova; se non riesce apre\nle sue porte, le verifica e le manda al server sul broker MQTT: il server si collega al client (collegamento\ninverso) oppure cambia le sue porte. Il ciclo si ripete per 20 giri; dopo il ventesimo compare «Nessuna porta è\napribile» e il client si chiude con «Exit». Attiva UPnP su almeno uno dei due router.\nRouter senza UPnP: il server usa comunque due porte locali (vanno bene con DMZ o inoltro manuale, e sempre dalla\nstessa rete locale). Se i due PC sono nella stessa casa il client prova anche l'indirizzo locale del server.\nSe le porte del server non sono raggiungibili da internet compare un avviso con le porte da inoltrare.\nA collegamento fatto l'audio prova anche UDP (STUN e perforazione del NAT); se UDP non passa resta su TCP.\nIl percorso in uso compare nella riga della rete dell'altro PC («audio UDP» o «audio TCP»).\nRETI FILTRATE (dalla 0.2.4): all'avvio il client prova quali porte escono dalla sua rete (443, 80, 8443, 8080…).\nSe la rete le filtra (aziende, alberghi, Wi-Fi pubblici) manda l'elenco al server sul broker MQTT e il server\nchiede al router proprio quelle come porte esterne, inoltrate verso porte libere del PC.\nABBINAMENTO CON IL CICLO DELLE PORTE (dalla 0.2.7): il server dice al client se le sue porte sono raggiungibili da\ninternet (e se è dietro CGNAT). Se i due PC escono con lo stesso IP pubblico il client prova prima la rete locale.\nSe il collegamento diretto non riesce partono fino a 20 giri: in ognuno il client apre una porta NUOVA (a giri\nalterni una comune come 443, 80, 8080 o una a caso), la verifica e la propone al server sul broker; il server\nprova a collegarsi a lei (collegamento inverso), poi apre anche lui una porta nuova, la verifica e la comunica;\nil client la prova subito. Nessuna porta viene provata due volte. Una porta del server raggiungibile da internet\ndiventa la sua porta di controllo. Tutto lo scambio compare riga per riga nella finestra di abbinamento.\nROUTER (dalla 0.2.8): il router si cerca prima con UPnP e solo se non risponde con NAT-PMP. Se rifiuta le porte\nil programma prova l'altro protocollo; se le rifiuta comunque usa una porta del PC (rete locale, DMZ, inoltro\nmanuale) e l'abbinamento continua con il ciclo delle porte e il collegamento inverso.\nPORTE APERTE SUL ROUTER (dalla 0.3.4): in Impostazioni si scrivono due porte, controllo (TCP) e audio\n(TCP e UDP), da inoltrare a mano sul router principale verso il PC con lo stesso numero dentro e fuori. Il server\nle usa al posto di quelle casuali; il client le propone per il collegamento inverso. Sotto c'è l'elenco delle due\nporte da aprire, con «Copia l'elenco». Se all'UPnP risponde un altro apparecchio della rete (ripetitore, nodo\nmesh, router in cascata: il suo IP esterno è nella stessa rete del PC) il programma non lo usa e lo scrive nel\nregistro; con doppio NAT o CGNAT prova una sola porta invece di 6.\nFIREWALL DI WINDOWS: l'installatore consente il programma su tutte le reti; con le versioni portatili usa\nImpostazioni › Rete e audio › «Consenti nel firewall di Windows» (serve soprattutto sul server).	PORTLAR VE BAĞLANTI\nSunucu UPnP ile iki port açar (kontrol TCP, ses TCP+UDP) ve bir dış sunucuya bunların internetten gerçekten\nerişilebilir olup olmadığını sorar; ilk iki kullanılabilir port MQTT broker'a konur. İstemci bunları dener; başaramazsa\nkendi portlarını açar, kontrol eder ve MQTT broker üzerinden sunucuya gönderir: sunucu istemciye bağlanır (ters\nbağlantı) veya portlarını değiştirir. Döngü 20 tur tekrarlanır; yirmincisinden sonra «Hiçbir port açılamıyor»\ngörünür ve istemci «Exit» ile kapanır. İki yönlendiriciden en az birinde UPnP'yi aç.\nUPnP'siz yönlendirici: sunucu yine de iki yerel port kullanır (DMZ veya elle yönlendirmeyle ve her zaman\naynı yerel ağdan çalışır). İki bilgisayar aynı evdeyse istemci sunucunun yerel adresini de dener.\nSunucunun portlarına internetten erişilemiyorsa yönlendirilecek portları içeren bir mesaj görünür.\nBağlantı kurulduktan sonra ses UDP'yi de dener (STUN ve NAT hole punching); UDP geçmezse TCP'de kalır.\nKullanılan yol diğer bilgisayarın ağ satırında görünür («ses UDP» veya «ses TCP»).\nFİLTRELİ AĞLAR (0.2.4'ten beri): başlangıçta istemci ağından hangi portların çıktığını dener (443, 80, 8443, 8080…).\nAğ bunları filtreliyorsa (şirketler, oteller, genel Wi-Fi) listeyi MQTT broker üzerinden sunucuya gönderir ve sunucu\nyönlendiriciden tam bu portları, bilgisayarın boş portlarına yönlendirilmiş dış portlar olarak ister.\nPORT DÖNGÜSÜYLE EŞLEŞTİRME (0.2.7'den beri): sunucu istemciye portlarının internetten erişilebilir olup\nolmadığını (ve CGNAT arkasında olup olmadığını) söyler. İki bilgisayar aynı genel IP ile çıkıyorsa istemci önce yerel ağı dener.\nDoğrudan bağlantı başarısız olursa en fazla 20 tur başlar: her turda istemci YENİ bir port açar (iki turda bir\n443, 80, 8080 gibi yaygın bir port veya rastgele bir port), kontrol eder ve broker üzerinden sunucuya önerir; sunucu\nona bağlanmayı dener (ters bağlantı), sonra kendisi yeni bir port açar, kontrol eder ve bildirir;\nistemci hemen dener. Hiçbir port iki kez denenmez. İnternetten erişilebilen bir sunucu portu\nonun kontrol portu olur. Tüm değişim eşleştirme penceresinde satır satır gösterilir.\nYÖNLENDİRİCİ (0.2.8'den beri): yönlendirici önce UPnP ile, yalnızca yanıt vermezse NAT-PMP ile aranır. Portları reddederse\nprogram diğer protokolü dener; yine reddederse bilgisayarın bir portunu kullanır (yerel ağ, DMZ, elle\nyönlendirme) ve eşleştirme port döngüsü ve ters bağlantıyla devam eder.\nYÖNLENDİRİCİDE AÇIK PORTLAR (0.3.4'ten beri): Ayarlar'da iki port yazılır, kontrol (TCP) ve ses\n(TCP ve UDP); ana yönlendiricide içeride ve dışarıda aynı numarayla bilgisayara elle yönlendirilir. Sunucu\nrastgele portlar yerine bunları kullanır; istemci bunları ters bağlantı için önerir. Aşağıda açılacak iki portun\nlistesi «Listeyi kopyala» ile birlikte. Ağdaki başka bir cihaz UPnP'ye yanıt veriyorsa (tekrarlayıcı, mesh\ndüğümü, art arda yönlendirici: dış IP'si bilgisayarla aynı ağda), program onu kullanmaz ve kayda\nyazar; çift NAT veya CGNAT ile 6 yerine yalnızca bir port dener.\nWINDOWS GÜVENLİK DUVARI: kurulum programı tüm ağlarda programa izin verir; taşınabilir sürümlerde şunu kullan:\nAyarlar › Ağ ve ses › «Windows Güvenlik Duvarı'nda izin ver» (özellikle sunucuda gerekli).
+PORTE ifconfig.co ha provato 	PORTLAR ifconfig.co denedi 
+PORTE ifconfig.co non disponibile: 	PORTLAR ifconfig.co kullanılamıyor: 
+PORTE ifconfig.co: risposta 	PORTLAR ifconfig.co: yanıt 
+PORTE il client esce solo da alcune porte (	PORTLAR istemci yalnızca bazı portlardan çıkıyor (
+PORTE la porta 	PORTLAR port 
+PORTE porta esterna 	PORTLAR dış port 
+PORTE porta scelta 	PORTLAR seçilen port 
+PORTE portchecker.io ha provato la porta 	PORTLAR portchecker.io portu denedi 
+PORTE portchecker.io non disponibile: 	PORTLAR portchecker.io kullanılamıyor: 
+PORTE portchecker.io: risposta 	PORTLAR portchecker.io: yanıt 
+PORTE porte scelte dall'utente tolte: si torna alle porte automatiche	PORTLAR kullanıcının seçtiği portlar kaldırıldı: otomatik portlara dönüş
+PORTE porte scelte per il client: controllo 	PORTLAR istemci için seçilen portlar: kontrol 
+PORTE prime due porte utili del server: controllo TCP 	PORTLAR sunucunun ilk iki kullanılabilir portu: kontrol TCP 
+Porte scelte da aprire sul router	Yönlendiricide açılacak seçili portlar
+PORTE uscita del client: 	PORTLAR istemcinin çıkışı: 
+PORTE uso le porte scelte: controllo TCP 	PORTLAR seçilen portları kullanıyorum: kontrol TCP 
+PORTE verifica esterna TCP 	PORTLAR dış TCP kontrolü 
+Porte, chiavi e riconnessione sono gestite in automatico.	Portlar, anahtarlar ve yeniden bağlanma otomatik yönetilir.
+Potenza	Güç
+POTENZA\nCursore da 1 a 100 W se la radio converte in watt, altrimenti da 1 a 100 %.	GÜÇ\nTelsiz vata çeviriyorsa 1'den 100 W'a, aksi halde 1'den 100 %'ye kaydırıcı.
+Preamplificatore: ogni clic passa al valore successivo, poi spento	Ön yükselteç: her tıklama sonraki değere geçer, sonra kapalı
+Precedenza a chi è alla radio: dopo una trasmissione locale il client non trasmette per	Telsizin başındakine öncelik: yerel bir yayından sonra istemci şu süre yayın yapmaz:
+predefinito	varsayılan
+Preparo il numero…	Numarayı hazırlıyorum…
+previsione porta: provo 32 porte da 	port tahmini: şundan itibaren 32 port deniyorum: 
+Prima di sbloccare controlla antenna, cavo e connettori, l'accordatore e che la frequenza sia nella banda dell'antenna.	Kilidi açmadan önce anteni, kabloyu ve konektörleri, anten tunerını ve frekansın antenin bandında olduğunu kontrol et.
+PROBE ricevuto da 	PROBE şuradan alındı: 
+PROGRAMMI DIGITALI (CLIENT)	DİJİTAL PROGRAMLAR (İSTEMCİ)
+PROGRAMMI DIGITALI (client, non su Windows 32 bit)\nImpostazioni › «Programmi digitali». Nel programma (WSJT-X, JTDX, JS8Call, fldigi…) scegli la radio Hamlib\n«NET rigctl», indirizzo 127.0.0.1:4532, PTT «CAT». Audio:\n- Windows 64 bit: VB-CABLE (lo propone l'installatore). Con un cavo il programma usa «CABLE Output» come ingresso\n  e «CABLE Input» come uscita; IP-TRX-CTRL fa il contrario e lavora in semi-duplex. Con due cavi uno per direzione.\n- macOS: BlackHole 2ch (brew install blackhole-2ch).\n- Linux / Raspberry: il programma crea da solo i cavi IPTRX_RX e IPTRX_TX con pactl. Nel programma digitale:\n  ingresso «Monitor of IP-TRX-CTRL_RX», uscita «IP-TRX-CTRL_TX».\nQuando il programma chiede il PTT, IP-TRX-CTRL trasmette con l'audio del programma invece del microfono.	DİJİTAL PROGRAMLAR (istemci, 32 bit Windows'ta değil)\nAyarlar › «Dijital programlar». Programda (WSJT-X, JTDX, JS8Call, fldigi…) Hamlib telsizi\n«NET rigctl»i seç, adres 127.0.0.1:4532, PTT «CAT». Ses:\n- 64 bit Windows: VB-CABLE (kurulum programı önerir). Tek kabloyla program «CABLE Output»u giriş\n  ve «CABLE Input»u çıkış olarak kullanır; IP-TRX-CTRL tersini yapar ve yarı çift yönlü çalışır. İki kabloyla, her yön için bir tane.\n- macOS: BlackHole 2ch (brew install blackhole-2ch).\n- Linux / Raspberry: program IPTRX_RX ve IPTRX_TX kablolarını pactl ile kendisi oluşturur. Dijital programda:\n  giriş «Monitor of IP-TRX-CTRL_RX», çıkış «IP-TRX-CTRL_TX».\nProgram PTT istediğinde IP-TRX-CTRL mikrofon yerine programın sesiyle yayın yapar.
+Programmi digitali: 	Dijital programlar: 
+Programmi digitali: audio non avviato (	Dijital programlar: ses başlatılmadı (
+Pronto	Hazır
+Pronto · F1..F8 (Ctrl+Alt+F1..F8 da altri programmi), Esc interrompe · il microfono è escluso mentre parte un messaggio	Hazır · F1..F8 (diğer programlardan Ctrl+Alt+F1..F8), Esc durdurur · bir mesaj çalarken mikrofon sessizdir
+Pronto · F1..F8 mandano il testo della macro al server, che lo trasmette in CW (	Hazır · F1..F8 makro metnini sunucuya gönderir, sunucu onu CW olarak yayınlar (
+PROTEZIONE ROS\nIl server legge il ROS (SWR) della radio mentre trasmette. Con ROS da 1.9 in su la barra del ROS lampeggia in\nrosso (avviso). Con ROS da 2.5 in su per due letture di fila (circa un secondo) il server toglie il PTT, ferma\nmessaggi WAV, CW e audio verso la radio e blocca la trasmissione; sul client (e sul server) compare una finestra.\nLa trasmissione resta bloccata finché non premi «Sblocca la trasmissione»: se hai chiuso la finestra, clic sulla\nbarra del ROS per riaprirla. Controlla antenna, cavi, accordatore e banda prima di sbloccare.\nLa protezione è attiva dall'installazione; si disattiva o si cambiano le soglie in Impostazioni › Radio (server),\nanche dal client quando è collegato. Funziona se la radio fornisce il ROS a Hamlib (livello SWR).	SWR KORUMASI\nSunucu yayın sırasında telsizin SWR'sini okur. SWR 1,9 veya üzerindeyken SWR çubuğu kırmızı\nyanıp söner (uyarı). SWR 2,5 veya üzerinde art arda iki okumada (yaklaşık bir saniye) sunucu PTT'yi bırakır,\nWAV mesajlarını, CW'yi ve telsize giden sesi durdurur ve yayını engeller; istemcide (ve sunucuda) bir pencere görünür.\nYayın «Yayın kilidini aç»a basana kadar engelli kalır: pencereyi kapattıysan yeniden açmak için\nSWR çubuğuna tıkla. Kilidi açmadan önce anteni, kabloları, tuneri ve bandı kontrol et.\nKoruma kurulumdan beri açık; Ayarlar › Telsiz (sunucu) bölümünden kapatılır veya eşikler değiştirilir,\nistemci bağlıyken ondan da. Telsiz Hamlib'e SWR veriyorsa çalışır (SWR düzeyi).
+Protezione ROS (consigliata, attiva dall'installazione)	SWR koruması (önerilir, kurulumdan beri açık)
+Prova	Dene
+Provo 	Dene 
+PTT\nPulsante «premi e tieni» o barra spaziatrice. Il server manda in trasmissione la radio con il metodo scelto:\nCAT, RTS, DTR, VOX o TCI. Per sicurezza il PTT si rilascia se il collegamento cade o la finestra perde il fuoco.\nLa spia RX/TX lampeggia di rosso quando la radio trasmette. Sotto il PTT una riga dice da quanto dura la\ntrasmissione e il tempo massimo, oppure perché la trasmissione non è permessa.	PTT\n«Bas ve tut» düğmesi veya boşluk. Sunucu telsizi seçilen yöntemle yayına geçirir:\nCAT, RTS, DTR, VOX veya TCI. Güvenlik için bağlantı koparsa veya pencere odağı kaybederse PTT bırakılır.\nTelsiz yayındayken RX/TX ışığı kırmızı yanıp söner. PTT sırasında bir satır yayının ne kadar sürdüğünü\nve azami süreyi ya da yayına neden izin verilmediğini gösterir.
+PTT (PREMI E TIENI)	PTT (BAS VE TUT)
+PTT attivo, attendo 	PTT açık, bekliyorum 
+PTT del programma sul server	Sunucuda programın PTT'si
+PTT NON PERMESSO	PTT'YE İZİN YOK
+PTT non riuscito: 	PTT başarısız: 
+PTT verso la radio	Telsize PTT
+Pulisci	Temizle
+Pulsanti delle bande e passo di sintonia	Bant düğmeleri ve ayar adımı
+PUNCH da indirizzo nuovo 	Yeni adresten PUNCH 
+PUNCH ricevuto	PUNCH alındı
+PUNCH_ACK ricevuto	PUNCH_ACK alındı
+Punto d'incontro MQTT	MQTT buluşma noktası
+può trasmettere	yayın yapabilir
+Può trasmettere (altrimenti solo ascolto)	Yayın yapabilir (aksi halde yalnızca dinleme)
+Quanto filtrare: con i segnali deboli un valore più basso lascia passare più segnale	Ne kadar filtrelenir: zayıf sinyallerde daha düşük bir değer daha fazla sinyali geçirir
+questo PC	bu bilgisayar
+Questo PC: IP-TRX-CTRL 	Bu bilgisayar: IP-TRX-CTRL 
+RADIO (SOLO SERVER)	TELSİZ (YALNIZCA SUNUCU)
+RADIO ICOM IN RETE (SERVER)	AĞDAKİ ICOM TELSİZ (SUNUCU)
+RADIO ICOM IN RETE (server, dalla 0.3.6)\nPer IC-7610, IC-9700, IC-705, IC-7300MK2, IC-905 e altre Icom con la rete: il server parla con la radio come\nRS-BA1 e wfview, senza cavi USB e senza un PC accanto alla radio. Sulla radio: Set › Network › Network Control ON\ne un utente in Network User1. Impostazioni › Radio Icom in rete (server): indirizzo della radio, porta 50001,\nutente e password (cifrata su questo PC). Poi: modello Hamlib della radio, PTT «CAT», scheda audio del server\n«Icom LAN · audio della radio» (ricezione e trasmissione a 8 kHz). Il CAT passa da rigctld collegato a un ponte\ninterno verso il flusso CI-V della radio. Protocollo dalle fonti di wfview (GPL 3) e kappanhang.\n  https://gitlab.com/eliggett/wfview   https://github.com/nonoo/kappanhang	AĞDAKİ ICOM TELSİZ (sunucu, 0.3.6'dan beri)\nIC-7610, IC-9700, IC-705, IC-7300MK2, IC-905 ve ağlı diğer Icom'lar için: sunucu telsizle RS-BA1 ve wfview gibi\nkonuşur, USB kablo olmadan ve telsizin yanında bilgisayar olmadan. Telsizde: Set › Network › Network Control ON\nve Network User1'de bir kullanıcı. Ayarlar › Ağdaki Icom telsiz (sunucu): telsizin adresi, port 50001,\nkullanıcı ve parola (bu bilgisayarda şifreli). Sonra: telsizin Hamlib modeli, PTT «CAT», sunucunun ses kartı\n«Icom LAN · telsizin sesi» (8 kHz'de alım ve yayın). CAT, telsizin CI-V akışına giden dahili bir\nköprüye bağlı rigctld üzerinden gider. Protokol wfview (GPL 3) ve kappanhang kaynaklarından.\n  https://gitlab.com/eliggett/wfview   https://github.com/nonoo/kappanhang
+Radio Icom in rete: indirizzo non impostato (Impostazioni › Radio Icom in rete)	Ağdaki Icom telsiz: adres belirtilmedi (Ayarlar › Ağdaki Icom telsiz)
+Radio Icom: serve una porta CI-V che Hamlib non usa, per esempio la seconda porta USB delle radio che la offrono come CI-V, impostata nel menu della radio. Indirizzo CI-V della radio in esadecimale (IC-7300 94, IC-705 A4, IC-9700 A2, IC-7610 98: controlla nel menu della radio). Il programma accende lo scopio e l'uscita dei dati della cascata (comandi CI-V 27 10 e 27 11). Con altre marche, per ora, il panadapter c'è solo via TCI.	Icom telsiz: Hamlib'in kullanmadığı bir CI-V portu gerekir, örneğin onu CI-V olarak sunan telsizlerde telsizin menüsünde ayarlanmış ikinci USB portu. Telsizin onaltılık CI-V adresi (IC-7300 94, IC-705 A4, IC-9700 A2, IC-7610 98: telsizin menüsünden kontrol et). Program ekranı ve şelale verilerinin gönderimini açar (CI-V komutları 27 10 ve 27 11). Diğer markalarla panadapter şimdilik yalnızca TCI üzerinden.
+RADIO IN RETE (CLIENT DIRETTO)	AĞDAKİ TELSİZ (DOĞRUDAN İSTEMCİ)
+RADIO IN RETE (COLLEGAMENTO DIRETTO)	AĞDAKİ TELSİZ (DOĞRUDAN BAĞLANTI)
+RADIO IN RETE · 	AĞDAKİ TELSİZ · 
+Radio in rete: 	Ağdaki telsiz: 
+Radio in rete: nome utente e password al massimo 	Ağdaki telsiz: kullanıcı adı ve parola en fazla 
+Radio non configurata	Telsiz yapılandırılmadı
+Radio non configurata (Impostazioni)	Telsiz yapılandırılmadı (Ayarlar)
+RADIO REMOTA	UZAK TELSİZ
+RADIO · IN LOCALE · 	TELSİZ · YEREL · 
+Radio: frequenza non ancora nota (la prende dal CAT)	Telsiz: frekans henüz bilinmiyor (CAT üzerinden gelir)
+Radio: — (pitch non letto)	Telsiz: — (ton okunmadı)
+RAGGIUNGIBILE	ERİŞİLEBİLİR
+raggiungibile	erişilebilir
+Rapporto per segnalare un problema	Sorun bildirmek için rapor
+RAPPORTO PER UN PROBLEMA E VERSIONE NUOVA (dalla 0.3.0)\nImpostazioni › Abbinamento e registri › «Rapporto per un problema…»: salva un file con versione, sistema,\nimpostazioni principali e gli ultimi registri, con gli indirizzi IP pubblici sostituiti da [IP-1], [IP-2]…; poi\n«Apri la pagina delle segnalazioni» apre le Issue su GitHub, dove si allega il file.\nAll'avvio e ogni 6 ore il programma chiede a GitHub l'ultima release (api.github.com, senza account).	HATA RAPORU VE YENİ SÜRÜM (0.3.0'dan beri)\nAyarlar › Eşleştirme ve kayıtlar › «Hata raporu…»: sürüm, sistem, ana ayarlar ve son kayıtları içeren,\ngenel IP adreslerinin [IP-1], [IP-2]… ile değiştirildiği bir dosya kaydeder; sonra\n«Hata bildirim sayfasını aç» GitHub'da Issues'u açar, orada dosyayı eklersin.\nBaşlangıçta ve her 6 saatte program GitHub'a en son sürümü sorar (api.github.com, hesap olmadan).
+Rapporto per un problema…	Hata raporu…
+Registra	Deftere yaz
+Registra l'audio di ogni QSO aperto nel «Registro» (dal nominativo scritto fino a «Registra»)	«Defter»de açılan her QSO'nun sesini kaydet (yazılan çağrı işaretinden «Deftere yaz»a kadar)
+Registrazione non avviata: 	Kayıt başlatılmadı: 
+registrazioni WAV nella cartella «registrazioni»	«registrazioni» klasöründe WAV kayıtları
+Registro	Defter
+REGISTRO DEI QSO	QSO KAYDI
+Registro dei QSO (ADIF e invio a GridTracker, JTAlert, Log4OM)	QSO kaydı (ADIF ve GridTracker, JTAlert, Log4OM'a gönderim)
+REGISTRO DEI QSO (dalla 0.3.6)\nPulsante «Registro» in alto: nominativo, RST, locatore, nome, QTH e note; frequenza, banda, modo e orari arrivano\ndalla radio. «Registra» salva in registro.adi nella cartella delle impostazioni e, se attivo, manda il QSO ai\nprogrammi di log con il protocollo UDP di WSJT-X (messaggi «QSO Logged» e «Logged ADIF», porta 2237 di serie):\nGridTracker, JTAlert, Log4OM, N1MM, HRD e altri lo registrano come un QSO di WSJT-X. «Esporta ADIF…» salva un file\nper LoTW (TQSL), QRZ e Club Log. Impostazioni › Registro dei QSO: indirizzo, porta, il mio locatore.	QSO KAYDI (0.3.6'dan beri)\nÜstteki «Defter» düğmesi: çağrı işareti, RST, lokatör, ad, QTH ve notlar; frekans, bant, mod ve saatler\ntelsizden gelir. «Deftere yaz» ayarlar klasöründeki registro.adi'ye kaydeder ve açıksa QSO'yu WSJT-X UDP\nprotokolüyle kayıt programlarına gönderir («QSO Logged» ve «Logged ADIF» mesajları, varsayılan port 2237):\nGridTracker, JTAlert, Log4OM, N1MM, HRD ve diğerleri onu WSJT-X'ten gelen bir QSO gibi kaydeder. «ADIF dışa aktar…» LoTW (TQSL),\nQRZ ve Club Log için bir dosya kaydeder. Ayarlar › QSO kaydı: adres, port, lokatörüm.
+Registro esportato: 	Defter dışa aktarıldı: 
+Registro QSO	QSO kaydı
+registro verboso acceso	ayrıntılı kayıt açık
+Registro verboso per il debug (debug.log nella cartella dei dati: pacchetti delle radio in rete, CAT, TCI, statistiche dell'audio)	Tanılama için ayrıntılı kayıt (veri klasöründe debug.log: ağ telsizlerinin paketleri, CAT, TCI, ses istatistikleri)
+registro verboso spento	ayrıntılı kayıt kapalı
+registro… 	kayıt… 
+Rete client	İstemcinin ağı
+RETE E AUDIO	AĞ VE SES
+Rete filtrata: chiedo al server porte 	Filtreli ağ: sunucudan port istiyorum 
+rete locale	yerel ağ
+rete locale 	yerel ağ 
+rete locale —	yerel ağ —
+Rete server	Sunucunun ağı
+Reti dei due PC	İki bilgisayarın ağı
+ricerca del router: prima UPnP (2 tentativi da 8 s), poi NAT-PMP…	yönlendirici arama: önce UPnP (8 sn'lik 2 deneme), sonra NAT-PMP…
+richiesta non valida	geçersiz istek
+Riduzione del rumore (Hamlib NR)	Gürültü azaltma (Hamlib NR)
+Riduzione del rumore (NR)	Gürültü azaltma (NR)
+Riduzione del rumore con la rete neurale HamNoise, addestrata su segnali HF: modello per la fonia in SSB/AM/FM e per il CW. Non agisce nei modi dati. Aggiunge circa 60 ms di ritardo.	KD sinyalleriyle eğitilmiş HamNoise sinir ağıyla gürültü azaltma: SSB/AM/FM fonisi için bir model ve CW için bir model. Dijital modlarda hiçbir şey yapmaz. Yaklaşık 60 ms gecikme ekler.
+RIGCTL programma digitale collegato (#	RIGCTL dijital program bağlandı (#
+RIGCTL programma digitale scollegato (#	RIGCTL dijital programın bağlantısı kesildi (#
+rigctld esterno: indirizzo e porta	harici rigctld: adres ve port
+Rileva	Tanı
+Rinomina	Yeniden adlandır
+Riprova	Tekrar dene
+risorse esaurite sul router	yönlendiricinin kaynakları tükendi
+ritardo 	gecikme 
+Ritardo fisso del tasto sul server (ms): assorbe i ritardi di internet	Sunucuda sabit manipülasyon gecikmesi (ms): internet gecikmelerini emer
+Ritardo PTT (ms)	PTT gecikmesi (ms)
+ROS	SWR
+Rotella del mouse su una cifra: cambia quella cifra	Bir hane üzerinde fare tekerleği: o haneyi değiştirir
+router con IP 	IP'li yönlendirici 
+router trovato (	yönlendirici bulundu (
+router trovato anche con 	yönlendirici şununla da bulundu: 
+router trovato con 	yönlendirici şununla bulundu: 
+router UPnP non trovato: 	UPnP yönlendirici bulunamadı: 
+RST dato	Verilen RST
+RST ricevuto	Alınan RST
+RUOLI\nServer = il PC collegato alla radio (audio, CAT con Hamlib o TCI, PTT).\nClient = il PC dell'operatore. «Inverti ruoli» scambia i ruoli tra i due PC collegati.	ROLLER\nSunucu = telsize bağlı bilgisayar (ses, Hamlib veya TCI ile CAT, PTT).\nİstemci = operatörün bilgisayarı. «Rol değiştir» iki bağlı bilgisayar arasında rolleri değiştirir.
+Ruoli invertiti: questo PC ora è il CLIENT.	Roller değişti: bu bilgisayar artık İSTEMCİ.
+Ruoli invertiti: questo PC ora è il SERVER.	Roller değişti: bu bilgisayar artık SUNUCU.
+Ruolo di questo PC	Bu bilgisayarın rolü
+RX · audio ricevuto	RX · alınan ses
+Salva	Kaydet
+Salva copia i file scelti nella cartella WAV del programma.	Kaydet, seçilen dosyaları programın WAV klasörüne kopyalar.
+Salva il rapporto	Raporu kaydet
+Salva il rapporto…	Raporu kaydet…
+Salva la frequenza e il modo attuali (in questo PC o sul server, comuni a tutti i client)	Geçerli frekansı ve modu kaydet (bu bilgisayarda veya sunucuda, tüm istemciler için ortak)
+Salva la pagina «Trova il server»	«Sunucuyu bul» sayfasını kaydet
+Salva la pagina «Trova il server»…	«Sunucuyu bul» sayfasını kaydet…
+Salva memoria	Hafızayı kaydet
+Salvata. Copiala sul telefono o sul PC e aprila con il browser: chiede il codice fisso del server e trova l'indirizzo.	Kaydedildi. Telefona veya bilgisayara kopyala ve tarayıcıyla aç: sunucunun sabit kodunu soracak ve adresi bulacak.
+Salvato. Apri una segnalazione (Issue) su GitHub e allega il file.	Kaydedildi. GitHub'da bir hata bildirimi (Issue) aç ve dosyayı ekle.
+Salva…	Kaydet…
+Sblocca la trasmissione	Yayın kilidini aç
+scaduto	süresi doldu
+Scambia punto e linea	Nokta ve çizgiyi değiştir
+scambio dei ruoli	rol değişimi
+Scarico IP-TRX-CTRL 	IP-TRX-CTRL indiriliyor 
+Scegli i cavi in automatico	Kabloları otomatik seç
+scegli i due cavi nelle impostazioni	Ayarlar'da iki kabloyu seç
+Scegli il file WAV per F	Şunun için WAV dosyasını seç: F
+Scegli il ruolo di questo PC. I ruoli si possono invertire in seguito con «Inverti ruoli». Client diretto: questo PC comanda da solo una radio con la presa di rete (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705; Kenwood TS-890S), senza un server in mezzo.	Bu bilgisayarın rolünü seç. Roller daha sonra «Rol değiştir» ile değiştirilebilir. Doğrudan istemci: bu bilgisayar ağ soketli bir telsizi tek başına kullanır (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705; Kenwood TS-890S), arada sunucu olmadan.
+Scegli prima il modello di radio.	Önce telsizin modelini seç.
+Scheda d'ingresso del server (audio della radio)	Sunucunun giriş ses kartı (telsizin sesi)
+Scheda d'uscita del server (audio verso la radio)	Sunucunun çıkış ses kartı (telsize ses)
+Schede audio del server	Sunucunun ses kartları
+SCHEDE AUDIO DEL SERVER\nIl client vede se le schede del server sono silenziate dal sistema operativo e può togliere il mute.\nDal riquadro «Schede audio del server» il client sceglie anche quali schede usa il server (ingresso = audio della\nradio, uscita = audio verso la radio): il server riavvia l'audio sulle schede nuove e, se non si aprono, torna a\nquelle di prima e lo segnala. La scelta resta salvata sul server.	SUNUCUNUN SES KARTLARI\nİstemci, sunucunun kartlarının işletim sistemi tarafından sessize alınıp alınmadığını görür ve sessizliği kaldırabilir.\n«Sunucunun ses kartları» alanından istemci sunucunun hangi kartları kullandığını da seçer (giriş = telsizin\nsesi, çıkış = telsize ses): sunucu sesi yeni kartlarda yeniden başlatır ve açılmazlarsa öncekilere\ndöner ve bunu bildirir. Seçim sunucuda kayıtlı kalır.
+Schede audio del server non apribili (	Sunucunun ses kartları açılamıyor (
+sconosciuto (un solo server STUN)	bilinmiyor (yalnızca bir STUN sunucusu)
+Scrivi due porte diverse tra 1024 e 65535: la prima per il controllo (TCP), la seconda per l'audio (TCP e UDP).	1024 ile 65535 arasında iki farklı port yaz: ilki kontrol (TCP), ikincisi ses (TCP ve UDP) için.
+Scrivi il nome utente impostato nella radio (Network User1).	Telsizde ayarlanan kullanıcı adını yaz (Network User1).
+Scrivi il nominativo del corrispondente.	Karşı istasyonun çağrı işaretini yaz.
+Scrivi il numero di 10 cifre che compare sul server (vale 10 minuti) oppure il codice fisso del server (12 cifre). Ogni server abbinato resta nell'elenco del client: dopo si sceglie da lì, senza numero.	Sunucuda görünen 10 haneli numarayı (10 dakika geçerli) veya sunucunun sabit kodunu (12 hane) yaz. Eşleştirilen her sunucu istemcinin listesinde kalır: sonra numarasız oradan seçersin.
+Scrivi l'indirizzo della radio (quello che mostra il menu Network della radio).	Telsizin adresini yaz (telsizin Network menüsünün gösterdiği).
+Scrivi la frequenza in Hz, per esempio 14025000.	Frekansı Hz cinsinden yaz, örneğin 14025000.
+Scrivi una nota e premi Invio	Bir not yaz ve Enter'a bas
+Se non è questo, UPnP è spento sul router: entra nella pagina del router (di solito 192.168.1.1 o 192.168.0.1), cerca la voce «UPnP» (spesso in Rete, NAT, Avanzate o Servizi) e attivala. Sul FRITZ!Box va abilitata anche per il singolo PC (Internet › Abilitazioni, «abilitazione porte automatica»).	Bu değilse yönlendiricide UPnP kapalı: yönlendiricinin sayfasını aç (genellikle 192.168.1.1 veya 192.168.0.1), «UPnP» öğesini bul (genellikle Ağ, NAT, Gelişmiş veya Hizmetler altında) ve aç. FRITZ!Box'ta ilgili bilgisayar için de izin verilmeli (Internet › Permit Access, «otomatik port açma»).
+Se è la 0.2.0 mancano la scelta delle schede audio del server (0.2.1) e il collegamento sulla rete locale (0.2.2). Conviene aggiornarlo.	0.2.0 ise sunucunun ses kartlarının seçimi (0.2.1) ve yerel ağda bağlantı (0.2.2) eksik. Güncellemek daha iyi.
+secondi	saniye
+Sei in solo ascolto: trasmette 	Yalnızca dinliyorsun · yayında: 
+sei in solo ascolto: trasmette 	yalnızca dinliyorsun · yayında: 
+SERVER\nla radio è collegata a questo PC	SUNUCU\ntelsiz bu bilgisayara bağlı
+Server (la radio è collegata qui)	Sunucu (telsiz burada bağlı)
+SERVER (STAZIONE RADIO)	SUNUCU (TELSİZ İSTASYONU)
+Server abbinati (il client si collega a uno per volta: si sceglie nella finestra principale)	Eşleştirilmiş sunucular (istemci bir seferde birine bağlanır: ana pencereden seçilir)
+Server abbinati: scegliendone un altro, il collegamento in corso si chiude	Eşleştirilmiş sunucular: başka birini seçmek mevcut bağlantıyı kapatır
+Server non raggiungibile	Sunucuya erişilemiyor
+Server non raggiungibile · giro 	Sunucuya erişilemiyor · tur 
+Server non raggiungibile, riprovo…	Sunucuya erişilemiyor, tekrar deniyorum…
+Server TCI	TCI sunucusu
+SERVER TCI PER JTDX (CLIENT)	JTDX İÇİN TCI SUNUCUSU (İSTEMCİ)
+Server TCI per JTDX, WSJT-X improved, MSHV e gli altri programmi TCI (CAT e audio senza cavi virtuali)	JTDX, WSJT-X improved, MSHV ve diğer TCI programları için TCI sunucusu (sanal kablosuz CAT ve ses)
+Servono quando il router non apre le porte da solo (UPnP spento, doppio NAT, ripetitore o nodo mesh che risponde al posto del router): inoltra sul router principale queste due porte verso questo PC, stesso numero dentro e fuori, poi premi «Usa queste porte». 	Yönlendirici portları kendisi açmadığında gerekir (UPnP kapalı, çift NAT, yönlendirici yerine yanıt veren tekrarlayıcı veya mesh düğümü): bu iki portu ana yönlendiricide bu bilgisayara, içeride ve dışarıda aynı numarayla yönlendir, sonra «Bu portları kullan»a bas. 
+Sessione con la radio interrotta, riapro…	Telsizle oturum kesildi, yeniden açıyorum…
+Si attiva sul server. Da qui puoi salvare la pagina «Trova il server» da tenere sul telefono o su un altro PC.	Sunucuda açılır. Buradan «Sunucuyu bul» sayfasını telefonunda veya başka bir bilgisayarda olması için kaydedebilirsin.
+SICUREZZA DELLA 0.3.8\n- Broker cifrati: il collegamento ai broker usa TLS (broker.hivemq.com:8883, test.mosquitto.org:8886,\n  broker.emqx.io:8883) con il certificato verificato dalle autorità del sistema; se una rete o un PC vecchio non ci\n  riescono si torna da soli alla 1883. I programmi in chiaro e quelli cifrati si trovano lo stesso.\n- Segretezza futura: tra due programmi 0.3.8 ogni sessione ha chiavi effimere (ECDH P-256) oltre alla chiave\n  dell'abbinamento; chi la rubasse un giorno non potrebbe decifrare il traffico registrato prima. Con le versioni\n  precedenti resta l'handshake di prima.\n- Codici: oltre al blocco per indirizzo, dopo 30 codici sbagliati in 10 minuti da qualunque indirizzo abbinamenti\n  e accessi dal browser si sospendono per 15 minuti; i client già abbinati si collegano normalmente.	0.3.8'DE GÜVENLİK\n- Şifreli broker'lar: broker'larla bağlantı TLS kullanır (broker.hivemq.com:8883, test.mosquitto.org:8886,\n  broker.emqx.io:8883), sertifika sistemin yayıncılarınca doğrulanır; bir ağ veya eski bir bilgisayar\n  bununla başa çıkamazsa kendiliğinden 1883'e döner. Şifresiz ve şifreli programlar yine de birbirini bulur.\n- İleri gizlilik: iki 0.3.8 programı arasında her oturumun eşleştirme anahtarına ek olarak kısa ömürlü anahtarları\n  (ECDH P-256) vardır; onu bir gün çalan, önceden kaydedilmiş trafiği çözemez. Eski\n  sürümlerle önceki el sıkışma kalır.\n- Kodlar: adres başına engelin yanı sıra herhangi bir adresten 10 dakikada 30 yanlış koddan sonra eşleştirme ve\n  tarayıcıdan erişim 15 dakika engellenir; zaten eşleştirilmiş istemciler normal bağlanır.
+SICUREZZA IN TRASMISSIONE	YAYIN GÜVENLİĞİ
+SICUREZZA IN TRASMISSIONE (SERVER)	YAYIN GÜVENLİĞİ (SUNUCU)
+SICUREZZA IN TRASMISSIONE (server, dalla 0.3.0)\nImpostazioni › Sicurezza in trasmissione (server), valgono per tutti i client:\n- Tempo massimo di una trasmissione (attivo, 180 s; da 30 a 600): allo scadere il PTT si toglie e resta tolto\n  finché non lo rilasci. 15 secondi prima la riga sotto il PTT diventa rossa.\n- Niente cambi di frequenza, modo, filtro, VFO B e split mentre la radio trasmette (attivo).\n- Precedenza a chi è alla radio (attiva, 3 minuti; da 1 a 30): se la radio trasmette senza che il programma l'abbia\n  comandata, o se si preme il PTT del programma sul server, il client non trasmette per quei minuti. Sul server un\n  clic sulla riga sotto il PTT toglie il blocco. Serve una radio che dica via CAT quando trasmette.\n- Solo ascolto: in Impostazioni › Abbinamento il server sceglie per ogni client «Può trasmettere» o no. Chi si\n  abbina con il codice fisso parte in solo ascolto (opzione attiva di serie).	YAYIN GÜVENLİĞİ (sunucu, 0.3.0'dan beri)\nAyarlar › Yayın güvenliği (sunucu), tüm istemciler için geçerli:\n- Bir yayının azami süresi (açık, 180 sn; 30 ile 600 arası): dolduğunda PTT bırakılır ve sen bırakana kadar\n  bırakılmış kalır. 15 saniye önce PTT'nin altındaki satır kırmızı olur.\n- Telsiz yayındayken frekans, mod, filtre, VFO B ve split değişikliği yok (açık).\n- Telsizin başındakine öncelik (açık, 3 dakika; 1 ile 30 arası): telsiz program açmadan yayın yaparsa\n  veya sunucuda programın PTT'sine basılırsa istemci o dakikalar boyunca yayın yapmaz. Sunucuda PTT'nin altındaki\n  satıra tıklamak engeli kaldırır. Yayın yaptığını CAT ile bildiren bir telsiz gerekir.\n- Yalnızca dinleme: Ayarlar › Eşleştirme bölümünde sunucu her istemci için «Yayın yapabilir» veya değil seçer. Sabit\n  kodla eşleştiren yalnızca dinlemeyle başlar (seçenek varsayılan olarak açık).
+simmetrico (porte 	simetrik (portlar 
+SINTONIA CON LA ROTELLA\nMouse su una cifra della QRG (VFO A o VFO B) e rotella: quella cifra sale o scende di uno, con riporto sulle\ncifre a sinistra (sulle centinaia di Hz un passo = 100 Hz, sui kHz = 1 kHz…). La radio riceve la frequenza\nmentre giri; il numero mostrato è quello scelto finché la radio non conferma.	TEKERLEKLE AYAR\nFare frekansın bir hanesi üzerinde (VFO A veya VFO B) ve tekerlek: o hane bir artar veya azalır, soldaki\nhanelere elde aktarımıyla (yüzler Hz'de bir adım = 100 Hz, kHz'de = 1 kHz…). Telsiz sen çevirirken\nfrekansı alır; gösterilen sayı telsiz onaylayana kadar seçilendir.
+SkyRoof chiara	SkyRoof açık
+SkyRoof classica	SkyRoof klasik
+SkyRoof fuoco	SkyRoof ateş
+SkyRoof spettro	SkyRoof spektrum
+SkyRoof verde	SkyRoof yeşil
+SkyRoof viola	SkyRoof mor
+Soglia	Eşik
+Soglie e attivazione: Impostazioni › Radio (server) › Protezione ROS. Ogni blocco è scritto in sessioni.log.	Eşikler ve etkinleştirme: Ayarlar › Telsiz (sunucu) › SWR koruması. Her engel sessioni.log'a yazılır.
+solo ascolto	yalnızca dinleme
+Sopra la soglia di avviso la barra del ROS lampeggia; sopra la soglia di blocco, per due letture di fila, il PTT si toglie, i messaggi e il CW si fermano e la trasmissione resta bloccata finché l'operatore non la sblocca dalla finestra che compare sul client (e qui).	Uyarı eşiğinin üstünde SWR çubuğu yanıp söner; engelleme eşiğinin üstünde art arda iki okumada PTT bırakılır, mesajlar ve CW durur ve yayın, operatör istemcide (ve burada) görünen pencerede kilidini açana kadar engelli kalır.
+spento	kapalı
+spento (Impostazioni › Panadapter)	kapalı (Ayarlar › Panadapter)
+spento nelle Impostazioni	Ayarlar'da kapalı
+SPLIT\nVFO B = VFO A + offset, da −50 a +50 kHz; passo 1 kHz in fonia, 0,1 kHz in CW.	SPLIT\nVFO B = VFO A + kaydırma, −50 ile +50 kHz arası; fonide 1 kHz, CW'de 0,1 kHz adım.
+SPLIT attivo · RX su VFO A, TX su VFO B	SPLIT açık · RX VFO A'da, TX VFO B'de
+Squelch vocale	Konuşma susturucusu
+Squelch vocale in SSB, AM e FM: apre solo con la voce, non con portanti o scariche	SSB, AM ve FM'de konuşma susturucusu: yalnızca konuşmada açılır, taşıyıcı veya gürültüde değil
+statistiche audio: pacchetti ricevuti 	ses istatistikleri: alınan paketler 
+Stato	Durum
+stato sconosciuto	bilinmeyen durum
+STAZIONE	İSTASYON
+stessa porta per PTT e CW: CW su 	PTT ve CW için aynı port: CW şurada: 
+Sto cercando il router: attendi qualche secondo.	Yönlendiriciyi arıyorum: birkaç saniye bekle.
+STRUMENTI	GÖSTERGELER
+Strumento ALC	ALC göstergesi
+Su di un passo	Bir adım yukarı
+Su Windows serve una coppia di porte virtuali com0com (per esempio COM10 e COM11): qui scegli una delle due, nel programma di log l'altra come porta del WinKeyer.	Windows'ta bir com0com sanal port çifti gerekir (örneğin COM10 ve COM11): birini burada, diğerini kayıt programında WinKeyer portu olarak seç.
+Sul server (comune a tutti i client)	Sunucuda (tüm istemciler için ortak)
+Tasti globali non disponibili senza X11 (Wayland)	X11 olmadan (Wayland) genel kısayol tuşları kullanılamaz
+Tasti globali non disponibili: 	Genel kısayol tuşları kullanılamıyor: 
+tasto CW manuale	elle CW anahtarı
+Tasto CW manuale: sul server imposta l'invio CW su una linea DTR o RTS	Elle CW anahtarı: sunucuda CW gönderimini bir DTR veya RTS hattına ayarla
+TASTO CW USB E MIDI	USB VE MIDI CW ANAHTARI
+TASTO CW USB E MIDI (client, dalla 0.3.6)\nImpostazioni › Tasto CW USB e MIDI. Modo tastiera (VBand, Vail e simili): Ctrl sinistro = punto, Ctrl destro =\nlinea. Manipolatore iambico modo A o B, oppure tasto verticale; velocità 5-60 WPM, scambio punto/linea, tono di\nascolto sul PC al pitch CW. MIDI (Vail in modo MIDI, TinyMIDI): Do = verticale, Do# = punto, Re = linea; Windows\ne Linux (gruppo «audio»), non sul Mac. Il manipolatore è sul client e manda i tempi del tasto al server, che li\nripete con il ritardo fisso del tasto CW. Nella pagina web: Impostazioni › Tasto CW (tastiera; MIDI con Chrome/Edge).	USB VE MIDI CW ANAHTARI (istemci, 0.3.6'dan beri)\nAyarlar › USB ve MIDI CW anahtarı. Klavye modu (VBand, Vail ve benzerleri): sol Ctrl = nokta, sağ Ctrl =\nçizgi. İyambik anahtar mod A veya B ya da düz anahtar; hız 5-60 WPM, nokta/çizgi değiştirme, bilgisayarda CW tonuyla\nizleme tonu. MIDI (MIDI modunda Vail, TinyMIDI): C = düz, C# = nokta, D = çizgi; Windows\nve Linux («audio» grubu), Mac'te değil. Anahtar istemcide ve manipülasyon zamanlarını sunucuya gönderir, sunucu\nbunları CW anahtarının sabit gecikmesiyle tekrarlar. Web sayfasında: Ayarlar › CW anahtarı (klavye; Chrome/Edge ile MIDI).
+Tasto MIDI (Vail in modo MIDI, TinyMIDI): nota Do = verticale, Do# = punto, Re = linea	MIDI anahtar (MIDI modunda Vail, TinyMIDI): C notası = düz, C# = nokta, D = çizgi
+Tasto MIDI non disponibile: 	MIDI anahtar kullanılamıyor: 
+Tasto su linea DTR	DTR hattında anahtar
+Tasto su linea RTS	RTS hattında anahtar
+tasto su porta seriale	seri portta anahtar
+Tasto USB in modo tastiera (VBand, Vail): Ctrl sinistro = punto, Ctrl destro = linea	Klavye modunda USB anahtar (VBand, Vail): sol Ctrl = nokta, sağ Ctrl = çizgi
+Tasto verticale	Düz anahtar
+Tavolozze di SkyRoof (VE3NEA) o quella originale; valgono anche per il panadapter.	SkyRoof (VE3NEA) paletleri veya orijinali; panadapter için de geçerlidir.
+TCI (ExpertSDR, Thetis e altri SDR)	TCI (ExpertSDR, Thetis ve diğer SDR'ler)
+TCI non collegato	TCI bağlı değil
+TCI · audio della radio	TCI · telsizin sesi
+TCI · flusso IQ	TCI · IQ akışı
+TCI: collegamento in corso	TCI: bağlanıyorum
+Tempo massimo (da 30 a 600 s): conta le trasmissioni comandate dal programma (PTT, messaggi, tasto CW su linea seriale, programmi digitali); allo scadere il PTT si toglie e resta tolto finché l'operatore non lo rilascia. Precedenza: se la radio trasmette senza che il programma l'abbia comandata (microfono o PTT della radio), o se si preme il PTT di questo programma sul server, la trasmissione del client si blocca per i minuti scelti (da 1 a 30); funziona con le radio che dicono via CAT quando sono in trasmissione. Il blocco si toglie prima con un clic sulla riga sotto il PTT.	Azami süre (30 ile 600 sn arası): programın açtığı yayınları sayar (PTT, mesajlar, seri hatta CW anahtarı, dijital programlar); dolduğunda PTT bırakılır ve operatör bırakana kadar bırakılmış kalır. Öncelik: telsiz program açmadan yayın yaparsa (telsizin mikrofonu veya PTT'si) veya sunucuda bu programın PTT'sine basılırsa istemcinin yayını seçilen dakikalar boyunca engellenir (1 ile 30 arası); yayın yaptığını CAT ile bildiren telsizlerle çalışır. Engel PTT'nin altındaki satıra tıklanarak daha erken kaldırılır.
+Tempo massimo di trasmissione (	Azami yayın süresi (
+Tempo massimo di trasmissione raggiunto: rilascia il PTT per trasmettere di nuovo.	Azami yayın süresine ulaşıldı: tekrar yayın yapmak için PTT'yi bırak.
+Tempo massimo di trasmissione, blocco dei cambi di frequenza in trasmissione, precedenza a chi è alla radio e solo ascolto si impostano sul server: valgono per tutti i client.	Azami yayın süresi, yayın sırasında frekans değişikliği engeli, telsizin başındakine öncelik ve yalnızca dinleme sunucuda ayarlanır: tüm istemciler için geçerlidir.
+Tempo massimo di una trasmissione	Bir yayının azami süresi
+tentativo 	deneme 
+tenuta dello squelch	susturucu bekleme süresi
+Testo da trasmettere	Gönderilecek metin
+Togli accesso	Erişimi kaldır
+Togli dall'elenco	Listeden kaldır
+Togli il mute da solo	Sessizliği otomatik kaldır
+Togli mute	Sessizliği kaldır
+Toglie i blocchi del firewall di Windows per questo programma (anche quelli creati premendo «Annulla» alla prima richiesta di Windows) e consente le connessioni in arrivo su tutte le reti. Chiede la conferma di amministratore.	Bu program için Windows Güvenlik Duvarı engellerini kaldırır (Windows'un ilk sorusunda «İptal»e basılarak oluşanlar dahil) ve tüm ağlarda gelen bağlantılara izin verir. Yönetici onayı ister.
+Tolgo il blocco della trasmissione remota? Il client potrà trasmettere subito.	Uzaktan yayın engeli kaldırılsın mı? İstemci hemen yayın yapabilecek.
+Tolgo l'accesso a «	Erişimi kaldırıyorum «
+Tolgo «	Kaldırıyorum «
+Tono di ascolto qui (al pitch CW del programma)	Burada izleme tonu (programın CW tonuyla)
+Trasmissione bloccata per ROS alto: testo CW non inviato	Yüksek SWR nedeniyle yayın engellendi: CW metni gönderilmedi
+Trasmissione bloccata: ROS 	Yayın engellendi: SWR 
+trasmissione dalla radio	telsizden yayın
+Trasmissione del client bloccata per 	İstemcinin yayını şu süre engelli: 
+Trasmissione non permessa: 	Yayına izin yok: 
+Trasmissione sbloccata.	Yayın kilidi açıldı.
+Trasmissione sbloccata: controlla antenna e cavi prima di trasmettere	Yayın kilidi açıldı: yayın yapmadan önce anteni ve kabloları kontrol et
+Troppi codici sbagliati (	Çok fazla yanlış kod (
+Troppi tentativi sbagliati: riprova tra qualche minuto.	Çok fazla yanlış deneme: birkaç dakika sonra tekrar dene.
+Trovata su 	Şurada bulundu: 
+Trovati 	Bulundu 
+trovato il router giusto con UPnP · IP esterno dichiarato: 	UPnP ile doğru yönlendiriciyi buldum · bildirilen dış IP: 
+Trovato un cavo virtuale: funziona in semi-duplex (ricezione e trasmissione si alternano sullo stesso cavo).	Tek bir sanal kablo buldum: yarı çift yönlü çalışır (alım ve yayın aynı kabloda dönüşümlü).
+TX e RX su VFO A	VFO A'da TX ve RX
+TX · audio inviato	TX · gönderilen ses
+TX · MESSAGGIO	TX · MESAJ
+UDP bloccato o STUN non raggiungibile	UDP engelli veya STUN'a erişilemiyor
+ULTIMI QSO	SON QSO'LAR
+Un client in solo ascolto non può cambiare la protezione ROS.	Yalnızca dinleyen bir istemci SWR korumasını değiştiremez.
+Un client in solo ascolto non può chiedere lo scambio dei ruoli.	Yalnızca dinleyen bir istemci rol değişimi isteyemez.
+Un client in solo ascolto non può sbloccare la trasmissione.	Yalnızca dinleyen bir istemci yayın kilidini açamaz.
+UPnP attivo (	UPnP açık (
+UPnP attivo sul router (	Yönlendiricide UPnP açık (
+UPnP da un apparecchio della rete (	Ağdaki bir cihazdan UPnP (
+UPNP E LED\nAll'avvio (server e client) una finestra dice se il router ha UPnP attivo e, se manca, la causa probabile e cosa\nfare. Il LED «UPnP» in alto è verde lampeggiante finché il router risponde (controllo ogni 60 s), rosso se manca,\ngrigio durante la ricerca. Clic sul LED per riaprire la finestra.	UPNP VE IŞIK\nBaşlangıçta (sunucu ve istemci) bir pencere yönlendiricide UPnP'nin açık olup olmadığını ve yoksa olası nedeni ve ne\nyapılacağını gösterir. Üstteki «UPnP» ışığı yönlendirici yanıt verdiği sürece yeşil (her 60 sn'de kontrol), yoksa kırmızı,\narama sırasında gri yanıp söner. Pencereyi yeniden açmak için ışığa tıkla.
+UPnP era attivo ma il router ha smesso di rispondere.\n\n	UPnP açıktı ama yönlendirici yanıt vermeyi bıraktı.\n\n
+UPnP non disponibile · 	UPnP kullanılamıyor · 
+UPnP non disponibile: 	UPnP kullanılamıyor: 
+UPnP non risponde: provo NAT-PMP	UPnP yanıt vermiyor: NAT-PMP deniyorum
+UPnP non trovato sul router (	Yönlendiricide UPnP bulunamadı (
+UPnP non trovato sul router: clic per i dettagli	Yönlendiricide UPnP bulunamadı: ayrıntılar için tıkla
+UPnP solo su un altro apparecchio della rete (	UPnP yalnızca ağdaki başka bir cihazda (
+UPnP sul router: ricerca in corso	Yönlendiricide UPnP: aranıyor
+UPnP: ricerca in corso	UPnP: aranıyor
+UPnP: tentativo 	UPnP: deneme 
+Usa programmi digitali (WSJT-X, JTDX, JS8Call, fldigi…) con questo client	Bu istemciyle dijital programları kullan (WSJT-X, JTDX, JS8Call, fldigi…)
+Usa queste porte	Bu portları kullan
+Usa un rigctld esterno già avviato	Zaten çalışan harici bir rigctld kullan
+Uscita: verso l'ingresso TX della radio	Çıkış: telsizin TX girişine
+Utente	Kullanıcı
+utente	kullanıcı
+Vai	Git
+Variabili: {MYCALL} mio nominativo · {CALL} corrispondente · {NR} numero progressivo · {RST} rapporto. Prova = ascolto in sidetone locale, senza trasmettere. In trasmissione il testo è inviato con il keyer interno della radio (send_morse).	Değişkenler: {MYCALL} çağrı işaretim · {CALL} karşı istasyon · {NR} sıra numarası · {RST} rapor. Dene = yayın yapmadan yerel izleme tonuyla dinle. Yayında metin telsizin dahili manipülatörüyle gönderilir (send_morse).
+Velocità	Hız
+velocità	hız
+Velocità RX	RX hızı
+Velocità TX	TX hızı
+Verde	Yeşil
+verde	yeşil
+verifico IPv4 / IPv6…	IPv4 / IPv6 kontrol ediliyor…
+versione non supportata	desteklenmeyen sürüm
+VERSIONI COMPATIBILI\nServer e client devono avere versioni dello stesso «protocollo». La versione di questo PC è nella finestra «Informazioni e licenze».\n  Versioni          Protocollo   Compatibili con\n  0.1.0 – 0.1.3     1            solo 0.1.x\n  0.2.0 – 0.2.8     2            tutte le 0.2.x\n  0.3.0 - 0.4.0     3            solo 0.3.x (numero a 10 cifre, codice fisso, più client, sicurezza TX, panadapter; 0.3.1 browser;\n                                 0.3.2 aggiornamenti automatici)\nDentro la serie 0.2 alcune funzioni servono su tutti e due i PC:\n  scelta delle schede audio del server dal client ......... 0.2.1 o successiva\n  server senza UPnP e collegamento sulla rete locale ...... 0.2.2 o successiva\n  scambio della versione e controllo automatico ........... 0.2.3 o successiva\n  porte in uscita del client comunicate al server ......... 0.2.4 o successiva\n  protezione ROS (avviso e blocco della trasmissione) ..... 0.2.4 o successiva\n  CAT e audio del server via TCI ......................... 0.2.5 sul server\n  ciclo delle porte anche nell'abbinamento ............... 0.2.7 su entrambi i PC\n  numero a 10 cifre ed elenco dei server sul client ....... 0.3.0 su entrambi i PC\n  più client sul server e codice fisso del server ......... 0.3.0 su entrambi i PC\n  sicurezza in trasmissione, comandi radio, panadapter .... 0.3.0 su entrambi i PC\n  accesso dal browser (pagina web HTTPS) .................. 0.3.1 sul server\n  aggiornamenti automatici ............................... 0.3.2 su ciascun PC (ognuno si aggiorna per sé)\nDalla 0.2.3 i due PC si scambiano la versione (sul broker MQTT durante l'abbinamento e all'inizio di ogni\ncollegamento). Se il protocollo è diverso l'abbinamento si ferma e compare una finestra; se l'altro PC è\npiù vecchio compare un avviso. La versione dell'altro PC si vede nella riga della sua rete.	UYUMLU SÜRÜMLER\nSunucu ve istemci aynı «protokolün» sürümlerine sahip olmalıdır. Bu bilgisayarın sürümü «Hakkında ve lisanslar» penceresinde.\n  Sürümler          Protokol     Uyumlu olduğu\n  0.1.0 – 0.1.3     1            yalnızca 0.1.x\n  0.2.0 – 0.2.8     2            tüm 0.2.x\n  0.3.0 - 0.4.0     3            yalnızca 0.3.x (10 haneli numara, sabit kod, birden fazla istemci, yayın güvenliği, panadapter; 0.3.1 tarayıcı;\n                                 0.3.2 otomatik güncellemeler)\n0.2 serisinde bazı özellikler iki bilgisayarda da gerekir:\n  sunucunun ses kartlarını istemciden seçme ............. 0.2.1 veya daha yeni\n  UPnP'siz sunucu ve yerel ağda bağlantı ................ 0.2.2 veya daha yeni\n  sürüm değişimi ve otomatik kontrol .................... 0.2.3 veya daha yeni\n  istemcinin çıkış portlarının sunucuya bildirilmesi .... 0.2.4 veya daha yeni\n  SWR koruması (uyarı ve yayın engeli) .................. 0.2.4 veya daha yeni\n  sunucunun TCI üzerinden CAT ve sesi ................... sunucuda 0.2.5\n  eşleştirmede de port döngüsü .......................... iki bilgisayarda 0.2.7\n  10 haneli numara ve istemcide sunucu listesi .......... iki bilgisayarda 0.3.0\n  sunucuda birden fazla istemci ve sabit kod ............ iki bilgisayarda 0.3.0\n  yayın güvenliği, telsiz komutları, panadapter ......... iki bilgisayarda 0.3.0\n  tarayıcıdan erişim (HTTPS web sayfası) ................ sunucuda 0.3.1\n  otomatik güncellemeler ................................ her bilgisayarda 0.3.2 (her biri kendini günceller)\n0.2.3'ten beri iki bilgisayar sürümlerini değiştirir (eşleştirmede ve her bağlantının başında MQTT broker\nüzerinden). Protokol farklıysa eşleştirme durur ve bir pencere görünür; diğer bilgisayar\ndaha eskiyse bir uyarı görünür. Diğer bilgisayarın sürümü ağ satırında görünür.
+Versioni non compatibili	Sürümler uyumlu değil
+verso il programma: 	programa: 
+Viola	Mor
+viola	mor
+virtuale	sanal
+VOICE KEYER · 8 messaggi WAV	SES MANİPÜLASYONU · 8 WAV mesajı
+Vol. ingr.	Ses giriş
+Vol. usc.	Ses çıkış
+VOX (nessun comando)	VOX (komut yok)
+VOX (si accende solo con il pulsante «VOX» accanto al PTT del client, ed è spento a ogni avvio): soglia in dBFS sul microfono (più bassa = più sensibile, di solito tra -40 e -25) e tenuta in millisecondi dopo l'ultima parola. Serve la cuffia: con l'altoparlante il VOX si accenderebbe con l'audio della radio (il programma prova a riconoscerlo e lo ignora). Opus: banda dell'audio compresso in ciascun verso; 16 kbit/s va bene quasi sempre, 8 kbit/s per il telefono in giro, 24-32 per la musica dei net.	VOX (yalnızca istemcinin PTT'si yanındaki «VOX» düğmesiyle açılır ve her başlatmada kapalıdır): mikrofonda dBFS cinsinden eşik (daha düşük = daha hassas, genellikle -40 ile -25 arası) ve son kelimeden sonra milisaniye cinsinden bekleme. Kulaklık gerekir: hoparlörle VOX telsizin sesinde açılırdı (program onu tanıyıp yok saymaya çalışır). Opus: her yönde sıkıştırılmış sesin bant genişliği; 16 kbit/s neredeyse her zaman yeterli, yolda telefon için 8 kbit/s, turlarda müzik için 24-32.
+VOX, SQUELCH VOCALE E REGISTRAZIONE	VOX, KONUŞMA SUSTURUCUSU VE KAYIT
+VOX: soglia	VOX: eşik
+Vuoi chiedere al peer di invertire i ruoli? Il server diventerà client e viceversa.	Karşı taraftan rol değişimi istensin mi? Sunucu istemci olur ve tersi.
+WEB porta 	WEB portu 
+Windows nega l'accesso al microfono: sbloccalo in Impostazioni › Privacy › Microfono sul server.	Windows mikrofona erişimi reddediyor: sunucuda Ayarlar › Gizlilik › Mikrofon bölümünden izin ver.
+WinKeyer non avviato: 	WinKeyer başlatılmadı: 
+WINKEYER PER I PROGRAMMI DI LOG (CLIENT)	KAYIT PROGRAMLARI İÇİN WINKEYER (İSTEMCİ)
+WinKeyer per i programmi di log (N1MM, DXLog, TR4W, Win-Test, QLog…): il CW che mandano parte dalla radio	Kayıt programları için WinKeyer (N1MM, DXLog, TR4W, Win-Test, QLog…): gönderdikleri CW telsizden çıkar
+«Aggiorna adesso» la installa e riavvia il programma.	«Şimdi güncelle» onu kurar ve programı yeniden başlatır.
+«Porta al pitch» sposta il VFO A perché questo segnale cada sul pitch del decodificatore principale.	«Tona», bu sinyal ana kod çözücünün tonuna düşecek şekilde VFO A'yı kaydırır.
+«virtuale» crea una porta seriale finta: nel programma di log indica come porta del WinKeyer il percorso «winkeyer» nella cartella delle impostazioni (	«sanal» benzetilmiş bir seri port oluşturur: kayıt programında WinKeyer portu olarak ayarlar klasöründeki «winkeyer» yolunu belirt (
+»  · Esc interrompe	»  · Esc durdurur
+» dall'elenco e cancello la sua chiave? Per usarlo di nuovo servirà un nuovo numero di abbinamento.	» listeden kaldırılsın ve anahtarı silinsin mi? Tekrar kullanmak için yeni bir eşleştirme numarası gerekecek.
+» e come PTT «CAT». Non serve la porta seriale. La password resta cifrata su questo PC.	» ve PTT olarak «CAT». Seri port gerekmez. Parola bu bilgisayarda şifreli kalır.
+» e mi collego a «	» ve şuna bağlanıyor: «
+» non si legge: abbinalo di nuovo.	» okunamıyor: yeniden eşleştir.
+», uscita «	», çıkış «
+»? Cancello la sua chiave: non potrà più collegarsi	»? Anahtarını siliyorum: artık bağlanamayacak
+È disponibile IP-TRX-CTRL 	Mevcut: IP-TRX-CTRL 
+■ Ferma	■ Durdur
+▶ inviato · ◀ ricevuto	▶ gönderildi · ◀ alındı
+● Registra	● Kayıt al
+Lingua dell'interfaccia. Le scritte non ancora tradotte si vedono in inglese (in italiano per l'inglese). Cambia al riavvio del programma.	Arayüz dili. Henüz çevrilmemiş metinler İngilizce görünür. Değişiklik program yeniden başlatıldığında geçerli olur.
+Ingr.	Giriş
+Porta 	Port 
+Motivo: 	Neden: 
+Stato: 	Durum: 
+Nominativo: 	Çağrı işareti: 
+Memoria: 	Hafıza: 
