@@ -237,7 +237,11 @@ namespace IpTrxCtrl.UI
             }
         }
 
-        static bool Bordo(char c) => c == ' ' || c == '(' || c == ')' || c == ':' || c == ',' || c == ';' || c == '·' || c == '=' || c == '\n';
+        // Claude (miglioria di mia iniziativa): oltre ai bordi di YA-NEC anche il punto e le virgolette « », perché in IP-TRX-CTRL molte
+        // frasi composte continuano dopo un punto (es. «… è collegato IK0NHT. Riprovo da solo tra 30 secondi.»)
+        static readonly System.Text.RegularExpressions.Regex Separatori = new("(: | · |\n)", System.Text.RegularExpressions.RegexOptions.CultureInvariant);
+        static bool Bordo(char c) => c == ' ' || c == '(' || c == ')' || c == ':' || c == ',' || c == ';' || c == '·' || c == '=' || c == '\n'
+                                     || c == '.' || c == '«' || c == '»';
         static bool ConLettere(string s) { int n = 0; foreach (char c in s) { if (char.IsLetter(c)) { if (++n >= 3) return true; } else n = 0; } return false; }
 
         /// <summary>Testo composto (frammenti di codice più numeri): sostituisce i frammenti noti, dal più lungo; null se non cambia nulla.</summary>
@@ -248,6 +252,17 @@ namespace IpTrxCtrl.UI
             if (cacheFr.TryGetValue(testo, out var r)) return r;
             string t = testo;
             bool cambiato = false;
+            // Claude (miglioria di mia iniziativa): prima i pezzi interi separati da «: », « · » o da un a capo che sono chiavi
+            // (es. «Radio in rete: » + «la radio risponde, accesso in corso…», scritto da due parti diverse del codice)
+            string[] pezzi = Separatori.Split(t);
+            if (pezzi.Length > 1)
+            {
+                var sb = new StringBuilder(t.Length + 16);
+                foreach (string pz in pezzi)
+                    if (pz.Length > 0 && map.TryGetValue(pz, out var tp) && tp != pz) { sb.Append('\u0001').Append(tp).Append('\u0002'); cambiato = true; }
+                    else sb.Append(pz);
+                t = sb.ToString();
+            }
             // le parti già tradotte non si toccano più: si segnano con \u0001 … \u0002 e si tolgono alla fine
             foreach (var kv in fr)
             {

@@ -1126,3 +1126,8 @@ WinKeyer per i programmi di log (N1MM, DXLog, TR4W, Win-Test, QLog…): il CW ch
 ● Registra	● Record
 Lingua dell'interfaccia. Le scritte non ancora tradotte si vedono in inglese (in italiano per l'inglese). Cambia al riavvio del programma.	Interface language. Texts not yet translated are shown in English (in Italian for English). It changes when the program restarts.
 Ingr.	In
+Porta 	Port 
+Motivo: 	Reason: 
+Stato: 	Status: 
+Nominativo: 	Callsign: 
+Memoria: 	Memory: 

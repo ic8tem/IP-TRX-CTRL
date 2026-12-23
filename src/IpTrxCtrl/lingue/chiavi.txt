@@ -1518,3 +1518,8 @@ yyyyMMddHHmmss
 ● Registra
 Lingua dell'interfaccia. Le scritte non ancora tradotte si vedono in inglese (in italiano per l'inglese). Cambia al riavvio del programma.
 Ingr.
+Porta 
+Motivo: 
+Stato: 
+Nominativo: 
+Memoria: 
