@@ -74,6 +74,6 @@ Sul ramo `sviluppo/0.6.0`, oltre a questo piano, c'è finora una sola modifica d
 - DX cluster e skimmer sul panadapter; funzioni da contest ({NR} che sale, doppioni, tasti come N1MM).
 - Elenco RBN degli spot del proprio nominativo (solo lettura).
 - Transverter.
-- Manuale completo in 37 lingue; interfaccia: inglese fatto, mancano le altre 35 lingue.
+- Manuale completo in 37 lingue (interfaccia: tutte le 37 lingue fatte il 23/12/2026 sul ramo `traduzione/inglese`, 1128 voci ciascuna; da unire a questo ramo e provare in una build).
 - App Android; FlexRadio 6000/8000 senza computer.
 - Crediti a IZ0JNY nell'intestazione dei file adattati, «Informazioni», finestra CW, manuale e note (THIRD-PARTY-NOTICES già scritto).
