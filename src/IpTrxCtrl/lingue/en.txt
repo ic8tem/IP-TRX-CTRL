@@ -1131,3 +1131,18 @@ Motivo: 	Reason:
 Stato: 	Status: 
 Nominativo: 	Callsign: 
 Memoria: 	Memory: 
+Banda larga: automatica (solo con collegamento stabile)	Wideband: automatic (only with a stable link)
+Banda larga: sempre	Wideband: always
+Banda larga: mai (solo comandi e audio in cuffia)	Wideband: never (only commands and headphone audio)
+banda larga disattivata (solo comandi e audio)	wideband off (only commands and audio)
+banda larga sospesa: collegamento instabile (solo comandi e audio)	wideband paused: unstable link (only commands and audio)
+CAT KENWOOD PER I PROGRAMMI DI LOG (CLIENT)	KENWOOD CAT FOR LOGGING PROGRAMS (CLIENT)
+CAT per i programmi di log (N1MM+, DXLog, Win-Test, TR4W…): vedono una radio Kenwood e comandano la radio remota	CAT for logging programs (N1MM+, DXLog, Win-Test, TR4W…): they see a Kenwood radio and control the remote radio
+Serve un'altra coppia com0com, diversa da quella del WinKeyer (per esempio COM12 e COM13): qui una delle due, nel programma di log l'altra, con la radio scelta qui sotto e 57600 baud.	A second com0com pair is needed, different from the WinKeyer one (for example COM12 and COM13): one of the two here, the other in the logging program, with the radio chosen below and 57600 baud.
+«virtuale» crea una porta seriale finta: nel programma di log indica il percorso «kenwood-cat» nella cartella delle impostazioni (	«virtual» creates a fake serial port: in the logging program enter the path «kenwood-cat» in the settings folder (
+ TX/RX del programma usano il PTT di IP-TRX-CTRL (con i suoi controlli); il CW si manda col WinKeyer qui sopra o col comando KY.	 TX/RX from the program use the IP-TRX-CTRL PTT (with all its checks); CW is sent with the WinKeyer above or with the KY command.
+Scrivi ogni QSO direttamente nel database di QLog (qlog.db), con DXCC, paese e zone presi da QLog stesso	Write each QSO directly into the QLog database (qlog.db), with DXCC, country and zones taken from QLog itself
+Database di QLog	QLog database
+Vuoto = percorso predefinito di QLog. QLog può restare aperto: il QSO compare quando aggiorna la lista. Se QLog riceve già i QSO via UDP (WSJT-X), lascia attivo uno solo dei due modi, altrimenti il QSO arriva due volte (i doppioni entro 30 minuti vengono comunque scartati).	Empty = QLog's default path. QLog can stay open: the QSO appears when it refreshes the list. If QLog already receives QSOs via UDP (WSJT-X), keep only one of the two ways enabled, otherwise the QSO arrives twice (duplicates within 30 minutes are discarded anyway).
+CAT Kenwood non avviato: 	Kenwood CAT not started: 
+Radio	Radio

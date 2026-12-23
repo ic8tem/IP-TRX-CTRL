@@ -1523,3 +1523,17 @@ Motivo:
 Stato: 
 Nominativo: 
 Memoria: 
+Banda larga: automatica (solo con collegamento stabile)
+Banda larga: sempre
+Banda larga: mai (solo comandi e audio in cuffia)
+banda larga disattivata (solo comandi e audio)
+banda larga sospesa: collegamento instabile (solo comandi e audio)
+CAT KENWOOD PER I PROGRAMMI DI LOG (CLIENT)
+CAT per i programmi di log (N1MM+, DXLog, Win-Test, TR4W…): vedono una radio Kenwood e comandano la radio remota
+Serve un'altra coppia com0com, diversa da quella del WinKeyer (per esempio COM12 e COM13): qui una delle due, nel programma di log l'altra, con la radio scelta qui sotto e 57600 baud.
+«virtuale» crea una porta seriale finta: nel programma di log indica il percorso «kenwood-cat» nella cartella delle impostazioni (
+ TX/RX del programma usano il PTT di IP-TRX-CTRL (con i suoi controlli); il CW si manda col WinKeyer qui sopra o col comando KY.
+Scrivi ogni QSO direttamente nel database di QLog (qlog.db), con DXCC, paese e zone presi da QLog stesso
+Database di QLog
+Vuoto = percorso predefinito di QLog. QLog può restare aperto: il QSO compare quando aggiorna la lista. Se QLog riceve già i QSO via UDP (WSJT-X), lascia attivo uno solo dei due modi, altrimenti il QSO arriva due volte (i doppioni entro 30 minuti vengono comunque scartati).
+CAT Kenwood non avviato: 

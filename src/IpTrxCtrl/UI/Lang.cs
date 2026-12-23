@@ -51,6 +51,7 @@ namespace IpTrxCtrl.UI
             new[] { "pl", "Polski" },
             new[] { "cs", "Čeština" },
             new[] { "sk", "Slovenčina" },
+            new[] { "sl", "Slovenščina" },   // 24/12/2026: chiesta da IC8TEM per S55OO
             new[] { "hu", "Magyar" },
             new[] { "ro", "Română" },
             new[] { "el", "Ελληνικά" },
@@ -98,7 +99,7 @@ namespace IpTrxCtrl.UI
         static ConcurrentDictionary<string, string?> cacheFr = new(StringComparer.Ordinal);
 
         /// <summary>
-        /// Lingua all'avvio: quella salvata nelle impostazioni; se non è mai stata scelta, quella del sistema se è tra le 37.
+        /// Lingua all'avvio: quella salvata nelle impostazioni; se non è mai stata scelta, quella del sistema se è tra le 38.
         /// Altrimenti l'inglese per una installazione nuova (come YA-NEC) e l'italiano per chi aggiorna da una versione precedente.
         /// </summary>
         public static void Init(string? saved, bool existingInstall)

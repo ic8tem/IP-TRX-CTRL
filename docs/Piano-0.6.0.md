@@ -104,3 +104,4 @@ Sul ramo `sviluppo/0.6.0`, oltre a questo piano, c'è finora una sola modifica d
 
 - Note della release 0.6.0: ringraziare IV3FSG Elvira, KR4RLU Robert (revisione dell'inglese) e S55OO Goran (N1MM+ e contest). Già nel README e in «Informazioni e licenze».
 - Traduzione inglese rivista da KR4RLU il 23/12/2026 (grid square, messaggi senza «I …», ecc.): applicata.
+- 23/12/2026: aggiunto lo **sloveno** (`lingue/sl.txt`, 1128 voci + le 15 nuove della 0.6.0) su richiesta di IC8TEM per S55OO: ora 38 lingue. Le voci nuove della 0.6.0 (CAT Kenwood, banda larga, QLog) sono tradotte in inglese e sloveno; nelle altre lingue escono in inglese finché non si traducono.
