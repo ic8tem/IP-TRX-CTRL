@@ -1,0 +1,1133 @@
+# IP-TRX-CTRL - Română (ro) translation of the user interface. UTF-8. Same method as YA-NEC.
+# One entry per line: <Italian key><TAB><translation>. Keys are listed in chiavi.txt (same folder).
+# In both columns the two characters \n mean a line break. Keep the placeholders {MYCALL}, {CALL}, {NR}, {RST}.
+# Keys that start or end with a space or punctuation are pieces of longer sentences: keep those spaces.
+# Lines starting with # are comments. Missing entries are shown in English.
+\n\nIn alternativa: attivare UPnP sul router principale, mettere in DMZ il PC 	\n\nAlternativ: activează UPnP în routerul principal, pune acest PC în DMZ 
+\n\nPorte da aprire sul router principale verso questo PC (	\n\nPorturi de redirecționat în routerul principal către acest PC (
+\n\nQueste porte cambiano a ogni avvio: per inoltrarle a mano scegline due fisse in Impostazioni › PORTE APERTE SUL ROUTER.	\n\nAceste porturi se schimbă la fiecare pornire: pentru a le redirecționa manual, alege două fixe în Setări › PORTURI DESCHISE ÎN ROUTER.
+\n\nSono le porte che hai scelto: controlla che l'inoltro sul router punti a questo PC.	\n\nAcestea sunt porturile alese de tine: verifică dacă redirecționarea din router indică spre acest PC.
+\nIP pubblico 	\nIP public 
+\nRete di questo PC: 	\nRețeaua acestui PC: 
+  (si gestisce nelle Impostazioni)	  (gestionat în Setări)
+  HELLO cifrato	  HELLO criptat
+  · in coda: 	  · în coadă: 
+ (aperte anche con UPnP)	 (deschis și prin UPnP)
+ (atteso: il server ha verificato che da internet non si entra)	 (așteptat: serverul a verificat că nimeni nu intră din internet)
+ (funziona con DMZ, inoltro manuale sul router o sulla stessa rete locale)	 (funcționează cu DMZ, redirecționare manuală în router sau în aceeași rețea locală)
+ (inoltro manuale sul router)	 (redirecționare manuală în router)
+ (molti router non permettono di rientrare dal proprio IP pubblico)	 (multe routere nu permit reintrarea prin propriul IP public)
+ (normale se questo PC non è sulla rete di casa del server)	 (normal dacă acest PC nu este în rețeaua de acasă a serverului)
+ (pedale / tasto) non apribile: 	 (pedală / manipulator) nu poate fi deschis: 
+ (porta del PC 	 (portul PC-ului 
+ (prima 	 (înainte de 
+ (protocollo 	 (protocol 
+ (questa è la 	 (este 
+ (serve DMZ o inoltro manuale)	 (necesită DMZ sau redirecționare manuală)
+ (soglia di blocco 	 (prag de blocare 
+ (sorgente 	 (sursă 
+ (spesso è l'IP condiviso dell'operatore, CGNAT).	 (adesea IP partajat al furnizorului, CGNAT).
+ (tentativo 	 (încercarea 
+ (una porta nuova per lato a ogni giro)…	 (port nou pe ambele părți la fiecare rundă)…
+ (vale in rete locale, con DMZ o inoltro manuale)	 (valabil în rețeaua locală, cu DMZ sau redirecționare manuală)
+ (vale in rete locale, con DMZ o inoltro manuale; da fuori serve il collegamento inverso)	 (valabil în rețeaua locală, cu DMZ sau redirecționare manuală; din exterior e nevoie de conexiunea inversă)
+ aperta sul router	 deschis în router
+ aperta sul router con 	 deschis în router cu 
+ aperta sul router verso la porta 	 deschis în router spre portul 
+ broker ok	 broker OK
+ broker. Impronta del certificato: 	 broker. Amprenta certificatului: 
+ caratteri, come nel menu della radio (Icom Network User 16, Kenwood KNS 32).	 caractere, ca în meniul stației (Icom Network User 16, Kenwood KNS 32).
+ CAT tramite rigctld con il modello Hamlib scelto sopra (vuoto: quello della radio riconosciuta). Salva, riapri le Impostazioni e come scheda audio del server scegli «	 CAT prin rigctld cu modelul Hamlib ales mai sus (gol: cel al stației recunoscute). Salvează, redeschide Setări și alege ca placă audio a serverului «
+ cavi virtuali: usa un cavo per direzione.	 cabluri virtuale: folosește câte un cablu pentru fiecare direcție.
+ chiede di invertire i ruoli. Accetti?	 cere schimbarea rolurilor. Accepți?
+ chiusa sul router	 închis în router
+ cifre, o 	 cifre sau 
+ client abbinati	 clienți asociați
+ collegato	 conectat
+ collegato con TLS (certificato verificato)	 conectat cu TLS (certificat verificat)
+ collegato, attendo lo stato della radio	 conectat, aștept starea stației
+ con 	 cu 
+ con il protocollo UDP di WSJT-X (GridTracker, JTAlert, Log4OM, N1MM…). Si cambia in Impostazioni › REGISTRO DEI QSO.	 cu protocolul UDP al WSJT-X (GridTracker, JTAlert, Log4OM, N1MM…). Se modifică în Setări › JURNAL QSO.
+ con passo 	 cu pasul 
+ dal server (sparisce per tutti i client)?	 de pe server (dispare pentru toți clienții)?
+ del client	 clientului
+ del PC	 PC-ului
+ del server precedente, salto	 al serverului anterior, sar peste
+ diverso da quello visto da internet: CGNAT o doppio NAT	 diferit de cel văzut din internet: CGNAT sau NAT dublu
+ e altri 	 și altele 
+ e fermato messaggi WAV e CW: la radio non trasmette finché non sblocchi.\n\n	 și am oprit mesajele WAV și CW: stația nu emite până nu deblochezi.\n\n
+ e viene scollegato subito	 și se deconectează imediat
+ giri né il server né il client hanno aperto una porta raggiungibile	 runde nici serverul, nici clientul nu au deschis un port accesibil
+ Hz, ricampionato a 	 Hz, reeșantionat la 
+ Il CAT passa da rigctld con il modello Hamlib della radio (scelto qui o riconosciuto dall'indirizzo CI-V), l'audio della radio arriva al microfono e all'altoparlante di questo PC, PTT e CW via CAT, panadapter dallo scopio della radio. La password resta cifrata su questo PC.	 CAT trece prin rigctld cu modelul Hamlib al stației (ales aici sau recunoscut după adresa CI-V), sunetul stației ajunge la microfonul și difuzorul acestui PC, PTT și CW prin CAT, panadapter de pe ecranul stației. Parola rămâne criptată pe acest PC.
+ in 10 minuti, ultimo: 	 în 10 minute, ultimul: 
+ in rete (	 în rețea (
+ in uso	 în uz
+ kHz (torna all'ultima frequenza usata sulla banda)	 kHz (revine la ultima frecvență folosită în bandă)
+ NON aperta sul router	 NU e deschis în router
+ non apribile o chiusa: 	 nu poate fi deschis sau e închis: 
+ non apribile: 	 nu poate fi deschis: 
+ non raggiungibile da internet: provo la successiva	 nu e accesibil din internet: încerc următorul
+ non raggiungibile: 	 nu e accesibil: 
+ non riuscita: 	 a eșuat: 
+ non riuscito: 	 a eșuat: 
+ non è raggiungibile da internet; la tengo per la rete locale	 nu e accesibil din internet; îl păstrez pentru rețeaua locală
+ occupata (	 ocupat (
+ per il codice fisso del server.	 la codul fix al serverului.
+ perso dopo 12 tentativi	 pierdut după 12 încercări
+ programma/i collegato/i	 program(e) conectat(e)
+ pronta	 gata
+ QSO. Il file ADIF va bene per LoTW (TQSL), QRZ, Club Log e gli altri programmi di log.	 QSO. Fișierul ADIF e potrivit pentru LoTW (TQSL), QRZ, Club Log și alte programe de jurnal.
+ Ricorda di aggiornare anche l'altro PC.	 Nu uita să actualizezi și celălalt PC.
+ rifiutata dal router (	 refuzat de router (
+ s): ho tolto il PTT. Rilascialo e premilo di nuovo per trasmettere ancora.	 s): am eliberat PTT. Eliberează și apasă din nou pentru a emite iar.
+ sulla porta del CAT: lo comanda rigctld	 pe portul CAT: îl gestionează rigctld
+ tasti già usati da altri programmi	 taste deja folosite de alte programe
+ tasti non registrati	 taste neînregistrate
+ TCP (controllo)	 TCP (control)
+ TCP (controllo)\n• 	 TCP (control)\n• 
+ TCP e UDP (audio)	 TCP și UDP (audio)
+ tentativi	 încercări
+ usa la 	 folosește 
+ usa la versione 	 folosește versiunea 
+ usa una versione precedente alla 0.2.3: funziona, ma non dice la sua versione. 	 folosește o versiune mai veche de 0.2.3: funcționează, dar nu își declară versiunea. 
+ · abbinato il 	 · l-a asociat 
+ · aperte con PCP	 · deschis cu PCP
+ · ascoltano 	 · ascultător: 
+ · audio cifrato AES-256	 · audio criptat AES-256
+ · audio LPCM 16 bit a 	 · audio LPCM 16 biți la 
+ · client del server di 	 · client al serverului la 
+ · client diretto alla radio 	 · client direct al stației 
+ · Codice di accesso: 	 · Parolă: 
+ · coincide	 · coincid
+ · COLLEGAMENTO DIRETTO	 · CONEXIUNE DIRECTĂ
+ · collegamento diretto	 · conexiune directă
+ · collegamento inverso sulla porta 	 · conexiune inversă pe portul 
+ · collegamento inverso sulle porte del client 	 · conexiune inversă pe porturile clientului 
+ · COLLEGATO ORA	 · CONECTAT ACUM
+ · compatibili	 · compatibile
+ · controllato ogni 60 s	 · verificat la fiecare 60 s
+ · da internet NON raggiungibili: controlla l'inoltro sul router verso 	 · NU e accesibil din internet: verifică redirecționarea din router către 
+ · dal programma: 	 · din program: 
+ · dalla sua rete escono solo le porte 	 · din rețeaua sa ies doar aceste porturi: 
+ · Esc interrompe	 · Esc întrerupe
+ · frequenze RX 	 · frecvențe RX 
+ · in ascolto: 	 · ascultă pe: 
+ · IN USO	 · ÎN UZ
+ · indirizzo 	 · adresă 
+ · IP esterno 	 · IP extern 
+ · IP esterno dichiarato dal router: 	 · IP extern declarat de router: 
+ · la sua rete fa uscire solo le porte 	 · rețeaua sa lasă să iasă doar aceste porturi: 
+ · le comunico al broker MQTT	 · le anunț brokerului MQTT
+ · massimo 	 · cel mult 
+ · modello non riconosciuto	 · model nerecunoscut
+ · NON coincide con quello del router: probabile CGNAT o doppio NAT	 · NU coincide cu cel al routerului: probabil CGNAT sau NAT dublu
+ · offset: passo 	 · decalaj: pas 
+ · PCP non riuscito: firewall IPv6 da aprire a mano	 · PCP a eșuat: firewallul IPv6 trebuie deschis manual
+ · porte 	 · porturi 
+ · porte NON raggiungibili da internet	 · porturi NEACCESIBILE din internet
+ · profilo 	 · profil 
+ · QSO iniziato alle 	 · QSO început la 
+ · raggiungibili da internet	 · accesibil din internet
+ · rete locale 	 · rețea locală 
+ · server: la radio è collegata qui · audio cifrato AES-256	 · server: stația e conectată aici · audio criptat AES-256
+ · SOLO ASCOLTO	 · DOAR ASCULTARE
+ · tu sei in solo ascolto	 · doar asculți
+ · uguale a quello del server: siete sulla stessa rete, provo prima la rete locale	 · la fel ca al serverului: sunteți în aceeași rețea, încerc mai întâi rețeaua locală
+ · ultimo uso 	 · folosit ultima dată 
+ · verifica da internet: 	 · verificare din internet: 
+ · versione 	 · versiunea 
+ è aperta sul router ma non è raggiungibile da internet: la chiudo e ne provo un'altra (	 e deschis în router, dar inaccesibil din internet: îl închid și încerc altul (
+ è chiusa)	 e închis)
+ è pronta: si installa da sola e il programma si riavvia appena finisce la sessione.	 e gata: se va instala singură, iar programul va reporni de îndată ce sesiunea se termină.
+ è raggiungibile da internet	 accesibil din internet
+ è raggiungibile: ora è la porta di controllo del server (la 	 accesibil: acum este portul de control al serverului (portul 
+ → il PC server scarta le connessioni: quasi certamente il firewall di Windows sul server (Impostazioni › Rete › «Consenti nel firewall»)	 → PC-ul serverului refuză conexiunile: aproape sigur firewallul Windows de pe server (Setări › Rețea › «Permite în firewall»)
+(file assente)\n	(fișier lipsă)\n
+(nessuna radio)	(nicio stație)
+(nessuna)	(niciuna)
+(non leggibile: 	(ilizibil: 
+(protezione disattivata 	(protecție dezactivată 
+(stessa porta del CAT)	(același port ca CAT)
+(stessa porta del PTT)	(același port ca PTT)
+(… solo l'ultima parte: 	(… doar ultima parte: 
+) al tentativo 	) la încercarea 
+) non è scrivibile con il tuo utente: installa la versione nuova a mano	) nu poate fi scris de utilizatorul tău: instalează manual noua versiune
+) · Ctrl+Alt+F1..F8 da altri programmi · Esc interrompe	) · Ctrl+Alt+F1..F8 din alte programe · Esc întrerupe
+) · IP esterno 	) · IP extern 
+) · le comunico al broker MQTT	) · le anunț brokerului MQTT
+) · senza server	) · fără server
+), non dal router principale: non lo considero	), nu de la routerul principal: îl ignor
+), non il router che porta a internet: le porte aperte lì non arrivano da fuori. Cerco un altro router UPnP…	), nu routerul spre internet: porturile deschise acolo nu permit intrarea din exterior. Caut alt router UPnP…
+), non sul router principale	), nu în routerul principal
+), questo PC la 	), acest PC 
+): abbinamenti e accessi dal browser sospesi per 15 minuti. I client già abbinati si collegano normalmente.	): asocierea și accesul din browser sunt blocate 15 minute. Clienții deja asociați se conectează normal.
+): chiudi ARCP-890 o un altro programma KNS; il CAT funziona, l'audio no	): închide ARCP-890 sau alt program KNS; CAT funcționează, audio nu
+): chiudi l'altro programma TCI o cambia porta	): închide celălalt program TCI sau schimbă portul
+): chiudi l'altro rigctld o cambia porta	): închide celălalt rigctld sau schimbă portul
+): la trasmissione remota è bloccata per 	): emisia de la distanță e blocată încă 
+): le chiedo al router come porte esterne	): i le cer routerului ca porturi externe
+): nessuna risposta	): niciun răspuns
+): restano quelle di prima.	): cele anterioare rămân.
+): se è una VPN, spegnila e riavvia il programma.	): dacă e un VPN, dezactivează-l și repornește programul.
+): visto come 	): văzut ca 
+, audio TCP e UDP 	, audio TCP și UDP 
+, audio TCP/UDP 	, audio TCP/UDP 
+, audio UDP 	, audio UDP 
+, da −50 a +50 kHz, rotella del mouse = un passo	, de la −50 la +50 kHz, rotița mouse-ului = un pas
+, di altre sessioni 	, din alte sesiuni 
+, doppioni 	, duplicate 
+, identificativo 	, ID 
+, in ritardo 	, întârziate 
+, internet non raggiungibile)	, internet inaccesibil)
+, inviati 	, trimis 
+, oppure attivare UPnP sul router del client (allora apre le porte il client).\n\nDalla stessa rete locale il collegamento funziona comunque.	, sau activează UPnP în routerul clientului (atunci porturile le deschide clientul).\n\nDin aceeași rețea locală conexiunea funcționează oricum.
+, pronto 	, gata 
+, PTT spostato su 	, PTT mutat pe 
+, verso questo PC 	, către acest PC 
+. Attiva l'UPnP sul router principale (di solito 192.168.1.1 o 192.168.0.1), oppure scegli due porte in Impostazioni › PORTE APERTE SUL ROUTER e inoltrale a mano	. Activează UPnP în routerul principal (de obicei 192.168.1.1 sau 192.168.0.1) sau alege două porturi în Setări › PORTURI DESCHISE ÎN ROUTER și redirecționează-le manual
+. Clic sulla barra del ROS per sbloccare.	. Fă clic pe bara SWR pentru deblocare.
+. Indirizzi: 	. Adrese: 
+. Per farlo rientrare servirà un nuovo abbinamento.	. Pentru a-l lăsa din nou să intre e nevoie de o nouă asociere.
+. Pubblicati su 	. Publicată pe 
+. Quando si scollega, il primo che si ricollega prende la radio.	. Când se deconectează, stația o preia primul care se reconectează.
+. Riprovo da solo tra 30 secondi.	. Reîncerc singur peste 30 de secunde.
+. Riprovo più tardi, oppure scaricalo dalla pagina.	. Reîncerc mai târziu sau descarc-o de pe pagină.
+. Scaricala dalla pagina delle release.	. Descarc-o de pe pagina versiunilor.
+. Tabella delle versioni compatibili: Aiuto › Versioni compatibili.	. Tabelul versiunilor compatibile: Ajutor › Versiuni compatibile.
+/2 senza risposta, riprovo	/2 fără răspuns, reîncerc
+/3: router non trovato (	/3: routerul nu a fost găsit (
+0,1 kHz in CW	0,1 kHz în CW
+0.2.2 o precedente	0.2.2 sau mai veche
+1 kHz in fonia	1 kHz în fonie
+: aggiunto ai candidati	: adăugat la candidați
+: avvio…	: pornește…
+: c'è un operatore alla radio. Clic qui per togliere il blocco.	: e un operator la stație. Fă clic aici pentru a ridica blocarea.
+: chiusura non riuscita (	: închiderea a eșuat (
+: doppio NAT (davanti c'è un altro router)	: NAT dublu (în față mai e un router)
+: funziona, ma mancano alcune funzioni nuove. Conviene aggiornarlo alla 	: funcționează, dar lipsesc unele funcții noi. E mai bine să actualizezi la 
+: già usata da un altro programma di questo PC, torno alle porte automatiche	: deja folosit de alt program pe acest PC, revin la porturile automate
+: il programma può aprire da solo le porte. IP esterno dichiarato dal router: 	: programul poate deschide singur porturile. IP extern declarat de router: 
+: il router non apre porte, uso la porta del PC 	: routerul nu deschide porturi, folosesc portul PC-ului 
+: il router non risponde	: routerul nu răspunde
+: il router rifiuta tutte le porte	: routerul refuză toate porturile
+: IP condiviso dell'operatore (CGNAT)	: IP partajat al furnizorului (CGNAT)
+: la porta 	: port 
+: macro vuota (usa il pulsante Macro…)	: macro gol (folosește butonul Macro…)
+: nessun dato della cascata (controlla porta, velocità, indirizzo e che la porta sia impostata come CI-V)	: nu sunt date de cascadă (verifică portul, viteza, adresa și că portul e setat ca CI-V)
+: nessun dato della cascata, la riaccendo	: nu sunt date de cascadă, îl repornesc
+: nessun file assegnato (usa il pulsante File WAV…)	: niciun fișier atribuit (folosește butonul Fișiere WAV…)
+: nessun router UPnP, porta non aperta	: niciun router UPnP, port nedeschis
+: nessuna in questo momento. Scegli due porte qui sopra (per esempio 47001 e 47002) e inoltrale sul router verso 	: deocamdată niciunul. Alege aici sus două porturi (de exemplu 47001 și 47002) și redirecționează-le în router către 
+: nessuna porta aperta dopo 	: niciun port deschis după 
+: nome non risolto	: numele nu poate fi rezolvat
+: non disponibile con questa radio (o non ancora letto)	: indisponibil cu această stație (sau încă necitit)
+: panadapter in rete non ancora disponibile	: panadapterul de rețea încă indisponibil
+: porta 	: port 
+: porta esterna 	: port extern 
+: porta TCP 	: port TCP 
+: porta UDP 	: port UDP 
+: propongo le mie porte	: propun porturile mele
+: provo con 	: încerc 
+: provo una sola porta (le altre sarebbero bloccate allo stesso modo)	: încerc un singur port (celelalte ar fi blocate la fel)
+: riconosciuta come 	: recunoscut ca 
+: rilascia il PTT e riprova.	: eliberează PTT și încearcă din nou.
+: ripetitore o nodo mesh in modo router, decoder, router in cascata), 	: repetor sau nod mesh în mod router, decodor, routere în cascadă), 
+: ripetitore, nodo mesh, decoder o router in cascata), quindi le porte non sono state aperte sul router giusto.	: repetor, nod mesh, decodor sau router în cascadă), deci porturile nu au fost deschise în routerul corect.
+: riprovo le porte	: reîncerc porturile
+: router senza UPnP, provo la porta locale 	: router fără UPnP, încerc portul local 
+: router senza UPnP, uso la porta del PC 	: router fără UPnP, folosesc portul PC-ului 
+: se il client non entra, si passa al ciclo delle porte con il collegamento inverso	: dacă clientul nu intră, se trece la ciclul de porturi cu conexiunea inversă
+: serve UPnP, DMZ o un inoltro manuale sul router di questo PC, oppure i due PC sulla stessa rete	: e nevoie de UPnP, DMZ sau redirecționare manuală în routerul acestui PC, sau ambele PC-uri în aceeași rețea
+: stesso indirizzo 	: aceeași adresă 
+; le porte IPv6 vanno aperte a mano nel router (firewall IPv6)	; porturile IPv6 trebuie deschise manual în router (firewall IPv6)
+a cono (mappatura stabile)	con (alocare stabilă)
+Abbina	Asociază
+Abbina un altro server	Asociază alt server
+Abbina un altro server; quelli già abbinati restano nell'elenco	Asociază alt server; cele deja asociate rămân în listă
+Abbina un nuovo client	Asociază un client nou
+Abbinamento	Asociere
+ABBINAMENTO (una sola volta per server)\nIl server mostra un NUMERO DI 10 CIFRE (es. 482 913 0571), valido 10 minuti e una sola volta: il client lo scrive\ne preme «Abbina». Il numero non contiene l'indirizzo del server: il client lo riceve cifrato (AES-256-GCM) dal\nbroker MQTT, quindi per abbinare serve almeno un broker raggiungibile. Il calcolo della chiave dal numero è\nvolutamente lento (qualche secondo sul client) e cambia ogni 10 minuti: provare tutti i numeri non serve.\nLa finestra mostra il dialogo con i broker MQTT e con il server: ▶ inviato, ◀ ricevuto, ✗ errore, ✓ completato.\n«Copia registro» mette il testo negli appunti.\nSERVER ABBINATI (client): ogni server abbinato resta in un elenco con la sua chiave. Nel riquadro del server della\nfinestra principale si sceglie a quale collegarsi (uno solo per volta: scegliendone un altro il collegamento in\ncorso si chiude); «Abbina nuovo…» aggiunge un server. In Impostazioni › Abbinamento si rinomina o si toglie un\nserver.\nCLIENT ABBINATI (server): anche il server tiene un elenco di client, ognuno con la sua chiave; un abbinamento nuovo\nnon toglie gli altri. Si collega un client per volta: un secondo client trova «server occupato» con il nominativo\ndi chi opera e riprova da solo ogni 30 secondi. In Impostazioni › Abbinamento si rinomina un client o gli si\ntoglie l'accesso (chiave cancellata, scollegato subito se è collegato).\nCODICE FISSO DEL SERVER: opzione delle Impostazioni (disattivata all'installazione). Un codice di 12 cifre che vale\nfinché non lo cambi: chi lo riceve si abbina quando vuole, scrivendolo al posto del numero. Comodo ma meno sicuro\ndel numero temporaneo: dallo solo a persone fidate e cambialo se è circolato troppo. Cambiarlo non toglie\nl'accesso ai client già abbinati.\nINDIRIZZI CIFRATI: l'indirizzo IP del server passa solo cifrato sui broker MQTT (abbinamento e riconnessioni) e\nnei codici di riserva; i nomi dei canali MQTT sono impronte che non rivelano nulla.	ASOCIERE (o singură dată per server)\nServerul afișează un NUMĂR DE 10 CIFRE (ex. 482 913 0571), valabil 10 minute și o singură dată: clientul îl tastează\nși apasă «Asociază». Numărul nu conține adresa serverului: clientul o primește criptată (AES-256-GCM) de la\nbrokerul MQTT, deci pentru asociere e nevoie de cel puțin un broker accesibil. Calculul cheii din număr este\nintenționat lent (câteva secunde pe client) și se schimbă la fiecare 10 minute: încercarea tuturor numerelor nu folosește.\nFereastra arată dialogul cu brokerii MQTT și cu serverul: ▶ trimis, ◀ primit, ✗ eroare, ✓ terminat.\n«Copiază jurnalul» pune textul în clipboard.\nSERVERE ASOCIATE (client): fiecare server asociat rămâne într-o listă cu propria cheie. În câmpul server din\nfereastra principală alegi la care să te conectezi (unul pe rând: alegerea altuia închide\nconexiunea curentă); «Asociază nou…» adaugă un server. În Setări › Asociere redenumești sau elimini un\nserver.\nCLIENȚI ASOCIAȚI (server): și serverul are o listă de clienți, fiecare cu propria cheie; o asociere nouă\nnu îi elimină pe ceilalți. Se conectează un client pe rând: un alt client primește «serverul e ocupat» cu indicativul\ncelui care îl folosește și reîncearcă singur la fiecare 30 de secunde. În Setări › Asociere redenumești un client sau\nîi retragi accesul (cheie ștearsă, deconectat imediat dacă e conectat).\nCODUL FIX AL SERVERULUI: opțiune în Setări (dezactivată la instalare). Un cod de 12 cifre valabil\npână îl schimbi: cine îl primește se asociază când vrea, tastându-l în locul numărului. Comod, dar mai puțin sigur\ndecât numărul temporar: dă-l doar persoanelor de încredere și schimbă-l dacă a circulat prea mult. Schimbarea nu retrage\naccesul clienților deja asociați.\nADRESE CRIPTATE: adresa IP a serverului trece doar criptată prin brokerii MQTT (asociere și reconectări) și\nîn codurile de rezervă; numele canalelor MQTT sunt amprente care nu dezvăluie nimic.
+Abbinamento completato. Da ora il collegamento è automatico.	Asociere finalizată. De acum conexiunea se face automat.
+Abbinamento completato: il client è stato aggiunto all'elenco. Da ora il collegamento è automatico.	Asociere finalizată: clientul a fost adăugat în listă. De acum conexiunea se face automat.
+Abbinamento con l'altro PC	Asociere cu celălalt PC
+abbinamento da 	asociere de la 
+ABBINAMENTO E REGISTRI	ASOCIERE ȘI JURNALE
+Abbinamento in corso…	Asociere în curs…
+Abbinamento non riuscito dopo il ciclo delle porte (vedi il registro).	Asocierea a eșuat după ciclul de porturi (vezi jurnalul).
+abbinamento precedente	asocierea anterioară
+Abbina…	Asociază…
+ACCESSO DAL BROWSER	ACCES DIN BROWSER
+ACCESSO DAL BROWSER (SERVER)	ACCES DIN BROWSER (SERVER)
+ACCESSO DAL BROWSER (server, dalla 0.3.1)\nImpostazioni › Accesso dal browser: il server serve una pagina HTTPS (porta 8443) per telefono, tablet e PC, senza\ninstallare niente. Si entra con il codice fisso del server: il codice non passa in rete (sfida e risposta).\nLa pagina «Trova il server» (Impostazioni › «Salva la pagina…», da tenere come file sul telefono o sul PC) chiede\nl'indirizzo ai broker MQTT con il codice fisso: arriva cifrato insieme all'impronta del certificato. Prova prima\nla VPN, poi la rete di casa, poi l'IP pubblico. Da fuori casa serve una VPN (Tailscale, WireGuard…) o la porta\naperta sul router; dietro CGNAT solo la VPN. La prima volta il browser avvisa del certificato fatto dal server:\nsi confronta l'impronta e si accetta (iPhone: si installa il certificato come profilo). Il browser compare\nnell'elenco dei client come «Browser»: lì si sceglie se può trasmettere. Un operatore per volta, come sempre.	ACCES DIN BROWSER (server, din 0.3.1)\nSetări › Acces din browser: serverul oferă o pagină HTTPS (portul 8443) pentru telefon, tabletă și PC, fără\na instala nimic. Te autentifici cu codul fix al serverului: codul nu trece prin rețea (provocare și răspuns).\nPagina «Găsește serverul» (Setări › «Salvează pagina…», de păstrat ca fișier pe telefon sau PC) cere\nbrokerilor MQTT adresa cu codul fix: aceasta sosește criptată împreună cu amprenta certificatului. Încearcă mai întâi\nVPN-ul, apoi rețeaua de acasă, apoi IP-ul public. În afara casei e nevoie de un VPN (Tailscale, WireGuard…) sau de portul\ndeschis în router; în spatele CGNAT doar VPN. Prima dată browserul avertizează despre certificatul creat de server:\ncompari amprenta și accepți (iPhone: instalează certificatul ca profil). Browserul apare\nîn lista clienților ca «Browser»: acolo alegi dacă poate emite. Un singur operator pe rând, ca întotdeauna.
+Accesso dal browser: pagina web HTTPS della stazione (si entra con il codice fisso)	Acces din browser: pagina web HTTPS a stației (autentificare cu codul fix)
+accesso rifiutato (nome utente o password): riprovo	acces refuzat (nume de utilizator sau parolă): reîncerc
+accesso rifiutato dalla radio (sessione precedente ancora aperta?): mi ricollego	acces refuzat de stație (sesiunea anterioară încă deschisă?): mă reconectez
+accesso rifiutato, riprovo come 	acces refuzat, reîncerc ca 
+accesso riuscito	acces acordat
+Accetta nuovi client con il codice fisso del server	Acceptă clienți noi cu codul fix al serverului
+AGC: veloce, medio, lento	AGC: rapid, mediu, lent
+Aggiorna adesso	Actualizează acum
+AGGIORNAMENTI AUTOMATICI (dalla 0.3.2)\nSe la release è più nuova, il programma scarica il pacchetto adatto a questo PC, ne controlla dimensione e impronta\nSHA-256 e si riavvia nella versione nuova, solo quando non c'è una sessione in corso e non si trasmette: con la\nsessione aperta la versione nuova resta pronta e si installa appena finisce. Il server riparte da solo con le stesse\nimpostazioni; impostazioni, chiavi, abbinamenti e registri non si toccano.\nSi aggiornano da soli: Setup e zip di Windows, tar.gz portatili (Linux, Raspberry Pi, Alpine), AppImage,\nIP-TRX-CTRL.app sul Mac (in Applicazioni o in un'altra cartella scrivibile).\nNON si aggiornano da soli i pacchetti di sistema .deb, .rpm, Arch e Slackware (installati da root in /opt): compare\nsolo la riga della versione nuova; si installa il pacchetto nuovo con lo stesso comando della prima volta.\nCon gli aggiornamenti automatici spenti (Impostazioni › Finestra principale) resta la riga in alto con «Aggiorna\nadesso». La 0.3.0 e la 0.3.1 non si aggiornano da sole: la 0.3.2 si installa a mano una volta.	ACTUALIZĂRI AUTOMATE (din 0.3.2)\nDacă versiunea e mai nouă, programul descarcă pachetul potrivit pentru acest PC, verifică dimensiunea și amprenta SHA-256\nși repornește în noua versiune doar când nu e nicio sesiune în curs și nu se emite: cu\nsesiune deschisă noua versiune rămâne pregătită și se instalează de îndată ce sesiunea se termină. Serverul repornește singur cu aceleași\nsetări; setările, cheile, asocierile și jurnalele rămân neatinse.\nSe actualizează singure: Windows Setup și zip, tar.gz portabile (Linux, Raspberry Pi, Alpine), AppImage,\nIP-TRX-CTRL.app pe Mac (în Aplicații sau alt dosar inscriptibil).\nNU se actualizează singure: pachetele de sistem .deb, .rpm, Arch și Slackware (instalate de root în /opt): apare doar\nrândul cu noua versiune; noul pachet se instalează cu aceeași comandă ca prima dată.\nCu actualizările automate dezactivate (Setări › Fereastra principală) rămâne sus rândul cu «Actualizează\nacum». 0.3.0 și 0.3.1 nu se actualizează singure: 0.3.2 se instalează manual o dată.
+Aggiornamenti automatici non disponibili su questo PC: 	Actualizări automate indisponibile pe acest PC: 
+Aggiornamenti automatici: scarica e installa da solo la versione nuova e riavvia il programma, solo quando non c'è una sessione in corso e non si trasmette	Actualizări automate: descarcă și instalează singur noua versiune și repornește programul doar când nu e nicio sesiune în curs și nu se emite
+aggiornamento	actualizare
+Aggiornamento a 	Actualizare la 
+alcune porte risultavano raggiungibili ma la connessione non è riuscita: controlla il firewall di Windows su entrambi i PC	unele porturi erau accesibile, dar conexiunea a eșuat: verifică firewallul Windows pe ambele PC-uri
+All'UPnP non risponde il router che porta a internet ma un altro apparecchio della rete (	La UPnP nu răspunde routerul spre internet, ci alt dispozitiv din rețea (
+All'UPnP risponde un altro apparecchio della rete (	Alt dispozitiv din rețea răspunde la UPnP (
+ALSA non disponibile: 	ALSA indisponibil: 
+ALSA: formato 8 kHz non accettato da 	ALSA: formatul 8 kHz nu e acceptat de 
+ALSA: impossibile aprire 	ALSA: nu se poate deschide 
+Altoparlante (dalla radio)	Difuzor (de la stație)
+Altri client e pagine web possono collegarsi in solo ascolto mentre un operatore usa la radio (fino a 8)	Alți clienți și pagini web se pot conecta doar pentru ascultare cât timp un operator folosește stația (până la 8)
+amministratore	administrator
+Anche con la barra spaziatrice	Și cu bara de spațiu
+Annulla	Anulează
+Apertura porte sul router…	Deschid porturile în router…
+Apri cartella dati	Deschide dosarul de date
+Apri il filtro della radio in CW	Deschide filtrul stației în CW
+Apri la pagina	Deschide pagina
+Apri la pagina delle segnalazioni	Deschide pagina de raportare a erorilor
+Apri la porta anche sul router (UPnP): accesso da internet senza VPN	Deschide portul și în router (UPnP): acces din internet fără VPN
+Ascolto F	Ascultă F
+Attenuatore: ogni clic passa al valore successivo che la radio accetta, poi spento	Atenuator: fiecare clic trece la următoarea valoare acceptată de stație, apoi oprit
+Attiva il TCI nel programma della radio (ExpertSDR: Opzioni › TCI, porta 40001 di serie; Thetis: Setup › Network › TCI). Dal TCI arrivano frequenze, modo, split, potenza, S-meter, potenza in uscita e ROS; il PTT «CAT» diventa il PTT TCI. Con l'audio TCI l'audio di ricezione e trasmissione passa dal WebSocket, senza schede né cavi.	Activează TCI în programul stației (ExpertSDR: Options › TCI, port implicit 40001; Thetis: Setup › Network › TCI). Prin TCI vin frecvența, modul, split, puterea, S-metrul, puterea de ieșire și SWR; PTT «CAT» devine PTT TCI. Cu audio TCI sunetul de recepție și emisie trece prin WebSocket, fără plăci audio sau cabluri.
+Attiva il VOX: il PTT parte da solo quando parli e si rilascia dopo la tenuta. Resta attivo finché non lo spegni; alla riapertura del programma è spento. Usa la cuffia. Soglia e tenuta in Impostazioni.	Activează VOX: PTT se activează singur când vorbești și se eliberează după timpul de menținere. Rămâne activ până îl oprești; la redeschiderea programului e oprit. Folosește căști. Pragul și menținerea în Setări.
+Attiva UPnP almeno su uno dei due router (meglio su tutti e due), controlla che il server sia acceso, poi riavvia il programma. Ogni giro è scritto nel registro sessioni.log (Impostazioni › Apri cartella dati). Guida: Aiuto › Porte e collegamento.	Activează UPnP în cel puțin unul din cele două routere (mai bine în ambele), verifică dacă serverul e pornit, apoi repornește programul. Fiecare rundă e scrisă în jurnalul sessioni.log (Setări › Deschide dosarul de date). Ghid: Ajutor › Porturi și conexiune.
+attivo	activ
+Attivo sulla porta 	Activ pe portul 
+AUDIO\nSempre 8 kHz, 16 bit mono, cifrato AES-256-GCM.	AUDIO\nÎntotdeauna 8 kHz, 16 biți mono, criptat cu AES-256-GCM.
+Audio (TCP e UDP)	Audio (TCP și UDP)
+Audio dal client · verso la radio	Audio de la client · către stație
+Audio dal programma (il programma lo usa come USCITA)	Audio din program (programul îl folosește ca IEȘIRE)
+Audio della radio via TCI (niente schede audio né cavi virtuali sul server)	Audio al stației prin TCI (fără plăci audio sau cabluri virtuale pe server)
+Audio della radio · verso il client	Audio al stației · către client
+AUDIO OPUS (dalla 0.3.6)\nTra due programmi 0.3.6 o successivi l'audio viaggia compresso con Opus (16 kbit/s, voce a 8 kHz) invece che PCM:\nmeno banda, correzione degli errori (FEC) e riempimento dei buchi quando un pacchetto si perde. Con versioni\nprecedenti e con la pagina web resta PCM a 8 kHz; non c'è niente da impostare.	AUDIO OPUS (din 0.3.6)\nÎntre două programe 0.3.6 sau mai noi, audio trece comprimat cu Opus (16 kbit/s, voce la 8 kHz) în loc de PCM:\nbandă mai mică, corectare a erorilor (FEC) și umplerea golurilor când se pierde un pachet. Cu versiuni mai\nvechi și cu pagina web rămâne PCM la 8 kHz; nu e nimic de setat.
+Audio verso il programma (il programma lo usa come INGRESSO)	Audio către program (programul îl folosește ca INTRARE)
+AUDIO · 8 kHz, 16 bit mono · modalità condivisa	AUDIO · 8 kHz, 16 biți mono · mod partajat
+automatico	automat
+Avvio…	Pornesc…
+Avviso da ROS	Avertisment SWR
+BANDE, PASSO E MEMORIE (dalla 0.3.0)\nBande da 160 m a 70 cm: un clic porta all'ultima frequenza usata su quella banda. Passo di sintonia da 1 Hz a\n25 kHz con ◀ ▶ (anche la rotella sopra i pulsanti). Memorie: «Salva…» le mette in questo PC oppure sul server,\ncomuni a tutti i client; «Vai» (o doppio clic) le richiama.	BENZI, PAȘI ȘI MEMORII (din 0.3.0)\nBenzi de la 160 m la 70 cm: un clic duce la ultima frecvență folosită în bandă. Pas de acord de la 1 Hz la\n25 kHz cu ◀ ▶ (și rotița mouse-ului peste butoane). Memorii: «Salvează…» le pune pe acest PC sau pe server,\ncomune tuturor clienților; «Mergi» (sau dublu clic) le recheamă.
+Benvenuto in IP-TRX-CTRL	Bun venit în IP-TRX-CTRL
+Blocco da ROS	Blocare SWR
+Blu	Albastru
+blu	albastru
+Boost oltre soglia %	Amplificare peste prag %
+Brevi note tra chi opera e chi ascolta (anche dalla pagina web): «sono sui 40 m in FT8 fino alle 16:30», «dopo il net posso prenderla io?». Restano sul server per un'ora.	Note scurte între cel care operează și cei care ascultă (și de pe pagina web): «sunt pe 40 m FT8 până la 16:30», «pot prelua după rundă?». Rămân pe server o oră.
+Broker MQTT (uno per riga, host:porta)	Brokeri MQTT (unul pe rând, gazdă:port)
+c'è un operatore alla radio (trasmissione remota bloccata ancora 	e un operator la stație (emisia de la distanță e încă blocată 
+C'è una sessione in corso: aggiornando, il programma si riavvia e il collegamento si interrompe per qualche secondo. Aggiorno adesso?	O sesiune e în curs: la actualizare programul repornește și conexiunea se întrerupe câteva secunde. Actualizez acum?
+Cambia codice	Schimbă codul
+cambio scheda…	schimb plăcile audio…
+Cartella	Dosar
+CAT (keyer della radio, send_morse)	CAT (manipulatorul stației, send_morse)
+CAT del server non disponibile	CAT-ul serverului indisponibil
+CAT non risponde: 	CAT nu răspunde: 
+CAT ok · rigctld	CAT OK · rigctld
+CAT ok · TCI	CAT OK · TCI
+CAT VIA TCI (ExpertSDR, Thetis e altri SDR)\nImpostazioni › Radio (server) › Collegamento CAT: «TCI», con indirizzo e porta del programma della radio (di serie\n127.0.0.1 e 40001). Frequenze, modo, split, potenza, S-meter, potenza in uscita e ROS arrivano dal TCI; il PTT\n«CAT» diventa il PTT TCI e il testo CW parte con il keyer del programma della radio. Con «Audio della radio via\nTCI» anche l'audio di ricezione e trasmissione passa dal TCI: niente schede audio né cavi virtuali sul server.\nI programmi digitali del client funzionano come con Hamlib. Il pitch CW non arriva dal TCI: va regolato uguale\nnel programma e nella radio.\nFonti usate per il protocollo (confrontate tra loro; dove non concordano il programma legge i dati di ogni blocco):\n- Hamlib TCI Audio Sidechannel Protocol: intestazione audio di 64 byte, formati, TX_CHRONO\n  https://raw.githubusercontent.com/jfrancis42/hamlib-tci-sidecar/HEAD/PROTOCOL.md\n- JTDX, interfaccia TCI: tipi di flusso e comandi vfo, modulation, trx, split_enable, drive\n  https://deepwiki.com/jtdx-project/jtdx/4.1-tci-transceiver-interface\n- PE5JW, panoramica del protocollo TCI: comandi audio, sensori (rx_smeter, tx_sensors) e differenze tra programmi\n  https://github.com/pe5jw/tci-protocol-overview	CAT PRIN TCI (ExpertSDR, Thetis și alte SDR)\nSetări › Stație (server) › Conexiune CAT: «TCI», cu adresa și portul programului stației (implicit\n127.0.0.1 și 40001). Frecvența, modul, split, puterea, S-metrul, puterea de ieșire și SWR vin prin TCI; PTT\n«CAT» devine PTT TCI, iar textul CW iese cu manipulatorul programului stației. Cu «Audio al stației prin\nTCI» și sunetul de recepție și emisie trece prin TCI: fără plăci audio sau cabluri virtuale pe server.\nProgramele digitale ale clientului funcționează ca și cu Hamlib. Tonul CW nu vine prin TCI: setează-l la fel\nîn program și în stație.\nSurse ale protocolului (comparate între ele; unde diferă, programul citește datele din fiecare bloc):\n- Hamlib TCI Audio Sidechannel Protocol: antet audio de 64 de octeți, formate, TX_CHRONO\n  https://raw.githubusercontent.com/jfrancis42/hamlib-tci-sidecar/HEAD/PROTOCOL.md\n- JTDX, interfața TCI: tipuri de fluxuri și comenzile vfo, modulation, trx, split_enable, drive\n  https://deepwiki.com/jtdx-project/jtdx/4.1-tci-transceiver-interface\n- PE5JW, prezentare a protocolului TCI: comenzi audio, senzori (rx_smeter, tx_sensors) și diferențe între programe\n  https://github.com/pe5jw/tci-protocol-overview
+CAVI creato il cavo virtuale 	CABLURI a creat cablul virtual 
+cavi IP-TRX-CTRL RX (il programma ascolta da «Monitor of IP-TRX-CTRL RX») e TX (il programma trasmette su «IP-TRX-CTRL TX»)	cabluri IP-TRX-CTRL RX (programul ascultă de la «Monitor of IP-TRX-CTRL RX») și TX (programul emite pe «IP-TRX-CTRL TX»)
+CAVI pactl non disponibile: 	CABLURI pactl indisponibil: 
+Cerco il server…	Caut serverul…
+CGNAT o doppio NAT	CGNAT sau NAT dublu
+Chi ascolta sente anche l'operatore che trasmette (utile per i net; non nei modi dati e in CW)	Cei care ascultă îl aud și pe operatorul care emite (util în cercuri; nu în modurile digitale și CW)
+Chiaro	Luminos
+chiaro	luminos
+Chiedi al router di aprire le porte IPv6 con PCP (RFC 6887)	Cere routerului să deschidă porturile IPv6 cu PCP (RFC 6887)
+Chiudi	Închide
+Chiudi le Impostazioni: si apre la finestra con il numero di abbinamento per il nuovo client. I client già abbinati restano.	Închide Setările: se deschide fereastra cu numărul de asociere pentru noul client. Clienții deja asociați rămân.
+Chiudi le Impostazioni: si apre la finestra per il numero del nuovo server.	Închide Setările: se deschide fereastra pentru numărul noului server.
+Ci sono altre schede di rete attive (	Există alte plăci de rețea active (
+Ciclo delle porte: giro 	Ciclu de porturi: runda 
+Classico	Clasic
+Clic = sintonia sul punto · rotella = un passo di sintonia · linea rossa = frequenza di ricezione, fascia chiara = filtro	Clic = acordează acolo · rotiță = un pas de acord · linie roșie = frecvența de recepție, bandă luminoasă = filtru
+Clic su un segnale nel campo del pitch = pitch su quel segnale · fuori dal pitch = finestra di decodifica in più · F1..F8 mandano le macro CW anche da questa scheda	Clic pe un semnal din zona tonului = ton pe acel semnal · în afara tonului = fereastră suplimentară de decodare · F1..F8 trimit macro-urile CW și din această filă
+CLIENT\ncomando la radio da remoto	CLIENT\ncomand stația de la distanță
+CLIENT (OPERATORE REMOTO)	CLIENT (OPERATOR LA DISTANȚĂ)
+Client (operatore remoto)	Client (operator la distanță)
+Client abbinati (ognuno con la sua chiave; si collega uno per volta, gli altri trovano il server occupato)	Clienți asociați (fiecare cu cheia sa; se conectează unul pe rând, ceilalți găsesc serverul ocupat)
+CLIENT DIRETTO\nradio in rete (Icom, Kenwood), senza server	CLIENT DIRECT\nstație în rețea (Icom, Kenwood), fără server
+Client diretto (radio Icom o Kenwood in rete, senza server)	Client direct (stație Icom sau Kenwood în rețea, fără server)
+Client diretto: dopo il riavvio apri le Impostazioni e scrivi indirizzo, utente e password della radio Icom nel riquadro «Radio Icom in rete».	Client direct: după repornire deschide Setări și scrie în câmpul «Stație Icom în rețea» adresa, utilizatorul și parola stației Icom.
+codice 	cod 
+Codice accettato, mi collego…	Cod acceptat, mă conectez…
+Codice di abbinamento errato.	Cod de asociere greșit.
+Codice di riserva: il punto d'incontro non risponde, dettalo al client	Cod de rezervă: punctul de întâlnire nu răspunde, citește-l clientului
+codice fisso	cod fix
+Codice fisso del server, sempre valido: 	Codul fix al serverului, mereu valabil: 
+Codice non valido: controlla di averlo scritto bene.	Cod nevalid: verifică dacă l-ai tastat corect.
+Codice sbagliato.	Cod greșit.
+Collegamento	Conexiune
+collegamento a 	conexiune la 
+Collegamento CAT	Conexiune CAT
+collegamento chiuso durante lo scambio	conexiune închisă în timpul schimbului
+collegamento diretto	conexiune directă
+Collegamento diretto IPv6 quando entrambi i PC hanno IPv6 (passa anche il CGNAT)	Conexiune IPv6 directă când ambele PC-uri au IPv6 (trece și prin CGNAT)
+Collegamento interrotto, riconnessione…	Conexiune pierdută, mă reconectez…
+Collegato	Conectat
+collegato a 	conectat la 
+collegato al TS-890S 	conectat la TS-890S 
+Collegato alla radio (diretto)	Conectat la stație (direct)
+Collegato da	Conectat de la
+Colori	Culori
+COMANDI DELLA RADIO (dalla 0.3.0)\nNR, NB, NOTCH (notch automatico ANF), COMP (compressore della radio): acceso/spento. ATT e PRE: ogni clic passa al\nvalore successivo che la radio accetta, poi spento. AGC: veloce, medio, lento. SQL: squelch 0-100 %. Strumenti\nALC e Po accanto al ROS. Sono comandi standard di Hamlib: un pulsante grigio = la radio non lo fornisce.\nCon il CAT via TCI funzionano NR, NB, NOTCH e SQL.	COMENZI ALE STAȚIEI (din 0.3.0)\nNR, NB, NOTCH (notch automat ANF), COMP (compresorul stației): pornit/oprit. ATT și PRE: fiecare clic trece la\nurmătoarea valoare acceptată de stație, apoi oprit. AGC: rapid, mediu, lent. SQL: squelch 0-100 %. Instrumente\nALC și Po lângă SWR. Sunt comenzi standard Hamlib: un buton gri = stația nu le oferă.\nCu CAT prin TCI funcționează NR, NB, NOTCH și SQL.
+Comandi della radio (NR, NB, Notch, ATT, preamplificatore, AGC, compressore, squelch)	Comenzi ale stației (NR, NB, Notch, ATT, preamplificator, AGC, compresor, squelch)
+Comando non riuscito: 	Comanda a eșuat: 
+Compressore 	Compresor 
+Compressore del microfono della radio (COMP)	Compresorul de microfon al stației (COMP)
+Compressore del microfono della radio (Hamlib COMP)	Compresorul de microfon al stației (Hamlib COMP)
+Compressore off	Compresor oprit
+Con IPv6 non c'è NAT: il server ascolta anche sul suo indirizzo IPv6 con le stesse porte e il client prova prima quello. Se il router non ha PCP, le due porte vanno permesse nel firewall IPv6 del router per questo PC; altrimenti si resta su IPv4 senza perdere tempo.	Cu IPv6 nu există NAT: serverul ascultă și pe adresa sa IPv6 cu aceleași porturi, iar clientul o încearcă primul. Dacă routerul nu are PCP, cele două porturi trebuie permise în firewallul IPv6 al routerului pentru acest PC; altfel rămâne IPv4, fără pierdere de timp.
+Conferma di amministratore annullata: la regola del firewall non è stata aggiunta.	Confirmarea de administrator a fost anulată: regula de firewall nu a fost adăugată.
+connessione rifiutata (nessun programma in ascolto su quella porta)	conexiune refuzată (niciun program nu ascultă pe acel port)
+Connetti	Conectează
+Consenti nel firewall di Windows	Permite în firewallul Windows
+Continua	Continuă
+Contrasto	Contrast
+Controlla se su GitHub c'è una versione nuova (all'avvio e ogni 6 ore)	Verifică pe GitHub dacă există o versiune nouă (la pornire și la fiecare 6 ore)
+Controllo (TCP)	Control (TCP)
+Copia codice	Copiază codul
+Copia l'elenco	Copiază lista
+Copia nominativo	Copiază indicativul
+Copia numero	Copiază numărul
+Copia registro	Copiază jurnalul
+Corrispondente	Corespondent
+Cosa è successo, quando, cosa ti aspettavi (facoltativo)	Ce s-a întâmplat, când, ce te așteptai (opțional)
+CTS (contatto con RTS)	CTS (contact cu RTS)
+CW KEYER · 8 macro di testo	MANIPULATOR CW · 8 macro-uri text
+CW non trasmesso: 	CW netrimis: 
+CW · cascata e decodifica	CW · cascadă și decodare
+Da fuori casa questo server non è raggiungibile	Acest server nu e accesibil din afara casei
+Dal browser di telefono, tablet o PC, senza installare niente. La pagina «Trova il server» (si salva qui sotto e si tiene come file) chiede l'indirizzo ai broker MQTT con il codice fisso: arriva cifrato. Da fuori casa il browser raggiunge il server con una VPN (Tailscale, WireGuard…) o con la porta aperta sul router; dietro CGNAT solo con la VPN. La prima volta il browser avvisa del certificato: si confronta l'impronta e si accetta. Sulla rete di casa la pagina si scarica anche da https://<indirizzo del server>:<porta>/trova-server.html.	Din browserul telefonului, tabletei sau PC-ului, fără a instala nimic. Pagina «Găsește serverul» (se salvează mai jos și se păstrează ca fișier) cere brokerilor MQTT adresa cu codul fix: sosește criptată. În afara casei browserul ajunge la server printr-un VPN (Tailscale, WireGuard…) sau cu portul deschis în router; în spatele CGNAT doar cu VPN. Prima dată browserul avertizează despre certificat: compară amprenta și acceptă. În rețeaua de acasă pagina se poate descărca și de la https://<adresa serverului>:<port>/trova-server.html.
+dal client	de la client
+dal server	de la server
+Dalla pagina web non si scambiano i ruoli.	De pe pagina web nu se pot schimba rolurile.
+dBFS · tenuta	dBFS · menținere
+DCD (contatto con DTR)	DCD (contact cu DTR)
+Decodifica	Decodare
+Decodifica · 	Decodare · 
+DeepCW (rete neurale)	DeepCW (rețea neurală)
+DeepCW non disponibile: 	DeepCW indisponibil: 
+DeepCW: rete neurale (modello di deepcw-engine, basato su DeepCW di VE3NEA), legge il CW anche sotto il rumore; la larghezza diventa il campo della sintonia fine automatica. Classico: il decodificatore a soglia delle versioni precedenti (usa velocità e soglia).	DeepCW: rețea neurală (model din deepcw-engine, bazat pe DeepCW de VE3NEA), citește CW chiar sub zgomot; lățimea devine intervalul acordului fin automat. Clasic: decodorul cu prag din versiunile anterioare (folosește viteza și pragul).
+del server	al serverului
+Destinazione: radio remota, tramite il server (come in locale)	Destinație: stație la distanță, prin server (ca local)
+Detta questo numero a chi usa il client. Vale 10 minuti e una sola volta; non contiene l'indirizzo del server, che il client riceve cifrato. Dopo l'abbinamento chiavi, porte e riconnessioni sono automatiche.	Citește acest număr celui care folosește clientul. Este valabil 10 minute și o singură dată; nu conține adresa serverului, pe care clientul o primește criptată. După asociere, cheile, porturile și reconectările sunt automate.
+DIALOGO CON IL SERVER MQTT	DIALOG CU SERVERUL MQTT
+Dichiaro che userò il programma per attività radioamatoriale, nel rispetto della mia licenza.	Declar că folosesc programul pentru activitate de radioamator conform licenței mele.
+DIGITALE 	DIGITAL 
+DIGITALE audio avviato con pacat/parec	Audio DIGITAL pornit cu pacat/parec
+DIGITALE audio avviato: 	Audio DIGITAL pornit: 
+DIRETTO	DIRECT
+disattivato	dezactivat
+Disattivi la protezione ROS? Con il ROS alto la radio continuerà a trasmettere e lo stadio finale potrebbe danneggiarsi.	Dezactivezi protecția SWR? Cu SWR ridicat stația continuă să emită și etajul final se poate deteriora.
+Display X11 non raggiungibile	Afișajul X11 inaccesibil
+Dispositivo MIDI	Dispozitiv MIDI
+dopo 	după 
+dove	unde
+DSR (contatto con DTR)	DSR (contact cu DTR)
+Elimina	Șterge
+Elimino la memoria «	Șterg memoria «
+errore di rete 	eroare de rețea 
+Errore di rete: 	Eroare de rețea: 
+ERRORI E REGISTRI\nImpostazioni › «Apri cartella dati»: errori.log (errori imprevisti) e sessioni.log (collegamenti e abbinamento).\nWindows: %APPDATA%\IP-TRX-CTRL · Linux, Raspberry Pi e macOS: ~/.config/IP-TRX-CTRL	ERORI ȘI JURNALE\nSetări › «Deschide dosarul de date»: errori.log (erori neașteptate) și sessioni.log (conexiuni și asociere).\nWindows: %APPDATA%\IP-TRX-CTRL · Linux, Raspberry Pi și macOS: ~/.config/IP-TRX-CTRL
+es. 482 913 0571  oppure  4829 1305 7712	ex. 482 913 0571  sau  4829 1305 7712
+Esporta ADIF…	Exportă ADIF…
+Esporta chiavi e registro per le autorità	Exportă cheile și jurnalul pentru autorități
+Esporta chiavi per le autorità	Exportă cheile pentru autorități
+Esporta il registro (ADIF)	Exportă jurnalul de trafic (ADIF)
+Fatto: il firewall di Windows ora consente le connessioni in arrivo a IP-TRX-CTRL su tutte le reti.	Gata: firewallul Windows permite acum conexiunile de intrare către IP-TRX-CTRL în toate rețelele.
+File esportato. Conservalo in un luogo sicuro: chi lo possiede può decifrare il traffico.	Fișier exportat. Păstrează-l în siguranță: cine îl are poate decripta traficul.
+File WAV	Fișiere WAV
+File WAV…	Fișiere WAV…
+filtrata: escono solo le porte 	filtrat: ies doar aceste porturi: 
+filtrata: non esce nessuna delle porte provate	filtrat: niciunul dintre porturile încercate nu iese
+filtro	filtru
+Filtro radio: 	Filtrul stației: 
+Filtro radio: —	Filtrul stației: —
+FINESTRA PRINCIPALE	FEREASTRA PRINCIPALĂ
+FINESTRA PRINCIPALE (dalla 0.3.0)\nPiù piccola: tre colonne in alto (radio · strumenti e PTT · l'altro PC), panadapter se attivo, schede in basso\n(Keyer, CW in modo CW, Audio, Collegamento). Reti, metodo PTT e schede audio del server sono riquadri richiudibili.\nBande, passo, comandi della radio, memorie, ALC, panadapter e controllo della versione nuova si nascondono da\nImpostazioni › Finestra principale.	FEREASTRA PRINCIPALĂ (din 0.3.0)\nMai mică: trei coloane sus (stație · instrumente și PTT · celălalt PC), panadapter dacă e activ, file jos\n(Manipulator, CW în modul CW, Audio, Conexiune). Rețeaua, metoda PTT și plăcile audio ale serverului sunt câmpuri pliabile.\nBenzile, pașii, comenzile stației, memoriile, ALC, panadapterul și verificarea versiunii noi pot fi ascunse în\nSetări › Fereastra principală.
+FIREWALL regola non aggiunta (codice 	Regulă de FIREWALL neadăugată (cod 
+frequenza	frecvență
+Frequenza della radio non disponibile: la memoria si salva con la radio collegata.	Frecvența stației indisponibilă: memoria se salvează cu stația conectată.
+Frequenza fuori dal campo dello scopio della radio	Frecvența e în afara intervalului ecranului stației
+FUNZIONI DELLA 0.3.7 (prese da remoteAudio, PiRO, rustyrig, rigcontrol e CAESAR)\n- VOX (client): pulsante «VOX» accanto al PTT. Il PTT parte da solo quando parli e si rilascia dopo la tenuta.\n  Si accende solo con il pulsante ed è spento a ogni avvio. Soglia e tenuta in Impostazioni › VOX, squelch\n  vocale e registrazione. Serve la cuffia.\n- NR neurale (client): scheda Audio › «NR neurale». Rete neurale HamNoise (di e04, la stessa di PiRO) addestrata\n  su segnali HF, con un modello per la fonia (SSB, AM, FM) e uno per il CW; nei modi dati non agisce. Il valore\n  25-100 % dice quanto filtrare: con segnali deboli un valore più basso lascia passare più segnale. ~60 ms di ritardo.\n- Squelch vocale (client): scheda Audio › «Squelch vocale». In SSB, AM e FM toglie il fruscio tra un intervento e\n  l'altro: apre quando riconosce una voce, non con portanti, toni CW o scariche. Nessuna soglia da regolare.\n- Registrazione: scheda Audio › «● Registra» salva un WAV (8 kHz) con ricezione e trasmissione nella cartella\n  «registrazioni»; con l'opzione «Registra l'audio di ogni QSO» parte da sola quando scrivi un nominativo nel\n  Registro e si chiude con «Registra», con il nominativo nel nome del file.\n- Note: scheda «Note». Brevi messaggi tra chi opera e chi ascolta, anche dalla pagina web; restano un'ora.\n- Ascolto della trasmissione: chi è in solo ascolto sente anche l'operatore quando trasmette (net); si toglie in\n  Impostazioni › Sicurezza in trasmissione (server). Non nei modi dati e in CW.\n- Bitrate Opus: da 8 a 32 kbit/s in Impostazioni (16 di serie).\n- IPv6 diretto: se server e client hanno IPv6 pubblico il client prova prima IPv6 (niente NAT, passa il CGNAT).\n  Il server chiede al router con PCP di lasciar passare le sue porte; senza PCP vanno permesse a mano nel firewall\n  IPv6 del router. Se IPv6 non risponde si resta su IPv4.\n- Server senza finestra: «IP-TRX-CTRL --senza-finestra» avvia il server con le impostazioni salvate (Raspberry Pi\n  senza schermo). Con il pacchetto .deb: sudo systemctl enable --now ip-trx-ctrl-server@NOMEUTENTE\n- WinKeyer per i programmi di log (client): Impostazioni › WinKeyer. N1MM, DXLog, TR4W, Win-Test, QLog vedono un\n  WinKeyer e il loro CW parte dalla radio. Windows: coppia di porte com0com; Linux e Mac: porta «virtuale».	FUNCȚII ÎN 0.3.7 (preluate din remoteAudio, PiRO, rustyrig, rigcontrol și CAESAR)\n- VOX (client): butonul «VOX» lângă PTT. PTT se activează singur când vorbești și se eliberează după timpul de menținere.\n  Se activează doar cu butonul și e oprit la fiecare pornire. Prag și menținere în Setări › VOX, squelch\n  vocal și înregistrare. Sunt necesare căști.\n- NR neural (client): fila Audio › «NR neural». Rețeaua neurală HamNoise (de la e04, aceeași ca în PiRO) antrenată\n  pe semnale HF, cu un model pentru fonie (SSB, AM, FM) și unul pentru CW; în modurile digitale nu face nimic. Valoarea\n  25-100 % indică cât filtrează: cu semnale slabe o valoare mai mică lasă să treacă mai mult semnal. ~60 ms întârziere.\n- Squelch vocal (client): fila Audio › «Squelch vocal». În SSB, AM și FM elimină fâșâitul dintre două emisiuni:\n  se deschide când recunoaște o voce, nu la purtătoare, tonuri CW sau zgomot. Niciun prag de setat.\n- Înregistrare: fila Audio › «● Înregistrează» salvează un WAV (8 kHz) cu recepția și emisia în dosarul\n  «registrazioni»; cu opțiunea «Înregistrează sunetul fiecărui QSO» pornește singur când scrii un indicativ în\n  Jurnal și se oprește la «În jurnal», cu indicativul în numele fișierului.\n- Note: fila «Note». Mesaje scurte între cel care operează și cei care ascultă, și de pe pagina web; rămân o oră.\n- Monitorizarea emisiei: cei care doar ascultă îl aud și pe operator când emite (cercuri); se dezactivează în\n  Setări › Siguranța emisiei (server). Nu în modurile digitale și CW.\n- Debit Opus: de la 8 la 32 kbit/s în Setări (16 implicit).\n- IPv6 direct: dacă serverul și clientul au IPv6 public, clientul încearcă mai întâi IPv6 (fără NAT, trece prin CGNAT).\n  Serverul cere routerului cu PCP să-i lase porturile să treacă; fără PCP trebuie permise manual în\n  firewallul IPv6 al routerului. Dacă IPv6 nu răspunde, rămâne IPv4.\n- Server fără fereastră: «IP-TRX-CTRL --senza-finestra» pornește serverul cu setările salvate (Raspberry Pi fără ecran).\n  Cu pachetul .deb: sudo systemctl enable --now ip-trx-ctrl-server@NUMEUTILIZATOR\n- WinKeyer pentru programele de jurnal (client): Setări › WinKeyer. N1MM, DXLog, TR4W, Win-Test, QLog văd\n  un WinKeyer și CW-ul lor iese din stație. Windows: pereche de porturi com0com; Linux și Mac: port «virtual».
+Genero un codice fisso nuovo? Quello attuale smette subito di valere; i client già abbinati restano.	Creezi un cod fix nou? Cel actual încetează imediat să fie valabil; clienții deja asociați rămân.
+Giù di un passo (anche la rotella sul pulsante)	Un pas în jos (și rotița mouse-ului pe buton)
+Guadagno TX della radio	Câștigul TX al stației
+Hamlib (porta seriale o rete)	Hamlib (port serial sau rețea)
+Hamlib non incluso: imposta il percorso di rigctld.exe nelle Impostazioni.	Hamlib nu e inclus: indică calea către rigctld.exe în Setări.
+Hamlib non trovato: installalo con «brew install hamlib» oppure imposta il percorso di rigctld.	Hamlib nu a fost găsit: instalează-l cu «brew install hamlib» sau indică calea către rigctld.
+Ho capito	Am înțeles
+I client che si abbinano con il codice fisso partono in solo ascolto	Clienții care se asociază cu codul fix pornesc doar în ascultare
+i VFO	VFO-urile
+Icom in rete · 	Icom în rețea · 
+Icom in rete: attendo il collegamento alla radio	Icom în rețea: aștept conexiunea cu stația
+ICOM LAN la radio risponde all'indirizzo CI-V 	ICOM LAN stația răspunde la adresa CI-V 
+Icom LAN · audio della radio	Icom LAN · audio al stației
+Il browser parte in solo ascolto (poi si abilita nell'elenco dei client)	Browserul pornește doar în ascultare (se activează apoi în lista clienților)
+Il CAT passa dal TCI: il panadapter usa il flusso IQ del programma della radio (ExpertSDR, Thetis…), senza altre impostazioni.	CAT trece prin TCI: panadapterul folosește fluxul IQ din programul stației (ExpertSDR, Thetis…), fără alte setări.
+il client	clientul
+Il client funziona lo stesso se il server ha le porte aperte; senza UPnP però non può proporre le sue porte quando quelle del server non bastano.\n\n	Clientul funcționează oricum dacă serverul are porturi deschise; fără UPnP însă nu poate propune porturi proprii când cele ale serverului nu merg.\n\n
+Il client ha cambiato le schede audio: ingresso «	Clientul a schimbat plăcile audio: intrare «
+Il client le propone al server per il collegamento inverso (il server si collega a questo PC).	Clientul le propune serverului pentru conexiunea inversă (serverul se conectează la acest PC).
+il codice di abbinamento non corrisponde	codul de asociere nu se potrivește
+Il codice fisso (12 cifre) vale finché non lo cambi o non disattivi l'opzione: chi lo riceve si abbina quando vuole, anche dopo giorni, e poi entra nell'elenco dei client. È comodo ma meno sicuro del numero temporaneo: chi lo scopre può abbinarsi. Dallo solo a persone fidate, cambialo se è circolato troppo e togli dall'elenco i client che non devono più entrare. Cambiare il codice non toglie l'accesso ai client già abbinati.	Codul fix (12 cifre) e valabil până îl schimbi sau dezactivezi opțiunea: cine îl primește se asociază când vrea, chiar și peste câteva zile, și ajunge apoi în lista clienților. Comod, dar mai puțin sigur decât numărul temporar: cine îl găsește se poate asocia. Dă-l doar persoanelor de încredere, schimbă-l dacă a circulat prea mult și scoate din listă clienții care nu mai trebuie să intre. Schimbarea codului nu retrage accesul clienților deja asociați.
+Il comando non è partito.	Comanda nu a pornit.
+Il controllo legge la pagina pubblica delle release (api.github.com) e scarica il pacchetto da GitHub, senza account: GitHub vede l'indirizzo IP di chi chiede, come per qualunque pagina web. Nient'altro viene mandato. Impostazioni, chiavi e abbinamenti non si toccano.	Verificarea citește pagina publică a versiunilor (api.github.com) și descarcă pachetul de pe GitHub, fără cont: GitHub vede adresa IP a celui care cere, ca la orice pagină web. Nu se trimite nimic altceva. Setările, cheile și asocierile rămân neatinse.
+Il dettaglio è nel registro sessioni.log (Impostazioni › Apri cartella dati). Guida: Aiuto › Porte e collegamento.	Detaliile sunt în jurnalul sessioni.log (Setări › Deschide dosarul de date). Ghid: Ajutor › Porturi și conexiune.
+Il firewall non ha accettato la regola: prova da Sicurezza di Windows › Firewall e protezione rete › Consenti app attraverso il firewall.	Firewallul nu a acceptat regula: încearcă din Securitate Windows › Firewall și protecție rețea › Permiteți o aplicație prin firewall.
+Il LED verde «UPnP» in alto lampeggia finché il router continua a rispondere (controllo ogni 60 secondi).	Ledul verde «UPnP» de sus clipește cât timp routerul răspunde (verificare la fiecare 60 de secunde).
+Il manipolatore è su questo PC e manda al server i tempi del tasto, come il tasto verticale sulla seriale: il server li ripete con il ritardo fisso impostato qui sopra. Con il tasto in modo tastiera i tasti Ctrl non servono ad altro in questa finestra. Anche nella pagina web funzionano il modo tastiera e il MIDI (Chrome, Edge).	Manipulatorul e pe acest PC și trimite serverului timpii de manipulare, ca un manipulator drept pe portul serial: serverul îi repetă cu întârzierea fixă setată mai sus. Cu manipulatorul în mod tastatură, tastele Ctrl nu fac altceva în această fereastră. Și pe pagina web funcționează modul tastatură și MIDI (Chrome, Edge).
+Il mio locatore	Locatorul meu
+Il numero è scaduto (vale 10 minuti): premi Riprova per averne uno nuovo.	Numărul a expirat (e valabil 10 minute): apasă Reîncearcă pentru a primi unul nou.
+Il peer ha rifiutato lo scambio dei ruoli.	Corespondentul a refuzat schimbul de roluri.
+Il programma continua a riprovare da solo. Intanto puoi chiedere a chi sta al server il codice di riserva.	Programul continuă să încerce singur. Între timp poți cere codul de rezervă celui care e la server.
+Il programma ha tolto il PTT	Programul a eliberat PTT
+Il programma si riavvia con il nuovo ruolo.	Programul repornește cu noul rol.
+Il rapporto raccoglie versione, sistema, impostazioni principali (senza chiavi né codici) e gli ultimi registri errori.log e sessioni.log. Gli indirizzi IP pubblici diventano [IP-1], [IP-2]…; restano solo gli indirizzi di rete locale. Prima di allegarlo puoi aprirlo e leggerlo.	Raportul adună versiunea, sistemul, setările principale (fără chei sau coduri) și ultimele jurnale errori.log și sessioni.log. Adresele IP publice devin [IP-1], [IP-2]…; rămân doar adresele rețelei locale. Înainte de a-l atașa îl poți deschide și citi.
+Il registro si apre con il pulsante «Registro» in alto. Frequenza, banda, modo e orari si prendono dalla radio; il file ADIF esportato va bene per LoTW, QRZ e Club Log. Porta 2237 = quella di WSJT-X: se WSJT-X è aperto sullo stesso PC, nel programma di log aggiungi una seconda porta o usa l'inoltro (multicast 224.0.0.1).	Jurnalul se deschide cu butonul «Jurnal» de sus. Frecvența, banda, modul și orele sunt luate de la stație; fișierul ADIF exportat e bun pentru LoTW, QRZ și Club Log. Portul 2237 = cel al WSJT-X: dacă WSJT-X e deschis pe același PC, adaugă alt port în programul de jurnal sau folosește redirecționarea (multicast 224.0.0.1).
+Il registro viene salvato anche nel log delle sessioni.	Jurnalul e salvat și în jurnalul de sesiune.
+Il registro è il file registro.adi nella cartella dei dati del programma.	Jurnalul este fișierul registro.adi din dosarul de date al programului.
+Il ROS ha raggiunto 	SWR a atins 
+il router del server non accetta altre porte	routerul serverului nu mai acceptă porturi
+Il router di questo PC non risponde con UPnP, quindi le porte non sono state aperte.	Routerul acestui PC nu răspunde la UPnP, deci porturile nu au fost deschise.
+il router di questo PC non risponde con UPnP: uso porte del PC, che funzionano solo con DMZ o inoltro manuale. Per inoltrarle a mano scegli due porte fisse in Impostazioni › PORTE APERTE SUL ROUTER	routerul acestui PC nu răspunde la UPnP: folosesc porturile PC-ului, care funcționează doar cu DMZ sau redirecționare manuală. Pentru a le redirecționa manual, alege două porturi fixe în Setări › PORTURI DESCHISE ÎN ROUTER
+Il router ha accettato le porte con UPnP, ma da internet non si entra	Routerul a acceptat porturile cu UPnP, dar din internet nu se poate intra
+il router non ha aperto la nuova porta audio (	routerul nu a deschis noul port audio (
+il router non ha aperto porte raggiungibili da internet (	routerul nu a deschis niciun port accesibil din internet (
+il router non può aprire la porta (in uso o politica)	routerul nu poate deschide portul (în uz sau politică)
+il router non risponde a PCP	routerul nu răspunde la PCP
+il router non risponde con UPnP (	routerul nu răspunde la UPnP (
+il router non risponde più a UPnP: ricomincio la ricerca	routerul nu mai răspunde la UPnP: reiau căutarea
+il router rifiuta le porte con 	routerul refuză porturile cu 
+Il router risponde con 	Routerul răspunde cu 
+il server	serverul
+Il server ha tolto il PTT	Serverul a eliberat PTT
+Il server le usa al posto delle porte automatiche, che cambiano a ogni avvio.	Serverul le folosește în locul porturilor automate, care se schimbă la fiecare pornire.
+Il server sta preparando l'accesso: riprova tra qualche secondo.	Serverul pregătește accesul: reîncearcă peste câteva secunde.
+il server ti ha impostato in solo ascolto	serverul te-a pus doar în ascultare
+Il server userà porte locali: vanno bene dalla stessa rete locale, oppure da fuori con una DMZ o un inoltro manuale sul router.\n\n	Serverul va folosi porturi locale: funcționează din aceeași rețea locală sau din exterior cu DMZ ori redirecționare manuală în router.\n\n
+il server è dietro CGNAT o un firewall e il router di questo PC non apre porte con UPnP	serverul e în spatele CGNAT sau al unui firewall și routerul acestui PC nu deschide porturi cu UPnP
+il server è dietro CGNAT o un firewall e nemmeno le porte di questo PC sono raggiungibili da internet (anche qui CGNAT o firewall)	serverul e în spatele CGNAT sau al unui firewall și nici porturile acestui PC nu sunt accesibile din internet (și aici CGNAT sau firewall)
+Il server è occupato: è collegato 	Server ocupat, operator conectat: 
+Il tuo operatore sembra usare il CGNAT: il server potrebbe non essere raggiungibile da internet.	Furnizorul tău pare să folosească CGNAT: serverul s-ar putea să nu fie accesibil din internet.
+Impossibile aprire l'ingresso audio	Nu se poate deschide intrarea audio
+Impossibile aprire l'uscita audio	Nu se poate deschide ieșirea audio
+Imposta	Setează
+Impostazioni	Setări
+Impronta dell'abbinamento	Amprenta asocierii
+in ascolto su HTTPS porta 	ascultă pe portul HTTPS 
+in ascolto su ws://127.0.0.1:	ascultă pe ws://127.0.0.1:
+In attesa dei dati del panadapter…	Aștept datele panadapterului…
+In attesa del client	Aștept clientul
+In attesa del client…	Aștept clientul…
+In attesa dell'abbinamento	Aștept asocierea
+In avvio…	Pornește…
+In questo PC	Pe acest PC
+In SSB gli stessi tasti tornano messaggi WAV	În SSB aceleași taste redevin mesaje WAV
+In SSB, AM e FM toglie il fruscio tra un intervento e l'altro: apre solo quando sente una voce, non con portanti o scariche.	În SSB, AM și FM elimină fâșâitul dintre două emisiuni: se deschide doar când aude o voce, nu la purtătoare sau zgomot.
+IN TRASMISSIONE	EMISIE
+In trasmissione da 	Emite de la 
+In trasmissione non cambio 	În timpul emisiei nu schimb 
+Indirizzo	Adresă
+indirizzo annunciato dalla radio	adresă declarată de stație
+Indirizzo del programma della radio (TCI)	Adresa programului stației (TCI)
+indirizzo dell'IC-7300	Adresa IC-7300
+indirizzo dell'IC-7300MK2	Adresa IC-7300MK2
+Indirizzo della radio	Adresa stației
+indirizzo di fabbrica	adresă din fabrică
+indirizzo pubblico	adresă publică
+Informazioni e licenze	Despre și licențe
+Ingresso del PTT	Intrare PTT
+Ingresso del tasto CW	Intrare manipulator CW
+ingresso seriale	intrare serială
+Ingresso: audio RX della radio (va al client)	Intrare: audio RX al stației (merge la client)
+Inserisci il nominativo.	Scrie indicativul.
+installato come Flatpak: per aggiornarlo scarica il file .flatpak nuovo dalla pagina delle versioni e installalo con «flatpak install --user ./IP-TRX-CTRL-…flatpak» (o aprilo con un doppio clic)	instalat ca Flatpak: pentru actualizare descarcă noul fișier .flatpak de pe pagina versiunilor și instalează-l cu «flatpak install --user ./IP-TRX-CTRL-…flatpak» (sau deschide-l cu dublu clic)
+installato con il gestore dei pacchetti del sistema: per aggiornarlo installa il pacchetto nuovo allo stesso modo	instalat cu managerul de pachete al sistemului: pentru actualizare instalează noul pachet în același mod
+installato con il pacchetto di Slackware: per aggiornarlo scarica il .txz nuovo e installalo da root con «upgradepkg ip-trx-ctrl-…txz»	instalat cu pachetul Slackware: pentru actualizare descarcă noul .txz și instalează-l ca root cu «upgradepkg ip-trx-ctrl-…txz»
+Installazione di IP-TRX-CTRL 	Instalare IP-TRX-CTRL 
+Intensità	Intensitate
+Intensità cascata	Intensitatea cascadei
+Interrotto	Întrerupt
+Inverti ruoli	Schimbă rolurile
+Invia	Trimite
+Invio ai programmi di log spento: si accende in Impostazioni › REGISTRO DEI QSO.	Trimiterea către programele de jurnal e dezactivată: activeaz-o în Setări › JURNAL QSO.
+Invio CW (testo delle macro dal client)	Trimitere CW (text macro de la client)
+IP pubblico non verificabile dai servizi esterni	IP public neverificabil de servicii externe
+IP pubblico visto da internet: 	IP public neverificabil de servicii externe 
+IP server	IP public văzut din internet:
+IP-TRX-CTRL abbinamento	Asociere IP-TRX-CTRL
+IP-TRX-CTRL abbinamento client	Asociere client IP-TRX-CTRL
+IP-TRX-CTRL azzurra	IP-TRX-CTRL albastru deschis
+IP-TRX-CTRL pagina web	Pagina web IP-TRX-CTRL
+IP-TRX-CTRL · prima configurazione	IP-TRX-CTRL · prima configurare
+IP-TRX-CTRL · protezione ROS	IP-TRX-CTRL · protecție SWR
+IP-TRX-CTRL · versioni	IP-TRX-CTRL · versiuni
+IP-TRX-CTRL – GUIDA RAPIDA	IP-TRX-CTRL – GHID RAPID
+IP-TRX-CTRL.app è in una cartella in cui non puoi scrivere (o è ancora dentro il .dmg): spostalo in Applicazioni	IP-TRX-CTRL.app e într-un dosar în care nu poți scrie (sau încă în fișierul .dmg): mută-l în Aplicații
+IPv4 sì (	IPv4 da (
+IPv6 solo locale (	IPv6 doar local (
+IPv6 sì (	IPv6 da (
+Jitter buffer (pre-riempimento): 	Buffer de jitter (preumplere): 
+KEYER (solo client)\nSSB: F1..F8 trasmettono messaggi WAV (pulsante «File WAV…»). Filtro, compressore e volume come in WavPTT.\nCW: F1..F8 trasmettono testi in CW con il keyer interno della radio (pulsante «Macro…»).\nVariabili: {MYCALL} {CALL} {NR} {RST}. Ctrl+Alt+F1..F8 funzionano anche da altri programmi. Esc interrompe.	MANIPULATOR (doar client)\nSSB: F1..F8 trimit mesaje WAV (butonul «Fișiere WAV…»). Filtru, compresor și volum ca în WavPTT.\nCW: F1..F8 trimit texte CW cu manipulatorul integrat al stației (butonul «Macro…»).\nVariabile: {MYCALL} {CALL} {NR} {RST}. Ctrl+Alt+F1..F8 funcționează și din alte programe. Esc întrerupe.
+keyer della radio via CAT	manipulatorul stației prin CAT
+l'altro PC chiede di tornare a TCP	celălalt PC cere revenirea la TCP
+L'altro PC ha una versione più vecchia	Celălalt PC are o versiune mai veche
+l'altro PC riceve su UDP	celălalt PC recepționează pe UDP
+l'operatore si è scollegato: il primo che si ricollega trasmette	operatorul s-a deconectat: emite cel care se reconectează primul
+l'UPnP l'ha dato un altro apparecchio della rete (	UPnP a venit de la alt dispozitiv din rețea (
+la cartella del programma (	dosarul programului (
+La chiave del server «	Cheia serverului «
+la frequenza del VFO B	Frecvența VFO B
+la porta CW coincide con quella del CAT (aperta da rigctld): il CW viene inviato via CAT; scegli la seconda porta seriale della radio o un adattatore	Portul CW e același cu portul CAT (deschis de rigctld): CW se trimite prin CAT; alege celălalt port serial al stației sau un adaptor
+la radio accetta il collegamento, accesso in corso…	stația acceptă conexiunea, mă autentific…
+la radio concede CI-V e audio, apertura dei flussi…	stația acordă CI-V și audio, deschid fluxurile…
+la radio ha chiuso i flussi di CI-V e audio	stația a închis fluxurile CI-V și audio
+la radio ha chiuso il collegamento	stația a închis conexiunea
+la radio ha chiuso la sessione: mi ricollego	stația a închis sesiunea: mă reconectez
+la radio ha rifiutato il rinnovo dell'accesso: mi ricollego	stația a refuzat reautentificarea: mă reconectez
+la radio ha tolto CI-V e audio (un altro programma?): mi ricollego	stația a retras CI-V și audio (alt program?): mă reconectez
+La radio non accetta testo CW via CAT (send_morse)	Stația nu acceptă text CW prin CAT (send_morse)
+La radio non risponde su nessuna porta: controlla cavo, alimentazione e impostazioni CI-V/CAT.	Stația nu răspunde pe niciun port: verifică cablul, alimentarea și setările CI-V/CAT.
+la radio rifiuta il collegamento: un altro programma (ARCP-890, wfview…) è già collegato, o KNS è spento nel menu	stația refuză conexiunea: alt program (ARCP-890, wfview…) e deja conectat sau KNS e dezactivat în meniu
+la radio risponde ma non dà l'identificativo	stația răspunde, dar nu declară un ID
+la radio risponde, accesso in corso…	stația răspunde, mă autentific…
+la radio risponde, identificativo 	stația răspunde, ID 
+La radio è collegata in rete (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705…; Kenwood TS-890S): niente cavi USB al PC	Stația e conectată la rețea (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705…; Kenwood TS-890S): fără cabluri USB la PC
+la radio è in uso da 	stația e folosită de 
+La rete di Windows è impostata come «Pubblica»: Windows blocca le risposte del router. Impostazioni › Rete e Internet › proprietà della rete › scegli «Privata», poi riavvia il programma.	Rețeaua Windows e setată ca «Publică»: Windows blochează răspunsurile routerului. Setări › Rețea și internet › proprietățile rețelei › alege «Privată», apoi repornește programul.
+LAN Icom	Icom LAN
+Larghezza	Lățime
+Lascia bloccata	Lasă blocat
+Latenza	Întârziere
+Le impostazioni valgono sul server (è lui che misura il ROS e blocca la trasmissione): vengono mandate al server al salvataggio.	Setările se aplică pe server (el măsoară SWR și blochează emisia): sunt trimise serverului la salvare.
+Le impostazioni valgono sul server. Per cambiarle da qui collega il client a un server 0.2.4 o successivo con la radio in funzione.	Setările se aplică pe server. Pentru a le modifica de aici, conectează clientul la un server 0.2.4 sau mai nou, cu stația pornită.
+Le memorie del server le cambia solo un client che può trasmettere (	Memoriile serverului pot fi modificate doar de un client care are voie să emită (
+Le parti nuove si possono nascondere per tenere la finestra più piccola.	Părțile noi pot fi ascunse pentru a păstra fereastra mai mică.
+Leggi dalla radio	Citește de la stație
+Leggo l'elenco delle radio da Hamlib…	Citesc lista stațiilor din Hamlib…
+libX11 non disponibile: 	libX11 indisponibil: 
+Linux / Raspberry: il programma crea da solo due cavi (IP-TRX-CTRL RX e TX) con pactl.	Linux / Raspberry: programul creează singur două cabluri (IP-TRX-CTRL RX și TX) cu pactl.
+Livello	Nivel
+Livello audio ricevuto dal client	Nivelul audio primit de la client
+Livello audio ricevuto dal server	Nivelul audio primit de la server
+Livello audio ricevuto dalla radio	Nivelul audio primit de la stație
+Livello Hamlib per il guadagno TX (es. MICGAIN)	Nivelul Hamlib al câștigului TX (ex. MICGAIN)
+lo split	split
+Locatore	Locator
+Macro CW (F1 – F8)	Macro-uri CW (F1 – F8)
+Manda ogni QSO ai programmi di log con il protocollo UDP di WSJT-X (GridTracker, JTAlert, Log4OM, N1MM…)	Trimite fiecare QSO programelor de jurnal cu protocolul UDP al WSJT-X (GridTracker, JTAlert, Log4OM, N1MM…)
+manipolatore CW	Manipulator CW
+Manipolatore iambico, modo A	Manipulator iambic, mod A
+Manipolatore iambico, modo B	Manipulator iambic, mod B
+Memorie	Memorii
+Memorie (di questo PC e del server)	Memorii (ale acestui PC și ale serverului)
+Memorie WAV (F1 – F8)	Memorii WAV (F1 – F8)
+messaggio di controllo 	mesaj de control 
+metodo non permesso	metodă nepermisă
+Metodo PTT e CW	Metoda PTT și CW
+Metti mute	Fără sunet
+Mi scollego da «	Mă deconectez de la «
+Microfono (verso la radio)	Microfon (către stație)
+Microfono non disponibile (permesso negato?)	Microfon indisponibil (acces refuzat?)
+MIDI non disponibile sul Mac: usa il modo tastiera. 	MIDI indisponibil pe Mac: folosește modul tastatură. 
+minuti	minute
+Mio IP	IP-ul meu
+Mio IP (client)	IP-ul meu (client)
+Mio nominativo	Indicativul meu
+Modello (Hamlib)	Model (Hamlib)
+modello e indirizzo dell'IC-7300	Modelul și adresa IC-7300
+modo	mod
+MODO CW\nCascata 0-2000 Hz e decodificatore sul pitch (200-1000 Hz, letto dalla radio). Clic su un segnale nella fascia\ndel pitch per spostare il pitch; clic fuori dalla fascia per aprire una finestra di decodifica in più.\nDecodifica (dalla 0.3.9): «DeepCW (rete neurale)» o «Classico». DeepCW è la rete di deepcw-engine (e04, MIT)\nriscritta in C#: ascolta 25 Hz attorno al segnale e legge anche segnali sotto il rumore; il testo esce con 2-3\nsecondi di ritardo, quando è sicuro. La «Larghezza» diventa il campo in cui la sintonia fine automatica\ncerca il segnale (±25-100 Hz). Il Classico usa soglia e velocità RX come prima.	MODUL CW\nCascadă 0-2000 Hz și decodor pe ton (200-1000 Hz, citit de la stație). Fă clic pe un semnal din banda\ntonului pentru a muta tonul; fă clic în afara benzii pentru a deschide o fereastră suplimentară de decodare.\nDecodare (din 0.3.9): «DeepCW (rețea neurală)» sau «Clasic». DeepCW e rețeaua din deepcw-engine (e04, MIT)\nrescrisă în C#: ascultă 25 Hz în jurul semnalului și citește și semnale sub zgomot; textul sosește cu 2-3\nsecunde mai târziu, când e sigur. «Lățime» devine zona în care acordul fin automat\ncaută semnalul (±25-100 Hz). Clasic folosește pragul și viteza RX ca înainte.
+MODO CW: FILTRO E CASCATA\nEntrando in CW il programma chiede alla radio il filtro largo (3000 Hz di serie, scelta 1200-3600 Hz) così la\ncascata mostra tutta la banda 0-2000 Hz; togli «Filtro largo» per tornare al filtro stretto. Il cursore\n«Intensità» abbassa il colore del rumore e fa risaltare i segnali; dalla 0.3.9, come in SkyRoof di VE3NEA, ci\nsono anche «Contrasto» e «Colori» (le tavolozze di SkyRoof, valide anche per il panadapter), ogni riga è riferita\nal suo rumore e i segnali stretti non spariscono quando la cascata è bassa. Dalla 0.2.5 la cascata scorre 3 volte più\nveloce (una colonna ogni 21 ms circa, circa 14 secondi visibili). A destra lo scostamento dal pitch (000 sul\npitch), a sinistra la QRG reale dei segnali; col mouse sulla cascata si legge la QRG precisa del punto.	MODUL CW: FILTRU ȘI CASCADĂ\nLa trecerea în CW programul cere stației filtrul larg (3000 Hz implicit, opțiune 1200-3600 Hz), astfel încât\ncascada să arate toată banda 0-2000 Hz; debifează «Filtru larg» pentru a reveni la filtrul îngust. Glisorul\n«Intensitate» coboară culoarea zgomotului și scoate în evidență semnalele; din 0.3.9 există, ca în SkyRoof de VE3NEA,\nși «Contrast» și «Culori» (paletele SkyRoof, valabile și pentru panadapter), fiecare rând se vede față de\npropriul zgomot, iar semnalele înguste nu dispar când cascada e joasă. Din 0.2.5 cascada derulează de 3 ori\nmai repede (o coloană la circa 21 ms, circa 14 secunde vizibile). În dreapta abaterea față de ton (000 pe\nton), în stânga frecvența reală a semnalelor; cu mouse-ul pe cascadă citești frecvența exactă a punctului.
+Mute / inibizione: 	Fără sunet / blocare: 
+Mute / inibizione: —	Fără sunet / blocare: —
+Mute dell'ingresso audio del server tolto in automatico.	Dezactivarea sunetului intrării audio a serverului a fost ridicată automat.
+Mute dell'uscita audio del server tolto in automatico.	Dezactivarea sunetului ieșirii audio a serverului a fost ridicată automat.
+Nel menu della radio: Set › Network › Network Control ON, e un utente in Network User1 (nome e password, al massimo 16 caratteri; IC-705: anche Wi-Fi o rete LAN attiva e collegata). Il programma parla con la radio come RS-BA1, wfview e Hamlib: tre porte UDP (controllo 50001, poi CI-V e audio sulle porte che la radio assegna), audio LPCM 16 bit a 48 kHz ricampionato a 8 kHz. Radio previste: IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705, IC-905. Lascia il modello su «Automatico»: il programma riconosce da solo la radio (dal nome con cui si presenta in rete e dall'identificativo che dà al comando CI-V 19 00) e trova l'indirizzo CI-V che risponde, anche se cambiato nel menu. Kenwood TS-890S: menu KNS acceso con un utente (fino a 32 caratteri), porta 60000; il programma accede con KNS (CAT su TCP 60000, audio VoIP RTP a 16 kHz su UDP 60001) e nel menu della radio l'ingresso audio di trasmissione va messo su LAN. Da fuori casa: VPN (Tailscale, WireGuard) verso la rete della radio, oppure le porte aperte sul router (Icom UDP 50001-50003, Kenwood TCP 60000 e UDP 60001).	În meniul stației: Set › Network › Network Control ON și un utilizator în Network User1 (nume și parolă, maxim 16 caractere; IC-705: și Wi-Fi sau LAN activ și conectat). Programul vorbește cu stația ca RS-BA1, wfview și Hamlib: trei porturi UDP (control 50001, apoi CI-V și audio pe porturile alocate de stație), audio LPCM 16 biți la 48 kHz reeșantionat la 8 kHz. Stații suportate: IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705, IC-905. Lasă modelul pe «Automat»: programul recunoaște singur stația (după numele afișat în rețea și ID-ul dat la comanda CI-V 19 00) și găsește adresa CI-V care răspunde, chiar dacă a fost schimbată în meniu. Kenwood TS-890S: meniul KNS activat cu un utilizator (până la 32 de caractere), portul 60000; programul se autentifică cu KNS (CAT pe TCP 60000, audio VoIP RTP la 16 kHz pe UDP 60001), iar în meniul stației intrarea audio pentru emisie trebuie setată pe LAN. În afara casei: VPN (Tailscale, WireGuard) spre rețeaua stației sau porturile deschise în router (Icom UDP 50001-50003, Kenwood TCP 60000 și UDP 60001).
+Nel programma digitale scegli la radio «TCI Client» (JTDX: Impostazioni › Radio › TCI) con indirizzo 127.0.0.1 e questa porta (di serie 40001): frequenza, modo, split e PTT passano alla radio, l'audio ricevuto arriva al programma e quello che trasmette va alla radio, come per una radio SDR con TCI. Il server ascolta solo su questo PC. Stato: 	În programul digital alege stația «TCI Client» (JTDX: Settings › Radio › TCI) cu adresa 127.0.0.1 și acest port (40001 implicit): frecvența, modul, split și PTT merg la stație, audio recepționat vine în program, iar ce emite programul merge la stație, ca pentru o stație SDR cu TCI. Serverul ascultă doar pe acest PC. Stare: 
+Nero	Negru
+nero	negru
+nessun abbinamento	nicio asociere
+nessun altro router UPnP: non uso l'apparecchio 	niciun alt router UPnP: nu folosesc dispozitivul 
+nessun broker	niciun broker
+Nessun cavo trovato: installa BlackHole 2ch (brew install blackhole-2ch) e riavvia il programma.	Niciun cablu găsit: instalează BlackHole 2ch (brew install blackhole-2ch) și repornește programul.
+Nessun cavo trovato: installa VB-CABLE (lo propone l'installatore) e riavvia il PC.	Niciun cablu găsit: instalează VB-CABLE (instalatorul îl propune) și repornește PC-ul.
+Nessun client abbinato.	Niciun client asociat.
+Nessun dispositivo MIDI trovato. 	Niciun dispozitiv MIDI găsit. 
+Nessun filtro	Niciun filtru
+nessun filtro: escono anche le porte alte	niciun filtru: ies și porturile înalte
+nessun indirizzo del server sul broker	nicio adresă de server pe broker
+nessun indirizzo IPv6 pubblico su questo PC	nicio adresă IPv6 publică pe acest PC
+nessun pacchetto UDP da 4 s	niciun pachet UDP în 4 s
+nessun server abbinato	niciun server asociat
+Nessun server abbinato.	Niciun server asociat.
+Nessun server ha risposto a questo codice fisso (cifre sbagliate, codice fisso disattivato o cambiato, server spento).	Niciun server nu a răspuns la acest cod fix (cifre greșite, cod fix dezactivat sau schimbat, server oprit).
+Nessun server ha risposto a questo numero (cifre sbagliate, numero scaduto o broker MQTT irraggiungibili).	Niciun server nu a răspuns la acest număr (cifre greșite, număr expirat sau brokeri MQTT inaccesibili).
+nessuna memoria	nicio memorie
+Nessuna porta aperta sul router: aspetto le porte del client	Niciun port deschis în router: aștept porturile clientului
+Nessuna porta apribile	Niciun port nu poate fi deschis
+nessuna porta per il CW: il CW viene inviato via CAT	niciun port pentru CW: CW se trimite prin CAT
+Nessuna porta è apribile: io mi spengo perché non riesco a funzionare.	Niciun port nu poate fi deschis: mă opresc pentru că nu pot funcționa.
+nessuna porta è risultata raggiungibile da internet su nessuno dei due lati	niciun port nu s-a dovedit accesibil din internet pe nicio parte
+nessuna risorsa libera	nicio resursă liberă
+nessuna risposta	niciun răspuns
+nessuna risposta (i pacchetti vengono scartati: firewall, router senza inoltro o CGNAT)	niciun răspuns (pachetele sunt aruncate: firewall, router fără redirecționare sau CGNAT)
+Niente cambi di frequenza, modo, filtro e split durante la trasmissione	Fără schimbări de frecvență, mod, filtru și split în timpul emisiei
+Nome	Nume
+nome del client	numele clientului
+nome del server	numele serverului
+Nome sul tasto	Numele butonului
+nome utente (da 1 a 32 caratteri) e password (al massimo 32) dell'utente KNS della radio	numele de utilizator (1 până la 32 de caractere) și parola (maxim 32) ale utilizatorului KNS al stației
+Nome utente e password della radio: al massimo 	Numele de utilizator și parola stației: maxim 
+nome utente e password della radio: al massimo 16 caratteri (come nel menu Network User della radio)	numele de utilizator și parola stației: maxim 16 caractere (ca în meniul stației Network User)
+nome utente o password della radio sbagliati	nume de utilizator sau parolă a stației greșite
+nome utente o password KNS sbagliati (provati amministratore e utente): controlla il menu KNS della radio	nume de utilizator sau parolă KNS greșite (încercate administratorul și utilizatorul): verifică meniul KNS al stației
+Nominativo	Indicativ
+nominativo	indicativ
+non autorizzato (PCP disattivato o vietato per questo PC nel router)	neautorizat (PCP dezactivat sau interzis pentru acest PC în router)
+non avviata: 	nu a pornit: 
+Non c'è ancora un abbinamento da esportare.	Nu există încă o asociere de exportat.
+Non collegato al server	Neconectat la server
+non configurata	neconfigurat
+non disponibile su Windows 32 bit	indisponibil pe Windows pe 32 de biți
+Non disponibile su Windows 32 bit.	Indisponibil pe Windows pe 32 de biți.
+non disponibile: 	indisponibil: 
+Non disponibili nella versione per Windows 32 bit.	Indisponibile în versiunea pentru Windows pe 32 de biți.
+non il router che porta a internet: le porte aperte lì non arrivano da fuori.\nAttiva l'UPnP sul router principale (di solito 192.168.1.1 o 192.168.0.1) e, se puoi, spegnilo sull'altro apparecchio. Oppure scegli due porte in Impostazioni › PORTE APERTE SUL ROUTER e inoltrale a mano verso questo PC.	nu routerul spre internet: porturile deschise acolo nu permit intrarea din exterior.\nActivează UPnP în routerul principal (de obicei 192.168.1.1 sau 192.168.0.1) și, dacă se poate, dezactivează-l pe celălalt dispozitiv. Sau alege două porturi în Setări › PORTURI DESCHISE ÎN ROUTER și redirecționează-le manual către acest PC.
+NON raggiungibile	NU e accesibil
+Non riesco a preparare l'abbinamento: il motivo è nell'ultima riga del registro qui sotto. Poi premi Riprova.	Nu pot pregăti asocierea: motivul e pe ultimul rând al jurnalului de mai jos. Apoi apasă Reîncearcă.
+Non riesco a salvare: 	Nu se poate salva: 
+Non riesco a salvarla: 	Nu se poate salva: 
+Non riesco a salvarlo: 	Nu se poate salva: 
+Non riesco a scrivere il registro: 	Nu se poate scrie jurnalul: 
+non risponde	nu răspunde
+non sono compatibili. Aggiorna tutti e due i PC alla stessa versione.	nu sunt compatibile. Actualizează ambele PC-uri la aceeași versiune.
+non verificabile	neverificabil
+non verificabile (portquiz.net non risponde)	neverificabil (portquiz.net nu răspunde)
+non verificabile (servizi esterni non disponibili): la considero buona	neverificabil (servicii externe indisponibile): îl consider bun
+Notch automatico (ANF)	Notch automat (ANF)
+Notch automatico (Hamlib ANF)	Notch automat (Hamlib ANF)
+Note	Note
+Note (	Note (
+Notte	Noapte
+notte	noapte
+NOVITÀ DELLA 0.3.9\n- Decodifica CW con la rete neurale DeepCW (scheda CW › «Decodifica»), cascata in stile SkyRoof con «Contrasto»\n  e «Colori»: vedi MODO CW più sotto.\n- Meno RAM: l'eseguibile non è più compresso (26-40 MB in meno mentre il programma è aperto).\n- Ricerca del router (UPnP): il programma chiede prima al router se risponde e solo dopo usa Open.NAT; prima\n  la ricerca poteva occupare fino a tre core per 30 secondi ogni minuto e mezzo.\n- Linux: niente giri a vuoto se la scheda audio USB si stacca.	NOUTĂȚI ÎN 0.3.9\n- Decodare CW cu rețeaua neurală DeepCW (fila CW › «Decodare»), cascadă în stil SkyRoof cu «Contrast»\n  și «Culori»: vezi mai jos MODUL CW.\n- Mai puțină RAM: fișierul programului nu mai e comprimat (cu 26-40 MB mai puțin cât programul e deschis).\n- Căutarea routerului (UPnP): programul întreabă mai întâi dacă routerul răspunde și abia apoi folosește Open.NAT; înainte\n  căutarea putea încărca până la trei nuclee timp de 30 de secunde la fiecare minut și jumătate.\n- Linux: fără bucle goale dacă placa audio USB e scoasă.
+NOVITÀ DELLA 0.4.0\n- .NET 10: .NET 8 non riceve più correzioni di sicurezza dal 10 novembre 2026 (Windows 7 resta su .NET 6).\n- Aggiornamenti firmati: l'aggiornamento automatico installa solo versioni firmate dall'autore (SHA256SUMS\n  firmato); un file sostituito su GitHub o una versione senza firma non si installano da soli.\n- Flatpak per Linux (x86_64 e ARM64) con Hamlib e i cavi audio virtuali; Homebrew sui Mac; winget su Windows.\n- Audio Opus con meno memoria temporanea (Concentus 2.2).	NOUTĂȚI ÎN 0.4.0\n- .NET 10: .NET 8 nu mai primește corecturi de securitate din 10 noiembrie 2026 (Windows 7 rămâne pe .NET 6).\n- Actualizări semnate: actualizarea automată instalează doar versiuni semnate de autor (SHA256SUMS\n  semnat); un fișier înlocuit pe GitHub sau o versiune fără semnătură nu se instalează singură.\n- Flatpak pentru Linux (x86_64 și ARM64) cu Hamlib și cablurile audio virtuale; Homebrew pe Mac; winget pe Windows.\n- Audio Opus cu mai puțină memorie temporară (Concentus 2.2).
+NR neurale	NR neural
+NR neurale spento: 	NR neural oprit: 
+Numero	Număr
+Numero di abbinamento (10 cifre) mostrato dal server, o codice fisso del server (12 cifre)	Numărul de asociere (10 cifre) afișat de server sau codul fix al serverului (12 cifre)
+Numero di abbinamento da dettare al client (10 minuti, una sola volta)	Numărul de asociere de citit clientului (10 minute, o singură dată)
+Numero non valido: servono 	Număr nevalid: sunt necesare 
+numero temporaneo	număr temporar
+nuova	nou
+Nuova QRG (Hz)	Frecvență nouă (Hz)
+Ogni QSO va anche a 	Fiecare QSO merge și la 
+Operatore alla radio (	Operator la stație (
+pacat/parec non disponibili: 	pacat/parec indisponibile: 
+Pacchetti persi	Pachete pierdute
+PACCHETTO	PACHET
+pactl non disponibile (installa pulseaudio-utils o pipewire-pulse)	pactl indisponibil (instalează pulseaudio-utils sau pipewire-pulse)
+pagina non trovata	pagina nu a fost găsită
+pagina web	pagină web
+pagina web da 	pagină web de la 
+Panadapter dallo scopio della radio (comandi CI-V 27 10 e 27 11 sul flusso di rete)	Panadapter de pe ecranul stației (comenzile CI-V 27 10 și 27 11 prin fluxul de rețea)
+PANADAPTER DELLA RADIO	PANADAPTERUL STAȚIEI
+PANADAPTER DELLA RADIO (dalla 0.3.0)\nLo spettro della radio, a scelta: sul server Impostazioni › Panadapter (spento all'installazione), su ogni PC\nImpostazioni › Finestra principale. SDR con CAT via TCI: flusso IQ, niente altro da impostare. Icom con scopio:\nuna porta CI-V che Hamlib non usa (per esempio la seconda porta USB impostata come CI-V), velocità e indirizzo\nCI-V della radio. Clic sullo spettro = sintonia lì, rotella = un passo. Funzione nuova: se resta in attesa dei\ndati, la riga di stato e sessioni.log (righe PANADAPTER) dicono cosa manca.\nFonti: Icom CI-V Reference Guide IC-9700 e IC-7300MK2 (comandi 27 00, 27 10, 27 11)\n  https://www.icomfrance.com/uploads/files/produit/not-IC-9700_ENG_CI-V_1-en.pdf\n  https://icomuk.co.uk/files/icom/PDF/productAdditionalFile/IC-7300MK2_ENG_CI-V_0.pdf\n  Libreria TCI github.com/ftl/tci (iq_start, iq_samplerate, dds, rx_nr_enable, rx_nb_enable, rx_anf_enable, sql_enable)\n  https://pkg.go.dev/github.com/ftl/tci/client\n  Manuale di rigctl (funzioni NR, NB, ANF, COMP; livelli ATT, PREAMP, AGC, SQL, ALC)\n  https://hamlib.sourceforge.net/html/rigctl.1.html	PANADAPTERUL STAȚIEI (din 0.3.0)\nSpectrul stației, opțional: pe server Setări › Panadapter (dezactivat la instalare), pe fiecare PC\nSetări › Fereastra principală. SDR cu CAT prin TCI: flux IQ, nimic altceva de setat. Icom cu ecran:\nun port CI-V nefolosit de Hamlib (de exemplu al doilea port USB setat ca CI-V), viteza stației și adresa CI-V.\nClic pe spectru = acordează acolo, rotiță = un pas. Noutate: dacă rămâne în așteptarea\ndatelor, bara de stare și sessioni.log (rândurile PANADAPTER) spun ce lipsește.\nSurse: Icom CI-V Reference Guide IC-9700 și IC-7300MK2 (comenzile 27 00, 27 10, 27 11)\n  https://www.icomfrance.com/uploads/files/produit/not-IC-9700_ENG_CI-V_1-en.pdf\n  https://icomuk.co.uk/files/icom/PDF/productAdditionalFile/IC-7300MK2_ENG_CI-V_0.pdf\n  Biblioteca TCI github.com/ftl/tci (iq_start, iq_samplerate, dds, rx_nr_enable, rx_nb_enable, rx_anf_enable, sql_enable)\n  https://pkg.go.dev/github.com/ftl/tci/client\n  manualul rigctl (funcțiile NR, NB, ANF, COMP; nivelurile ATT, PREAMP, AGC, SQL, ALC)\n  https://hamlib.sourceforge.net/html/rigctl.1.html
+Panadapter della radio (se il server lo fornisce)	Panadapterul stației (dacă serverul îl oferă)
+PANADAPTER DELLA RADIO (SERVER)	PANADAPTERUL STAȚIEI (SERVER)
+Panadapter della radio per i client e per questa finestra	Panadapterul stației pentru clienți și pentru această fereastră
+Passo di sintonia	Pas de acord
+PEDALE PTT E TASTO CW (CLIENT)	PEDALĂ PTT ȘI MANIPULATOR CW (CLIENT)
+PEDALE PTT E TASTO CW (client)\nImpostazioni › «Pedale PTT e tasto CW». Collega un pedale tra RTS e CTS e un tasto verticale tra DTR e DSR di una\nporta seriale (anche adattatore USB): il programma alza RTS e DTR e legge CTS/DSR/DCD ogni millisecondo.\nIl tasto viene ripetuto sul server con un ritardo fisso (250 ms di serie) che assorbe i ritardi di internet.\nVa bene anche la porta virtuale di un altro programma: su Windows una coppia com0com (RTS→CTS, DTR→DSR).	PEDALĂ PTT ȘI MANIPULATOR CW (client)\nSetări › «Pedală PTT și manipulator CW». Conectează o pedală între RTS și CTS și un manipulator drept între DTR și DSR pe un\nport serial (și adaptor USB): programul setează RTS și DTR și citește CTS/DSR/DCD la fiecare milisecundă.\nManipularea e repetată pe server cu o întârziere fixă (250 ms implicit) care absoarbe întârzierile internetului.\nFuncționează și portul virtual al altui program: pe Windows o pereche com0com (RTS→CTS, DTR→DSR).
+Per 20 giri il server e il client si sono scambiati sul broker MQTT le porte aperte con UPnP e hanno provato a collegarsi in tutti e due i versi, senza riuscirci.	Timp de 20 de runde serverul și clientul au schimbat prin brokerul MQTT porturile deschise cu UPnP și au încercat să se conecteze în ambele direcții, fără succes.
+Per invertire i ruoli i due programmi devono essere collegati.	Pentru a schimba rolurile cele două programe trebuie să fie conectate.
+Per mandare una nota il client dev'essere collegato al server.	Pentru a trimite o notă, clientul trebuie să fie conectat la server.
+per questo sistema non c'è un pacchetto che si aggiorna da solo	pentru acest sistem nu există un pachet care se actualizează singur
+Per usare il programma serve la dichiarazione d'uso radioamatoriale.	Pentru a folosi programul e nevoie de declarația de folosire în scop de radioamator.
+Percorso del programma non disponibile.	Calea programului indisponibilă.
+Percorso di rigctld	Calea rigctld
+Percorso di rigctld (vuoto = automatico)	Calea rigctld (gol = automat)
+perforazione non riuscita dopo 	hole punching eșuat după 
+perforazione non riuscita: l'audio resta su TCP	hole punching eșuat: audio rămâne pe TCP
+perforazione riuscita in 	hole punching reușit pe 
+perforazione riuscita verso 	hole punching reușit spre 
+PIÙ ASCOLTATORI (server, dalla 0.3.6)\nImpostazioni › Sicurezza in trasmissione (server) › «Altri client e pagine web possono collegarsi in solo ascolto»\n(attiva di serie). Mentre un operatore usa la radio, fino a 8 altri client abbinati o pagine web si collegano lo\nstesso: sentono l'audio della radio e vedono frequenza e strumenti, ma non trasmettono né cambiano nulla. In alto\ncompare «tu sei in solo ascolto: trasmette X»; sul server il riquadro dell'altro PC mostra gli ascoltatori.\nQuando l'operatore si scollega gli ascoltatori vengono scollegati e il primo che si ricollega diventa operatore.	MAI MULȚI ASCULTĂTORI (server, din 0.3.6)\nSetări › Siguranța emisiei (server) › «Alți clienți și pagini web se pot conecta doar pentru ascultare»\n(activat implicit). Cât timp un operator folosește stația, până la 8 alți clienți asociați sau pagini web se pot conecta\noricum: aud audio stației și văd frecvența și instrumentele, dar nu emit și nu schimbă nimic. Sus\napare «doar asculți: X emite»; pe server câmpul celuilalt PC arată ascultătorii.\nCând operatorul se deconectează, ascultătorii sunt deconectați, iar primul care se reconectează devine operator.
+Play: ascolto sull'uscita audio locale, senza PTT.	Redă: ascultă pe ieșirea audio locală, fără PTT.
+Porta	Port
+porta 	port 
+Porta al pitch (QSY)	Pe ton (QSY)
+Porta CI-V	Port CI-V
+porta CI-V non scelta	Port CI-V neales
+Porta CW 	Port CW 
+porta del PC occupata	portul PC-ului ocupat
+Porta di controllo della radio non valida (di solito 50001).	Port de control al stației nevalid (de obicei 50001).
+Porta HTTPS	Port HTTPS
+porta nuova del server	port nou pentru server
+porta nuova in rete locale	port nou în rețeaua locală
+Porta PTT 	Port PTT 
+Porta seriale	Port serial
+Porta seriale 	Port serial 
+Porta seriale del client letta come ingresso: un pedale tra RTS e CTS, un tasto verticale tra DTR e DSR. Va bene anche la porta virtuale di un altro programma (su Windows una coppia com0com).	Portul serial al clientului citit ca intrare: o pedală între RTS și CTS, un manipulator drept între DTR și DSR. Funcționează și portul virtual al altui program (pe Windows o pereche com0com).
+Porta seriale per il CW	Port serial pentru CW
+Porta seriale per RTS/DTR	Port serial pentru RTS/DTR
+Porta seriale – DTR	Port serial – DTR
+Porta seriale – RTS	Port serial – RTS
+Porta TCI	Port TCI
+Porta UDP	Port UDP
+porta UDP 	Port UDP 
+PORTE 	PORTURI 
+Porte 8883 e 8886: collegamento cifrato (TLS) con il certificato verificato; se non riesce il programma usa la 1883 da solo. I messaggi sono comunque cifrati con la chiave dell'abbinamento. Di serie: 	Porturile 8883 și 8886: conexiune criptată (TLS) cu certificat verificat; dacă nu reușește, programul folosește singur 1883. Mesajele sunt oricum criptate cu cheia de asociere. Implicit: 
+PORTE APERTE SUL ROUTER	PORTURI DESCHISE ÎN ROUTER
+Porte automatiche	Porturi automate
+Porte automatiche in uso adesso (cambiano a ogni avvio)	Porturi automate folosite acum (se schimbă la fiecare pornire)
+PORTE con le porte del client non sono riuscito ad aprirne due: torno alle porte casuali	PORTURI cu porturile clientului nu am putut deschide două: revin la porturi aleatorii
+porte del server non pronte	porturile serverului nu sunt pregătite
+PORTE E COLLEGAMENTO\nIl server apre due porte con UPnP (controllo TCP, audio TCP+UDP) e chiede a un server esterno se sono davvero\nraggiungibili da internet; le prime due porte utili vanno sul broker MQTT. Il client le prova; se non riesce apre\nle sue porte, le verifica e le manda al server sul broker MQTT: il server si collega al client (collegamento\ninverso) oppure cambia le sue porte. Il ciclo si ripete per 20 giri; dopo il ventesimo compare «Nessuna porta è\napribile» e il client si chiude con «Exit». Attiva UPnP su almeno uno dei due router.\nRouter senza UPnP: il server usa comunque due porte locali (vanno bene con DMZ o inoltro manuale, e sempre dalla\nstessa rete locale). Se i due PC sono nella stessa casa il client prova anche l'indirizzo locale del server.\nSe le porte del server non sono raggiungibili da internet compare un avviso con le porte da inoltrare.\nA collegamento fatto l'audio prova anche UDP (STUN e perforazione del NAT); se UDP non passa resta su TCP.\nIl percorso in uso compare nella riga della rete dell'altro PC («audio UDP» o «audio TCP»).\nRETI FILTRATE (dalla 0.2.4): all'avvio il client prova quali porte escono dalla sua rete (443, 80, 8443, 8080…).\nSe la rete le filtra (aziende, alberghi, Wi-Fi pubblici) manda l'elenco al server sul broker MQTT e il server\nchiede al router proprio quelle come porte esterne, inoltrate verso porte libere del PC.\nABBINAMENTO CON IL CICLO DELLE PORTE (dalla 0.2.7): il server dice al client se le sue porte sono raggiungibili da\ninternet (e se è dietro CGNAT). Se i due PC escono con lo stesso IP pubblico il client prova prima la rete locale.\nSe il collegamento diretto non riesce partono fino a 20 giri: in ognuno il client apre una porta NUOVA (a giri\nalterni una comune come 443, 80, 8080 o una a caso), la verifica e la propone al server sul broker; il server\nprova a collegarsi a lei (collegamento inverso), poi apre anche lui una porta nuova, la verifica e la comunica;\nil client la prova subito. Nessuna porta viene provata due volte. Una porta del server raggiungibile da internet\ndiventa la sua porta di controllo. Tutto lo scambio compare riga per riga nella finestra di abbinamento.\nROUTER (dalla 0.2.8): il router si cerca prima con UPnP e solo se non risponde con NAT-PMP. Se rifiuta le porte\nil programma prova l'altro protocollo; se le rifiuta comunque usa una porta del PC (rete locale, DMZ, inoltro\nmanuale) e l'abbinamento continua con il ciclo delle porte e il collegamento inverso.\nPORTE APERTE SUL ROUTER (dalla 0.3.4): in Impostazioni si scrivono due porte, controllo (TCP) e audio\n(TCP e UDP), da inoltrare a mano sul router principale verso il PC con lo stesso numero dentro e fuori. Il server\nle usa al posto di quelle casuali; il client le propone per il collegamento inverso. Sotto c'è l'elenco delle due\nporte da aprire, con «Copia l'elenco». Se all'UPnP risponde un altro apparecchio della rete (ripetitore, nodo\nmesh, router in cascata: il suo IP esterno è nella stessa rete del PC) il programma non lo usa e lo scrive nel\nregistro; con doppio NAT o CGNAT prova una sola porta invece di 6.\nFIREWALL DI WINDOWS: l'installatore consente il programma su tutte le reti; con le versioni portatili usa\nImpostazioni › Rete e audio › «Consenti nel firewall di Windows» (serve soprattutto sul server).	PORTURI ȘI CONEXIUNE\nServerul deschide două porturi cu UPnP (control TCP, audio TCP+UDP) și întreabă un server extern dacă sunt cu adevărat\naccesibile din internet; primele două porturi utilizabile sunt puse pe brokerul MQTT. Clientul le încearcă; dacă nu reușește, deschide\nporturile proprii, le verifică și le trimite serverului prin brokerul MQTT: serverul se conectează la client (conexiune\ninversă) sau își schimbă porturile. Ciclul se repetă 20 de runde; după a douăzecea apare «Niciun port nu poate fi\ndeschis» și clientul se închide cu «Exit». Activează UPnP în cel puțin unul din cele două routere.\nRouter fără UPnP: serverul folosește oricum două porturi locale (funcționează cu DMZ sau redirecționare manuală și mereu din\naceeași rețea locală). Dacă cele două PC-uri sunt în aceeași casă, clientul încearcă și adresa locală a serverului.\nDacă porturile serverului nu sunt accesibile din internet, apare un mesaj cu porturile de redirecționat.\nDupă stabilirea conexiunii, audio încearcă și UDP (STUN și NAT hole punching); dacă UDP nu trece, rămâne pe TCP.\nCalea folosită se vede pe rândul de rețea al celuilalt PC («audio UDP» sau «audio TCP»).\nREȚELE FILTRATE (din 0.2.4): la pornire clientul încearcă ce porturi ies din rețeaua sa (443, 80, 8443, 8080…).\nDacă rețeaua le filtrează (firme, hoteluri, Wi-Fi public), trimite lista serverului prin brokerul MQTT, iar serverul\ncere routerului exact acele porturi ca porturi externe, redirecționate spre porturi libere ale PC-ului.\nASOCIERE CU CICLUL DE PORTURI (din 0.2.7): serverul îi spune clientului dacă porturile sale sunt accesibile din\ninternet (și dacă e în spatele CGNAT). Dacă ambele PC-uri ies cu același IP public, clientul încearcă mai întâi rețeaua locală.\nDacă conexiunea directă eșuează, încep până la 20 de runde: în fiecare rundă clientul deschide un port NOU (o rundă din\ndouă unul obișnuit, ca 443, 80, 8080, sau unul aleator), îl verifică și îl propune serverului prin broker; serverul\nîncearcă să se conecteze la el (conexiune inversă), apoi deschide el însuși un port nou, îl verifică și îl anunță;\nclientul îl încearcă imediat. Niciun port nu e încercat de două ori. Un port al serverului accesibil din internet\ndevine portul său de control. Tot schimbul e afișat rând cu rând în fereastra de asociere.\nROUTER (din 0.2.8): routerul e căutat mai întâi cu UPnP și doar dacă nu răspunde, cu NAT-PMP. Dacă refuză porturile,\nprogramul încearcă celălalt protocol; dacă le refuză oricum, folosește un port al PC-ului (rețea locală, DMZ, redirecționare\nmanuală), iar asocierea continuă cu ciclul de porturi și conexiunea inversă.\nPORTURI DESCHISE ÎN ROUTER (din 0.3.4): în Setări se scriu două porturi, control (TCP) și audio\n(TCP și UDP), redirecționate manual în routerul principal spre PC cu același număr în interior și exterior. Serverul\nle folosește în locul celor aleatorii; clientul le propune pentru conexiunea inversă. Mai jos e lista celor două\nporturi de deschis, cu «Copiază lista». Dacă un alt dispozitiv din rețea răspunde la UPnP (repetor, nod\nmesh, router în cascadă: IP-ul său extern e în aceeași rețea cu PC-ul), programul nu îl folosește și scrie asta în\njurnal; cu NAT dublu sau CGNAT încearcă un singur port în loc de 6.\nFIREWALLUL WINDOWS: instalatorul permite programul în toate rețelele; cu versiunile portabile folosește\nSetări › Rețea și audio › «Permite în firewallul Windows» (necesar mai ales pe server).
+PORTE ifconfig.co ha provato 	PORTURI ifconfig.co a încercat 
+PORTE ifconfig.co non disponibile: 	PORTURI ifconfig.co indisponibil: 
+PORTE ifconfig.co: risposta 	PORTURI ifconfig.co: răspuns 
+PORTE il client esce solo da alcune porte (	PORTURI clientul iese doar prin unele porturi (
+PORTE la porta 	PORTURI portul 
+PORTE porta esterna 	PORTURI port extern 
+PORTE porta scelta 	PORTURI port ales 
+PORTE portchecker.io ha provato la porta 	PORTURI portchecker.io a încercat portul 
+PORTE portchecker.io non disponibile: 	PORTURI portchecker.io indisponibil: 
+PORTE portchecker.io: risposta 	PORTURI portchecker.io: răspuns 
+PORTE porte scelte dall'utente tolte: si torna alle porte automatiche	PORTURI porturile alese de utilizator au fost eliminate: revin la porturile automate
+PORTE porte scelte per il client: controllo 	PORTURI porturi alese pentru client: control 
+PORTE prime due porte utili del server: controllo TCP 	PORTURI primele două porturi utilizabile ale serverului: control TCP 
+Porte scelte da aprire sul router	Porturi alese de deschis în router
+PORTE uscita del client: 	PORTURI ieșirea clientului: 
+PORTE uso le porte scelte: controllo TCP 	PORTURI folosesc porturile alese: control TCP 
+PORTE verifica esterna TCP 	PORTURI verificare TCP externă 
+Porte, chiavi e riconnessione sono gestite in automatico.	Porturile, cheile și reconectarea sunt gestionate automat.
+Potenza	Putere
+POTENZA\nCursore da 1 a 100 W se la radio converte in watt, altrimenti da 1 a 100 %.	PUTERE\nGlisor de la 1 la 100 W dacă stația convertește în wați, altfel de la 1 la 100 %.
+Preamplificatore: ogni clic passa al valore successivo, poi spento	Preamplificator: fiecare clic trece la următoarea valoare, apoi oprit
+Precedenza a chi è alla radio: dopo una trasmissione locale il client non trasmette per	Prioritate pentru cine e la stație: după o emisie locală clientul nu emite timp de
+predefinito	implicit
+Preparo il numero…	Pregătesc numărul…
+previsione porta: provo 32 porte da 	predicție de porturi: încerc 32 de porturi de la 
+Prima di sbloccare controlla antenna, cavo e connettori, l'accordatore e che la frequenza sia nella banda dell'antenna.	Înainte de deblocare verifică antena, cablul și conectorii, acordul antenei și că frecvența e în banda antenei.
+PROBE ricevuto da 	PROBE primit de la 
+PROGRAMMI DIGITALI (CLIENT)	PROGRAME DIGITALE (CLIENT)
+PROGRAMMI DIGITALI (client, non su Windows 32 bit)\nImpostazioni › «Programmi digitali». Nel programma (WSJT-X, JTDX, JS8Call, fldigi…) scegli la radio Hamlib\n«NET rigctl», indirizzo 127.0.0.1:4532, PTT «CAT». Audio:\n- Windows 64 bit: VB-CABLE (lo propone l'installatore). Con un cavo il programma usa «CABLE Output» come ingresso\n  e «CABLE Input» come uscita; IP-TRX-CTRL fa il contrario e lavora in semi-duplex. Con due cavi uno per direzione.\n- macOS: BlackHole 2ch (brew install blackhole-2ch).\n- Linux / Raspberry: il programma crea da solo i cavi IPTRX_RX e IPTRX_TX con pactl. Nel programma digitale:\n  ingresso «Monitor of IP-TRX-CTRL_RX», uscita «IP-TRX-CTRL_TX».\nQuando il programma chiede il PTT, IP-TRX-CTRL trasmette con l'audio del programma invece del microfono.	PROGRAME DIGITALE (client, nu pe Windows pe 32 de biți)\nSetări › «Programe digitale». În program (WSJT-X, JTDX, JS8Call, fldigi…) alege stația Hamlib\n«NET rigctl», adresa 127.0.0.1:4532, PTT «CAT». Audio:\n- Windows pe 64 de biți: VB-CABLE (instalatorul îl propune). Cu un singur cablu programul folosește «CABLE Output» ca intrare\n  și «CABLE Input» ca ieșire; IP-TRX-CTRL face invers și lucrează în semi-duplex. Cu două cabluri, unul pentru fiecare direcție.\n- macOS: BlackHole 2ch (brew install blackhole-2ch).\n- Linux / Raspberry: programul creează singur cablurile IPTRX_RX și IPTRX_TX cu pactl. În programul digital:\n  intrare «Monitor of IP-TRX-CTRL_RX», ieșire «IP-TRX-CTRL_TX».\nCând programul cere PTT, IP-TRX-CTRL emite cu audio programului în loc de microfon.
+Programmi digitali: 	Programe digitale: 
+Programmi digitali: audio non avviato (	Programe digitale: audio nepornit (
+Pronto	Gata
+Pronto · F1..F8 (Ctrl+Alt+F1..F8 da altri programmi), Esc interrompe · il microfono è escluso mentre parte un messaggio	Gata · F1..F8 (Ctrl+Alt+F1..F8 din alte programe), Esc întrerupe · microfonul e oprit cât timp se redă un mesaj
+Pronto · F1..F8 mandano il testo della macro al server, che lo trasmette in CW (	Gata · F1..F8 trimit textul macro la server, care îl emite în CW (
+PROTEZIONE ROS\nIl server legge il ROS (SWR) della radio mentre trasmette. Con ROS da 1.9 in su la barra del ROS lampeggia in\nrosso (avviso). Con ROS da 2.5 in su per due letture di fila (circa un secondo) il server toglie il PTT, ferma\nmessaggi WAV, CW e audio verso la radio e blocca la trasmissione; sul client (e sul server) compare una finestra.\nLa trasmissione resta bloccata finché non premi «Sblocca la trasmissione»: se hai chiuso la finestra, clic sulla\nbarra del ROS per riaprirla. Controlla antenna, cavi, accordatore e banda prima di sbloccare.\nLa protezione è attiva dall'installazione; si disattiva o si cambiano le soglie in Impostazioni › Radio (server),\nanche dal client quando è collegato. Funziona se la radio fornisce il ROS a Hamlib (livello SWR).	PROTECȚIE SWR\nServerul citește SWR-ul stației în timpul emisiei. La SWR 1,9 sau mai mult bara SWR clipește\nroșu (avertisment). La SWR 2,5 sau mai mult la două citiri consecutive (circa o secundă) serverul eliberează PTT, oprește\nmesajele WAV, CW și audio către stație și blochează emisia; pe client (și pe server) apare o fereastră.\nEmisia rămâne blocată până apeși «Deblochează emisia»: dacă ai închis fereastra, fă clic pe\nbara SWR pentru a o redeschide. Înainte de deblocare verifică antena, cablurile, acordul și banda.\nProtecția e activă de la instalare; se dezactivează sau se schimbă pragurile în Setări › Stație (server),\nși de pe client când e conectat. Funcționează dacă stația oferă SWR către Hamlib (nivelul SWR).
+Protezione ROS (consigliata, attiva dall'installazione)	Protecție SWR (recomandată, activă de la instalare)
+Prova	Încearcă
+Provo 	Încearcă 
+PTT\nPulsante «premi e tieni» o barra spaziatrice. Il server manda in trasmissione la radio con il metodo scelto:\nCAT, RTS, DTR, VOX o TCI. Per sicurezza il PTT si rilascia se il collegamento cade o la finestra perde il fuoco.\nLa spia RX/TX lampeggia di rosso quando la radio trasmette. Sotto il PTT una riga dice da quanto dura la\ntrasmissione e il tempo massimo, oppure perché la trasmissione non è permessa.	PTT\nButonul «apasă și ține» sau bara de spațiu. Serverul pune stația în emisie cu metoda aleasă:\nCAT, RTS, DTR, VOX sau TCI. Din motive de siguranță PTT se eliberează dacă se pierde conexiunea sau fereastra pierde focusul.\nLedul RX/TX clipește roșu când stația emite. În timpul PTT un rând arată de cât timp\ndurează emisia și timpul maxim, sau de ce emisia nu e permisă.
+PTT (PREMI E TIENI)	PTT (APASĂ ȘI ȚINE)
+PTT attivo, attendo 	PTT activ, aștept 
+PTT del programma sul server	PTT al programului pe server
+PTT NON PERMESSO	PTT NEPERMIS
+PTT non riuscito: 	PTT a eșuat: 
+PTT verso la radio	PTT către stație
+Pulisci	Curăță
+Pulsanti delle bande e passo di sintonia	Butoane de bandă și pas de acord
+PUNCH da indirizzo nuovo 	PUNCH de la o adresă nouă 
+PUNCH ricevuto	PUNCH primit
+PUNCH_ACK ricevuto	PUNCH_ACK primit
+Punto d'incontro MQTT	Punct de întâlnire MQTT
+può trasmettere	poate emite
+Può trasmettere (altrimenti solo ascolto)	Poate emite (altfel doar ascultare)
+Quanto filtrare: con i segnali deboli un valore più basso lascia passare più segnale	Cât filtrează: cu semnale slabe o valoare mai mică lasă să treacă mai mult semnal
+questo PC	acest PC
+Questo PC: IP-TRX-CTRL 	Acest PC: IP-TRX-CTRL 
+RADIO (SOLO SERVER)	STAȚIE (DOAR SERVER)
+RADIO ICOM IN RETE (SERVER)	STAȚIE ICOM ÎN REȚEA (SERVER)
+RADIO ICOM IN RETE (server, dalla 0.3.6)\nPer IC-7610, IC-9700, IC-705, IC-7300MK2, IC-905 e altre Icom con la rete: il server parla con la radio come\nRS-BA1 e wfview, senza cavi USB e senza un PC accanto alla radio. Sulla radio: Set › Network › Network Control ON\ne un utente in Network User1. Impostazioni › Radio Icom in rete (server): indirizzo della radio, porta 50001,\nutente e password (cifrata su questo PC). Poi: modello Hamlib della radio, PTT «CAT», scheda audio del server\n«Icom LAN · audio della radio» (ricezione e trasmissione a 8 kHz). Il CAT passa da rigctld collegato a un ponte\ninterno verso il flusso CI-V della radio. Protocollo dalle fonti di wfview (GPL 3) e kappanhang.\n  https://gitlab.com/eliggett/wfview   https://github.com/nonoo/kappanhang	STAȚIE ICOM ÎN REȚEA (server, din 0.3.6)\nPentru IC-7610, IC-9700, IC-705, IC-7300MK2, IC-905 și alte Icom cu rețea: serverul vorbește cu stația ca\nRS-BA1 și wfview, fără cabluri USB și fără un PC lângă stație. Pe stație: Set › Network › Network Control ON\nși un utilizator în Network User1. Setări › Stație Icom în rețea (server): adresa stației, portul 50001,\nutilizator și parolă (criptate pe acest PC). Apoi: modelul Hamlib al stației, PTT «CAT», placa audio a serverului\n«Icom LAN · audio al stației» (recepție și emisie la 8 kHz). CAT trece prin rigctld conectat la o punte\ninternă spre fluxul CI-V al stației. Protocolul din sursele wfview (GPL 3) și kappanhang.\n  https://gitlab.com/eliggett/wfview   https://github.com/nonoo/kappanhang
+Radio Icom in rete: indirizzo non impostato (Impostazioni › Radio Icom in rete)	Stație Icom în rețea: adresă neindicată (Setări › Stație Icom în rețea)
+Radio Icom: serve una porta CI-V che Hamlib non usa, per esempio la seconda porta USB delle radio che la offrono come CI-V, impostata nel menu della radio. Indirizzo CI-V della radio in esadecimale (IC-7300 94, IC-705 A4, IC-9700 A2, IC-7610 98: controlla nel menu della radio). Il programma accende lo scopio e l'uscita dei dati della cascata (comandi CI-V 27 10 e 27 11). Con altre marche, per ora, il panadapter c'è solo via TCI.	Stație Icom: e nevoie de un port CI-V nefolosit de Hamlib, de exemplu al doilea port USB la stațiile care îl oferă ca CI-V, setat în meniul stației. Adresa CI-V a stației în hexazecimal (IC-7300 94, IC-705 A4, IC-9700 A2, IC-7610 98: verifică în meniul stației). Programul pornește ecranul și trimiterea datelor de cascadă (comenzile CI-V 27 10 și 27 11). Cu alte mărci panadapterul e deocamdată doar prin TCI.
+RADIO IN RETE (CLIENT DIRETTO)	STAȚIE ÎN REȚEA (CLIENT DIRECT)
+RADIO IN RETE (COLLEGAMENTO DIRETTO)	STAȚIE ÎN REȚEA (CONEXIUNE DIRECTĂ)
+RADIO IN RETE · 	STAȚIE ÎN REȚEA · 
+Radio in rete: 	Stație în rețea: 
+Radio in rete: nome utente e password al massimo 	Stație în rețea: nume de utilizator și parolă maxim 
+Radio non configurata	Stație neconfigurată
+Radio non configurata (Impostazioni)	Stație neconfigurată (Setări)
+RADIO REMOTA	STAȚIE LA DISTANȚĂ
+RADIO · IN LOCALE · 	STAȚIE · LOCALĂ · 
+Radio: frequenza non ancora nota (la prende dal CAT)	Stație: frecvența încă necunoscută (vine prin CAT)
+Radio: — (pitch non letto)	Stație: — (ton necitit)
+RAGGIUNGIBILE	ACCESIBIL
+raggiungibile	accesibil
+Rapporto per segnalare un problema	Raport pentru semnalarea unei probleme
+RAPPORTO PER UN PROBLEMA E VERSIONE NUOVA (dalla 0.3.0)\nImpostazioni › Abbinamento e registri › «Rapporto per un problema…»: salva un file con versione, sistema,\nimpostazioni principali e gli ultimi registri, con gli indirizzi IP pubblici sostituiti da [IP-1], [IP-2]…; poi\n«Apri la pagina delle segnalazioni» apre le Issue su GitHub, dove si allega il file.\nAll'avvio e ogni 6 ore il programma chiede a GitHub l'ultima release (api.github.com, senza account).	RAPORT DE EROARE ȘI VERSIUNE NOUĂ (din 0.3.0)\nSetări › Asociere și jurnale › «Raport de eroare…»: salvează un fișier cu versiunea, sistemul,\nsetările principale și ultimele jurnale, cu adresele IP publice înlocuite cu [IP-1], [IP-2]…; apoi\n«Deschide pagina de raportare a erorilor» deschide Issues pe GitHub, unde atașezi fișierul.\nLa pornire și la fiecare 6 ore programul întreabă GitHub de cea mai recentă versiune (api.github.com, fără cont).
+Rapporto per un problema…	Raport de eroare…
+Registra	În jurnal
+Registra l'audio di ogni QSO aperto nel «Registro» (dal nominativo scritto fino a «Registra»)	Înregistrează sunetul fiecărui QSO deschis în «Jurnal» (de la indicativul scris până la «În jurnal»)
+Registrazione non avviata: 	Înregistrarea nu a pornit: 
+registrazioni WAV nella cartella «registrazioni»	Înregistrări WAV în dosarul «registrazioni»
+Registro	Jurnal
+REGISTRO DEI QSO	JURNAL QSO
+Registro dei QSO (ADIF e invio a GridTracker, JTAlert, Log4OM)	Jurnal QSO (ADIF și trimitere către GridTracker, JTAlert, Log4OM)
+REGISTRO DEI QSO (dalla 0.3.6)\nPulsante «Registro» in alto: nominativo, RST, locatore, nome, QTH e note; frequenza, banda, modo e orari arrivano\ndalla radio. «Registra» salva in registro.adi nella cartella delle impostazioni e, se attivo, manda il QSO ai\nprogrammi di log con il protocollo UDP di WSJT-X (messaggi «QSO Logged» e «Logged ADIF», porta 2237 di serie):\nGridTracker, JTAlert, Log4OM, N1MM, HRD e altri lo registrano come un QSO di WSJT-X. «Esporta ADIF…» salva un file\nper LoTW (TQSL), QRZ e Club Log. Impostazioni › Registro dei QSO: indirizzo, porta, il mio locatore.	JURNAL QSO (din 0.3.6)\nButonul «Jurnal» de sus: indicativ, RST, locator, nume, QTH și note; frecvența, banda, modul și orele vin\nde la stație. «În jurnal» salvează în registro.adi din dosarul de setări și, dacă e activat, trimite QSO-ul\nprogramelor de jurnal cu protocolul UDP al WSJT-X (mesajele «QSO Logged» și «Logged ADIF», port 2237 implicit):\nGridTracker, JTAlert, Log4OM, N1MM, HRD și altele îl înregistrează ca un QSO din WSJT-X. «Exportă ADIF…» salvează un fișier\npentru LoTW (TQSL), QRZ și Club Log. Setări › Jurnal QSO: adresă, port, locatorul meu.
+Registro esportato: 	Jurnal exportat: 
+Registro QSO	Jurnal QSO
+registro verboso acceso	jurnal detaliat activat
+Registro verboso per il debug (debug.log nella cartella dei dati: pacchetti delle radio in rete, CAT, TCI, statistiche dell'audio)	Jurnal detaliat pentru diagnosticare (debug.log în dosarul de date: pachete ale stațiilor de rețea, CAT, TCI, statistici audio)
+registro verboso spento	jurnal detaliat dezactivat
+registro… 	jurnal… 
+Rete client	Rețeaua clientului
+RETE E AUDIO	REȚEA ȘI AUDIO
+Rete filtrata: chiedo al server porte 	Rețea filtrată: cer serverului porturi 
+rete locale	rețea locală
+rete locale 	rețea locală 
+rete locale —	rețea locală —
+Rete server	Rețeaua serverului
+Reti dei due PC	Rețeaua celor două PC-uri
+ricerca del router: prima UPnP (2 tentativi da 8 s), poi NAT-PMP…	căutare router: mai întâi UPnP (2 încercări a câte 8 s), apoi NAT-PMP…
+richiesta non valida	cerere nevalidă
+Riduzione del rumore (Hamlib NR)	Reducerea zgomotului (Hamlib NR)
+Riduzione del rumore (NR)	Reducerea zgomotului (NR)
+Riduzione del rumore con la rete neurale HamNoise, addestrata su segnali HF: modello per la fonia in SSB/AM/FM e per il CW. Non agisce nei modi dati. Aggiunge circa 60 ms di ritardo.	Reducerea zgomotului cu rețeaua neurală HamNoise, antrenată pe semnale HF: un model pentru fonie în SSB/AM/FM și unul pentru CW. În modurile digitale nu face nimic. Adaugă circa 60 ms de întârziere.
+RIGCTL programma digitale collegato (#	RIGCTL program digital conectat (#
+RIGCTL programma digitale scollegato (#	RIGCTL program digital deconectat (#
+rigctld esterno: indirizzo e porta	rigctld extern: adresă și port
+Rileva	Recunoaște
+Rinomina	Redenumește
+Riprova	Reîncearcă
+risorse esaurite sul router	resursele routerului epuizate
+ritardo 	întârziere 
+Ritardo fisso del tasto sul server (ms): assorbe i ritardi di internet	Întârziere fixă a manipulării pe server (ms): absoarbe întârzierile internetului
+Ritardo PTT (ms)	Întârziere PTT (ms)
+ROS	SWR
+Rotella del mouse su una cifra: cambia quella cifra	Rotița mouse-ului pe o cifră: schimbă acea cifră
+router con IP 	router cu IP 
+router trovato (	router găsit (
+router trovato anche con 	router găsit și cu 
+router trovato con 	router găsit cu 
+router UPnP non trovato: 	Router UPnP negăsit: 
+RST dato	RST dat
+RST ricevuto	RST primit
+RUOLI\nServer = il PC collegato alla radio (audio, CAT con Hamlib o TCI, PTT).\nClient = il PC dell'operatore. «Inverti ruoli» scambia i ruoli tra i due PC collegati.	ROLURI\nServer = PC-ul conectat la stație (audio, CAT cu Hamlib sau TCI, PTT).\nClient = PC-ul operatorului. «Schimbă rolurile» inversează rolurile între cele două PC-uri conectate.
+Ruoli invertiti: questo PC ora è il CLIENT.	Roluri schimbate: acest PC este acum CLIENTUL.
+Ruoli invertiti: questo PC ora è il SERVER.	Roluri schimbate: acest PC este acum SERVERUL.
+Ruolo di questo PC	Rolul acestui PC
+RX · audio ricevuto	RX · audio recepționat
+Salva	Salvează
+Salva copia i file scelti nella cartella WAV del programma.	Salvează copiază fișierele alese în dosarul WAV al programului.
+Salva il rapporto	Salvează raportul
+Salva il rapporto…	Salvează raportul…
+Salva la frequenza e il modo attuali (in questo PC o sul server, comuni a tutti i client)	Salvează frecvența și modul curente (pe acest PC sau pe server, comune tuturor clienților)
+Salva la pagina «Trova il server»	Salvează pagina «Găsește serverul»
+Salva la pagina «Trova il server»…	Salvează pagina «Găsește serverul»…
+Salva memoria	Salvează memoria
+Salvata. Copiala sul telefono o sul PC e aprila con il browser: chiede il codice fisso del server e trova l'indirizzo.	Salvată. Copiaz-o pe telefon sau PC și deschide-o cu browserul: va cere codul fix al serverului și va găsi adresa.
+Salvato. Apri una segnalazione (Issue) su GitHub e allega il file.	Salvat. Deschide o semnalare (Issue) pe GitHub și atașează fișierul.
+Salva…	Salvează…
+Sblocca la trasmissione	Deblochează emisia
+scaduto	expirat
+Scambia punto e linea	Inversează punctul și linia
+scambio dei ruoli	schimb de roluri
+Scarico IP-TRX-CTRL 	Descarc IP-TRX-CTRL 
+Scegli i cavi in automatico	Alege cablurile automat
+scegli i due cavi nelle impostazioni	alege cele două cabluri în Setări
+Scegli il file WAV per F	Alege fișierul WAV pentru F
+Scegli il ruolo di questo PC. I ruoli si possono invertire in seguito con «Inverti ruoli». Client diretto: questo PC comanda da solo una radio con la presa di rete (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705; Kenwood TS-890S), senza un server in mezzo.	Alege rolul acestui PC. Rolurile pot fi schimbate mai târziu cu «Schimbă rolurile». Client direct: acest PC comandă singur o stație cu priză de rețea (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705; Kenwood TS-890S), fără server la mijloc.
+Scegli prima il modello di radio.	Alege mai întâi modelul stației.
+Scheda d'ingresso del server (audio della radio)	Placa audio de intrare a serverului (audio al stației)
+Scheda d'uscita del server (audio verso la radio)	Placa audio de ieșire a serverului (audio către stație)
+Schede audio del server	Plăcile audio ale serverului
+SCHEDE AUDIO DEL SERVER\nIl client vede se le schede del server sono silenziate dal sistema operativo e può togliere il mute.\nDal riquadro «Schede audio del server» il client sceglie anche quali schede usa il server (ingresso = audio della\nradio, uscita = audio verso la radio): il server riavvia l'audio sulle schede nuove e, se non si aprono, torna a\nquelle di prima e lo segnala. La scelta resta salvata sul server.	PLĂCILE AUDIO ALE SERVERULUI\nClientul vede dacă plăcile serverului au sunetul oprit de sistemul de operare și poate ridica oprirea.\nDin câmpul «Plăcile audio ale serverului» clientul alege și ce plăci folosește serverul (intrare = audio\nal stației, ieșire = audio către stație): serverul repornește audio pe noile plăci și, dacă nu se deschid, revine la\ncele anterioare și semnalează. Alegerea rămâne salvată pe server.
+Schede audio del server non apribili (	Plăcile audio ale serverului nu pot fi deschise (
+sconosciuto (un solo server STUN)	necunoscut (un singur server STUN)
+Scrivi due porte diverse tra 1024 e 65535: la prima per il controllo (TCP), la seconda per l'audio (TCP e UDP).	Scrie două porturi diferite între 1024 și 65535: primul pentru control (TCP), al doilea pentru audio (TCP și UDP).
+Scrivi il nome utente impostato nella radio (Network User1).	Scrie numele de utilizator setat în stație (Network User1).
+Scrivi il nominativo del corrispondente.	Scrie indicativul corespondentului.
+Scrivi il numero di 10 cifre che compare sul server (vale 10 minuti) oppure il codice fisso del server (12 cifre). Ogni server abbinato resta nell'elenco del client: dopo si sceglie da lì, senza numero.	Scrie numărul de 10 cifre afișat pe server (valabil 10 minute) sau codul fix al serverului (12 cifre). Fiecare server asociat rămâne în lista clientului: apoi îl alegi de acolo, fără număr.
+Scrivi l'indirizzo della radio (quello che mostra il menu Network della radio).	Scrie adresa stației (cea afișată în meniul Network al stației).
+Scrivi la frequenza in Hz, per esempio 14025000.	Scrie frecvența în Hz, de exemplu 14025000.
+Scrivi una nota e premi Invio	Scrie o notă și apasă Enter
+Se non è questo, UPnP è spento sul router: entra nella pagina del router (di solito 192.168.1.1 o 192.168.0.1), cerca la voce «UPnP» (spesso in Rete, NAT, Avanzate o Servizi) e attivala. Sul FRITZ!Box va abilitata anche per il singolo PC (Internet › Abilitazioni, «abilitazione porte automatica»).	Dacă nu e acesta, UPnP e dezactivat în router: deschide pagina routerului (de obicei 192.168.1.1 sau 192.168.0.1), caută elementul «UPnP» (adesea în Rețea, NAT, Avansat sau Servicii) și activează-l. Pe FRITZ!Box trebuie permis și pentru PC-ul respectiv (Internet › Permit Access, «deschidere automată a porturilor»).
+Se è la 0.2.0 mancano la scelta delle schede audio del server (0.2.1) e il collegamento sulla rete locale (0.2.2). Conviene aggiornarlo.	Dacă e 0.2.0, lipsesc alegerea plăcilor audio ale serverului (0.2.1) și conexiunea în rețeaua locală (0.2.2). E mai bine să actualizezi.
+secondi	secunde
+Sei in solo ascolto: trasmette 	Doar asculți · emite: 
+sei in solo ascolto: trasmette 	doar asculți · emite: 
+SERVER\nla radio è collegata a questo PC	SERVER\nstația e conectată la acest PC
+Server (la radio è collegata qui)	Server (stația e conectată aici)
+SERVER (STAZIONE RADIO)	SERVER (STAȚIA RADIO)
+Server abbinati (il client si collega a uno per volta: si sceglie nella finestra principale)	Servere asociate (clientul se conectează la unul pe rând: ales în fereastra principală)
+Server abbinati: scegliendone un altro, il collegamento in corso si chiude	Servere asociate: alegerea altuia închide conexiunea curentă
+Server non raggiungibile	Server inaccesibil
+Server non raggiungibile · giro 	Server inaccesibil · runda 
+Server non raggiungibile, riprovo…	Server inaccesibil, reîncerc…
+Server TCI	Server TCI
+SERVER TCI PER JTDX (CLIENT)	SERVER TCI PENTRU JTDX (CLIENT)
+Server TCI per JTDX, WSJT-X improved, MSHV e gli altri programmi TCI (CAT e audio senza cavi virtuali)	Server TCI pentru JTDX, WSJT-X improved, MSHV și alte programe TCI (CAT și audio fără cabluri virtuale)
+Servono quando il router non apre le porte da solo (UPnP spento, doppio NAT, ripetitore o nodo mesh che risponde al posto del router): inoltra sul router principale queste due porte verso questo PC, stesso numero dentro e fuori, poi premi «Usa queste porte». 	Sunt necesare când routerul nu deschide singur porturile (UPnP dezactivat, NAT dublu, repetor sau nod mesh care răspunde în locul routerului): redirecționează aceste două porturi în routerul principal către acest PC, același număr în interior și exterior, apoi apasă «Folosește aceste porturi». 
+Sessione con la radio interrotta, riapro…	Sesiunea cu stația s-a întrerupt, o redeschid…
+Si attiva sul server. Da qui puoi salvare la pagina «Trova il server» da tenere sul telefono o su un altro PC.	Se activează pe server. De aici poți salva pagina «Găsește serverul» pentru a o avea pe telefon sau pe alt PC.
+SICUREZZA DELLA 0.3.8\n- Broker cifrati: il collegamento ai broker usa TLS (broker.hivemq.com:8883, test.mosquitto.org:8886,\n  broker.emqx.io:8883) con il certificato verificato dalle autorità del sistema; se una rete o un PC vecchio non ci\n  riescono si torna da soli alla 1883. I programmi in chiaro e quelli cifrati si trovano lo stesso.\n- Segretezza futura: tra due programmi 0.3.8 ogni sessione ha chiavi effimere (ECDH P-256) oltre alla chiave\n  dell'abbinamento; chi la rubasse un giorno non potrebbe decifrare il traffico registrato prima. Con le versioni\n  precedenti resta l'handshake di prima.\n- Codici: oltre al blocco per indirizzo, dopo 30 codici sbagliati in 10 minuti da qualunque indirizzo abbinamenti\n  e accessi dal browser si sospendono per 15 minuti; i client già abbinati si collegano normalmente.	SECURITATE ÎN 0.3.8\n- Brokeri criptați: conexiunea cu brokerii folosește TLS (broker.hivemq.com:8883, test.mosquitto.org:8886,\n  broker.emqx.io:8883) cu certificatul verificat de emitenții sistemului; dacă o rețea sau un PC vechi\n  nu se descurcă, revine singur la 1883. Programele necriptate și cele criptate se găsesc oricum.\n- Secret înainte: între două programe 0.3.8 fiecare sesiune are chei de scurtă durată (ECDH P-256) pe lângă\n  cheia de asociere; cine o fură într-o zi nu poate decripta traficul înregistrat înainte. Cu versiuni mai\n  vechi rămâne strângerea de mână anterioară.\n- Coduri: pe lângă blocarea pe adresă, asocierea și accesul din browser sunt blocate 15 minute după 30 de coduri greșite\n  în 10 minute de la orice adresă; clienții deja asociați se conectează normal.
+SICUREZZA IN TRASMISSIONE	SIGURANȚA EMISIEI
+SICUREZZA IN TRASMISSIONE (SERVER)	SIGURANȚA EMISIEI (SERVER)
+SICUREZZA IN TRASMISSIONE (server, dalla 0.3.0)\nImpostazioni › Sicurezza in trasmissione (server), valgono per tutti i client:\n- Tempo massimo di una trasmissione (attivo, 180 s; da 30 a 600): allo scadere il PTT si toglie e resta tolto\n  finché non lo rilasci. 15 secondi prima la riga sotto il PTT diventa rossa.\n- Niente cambi di frequenza, modo, filtro, VFO B e split mentre la radio trasmette (attivo).\n- Precedenza a chi è alla radio (attiva, 3 minuti; da 1 a 30): se la radio trasmette senza che il programma l'abbia\n  comandata, o se si preme il PTT del programma sul server, il client non trasmette per quei minuti. Sul server un\n  clic sulla riga sotto il PTT toglie il blocco. Serve una radio che dica via CAT quando trasmette.\n- Solo ascolto: in Impostazioni › Abbinamento il server sceglie per ogni client «Può trasmettere» o no. Chi si\n  abbina con il codice fisso parte in solo ascolto (opzione attiva di serie).	SIGURANȚA EMISIEI (server, din 0.3.0)\nSetări › Siguranța emisiei (server), valabile pentru toți clienții:\n- Timp maxim al unei emisii (activ, 180 s; de la 30 la 600): la expirare PTT se eliberează și rămâne eliberat\n  până îl eliberezi. Cu 15 secunde înainte rândul de sub PTT devine roșu.\n- Fără schimbări de frecvență, mod, filtru, VFO B și split cât timp stația emite (activ).\n- Prioritate pentru cine e la stație (activ, 3 minute; de la 1 la 30): dacă stația emite fără ca programul să o fi\n  activat, sau dacă PTT-ul programului e apăsat pe server, clientul nu emite în acele minute. Pe server un\n  clic pe rândul de sub PTT ridică blocarea. Necesită o stație care anunță prin CAT când emite.\n- Doar ascultare: în Setări › Asociere serverul alege pentru fiecare client «Poate emite» sau nu. Cine\n  se asociază cu codul fix pornește doar în ascultare (opțiune activă implicit).
+simmetrico (porte 	simetric (porturi 
+SINTONIA CON LA ROTELLA\nMouse su una cifra della QRG (VFO A o VFO B) e rotella: quella cifra sale o scende di uno, con riporto sulle\ncifre a sinistra (sulle centinaia di Hz un passo = 100 Hz, sui kHz = 1 kHz…). La radio riceve la frequenza\nmentre giri; il numero mostrato è quello scelto finché la radio non conferma.	ACORD CU ROTIȚA\nMouse-ul pe o cifră a frecvenței (VFO A sau VFO B) și rotița: acea cifră crește sau scade cu unu, cu transport spre\ncifrele din stânga (pe sutele de Hz un pas = 100 Hz, pe kHz = 1 kHz…). Stația primește frecvența\nîn timp ce rotești; numărul afișat e cel ales până ce stația confirmă.
+SkyRoof chiara	SkyRoof luminos
+SkyRoof classica	SkyRoof clasic
+SkyRoof fuoco	SkyRoof foc
+SkyRoof spettro	SkyRoof spectru
+SkyRoof verde	SkyRoof verde
+SkyRoof viola	SkyRoof violet
+Soglia	Prag
+Soglie e attivazione: Impostazioni › Radio (server) › Protezione ROS. Ogni blocco è scritto in sessioni.log.	Praguri și activare: Setări › Stație (server) › Protecție SWR. Fiecare blocare e scrisă în sessioni.log.
+solo ascolto	doar ascultare
+Sopra la soglia di avviso la barra del ROS lampeggia; sopra la soglia di blocco, per due letture di fila, il PTT si toglie, i messaggi e il CW si fermano e la trasmissione resta bloccata finché l'operatore non la sblocca dalla finestra che compare sul client (e qui).	Peste pragul de avertizare bara SWR clipește; peste pragul de blocare, la două citiri consecutive PTT se eliberează, mesajele și CW se opresc, iar emisia rămâne blocată până când operatorul o deblochează în fereastra care apare pe client (și aici).
+spento	oprit
+spento (Impostazioni › Panadapter)	oprit (Setări › Panadapter)
+spento nelle Impostazioni	dezactivat în Setări
+SPLIT\nVFO B = VFO A + offset, da −50 a +50 kHz; passo 1 kHz in fonia, 0,1 kHz in CW.	SPLIT\nVFO B = VFO A + decalaj, de la −50 la +50 kHz; pas 1 kHz în fonie, 0,1 kHz în CW.
+SPLIT attivo · RX su VFO A, TX su VFO B	SPLIT activ · RX pe VFO A, TX pe VFO B
+Squelch vocale	Squelch vocal
+Squelch vocale in SSB, AM e FM: apre solo con la voce, non con portanti o scariche	Squelch vocal în SSB, AM și FM: se deschide doar la voce, nu la purtătoare sau zgomot
+statistiche audio: pacchetti ricevuti 	statistici audio: pachete primite 
+Stato	Stare
+stato sconosciuto	stare necunoscută
+STAZIONE	STAȚIE
+stessa porta per PTT e CW: CW su 	același port pentru PTT și CW: CW pe 
+Sto cercando il router: attendi qualche secondo.	Caut routerul: așteaptă câteva secunde.
+STRUMENTI	INSTRUMENTE
+Strumento ALC	Instrument ALC
+Su di un passo	Un pas în sus
+Su Windows serve una coppia di porte virtuali com0com (per esempio COM10 e COM11): qui scegli una delle due, nel programma di log l'altra come porta del WinKeyer.	Pe Windows e nevoie de o pereche de porturi virtuale com0com (de exemplu COM10 și COM11): alege unul aici și celălalt în programul de jurnal ca port WinKeyer.
+Sul server (comune a tutti i client)	Pe server (comune tuturor clienților)
+Tasti globali non disponibili senza X11 (Wayland)	Comenzile rapide globale nu sunt disponibile fără X11 (Wayland)
+Tasti globali non disponibili: 	Comenzi rapide globale indisponibile: 
+tasto CW manuale	manipulator CW manual
+Tasto CW manuale: sul server imposta l'invio CW su una linea DTR o RTS	Manipulator CW manual: setează trimiterea CW pe server pe o linie DTR sau RTS
+TASTO CW USB E MIDI	MANIPULATOR CW USB ȘI MIDI
+TASTO CW USB E MIDI (client, dalla 0.3.6)\nImpostazioni › Tasto CW USB e MIDI. Modo tastiera (VBand, Vail e simili): Ctrl sinistro = punto, Ctrl destro =\nlinea. Manipolatore iambico modo A o B, oppure tasto verticale; velocità 5-60 WPM, scambio punto/linea, tono di\nascolto sul PC al pitch CW. MIDI (Vail in modo MIDI, TinyMIDI): Do = verticale, Do# = punto, Re = linea; Windows\ne Linux (gruppo «audio»), non sul Mac. Il manipolatore è sul client e manda i tempi del tasto al server, che li\nripete con il ritardo fisso del tasto CW. Nella pagina web: Impostazioni › Tasto CW (tastiera; MIDI con Chrome/Edge).	MANIPULATOR CW USB ȘI MIDI (client, din 0.3.6)\nSetări › Manipulator CW USB și MIDI. Mod tastatură (VBand, Vail și similare): Ctrl stânga = punct, Ctrl dreapta =\nlinie. Manipulator iambic mod A sau B, sau manipulator drept; viteză 5-60 WPM, inversare punct/linie, ton de\nmonitorizare pe PC la tonul CW. MIDI (Vail în mod MIDI, TinyMIDI): C = drept, C# = punct, D = linie; Windows\nși Linux (grupul «audio»), nu pe Mac. Manipulatorul e pe client și trimite timpii de manipulare serverului, care\nîi repetă cu întârzierea fixă a manipulatorului CW. Pe pagina web: Setări › Manipulator CW (tastatură; MIDI cu Chrome/Edge).
+Tasto MIDI (Vail in modo MIDI, TinyMIDI): nota Do = verticale, Do# = punto, Re = linea	Manipulator MIDI (Vail în mod MIDI, TinyMIDI): nota C = drept, C# = punct, D = linie
+Tasto MIDI non disponibile: 	Manipulator MIDI indisponibil: 
+Tasto su linea DTR	Manipulator pe linia DTR
+Tasto su linea RTS	Manipulator pe linia RTS
+tasto su porta seriale	manipulator pe port serial
+Tasto USB in modo tastiera (VBand, Vail): Ctrl sinistro = punto, Ctrl destro = linea	Manipulator USB în mod tastatură (VBand, Vail): Ctrl stânga = punct, Ctrl dreapta = linie
+Tasto verticale	Manipulator drept
+Tavolozze di SkyRoof (VE3NEA) o quella originale; valgono anche per il panadapter.	Paletele SkyRoof (VE3NEA) sau originala; sunt valabile și pentru panadapter.
+TCI (ExpertSDR, Thetis e altri SDR)	TCI (ExpertSDR, Thetis și alte SDR)
+TCI non collegato	TCI neconectat
+TCI · audio della radio	TCI · audio al stației
+TCI · flusso IQ	TCI · flux IQ
+TCI: collegamento in corso	TCI: mă conectez
+Tempo massimo (da 30 a 600 s): conta le trasmissioni comandate dal programma (PTT, messaggi, tasto CW su linea seriale, programmi digitali); allo scadere il PTT si toglie e resta tolto finché l'operatore non lo rilascia. Precedenza: se la radio trasmette senza che il programma l'abbia comandata (microfono o PTT della radio), o se si preme il PTT di questo programma sul server, la trasmissione del client si blocca per i minuti scelti (da 1 a 30); funziona con le radio che dicono via CAT quando sono in trasmissione. Il blocco si toglie prima con un clic sulla riga sotto il PTT.	Timp maxim (de la 30 la 600 s): numără emisiile activate de program (PTT, mesaje, manipulator CW pe linie serială, programe digitale); la expirare PTT se eliberează și rămâne eliberat până când operatorul îl eliberează. Prioritate: dacă stația emite fără ca programul să o fi activat (microfonul sau PTT-ul stației), sau dacă PTT-ul acestui program e apăsat pe server, emisia clientului e blocată pentru minutele alese (de la 1 la 30); funcționează cu stațiile care anunță prin CAT când emit. Blocarea se ridică mai devreme cu un clic pe rândul de sub PTT.
+Tempo massimo di trasmissione (	Timp maxim de emisie (
+Tempo massimo di trasmissione raggiunto: rilascia il PTT per trasmettere di nuovo.	Timpul maxim de emisie atins: eliberează PTT pentru a emite din nou.
+Tempo massimo di trasmissione, blocco dei cambi di frequenza in trasmissione, precedenza a chi è alla radio e solo ascolto si impostano sul server: valgono per tutti i client.	Timpul maxim de emisie, blocarea schimbărilor de frecvență în emisie, prioritatea pentru cine e la stație și doar ascultarea se setează pe server: sunt valabile pentru toți clienții.
+Tempo massimo di una trasmissione	Timpul maxim al unei emisii
+tentativo 	încercări 
+tenuta dello squelch	menținerea squelch-ului
+Testo da trasmettere	Text de trimis
+Togli accesso	Retrage accesul
+Togli dall'elenco	Scoate din listă
+Togli il mute da solo	Ridică automat oprirea sunetului
+Togli mute	Ridică oprirea sunetului
+Toglie i blocchi del firewall di Windows per questo programma (anche quelli creati premendo «Annulla» alla prima richiesta di Windows) e consente le connessioni in arrivo su tutte le reti. Chiede la conferma di amministratore.	Elimină blocările firewallului Windows pentru acest program (și pe cele create apăsând «Anulează» la prima întrebare a Windows) și permite conexiunile de intrare în toate rețelele. Cere confirmarea administratorului.
+Tolgo il blocco della trasmissione remota? Il client potrà trasmettere subito.	Ridici blocarea emisiei de la distanță? Clientul va putea emite imediat.
+Tolgo l'accesso a «	Retrag accesul lui «
+Tolgo «	Elimin «
+Tono di ascolto qui (al pitch CW del programma)	Ton de monitorizare aici (cu tonul CW al programului)
+Trasmissione bloccata per ROS alto: testo CW non inviato	Emisie blocată din cauza SWR ridicat: text CW netrimis
+Trasmissione bloccata: ROS 	Emisie blocată: SWR 
+trasmissione dalla radio	emisie de la stație
+Trasmissione del client bloccata per 	Emisia clientului blocată încă 
+Trasmissione non permessa: 	Emisie nepermisă: 
+Trasmissione sbloccata.	Emisie deblocată.
+Trasmissione sbloccata: controlla antenna e cavi prima di trasmettere	Emisie deblocată: verifică antena și cablurile înainte de a emite
+Troppi codici sbagliati (	Prea multe coduri greșite (
+Troppi tentativi sbagliati: riprova tra qualche minuto.	Prea multe încercări greșite: reîncearcă peste câteva minute.
+Trovata su 	Găsit pe 
+Trovati 	Am găsit 
+trovato il router giusto con UPnP · IP esterno dichiarato: 	am găsit routerul corect cu UPnP · IP extern declarat: 
+Trovato un cavo virtuale: funziona in semi-duplex (ricezione e trasmissione si alternano sullo stesso cavo).	Am găsit un singur cablu virtual: funcționează în semi-duplex (recepția și emisia alternează pe același cablu).
+TX e RX su VFO A	TX și RX pe VFO A
+TX · audio inviato	TX · audio trimis
+TX · MESSAGGIO	TX · MESAJ
+UDP bloccato o STUN non raggiungibile	UDP blocat sau STUN inaccesibil
+ULTIMI QSO	ULTIMELE QSO
+Un client in solo ascolto non può cambiare la protezione ROS.	Un client doar în ascultare nu poate modifica protecția SWR.
+Un client in solo ascolto non può chiedere lo scambio dei ruoli.	Un client doar în ascultare nu poate cere schimbul de roluri.
+Un client in solo ascolto non può sbloccare la trasmissione.	Un client doar în ascultare nu poate debloca emisia.
+UPnP attivo (	UPnP activ (
+UPnP attivo sul router (	UPnP activ în router (
+UPnP da un apparecchio della rete (	UPnP de la un dispozitiv din rețea (
+UPNP E LED\nAll'avvio (server e client) una finestra dice se il router ha UPnP attivo e, se manca, la causa probabile e cosa\nfare. Il LED «UPnP» in alto è verde lampeggiante finché il router risponde (controllo ogni 60 s), rosso se manca,\ngrigio durante la ricerca. Clic sul LED per riaprire la finestra.	UPNP ȘI LED\nLa pornire (server și client) o fereastră arată dacă routerul are UPnP activ și, dacă lipsește, cauza probabilă și ce\ntrebuie făcut. Ledul «UPnP» de sus clipește verde cât timp routerul răspunde (verificare la fiecare 60 s), roșu dacă lipsește,\ngri în timpul căutării. Fă clic pe led pentru a redeschide fereastra.
+UPnP era attivo ma il router ha smesso di rispondere.\n\n	UPnP era activ, dar routerul a încetat să răspundă.\n\n
+UPnP non disponibile · 	UPnP indisponibil · 
+UPnP non disponibile: 	UPnP indisponibil: 
+UPnP non risponde: provo NAT-PMP	UPnP nu răspunde: încerc NAT-PMP
+UPnP non trovato sul router (	UPnP negăsit în router (
+UPnP non trovato sul router: clic per i dettagli	UPnP negăsit în router: fă clic pentru detalii
+UPnP solo su un altro apparecchio della rete (	UPnP doar într-un alt dispozitiv din rețea (
+UPnP sul router: ricerca in corso	UPnP în router: caut
+UPnP: ricerca in corso	UPnP: caut
+UPnP: tentativo 	UPnP: încercarea 
+Usa programmi digitali (WSJT-X, JTDX, JS8Call, fldigi…) con questo client	Folosește programe digitale (WSJT-X, JTDX, JS8Call, fldigi…) cu acest client
+Usa queste porte	Folosește aceste porturi
+Usa un rigctld esterno già avviato	Folosește un rigctld extern deja pornit
+Uscita: verso l'ingresso TX della radio	Ieșire: spre intrarea TX a stației
+Utente	Utilizator
+utente	utilizator
+Vai	Mergi
+Variabili: {MYCALL} mio nominativo · {CALL} corrispondente · {NR} numero progressivo · {RST} rapporto. Prova = ascolto in sidetone locale, senza trasmettere. In trasmissione il testo è inviato con il keyer interno della radio (send_morse).	Variabile: {MYCALL} indicativul meu · {CALL} corespondent · {NR} număr de ordine · {RST} raport. Încearcă = ascultă cu tonul de monitorizare local, fără a emite. În emisie textul e trimis cu manipulatorul integrat al stației (send_morse).
+Velocità	Viteză
+velocità	viteză
+Velocità RX	Viteză RX
+Velocità TX	Viteză TX
+Verde	Verde
+verde	verde
+verifico IPv4 / IPv6…	verific IPv4 / IPv6…
+versione non supportata	versiune nesuportată
+VERSIONI COMPATIBILI\nServer e client devono avere versioni dello stesso «protocollo». La versione di questo PC è nella finestra «Informazioni e licenze».\n  Versioni          Protocollo   Compatibili con\n  0.1.0 – 0.1.3     1            solo 0.1.x\n  0.2.0 – 0.2.8     2            tutte le 0.2.x\n  0.3.0 - 0.4.0     3            solo 0.3.x (numero a 10 cifre, codice fisso, più client, sicurezza TX, panadapter; 0.3.1 browser;\n                                 0.3.2 aggiornamenti automatici)\nDentro la serie 0.2 alcune funzioni servono su tutti e due i PC:\n  scelta delle schede audio del server dal client ......... 0.2.1 o successiva\n  server senza UPnP e collegamento sulla rete locale ...... 0.2.2 o successiva\n  scambio della versione e controllo automatico ........... 0.2.3 o successiva\n  porte in uscita del client comunicate al server ......... 0.2.4 o successiva\n  protezione ROS (avviso e blocco della trasmissione) ..... 0.2.4 o successiva\n  CAT e audio del server via TCI ......................... 0.2.5 sul server\n  ciclo delle porte anche nell'abbinamento ............... 0.2.7 su entrambi i PC\n  numero a 10 cifre ed elenco dei server sul client ....... 0.3.0 su entrambi i PC\n  più client sul server e codice fisso del server ......... 0.3.0 su entrambi i PC\n  sicurezza in trasmissione, comandi radio, panadapter .... 0.3.0 su entrambi i PC\n  accesso dal browser (pagina web HTTPS) .................. 0.3.1 sul server\n  aggiornamenti automatici ............................... 0.3.2 su ciascun PC (ognuno si aggiorna per sé)\nDalla 0.2.3 i due PC si scambiano la versione (sul broker MQTT durante l'abbinamento e all'inizio di ogni\ncollegamento). Se il protocollo è diverso l'abbinamento si ferma e compare una finestra; se l'altro PC è\npiù vecchio compare un avviso. La versione dell'altro PC si vede nella riga della sua rete.	VERSIUNI COMPATIBILE\nServerul și clientul trebuie să aibă versiuni ale aceluiași «protocol». Versiunea acestui PC e în fereastra «Despre și licențe».\n  Versiuni          Protocol     Compatibile cu\n  0.1.0 – 0.1.3     1            doar 0.1.x\n  0.2.0 – 0.2.8     2            toate 0.2.x\n  0.3.0 - 0.4.0     3            doar 0.3.x (număr de 10 cifre, cod fix, mai mulți clienți, siguranța emisiei, panadapter; 0.3.1 browser;\n                                 0.3.2 actualizări automate)\nÎn seria 0.2 unele funcții sunt necesare pe ambele PC-uri:\n  alegerea plăcilor audio ale serverului din client ..... 0.2.1 sau mai nouă\n  server fără UPnP și conexiune în rețeaua locală ....... 0.2.2 sau mai nouă\n  schimbul de versiuni și verificarea automată .......... 0.2.3 sau mai nouă\n  porturile de ieșire ale clientului anunțate serverului  0.2.4 sau mai nouă\n  protecție SWR (avertisment și blocarea emisiei) ....... 0.2.4 sau mai nouă\n  CAT și audio al serverului prin TCI ................... 0.2.5 pe server\n  ciclu de porturi și la asociere ....................... 0.2.7 pe ambele PC-uri\n  număr de 10 cifre și lista serverelor pe client ....... 0.3.0 pe ambele PC-uri\n  mai mulți clienți pe server și cod fix ................ 0.3.0 pe ambele PC-uri\n  siguranța emisiei, comenzi ale stației, panadapter .... 0.3.0 pe ambele PC-uri\n  acces din browser (pagină web HTTPS) .................. 0.3.1 pe server\n  actualizări automate .................................. 0.3.2 pe fiecare PC (fiecare se actualizează singur)\nDin 0.2.3 cele două PC-uri își schimbă versiunile (prin brokerul MQTT la asociere și la începutul fiecărei\nconexiuni). Dacă protocolul diferă, asocierea se oprește și apare o fereastră; dacă celălalt PC e\nmai vechi, apare un avertisment. Versiunea celuilalt PC se vede pe rândul său de rețea.
+Versioni non compatibili	Versiunile nu sunt compatibile
+verso il programma: 	către program: 
+Viola	Violet
+viola	violet
+virtuale	virtual
+VOICE KEYER · 8 messaggi WAV	MANIPULATOR VOCAL · 8 mesaje WAV
+Vol. ingr.	Vol. in
+Vol. usc.	Vol. out
+VOX (nessun comando)	VOX (fără comandă)
+VOX (si accende solo con il pulsante «VOX» accanto al PTT del client, ed è spento a ogni avvio): soglia in dBFS sul microfono (più bassa = più sensibile, di solito tra -40 e -25) e tenuta in millisecondi dopo l'ultima parola. Serve la cuffia: con l'altoparlante il VOX si accenderebbe con l'audio della radio (il programma prova a riconoscerlo e lo ignora). Opus: banda dell'audio compresso in ciascun verso; 16 kbit/s va bene quasi sempre, 8 kbit/s per il telefono in giro, 24-32 per la musica dei net.	VOX (se activează doar cu butonul «VOX» de lângă PTT-ul clientului și e oprit la fiecare pornire): pragul în dBFS la microfon (mai jos = mai sensibil, de obicei între -40 și -25) și menținerea în milisecunde după ultimul cuvânt. Sunt necesare căști: cu difuzorul VOX s-ar activa pe audio al stației (programul încearcă să-l recunoască și să-l ignore). Opus: banda audio comprimate în fiecare direcție; 16 kbit/s ajung aproape mereu, 8 kbit/s pentru telefon pe drum, 24-32 pentru muzică în cercuri.
+VOX, SQUELCH VOCALE E REGISTRAZIONE	VOX, SQUELCH VOCAL ȘI ÎNREGISTRARE
+VOX: soglia	VOX: prag
+Vuoi chiedere al peer di invertire i ruoli? Il server diventerà client e viceversa.	Ceri corespondentului schimbul de roluri? Serverul devine client și invers.
+WEB porta 	Port WEB 
+Windows nega l'accesso al microfono: sbloccalo in Impostazioni › Privacy › Microfono sul server.	Windows refuză accesul la microfon: permite-l pe server în Setări › Confidențialitate › Microfon.
+WinKeyer non avviato: 	WinKeyer nepornit: 
+WINKEYER PER I PROGRAMMI DI LOG (CLIENT)	WINKEYER PENTRU PROGRAMELE DE JURNAL (CLIENT)
+WinKeyer per i programmi di log (N1MM, DXLog, TR4W, Win-Test, QLog…): il CW che mandano parte dalla radio	WinKeyer pentru programele de jurnal (N1MM, DXLog, TR4W, Win-Test, QLog…): CW-ul pe care îl trimit iese din stație
+«Aggiorna adesso» la installa e riavvia il programma.	«Actualizează acum» o instalează și repornește programul.
+«Porta al pitch» sposta il VFO A perché questo segnale cada sul pitch del decodificatore principale.	«Pe ton» mută VFO A astfel încât acest semnal să cadă pe tonul decodorului principal.
+«virtuale» crea una porta seriale finta: nel programma di log indica come porta del WinKeyer il percorso «winkeyer» nella cartella delle impostazioni (	«virtual» creează un port serial simulat: în programul de jurnal indică drept port WinKeyer calea «winkeyer» din dosarul de setări (
+»  · Esc interrompe	»  · Esc întrerupe
+» dall'elenco e cancello la sua chiave? Per usarlo di nuovo servirà un nuovo numero di abbinamento.	» din listă și ștergi cheia sa? Pentru a-l folosi din nou va fi nevoie de un nou număr de asociere.
+» e come PTT «CAT». Non serve la porta seriale. La password resta cifrata su questo PC.	» și ca PTT «CAT». Portul serial nu e necesar. Parola rămâne criptată pe acest PC.
+» e mi collego a «	» și se conectează la «
+» non si legge: abbinalo di nuovo.	» e ilizibilă: asociază-l din nou.
+», uscita «	», ieșire «
+»? Cancello la sua chiave: non potrà più collegarsi	»? Îi șterg cheia: nu se va mai putea conecta
+È disponibile IP-TRX-CTRL 	Disponibil: IP-TRX-CTRL 
+■ Ferma	■ Oprește
+▶ inviato · ◀ ricevuto	▶ trimis · ◀ primit
+● Registra	● Înregistrează
+Lingua dell'interfaccia. Le scritte non ancora tradotte si vedono in inglese (in italiano per l'inglese). Cambia al riavvio del programma.	Limba interfeței. Textele încă netraduse apar în engleză. Schimbarea se aplică la repornirea programului.
+Ingr.	In
+Porta 	Port 
+Motivo: 	Motiv: 
+Stato: 	Stare: 
+Nominativo: 	Indicativ: 
+Memoria: 	Memorie: 
