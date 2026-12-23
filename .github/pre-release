@@ -1,2 +1,2 @@
-0.6.0 pubblicata come pre-release (decisione di IC8TEM, 23/12/2026): l'aggiornamento automatico non la prende finché non è provata.
+0.6.0 e 0.6.1 pubblicate come pre-release (decisione di IC8TEM, 23/12/2026): l'aggiornamento automatico non la prende finché non è provata.
 Per farla diventare una release normale: togliere questo file e segnare la release come «latest» su GitHub.
