@@ -134,6 +134,9 @@ namespace IpTrxCtrl.Core
         public bool QsoUdpEnabled { get; set; } = true;
         public string QsoUdpHost { get; set; } = "127.0.0.1";
         public int QsoUdpPort { get; set; } = 2237;
+        // 0.6.0 (Claude, richiesta di IC8TEM): ogni QSO anche direttamente nel database SQLite di QLog
+        public bool QLogDbEnabled { get; set; }
+        public string QLogDbPath { get; set; } = "";         // vuoto = percorso predefinito di QLog (Core.QLogDb.DefaultPath)
         public string QsoLastRstSent { get; set; } = "59";
         public string MyGrid { get; set; } = "";
         // 0.3.6: radio Icom collegata in rete (protocollo LAN Icom, come RS-BA1 e wfview), senza cavi al PC

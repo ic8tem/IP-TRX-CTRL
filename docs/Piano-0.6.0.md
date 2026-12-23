@@ -56,6 +56,10 @@ Una sola uscita, la 0.6.0, con tutto quanto segue (confermato il 23 dicembre 202
   - TX/RX usano il PTT di IP-TRX-CTRL con tutti i suoi controlli; cambio di VFO rifiutato in trasmissione; alla chiusura il PTT viene sempre rilasciato;
   - Impostazioni › «CAT KENWOOD PER I PROGRAMMI DI LOG (CLIENT)»: attivazione, porta, radio.
   - Da fare dopo: RIT/XIT, ricezione su VFO B, filtri; testi nuovi da aggiungere a lingue/*.txt (ora escono in italiano).
+- **QSO direttamente nel database SQLite di QLog (richiesta di IC8TEM, 23/12/2026)** — FATTO nel codice:
+  - `Core/QLogDb.cs` con Microsoft.Data.Sqlite; Impostazioni › REGISTRO DEI QSO: attivazione e percorso di qlog.db (vuoto = quello di QLog);
+  - schema dal sorgente di QLog: funzione REGEXP registrata per il trigger `insert_contacts_autovalue`, date ISO UTC con «Z»,
+    DXCC/paese/continente/zone CQ e ITU dalle tabelle di prefissi di QLog, solo le colonne presenti, doppioni entro 30 minuti scartati.
 - **Richieste di S55OO Goran (23/12/2026), per lavorare i contest con N1MM+ dal client** (il club vuole collegare il logger e fare contest):
   - già c'è (dalla 0.3.7): WinKeyer emulato sul client su porta virtuale (com0com su Windows, pseudo-terminale su Linux/Mac); il testo di N1MM va al lato radio e lì esce col keyer della radio via CAT oppure col tasto su linea DTR/RTS (keyer software del lato radio, alla velocità chiesta da N1MM).
   - **CAT per N1MM su porta seriale virtuale**: oggi il client offre solo rigctld (TCP 4532) e TCI (40001), che N1MM+ non usa come porta COM. Da fare: emulazione dei comandi Kenwood TS-2000/TS-480 su una porta virtuale (N1MM la apre come «Kenwood»), tradotti nel CAT remoto (frequenza, modo, split, VFO B, PTT). Prima verificare se N1MM+ si collega direttamente al server TCI del client: in quel caso basterebbe quello.

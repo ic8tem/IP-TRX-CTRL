@@ -61,6 +61,8 @@ namespace IpTrxCtrl.Core
             }
             SessionLog.Write($"REGISTRO QSO con {q.Call} {q.FreqHz / 1e6:F4} MHz {q.Mode} {q.RstSent}/{q.RstRcvd}");
             if (s.QsoUdpEnabled) Wsjtx.SendLogged(s.QsoUdpHost, s.QsoUdpPort, q);
+            // 0.6.0 (Claude, richiesta di IC8TEM): anche direttamente nel database di QLog, in sottofondo
+            if (s.QLogDbEnabled) { string qp = s.QLogDbPath; System.Threading.Tasks.Task.Run(() => SessionLog.Write(QLogDb.Insert(q, qp))); }
             Changed?.Invoke();
         }
 

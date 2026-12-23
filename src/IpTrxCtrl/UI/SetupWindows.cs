@@ -754,6 +754,13 @@ namespace IpTrxCtrl.UI
             var qHost = new TextBox { Text = s.QsoUdpHost, Width = 160 };
             var qPort = new TextBox { Text = s.QsoUdpPort.ToString(CultureInfo.InvariantCulture), Width = 80 };
             var qGrid = new TextBox { Text = s.MyGrid, Width = 100, Watermark = "es. JN70CN" };
+            // 0.6.0 (Claude, richiesta di IC8TEM): QSO direttamente nel database SQLite di QLog
+            var qlOn = new CheckBox { Content = "Scrivi ogni QSO direttamente nel database di QLog (qlog.db), con DXCC, paese e zone presi da QLog stesso", IsChecked = s.QLogDbEnabled };
+            var qlPath = new TextBox { Text = s.QLogDbPath, Watermark = IpTrxCtrl.Core.QLogDb.DefaultPath(), MinWidth = 420 };
+            var qlNote = Ui.Sub("Vuoto = percorso predefinito di QLog. QLog può restare aperto: il QSO compare quando aggiorna la lista. "
+                + "Se QLog riceve già i QSO via UDP (WSJT-X), lascia attivo uno solo dei due modi, altrimenti il QSO arriva due volte "
+                + "(i doppioni entro 30 minuti vengono comunque scartati).", 12);
+            qlNote.TextWrapping = TextWrapping.Wrap;
             var qNote = Ui.Sub("Il registro si apre con il pulsante «Registro» in alto. Frequenza, banda, modo e orari si prendono dalla radio; il file ADIF esportato va bene per LoTW, QRZ e Club Log. "
                 + "Porta 2237 = quella di WSJT-X: se WSJT-X è aperto sullo stesso PC, nel programma di log aggiungi una seconda porta o usa l'inoltro (multicast 224.0.0.1).", 12);
             qNote.TextWrapping = TextWrapping.Wrap;
@@ -907,6 +914,8 @@ namespace IpTrxCtrl.UI
                 s.QsoUdpHost = string.IsNullOrWhiteSpace(qHost.Text) ? "127.0.0.1" : qHost.Text.Trim();
                 if (int.TryParse(qPort.Text, out int qp) && qp > 0 && qp < 65536) s.QsoUdpPort = qp;
                 s.MyGrid = (qGrid.Text ?? "").Trim().ToUpperInvariant();
+                s.QLogDbEnabled = qlOn.IsChecked == true;
+                s.QLogDbPath = (qlPath.Text ?? "").Trim();
                 bool oldIc = s.IcomLan; string oldIcHost = s.IcomLanHost, oldIcUser = s.IcomLanUser, oldIcModel = s.IcomLanModel; int oldIcPort = s.IcomLanPort;
                 bool icPassChanged = (icPass.Text ?? "") != IcomLanLink.LoadPassword();
                 if (srvRole || directRole)
@@ -993,6 +1002,7 @@ namespace IpTrxCtrl.UI
                     Ui.Panel(Ui.Col(10, Ui.H2("CAT KENWOOD PER I PROGRAMMI DI LOG (CLIENT)"), kcOn, Ui.Row(8, Ui.Sub("Porta", 13), kcPort, Ui.Sub("Radio", 13), kcModel), kcNote)),
                     Ui.Panel(Ui.Col(10, Ui.H2("REGISTRO DEI QSO"), qOn,
                         Ui.Row(10, Ui.Col(0, Ui.Lbl("Indirizzo"), qHost), Ui.Col(0, Ui.Lbl("Porta UDP"), qPort), Ui.Col(0, Ui.Lbl("Il mio locatore"), qGrid)),
+                        qlOn, Ui.Col(0, Ui.Lbl("Database di QLog"), qlPath), qlNote,
                         qNote)),
                     Ui.Panel(Ui.Col(10, Ui.H2("PEDALE PTT E TASTO CW (CLIENT)"),
                         Ui.Sub("Porta seriale del client letta come ingresso: un pedale tra RTS e CTS, un tasto verticale tra DTR e DSR. Va bene anche la porta virtuale di un altro programma (su Windows una coppia com0com).", 13),

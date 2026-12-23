@@ -43,6 +43,8 @@
     <PackageReference Include="MQTTnet" Version="4.3.7.1207" />
     <PackageReference Include="Concentus" Version="2.2.2" />
     <PackageReference Include="Open.NAT" Version="2.1.0" />
+    <!-- 0.6.0: QSO direttamente nel database SQLite di QLog (Microsoft.Data.Sqlite MIT, SQLitePCLRaw Apache-2.0, SQLite pubblico dominio) -->
+    <PackageReference Include="Microsoft.Data.Sqlite" Version="8.0.11" />
   </ItemGroup>
   <ItemGroup Condition="'$(Windows7)' != 'true'">
     <PackageReference Include="System.IO.Ports" Version="10.0.0" />

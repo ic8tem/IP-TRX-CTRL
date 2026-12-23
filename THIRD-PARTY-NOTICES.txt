@@ -39,6 +39,16 @@ https://github.com/dotnet/MQTTnet
 Open.NAT - licenza MIT - Copyright (c) Lucas Ontivero e collaboratori
 https://github.com/lontivero/Open.NAT
 
+Microsoft.Data.Sqlite (dalla 0.6.0, QSO nel database di QLog) - licenza MIT - Copyright (c) .NET Foundation e collaboratori
+https://github.com/dotnet/efcore
+
+SQLitePCLRaw (dalla 0.6.0) - licenza Apache-2.0 - Copyright (c) Eric Sink / SourceGear
+https://github.com/ericsink/SQLitePCL.raw
+Testo della licenza: https://www.apache.org/licenses/LICENSE-2.0
+
+SQLite (dalla 0.6.0) - di pubblico dominio
+https://www.sqlite.org/copyright.html
+
 ---------------------------------------------------------
 Concentus (codec Opus in C#, dalla 0.3.6) - licenza BSD-3-Clause
 Copyright (c) 2016 Logan Stromberg; deriva da libopus: Copyright (c) 2001-2011
