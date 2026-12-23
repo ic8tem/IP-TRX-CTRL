@@ -1,0 +1,1133 @@
+# IP-TRX-CTRL - বাংলা (bn) translation of the user interface. UTF-8. Same method as YA-NEC.
+# One entry per line: <Italian key><TAB><translation>. Keys are listed in chiavi.txt (same folder).
+# In both columns the two characters \n mean a line break. Keep the placeholders {MYCALL}, {CALL}, {NR}, {RST}.
+# Keys that start or end with a space or punctuation are pieces of longer sentences: keep those spaces.
+# Lines starting with # are comments. Missing entries are shown in English.
+\n\nIn alternativa: attivare UPnP sul router principale, mettere in DMZ il PC 	\n\nঅথবা: প্রধান রাউটারে UPnP চালু করুন, এই কম্পিউটারকে DMZ-এ রাখুন 
+\n\nPorte da aprire sul router principale verso questo PC (	\n\nযে পোর্টগুলো প্রধান রাউটারে এই কম্পিউটারের দিকে ফরোয়ার্ড করতে হবে (
+\n\nQueste porte cambiano a ogni avvio: per inoltrarle a mano scegline due fisse in Impostazioni › PORTE APERTE SUL ROUTER.	\n\nএই পোর্টগুলো প্রতিবার চালুর সময় বদলায়: হাতে ফরোয়ার্ড করতে সেটিংস › রাউটারে খোলা পোর্ট-এ দুটি স্থায়ী পোর্ট বেছে নিন।
+\n\nSono le porte che hai scelto: controlla che l'inoltro sul router punti a questo PC.	\n\nএগুলো আপনার বেছে নেওয়া পোর্ট: রাউটারে ফরোয়ার্ডিং এই কম্পিউটারের দিকে আছে কিনা দেখুন।
+\nIP pubblico 	\nপাবলিক IP 
+\nRete di questo PC: 	\nএই কম্পিউটারের নেটওয়ার্ক: 
+  (si gestisce nelle Impostazioni)	  (সেটিংসে পরিচালিত)
+  HELLO cifrato	  এনক্রিপ্ট করা HELLO
+  · in coda: 	  · সারিতে: 
+ (aperte anche con UPnP)	 (UPnP দিয়েও খোলা)
+ (atteso: il server ha verificato che da internet non si entra)	 (প্রত্যাশিত: সার্ভার যাচাই করেছে যে ইন্টারনেট থেকে কেউ ঢোকে না)
+ (funziona con DMZ, inoltro manuale sul router o sulla stessa rete locale)	 (DMZ, রাউটারে ম্যানুয়াল ফরোয়ার্ডিং বা একই লোকাল নেটওয়ার্ক থেকে কাজ করে)
+ (inoltro manuale sul router)	 (রাউটারে ম্যানুয়াল ফরোয়ার্ডিং)
+ (molti router non permettono di rientrare dal proprio IP pubblico)	 (অনেক রাউটার নিজের পাবলিক IP দিয়ে ফিরে আসতে দেয় না)
+ (normale se questo PC non è sulla rete di casa del server)	 (স্বাভাবিক, যদি এই কম্পিউটার সার্ভারের বাড়ির নেটওয়ার্কে না থাকে)
+ (pedale / tasto) non apribile: 	 (প্যাডেল / কী) খোলা যায় না: 
+ (porta del PC 	 (কম্পিউটারের পোর্ট 
+ (prima 	 (আগে 
+ (protocollo 	 (প্রোটোকল 
+ (questa è la 	 (এটি 
+ (serve DMZ o inoltro manuale)	 (DMZ বা ম্যানুয়াল ফরোয়ার্ডিং প্রয়োজন)
+ (soglia di blocco 	 (ব্লক সীমা 
+ (sorgente 	 (উৎস 
+ (spesso è l'IP condiviso dell'operatore, CGNAT).	 (প্রায়ই সরবরাহকারীর শেয়ার করা IP, CGNAT)।
+ (tentativo 	 (চেষ্টা 
+ (una porta nuova per lato a ogni giro)…	 (প্রতি রাউন্ডে দুই দিকে নতুন পোর্ট)…
+ (vale in rete locale, con DMZ o inoltro manuale)	 (লোকাল নেটওয়ার্কে বৈধ, DMZ বা ম্যানুয়াল ফরোয়ার্ডিং সহ)
+ (vale in rete locale, con DMZ o inoltro manuale; da fuori serve il collegamento inverso)	 (লোকাল নেটওয়ার্কে বৈধ, DMZ বা ম্যানুয়াল ফরোয়ার্ডিং সহ; বাইরে থেকে উল্টো সংযোগ দরকার)
+ aperta sul router	 রাউটারে খোলা
+ aperta sul router con 	 রাউটারে খোলা, মাধ্যমে 
+ aperta sul router verso la porta 	 রাউটারে পোর্টের দিকে খোলা 
+ broker ok	 broker ঠিক আছে
+ broker. Impronta del certificato: 	 broker। সার্টিফিকেটের ফিঙ্গারপ্রিন্ট: 
+ caratteri, come nel menu della radio (Icom Network User 16, Kenwood KNS 32).	 অক্ষর, রেডিওর মেনুর মতো (Icom Network User 16, Kenwood KNS 32)।
+ CAT tramite rigctld con il modello Hamlib scelto sopra (vuoto: quello della radio riconosciuta). Salva, riapri le Impostazioni e come scheda audio del server scegli «	 CAT, rigctld দিয়ে উপরে বেছে নেওয়া Hamlib মডেলসহ (খালি: শনাক্ত রেডিওর)। সংরক্ষণ করুন, সেটিংস আবার খুলুন এবং সার্ভারের সাউন্ড কার্ড হিসেবে বেছে নিন «
+ cavi virtuali: usa un cavo per direzione.	 ভার্চুয়াল কেবল: প্রতি দিকের জন্য একটি কেবল ব্যবহার করুন।
+ chiede di invertire i ruoli. Accetti?	 ভূমিকা বদলের অনুরোধ করছে। আপনি কি রাজি?
+ chiusa sul router	 রাউটারে বন্ধ
+ cifre, o 	 অঙ্ক, অথবা 
+ client abbinati	 জোড়া লাগানো ক্লায়েন্ট
+ collegato	 সংযুক্ত
+ collegato con TLS (certificato verificato)	 TLS দিয়ে সংযুক্ত (সার্টিফিকেট যাচাইকৃত)
+ collegato, attendo lo stato della radio	 সংযুক্ত, রেডিওর অবস্থার অপেক্ষা
+ con 	 সহ 
+ con il protocollo UDP di WSJT-X (GridTracker, JTAlert, Log4OM, N1MM…). Si cambia in Impostazioni › REGISTRO DEI QSO.	 WSJT-X UDP প্রোটোকল দিয়ে (GridTracker, JTAlert, Log4OM, N1MM…)। পরিবর্তন করতে: সেটিংস › QSO লগ।
+ con passo 	 ধাপসহ 
+ dal server (sparisce per tutti i client)?	 সার্ভার থেকে (সব ক্লায়েন্ট থেকে মুছে যাবে)?
+ del client	 ক্লায়েন্টের
+ del PC	 কম্পিউটারের
+ del server precedente, salto	 আগের সার্ভার থেকে, উপেক্ষা
+ diverso da quello visto da internet: CGNAT o doppio NAT	 ইন্টারনেট থেকে দেখা IP থেকে আলাদা: CGNAT বা ডবল NAT
+ e altri 	 এবং অন্যান্য 
+ e fermato messaggi WAV e CW: la radio non trasmette finché non sblocchi.\n\n	 এবং WAV বার্তা ও CW থামিয়েছে: আপনি আনলক না করা পর্যন্ত রেডিও ট্রান্সমিট করবে না।\n\n
+ e viene scollegato subito	 এবং সঙ্গে সঙ্গে বিচ্ছিন্ন করুন
+ giri né il server né il client hanno aperto una porta raggiungibile	 রাউন্ডে সার্ভার বা ক্লায়েন্ট কেউই পৌঁছানো যায় এমন পোর্ট খোলেনি
+ Hz, ricampionato a 	 Hz, পুনঃনমুনায়িত 
+ Il CAT passa da rigctld con il modello Hamlib della radio (scelto qui o riconosciuto dall'indirizzo CI-V), l'audio della radio arriva al microfono e all'altoparlante di questo PC, PTT e CW via CAT, panadapter dallo scopio della radio. La password resta cifrata su questo PC.	 CAT রেডিওর Hamlib মডেলসহ rigctld দিয়ে যায় (এখানে বেছে নেওয়া বা CI-V ঠিকানা থেকে শনাক্ত), রেডিওর আওয়াজ এই কম্পিউটারের মাইক্রোফোন ও স্পিকারে আসে, PTT ও CW, CAT দিয়ে, panadapter রেডিওর স্ক্রিন থেকে। পাসওয়ার্ড এই কম্পিউটারে এনক্রিপ্ট করা থাকে।
+ in 10 minuti, ultimo: 	 10 মিনিটে, শেষ: 
+ in rete (	 নেটওয়ার্কে (
+ in uso	 ব্যবহৃত হচ্ছে
+ kHz (torna all'ultima frequenza usata sulla banda)	 kHz (ব্যান্ডে শেষ ব্যবহৃত ফ্রিকোয়েন্সিতে ফেরে)
+ NON aperta sul router	 রাউটারে খোলা নয়
+ non apribile o chiusa: 	 খোলা যায় না বা বন্ধ: 
+ non apribile: 	 খোলা যায় না: 
+ non raggiungibile da internet: provo la successiva	 ইন্টারনেট থেকে পৌঁছানো যায় না: পরেরটি চেষ্টা করছি
+ non raggiungibile: 	 পৌঁছানো যায় না: 
+ non riuscita: 	 ব্যর্থ: 
+ non riuscito: 	 ব্যর্থ: 
+ non è raggiungibile da internet; la tengo per la rete locale	 ইন্টারনেট থেকে পৌঁছানো যায় না; লোকাল নেটওয়ার্কের জন্য রাখছি
+ occupata (	 ব্যস্ত (
+ per il codice fisso del server.	 সার্ভারের স্থায়ী কোডে।
+ perso dopo 12 tentativi	 12 চেষ্টার পর হারিয়েছে
+ programma/i collegato/i	 প্রোগ্রাম সংযুক্ত
+ pronta	 প্রস্তুত
+ QSO. Il file ADIF va bene per LoTW (TQSL), QRZ, Club Log e gli altri programmi di log.	 QSO। ADIF ফাইলটি LoTW (TQSL), QRZ, Club Log ও অন্যান্য লগ প্রোগ্রামের জন্য উপযুক্ত।
+ Ricorda di aggiornare anche l'altro PC.	 অন্য কম্পিউটারটিও আপডেট করতে মনে রাখবেন।
+ rifiutata dal router (	 রাউটার প্রত্যাখ্যান করেছে (
+ s): ho tolto il PTT. Rilascialo e premilo di nuovo per trasmettere ancora.	 সে): আমি PTT ছেড়ে দিয়েছি। আবার ট্রান্সমিট করতে ছেড়ে আবার চাপুন।
+ sulla porta del CAT: lo comanda rigctld	 CAT পোর্টে: rigctld এটি পরিচালনা করে
+ tasti già usati da altri programmi	 অন্য প্রোগ্রামে ব্যবহৃত কী
+ tasti non registrati	 কী নিবন্ধিত নয়
+ TCP (controllo)	 TCP (নিয়ন্ত্রণ)
+ TCP (controllo)\n• 	 TCP (নিয়ন্ত্রণ)\n• 
+ TCP e UDP (audio)	 TCP ও UDP (অডিও)
+ tentativi	 চেষ্টা
+ usa la 	 ব্যবহার করে 
+ usa la versione 	 সংস্করণ ব্যবহার করে 
+ usa una versione precedente alla 0.2.3: funziona, ma non dice la sua versione. 	 0.2.3-এর চেয়ে পুরোনো সংস্করণ ব্যবহার করে: কাজ করে, তবে নিজের সংস্করণ জানায় না। 
+ · abbinato il 	 · জোড়া লাগিয়েছে 
+ · aperte con PCP	 · PCP দিয়ে খোলা
+ · ascoltano 	 · শ্রোতা: 
+ · audio cifrato AES-256	 · AES-256 এনক্রিপ্ট করা অডিও
+ · audio LPCM 16 bit a 	 · LPCM অডিও 16 বিট, হার 
+ · client del server di 	 · সার্ভারের ক্লায়েন্ট, ঠিকানা 
+ · client diretto alla radio 	 · রেডিওর সরাসরি ক্লায়েন্ট 
+ · Codice di accesso: 	 · পাসওয়ার্ড: 
+ · coincide	 · মেলে
+ · COLLEGAMENTO DIRETTO	 · সরাসরি সংযোগ
+ · collegamento diretto	 · সরাসরি সংযোগ
+ · collegamento inverso sulla porta 	 · পোর্টে উল্টো সংযোগ 
+ · collegamento inverso sulle porte del client 	 · ক্লায়েন্টের পোর্টে উল্টো সংযোগ 
+ · COLLEGATO ORA	 · এখন সংযুক্ত
+ · compatibili	 · সামঞ্জস্যপূর্ণ
+ · controllato ogni 60 s	 · প্রতি 60 সে যাচাই
+ · da internet NON raggiungibili: controlla l'inoltro sul router verso 	 · ইন্টারনেট থেকে পৌঁছানো যায় না: রাউটারে ফরোয়ার্ডিং দেখুন, দিকে 
+ · dal programma: 	 · প্রোগ্রামের: 
+ · dalla sua rete escono solo le porte 	 · তার নেটওয়ার্ক থেকে কেবল এই পোর্টগুলো বের হয়: 
+ · Esc interrompe	 · Esc থামায়
+ · frequenze RX 	 · RX ফ্রিকোয়েন্সি 
+ · in ascolto: 	 · শুনছে: 
+ · IN USO	 · ব্যবহৃত হচ্ছে
+ · indirizzo 	 · ঠিকানা 
+ · IP esterno 	 · বাহ্যিক IP 
+ · IP esterno dichiarato dal router: 	 · রাউটারের জানানো বাহ্যিক IP: 
+ · la sua rete fa uscire solo le porte 	 · তার নেটওয়ার্ক কেবল এই পোর্টগুলো বের হতে দেয়: 
+ · le comunico al broker MQTT	 · এগুলো MQTT broker-এ ঘোষণা করছি
+ · massimo 	 · সর্বোচ্চ 
+ · modello non riconosciuto	 · মডেল শনাক্ত হয়নি
+ · NON coincide con quello del router: probabile CGNAT o doppio NAT	 · রাউটারেরটির সাথে মেলে না: সম্ভবত CGNAT বা ডবল NAT
+ · offset: passo 	 · সরণ: ধাপ 
+ · PCP non riuscito: firewall IPv6 da aprire a mano	 · PCP ব্যর্থ: IPv6 ফায়ারওয়াল হাতে খুলতে হবে
+ · porte 	 · পোর্ট 
+ · porte NON raggiungibili da internet	 · পোর্ট ইন্টারনেট থেকে পৌঁছানো যায় না
+ · profilo 	 · প্রোফাইল 
+ · QSO iniziato alle 	 · QSO শুরু হয়েছে 
+ · raggiungibili da internet	 · ইন্টারনেট থেকে পৌঁছানো যায়
+ · rete locale 	 · লোকাল নেটওয়ার্ক 
+ · server: la radio è collegata qui · audio cifrato AES-256	 · সার্ভার: রেডিও এখানে সংযুক্ত · AES-256 এনক্রিপ্ট করা অডিও
+ · SOLO ASCOLTO	 · শুধু শোনা
+ · tu sei in solo ascolto	 · আপনি শুধু শুনছেন
+ · uguale a quello del server: siete sulla stessa rete, provo prima la rete locale	 · সার্ভারেরটির মতো: আপনারা একই নেটওয়ার্কে, আগে লোকাল নেটওয়ার্ক চেষ্টা করছি
+ · ultimo uso 	 · শেষ ব্যবহার 
+ · verifica da internet: 	 · ইন্টারনেট থেকে যাচাই: 
+ · versione 	 · সংস্করণ 
+ è aperta sul router ma non è raggiungibile da internet: la chiudo e ne provo un'altra (	 রাউটারে খোলা কিন্তু ইন্টারনেট থেকে পৌঁছানো যায় না: এটি বন্ধ করে আরেকটি চেষ্টা করছি (
+ è chiusa)	 বন্ধ)
+ è pronta: si installa da sola e il programma si riavvia appena finisce la sessione.	 প্রস্তুত: নিজে ইনস্টল হবে এবং সেশন শেষ হলেই প্রোগ্রাম আবার চালু হবে।
+ è raggiungibile da internet	 ইন্টারনেট থেকে পৌঁছানো যায়
+ è raggiungibile: ora è la porta di controllo del server (la 	 পৌঁছানো যায়: এখন এটি সার্ভারের নিয়ন্ত্রণ পোর্ট (এটি 
+ → il PC server scarta le connessioni: quasi certamente il firewall di Windows sul server (Impostazioni › Rete › «Consenti nel firewall»)	 → সার্ভারের কম্পিউটার সংযোগ প্রত্যাখ্যান করে: প্রায় নিশ্চিতভাবে সার্ভারের Windows ফায়ারওয়াল (সেটিংস › নেটওয়ার্ক › «ফায়ারওয়ালে অনুমতি দিন»)
+(file assente)\n	(ফাইল নেই)\n
+(nessuna radio)	(কোনো রেডিও নেই)
+(nessuna)	(কিছু নেই)
+(non leggibile: 	(পড়া যায় না: 
+(protezione disattivata 	(সুরক্ষা বন্ধ 
+(stessa porta del CAT)	(CAT-এর একই পোর্ট)
+(stessa porta del PTT)	(PTT-এর একই পোর্ট)
+(… solo l'ultima parte: 	(… কেবল শেষ অংশ: 
+) al tentativo 	) চেষ্টায় 
+) non è scrivibile con il tuo utente: installa la versione nuova a mano	) আপনার ব্যবহারকারীর জন্য লেখার যোগ্য নয়: নতুন সংস্করণ হাতে ইনস্টল করুন
+) · Ctrl+Alt+F1..F8 da altri programmi · Esc interrompe	) · অন্য প্রোগ্রাম থেকে Ctrl+Alt+F1..F8 · Esc থামায়
+) · IP esterno 	) · বাহ্যিক IP 
+) · le comunico al broker MQTT	) · এগুলো MQTT broker-এ ঘোষণা করছি
+) · senza server	) · সার্ভার ছাড়া
+), non dal router principale: non lo considero	), প্রধান রাউটার থেকে নয়: উপেক্ষা
+), non il router che porta a internet: le porte aperte lì non arrivano da fuori. Cerco un altro router UPnP…	), ইন্টারনেটের রাউটার নয়: সেখানে খোলা পোর্ট বাইরে থেকে ঢুকতে দেয় না। আরেকটি UPnP রাউটার খুঁজছি…
+), non sul router principale	), প্রধান রাউটারে নয়
+), questo PC la 	), এই কম্পিউটার 
+): abbinamenti e accessi dal browser sospesi per 15 minuti. I client già abbinati si collegano normalmente.	): জোড়া লাগানো ও ব্রাউজার থেকে প্রবেশ 15 মিনিটের জন্য ব্লক। আগে জোড়া লাগানো ক্লায়েন্ট স্বাভাবিকভাবে সংযুক্ত হয়।
+): chiudi ARCP-890 o un altro programma KNS; il CAT funziona, l'audio no	): ARCP-890 বা অন্য KNS প্রোগ্রাম বন্ধ করুন; CAT কাজ করে, অডিও নয়
+): chiudi l'altro programma TCI o cambia porta	): অন্য TCI প্রোগ্রাম বন্ধ করুন বা পোর্ট বদলান
+): chiudi l'altro rigctld o cambia porta	): অন্য rigctld বন্ধ করুন বা পোর্ট বদলান
+): la trasmissione remota è bloccata per 	): দূরবর্তী ট্রান্সমিশন ব্লক 
+): le chiedo al router come porte esterne	): এগুলো রাউটারের কাছে বাহ্যিক পোর্ট হিসেবে চাইছি
+): nessuna risposta	): কোনো সাড়া নেই
+): restano quelle di prima.	): আগেরটিই থাকে।
+): se è una VPN, spegnila e riavvia il programma.	): এটি VPN হলে বন্ধ করে প্রোগ্রাম আবার চালু করুন।
+): visto come 	): দেখা গেছে 
+, audio TCP e UDP 	, অডিও TCP ও UDP 
+, audio TCP/UDP 	, অডিও TCP/UDP 
+, audio UDP 	, অডিও UDP 
+, da −50 a +50 kHz, rotella del mouse = un passo	, −50 থেকে +50 kHz, মাউস হুইল = এক ধাপ
+, di altre sessioni 	, অন্য সেশন থেকে 
+, doppioni 	, পুনরাবৃত্ত 
+, identificativo 	, ID 
+, in ritardo 	, দিন 
+, internet non raggiungibile)	, ইন্টারনেট পৌঁছানো যায় না)
+, inviati 	, পাঠানো হয়েছে 
+, oppure attivare UPnP sul router del client (allora apre le porte il client).\n\nDalla stessa rete locale il collegamento funziona comunque.	, অথবা ক্লায়েন্টের রাউটারে UPnP চালু করুন (তখন ক্লায়েন্ট পোর্ট খোলে)।\n\nএকই লোকাল নেটওয়ার্ক থেকে সংযোগ সব সময় কাজ করে।
+, pronto 	, প্রস্তুত 
+, PTT spostato su 	, PTT সরানো হয়েছে 
+, verso questo PC 	, এই কম্পিউটারের দিকে 
+. Attiva l'UPnP sul router principale (di solito 192.168.1.1 o 192.168.0.1), oppure scegli due porte in Impostazioni › PORTE APERTE SUL ROUTER e inoltrale a mano	। প্রধান রাউটারে UPnP চালু করুন (সাধারণত 192.168.1.1 বা 192.168.0.1), অথবা সেটিংস › রাউটারে খোলা পোর্ট-এ দুটি পোর্ট বেছে হাতে ফরোয়ার্ড করুন
+. Clic sulla barra del ROS per sbloccare.	। আনলক করতে SWR বারে ক্লিক করুন।
+. Indirizzi: 	। ঠিকানা: 
+. Per farlo rientrare servirà un nuovo abbinamento.	। আবার ঢুকতে দিতে নতুন জোড়া লাগানো দরকার।
+. Pubblicati su 	। প্রকাশিত 
+. Quando si scollega, il primo che si ricollega prende la radio.	। এটি বিচ্ছিন্ন হলে, প্রথম যে আবার সংযুক্ত হয় সে রেডিও নেয়।
+. Riprovo da solo tra 30 secondi.	। 30 সেকেন্ড পরে নিজে আবার চেষ্টা করব।
+. Riprovo più tardi, oppure scaricalo dalla pagina.	। পরে আবার চেষ্টা করব, অথবা পৃষ্ঠা থেকে ডাউনলোড করুন।
+. Scaricala dalla pagina delle release.	। সংস্করণ পৃষ্ঠা থেকে ডাউনলোড করুন।
+. Tabella delle versioni compatibili: Aiuto › Versioni compatibili.	। সামঞ্জস্যপূর্ণ সংস্করণের তালিকা: সাহায্য › সামঞ্জস্যপূর্ণ সংস্করণ।
+/2 senza risposta, riprovo	/2 সাড়া নেই, আবার চেষ্টা
+/3: router non trovato (	/3: রাউটার পাওয়া যায়নি (
+0,1 kHz in CW	CW-তে 0.1 kHz
+0.2.2 o precedente	0.2.2 বা পুরোনো
+1 kHz in fonia	ফোনে 1 kHz
+: aggiunto ai candidati	: প্রার্থীদের তালিকায় যোগ
+: avvio…	: শুরু হচ্ছে…
+: c'è un operatore alla radio. Clic qui per togliere il blocco.	: রেডিওর কাছে একজন অপারেটর আছেন। ব্লক তুলতে এখানে ক্লিক করুন।
+: chiusura non riuscita (	: বন্ধ করা ব্যর্থ (
+: doppio NAT (davanti c'è un altro router)	: ডবল NAT (এর আগে আরেকটি রাউটার আছে)
+: funziona, ma mancano alcune funzioni nuove. Conviene aggiornarlo alla 	: কাজ করে, তবে কিছু নতুন বৈশিষ্ট্য নেই। আপডেট করা ভালো 
+: già usata da un altro programma di questo PC, torno alle porte automatiche	: এই কম্পিউটারে অন্য প্রোগ্রাম ইতিমধ্যে ব্যবহার করছে, স্বয়ংক্রিয় পোর্টে ফিরছি
+: il programma può aprire da solo le porte. IP esterno dichiarato dal router: 	: প্রোগ্রাম নিজেই পোর্ট খুলতে পারে। রাউটারের জানানো বাহ্যিক IP: 
+: il router non apre porte, uso la porta del PC 	: রাউটার পোর্ট খোলে না, কম্পিউটারের পোর্ট ব্যবহার করছি 
+: il router non risponde	: রাউটার সাড়া দেয় না
+: il router rifiuta tutte le porte	: রাউটার সব পোর্ট প্রত্যাখ্যান করে
+: IP condiviso dell'operatore (CGNAT)	: সরবরাহকারীর শেয়ার করা IP (CGNAT)
+: la porta 	: পোর্ট 
+: macro vuota (usa il pulsante Macro…)	: খালি ম্যাক্রো (ম্যাক্রো… বোতাম ব্যবহার করুন)
+: nessun dato della cascata (controlla porta, velocità, indirizzo e che la porta sia impostata come CI-V)	: ওয়াটারফল ডেটা নেই (পোর্ট, গতি, ঠিকানা এবং পোর্টটি CI-V হিসেবে সেট কিনা দেখুন)
+: nessun dato della cascata, la riaccendo	: ওয়াটারফল ডেটা নেই, আবার চালু করছি
+: nessun file assegnato (usa il pulsante File WAV…)	: কোনো ফাইল নির্ধারিত নয় (WAV ফাইল… বোতাম ব্যবহার করুন)
+: nessun router UPnP, porta non aperta	: কোনো UPnP রাউটার নেই, পোর্ট খোলা হয়নি
+: nessuna in questo momento. Scegli due porte qui sopra (per esempio 47001 e 47002) e inoltrale sul router verso 	: আপাতত কিছু নেই। উপরে দুটি পোর্ট বেছে নিন (যেমন 47001 ও 47002) এবং রাউটারে ফরোয়ার্ড করুন, দিকে 
+: nessuna porta aperta dopo 	: কোনো পোর্ট খোলেনি, পরে 
+: nome non risolto	: নাম সমাধান করা যায় না
+: non disponibile con questa radio (o non ancora letto)	: এই রেডিওতে উপলব্ধ নয় (বা এখনো পড়া হয়নি)
+: panadapter in rete non ancora disponibile	: নেটওয়ার্ক panadapter এখনো উপলব্ধ নয়
+: porta 	: পোর্ট 
+: porta esterna 	: বাহ্যিক পোর্ট 
+: porta TCP 	: TCP পোর্ট 
+: porta UDP 	: UDP পোর্ট 
+: propongo le mie porte	: আমার পোর্ট প্রস্তাব করছি
+: provo con 	: চেষ্টা করছি 
+: provo una sola porta (le altre sarebbero bloccate allo stesso modo)	: কেবল একটি পোর্ট চেষ্টা করছি (অন্যটিও একইভাবে ব্লক হবে)
+: riconosciuta come 	: শনাক্ত হয়েছে 
+: rilascia il PTT e riprova.	: PTT ছেড়ে আবার চেষ্টা করুন।
+: ripetitore o nodo mesh in modo router, decoder, router in cascata), 	: রিপিটার বা রাউটার মোডে mesh নোড, ডিকোডার, ধারাবাহিক রাউটার), 
+: ripetitore, nodo mesh, decoder o router in cascata), quindi le porte non sono state aperte sul router giusto.	: রিপিটার, mesh নোড, ডিকোডার বা ধারাবাহিক রাউটার), তাই পোর্ট সঠিক রাউটারে খোলেনি।
+: riprovo le porte	: পোর্ট আবার চেষ্টা করছি
+: router senza UPnP, provo la porta locale 	: UPnP ছাড়া রাউটার, লোকাল পোর্ট চেষ্টা করছি 
+: router senza UPnP, uso la porta del PC 	: UPnP ছাড়া রাউটার, কম্পিউটারের পোর্ট ব্যবহার করছি 
+: se il client non entra, si passa al ciclo delle porte con il collegamento inverso	: ক্লায়েন্ট না ঢুকলে উল্টো সংযোগসহ পোর্ট চক্রে যাই
+: serve UPnP, DMZ o un inoltro manuale sul router di questo PC, oppure i due PC sulla stessa rete	: এই কম্পিউটারের রাউটারে UPnP, DMZ বা ম্যানুয়াল ফরোয়ার্ডিং দরকার, অথবা দুটি কম্পিউটার একই নেটওয়ার্কে
+: stesso indirizzo 	: একই ঠিকানা 
+; le porte IPv6 vanno aperte a mano nel router (firewall IPv6)	; IPv6 পোর্ট রাউটারে হাতে খুলতে হবে (IPv6 ফায়ারওয়াল)
+a cono (mappatura stabile)	কোন (স্থিতিশীল ম্যাপিং)
+Abbina	জোড়া লাগান
+Abbina un altro server	আরেকটি সার্ভার জোড়া লাগান
+Abbina un altro server; quelli già abbinati restano nell'elenco	আরেকটি সার্ভার জোড়া লাগান; আগে জোড়া লাগানোগুলো তালিকায় থাকে
+Abbina un nuovo client	নতুন ক্লায়েন্ট জোড়া লাগান
+Abbinamento	জোড়া লাগানো
+ABBINAMENTO (una sola volta per server)\nIl server mostra un NUMERO DI 10 CIFRE (es. 482 913 0571), valido 10 minuti e una sola volta: il client lo scrive\ne preme «Abbina». Il numero non contiene l'indirizzo del server: il client lo riceve cifrato (AES-256-GCM) dal\nbroker MQTT, quindi per abbinare serve almeno un broker raggiungibile. Il calcolo della chiave dal numero è\nvolutamente lento (qualche secondo sul client) e cambia ogni 10 minuti: provare tutti i numeri non serve.\nLa finestra mostra il dialogo con i broker MQTT e con il server: ▶ inviato, ◀ ricevuto, ✗ errore, ✓ completato.\n«Copia registro» mette il testo negli appunti.\nSERVER ABBINATI (client): ogni server abbinato resta in un elenco con la sua chiave. Nel riquadro del server della\nfinestra principale si sceglie a quale collegarsi (uno solo per volta: scegliendone un altro il collegamento in\ncorso si chiude); «Abbina nuovo…» aggiunge un server. In Impostazioni › Abbinamento si rinomina o si toglie un\nserver.\nCLIENT ABBINATI (server): anche il server tiene un elenco di client, ognuno con la sua chiave; un abbinamento nuovo\nnon toglie gli altri. Si collega un client per volta: un secondo client trova «server occupato» con il nominativo\ndi chi opera e riprova da solo ogni 30 secondi. In Impostazioni › Abbinamento si rinomina un client o gli si\ntoglie l'accesso (chiave cancellata, scollegato subito se è collegato).\nCODICE FISSO DEL SERVER: opzione delle Impostazioni (disattivata all'installazione). Un codice di 12 cifre che vale\nfinché non lo cambi: chi lo riceve si abbina quando vuole, scrivendolo al posto del numero. Comodo ma meno sicuro\ndel numero temporaneo: dallo solo a persone fidate e cambialo se è circolato troppo. Cambiarlo non toglie\nl'accesso ai client già abbinati.\nINDIRIZZI CIFRATI: l'indirizzo IP del server passa solo cifrato sui broker MQTT (abbinamento e riconnessioni) e\nnei codici di riserva; i nomi dei canali MQTT sono impronte che non rivelano nulla.	জোড়া লাগানো (প্রতি সার্ভারে কেবল একবার)\nসার্ভার একটি 10 অঙ্কের সংখ্যা দেখায় (যেমন 482 913 0571), 10 মিনিট ও কেবল একবার বৈধ: ক্লায়েন্ট এটি টাইপ করে\nএবং «জোড়া লাগান» চাপে। সংখ্যায় সার্ভারের ঠিকানা থাকে না: ক্লায়েন্ট এটি এনক্রিপ্ট করা (AES-256-GCM) অবস্থায়\nMQTT broker থেকে পায়, তাই জোড়া লাগাতে অন্তত একটি পৌঁছানো যায় এমন broker দরকার। সংখ্যা থেকে কী গণনা\nইচ্ছাকৃতভাবে ধীর (ক্লায়েন্টে কয়েক সেকেন্ড) এবং প্রতি 10 মিনিটে বদলায়: সব সংখ্যা চেষ্টা করা বৃথা।\nউইন্ডো MQTT brokers ও সার্ভারের সাথে কথোপকথন দেখায়: ▶ পাঠানো, ◀ প্রাপ্ত, ✗ ত্রুটি, ✓ সম্পন্ন।\n«লগ কপি করুন» লেখা ক্লিপবোর্ডে রাখে।\nজোড়া লাগানো সার্ভার (ক্লায়েন্ট): প্রতিটি জোড়া লাগানো সার্ভার নিজের কী-সহ তালিকায় থাকে। প্রধান\nউইন্ডোর সার্ভার ঘরে বেছে নিন কোনটিতে সংযুক্ত হবেন (একবারে একটি: অন্যটি বাছলে\nবর্তমান সংযোগ বন্ধ হয়); «নতুন জোড়া…» সার্ভার যোগ করে। সেটিংস › জোড়া লাগানো-তে সার্ভারের নাম বদলান বা\nসরান।\nজোড়া লাগানো ক্লায়েন্ট (সার্ভার): সার্ভারেরও ক্লায়েন্টের তালিকা আছে, প্রত্যেকের নিজের কী; নতুন জোড়া\nঅন্যদের সরায় না। একবারে একটি ক্লায়েন্ট সংযুক্ত হয়: অন্য ক্লায়েন্ট পায় «সার্ভার ব্যস্ত», ব্যবহারকারীর\nকল সাইনসহ, এবং প্রতি 30 সেকেন্ডে নিজে আবার চেষ্টা করে। সেটিংস › জোড়া লাগানো-তে ক্লায়েন্টের নাম বদলান বা\nতার প্রবেশাধিকার প্রত্যাহার করুন (কী মুছে যায়, সংযুক্ত থাকলে সঙ্গে সঙ্গে বিচ্ছিন্ন)।\nসার্ভারের স্থায়ী কোড: সেটিংসে বিকল্প (ইনস্টলে বন্ধ)। 12 অঙ্কের কোড যা\nআপনি না বদলানো পর্যন্ত বৈধ: যার কাছে আছে সে সংখ্যার বদলে এটি টাইপ করে যখন খুশি জোড়া লাগায়। সুবিধাজনক, তবে অস্থায়ী\nসংখ্যার চেয়ে কম নিরাপদ: কেবল বিশ্বস্ত লোককে দিন এবং বেশি ছড়ালে বদলান। এটি বদলালে\nআগে জোড়া লাগানো ক্লায়েন্টের প্রবেশাধিকার যায় না।\nএনক্রিপ্ট করা ঠিকানা: সার্ভারের IP ঠিকানা কেবল এনক্রিপ্ট করা অবস্থায় MQTT brokers দিয়ে যায় (জোড়া লাগানো ও পুনঃসংযোগ) এবং\nব্যাকআপ কোডে; MQTT চ্যানেলের নাম ফিঙ্গারপ্রিন্ট যা কিছু প্রকাশ করে না।
+Abbinamento completato. Da ora il collegamento è automatico.	জোড়া লাগানো সম্পন্ন। এখন থেকে সংযোগ স্বয়ংক্রিয়।
+Abbinamento completato: il client è stato aggiunto all'elenco. Da ora il collegamento è automatico.	জোড়া লাগানো সম্পন্ন: ক্লায়েন্ট তালিকায় যোগ হয়েছে। এখন থেকে সংযোগ স্বয়ংক্রিয়।
+Abbinamento con l'altro PC	অন্য কম্পিউটারের সাথে জোড়া লাগানো
+abbinamento da 	জোড়া লাগানো, থেকে 
+ABBINAMENTO E REGISTRI	জোড়া লাগানো ও লগ
+Abbinamento in corso…	জোড়া লাগানো চলছে…
+Abbinamento non riuscito dopo il ciclo delle porte (vedi il registro).	পোর্ট চক্রের পর জোড়া লাগানো ব্যর্থ (লগ দেখুন)।
+abbinamento precedente	আগের জোড়া
+Abbina…	জোড়া লাগান…
+ACCESSO DAL BROWSER	ব্রাউজার থেকে প্রবেশ
+ACCESSO DAL BROWSER (SERVER)	ব্রাউজার থেকে প্রবেশ (সার্ভার)
+ACCESSO DAL BROWSER (server, dalla 0.3.1)\nImpostazioni › Accesso dal browser: il server serve una pagina HTTPS (porta 8443) per telefono, tablet e PC, senza\ninstallare niente. Si entra con il codice fisso del server: il codice non passa in rete (sfida e risposta).\nLa pagina «Trova il server» (Impostazioni › «Salva la pagina…», da tenere come file sul telefono o sul PC) chiede\nl'indirizzo ai broker MQTT con il codice fisso: arriva cifrato insieme all'impronta del certificato. Prova prima\nla VPN, poi la rete di casa, poi l'IP pubblico. Da fuori casa serve una VPN (Tailscale, WireGuard…) o la porta\naperta sul router; dietro CGNAT solo la VPN. La prima volta il browser avvisa del certificato fatto dal server:\nsi confronta l'impronta e si accetta (iPhone: si installa il certificato come profilo). Il browser compare\nnell'elenco dei client come «Browser»: lì si sceglie se può trasmettere. Un operatore per volta, come sempre.	ব্রাউজার থেকে প্রবেশ (সার্ভার, 0.3.1 থেকে)\nসেটিংস › ব্রাউজার থেকে প্রবেশ: সার্ভার ফোন, ট্যাবলেট ও কম্পিউটারের জন্য HTTPS পৃষ্ঠা (পোর্ট 8443) দেয়, কিছু\nইনস্টল না করেই। সার্ভারের স্থায়ী কোড দিয়ে ঢুকুন: কোড নেটওয়ার্কে যায় না (চ্যালেঞ্জ ও উত্তর)।\n«সার্ভার খুঁজুন» পৃষ্ঠা (সেটিংস › «পৃষ্ঠা সংরক্ষণ…», ফোন বা কম্পিউটারে ফাইল হিসেবে রাখা) স্থায়ী কোড দিয়ে\nMQTT brokers-এর কাছে ঠিকানা চায়: এটি সার্টিফিকেটের ফিঙ্গারপ্রিন্টসহ এনক্রিপ্ট হয়ে আসে। এটি আগে\nVPN চেষ্টা করে, তারপর বাড়ির নেটওয়ার্ক, তারপর পাবলিক IP। বাড়ির বাইরে VPN (Tailscale, WireGuard…) বা পোর্ট\nরাউটারে খোলা দরকার; CGNAT-এর পেছনে কেবল VPN। প্রথমবার ব্রাউজার সার্ভারের তৈরি সার্টিফিকেট নিয়ে সতর্ক করে:\nফিঙ্গারপ্রিন্ট মিলিয়ে গ্রহণ করুন (iPhone: সার্টিফিকেট প্রোফাইল হিসেবে ইনস্টল করুন)। ব্রাউজার\nক্লায়েন্ট তালিকায় «ব্রাউজার» নামে আসে: সেখানে বেছে নিন এটি ট্রান্সমিট করতে পারবে কিনা। একবারে একজন অপারেটর, যথারীতি।
+Accesso dal browser: pagina web HTTPS della stazione (si entra con il codice fisso)	ব্রাউজার থেকে প্রবেশ: স্টেশনের HTTPS ওয়েব পৃষ্ঠা (স্থায়ী কোড দিয়ে প্রবেশ)
+accesso rifiutato (nome utente o password): riprovo	প্রবেশ প্রত্যাখ্যাত (ব্যবহারকারীর নাম বা পাসওয়ার্ড): আবার চেষ্টা
+accesso rifiutato dalla radio (sessione precedente ancora aperta?): mi ricollego	রেডিও প্রবেশ প্রত্যাখ্যান করেছে (আগের সেশন এখনো খোলা?): আবার সংযুক্ত হচ্ছি
+accesso rifiutato, riprovo come 	প্রবেশ প্রত্যাখ্যাত, আবার চেষ্টা হিসেবে 
+accesso riuscito	প্রবেশ অনুমোদিত
+Accetta nuovi client con il codice fisso del server	সার্ভারের স্থায়ী কোড দিয়ে নতুন ক্লায়েন্ট গ্রহণ করুন
+AGC: veloce, medio, lento	AGC: দ্রুত, মাঝারি, ধীর
+Aggiorna adesso	এখন আপডেট করুন
+AGGIORNAMENTI AUTOMATICI (dalla 0.3.2)\nSe la release è più nuova, il programma scarica il pacchetto adatto a questo PC, ne controlla dimensione e impronta\nSHA-256 e si riavvia nella versione nuova, solo quando non c'è una sessione in corso e non si trasmette: con la\nsessione aperta la versione nuova resta pronta e si installa appena finisce. Il server riparte da solo con le stesse\nimpostazioni; impostazioni, chiavi, abbinamenti e registri non si toccano.\nSi aggiornano da soli: Setup e zip di Windows, tar.gz portatili (Linux, Raspberry Pi, Alpine), AppImage,\nIP-TRX-CTRL.app sul Mac (in Applicazioni o in un'altra cartella scrivibile).\nNON si aggiornano da soli i pacchetti di sistema .deb, .rpm, Arch e Slackware (installati da root in /opt): compare\nsolo la riga della versione nuova; si installa il pacchetto nuovo con lo stesso comando della prima volta.\nCon gli aggiornamenti automatici spenti (Impostazioni › Finestra principale) resta la riga in alto con «Aggiorna\nadesso». La 0.3.0 e la 0.3.1 non si aggiornano da sole: la 0.3.2 si installa a mano una volta.	স্বয়ংক্রিয় আপডেট (0.3.2 থেকে)\nসংস্করণ নতুন হলে প্রোগ্রাম এই কম্পিউটারের উপযোগী প্যাকেজ ডাউনলোড করে, আকার ও SHA-256\nফিঙ্গারপ্রিন্ট যাচাই করে এবং কোনো সেশন না চললে ও ট্রান্সমিশন না হলেই নতুন সংস্করণে আবার চালু হয়:\nখোলা সেশন থাকলে নতুন সংস্করণ প্রস্তুত অপেক্ষা করে এবং সেশন শেষ হলেই ইনস্টল হয়। সার্ভার একই\nসেটিংস নিয়ে নিজে আবার চালু হয়; সেটিংস, কী, জোড়া ও লগ অপরিবর্তিত থাকে।\nনিজে আপডেট হয়: Windows Setup ও zip, পোর্টেবল tar.gz (Linux, Raspberry Pi, Alpine), AppImage,\nMac-এ IP-TRX-CTRL.app (অ্যাপ্লিকেশন বা অন্য লেখার যোগ্য ফোল্ডারে)।\nনিজে আপডেট হয় না: সিস্টেম প্যাকেজ .deb, .rpm, Arch ও Slackware (root দ্বারা /opt-এ ইনস্টল): কেবল\nনতুন সংস্করণের লাইন দেখায়; নতুন প্যাকেজ প্রথমবারের একই কমান্ডে ইনস্টল হয়।\nস্বয়ংক্রিয় আপডেট বন্ধ থাকলে (সেটিংস › প্রধান উইন্ডো) লাইনটি উপরে «এখন আপডেট\nকরুন»-সহ থাকে। 0.3.0 ও 0.3.1 নিজে আপডেট হয় না: 0.3.2 একবার হাতে ইনস্টল করতে হয়।
+Aggiornamenti automatici non disponibili su questo PC: 	এই কম্পিউটারে স্বয়ংক্রিয় আপডেট উপলব্ধ নয়: 
+Aggiornamenti automatici: scarica e installa da solo la versione nuova e riavvia il programma, solo quando non c'è una sessione in corso e non si trasmette	স্বয়ংক্রিয় আপডেট: নতুন সংস্করণ নিজে ডাউনলোড ও ইনস্টল করে এবং কোনো সেশন না চললে ও ট্রান্সমিশন না হলেই প্রোগ্রাম আবার চালু করে
+aggiornamento	আপডেট
+Aggiornamento a 	আপডেট, দিকে 
+alcune porte risultavano raggiungibili ma la connessione non è riuscita: controlla il firewall di Windows su entrambi i PC	কিছু পোর্ট পৌঁছানো যাচ্ছিল কিন্তু সংযোগ ব্যর্থ: দুটি কম্পিউটারেই Windows ফায়ারওয়াল দেখুন
+All'UPnP non risponde il router che porta a internet ma un altro apparecchio della rete (	UPnP-তে ইন্টারনেটের রাউটার নয়, নেটওয়ার্কের অন্য একটি ডিভাইস সাড়া দেয় (
+All'UPnP risponde un altro apparecchio della rete (	নেটওয়ার্কের অন্য একটি ডিভাইস UPnP-তে সাড়া দেয় (
+ALSA non disponibile: 	ALSA উপলব্ধ নয়: 
+ALSA: formato 8 kHz non accettato da 	ALSA: 8 kHz ফরম্যাট গ্রহণ করেনি 
+ALSA: impossibile aprire 	ALSA: খোলা যায় না 
+Altoparlante (dalla radio)	স্পিকার (রেডিও থেকে)
+Altri client e pagine web possono collegarsi in solo ascolto mentre un operatore usa la radio (fino a 8)	অপারেটর রেডিও ব্যবহার করার সময় অন্য ক্লায়েন্ট ও ওয়েব পৃষ্ঠা শুধু শোনার জন্য সংযুক্ত হতে পারে (8 পর্যন্ত)
+amministratore	প্রশাসক
+Anche con la barra spaziatrice	স্পেস বার দিয়েও
+Annulla	বাতিল
+Apertura porte sul router…	রাউটারে পোর্ট খুলুন…
+Apri cartella dati	ডেটা ফোল্ডার খুলুন
+Apri il filtro della radio in CW	CW-তে রেডিওর ফিল্টার খুলুন
+Apri la pagina	পৃষ্ঠা খুলুন
+Apri la pagina delle segnalazioni	রিপোর্ট পৃষ্ঠা খুলুন
+Apri la porta anche sul router (UPnP): accesso da internet senza VPN	পোর্টটি রাউটারেও খুলুন (UPnP): VPN ছাড়া ইন্টারনেট থেকে প্রবেশ
+Ascolto F	শুনুন F
+Attenuatore: ogni clic passa al valore successivo che la radio accetta, poi spento	অ্যাটেনুয়েটর: প্রতি ক্লিকে রেডিওর গ্রহণযোগ্য পরের মান, তারপর বন্ধ
+Attiva il TCI nel programma della radio (ExpertSDR: Opzioni › TCI, porta 40001 di serie; Thetis: Setup › Network › TCI). Dal TCI arrivano frequenze, modo, split, potenza, S-meter, potenza in uscita e ROS; il PTT «CAT» diventa il PTT TCI. Con l'audio TCI l'audio di ricezione e trasmissione passa dal WebSocket, senza schede né cavi.	রেডিওর প্রোগ্রামে TCI চালু করুন (ExpertSDR: Options › TCI, ডিফল্ট পোর্ট 40001; Thetis: Setup › Network › TCI)। TCI দিয়ে ফ্রিকোয়েন্সি, মোড, split, পাওয়ার, S-meter, আউটপুট পাওয়ার ও SWR আসে; PTT «CAT» হয়ে যায় TCI PTT। TCI অডিওসহ গ্রহণ ও প্রেরণের আওয়াজ WebSocket দিয়ে যায়, সাউন্ড কার্ড বা কেবল ছাড়া।
+Attiva il VOX: il PTT parte da solo quando parli e si rilascia dopo la tenuta. Resta attivo finché non lo spegni; alla riapertura del programma è spento. Usa la cuffia. Soglia e tenuta in Impostazioni.	VOX চালু করুন: কথা বললে PTT নিজে চালু হয় এবং হোল্ড সময় পরে ছাড়ে। আপনি বন্ধ না করা পর্যন্ত চালু থাকে; প্রোগ্রাম আবার খুললে বন্ধ থাকে। হেডফোন ব্যবহার করুন। সীমা ও হোল্ড সেটিংসে।
+Attiva UPnP almeno su uno dei due router (meglio su tutti e due), controlla che il server sia acceso, poi riavvia il programma. Ogni giro è scritto nel registro sessioni.log (Impostazioni › Apri cartella dati). Guida: Aiuto › Porte e collegamento.	দুটি রাউটারের অন্তত একটিতে UPnP চালু করুন (দুটিতেই ভালো), সার্ভার চালু আছে কিনা দেখুন, তারপর প্রোগ্রাম আবার চালু করুন। প্রতিটি রাউন্ড sessioni.log লগে লেখা হয় (সেটিংস › ডেটা ফোল্ডার খুলুন)। গাইড: সাহায্য › পোর্ট ও সংযোগ।
+attivo	সক্রিয়
+Attivo sulla porta 	সক্রিয় পোর্টে 
+AUDIO\nSempre 8 kHz, 16 bit mono, cifrato AES-256-GCM.	অডিও\nসব সময় 8 kHz, 16 বিট মোনো, AES-256-GCM দিয়ে এনক্রিপ্ট করা।
+Audio (TCP e UDP)	অডিও (TCP ও UDP)
+Audio dal client · verso la radio	ক্লায়েন্ট থেকে অডিও · রেডিওর দিকে
+Audio dal programma (il programma lo usa come USCITA)	প্রোগ্রাম থেকে অডিও (প্রোগ্রাম এটিকে আউটপুট হিসেবে ব্যবহার করে)
+Audio della radio via TCI (niente schede audio né cavi virtuali sul server)	TCI দিয়ে রেডিও অডিও (সার্ভারে সাউন্ড কার্ড বা ভার্চুয়াল কেবল ছাড়া)
+Audio della radio · verso il client	রেডিও অডিও · ক্লায়েন্টের দিকে
+AUDIO OPUS (dalla 0.3.6)\nTra due programmi 0.3.6 o successivi l'audio viaggia compresso con Opus (16 kbit/s, voce a 8 kHz) invece che PCM:\nmeno banda, correzione degli errori (FEC) e riempimento dei buchi quando un pacchetto si perde. Con versioni\nprecedenti e con la pagina web resta PCM a 8 kHz; non c'è niente da impostare.	OPUS অডিও (0.3.6 থেকে)\n0.3.6 বা নতুন দুটি প্রোগ্রামের মধ্যে আওয়াজ PCM-এর বদলে Opus দিয়ে সংকুচিত হয়ে যায় (16 kbit/s, 8 kHz-এ কণ্ঠ):\nকম ব্যান্ডউইথ, ত্রুটি সংশোধন (FEC) এবং প্যাকেট হারালে ফাঁক পূরণ। পুরোনো\nসংস্করণ ও ওয়েব পৃষ্ঠার সাথে 8 kHz-এ PCM থাকে; সেট করার কিছু নেই।
+Audio verso il programma (il programma lo usa come INGRESSO)	প্রোগ্রামের দিকে অডিও (প্রোগ্রাম এটিকে ইনপুট হিসেবে ব্যবহার করে)
+AUDIO · 8 kHz, 16 bit mono · modalità condivisa	অডিও · 8 kHz, 16 বিট মোনো · শেয়ার্ড মোড
+automatico	স্বয়ংক্রিয়
+Avvio…	শুরু হচ্ছে…
+Avviso da ROS	SWR সতর্কতা
+BANDE, PASSO E MEMORIE (dalla 0.3.0)\nBande da 160 m a 70 cm: un clic porta all'ultima frequenza usata su quella banda. Passo di sintonia da 1 Hz a\n25 kHz con ◀ ▶ (anche la rotella sopra i pulsanti). Memorie: «Salva…» le mette in questo PC oppure sul server,\ncomuni a tutti i client; «Vai» (o doppio clic) le richiama.	ব্যান্ড, ধাপ ও মেমোরি (0.3.0 থেকে)\n160 m থেকে 70 cm পর্যন্ত ব্যান্ড: এক ক্লিকে ব্যান্ডে শেষ ব্যবহৃত ফ্রিকোয়েন্সিতে যায়। টিউনিং ধাপ 1 Hz থেকে\n25 kHz পর্যন্ত ◀ ▶ দিয়ে (বোতামের উপর মাউস হুইলও)। মেমোরি: «সংরক্ষণ…» এগুলো এই কম্পিউটারে বা সার্ভারে রাখে,\nসব ক্লায়েন্টের মধ্যে শেয়ার্ড; «যান» (বা ডাবল ক্লিক) এগুলো ফিরিয়ে আনে।
+Benvenuto in IP-TRX-CTRL	IP-TRX-CTRL-এ স্বাগতম
+Blocco da ROS	SWR ব্লক
+Blu	নীল
+blu	নীল
+Boost oltre soglia %	সীমার উপরে গেইন %
+Brevi note tra chi opera e chi ascolta (anche dalla pagina web): «sono sui 40 m in FT8 fino alle 16:30», «dopo il net posso prenderla io?». Restano sul server per un'ora.	যিনি কাজ করছেন আর যিনি শুনছেন তাঁদের মধ্যে ছোট নোট (ওয়েব পৃষ্ঠা থেকেও): «আমি 16:30 পর্যন্ত 40 m FT8-এ আছি», «রাউন্ডের পর নেব?»। এগুলো সার্ভারে এক ঘণ্টা থাকে।
+Broker MQTT (uno per riga, host:porta)	MQTT brokers (প্রতি লাইনে একটি, host:port)
+c'è un operatore alla radio (trasmissione remota bloccata ancora 	রেডিওর কাছে একজন অপারেটর আছেন (দূরবর্তী ট্রান্সমিশন এখনো ব্লক 
+C'è una sessione in corso: aggiornando, il programma si riavvia e il collegamento si interrompe per qualche secondo. Aggiorno adesso?	সেশন চলছে: আপডেটে প্রোগ্রাম আবার চালু হবে এবং সংযোগ কয়েক সেকেন্ডের জন্য কেটে যাবে। এখন আপডেট করবেন?
+Cambia codice	কোড বদলান
+cambio scheda…	সাউন্ড কার্ড বদলান…
+Cartella	গাইড
+CAT (keyer della radio, send_morse)	CAT (রেডিওর কিয়ার, send_morse)
+CAT del server non disponibile	সার্ভারের CAT উপলব্ধ নয়
+CAT non risponde: 	CAT সাড়া দেয় না: 
+CAT ok · rigctld	CAT ঠিক · rigctld
+CAT ok · TCI	CAT ঠিক · TCI
+CAT VIA TCI (ExpertSDR, Thetis e altri SDR)\nImpostazioni › Radio (server) › Collegamento CAT: «TCI», con indirizzo e porta del programma della radio (di serie\n127.0.0.1 e 40001). Frequenze, modo, split, potenza, S-meter, potenza in uscita e ROS arrivano dal TCI; il PTT\n«CAT» diventa il PTT TCI e il testo CW parte con il keyer del programma della radio. Con «Audio della radio via\nTCI» anche l'audio di ricezione e trasmissione passa dal TCI: niente schede audio né cavi virtuali sul server.\nI programmi digitali del client funzionano come con Hamlib. Il pitch CW non arriva dal TCI: va regolato uguale\nnel programma e nella radio.\nFonti usate per il protocollo (confrontate tra loro; dove non concordano il programma legge i dati di ogni blocco):\n- Hamlib TCI Audio Sidechannel Protocol: intestazione audio di 64 byte, formati, TX_CHRONO\n  https://raw.githubusercontent.com/jfrancis42/hamlib-tci-sidecar/HEAD/PROTOCOL.md\n- JTDX, interfaccia TCI: tipi di flusso e comandi vfo, modulation, trx, split_enable, drive\n  https://deepwiki.com/jtdx-project/jtdx/4.1-tci-transceiver-interface\n- PE5JW, panoramica del protocollo TCI: comandi audio, sensori (rx_smeter, tx_sensors) e differenze tra programmi\n  https://github.com/pe5jw/tci-protocol-overview	TCI দিয়ে CAT (ExpertSDR, Thetis ও অন্যান্য SDR)\nসেটিংস › রেডিও (সার্ভার) › CAT সংযোগ: «TCI», রেডিওর প্রোগ্রামের ঠিকানা ও পোর্টসহ (ডিফল্ট\n127.0.0.1 ও 40001)। TCI দিয়ে ফ্রিকোয়েন্সি, মোড, split, পাওয়ার, S-meter, আউটপুট পাওয়ার ও SWR আসে; PTT\n«CAT» হয়ে যায় TCI PTT এবং CW লেখা রেডিওর প্রোগ্রামের কিয়ার দিয়ে বের হয়। «TCI দিয়ে রেডিও\nঅডিও»-সহ গ্রহণ ও প্রেরণের আওয়াজও TCI দিয়ে যায়: সার্ভারে সাউন্ড কার্ড বা ভার্চুয়াল কেবল নেই।\nক্লায়েন্টের ডিজিটাল প্রোগ্রাম Hamlib-এর মতো কাজ করে। CW টোন TCI দিয়ে আসে না: এটি প্রোগ্রাম ও\nরেডিওতে একই সেট করুন।\nপ্রোটোকলের উৎস (পরস্পর তুলনা করা; যেখানে আলাদা, প্রোগ্রাম প্রতিটি ব্লকে ডেটা পড়ে):\n- Hamlib TCI Audio Sidechannel Protocol: 64 বাইট অডিও হেডার, ফরম্যাট, TX_CHRONO\n  https://raw.githubusercontent.com/jfrancis42/hamlib-tci-sidecar/HEAD/PROTOCOL.md\n- JTDX, TCI ইন্টারফেস: স্ট্রিমের ধরন ও কমান্ড vfo, modulation, trx, split_enable, drive\n  https://deepwiki.com/jtdx-project/jtdx/4.1-tci-transceiver-interface\n- PE5JW, TCI প্রোটোকলের সারসংক্ষেপ: অডিও কমান্ড, সেন্সর (rx_smeter, tx_sensors) ও প্রোগ্রামের পার্থক্য\n  https://github.com/pe5jw/tci-protocol-overview
+CAVI creato il cavo virtuale 	কেবল: ভার্চুয়াল কেবল তৈরি হয়েছে 
+cavi IP-TRX-CTRL RX (il programma ascolta da «Monitor of IP-TRX-CTRL RX») e TX (il programma trasmette su «IP-TRX-CTRL TX»)	কেবল IP-TRX-CTRL RX (প্রোগ্রাম «Monitor of IP-TRX-CTRL RX» থেকে শোনে) ও TX (প্রোগ্রাম «IP-TRX-CTRL TX»-এ ট্রান্সমিট করে)
+CAVI pactl non disponibile: 	কেবল: pactl উপলব্ধ নয়: 
+Cerco il server…	সার্ভার খুঁজছি…
+CGNAT o doppio NAT	CGNAT বা ডবল NAT
+Chi ascolta sente anche l'operatore che trasmette (utile per i net; non nei modi dati e in CW)	যিনি শুনছেন তিনি ট্রান্সমিট করা অপারেটরকেও শোনেন (রাউন্ডে উপকারী; ডিজিটাল মোড ও CW-তে নয়)
+Chiaro	হালকা
+chiaro	হালকা
+Chiedi al router di aprire le porte IPv6 con PCP (RFC 6887)	রাউটারকে PCP দিয়ে IPv6 পোর্ট খুলতে বলুন (RFC 6887)
+Chiudi	বন্ধ করুন
+Chiudi le Impostazioni: si apre la finestra con il numero di abbinamento per il nuovo client. I client già abbinati restano.	সেটিংস বন্ধ করুন: নতুন ক্লায়েন্টের জোড়া লাগানোর সংখ্যার উইন্ডো খোলে। আগে জোড়া লাগানো ক্লায়েন্ট থাকে।
+Chiudi le Impostazioni: si apre la finestra per il numero del nuovo server.	সেটিংস বন্ধ করুন: নতুন সার্ভারের সংখ্যার উইন্ডো খোলে।
+Ci sono altre schede di rete attive (	অন্য সক্রিয় নেটওয়ার্ক কার্ড আছে (
+Ciclo delle porte: giro 	পোর্ট চক্র: রাউন্ড 
+Classico	ক্লাসিক
+Clic = sintonia sul punto · rotella = un passo di sintonia · linea rossa = frequenza di ricezione, fascia chiara = filtro	ক্লিক = সেখানে টিউন · হুইল = এক টিউনিং ধাপ · লাল রেখা = গ্রহণ ফ্রিকোয়েন্সি, হালকা পট্টি = ফিল্টার
+Clic su un segnale nel campo del pitch = pitch su quel segnale · fuori dal pitch = finestra di decodifica in più · F1..F8 mandano le macro CW anche da questa scheda	টোন এলাকায় সিগন্যালে ক্লিক = সেই সিগন্যালে টোন · টোনের বাইরে = অতিরিক্ত ডিকোড উইন্ডো · F1..F8 এই ট্যাব থেকেও CW ম্যাক্রো পাঠায়
+CLIENT\ncomando la radio da remoto	ক্লায়েন্ট\nআমি দূর থেকে রেডিও নিয়ন্ত্রণ করি
+CLIENT (OPERATORE REMOTO)	ক্লায়েন্ট (দূরবর্তী অপারেটর)
+Client (operatore remoto)	ক্লায়েন্ট (দূরবর্তী অপারেটর)
+Client abbinati (ognuno con la sua chiave; si collega uno per volta, gli altri trovano il server occupato)	জোড়া লাগানো ক্লায়েন্ট (প্রত্যেকের নিজের কী; একবারে একজন সংযুক্ত হয়, বাকিরা সার্ভার ব্যস্ত পায়)
+CLIENT DIRETTO\nradio in rete (Icom, Kenwood), senza server	সরাসরি ক্লায়েন্ট\nনেটওয়ার্কে রেডিও (Icom, Kenwood), সার্ভার ছাড়া
+Client diretto (radio Icom o Kenwood in rete, senza server)	সরাসরি ক্লায়েন্ট (নেটওয়ার্কে Icom বা Kenwood রেডিও, সার্ভার ছাড়া)
+Client diretto: dopo il riavvio apri le Impostazioni e scrivi indirizzo, utente e password della radio Icom nel riquadro «Radio Icom in rete».	সরাসরি ক্লায়েন্ট: পুনরায় চালুর পর সেটিংস খুলুন এবং «নেটওয়ার্কে Icom রেডিও» ঘরে Icom রেডিওর ঠিকানা, ব্যবহারকারী ও পাসওয়ার্ড লিখুন।
+codice 	কোড 
+Codice accettato, mi collego…	কোড গৃহীত, সংযুক্ত হচ্ছি…
+Codice di abbinamento errato.	ভুল জোড়া লাগানোর কোড।
+Codice di riserva: il punto d'incontro non risponde, dettalo al client	ব্যাকআপ কোড: মিলনস্থল সাড়া দিচ্ছে না, এটি ক্লায়েন্টকে পড়ে শোনান
+codice fisso	স্থায়ী কোড
+Codice fisso del server, sempre valido: 	সার্ভারের স্থায়ী কোড, সব সময় বৈধ: 
+Codice non valido: controlla di averlo scritto bene.	অবৈধ কোড: ঠিকমতো টাইপ করেছেন কিনা দেখুন।
+Codice sbagliato.	ভুল কোড।
+Collegamento	সংযোগ
+collegamento a 	সংযোগ, সাথে 
+Collegamento CAT	CAT সংযোগ
+collegamento chiuso durante lo scambio	আদান-প্রদানের সময় সংযোগ বন্ধ হয়েছে
+collegamento diretto	সরাসরি সংযোগ
+Collegamento diretto IPv6 quando entrambi i PC hanno IPv6 (passa anche il CGNAT)	দুটি কম্পিউটারের IPv6 থাকলে সরাসরি IPv6 সংযোগ (CGNAT দিয়েও যায়)
+Collegamento interrotto, riconnessione…	সংযোগ হারিয়েছে, আবার সংযুক্ত হচ্ছি…
+Collegato	সংযুক্ত
+collegato a 	সংযুক্ত: 
+collegato al TS-890S 	TS-890S-এ সংযুক্ত 
+Collegato alla radio (diretto)	রেডিওতে সংযুক্ত (সরাসরি)
+Collegato da	সংযুক্ত, এখান থেকে:
+Colori	রং
+COMANDI DELLA RADIO (dalla 0.3.0)\nNR, NB, NOTCH (notch automatico ANF), COMP (compressore della radio): acceso/spento. ATT e PRE: ogni clic passa al\nvalore successivo che la radio accetta, poi spento. AGC: veloce, medio, lento. SQL: squelch 0-100 %. Strumenti\nALC e Po accanto al ROS. Sono comandi standard di Hamlib: un pulsante grigio = la radio non lo fornisce.\nCon il CAT via TCI funzionano NR, NB, NOTCH e SQL.	রেডিও কমান্ড (0.3.0 থেকে)\nNR, NB, NOTCH (স্বয়ংক্রিয় notch ANF), COMP (রেডিওর কম্প্রেসর): চালু/বন্ধ। ATT ও PRE: প্রতি ক্লিকে\nরেডিওর গ্রহণযোগ্য পরের মান, তারপর বন্ধ। AGC: দ্রুত, মাঝারি, ধীর। SQL: squelch 0-100 %। মিটার\nALC ও Po, SWR-এর পাশে। এগুলো মানক Hamlib কমান্ড: ধূসর বোতাম = রেডিও এটি দেয় না।\nTCI দিয়ে CAT-এ NR, NB, NOTCH ও SQL কাজ করে।
+Comandi della radio (NR, NB, Notch, ATT, preamplificatore, AGC, compressore, squelch)	রেডিও কমান্ড (NR, NB, Notch, ATT, প্রিঅ্যাম্প, AGC, কম্প্রেসর, squelch)
+Comando non riuscito: 	কমান্ড ব্যর্থ: 
+Compressore 	কম্প্রেসর 
+Compressore del microfono della radio (COMP)	রেডিওর মাইক্রোফোন কম্প্রেসর (COMP)
+Compressore del microfono della radio (Hamlib COMP)	রেডিওর মাইক্রোফোন কম্প্রেসর (Hamlib COMP)
+Compressore off	কম্প্রেসর বন্ধ
+Con IPv6 non c'è NAT: il server ascolta anche sul suo indirizzo IPv6 con le stesse porte e il client prova prima quello. Se il router non ha PCP, le due porte vanno permesse nel firewall IPv6 del router per questo PC; altrimenti si resta su IPv4 senza perdere tempo.	IPv6-এ NAT নেই: সার্ভার নিজের IPv6 ঠিকানাতেও একই পোর্টে শোনে এবং ক্লায়েন্ট আগে সেটি চেষ্টা করে। রাউটারে PCP না থাকলে এই কম্পিউটারের জন্য দুটি পোর্ট রাউটারের IPv6 ফায়ারওয়ালে অনুমতি দিতে হবে; নইলে IPv4 থাকে, সময় নষ্ট ছাড়াই।
+Conferma di amministratore annullata: la regola del firewall non è stata aggiunta.	প্রশাসকের নিশ্চিতকরণ বাতিল: ফায়ারওয়াল নিয়ম যোগ হয়নি।
+connessione rifiutata (nessun programma in ascolto su quella porta)	সংযোগ প্রত্যাখ্যাত (সেই পোর্টে কোনো প্রোগ্রাম শুনছে না)
+Connetti	সংযুক্ত করুন
+Consenti nel firewall di Windows	Windows ফায়ারওয়ালে অনুমতি দিন
+Continua	চালিয়ে যান
+Contrasto	কনট্রাস্ট
+Controlla se su GitHub c'è una versione nuova (all'avvio e ogni 6 ore)	GitHub-এ নতুন সংস্করণ দেখুন (শুরুতে ও প্রতি 6 ঘণ্টায়)
+Controllo (TCP)	নিয়ন্ত্রণ (TCP)
+Copia codice	কোড কপি করুন
+Copia l'elenco	তালিকা কপি করুন
+Copia nominativo	কল সাইন কপি করুন
+Copia numero	সংখ্যা কপি করুন
+Copia registro	লগ কপি করুন
+Corrispondente	প্রতিপক্ষ স্টেশন
+Cosa è successo, quando, cosa ti aspettavi (facoltativo)	কী ঘটেছে, কখন, আপনি কী আশা করেছিলেন (ঐচ্ছিক)
+CTS (contatto con RTS)	CTS (RTS-এর সাথে সংযোগ)
+CW KEYER · 8 macro di testo	CW কী · 8টি লেখা ম্যাক্রো
+CW non trasmesso: 	CW পাঠানো হয়নি: 
+CW · cascata e decodifica	CW · ওয়াটারফল ও ডিকোডিং
+Da fuori casa questo server non è raggiungibile	এই সার্ভার বাড়ির বাইরে থেকে পৌঁছানো যায় না
+Dal browser di telefono, tablet o PC, senza installare niente. La pagina «Trova il server» (si salva qui sotto e si tiene come file) chiede l'indirizzo ai broker MQTT con il codice fisso: arriva cifrato. Da fuori casa il browser raggiunge il server con una VPN (Tailscale, WireGuard…) o con la porta aperta sul router; dietro CGNAT solo con la VPN. La prima volta il browser avvisa del certificato: si confronta l'impronta e si accetta. Sulla rete di casa la pagina si scarica anche da https://<indirizzo del server>:<porta>/trova-server.html.	ফোন, ট্যাবলেট বা কম্পিউটারের ব্রাউজার থেকে, কিছু ইনস্টল না করেই। «সার্ভার খুঁজুন» পৃষ্ঠা (নিচে সংরক্ষণ করে ফাইল হিসেবে রাখা) স্থায়ী কোড দিয়ে MQTT brokers-এর কাছে ঠিকানা চায়: এটি এনক্রিপ্ট হয়ে আসে। বাড়ির বাইরে ব্রাউজার VPN (Tailscale, WireGuard…) দিয়ে বা রাউটারে খোলা পোর্ট দিয়ে সার্ভারে পৌঁছায়; CGNAT-এর পেছনে কেবল VPN দিয়ে। প্রথমবার ব্রাউজার সার্টিফিকেট নিয়ে সতর্ক করে: ফিঙ্গারপ্রিন্ট মিলিয়ে গ্রহণ করুন। বাড়ির নেটওয়ার্কে পৃষ্ঠাটি https://<সার্ভারের ঠিকানা>:<পোর্ট>/trova-server.html থেকেও ডাউনলোড করা যায়।
+dal client	ক্লায়েন্ট থেকে
+dal server	সার্ভার থেকে
+Dalla pagina web non si scambiano i ruoli.	ওয়েব পৃষ্ঠা থেকে ভূমিকা বদলানো যায় না।
+dBFS · tenuta	dBFS · হোল্ড
+DCD (contatto con DTR)	DCD (DTR-এর সাথে সংযোগ)
+Decodifica	ডিকোডিং
+Decodifica · 	ডিকোডিং · 
+DeepCW (rete neurale)	DeepCW (নিউরাল নেটওয়ার্ক)
+DeepCW non disponibile: 	DeepCW উপলব্ধ নয়: 
+DeepCW: rete neurale (modello di deepcw-engine, basato su DeepCW di VE3NEA), legge il CW anche sotto il rumore; la larghezza diventa il campo della sintonia fine automatica. Classico: il decodificatore a soglia delle versioni precedenti (usa velocità e soglia).	DeepCW: নিউরাল নেটওয়ার্ক (deepcw-engine-এর মডেল, VE3NEA-র DeepCW ভিত্তিক), গোলমালের নিচেও CW পড়ে; প্রস্থ স্বয়ংক্রিয় সূক্ষ্ম টিউনিংয়ের পরিসর হয়ে যায়। ক্লাসিক: আগের সংস্করণের সীমাভিত্তিক ডিকোডার (গতি ও সীমা ব্যবহার করে)।
+del server	সার্ভারের
+Destinazione: radio remota, tramite il server (come in locale)	গন্তব্য: দূরবর্তী রেডিও, সার্ভারের মাধ্যমে (স্থানীয়ভাবের মতো)
+Detta questo numero a chi usa il client. Vale 10 minuti e una sola volta; non contiene l'indirizzo del server, che il client riceve cifrato. Dopo l'abbinamento chiavi, porte e riconnessioni sono automatiche.	এই সংখ্যাটি ক্লায়েন্ট ব্যবহারকারীকে পড়ে শোনান। এটি 10 মিনিট ও কেবল একবার বৈধ; এতে সার্ভারের ঠিকানা নেই, যা ক্লায়েন্ট এনক্রিপ্ট করা অবস্থায় পায়। জোড়া লাগানোর পর কী, পোর্ট ও পুনঃসংযোগ স্বয়ংক্রিয়।
+DIALOGO CON IL SERVER MQTT	MQTT সার্ভারের সাথে কথোপকথন
+Dichiaro che userò il programma per attività radioamatoriale, nel rispetto della mia licenza.	আমি ঘোষণা করছি যে আমার লাইসেন্স অনুযায়ী অ্যামেচার রেডিও কার্যক্রমের জন্য প্রোগ্রামটি ব্যবহার করি।
+DIGITALE 	ডিজিটাল 
+DIGITALE audio avviato con pacat/parec	ডিজিটাল অডিও pacat/parec দিয়ে শুরু
+DIGITALE audio avviato: 	ডিজিটাল অডিও শুরু: 
+DIRETTO	সরাসরি
+disattivato	নিষ্ক্রিয়
+Disattivi la protezione ROS? Con il ROS alto la radio continuerà a trasmettere e lo stadio finale potrebbe danneggiarsi.	SWR সুরক্ষা বন্ধ করবেন? উচ্চ SWR-এ রেডিও ট্রান্সমিট করতে থাকে এবং আউটপুট স্তর ক্ষতিগ্রস্ত হতে পারে।
+Display X11 non raggiungibile	X11 ডিসপ্লে পৌঁছানো যায় না
+Dispositivo MIDI	MIDI ডিভাইস
+dopo 	পরে 
+dove	যেখানে
+DSR (contatto con DTR)	DSR (DTR-এর সাথে সংযোগ)
+Elimina	মুছুন
+Elimino la memoria «	মেমোরি মুছছি «
+errore di rete 	নেটওয়ার্ক ত্রুটি 
+Errore di rete: 	নেটওয়ার্ক ত্রুটি: 
+ERRORI E REGISTRI\nImpostazioni › «Apri cartella dati»: errori.log (errori imprevisti) e sessioni.log (collegamenti e abbinamento).\nWindows: %APPDATA%\IP-TRX-CTRL · Linux, Raspberry Pi e macOS: ~/.config/IP-TRX-CTRL	ত্রুটি ও লগ\nসেটিংস › «ডেটা ফোল্ডার খুলুন»: errori.log (অপ্রত্যাশিত ত্রুটি) ও sessioni.log (সংযোগ ও জোড়া লাগানো)।\nWindows: %APPDATA%\IP-TRX-CTRL · Linux, Raspberry Pi ও macOS: ~/.config/IP-TRX-CTRL
+es. 482 913 0571  oppure  4829 1305 7712	যেমন 482 913 0571  বা  4829 1305 7712
+Esporta ADIF…	ADIF রপ্তানি…
+Esporta chiavi e registro per le autorità	কর্তৃপক্ষের জন্য কী ও লগ রপ্তানি
+Esporta chiavi per le autorità	কর্তৃপক্ষের জন্য কী রপ্তানি
+Esporta il registro (ADIF)	স্টেশন লগ রপ্তানি (ADIF)
+Fatto: il firewall di Windows ora consente le connessioni in arrivo a IP-TRX-CTRL su tutte le reti.	সম্পন্ন: Windows ফায়ারওয়াল এখন সব নেটওয়ার্কে IP-TRX-CTRL-এ আগত সংযোগের অনুমতি দেয়।
+File esportato. Conservalo in un luogo sicuro: chi lo possiede può decifrare il traffico.	ফাইল রপ্তানি হয়েছে। নিরাপদে রাখুন: যার কাছে থাকবে সে ট্রাফিক ডিক্রিপ্ট করতে পারবে।
+File WAV	WAV ফাইল
+File WAV…	WAV ফাইল…
+filtrata: escono solo le porte 	ফিল্টার করা: কেবল এই পোর্টগুলো বের হয়: 
+filtrata: non esce nessuna delle porte provate	ফিল্টার করা: পরীক্ষিত কোনো পোর্ট বের হয় না
+filtro	ফিল্টার
+Filtro radio: 	রেডিওর ফিল্টার: 
+Filtro radio: —	রেডিওর ফিল্টার: —
+FINESTRA PRINCIPALE	প্রধান উইন্ডো
+FINESTRA PRINCIPALE (dalla 0.3.0)\nPiù piccola: tre colonne in alto (radio · strumenti e PTT · l'altro PC), panadapter se attivo, schede in basso\n(Keyer, CW in modo CW, Audio, Collegamento). Reti, metodo PTT e schede audio del server sono riquadri richiudibili.\nBande, passo, comandi della radio, memorie, ALC, panadapter e controllo della versione nuova si nascondono da\nImpostazioni › Finestra principale.	প্রধান উইন্ডো (0.3.0 থেকে)\nছোট: উপরে তিনটি কলাম (রেডিও · মিটার ও PTT · অন্য কম্পিউটার), চালু থাকলে panadapter, নিচে ট্যাব\n(কী, CW মোডে CW, অডিও, সংযোগ)। নেটওয়ার্ক, PTT পদ্ধতি ও সার্ভারের সাউন্ড কার্ড গুটিয়ে রাখা যায় এমন ঘর।\nব্যান্ড, ধাপ, রেডিও কমান্ড, মেমোরি, ALC, panadapter ও নতুন সংস্করণের যাচাই লুকানো যায়\nসেটিংস › প্রধান উইন্ডো-তে।
+FIREWALL regola non aggiunta (codice 	ফায়ারওয়াল নিয়ম যোগ হয়নি (কোড 
+frequenza	ফ্রিকোয়েন্সি
+Frequenza della radio non disponibile: la memoria si salva con la radio collegata.	রেডিওর ফ্রিকোয়েন্সি উপলব্ধ নয়: রেডিও সংযুক্ত থাকলে মেমোরি সংরক্ষিত হয়।
+Frequenza fuori dal campo dello scopio della radio	ফ্রিকোয়েন্সি রেডিওর স্ক্রিনের পরিসরের বাইরে
+FUNZIONI DELLA 0.3.7 (prese da remoteAudio, PiRO, rustyrig, rigcontrol e CAESAR)\n- VOX (client): pulsante «VOX» accanto al PTT. Il PTT parte da solo quando parli e si rilascia dopo la tenuta.\n  Si accende solo con il pulsante ed è spento a ogni avvio. Soglia e tenuta in Impostazioni › VOX, squelch\n  vocale e registrazione. Serve la cuffia.\n- NR neurale (client): scheda Audio › «NR neurale». Rete neurale HamNoise (di e04, la stessa di PiRO) addestrata\n  su segnali HF, con un modello per la fonia (SSB, AM, FM) e uno per il CW; nei modi dati non agisce. Il valore\n  25-100 % dice quanto filtrare: con segnali deboli un valore più basso lascia passare più segnale. ~60 ms di ritardo.\n- Squelch vocale (client): scheda Audio › «Squelch vocale». In SSB, AM e FM toglie il fruscio tra un intervento e\n  l'altro: apre quando riconosce una voce, non con portanti, toni CW o scariche. Nessuna soglia da regolare.\n- Registrazione: scheda Audio › «● Registra» salva un WAV (8 kHz) con ricezione e trasmissione nella cartella\n  «registrazioni»; con l'opzione «Registra l'audio di ogni QSO» parte da sola quando scrivi un nominativo nel\n  Registro e si chiude con «Registra», con il nominativo nel nome del file.\n- Note: scheda «Note». Brevi messaggi tra chi opera e chi ascolta, anche dalla pagina web; restano un'ora.\n- Ascolto della trasmissione: chi è in solo ascolto sente anche l'operatore quando trasmette (net); si toglie in\n  Impostazioni › Sicurezza in trasmissione (server). Non nei modi dati e in CW.\n- Bitrate Opus: da 8 a 32 kbit/s in Impostazioni (16 di serie).\n- IPv6 diretto: se server e client hanno IPv6 pubblico il client prova prima IPv6 (niente NAT, passa il CGNAT).\n  Il server chiede al router con PCP di lasciar passare le sue porte; senza PCP vanno permesse a mano nel firewall\n  IPv6 del router. Se IPv6 non risponde si resta su IPv4.\n- Server senza finestra: «IP-TRX-CTRL --senza-finestra» avvia il server con le impostazioni salvate (Raspberry Pi\n  senza schermo). Con il pacchetto .deb: sudo systemctl enable --now ip-trx-ctrl-server@NOMEUTENTE\n- WinKeyer per i programmi di log (client): Impostazioni › WinKeyer. N1MM, DXLog, TR4W, Win-Test, QLog vedono un\n  WinKeyer e il loro CW parte dalla radio. Windows: coppia di porte com0com; Linux e Mac: porta «virtuale».	0.3.7-এর বৈশিষ্ট্য (remoteAudio, PiRO, rustyrig, rigcontrol ও CAESAR থেকে)\n- VOX (ক্লায়েন্ট): PTT-এর পাশে «VOX» বোতাম। কথা বললে PTT নিজে চালু হয় এবং হোল্ড সময় পরে ছাড়ে।\n  কেবল বোতাম দিয়ে চালু হয় এবং প্রতিবার চালুতে বন্ধ থাকে। সীমা ও হোল্ড সেটিংস › VOX, কণ্ঠ\n  squelch ও রেকর্ডিং-এ। হেডফোন দরকার।\n- নিউরাল NR (ক্লায়েন্ট): অডিও ট্যাব › «নিউরাল NR»। নিউরাল নেটওয়ার্ক HamNoise (e04-এর, PiRO-র একই) HF সিগন্যালে\n  প্রশিক্ষিত, ফোন (SSB, AM, FM)-এর জন্য একটি মডেল ও CW-এর জন্য একটি; ডিজিটাল মোডে কিছু করে না। মান\n  25-100 % বলে কতটা ফিল্টার হবে: দুর্বল সিগন্যালে কম মান বেশি সিগন্যাল যেতে দেয়। ~60 ms বিলম্ব।\n- কণ্ঠ squelch (ক্লায়েন্ট): অডিও ট্যাব › «কণ্ঠ squelch»। SSB, AM ও FM-এ দুটি প্রেরণের মাঝের গোলমাল সরায়:\n  কণ্ঠ চিনলে খোলে, ক্যারিয়ার, CW টোন বা গোলমালে নয়। সেট করার কোনো সীমা নেই।\n- রেকর্ডিং: অডিও ট্যাব › «● রেকর্ড করুন» গ্রহণ ও প্রেরণসহ WAV (8 kHz) সংরক্ষণ করে, ফোল্ডার\n  «registrazioni»-তে; «প্রতিটি QSO-র আওয়াজ রেকর্ড করুন» বিকল্পে লগবুকে কল সাইন লিখলেই নিজে শুরু হয়\n  এবং «লগে লিখুন»-এ থামে, ফাইলের নামে কল সাইনসহ।\n- নোট: «নোট» ট্যাব। যিনি কাজ করছেন আর যিনি শুনছেন তাঁদের মধ্যে ছোট বার্তা, ওয়েব পৃষ্ঠা থেকেও; এক ঘণ্টা থাকে।\n- প্রেরণ পর্যবেক্ষণ: যিনি শুধু শুনছেন তিনি ট্রান্সমিট করা অপারেটরকেও শোনেন (রাউন্ড); বন্ধ করুন\n  সেটিংস › প্রেরণ নিরাপত্তা (সার্ভার)-এ। ডিজিটাল মোড ও CW-তে নয়।\n- Opus বিটরেট: সেটিংসে 8 থেকে 32 kbit/s (ডিফল্ট 16)।\n- সরাসরি IPv6: সার্ভার ও ক্লায়েন্টের পাবলিক IPv6 থাকলে ক্লায়েন্ট আগে IPv6 চেষ্টা করে (NAT নেই, CGNAT দিয়ে যায়)।\n  সার্ভার রাউটারকে PCP দিয়ে নিজের পোর্ট যেতে দিতে বলে; PCP ছাড়া এগুলো রাউটারের\n  IPv6 ফায়ারওয়ালে হাতে অনুমতি দিতে হবে। IPv6 সাড়া না দিলে IPv4 থাকে।\n- উইন্ডো ছাড়া সার্ভার: «IP-TRX-CTRL --senza-finestra» সংরক্ষিত সেটিংসে সার্ভার চালু করে (স্ক্রিন ছাড়া Raspberry Pi)।\n  .deb প্যাকেজে: sudo systemctl enable --now ip-trx-ctrl-server@ব্যবহারকারীর_নাম\n- লগ প্রোগ্রামের জন্য WinKeyer (ক্লায়েন্ট): সেটিংস › WinKeyer। N1MM, DXLog, TR4W, Win-Test, QLog\n  WinKeyer দেখে এবং তাদের CW রেডিও থেকে বের হয়। Windows: com0com পোর্ট জোড়া; Linux ও Mac: «ভার্চুয়াল» পোর্ট।
+Genero un codice fisso nuovo? Quello attuale smette subito di valere; i client già abbinati restano.	নতুন স্থায়ী কোড তৈরি করবেন? বর্তমানটি সঙ্গে সঙ্গে অবৈধ হবে; আগে জোড়া লাগানো ক্লায়েন্ট থাকে।
+Giù di un passo (anche la rotella sul pulsante)	এক ধাপ নিচে (বোতামে মাউস হুইলও)
+Guadagno TX della radio	রেডিওর TX গেইন
+Hamlib (porta seriale o rete)	Hamlib (সিরিয়াল পোর্ট বা নেটওয়ার্ক)
+Hamlib non incluso: imposta il percorso di rigctld.exe nelle Impostazioni.	Hamlib অন্তর্ভুক্ত নয়: সেটিংসে rigctld.exe-এর পথ দিন।
+Hamlib non trovato: installalo con «brew install hamlib» oppure imposta il percorso di rigctld.	Hamlib পাওয়া যায়নি: «brew install hamlib» দিয়ে ইনস্টল করুন, বা rigctld-এর পথ দিন।
+Ho capito	বুঝেছি
+I client che si abbinano con il codice fisso partono in solo ascolto	স্থায়ী কোড দিয়ে জোড়া লাগানো ক্লায়েন্ট শুধু শোনা দিয়ে শুরু করে
+i VFO	VFO
+Icom in rete · 	নেটওয়ার্কে Icom · 
+Icom in rete: attendo il collegamento alla radio	নেটওয়ার্কে Icom: রেডিওর সাথে সংযোগের অপেক্ষা
+ICOM LAN la radio risponde all'indirizzo CI-V 	ICOM LAN রেডিও CI-V ঠিকানায় সাড়া দেয় 
+Icom LAN · audio della radio	Icom LAN · রেডিও অডিও
+Il browser parte in solo ascolto (poi si abilita nell'elenco dei client)	ব্রাউজার শুধু শোনা দিয়ে শুরু করে (পরে ক্লায়েন্ট তালিকায় সক্রিয় হয়)
+Il CAT passa dal TCI: il panadapter usa il flusso IQ del programma della radio (ExpertSDR, Thetis…), senza altre impostazioni.	CAT, TCI দিয়ে যায়: panadapter রেডিওর প্রোগ্রামের (ExpertSDR, Thetis…) IQ স্ট্রিম ব্যবহার করে, অন্য সেটিংস ছাড়া।
+il client	ক্লায়েন্ট
+Il client funziona lo stesso se il server ha le porte aperte; senza UPnP però non può proporre le sue porte quando quelle del server non bastano.\n\n	সার্ভারের পোর্ট খোলা থাকলে ক্লায়েন্ট সব সময় কাজ করে; তবে UPnP ছাড়া সার্ভারেরগুলো কাজ না করলে সে নিজের পোর্ট প্রস্তাব করতে পারে না।\n\n
+Il client ha cambiato le schede audio: ingresso «	ক্লায়েন্ট সাউন্ড কার্ড বদলেছে: ইনপুট «
+Il client le propone al server per il collegamento inverso (il server si collega a questo PC).	ক্লায়েন্ট এগুলো উল্টো সংযোগের জন্য সার্ভারকে প্রস্তাব করে (সার্ভার এই কম্পিউটারে সংযুক্ত হয়)।
+il codice di abbinamento non corrisponde	জোড়া লাগানোর কোড মেলে না
+Il codice fisso (12 cifre) vale finché non lo cambi o non disattivi l'opzione: chi lo riceve si abbina quando vuole, anche dopo giorni, e poi entra nell'elenco dei client. È comodo ma meno sicuro del numero temporaneo: chi lo scopre può abbinarsi. Dallo solo a persone fidate, cambialo se è circolato troppo e togli dall'elenco i client che non devono più entrare. Cambiare il codice non toglie l'accesso ai client già abbinati.	স্থায়ী কোড (12 অঙ্ক) আপনি না বদলানো বা বিকল্প বন্ধ না করা পর্যন্ত বৈধ: যার কাছে আছে সে যখন খুশি জোড়া লাগায়, দিন পরেও, তারপর ক্লায়েন্ট তালিকায় আসে। সুবিধাজনক, তবে অস্থায়ী সংখ্যার চেয়ে কম নিরাপদ: যে পাবে সে জোড়া লাগাতে পারবে। কেবল বিশ্বস্ত লোককে দিন, বেশি ছড়ালে বদলান, এবং যাদের আর ঢোকা উচিত নয় তাদের তালিকা থেকে সরান। কোড বদলালে আগে জোড়া লাগানো ক্লায়েন্টের প্রবেশাধিকার যায় না।
+Il comando non è partito.	কমান্ড শুরু হয়নি।
+Il controllo legge la pagina pubblica delle release (api.github.com) e scarica il pacchetto da GitHub, senza account: GitHub vede l'indirizzo IP di chi chiede, come per qualunque pagina web. Nient'altro viene mandato. Impostazioni, chiavi e abbinamenti non si toccano.	যাচাইটি পাবলিক সংস্করণ পৃষ্ঠা (api.github.com) পড়ে এবং প্যাকেজ GitHub থেকে ডাউনলোড করে, অ্যাকাউন্ট ছাড়া: GitHub অনুরোধকারীর IP ঠিকানা দেখে, যেকোনো ওয়েব পৃষ্ঠার মতো। আর কিছু পাঠানো হয় না। সেটিংস, কী ও জোড়া অপরিবর্তিত থাকে।
+Il dettaglio è nel registro sessioni.log (Impostazioni › Apri cartella dati). Guida: Aiuto › Porte e collegamento.	বিস্তারিত sessioni.log লগে (সেটিংস › ডেটা ফোল্ডার খুলুন)। গাইড: সাহায্য › পোর্ট ও সংযোগ।
+Il firewall non ha accettato la regola: prova da Sicurezza di Windows › Firewall e protezione rete › Consenti app attraverso il firewall.	ফায়ারওয়াল নিয়মটি গ্রহণ করেনি: Windows নিরাপত্তা › ফায়ারওয়াল ও নেটওয়ার্ক সুরক্ষা › ফায়ারওয়ালের মধ্য দিয়ে অ্যাপকে অনুমতি দিন থেকে চেষ্টা করুন।
+Il LED verde «UPnP» in alto lampeggia finché il router continua a rispondere (controllo ogni 60 secondi).	উপরের সবুজ «UPnP» নির্দেশক রাউটার সাড়া দেওয়া পর্যন্ত জ্বলে-নেভে (প্রতি 60 সেকেন্ডে যাচাই)।
+Il manipolatore è su questo PC e manda al server i tempi del tasto, come il tasto verticale sulla seriale: il server li ripete con il ritardo fisso impostato qui sopra. Con il tasto in modo tastiera i tasti Ctrl non servono ad altro in questa finestra. Anche nella pagina web funzionano il modo tastiera e il MIDI (Chrome, Edge).	কী এই কম্পিউটারে আছে এবং কিয়িংয়ের সময় সার্ভারে পাঠায়, সিরিয়াল পোর্টে সোজা কী-র মতো: সার্ভার এগুলো উপরে সেট করা স্থির বিলম্বে পুনরাবৃত্তি করে। কীবোর্ড মোডে কী থাকলে Ctrl কী এই উইন্ডোতে আর কিছু করে না। ওয়েব পৃষ্ঠাতেও কীবোর্ড মোড ও MIDI কাজ করে (Chrome, Edge)।
+Il mio locatore	আমার লোকেটর
+Il numero è scaduto (vale 10 minuti): premi Riprova per averne uno nuovo.	সংখ্যার মেয়াদ শেষ (10 মিনিট বৈধ): নতুনটি পেতে আবার চেষ্টা চাপুন।
+Il peer ha rifiutato lo scambio dei ruoli.	প্রতিপক্ষ স্টেশন ভূমিকা বদল প্রত্যাখ্যান করেছে।
+Il programma continua a riprovare da solo. Intanto puoi chiedere a chi sta al server il codice di riserva.	প্রোগ্রাম নিজে চেষ্টা চালিয়ে যায়। এর মধ্যে সার্ভারের কাছে থাকা ব্যক্তির কাছে ব্যাকআপ কোড চাইতে পারেন।
+Il programma ha tolto il PTT	প্রোগ্রাম PTT ছেড়ে দিয়েছে
+Il programma si riavvia con il nuovo ruolo.	প্রোগ্রাম নতুন ভূমিকায় আবার চালু হয়।
+Il rapporto raccoglie versione, sistema, impostazioni principali (senza chiavi né codici) e gli ultimi registri errori.log e sessioni.log. Gli indirizzi IP pubblici diventano [IP-1], [IP-2]…; restano solo gli indirizzi di rete locale. Prima di allegarlo puoi aprirlo e leggerlo.	রিপোর্টটি সংস্করণ, সিস্টেম, প্রধান সেটিংস (কী বা কোড ছাড়া) এবং সাম্প্রতিক লগ errori.log ও sessioni.log সংগ্রহ করে। পাবলিক IP ঠিকানা [IP-1], [IP-2]… হয়ে যায়; কেবল লোকাল নেটওয়ার্কের ঠিকানা থাকে। সংযুক্ত করার আগে আপনি এটি খুলে পড়তে পারেন।
+Il registro si apre con il pulsante «Registro» in alto. Frequenza, banda, modo e orari si prendono dalla radio; il file ADIF esportato va bene per LoTW, QRZ e Club Log. Porta 2237 = quella di WSJT-X: se WSJT-X è aperto sullo stesso PC, nel programma di log aggiungi una seconda porta o usa l'inoltro (multicast 224.0.0.1).	লগবুক উপরের «লগবুক» বোতাম দিয়ে খোলে। ফ্রিকোয়েন্সি, ব্যান্ড, মোড ও সময় রেডিও থেকে নেওয়া হয়; রপ্তানি করা ADIF ফাইল LoTW, QRZ ও Club Log-এর জন্য উপযুক্ত। পোর্ট 2237 = WSJT-X-এর: WSJT-X একই কম্পিউটারে খোলা থাকলে লগ প্রোগ্রামে অন্য পোর্ট যোগ করুন বা ফরোয়ার্ডিং ব্যবহার করুন (multicast 224.0.0.1)।
+Il registro viene salvato anche nel log delle sessioni.	লগবুক সেশন লগেও সংরক্ষিত হয়।
+Il registro è il file registro.adi nella cartella dei dati del programma.	লগবুক হলো প্রোগ্রামের ডেটা ফোল্ডারের registro.adi ফাইল।
+Il ROS ha raggiunto 	SWR পৌঁছেছে 
+il router del server non accetta altre porte	সার্ভারের রাউটার আর পোর্ট গ্রহণ করে না
+Il router di questo PC non risponde con UPnP, quindi le porte non sono state aperte.	এই কম্পিউটারের রাউটার UPnP-তে সাড়া দেয় না, তাই পোর্ট খোলেনি।
+il router di questo PC non risponde con UPnP: uso porte del PC, che funzionano solo con DMZ o inoltro manuale. Per inoltrarle a mano scegli due porte fisse in Impostazioni › PORTE APERTE SUL ROUTER	এই কম্পিউটারের রাউটার UPnP-তে সাড়া দেয় না: কম্পিউটারের পোর্ট ব্যবহার করছি, যা কেবল DMZ বা ম্যানুয়াল ফরোয়ার্ডিংয়ে কাজ করে। হাতে ফরোয়ার্ড করতে সেটিংস › রাউটারে খোলা পোর্ট-এ দুটি স্থায়ী পোর্ট বেছে নিন
+Il router ha accettato le porte con UPnP, ma da internet non si entra	রাউটার UPnP দিয়ে পোর্ট গ্রহণ করেছে, কিন্তু ইন্টারনেট থেকে ঢোকা যায় না
+il router non ha aperto la nuova porta audio (	রাউটার নতুন অডিও পোর্ট খোলেনি (
+il router non ha aperto porte raggiungibili da internet (	রাউটার ইন্টারনেট থেকে পৌঁছানো যায় এমন কোনো পোর্ট খোলেনি (
+il router non può aprire la porta (in uso o politica)	রাউটার পোর্ট খুলতে পারে না (ব্যবহৃত বা নীতি)
+il router non risponde a PCP	রাউটার PCP-তে সাড়া দেয় না
+il router non risponde con UPnP (	রাউটার UPnP-তে সাড়া দেয় না (
+il router non risponde più a UPnP: ricomincio la ricerca	রাউটার আর UPnP-তে সাড়া দেয় না: খোঁজ আবার শুরু থেকে
+il router rifiuta le porte con 	রাউটার পোর্ট প্রত্যাখ্যান করে, সাথে 
+Il router risponde con 	রাউটার সাড়া দেয় 
+il server	সার্ভার
+Il server ha tolto il PTT	সার্ভার PTT ছেড়ে দিয়েছে
+Il server le usa al posto delle porte automatiche, che cambiano a ogni avvio.	সার্ভার এগুলো স্বয়ংক্রিয় পোর্টের বদলে ব্যবহার করে, যা প্রতিবার চালুতে বদলায়।
+Il server sta preparando l'accesso: riprova tra qualche secondo.	সার্ভার প্রবেশ প্রস্তুত করছে: কয়েক সেকেন্ড পরে আবার চেষ্টা করুন।
+il server ti ha impostato in solo ascolto	সার্ভার আপনাকে শুধু শোনায় রেখেছে
+Il server userà porte locali: vanno bene dalla stessa rete locale, oppure da fuori con una DMZ o un inoltro manuale sul router.\n\n	সার্ভার লোকাল পোর্ট ব্যবহার করবে: এগুলো একই লোকাল নেটওয়ার্ক থেকে বা বাইরে থেকে রাউটারে DMZ বা ম্যানুয়াল ফরোয়ার্ডিংসহ কাজ করে।\n\n
+il server è dietro CGNAT o un firewall e il router di questo PC non apre porte con UPnP	সার্ভার CGNAT বা ফায়ারওয়ালের পেছনে এবং এই কম্পিউটারের রাউটার UPnP দিয়ে পোর্ট খোলে না
+il server è dietro CGNAT o un firewall e nemmeno le porte di questo PC sono raggiungibili da internet (anche qui CGNAT o firewall)	সার্ভার CGNAT বা ফায়ারওয়ালের পেছনে এবং এই কম্পিউটারের পোর্টও ইন্টারনেট থেকে পৌঁছানো যায় না (এখানেও CGNAT বা ফায়ারওয়াল)
+Il server è occupato: è collegato 	সার্ভার ব্যস্ত, অপারেটর সংযুক্ত: 
+Il tuo operatore sembra usare il CGNAT: il server potrebbe non essere raggiungibile da internet.	মনে হচ্ছে আপনার সরবরাহকারী CGNAT ব্যবহার করে: সার্ভার হয়তো ইন্টারনেট থেকে পৌঁছানো যাবে না।
+Impossibile aprire l'ingresso audio	অডিও ইনপুট খোলা যায় না
+Impossibile aprire l'uscita audio	অডিও আউটপুট খোলা যায় না
+Imposta	সেট করুন
+Impostazioni	সেটিংস
+Impronta dell'abbinamento	জোড়ার ফিঙ্গারপ্রিন্ট
+in ascolto su HTTPS porta 	HTTPS পোর্টে শুনছে 
+in ascolto su ws://127.0.0.1:	ws://127.0.0.1:-এ শুনছে
+In attesa dei dati del panadapter…	panadapter ডেটার অপেক্ষা…
+In attesa del client	ক্লায়েন্টের অপেক্ষা
+In attesa del client…	ক্লায়েন্টের অপেক্ষা…
+In attesa dell'abbinamento	জোড়া লাগানোর অপেক্ষা
+In avvio…	শুরু হচ্ছে…
+In questo PC	এই কম্পিউটারে
+In SSB gli stessi tasti tornano messaggi WAV	SSB-তে একই কী আবার WAV বার্তা হয়ে যায়
+In SSB, AM e FM toglie il fruscio tra un intervento e l'altro: apre solo quando sente una voce, non con portanti o scariche.	SSB, AM ও FM-এ দুটি প্রেরণের মাঝের গোলমাল সরায়: কেবল কণ্ঠ শুনলে খোলে, ক্যারিয়ার বা গোলমালে নয়।
+IN TRASMISSIONE	প্রেরণ
+In trasmissione da 	ট্রান্সমিট করছে, থেকে 
+In trasmissione non cambio 	প্রেরণের সময় আমি বদলাই না 
+Indirizzo	ঠিকানা
+indirizzo annunciato dalla radio	রেডিওর জানানো ঠিকানা
+Indirizzo del programma della radio (TCI)	রেডিওর প্রোগ্রামের ঠিকানা (TCI)
+indirizzo dell'IC-7300	IC-7300-এর ঠিকানা
+indirizzo dell'IC-7300MK2	IC-7300MK2-এর ঠিকানা
+Indirizzo della radio	রেডিওর ঠিকানা
+indirizzo di fabbrica	কারখানার ঠিকানা
+indirizzo pubblico	পাবলিক ঠিকানা
+Informazioni e licenze	পরিচিতি ও লাইসেন্স
+Ingresso del PTT	PTT ইনপুট
+Ingresso del tasto CW	CW কী ইনপুট
+ingresso seriale	সিরিয়াল ইনপুট
+Ingresso: audio RX della radio (va al client)	ইনপুট: রেডিওর RX আওয়াজ (ক্লায়েন্টে যায়)
+Inserisci il nominativo.	কল সাইন লিখুন।
+installato come Flatpak: per aggiornarlo scarica il file .flatpak nuovo dalla pagina delle versioni e installalo con «flatpak install --user ./IP-TRX-CTRL-…flatpak» (o aprilo con un doppio clic)	Flatpak হিসেবে ইনস্টল: আপডেট করতে সংস্করণ পৃষ্ঠা থেকে নতুন .flatpak ফাইল ডাউনলোড করে «flatpak install --user ./IP-TRX-CTRL-…flatpak» দিয়ে ইনস্টল করুন (বা ডাবল ক্লিকে খুলুন)
+installato con il gestore dei pacchetti del sistema: per aggiornarlo installa il pacchetto nuovo allo stesso modo	সিস্টেমের প্যাকেজ ম্যানেজার দিয়ে ইনস্টল: আপডেট করতে নতুন প্যাকেজ একইভাবে ইনস্টল করুন
+installato con il pacchetto di Slackware: per aggiornarlo scarica il .txz nuovo e installalo da root con «upgradepkg ip-trx-ctrl-…txz»	Slackware প্যাকেজ দিয়ে ইনস্টল: আপডেট করতে নতুন .txz ডাউনলোড করে root হিসেবে «upgradepkg ip-trx-ctrl-…txz» দিয়ে ইনস্টল করুন
+Installazione di IP-TRX-CTRL 	IP-TRX-CTRL ইনস্টলেশন 
+Intensità	তীব্রতা
+Intensità cascata	ওয়াটারফলের তীব্রতা
+Interrotto	থামান
+Inverti ruoli	ভূমিকা বদলান
+Invia	পাঠান
+Invio ai programmi di log spento: si accende in Impostazioni › REGISTRO DEI QSO.	লগ প্রোগ্রামে পাঠানো বন্ধ: সেটিংস › QSO লগ-এ চালু করুন।
+Invio CW (testo delle macro dal client)	CW প্রেরণ (ক্লায়েন্ট থেকে ম্যাক্রো লেখা)
+IP pubblico non verificabile dai servizi esterni	পাবলিক IP বাহ্যিক পরিষেবা দিয়ে যাচাই করা যায় না
+IP pubblico visto da internet: 	পাবলিক IP বাহ্যিক পরিষেবা দিয়ে যাচাই করা যায় না 
+IP server	ইন্টারনেট থেকে দেখা পাবলিক IP:
+IP-TRX-CTRL abbinamento	IP-TRX-CTRL জোড়া লাগানো
+IP-TRX-CTRL abbinamento client	IP-TRX-CTRL ক্লায়েন্ট জোড়া লাগানো
+IP-TRX-CTRL azzurra	IP-TRX-CTRL হালকা নীল
+IP-TRX-CTRL pagina web	IP-TRX-CTRL ওয়েব পৃষ্ঠা
+IP-TRX-CTRL · prima configurazione	IP-TRX-CTRL · প্রথম সেটআপ
+IP-TRX-CTRL · protezione ROS	IP-TRX-CTRL · SWR সুরক্ষা
+IP-TRX-CTRL · versioni	IP-TRX-CTRL · সংস্করণ
+IP-TRX-CTRL – GUIDA RAPIDA	IP-TRX-CTRL – সংক্ষিপ্ত গাইড
+IP-TRX-CTRL.app è in una cartella in cui non puoi scrivere (o è ancora dentro il .dmg): spostalo in Applicazioni	IP-TRX-CTRL.app এমন ফোল্ডারে আছে যেখানে আপনি লিখতে পারেন না (বা এখনো .dmg ফাইলের ভেতরে): এটি অ্যাপ্লিকেশন-এ সরান
+IPv4 sì (	IPv4 হ্যাঁ (
+IPv6 solo locale (	IPv6 শুধু লোকাল (
+IPv6 sì (	IPv6 হ্যাঁ (
+Jitter buffer (pre-riempimento): 	Jitter বাফার (আগাম পূরণ): 
+KEYER (solo client)\nSSB: F1..F8 trasmettono messaggi WAV (pulsante «File WAV…»). Filtro, compressore e volume come in WavPTT.\nCW: F1..F8 trasmettono testi in CW con il keyer interno della radio (pulsante «Macro…»).\nVariabili: {MYCALL} {CALL} {NR} {RST}. Ctrl+Alt+F1..F8 funzionano anche da altri programmi. Esc interrompe.	কী (শুধু ক্লায়েন্ট)\nSSB: F1..F8 WAV বার্তা পাঠায় («WAV ফাইল…» বোতাম)। ফিল্টার, কম্প্রেসর ও ভলিউম WavPTT-এর মতো।\nCW: F1..F8 রেডিওর অন্তর্নির্মিত কিয়ার দিয়ে CW লেখা পাঠায় («ম্যাক্রো…» বোতাম)।\nচলক: {MYCALL} {CALL} {NR} {RST}। Ctrl+Alt+F1..F8 অন্য প্রোগ্রাম থেকেও কাজ করে। Esc থামায়।
+keyer della radio via CAT	CAT দিয়ে রেডিওর কিয়ার
+l'altro PC chiede di tornare a TCP	অন্য কম্পিউটার TCP-তে ফিরতে বলছে
+L'altro PC ha una versione più vecchia	অন্য কম্পিউটারের সংস্করণ পুরোনো
+l'altro PC riceve su UDP	অন্য কম্পিউটার UDP-তে গ্রহণ করছে
+l'operatore si è scollegato: il primo che si ricollega trasmette	অপারেটর বিচ্ছিন্ন: প্রথম যে আবার সংযুক্ত হয় সে ট্রান্সমিট করে
+l'UPnP l'ha dato un altro apparecchio della rete (	UPnP নেটওয়ার্কের অন্য ডিভাইস থেকে এসেছে (
+la cartella del programma (	প্রোগ্রামের ফোল্ডার (
+La chiave del server «	সার্ভারের কী «
+la frequenza del VFO B	VFO B-এর ফ্রিকোয়েন্সি
+la porta CW coincide con quella del CAT (aperta da rigctld): il CW viene inviato via CAT; scegli la seconda porta seriale della radio o un adattatore	CW পোর্ট আর CAT পোর্ট একই (rigctld খুলেছে): CW, CAT দিয়ে পাঠানো হয়; রেডিওর অন্য সিরিয়াল পোর্ট বা অ্যাডাপ্টার বেছে নিন
+la radio accetta il collegamento, accesso in corso…	রেডিও সংযোগ গ্রহণ করছে, লগইন হচ্ছি…
+la radio concede CI-V e audio, apertura dei flussi…	রেডিও CI-V ও অডিও দিচ্ছে, স্ট্রিম খুলছি…
+la radio ha chiuso i flussi di CI-V e audio	রেডিও CI-V ও অডিও স্ট্রিম বন্ধ করেছে
+la radio ha chiuso il collegamento	রেডিও সংযোগ বন্ধ করেছে
+la radio ha chiuso la sessione: mi ricollego	রেডিও সেশন বন্ধ করেছে: আবার সংযুক্ত হচ্ছি
+la radio ha rifiutato il rinnovo dell'accesso: mi ricollego	রেডিও পুনঃলগইন প্রত্যাখ্যান করেছে: আবার সংযুক্ত হচ্ছি
+la radio ha tolto CI-V e audio (un altro programma?): mi ricollego	রেডিও CI-V ও অডিও প্রত্যাহার করেছে (অন্য প্রোগ্রাম?): আবার সংযুক্ত হচ্ছি
+La radio non accetta testo CW via CAT (send_morse)	রেডিও CAT দিয়ে CW লেখা গ্রহণ করে না (send_morse)
+La radio non risponde su nessuna porta: controlla cavo, alimentazione e impostazioni CI-V/CAT.	রেডিও কোনো পোর্টে সাড়া দেয় না: কেবল, বিদ্যুৎ ও CI-V/CAT সেটিংস দেখুন।
+la radio rifiuta il collegamento: un altro programma (ARCP-890, wfview…) è già collegato, o KNS è spento nel menu	রেডিও সংযোগ প্রত্যাখ্যান করে: অন্য প্রোগ্রাম (ARCP-890, wfview…) ইতিমধ্যে সংযুক্ত, বা মেনুতে KNS বন্ধ
+la radio risponde ma non dà l'identificativo	রেডিও সাড়া দেয় কিন্তু ID জানায় না
+la radio risponde, accesso in corso…	রেডিও সাড়া দিচ্ছে, লগইন হচ্ছি…
+la radio risponde, identificativo 	রেডিও সাড়া দিচ্ছে, ID 
+La radio è collegata in rete (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705…; Kenwood TS-890S): niente cavi USB al PC	রেডিও নেটওয়ার্কে সংযুক্ত (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705…; Kenwood TS-890S): কম্পিউটারে USB কেবল নেই
+la radio è in uso da 	রেডিও ব্যবহার করছে 
+La rete di Windows è impostata come «Pubblica»: Windows blocca le risposte del router. Impostazioni › Rete e Internet › proprietà della rete › scegli «Privata», poi riavvia il programma.	Windows নেটওয়ার্ক «পাবলিক» হিসেবে সেট: Windows রাউটারের উত্তর ব্লক করে। সেটিংস › নেটওয়ার্ক ও ইন্টারনেট › নেটওয়ার্ক বৈশিষ্ট্য › «প্রাইভেট» বেছে নিন, তারপর প্রোগ্রাম আবার চালু করুন।
+LAN Icom	Icom LAN
+Larghezza	প্রস্থ
+Lascia bloccata	ব্লক করাদের অনুমতি দিন
+Latenza	বিলম্ব
+Le impostazioni valgono sul server (è lui che misura il ROS e blocca la trasmissione): vengono mandate al server al salvataggio.	সেটিংস সার্ভারে প্রযোজ্য (এটি SWR মাপে ও প্রেরণ ব্লক করে): সংরক্ষণের সময় সার্ভারে পাঠানো হয়।
+Le impostazioni valgono sul server. Per cambiarle da qui collega il client a un server 0.2.4 o successivo con la radio in funzione.	সেটিংস সার্ভারে প্রযোজ্য। এখান থেকে বদলাতে রেডিও চালু অবস্থায় ক্লায়েন্টকে 0.2.4 বা নতুন সার্ভারে সংযুক্ত করুন।
+Le memorie del server le cambia solo un client che può trasmettere (	সার্ভারের মেমোরি কেবল সেই ক্লায়েন্ট বদলাতে পারে যার ট্রান্সমিটের অনুমতি আছে (
+Le parti nuove si possono nascondere per tenere la finestra più piccola.	উইন্ডো ছোট রাখতে নতুন অংশ লুকানো যায়।
+Leggi dalla radio	রেডিও থেকে পড়ুন
+Leggo l'elenco delle radio da Hamlib…	Hamlib থেকে রেডিওর তালিকা পড়ুন…
+libX11 non disponibile: 	libX11 উপলব্ধ নয়: 
+Linux / Raspberry: il programma crea da solo due cavi (IP-TRX-CTRL RX e TX) con pactl.	Linux / Raspberry: প্রোগ্রাম pactl দিয়ে নিজেই দুটি কেবল (IP-TRX-CTRL RX ও TX) তৈরি করে।
+Livello	স্তর
+Livello audio ricevuto dal client	ক্লায়েন্ট থেকে প্রাপ্ত অডিওর স্তর
+Livello audio ricevuto dal server	সার্ভার থেকে প্রাপ্ত অডিওর স্তর
+Livello audio ricevuto dalla radio	রেডিও থেকে প্রাপ্ত অডিওর স্তর
+Livello Hamlib per il guadagno TX (es. MICGAIN)	TX গেইনের Hamlib স্তর (যেমন MICGAIN)
+lo split	split
+Locatore	লোকেটর
+Macro CW (F1 – F8)	CW ম্যাক্রো (F1 – F8)
+Manda ogni QSO ai programmi di log con il protocollo UDP di WSJT-X (GridTracker, JTAlert, Log4OM, N1MM…)	প্রতিটি QSO WSJT-X UDP প্রোটোকলে লগ প্রোগ্রামে পাঠান (GridTracker, JTAlert, Log4OM, N1MM…)
+manipolatore CW	CW কী
+Manipolatore iambico, modo A	Iambic কী, মোড A
+Manipolatore iambico, modo B	Iambic কী, মোড B
+Memorie	মেমোরি
+Memorie (di questo PC e del server)	মেমোরি (এই কম্পিউটারের ও সার্ভারের)
+Memorie WAV (F1 – F8)	WAV মেমোরি (F1 – F8)
+messaggio di controllo 	নিয়ন্ত্রণ বার্তা 
+metodo non permesso	পদ্ধতি অনুমোদিত নয়
+Metodo PTT e CW	PTT ও CW পদ্ধতি
+Metti mute	নিঃশব্দ
+Mi scollego da «	বিচ্ছিন্ন হচ্ছি «
+Microfono (verso la radio)	মাইক্রোফোন (রেডিওর দিকে)
+Microfono non disponibile (permesso negato?)	মাইক্রোফোন উপলব্ধ নয় (প্রবেশ প্রত্যাখ্যাত?)
+MIDI non disponibile sul Mac: usa il modo tastiera. 	Mac-এ MIDI উপলব্ধ নয়: কীবোর্ড মোড ব্যবহার করুন। 
+minuti	মিনিট
+Mio IP	আমার IP
+Mio IP (client)	আমার IP (ক্লায়েন্ট)
+Mio nominativo	আমার কল সাইন
+Modello (Hamlib)	মডেল (Hamlib)
+modello e indirizzo dell'IC-7300	IC-7300-এর মডেল ও ঠিকানা
+modo	মোড
+MODO CW\nCascata 0-2000 Hz e decodificatore sul pitch (200-1000 Hz, letto dalla radio). Clic su un segnale nella fascia\ndel pitch per spostare il pitch; clic fuori dalla fascia per aprire una finestra di decodifica in più.\nDecodifica (dalla 0.3.9): «DeepCW (rete neurale)» o «Classico». DeepCW è la rete di deepcw-engine (e04, MIT)\nriscritta in C#: ascolta 25 Hz attorno al segnale e legge anche segnali sotto il rumore; il testo esce con 2-3\nsecondi di ritardo, quando è sicuro. La «Larghezza» diventa il campo in cui la sintonia fine automatica\ncerca il segnale (±25-100 Hz). Il Classico usa soglia e velocità RX come prima.	CW মোড\nওয়াটারফল 0-2000 Hz এবং টোনে ডিকোডার (200-1000 Hz, রেডিও থেকে পড়া)। টোনের পট্টিতে সিগন্যালে ক্লিক\nকরলে টোন সরে; পট্টির বাইরে ক্লিক করলে অতিরিক্ত ডিকোড উইন্ডো খোলে।\nডিকোডিং (0.3.9 থেকে): «DeepCW (নিউরাল নেটওয়ার্ক)» বা «ক্লাসিক»। DeepCW হলো deepcw-engine (e04, MIT)-এর নেটওয়ার্ক\nযা C#-এ নতুন করে লেখা: সিগন্যালের চারপাশে 25 Hz শোনে এবং গোলমালের নিচের সিগন্যালও পড়ে; লেখা 2-3\nসেকেন্ড পরে আসে, যখন নিশ্চিত হয়। «প্রস্থ» সেই এলাকা হয়ে যায় যেখানে স্বয়ংক্রিয় সূক্ষ্ম টিউনিং\nসিগন্যাল খোঁজে (±25-100 Hz)। ক্লাসিক আগের মতো সীমা ও RX গতি ব্যবহার করে।
+MODO CW: FILTRO E CASCATA\nEntrando in CW il programma chiede alla radio il filtro largo (3000 Hz di serie, scelta 1200-3600 Hz) così la\ncascata mostra tutta la banda 0-2000 Hz; togli «Filtro largo» per tornare al filtro stretto. Il cursore\n«Intensità» abbassa il colore del rumore e fa risaltare i segnali; dalla 0.3.9, come in SkyRoof di VE3NEA, ci\nsono anche «Contrasto» e «Colori» (le tavolozze di SkyRoof, valide anche per il panadapter), ogni riga è riferita\nal suo rumore e i segnali stretti non spariscono quando la cascata è bassa. Dalla 0.2.5 la cascata scorre 3 volte più\nveloce (una colonna ogni 21 ms circa, circa 14 secondi visibili). A destra lo scostamento dal pitch (000 sul\npitch), a sinistra la QRG reale dei segnali; col mouse sulla cascata si legge la QRG precisa del punto.	CW মোড: ফিল্টার ও ওয়াটারফল\nCW-তে গেলে প্রোগ্রাম রেডিওর কাছে চওড়া ফিল্টার চায় (ডিফল্ট 3000 Hz, পছন্দ 1200-3600 Hz), যাতে\nওয়াটারফল পুরো পট্টি 0-2000 Hz দেখায়; সরু ফিল্টারে ফিরতে «চওড়া ফিল্টার»-এর টিক তুলুন। স্লাইডার\n«তীব্রতা» গোলমালের রং কমায় ও সিগন্যাল ফুটিয়ে তোলে; 0.3.9 থেকে, VE3NEA-র SkyRoof-এর মতো,\n«কনট্রাস্ট» ও «রং»-ও আছে (SkyRoof প্যালেট, panadapter-এও প্রযোজ্য), প্রতিটি লাইন নিজের\nগোলমালের সাপেক্ষে দেখানো হয় এবং ওয়াটারফল কম হলে সরু সিগন্যাল হারায় না। 0.2.5 থেকে ওয়াটারফল 3 গুণ\nদ্রুত চলে (প্রায় প্রতি 21 ms-এ একটি কলাম, প্রায় 14 সেকেন্ড দৃশ্যমান)। ডানে টোন থেকে বিচ্যুতি (টোনে 000),\nবামে সিগন্যালের আসল ফ্রিকোয়েন্সি; ওয়াটারফলে মাউস রাখলে বিন্দুর সঠিক ফ্রিকোয়েন্সি পড়া যায়।
+Mute / inibizione: 	নিঃশব্দ / ব্লক: 
+Mute / inibizione: —	নিঃশব্দ / ব্লক: —
+Mute dell'ingresso audio del server tolto in automatico.	সার্ভারের অডিও ইনপুটের নিঃশব্দ স্বয়ংক্রিয়ভাবে তোলা হয়েছে।
+Mute dell'uscita audio del server tolto in automatico.	সার্ভারের অডিও আউটপুটের নিঃশব্দ স্বয়ংক্রিয়ভাবে তোলা হয়েছে।
+Nel menu della radio: Set › Network › Network Control ON, e un utente in Network User1 (nome e password, al massimo 16 caratteri; IC-705: anche Wi-Fi o rete LAN attiva e collegata). Il programma parla con la radio come RS-BA1, wfview e Hamlib: tre porte UDP (controllo 50001, poi CI-V e audio sulle porte che la radio assegna), audio LPCM 16 bit a 48 kHz ricampionato a 8 kHz. Radio previste: IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705, IC-905. Lascia il modello su «Automatico»: il programma riconosce da solo la radio (dal nome con cui si presenta in rete e dall'identificativo che dà al comando CI-V 19 00) e trova l'indirizzo CI-V che risponde, anche se cambiato nel menu. Kenwood TS-890S: menu KNS acceso con un utente (fino a 32 caratteri), porta 60000; il programma accede con KNS (CAT su TCP 60000, audio VoIP RTP a 16 kHz su UDP 60001) e nel menu della radio l'ingresso audio di trasmissione va messo su LAN. Da fuori casa: VPN (Tailscale, WireGuard) verso la rete della radio, oppure le porte aperte sul router (Icom UDP 50001-50003, Kenwood TCP 60000 e UDP 60001).	রেডিওর মেনুতে: Set › Network › Network Control ON এবং Network User1-এ একজন ব্যবহারকারী (নাম ও পাসওয়ার্ড, সর্বোচ্চ 16 অক্ষর; IC-705: Wi-Fi বা LAN-ও সক্রিয় ও সংযুক্ত)। প্রোগ্রাম রেডিওর সাথে RS-BA1, wfview ও Hamlib-এর মতো কথা বলে: তিনটি UDP পোর্ট (নিয়ন্ত্রণ 50001, তারপর CI-V ও অডিও রেডিওর নির্ধারিত পোর্টে), LPCM অডিও 16 বিট 48 kHz-এ, 8 kHz-এ পুনঃনমুনায়িত। সমর্থিত রেডিও: IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705, IC-905। মডেল «স্বয়ংক্রিয়»-তে রাখুন: প্রোগ্রাম নিজেই রেডিও শনাক্ত করে (নেটওয়ার্কে দেখানো নাম ও CI-V কমান্ড 19 00-এ দেওয়া ID থেকে) এবং সাড়া দেওয়া CI-V ঠিকানা খুঁজে পায়, মেনুতে বদলানো হলেও। Kenwood TS-890S: KNS মেনু সক্রিয় একজন ব্যবহারকারীসহ (32 অক্ষর পর্যন্ত), পোর্ট 60000; প্রোগ্রাম KNS দিয়ে লগইন করে (TCP 60000-এ CAT, UDP 60001-এ 16 kHz-এর VoIP RTP অডিও), এবং রেডিওর মেনুতে প্রেরণের অডিও ইনপুট LAN-এ সেট থাকতে হবে। বাড়ির বাইরে: রেডিওর নেটওয়ার্কে VPN (Tailscale, WireGuard) বা রাউটারে খোলা পোর্ট (Icom UDP 50001-50003, Kenwood TCP 60000 ও UDP 60001)।
+Nel programma digitale scegli la radio «TCI Client» (JTDX: Impostazioni › Radio › TCI) con indirizzo 127.0.0.1 e questa porta (di serie 40001): frequenza, modo, split e PTT passano alla radio, l'audio ricevuto arriva al programma e quello che trasmette va alla radio, come per una radio SDR con TCI. Il server ascolta solo su questo PC. Stato: 	ডিজিটাল প্রোগ্রামে রেডিও «TCI Client» বেছে নিন (JTDX: Settings › Radio › TCI) ঠিকানা 127.0.0.1 ও এই পোর্টসহ (ডিফল্ট 40001): ফ্রিকোয়েন্সি, মোড, split ও PTT রেডিওতে যায়, প্রাপ্ত অডিও প্রোগ্রামে আসে, এবং প্রোগ্রাম যা ট্রান্সমিট করে তা রেডিওতে যায়, TCI-সহ SDR রেডিওর মতো। সার্ভার কেবল এই কম্পিউটারে শোনে। অবস্থা: 
+Nero	কালো
+nero	কালো
+nessun abbinamento	কোনো জোড়া নেই
+nessun altro router UPnP: non uso l'apparecchio 	অন্য কোনো UPnP রাউটার নেই: ডিভাইসটি ব্যবহার করছি না 
+nessun broker	কোনো broker নেই
+Nessun cavo trovato: installa BlackHole 2ch (brew install blackhole-2ch) e riavvia il programma.	কোনো কেবল পাওয়া যায়নি: BlackHole 2ch ইনস্টল করুন (brew install blackhole-2ch) এবং প্রোগ্রাম আবার চালু করুন।
+Nessun cavo trovato: installa VB-CABLE (lo propone l'installatore) e riavvia il PC.	কোনো কেবল পাওয়া যায়নি: VB-CABLE ইনস্টল করুন (ইনস্টলার দেয়) এবং কম্পিউটার আবার চালু করুন।
+Nessun client abbinato.	কোনো জোড়া লাগানো ক্লায়েন্ট নেই।
+Nessun dispositivo MIDI trovato. 	কোনো MIDI ডিভাইস পাওয়া যায়নি। 
+Nessun filtro	ফিল্টার ছাড়া
+nessun filtro: escono anche le porte alte	ফিল্টার নেই: উঁচু পোর্টও বের হয়
+nessun indirizzo del server sul broker	broker-এ সার্ভারের কোনো ঠিকানা নেই
+nessun indirizzo IPv6 pubblico su questo PC	এই কম্পিউটারে কোনো পাবলিক IPv6 ঠিকানা নেই
+nessun pacchetto UDP da 4 s	4 সেকেন্ডে কোনো UDP প্যাকেট নেই
+nessun server abbinato	কোনো জোড়া লাগানো সার্ভার নেই
+Nessun server abbinato.	কোনো জোড়া লাগানো সার্ভার নেই।
+Nessun server ha risposto a questo codice fisso (cifre sbagliate, codice fisso disattivato o cambiato, server spento).	এই স্থায়ী কোডে কোনো সার্ভার সাড়া দেয়নি (ভুল অঙ্ক, স্থায়ী কোড বন্ধ বা বদলানো, সার্ভার বন্ধ)।
+Nessun server ha risposto a questo numero (cifre sbagliate, numero scaduto o broker MQTT irraggiungibili).	এই সংখ্যায় কোনো সার্ভার সাড়া দেয়নি (ভুল অঙ্ক, সংখ্যার মেয়াদ শেষ বা MQTT brokers পৌঁছানো যায় না)।
+nessuna memoria	কোনো মেমোরি নেই
+Nessuna porta aperta sul router: aspetto le porte del client	রাউটারে কোনো পোর্ট খোলা নেই: ক্লায়েন্টের পোর্টের অপেক্ষা
+Nessuna porta apribile	কোনো পোর্ট খোলা যায় না
+nessuna porta per il CW: il CW viene inviato via CAT	CW-এর জন্য কোনো পোর্ট নেই: CW, CAT দিয়ে পাঠানো হয়
+Nessuna porta è apribile: io mi spengo perché non riesco a funzionare.	কোনো পোর্ট খোলা যায় না: বন্ধ হচ্ছি কারণ কাজ করতে পারছি না।
+nessuna porta è risultata raggiungibile da internet su nessuno dei due lati	কোনো দিকেই কোনো পোর্ট ইন্টারনেট থেকে পৌঁছানো যায় বলে প্রমাণিত হয়নি
+nessuna risorsa libera	কোনো খালি সম্পদ নেই
+nessuna risposta	কোনো সাড়া নেই
+nessuna risposta (i pacchetti vengono scartati: firewall, router senza inoltro o CGNAT)	কোনো সাড়া নেই (প্যাকেট ফেলে দেওয়া হচ্ছে: ফায়ারওয়াল, ফরোয়ার্ডিং ছাড়া রাউটার বা CGNAT)
+Niente cambi di frequenza, modo, filtro e split durante la trasmissione	প্রেরণের সময় ফ্রিকোয়েন্সি, মোড, ফিল্টার ও split-এ কোনো পরিবর্তন নয়
+Nome	নাম
+nome del client	ক্লায়েন্টের নাম
+nome del server	সার্ভারের নাম
+Nome sul tasto	বোতামের নাম
+nome utente (da 1 a 32 caratteri) e password (al massimo 32) dell'utente KNS della radio	রেডিওর KNS ব্যবহারকারীর ব্যবহারকারীর নাম (1 থেকে 32 অক্ষর) ও পাসওয়ার্ড (সর্বোচ্চ 32)
+Nome utente e password della radio: al massimo 	রেডিওর ব্যবহারকারীর নাম ও পাসওয়ার্ড: সর্বোচ্চ 
+nome utente e password della radio: al massimo 16 caratteri (come nel menu Network User della radio)	রেডিওর ব্যবহারকারীর নাম ও পাসওয়ার্ড: সর্বোচ্চ 16 অক্ষর (রেডিওর মেনু Network User-এর মতো)
+nome utente o password della radio sbagliati	রেডিওর ব্যবহারকারীর নাম বা পাসওয়ার্ড ভুল
+nome utente o password KNS sbagliati (provati amministratore e utente): controlla il menu KNS della radio	KNS ব্যবহারকারীর নাম বা পাসওয়ার্ড ভুল (প্রশাসক ও ব্যবহারকারী চেষ্টা করা হয়েছে): রেডিওর KNS মেনু দেখুন
+Nominativo	কল সাইন
+nominativo	কল সাইন
+non autorizzato (PCP disattivato o vietato per questo PC nel router)	অনুমোদিত নয় (PCP বন্ধ বা রাউটারে এই কম্পিউটারের জন্য নিষিদ্ধ)
+non avviata: 	শুরু হয়নি: 
+Non c'è ancora un abbinamento da esportare.	রপ্তানির জন্য এখনো কোনো জোড়া নেই।
+Non collegato al server	সার্ভারে সংযুক্ত নয়
+non configurata	সেট করা নেই
+non disponibile su Windows 32 bit	32 বিট Windows-এ উপলব্ধ নয়
+Non disponibile su Windows 32 bit.	32 বিট Windows-এ উপলব্ধ নয়।
+non disponibile: 	উপলব্ধ নয়: 
+Non disponibili nella versione per Windows 32 bit.	32 বিট Windows সংস্করণে উপলব্ধ নয়।
+non il router che porta a internet: le porte aperte lì non arrivano da fuori.\nAttiva l'UPnP sul router principale (di solito 192.168.1.1 o 192.168.0.1) e, se puoi, spegnilo sull'altro apparecchio. Oppure scegli due porte in Impostazioni › PORTE APERTE SUL ROUTER e inoltrale a mano verso questo PC.	ইন্টারনেটের রাউটার নয়: সেখানে খোলা পোর্ট বাইরে থেকে ঢুকতে দেয় না।\nপ্রধান রাউটারে UPnP চালু করুন (সাধারণত 192.168.1.1 বা 192.168.0.1) এবং সম্ভব হলে অন্য ডিভাইসে বন্ধ করুন। অথবা সেটিংস › রাউটারে খোলা পোর্ট-এ দুটি পোর্ট বেছে হাতে এই কম্পিউটারের দিকে ফরোয়ার্ড করুন।
+NON raggiungibile	পৌঁছানো যায় না
+Non riesco a preparare l'abbinamento: il motivo è nell'ultima riga del registro qui sotto. Poi premi Riprova.	জোড়া লাগানো প্রস্তুত করতে পারছি না: কারণ নিচের লগের শেষ লাইনে। তারপর আবার চেষ্টা চাপুন।
+Non riesco a salvare: 	সংরক্ষণ করা যায় না: 
+Non riesco a salvarla: 	এটি সংরক্ষণ করা যায় না: 
+Non riesco a salvarlo: 	এটি সংরক্ষণ করা যায় না: 
+Non riesco a scrivere il registro: 	লগবুক লেখা যায় না: 
+non risponde	সাড়া দেয় না
+non sono compatibili. Aggiorna tutti e due i PC alla stessa versione.	সামঞ্জস্যপূর্ণ নয়। দুটি কম্পিউটারকে একই সংস্করণে আপডেট করুন।
+non verificabile	যাচাই করা যায় না
+non verificabile (portquiz.net non risponde)	যাচাই করা যায় না (portquiz.net সাড়া দেয় না)
+non verificabile (servizi esterni non disponibili): la considero buona	যাচাই করা যায় না (বাহ্যিক পরিষেবা উপলব্ধ নয়): ঠিক আছে ধরে নিচ্ছি
+Notch automatico (ANF)	স্বয়ংক্রিয় Notch (ANF)
+Notch automatico (Hamlib ANF)	স্বয়ংক্রিয় Notch (Hamlib ANF)
+Note	নোট
+Note (	নোট (
+Notte	রাত
+notte	রাত
+NOVITÀ DELLA 0.3.9\n- Decodifica CW con la rete neurale DeepCW (scheda CW › «Decodifica»), cascata in stile SkyRoof con «Contrasto»\n  e «Colori»: vedi MODO CW più sotto.\n- Meno RAM: l'eseguibile non è più compresso (26-40 MB in meno mentre il programma è aperto).\n- Ricerca del router (UPnP): il programma chiede prima al router se risponde e solo dopo usa Open.NAT; prima\n  la ricerca poteva occupare fino a tre core per 30 secondi ogni minuto e mezzo.\n- Linux: niente giri a vuoto se la scheda audio USB si stacca.	0.3.9-এ নতুন\n- নিউরাল নেটওয়ার্ক DeepCW দিয়ে CW ডিকোডিং (CW ট্যাব › «ডিকোডিং»), SkyRoof ধাঁচের ওয়াটারফল «কনট্রাস্ট»\n  ও «রং»-সহ: নিচে CW মোড দেখুন।\n- কম RAM: প্রোগ্রাম ফাইল আর সংকুচিত নয় (প্রোগ্রাম খোলা থাকলে 26-40 MB কম)।\n- রাউটার খোঁজ (UPnP): প্রোগ্রাম আগে জিজ্ঞেস করে রাউটার সাড়া দেয় কিনা এবং তবেই Open.NAT ব্যবহার করে; আগে\n  খোঁজ প্রতি দেড় মিনিটে 30 সেকেন্ডের জন্য তিনটি কোর পর্যন্ত ব্যস্ত রাখতে পারত।\n- Linux: USB সাউন্ড কার্ড খুলে ফেললে খালি লুপ নেই।
+NOVITÀ DELLA 0.4.0\n- .NET 10: .NET 8 non riceve più correzioni di sicurezza dal 10 novembre 2026 (Windows 7 resta su .NET 6).\n- Aggiornamenti firmati: l'aggiornamento automatico installa solo versioni firmate dall'autore (SHA256SUMS\n  firmato); un file sostituito su GitHub o una versione senza firma non si installano da soli.\n- Flatpak per Linux (x86_64 e ARM64) con Hamlib e i cavi audio virtuali; Homebrew sui Mac; winget su Windows.\n- Audio Opus con meno memoria temporanea (Concentus 2.2).	0.4.0-এ নতুন\n- .NET 10: .NET 8 10 নভেম্বর 2026 থেকে নিরাপত্তা সংশোধন পায় না (Windows 7 .NET 6-এ থাকে)।\n- স্বাক্ষরিত আপডেট: স্বয়ংক্রিয় আপডেট কেবল লেখকের স্বাক্ষরিত সংস্করণ ইনস্টল করে (স্বাক্ষরিত\n  SHA256SUMS); GitHub-এ বদলানো ফাইল বা স্বাক্ষরহীন সংস্করণ নিজে ইনস্টল হয় না।\n- Linux-এর জন্য Flatpak (x86_64 ও ARM64) Hamlib ও ভার্চুয়াল অডিও কেবলসহ; Mac-এ Homebrew; Windows-এ winget।\n- কম অস্থায়ী মেমোরিসহ Opus অডিও (Concentus 2.2)।
+NR neurale	নিউরাল NR
+NR neurale spento: 	নিউরাল NR বন্ধ: 
+Numero	সংখ্যা
+Numero di abbinamento (10 cifre) mostrato dal server, o codice fisso del server (12 cifre)	সার্ভারে দেখানো জোড়া লাগানোর সংখ্যা (10 অঙ্ক), বা সার্ভারের স্থায়ী কোড (12 অঙ্ক)
+Numero di abbinamento da dettare al client (10 minuti, una sola volta)	ক্লায়েন্টকে পড়ে শোনানোর জোড়া লাগানোর সংখ্যা (10 মিনিট, একবার)
+Numero non valido: servono 	অবৈধ সংখ্যা: দরকার 
+numero temporaneo	অস্থায়ী সংখ্যা
+nuova	নতুন
+Nuova QRG (Hz)	নতুন ফ্রিকোয়েন্সি (Hz)
+Ogni QSO va anche a 	প্রতিটি QSO এখানেও যায় 
+Operatore alla radio (	রেডিওর কাছে অপারেটর (
+pacat/parec non disponibili: 	pacat/parec উপলব্ধ নয়: 
+Pacchetti persi	হারানো প্যাকেট
+PACCHETTO	প্যাকেট
+pactl non disponibile (installa pulseaudio-utils o pipewire-pulse)	pactl উপলব্ধ নয় (pulseaudio-utils বা pipewire-pulse ইনস্টল করুন)
+pagina non trovata	পৃষ্ঠা পাওয়া যায়নি
+pagina web	ওয়েব পৃষ্ঠা
+pagina web da 	ওয়েব পৃষ্ঠা, থেকে 
+Panadapter dallo scopio della radio (comandi CI-V 27 10 e 27 11 sul flusso di rete)	রেডিওর স্ক্রিন থেকে panadapter (নেটওয়ার্ক স্ট্রিমে CI-V কমান্ড 27 10 ও 27 11)
+PANADAPTER DELLA RADIO	রেডিওর PANADAPTER
+PANADAPTER DELLA RADIO (dalla 0.3.0)\nLo spettro della radio, a scelta: sul server Impostazioni › Panadapter (spento all'installazione), su ogni PC\nImpostazioni › Finestra principale. SDR con CAT via TCI: flusso IQ, niente altro da impostare. Icom con scopio:\nuna porta CI-V che Hamlib non usa (per esempio la seconda porta USB impostata come CI-V), velocità e indirizzo\nCI-V della radio. Clic sullo spettro = sintonia lì, rotella = un passo. Funzione nuova: se resta in attesa dei\ndati, la riga di stato e sessioni.log (righe PANADAPTER) dicono cosa manca.\nFonti: Icom CI-V Reference Guide IC-9700 e IC-7300MK2 (comandi 27 00, 27 10, 27 11)\n  https://www.icomfrance.com/uploads/files/produit/not-IC-9700_ENG_CI-V_1-en.pdf\n  https://icomuk.co.uk/files/icom/PDF/productAdditionalFile/IC-7300MK2_ENG_CI-V_0.pdf\n  Libreria TCI github.com/ftl/tci (iq_start, iq_samplerate, dds, rx_nr_enable, rx_nb_enable, rx_anf_enable, sql_enable)\n  https://pkg.go.dev/github.com/ftl/tci/client\n  Manuale di rigctl (funzioni NR, NB, ANF, COMP; livelli ATT, PREAMP, AGC, SQL, ALC)\n  https://hamlib.sourceforge.net/html/rigctl.1.html	রেডিওর PANADAPTER (0.3.0 থেকে)\nরেডিওর স্পেকট্রাম, ঐচ্ছিক: সার্ভারে সেটিংস › Panadapter (ইনস্টলে বন্ধ), প্রতি কম্পিউটারে\nসেটিংস › প্রধান উইন্ডো। TCI দিয়ে CAT-সহ SDR: IQ স্ট্রিম, আর কিছু সেট করার নেই। স্ক্রিনসহ Icom:\nএকটি CI-V পোর্ট যা Hamlib ব্যবহার করে না (যেমন দ্বিতীয় USB পোর্ট CI-V হিসেবে সেট), রেডিওর গতি ও CI-V\nঠিকানা। স্পেকট্রামে ক্লিক = সেখানে টিউন, হুইল = এক ধাপ। নতুন: এটি ডেটার অপেক্ষা করতে থাকলে\nঅবস্থা লাইন ও sessioni.log (PANADAPTER লাইন) বলে কী নেই।\nউৎস: Icom CI-V Reference Guide IC-9700 ও IC-7300MK2 (কমান্ড 27 00, 27 10, 27 11)\n  https://www.icomfrance.com/uploads/files/produit/not-IC-9700_ENG_CI-V_1-en.pdf\n  https://icomuk.co.uk/files/icom/PDF/productAdditionalFile/IC-7300MK2_ENG_CI-V_0.pdf\n  TCI লাইব্রেরি github.com/ftl/tci (iq_start, iq_samplerate, dds, rx_nr_enable, rx_nb_enable, rx_anf_enable, sql_enable)\n  https://pkg.go.dev/github.com/ftl/tci/client\n  rigctl ম্যানুয়াল (ফাংশন NR, NB, ANF, COMP; স্তর ATT, PREAMP, AGC, SQL, ALC)\n  https://hamlib.sourceforge.net/html/rigctl.1.html
+Panadapter della radio (se il server lo fornisce)	রেডিওর panadapter (সার্ভার দিলে)
+PANADAPTER DELLA RADIO (SERVER)	রেডিওর PANADAPTER (সার্ভার)
+Panadapter della radio per i client e per questa finestra	ক্লায়েন্ট ও এই উইন্ডোর জন্য রেডিওর panadapter
+Passo di sintonia	টিউনিং ধাপ
+PEDALE PTT E TASTO CW (CLIENT)	PTT প্যাডেল ও CW কী (ক্লায়েন্ট)
+PEDALE PTT E TASTO CW (client)\nImpostazioni › «Pedale PTT e tasto CW». Collega un pedale tra RTS e CTS e un tasto verticale tra DTR e DSR di una\nporta seriale (anche adattatore USB): il programma alza RTS e DTR e legge CTS/DSR/DCD ogni millisecondo.\nIl tasto viene ripetuto sul server con un ritardo fisso (250 ms di serie) che assorbe i ritardi di internet.\nVa bene anche la porta virtuale di un altro programma: su Windows una coppia com0com (RTS→CTS, DTR→DSR).	PTT প্যাডেল ও CW কী (ক্লায়েন্ট)\nসেটিংস › «PTT প্যাডেল ও CW কী»। RTS ও CTS-এর মধ্যে প্যাডেল এবং DTR ও DSR-এর মধ্যে সোজা কী\nসিরিয়াল পোর্টে সংযুক্ত করুন (USB অ্যাডাপ্টারও): প্রোগ্রাম RTS ও DTR সেট করে এবং প্রতি মিলিসেকেন্ডে CTS/DSR/DCD পড়ে।\nকিয়িং সার্ভারে স্থির বিলম্বে (ডিফল্ট 250 ms) পুনরাবৃত্তি হয় যা ইন্টারনেটের বিলম্ব শোষণ করে।\nঅন্য প্রোগ্রামের ভার্চুয়াল পোর্টও কাজ করে: Windows-এ com0com জোড়া (RTS→CTS, DTR→DSR)।
+Per 20 giri il server e il client si sono scambiati sul broker MQTT le porte aperte con UPnP e hanno provato a collegarsi in tutti e due i versi, senza riuscirci.	20 রাউন্ড ধরে সার্ভার ও ক্লায়েন্ট MQTT broker দিয়ে UPnP-তে খোলা পোর্ট বিনিময় করেছে এবং দুই দিকে সংযোগের চেষ্টা করেছে, সফল হয়নি।
+Per invertire i ruoli i due programmi devono essere collegati.	ভূমিকা বদলাতে দুটি প্রোগ্রাম সংযুক্ত থাকতে হবে।
+Per mandare una nota il client dev'essere collegato al server.	নোট পাঠাতে ক্লায়েন্টকে সার্ভারে সংযুক্ত থাকতে হবে।
+per questo sistema non c'è un pacchetto che si aggiorna da solo	এই সিস্টেমের জন্য নিজে আপডেট হওয়া কোনো প্যাকেজ নেই
+Per usare il programma serve la dichiarazione d'uso radioamatoriale.	প্রোগ্রাম ব্যবহার করতে অ্যামেচার রেডিও ব্যবহারের ঘোষণা দরকার।
+Percorso del programma non disponibile.	প্রোগ্রামের পথ উপলব্ধ নয়।
+Percorso di rigctld	rigctld-এর পথ
+Percorso di rigctld (vuoto = automatico)	rigctld-এর পথ (খালি = স্বয়ংক্রিয়)
+perforazione non riuscita dopo 	hole punching ব্যর্থ, পরে 
+perforazione non riuscita: l'audio resta su TCP	hole punching ব্যর্থ: অডিও TCP-তে থাকে
+perforazione riuscita in 	hole punching সফল, এখানে 
+perforazione riuscita verso 	hole punching সফল, দিকে 
+PIÙ ASCOLTATORI (server, dalla 0.3.6)\nImpostazioni › Sicurezza in trasmissione (server) › «Altri client e pagine web possono collegarsi in solo ascolto»\n(attiva di serie). Mentre un operatore usa la radio, fino a 8 altri client abbinati o pagine web si collegano lo\nstesso: sentono l'audio della radio e vedono frequenza e strumenti, ma non trasmettono né cambiano nulla. In alto\ncompare «tu sei in solo ascolto: trasmette X»; sul server il riquadro dell'altro PC mostra gli ascoltatori.\nQuando l'operatore si scollega gli ascoltatori vengono scollegati e il primo che si ricollega diventa operatore.	একাধিক শ্রোতা (সার্ভার, 0.3.6 থেকে)\nসেটিংস › প্রেরণ নিরাপত্তা (সার্ভার) › «অন্য ক্লায়েন্ট ও ওয়েব পৃষ্ঠা শুধু শোনার জন্য সংযুক্ত হতে পারে»\n(ডিফল্টে চালু)। অপারেটর রেডিও ব্যবহারের সময় 8 পর্যন্ত অন্য জোড়া লাগানো ক্লায়েন্ট বা ওয়েব পৃষ্ঠা তবুও\nসংযুক্ত হতে পারে: তারা রেডিওর আওয়াজ শোনে এবং ফ্রিকোয়েন্সি ও মিটার দেখে, কিন্তু ট্রান্সমিট করে না এবং কিছু বদলায় না। উপরে\n«আপনি শুধু শুনছেন: X ট্রান্সমিট করছে» দেখায়; সার্ভারে অন্য কম্পিউটারের ঘর শ্রোতাদের দেখায়।\nঅপারেটর বিচ্ছিন্ন হলে শ্রোতারা বিচ্ছিন্ন হয় এবং প্রথম যে আবার সংযুক্ত হয় সে অপারেটর হয়।
+Play: ascolto sull'uscita audio locale, senza PTT.	বাজান: লোকাল অডিও আউটপুটে শুনুন, PTT ছাড়া।
+Porta	পোর্ট
+porta 	পোর্ট 
+Porta al pitch (QSY)	টোনে (QSY)
+Porta CI-V	CI-V পোর্ট
+porta CI-V non scelta	CI-V পোর্ট বাছা হয়নি
+Porta CW 	CW পোর্ট 
+porta del PC occupata	কম্পিউটারের পোর্ট ব্যস্ত
+Porta di controllo della radio non valida (di solito 50001).	রেডিওর নিয়ন্ত্রণ পোর্ট অবৈধ (সাধারণত 50001)।
+Porta HTTPS	HTTPS পোর্ট
+porta nuova del server	সার্ভারের জন্য নতুন পোর্ট
+porta nuova in rete locale	লোকাল নেটওয়ার্কে নতুন পোর্ট
+Porta PTT 	PTT পোর্ট 
+Porta seriale	সিরিয়াল পোর্ট
+Porta seriale 	সিরিয়াল পোর্ট 
+Porta seriale del client letta come ingresso: un pedale tra RTS e CTS, un tasto verticale tra DTR e DSR. Va bene anche la porta virtuale di un altro programma (su Windows una coppia com0com).	ক্লায়েন্টের সিরিয়াল পোর্ট ইনপুট হিসেবে পড়া হয়: RTS ও CTS-এর মধ্যে প্যাডেল, DTR ও DSR-এর মধ্যে সোজা কী। অন্য প্রোগ্রামের ভার্চুয়াল পোর্টও কাজ করে (Windows-এ com0com জোড়া)।
+Porta seriale per il CW	CW-এর জন্য সিরিয়াল পোর্ট
+Porta seriale per RTS/DTR	RTS/DTR-এর জন্য সিরিয়াল পোর্ট
+Porta seriale – DTR	সিরিয়াল পোর্ট – DTR
+Porta seriale – RTS	সিরিয়াল পোর্ট – RTS
+Porta TCI	TCI পোর্ট
+Porta UDP	UDP পোর্ট
+porta UDP 	UDP পোর্ট 
+PORTE 	পোর্ট 
+Porte 8883 e 8886: collegamento cifrato (TLS) con il certificato verificato; se non riesce il programma usa la 1883 da solo. I messaggi sono comunque cifrati con la chiave dell'abbinamento. Di serie: 	পোর্ট 8883 ও 8886: যাচাইকৃত সার্টিফিকেটসহ এনক্রিপ্ট করা সংযোগ (TLS); সফল না হলে প্রোগ্রাম নিজে 1883 ব্যবহার করে। বার্তা সব সময় জোড়া লাগানোর কী দিয়ে এনক্রিপ্ট করা। ডিফল্ট: 
+PORTE APERTE SUL ROUTER	রাউটারে খোলা পোর্ট
+Porte automatiche	স্বয়ংক্রিয় পোর্ট
+Porte automatiche in uso adesso (cambiano a ogni avvio)	এখন ব্যবহৃত স্বয়ংক্রিয় পোর্ট (প্রতিবার চালুতে বদলায়)
+PORTE con le porte del client non sono riuscito ad aprirne due: torno alle porte casuali	পোর্ট: ক্লায়েন্টের পোর্ট দিয়ে দুটি খুলতে পারিনি: এলোমেলো পোর্টে ফিরছি
+porte del server non pronte	সার্ভারের পোর্ট প্রস্তুত নয়
+PORTE E COLLEGAMENTO\nIl server apre due porte con UPnP (controllo TCP, audio TCP+UDP) e chiede a un server esterno se sono davvero\nraggiungibili da internet; le prime due porte utili vanno sul broker MQTT. Il client le prova; se non riesce apre\nle sue porte, le verifica e le manda al server sul broker MQTT: il server si collega al client (collegamento\ninverso) oppure cambia le sue porte. Il ciclo si ripete per 20 giri; dopo il ventesimo compare «Nessuna porta è\napribile» e il client si chiude con «Exit». Attiva UPnP su almeno uno dei due router.\nRouter senza UPnP: il server usa comunque due porte locali (vanno bene con DMZ o inoltro manuale, e sempre dalla\nstessa rete locale). Se i due PC sono nella stessa casa il client prova anche l'indirizzo locale del server.\nSe le porte del server non sono raggiungibili da internet compare un avviso con le porte da inoltrare.\nA collegamento fatto l'audio prova anche UDP (STUN e perforazione del NAT); se UDP non passa resta su TCP.\nIl percorso in uso compare nella riga della rete dell'altro PC («audio UDP» o «audio TCP»).\nRETI FILTRATE (dalla 0.2.4): all'avvio il client prova quali porte escono dalla sua rete (443, 80, 8443, 8080…).\nSe la rete le filtra (aziende, alberghi, Wi-Fi pubblici) manda l'elenco al server sul broker MQTT e il server\nchiede al router proprio quelle come porte esterne, inoltrate verso porte libere del PC.\nABBINAMENTO CON IL CICLO DELLE PORTE (dalla 0.2.7): il server dice al client se le sue porte sono raggiungibili da\ninternet (e se è dietro CGNAT). Se i due PC escono con lo stesso IP pubblico il client prova prima la rete locale.\nSe il collegamento diretto non riesce partono fino a 20 giri: in ognuno il client apre una porta NUOVA (a giri\nalterni una comune come 443, 80, 8080 o una a caso), la verifica e la propone al server sul broker; il server\nprova a collegarsi a lei (collegamento inverso), poi apre anche lui una porta nuova, la verifica e la comunica;\nil client la prova subito. Nessuna porta viene provata due volte. Una porta del server raggiungibile da internet\ndiventa la sua porta di controllo. Tutto lo scambio compare riga per riga nella finestra di abbinamento.\nROUTER (dalla 0.2.8): il router si cerca prima con UPnP e solo se non risponde con NAT-PMP. Se rifiuta le porte\nil programma prova l'altro protocollo; se le rifiuta comunque usa una porta del PC (rete locale, DMZ, inoltro\nmanuale) e l'abbinamento continua con il ciclo delle porte e il collegamento inverso.\nPORTE APERTE SUL ROUTER (dalla 0.3.4): in Impostazioni si scrivono due porte, controllo (TCP) e audio\n(TCP e UDP), da inoltrare a mano sul router principale verso il PC con lo stesso numero dentro e fuori. Il server\nle usa al posto di quelle casuali; il client le propone per il collegamento inverso. Sotto c'è l'elenco delle due\nporte da aprire, con «Copia l'elenco». Se all'UPnP risponde un altro apparecchio della rete (ripetitore, nodo\nmesh, router in cascata: il suo IP esterno è nella stessa rete del PC) il programma non lo usa e lo scrive nel\nregistro; con doppio NAT o CGNAT prova una sola porta invece di 6.\nFIREWALL DI WINDOWS: l'installatore consente il programma su tutte le reti; con le versioni portatili usa\nImpostazioni › Rete e audio › «Consenti nel firewall di Windows» (serve soprattutto sul server).	পোর্ট ও সংযোগ\nসার্ভার UPnP দিয়ে দুটি পোর্ট খোলে (নিয়ন্ত্রণ TCP, অডিও TCP+UDP) এবং একটি বাহ্যিক সার্ভারকে জিজ্ঞেস করে সেগুলো সত্যিই\nইন্টারনেট থেকে পৌঁছানো যায় কিনা; প্রথম দুটি সঠিক পোর্ট MQTT broker-এ রাখে। ক্লায়েন্ট সেগুলো চেষ্টা করে; সফল না হলে\nনিজের পোর্ট খোলে, যাচাই করে এবং MQTT broker দিয়ে সার্ভারে পাঠায়: সার্ভার ক্লায়েন্টে সংযুক্ত হয় (উল্টো\nসংযোগ) বা নিজের পোর্ট বদলায়। চক্রটি 20 রাউন্ড চলে; বিশতম রাউন্ডের পর «কোনো পোর্ট খোলা\nযায় না» দেখায় এবং ক্লায়েন্ট «Exit» দিয়ে বন্ধ হয়। দুটি রাউটারের অন্তত একটিতে UPnP চালু করুন।\nUPnP ছাড়া রাউটার: সার্ভার সব সময় দুটি লোকাল পোর্ট ব্যবহার করে (DMZ বা ম্যানুয়াল ফরোয়ার্ডিংয়ে এবং সব সময়\nএকই লোকাল নেটওয়ার্ক থেকে কাজ করে)। দুটি কম্পিউটার একই বাড়িতে থাকলে ক্লায়েন্ট সার্ভারের লোকাল ঠিকানাও চেষ্টা করে।\nসার্ভারের পোর্ট ইন্টারনেট থেকে পৌঁছানো না গেলে ফরোয়ার্ড করার পোর্টসহ বার্তা দেখায়।\nসংযোগ হওয়ার পর অডিও UDP-ও চেষ্টা করে (STUN ও NAT hole punching); UDP না গেলে TCP-তে থাকে।\nব্যবহৃত পথ অন্য কম্পিউটারের নেটওয়ার্ক লাইনে দেখা যায় («অডিও UDP» বা «অডিও TCP»)।\nফিল্টার করা নেটওয়ার্ক (0.2.4 থেকে): শুরুতে ক্লায়েন্ট যাচাই করে তার নেটওয়ার্ক থেকে কোন পোর্ট বের হয় (443, 80, 8443, 8080…)।\nনেটওয়ার্ক সেগুলো ফিল্টার করলে (কোম্পানি, হোটেল, পাবলিক Wi-Fi) তালিকা MQTT broker দিয়ে সার্ভারে পাঠায়, এবং সার্ভার\nরাউটারের কাছে ঠিক সেই পোর্টগুলো বাহ্যিক পোর্ট হিসেবে চায়, কম্পিউটারের খালি পোর্টে ফরোয়ার্ড করা।\nপোর্ট চক্রসহ জোড়া লাগানো (0.2.7 থেকে): সার্ভার ক্লায়েন্টকে জানায় তার পোর্ট\nইন্টারনেট থেকে পৌঁছানো যায় কিনা (এবং সে CGNAT-এর পেছনে কিনা)। দুটি কম্পিউটার একই পাবলিক IP দিয়ে বের হলে ক্লায়েন্ট আগে লোকাল নেটওয়ার্ক চেষ্টা করে।\nসরাসরি সংযোগ ব্যর্থ হলে 20 রাউন্ড পর্যন্ত শুরু হয়: প্রতি রাউন্ডে ক্লায়েন্ট নতুন পোর্ট খোলে (প্রতি দ্বিতীয়\nরাউন্ডে সাধারণ পোর্ট যেমন 443, 80, 8080 বা এলোমেলো), যাচাই করে broker দিয়ে সার্ভারকে প্রস্তাব করে; সার্ভার\nসেটিতে সংযোগের চেষ্টা করে (উল্টো সংযোগ), তারপর নিজে নতুন পোর্ট খোলে, যাচাই করে ঘোষণা করে;\nক্লায়েন্ট সঙ্গে সঙ্গে চেষ্টা করে। কোনো পোর্ট দুবার চেষ্টা হয় না। ইন্টারনেট থেকে পৌঁছানো যায় এমন সার্ভার পোর্ট\nতার নিয়ন্ত্রণ পোর্ট হয়। পুরো বিনিময় জোড়া লাগানোর উইন্ডোতে লাইন ধরে দেখানো হয়।\nরাউটার (0.2.8 থেকে): রাউটার আগে UPnP দিয়ে খোঁজা হয় এবং সাড়া না দিলে কেবল NAT-PMP দিয়ে। পোর্ট প্রত্যাখ্যান করলে\nপ্রোগ্রাম অন্য প্রোটোকল চেষ্টা করে; সেটিও প্রত্যাখ্যান করলে কম্পিউটারের পোর্ট ব্যবহার করে (লোকাল নেটওয়ার্ক, DMZ, ম্যানুয়াল\nফরোয়ার্ডিং), এবং জোড়া লাগানো পোর্ট চক্র ও উল্টো সংযোগ নিয়ে চলতে থাকে।\nরাউটারে খোলা পোর্ট (0.3.4 থেকে): সেটিংসে দুটি পোর্ট লিখুন, নিয়ন্ত্রণ (TCP) ও অডিও\n(TCP ও UDP), যা প্রধান রাউটারে হাতে কম্পিউটারের দিকে ভেতরে ও বাইরে একই নম্বরে ফরোয়ার্ড করা। সার্ভার\nএগুলো এলোমেলোর বদলে ব্যবহার করে; ক্লায়েন্ট এগুলো উল্টো সংযোগের জন্য প্রস্তাব করে। নিচে খোলার দুটি\nপোর্টের তালিকা, «তালিকা কপি করুন»-সহ। নেটওয়ার্কের অন্য ডিভাইস UPnP-তে সাড়া দিলে (রিপিটার, mesh\nনোড, ধারাবাহিক রাউটার: এর বাহ্যিক IP কম্পিউটারের নেটওয়ার্কে), প্রোগ্রাম সেটি ব্যবহার করে না এবং\nলগে লেখে; ডবল NAT বা CGNAT-এ 6টির বদলে কেবল একটি পোর্ট চেষ্টা করে।\nWINDOWS ফায়ারওয়াল: ইনস্টলার প্রোগ্রামকে সব নেটওয়ার্কে অনুমতি দেয়; পোর্টেবল সংস্করণে\nসেটিংস › নেটওয়ার্ক ও অডিও › «Windows ফায়ারওয়ালে অনুমতি দিন» ব্যবহার করুন (বিশেষত সার্ভারে প্রয়োজন)।
+PORTE ifconfig.co ha provato 	পোর্ট: ifconfig.co চেষ্টা করেছে 
+PORTE ifconfig.co non disponibile: 	পোর্ট: ifconfig.co উপলব্ধ নয়: 
+PORTE ifconfig.co: risposta 	পোর্ট: ifconfig.co: উত্তর 
+PORTE il client esce solo da alcune porte (	পোর্ট: ক্লায়েন্ট কেবল কিছু পোর্ট দিয়ে বের হয় (
+PORTE la porta 	পোর্ট: পোর্ট 
+PORTE porta esterna 	পোর্ট: বাহ্যিক পোর্ট 
+PORTE porta scelta 	পোর্ট: বাছা পোর্ট 
+PORTE portchecker.io ha provato la porta 	পোর্ট: portchecker.io পোর্ট চেষ্টা করেছে 
+PORTE portchecker.io non disponibile: 	পোর্ট: portchecker.io উপলব্ধ নয়: 
+PORTE portchecker.io: risposta 	পোর্ট: portchecker.io: উত্তর 
+PORTE porte scelte dall'utente tolte: si torna alle porte automatiche	পোর্ট: ব্যবহারকারীর বাছা পোর্ট সরানো হয়েছে: স্বয়ংক্রিয় পোর্টে ফেরা
+PORTE porte scelte per il client: controllo 	পোর্ট: ক্লায়েন্টের জন্য বাছা পোর্ট: নিয়ন্ত্রণ 
+PORTE prime due porte utili del server: controllo TCP 	পোর্ট: সার্ভারের প্রথম দুটি সঠিক পোর্ট: নিয়ন্ত্রণ TCP 
+Porte scelte da aprire sul router	রাউটারে খোলার জন্য বাছা পোর্ট
+PORTE uscita del client: 	পোর্ট: ক্লায়েন্টের নির্গমন: 
+PORTE uso le porte scelte: controllo TCP 	পোর্ট: বাছা পোর্ট ব্যবহার করছি: নিয়ন্ত্রণ TCP 
+PORTE verifica esterna TCP 	পোর্ট: বাহ্যিক TCP যাচাই 
+Porte, chiavi e riconnessione sono gestite in automatico.	পোর্ট, কী ও পুনঃসংযোগ স্বয়ংক্রিয়ভাবে পরিচালিত হয়।
+Potenza	পাওয়ার
+POTENZA\nCursore da 1 a 100 W se la radio converte in watt, altrimenti da 1 a 100 %.	পাওয়ার\nরেডিও ওয়াটে রূপান্তর করলে 1 থেকে 100 W পর্যন্ত স্লাইডার, নইলে 1 থেকে 100 %।
+Preamplificatore: ogni clic passa al valore successivo, poi spento	প্রিঅ্যাম্প: প্রতি ক্লিকে পরের মান, তারপর বন্ধ
+Precedenza a chi è alla radio: dopo una trasmissione locale il client non trasmette per	রেডিওর কাছে থাকা ব্যক্তির অগ্রাধিকার: স্থানীয় প্রেরণের পর ক্লায়েন্ট ট্রান্সমিট করে না
+predefinito	ডিফল্ট
+Preparo il numero…	সংখ্যা প্রস্তুত করছি…
+previsione porta: provo 32 porte da 	পোর্ট পূর্বাভাস: 32টি পোর্ট চেষ্টা করছি, শুরু 
+Prima di sbloccare controlla antenna, cavo e connettori, l'accordatore e che la frequenza sia nella banda dell'antenna.	আনলক করার আগে অ্যান্টেনা, কেবল ও সংযোগ, অ্যান্টেনা টিউনার এবং ফ্রিকোয়েন্সি অ্যান্টেনার ব্যান্ডের মধ্যে কিনা দেখুন।
+PROBE ricevuto da 	PROBE প্রাপ্ত, থেকে 
+PROGRAMMI DIGITALI (CLIENT)	ডিজিটাল প্রোগ্রাম (ক্লায়েন্ট)
+PROGRAMMI DIGITALI (client, non su Windows 32 bit)\nImpostazioni › «Programmi digitali». Nel programma (WSJT-X, JTDX, JS8Call, fldigi…) scegli la radio Hamlib\n«NET rigctl», indirizzo 127.0.0.1:4532, PTT «CAT». Audio:\n- Windows 64 bit: VB-CABLE (lo propone l'installatore). Con un cavo il programma usa «CABLE Output» come ingresso\n  e «CABLE Input» come uscita; IP-TRX-CTRL fa il contrario e lavora in semi-duplex. Con due cavi uno per direzione.\n- macOS: BlackHole 2ch (brew install blackhole-2ch).\n- Linux / Raspberry: il programma crea da solo i cavi IPTRX_RX e IPTRX_TX con pactl. Nel programma digitale:\n  ingresso «Monitor of IP-TRX-CTRL_RX», uscita «IP-TRX-CTRL_TX».\nQuando il programma chiede il PTT, IP-TRX-CTRL trasmette con l'audio del programma invece del microfono.	ডিজিটাল প্রোগ্রাম (ক্লায়েন্ট, 32 বিট Windows-এ নয়)\nসেটিংস › «ডিজিটাল প্রোগ্রাম»। প্রোগ্রামে (WSJT-X, JTDX, JS8Call, fldigi…) Hamlib রেডিও বেছে নিন\n«NET rigctl», ঠিকানা 127.0.0.1:4532, PTT «CAT»। অডিও:\n- 64 বিট Windows: VB-CABLE (ইনস্টলার দেয়)। একটি কেবলে প্রোগ্রাম «CABLE Output»-কে ইনপুট\n  এবং «CABLE Input»-কে আউটপুট হিসেবে ব্যবহার করে; IP-TRX-CTRL উল্টোটা করে এবং হাফ ডুপ্লেক্সে কাজ করে। দুটি কেবলে, প্রতি দিকে একটি।\n- macOS: BlackHole 2ch (brew install blackhole-2ch)।\n- Linux / Raspberry: প্রোগ্রাম pactl দিয়ে নিজেই কেবল IPTRX_RX ও IPTRX_TX তৈরি করে। ডিজিটাল প্রোগ্রামে:\n  ইনপুট «Monitor of IP-TRX-CTRL_RX», আউটপুট «IP-TRX-CTRL_TX»।\nপ্রোগ্রাম PTT চাইলে IP-TRX-CTRL মাইক্রোফোনের বদলে প্রোগ্রামের আওয়াজ দিয়ে ট্রান্সমিট করে।
+Programmi digitali: 	ডিজিটাল প্রোগ্রাম: 
+Programmi digitali: audio non avviato (	ডিজিটাল প্রোগ্রাম: অডিও শুরু হয়নি (
+Pronto	প্রস্তুত
+Pronto · F1..F8 (Ctrl+Alt+F1..F8 da altri programmi), Esc interrompe · il microfono è escluso mentre parte un messaggio	প্রস্তুত · F1..F8 (অন্য প্রোগ্রাম থেকে Ctrl+Alt+F1..F8), Esc থামায় · বার্তা বাজার সময় মাইক্রোফোন নিঃশব্দ
+Pronto · F1..F8 mandano il testo della macro al server, che lo trasmette in CW (	প্রস্তুত · F1..F8 ম্যাক্রো লেখা সার্ভারে পাঠায়, যা এটি CW-তে ট্রান্সমিট করে (
+PROTEZIONE ROS\nIl server legge il ROS (SWR) della radio mentre trasmette. Con ROS da 1.9 in su la barra del ROS lampeggia in\nrosso (avviso). Con ROS da 2.5 in su per due letture di fila (circa un secondo) il server toglie il PTT, ferma\nmessaggi WAV, CW e audio verso la radio e blocca la trasmissione; sul client (e sul server) compare una finestra.\nLa trasmissione resta bloccata finché non premi «Sblocca la trasmissione»: se hai chiuso la finestra, clic sulla\nbarra del ROS per riaprirla. Controlla antenna, cavi, accordatore e banda prima di sbloccare.\nLa protezione è attiva dall'installazione; si disattiva o si cambiano le soglie in Impostazioni › Radio (server),\nanche dal client quando è collegato. Funziona se la radio fornisce il ROS a Hamlib (livello SWR).	SWR সুরক্ষা\nসার্ভার প্রেরণের সময় রেডিওর SWR পড়ে। SWR 1.9 বা বেশিতে SWR বার\nলাল জ্বলে-নেভে (সতর্কতা)। SWR 2.5 বা বেশিতে পরপর দুটি রিডিংয়ে (প্রায় এক সেকেন্ড) সার্ভার PTT ছাড়ে,\nWAV বার্তা, CW ও রেডিওর দিকে অডিও থামায় এবং প্রেরণ ব্লক করে; ক্লায়েন্টে (ও সার্ভারে) উইন্ডো দেখায়।\nপ্রেরণ ব্লক থাকে যতক্ষণ না «প্রেরণ আনলক করুন» চাপেন: উইন্ডো বন্ধ করে থাকলে\nSWR বারে ক্লিক করে আবার খুলুন। আনলক করার আগে অ্যান্টেনা, কেবল, টিউনার ও ব্যান্ড দেখুন।\nসুরক্ষা ইনস্টল থেকে চালু; এটি বন্ধ করা বা সীমা বদলানো সেটিংস › রেডিও (সার্ভার)-এ,\nসংযুক্ত থাকলে ক্লায়েন্ট থেকেও। রেডিও Hamlib-কে SWR দিলে এটি কাজ করে (স্তর SWR)।
+Protezione ROS (consigliata, attiva dall'installazione)	SWR সুরক্ষা (প্রস্তাবিত, ইনস্টল থেকে চালু)
+Prova	চেষ্টা করুন
+Provo 	চেষ্টা করুন 
+PTT\nPulsante «premi e tieni» o barra spaziatrice. Il server manda in trasmissione la radio con il metodo scelto:\nCAT, RTS, DTR, VOX o TCI. Per sicurezza il PTT si rilascia se il collegamento cade o la finestra perde il fuoco.\nLa spia RX/TX lampeggia di rosso quando la radio trasmette. Sotto il PTT una riga dice da quanto dura la\ntrasmissione e il tempo massimo, oppure perché la trasmissione non è permessa.	PTT\n«চেপে ধরে রাখুন» বোতাম বা স্পেস বার। সার্ভার বাছা পদ্ধতিতে রেডিওকে প্রেরণে দেয়:\nCAT, RTS, DTR, VOX বা TCI। নিরাপত্তার জন্য সংযোগ কাটলে বা উইন্ডো ফোকাস হারালে PTT ছেড়ে যায়।\nরেডিও ট্রান্সমিট করলে RX/TX নির্দেশক লাল জ্বলে-নেভে। PTT-এর সময় একটি লাইন দেখায় প্রেরণ\nকতক্ষণ ধরে চলছে ও সর্বোচ্চ সময়, বা প্রেরণ কেন অনুমোদিত নয়।
+PTT (PREMI E TIENI)	PTT (চেপে ধরে রাখুন)
+PTT attivo, attendo 	PTT চালু, অপেক্ষা করুন 
+PTT del programma sul server	সার্ভারে প্রোগ্রামের PTT
+PTT NON PERMESSO	PTT অনুমোদিত নয়
+PTT non riuscito: 	PTT ব্যর্থ: 
+PTT verso la radio	রেডিওর দিকে PTT
+Pulisci	মুছে ফেলুন
+Pulsanti delle bande e passo di sintonia	ব্যান্ড বোতাম ও টিউনিং ধাপ
+PUNCH da indirizzo nuovo 	নতুন ঠিকানা থেকে PUNCH 
+PUNCH ricevuto	PUNCH প্রাপ্ত
+PUNCH_ACK ricevuto	PUNCH_ACK প্রাপ্ত
+Punto d'incontro MQTT	MQTT মিলনস্থল
+può trasmettere	ট্রান্সমিট করতে পারে
+Può trasmettere (altrimenti solo ascolto)	ট্রান্সমিট করতে পারে (নইলে শুধু শোনা)
+Quanto filtrare: con i segnali deboli un valore più basso lascia passare più segnale	কতটা ফিল্টার হবে: দুর্বল সিগন্যালে কম মান বেশি সিগন্যাল যেতে দেয়
+questo PC	এই কম্পিউটার
+Questo PC: IP-TRX-CTRL 	এই কম্পিউটার: IP-TRX-CTRL 
+RADIO (SOLO SERVER)	রেডিও (শুধু সার্ভার)
+RADIO ICOM IN RETE (SERVER)	নেটওয়ার্কে ICOM রেডিও (সার্ভার)
+RADIO ICOM IN RETE (server, dalla 0.3.6)\nPer IC-7610, IC-9700, IC-705, IC-7300MK2, IC-905 e altre Icom con la rete: il server parla con la radio come\nRS-BA1 e wfview, senza cavi USB e senza un PC accanto alla radio. Sulla radio: Set › Network › Network Control ON\ne un utente in Network User1. Impostazioni › Radio Icom in rete (server): indirizzo della radio, porta 50001,\nutente e password (cifrata su questo PC). Poi: modello Hamlib della radio, PTT «CAT», scheda audio del server\n«Icom LAN · audio della radio» (ricezione e trasmissione a 8 kHz). Il CAT passa da rigctld collegato a un ponte\ninterno verso il flusso CI-V della radio. Protocollo dalle fonti di wfview (GPL 3) e kappanhang.\n  https://gitlab.com/eliggett/wfview   https://github.com/nonoo/kappanhang	নেটওয়ার্কে ICOM রেডিও (সার্ভার, 0.3.6 থেকে)\nIC-7610, IC-9700, IC-705, IC-7300MK2, IC-905 ও অন্যান্য নেটওয়ার্কযুক্ত Icom-এর জন্য: সার্ভার রেডিওর সাথে\nRS-BA1 ও wfview-এর মতো কথা বলে, USB কেবল ও রেডিওর পাশে কম্পিউটার ছাড়া। রেডিওতে: Set › Network › Network Control ON\nএবং Network User1-এ ব্যবহারকারী। সেটিংস › নেটওয়ার্কে Icom রেডিও (সার্ভার): রেডিওর ঠিকানা, পোর্ট 50001,\nব্যবহারকারী ও পাসওয়ার্ড (এই কম্পিউটারে এনক্রিপ্ট করা)। তারপর: রেডিওর Hamlib মডেল, PTT «CAT», সার্ভারের সাউন্ড কার্ড\n«Icom LAN · রেডিও অডিও» (8 kHz-এ গ্রহণ ও প্রেরণ)। CAT, rigctld দিয়ে যায় যা রেডিওর CI-V\nস্ট্রিমের দিকে অভ্যন্তরীণ সেতুতে সংযুক্ত। প্রোটোকল wfview (GPL 3) ও kappanhang-এর উৎস থেকে।\n  https://gitlab.com/eliggett/wfview   https://github.com/nonoo/kappanhang
+Radio Icom in rete: indirizzo non impostato (Impostazioni › Radio Icom in rete)	নেটওয়ার্কে Icom রেডিও: ঠিকানা দেওয়া হয়নি (সেটিংস › নেটওয়ার্কে Icom রেডিও)
+Radio Icom: serve una porta CI-V che Hamlib non usa, per esempio la seconda porta USB delle radio che la offrono come CI-V, impostata nel menu della radio. Indirizzo CI-V della radio in esadecimale (IC-7300 94, IC-705 A4, IC-9700 A2, IC-7610 98: controlla nel menu della radio). Il programma accende lo scopio e l'uscita dei dati della cascata (comandi CI-V 27 10 e 27 11). Con altre marche, per ora, il panadapter c'è solo via TCI.	Icom রেডিও: এমন CI-V পোর্ট দরকার যা Hamlib ব্যবহার করে না, যেমন যেসব রেডিও দ্বিতীয় USB পোর্টকে CI-V হিসেবে দেয় সেখানে সেটি, রেডিওর মেনুতে সেট করা। রেডিওর CI-V ঠিকানা হেক্সাডেসিমালে (IC-7300 94, IC-705 A4, IC-9700 A2, IC-7610 98: রেডিওর মেনুতে দেখুন)। প্রোগ্রাম স্ক্রিন ও ওয়াটারফল ডেটা পাঠানো চালু করে (CI-V কমান্ড 27 10 ও 27 11)। অন্য ব্র্যান্ডে panadapter আপাতত কেবল TCI দিয়ে।
+RADIO IN RETE (CLIENT DIRETTO)	নেটওয়ার্কে রেডিও (সরাসরি ক্লায়েন্ট)
+RADIO IN RETE (COLLEGAMENTO DIRETTO)	নেটওয়ার্কে রেডিও (সরাসরি সংযোগ)
+RADIO IN RETE · 	নেটওয়ার্কে রেডিও · 
+Radio in rete: 	নেটওয়ার্কে রেডিও: 
+Radio in rete: nome utente e password al massimo 	নেটওয়ার্কে রেডিও: ব্যবহারকারীর নাম ও পাসওয়ার্ড সর্বোচ্চ 
+Radio non configurata	রেডিও সেট করা নেই
+Radio non configurata (Impostazioni)	রেডিও সেট করা নেই (সেটিংস)
+RADIO REMOTA	দূরবর্তী রেডিও
+RADIO · IN LOCALE · 	রেডিও · স্থানীয় · 
+Radio: frequenza non ancora nota (la prende dal CAT)	রেডিও: ফ্রিকোয়েন্সি এখনো অজানা (CAT দিয়ে আসে)
+Radio: — (pitch non letto)	রেডিও: — (টোন পড়া হয়নি)
+RAGGIUNGIBILE	পৌঁছানো যায়
+raggiungibile	পৌঁছানো যায়
+Rapporto per segnalare un problema	সমস্যা জানানোর রিপোর্ট
+RAPPORTO PER UN PROBLEMA E VERSIONE NUOVA (dalla 0.3.0)\nImpostazioni › Abbinamento e registri › «Rapporto per un problema…»: salva un file con versione, sistema,\nimpostazioni principali e gli ultimi registri, con gli indirizzi IP pubblici sostituiti da [IP-1], [IP-2]…; poi\n«Apri la pagina delle segnalazioni» apre le Issue su GitHub, dove si allega il file.\nAll'avvio e ogni 6 ore il programma chiede a GitHub l'ultima release (api.github.com, senza account).	ত্রুটি রিপোর্ট ও নতুন সংস্করণ (0.3.0 থেকে)\nসেটিংস › জোড়া লাগানো ও লগ › «ত্রুটি রিপোর্ট…»: সংস্করণ, সিস্টেম,\nপ্রধান সেটিংস ও সাম্প্রতিক লগসহ একটি ফাইল সংরক্ষণ করে, পাবলিক IP ঠিকানা [IP-1], [IP-2]… দিয়ে বদলানো; তারপর\n«রিপোর্ট পৃষ্ঠা খুলুন» GitHub-এ Issues খোলে, যেখানে ফাইল সংযুক্ত করুন।\nশুরুতে ও প্রতি 6 ঘণ্টায় প্রোগ্রাম GitHub-কে সাম্প্রতিক সংস্করণ জিজ্ঞেস করে (api.github.com, অ্যাকাউন্ট ছাড়া)।
+Rapporto per un problema…	ত্রুটি রিপোর্ট…
+Registra	লগে লিখুন
+Registra l'audio di ogni QSO aperto nel «Registro» (dal nominativo scritto fino a «Registra»)	«লগবুক»-এ খোলা প্রতিটি QSO-র আওয়াজ রেকর্ড করুন (লেখা কল সাইন থেকে «লগে লিখুন» পর্যন্ত)
+Registrazione non avviata: 	রেকর্ডিং শুরু হয়নি: 
+registrazioni WAV nella cartella «registrazioni»	«registrazioni» ফোল্ডারে WAV রেকর্ডিং
+Registro	লগবুক
+REGISTRO DEI QSO	QSO লগ
+Registro dei QSO (ADIF e invio a GridTracker, JTAlert, Log4OM)	QSO লগ (ADIF ও GridTracker, JTAlert, Log4OM-এ পাঠানো)
+REGISTRO DEI QSO (dalla 0.3.6)\nPulsante «Registro» in alto: nominativo, RST, locatore, nome, QTH e note; frequenza, banda, modo e orari arrivano\ndalla radio. «Registra» salva in registro.adi nella cartella delle impostazioni e, se attivo, manda il QSO ai\nprogrammi di log con il protocollo UDP di WSJT-X (messaggi «QSO Logged» e «Logged ADIF», porta 2237 di serie):\nGridTracker, JTAlert, Log4OM, N1MM, HRD e altri lo registrano come un QSO di WSJT-X. «Esporta ADIF…» salva un file\nper LoTW (TQSL), QRZ e Club Log. Impostazioni › Registro dei QSO: indirizzo, porta, il mio locatore.	QSO লগ (0.3.6 থেকে)\nউপরে «লগবুক» বোতাম: কল সাইন, RST, লোকেটর, নাম, QTH ও নোট; ফ্রিকোয়েন্সি, ব্যান্ড, মোড ও সময়\nরেডিও থেকে আসে। «লগে লিখুন» সেটিংস ফোল্ডারে registro.adi-তে সংরক্ষণ করে এবং চালু থাকলে QSO\nলগ প্রোগ্রামে WSJT-X UDP প্রোটোকলে পাঠায় (বার্তা «QSO Logged» ও «Logged ADIF», ডিফল্ট পোর্ট 2237):\nGridTracker, JTAlert, Log4OM, N1MM, HRD ও অন্যরা এটি WSJT-X-এর QSO-র মতো লগ করে। «ADIF রপ্তানি…» ফাইল সংরক্ষণ করে\nLoTW (TQSL), QRZ ও Club Log-এর জন্য। সেটিংস › QSO লগ: ঠিকানা, পোর্ট, আমার লোকেটর।
+Registro esportato: 	লগবুক রপ্তানি হয়েছে: 
+Registro QSO	QSO লগ
+registro verboso acceso	বিস্তারিত লগ চালু
+Registro verboso per il debug (debug.log nella cartella dei dati: pacchetti delle radio in rete, CAT, TCI, statistiche dell'audio)	নির্ণয়ের জন্য বিস্তারিত লগ (ডেটা ফোল্ডারে debug.log: নেটওয়ার্ক রেডিওর প্যাকেট, CAT, TCI, অডিও পরিসংখ্যান)
+registro verboso spento	বিস্তারিত লগ বন্ধ
+registro… 	লগ… 
+Rete client	ক্লায়েন্টের নেটওয়ার্ক
+RETE E AUDIO	নেটওয়ার্ক ও অডিও
+Rete filtrata: chiedo al server porte 	ফিল্টার করা নেটওয়ার্ক: সার্ভারের কাছে পোর্ট চাইছি 
+rete locale	লোকাল নেটওয়ার্ক
+rete locale 	লোকাল নেটওয়ার্ক 
+rete locale —	লোকাল নেটওয়ার্ক —
+Rete server	সার্ভারের নেটওয়ার্ক
+Reti dei due PC	দুটি কম্পিউটারের নেটওয়ার্ক
+ricerca del router: prima UPnP (2 tentativi da 8 s), poi NAT-PMP…	রাউটার খোঁজ: আগে UPnP (8 সেকেন্ডের 2টি চেষ্টা), তারপর NAT-PMP…
+richiesta non valida	অবৈধ অনুরোধ
+Riduzione del rumore (Hamlib NR)	গোলমাল হ্রাস (Hamlib NR)
+Riduzione del rumore (NR)	গোলমাল হ্রাস (NR)
+Riduzione del rumore con la rete neurale HamNoise, addestrata su segnali HF: modello per la fonia in SSB/AM/FM e per il CW. Non agisce nei modi dati. Aggiunge circa 60 ms di ritardo.	নিউরাল নেটওয়ার্ক HamNoise দিয়ে গোলমাল হ্রাস, HF সিগন্যালে প্রশিক্ষিত: SSB/AM/FM-এ ফোনের জন্য একটি মডেল ও CW-এর জন্য একটি। ডিজিটাল মোডে কিছু করে না। প্রায় 60 ms বিলম্ব যোগ করে।
+RIGCTL programma digitale collegato (#	RIGCTL ডিজিটাল প্রোগ্রাম সংযুক্ত (#
+RIGCTL programma digitale scollegato (#	RIGCTL ডিজিটাল প্রোগ্রাম বিচ্ছিন্ন (#
+rigctld esterno: indirizzo e porta	বাহ্যিক rigctld: ঠিকানা ও পোর্ট
+Rileva	শনাক্ত করুন
+Rinomina	নাম বদলান
+Riprova	আবার চেষ্টা করুন
+risorse esaurite sul router	রাউটারের সম্পদ শেষ
+ritardo 	বিলম্ব 
+Ritardo fisso del tasto sul server (ms): assorbe i ritardi di internet	সার্ভারে স্থির কিয়িং বিলম্ব (ms): ইন্টারনেটের বিলম্ব শোষণ করে
+Ritardo PTT (ms)	PTT বিলম্ব (ms)
+ROS	SWR
+Rotella del mouse su una cifra: cambia quella cifra	অঙ্কের উপর মাউস হুইল: সেই অঙ্ক বদলায়
+router con IP 	IP-সহ রাউটার 
+router trovato (	রাউটার পাওয়া গেছে (
+router trovato anche con 	রাউটার এটিও পাওয়া গেছে, সাথে 
+router trovato con 	রাউটার পাওয়া গেছে, সাথে 
+router UPnP non trovato: 	UPnP রাউটার পাওয়া যায়নি: 
+RST dato	দেওয়া RST
+RST ricevuto	প্রাপ্ত RST
+RUOLI\nServer = il PC collegato alla radio (audio, CAT con Hamlib o TCI, PTT).\nClient = il PC dell'operatore. «Inverti ruoli» scambia i ruoli tra i due PC collegati.	ভূমিকা\nসার্ভার = রেডিওতে সংযুক্ত কম্পিউটার (অডিও, Hamlib বা TCI দিয়ে CAT, PTT)।\nক্লায়েন্ট = অপারেটরের কম্পিউটার। «ভূমিকা বদলান» দুটি সংযুক্ত কম্পিউটারের মধ্যে ভূমিকা বদলায়।
+Ruoli invertiti: questo PC ora è il CLIENT.	ভূমিকা বদলেছে: এই কম্পিউটার এখন ক্লায়েন্ট।
+Ruoli invertiti: questo PC ora è il SERVER.	ভূমিকা বদলেছে: এই কম্পিউটার এখন সার্ভার।
+Ruolo di questo PC	এই কম্পিউটারের ভূমিকা
+RX · audio ricevuto	RX · প্রাপ্ত অডিও
+Salva	সংরক্ষণ করুন
+Salva copia i file scelti nella cartella WAV del programma.	সংরক্ষণ করলে বাছা ফাইলগুলো প্রোগ্রামের WAV ফোল্ডারে কপি হয়।
+Salva il rapporto	রিপোর্ট সংরক্ষণ করুন
+Salva il rapporto…	রিপোর্ট সংরক্ষণ করুন…
+Salva la frequenza e il modo attuali (in questo PC o sul server, comuni a tutti i client)	বর্তমান ফ্রিকোয়েন্সি ও মোড সংরক্ষণ করুন (এই কম্পিউটারে বা সার্ভারে, সব ক্লায়েন্টের মধ্যে শেয়ার্ড)
+Salva la pagina «Trova il server»	«সার্ভার খুঁজুন» পৃষ্ঠা সংরক্ষণ করুন
+Salva la pagina «Trova il server»…	«সার্ভার খুঁজুন» পৃষ্ঠা সংরক্ষণ করুন…
+Salva memoria	মেমোরি সংরক্ষণ করুন
+Salvata. Copiala sul telefono o sul PC e aprila con il browser: chiede il codice fisso del server e trova l'indirizzo.	সংরক্ষিত। এটি ফোন বা কম্পিউটারে কপি করে ব্রাউজারে খুলুন: এটি সার্ভারের স্থায়ী কোড চাইবে এবং ঠিকানা খুঁজে পাবে।
+Salvato. Apri una segnalazione (Issue) su GitHub e allega il file.	সংরক্ষিত। GitHub-এ একটি রিপোর্ট (Issue) খুলুন এবং ফাইল সংযুক্ত করুন।
+Salva…	সংরক্ষণ করুন…
+Sblocca la trasmissione	প্রেরণ আনলক করুন
+scaduto	মেয়াদোত্তীর্ণ
+Scambia punto e linea	ডট ও ড্যাশ উল্টান
+scambio dei ruoli	ভূমিকা বদল
+Scarico IP-TRX-CTRL 	IP-TRX-CTRL ডাউনলোড করুন 
+Scegli i cavi in automatico	কেবল স্বয়ংক্রিয়ভাবে বাছুন
+scegli i due cavi nelle impostazioni	সেটিংসে দুটি কেবল বেছে নিন
+Scegli il file WAV per F	WAV ফাইল বাছুন, F-এর জন্য
+Scegli il ruolo di questo PC. I ruoli si possono invertire in seguito con «Inverti ruoli». Client diretto: questo PC comanda da solo una radio con la presa di rete (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705; Kenwood TS-890S), senza un server in mezzo.	এই কম্পিউটারের ভূমিকা বেছে নিন। ভূমিকা পরে «ভূমিকা বদলান» দিয়ে বদলানো যায়। সরাসরি ক্লায়েন্ট: এই কম্পিউটার একাই নেটওয়ার্ক সংযোগসহ রেডিও নিয়ন্ত্রণ করে (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705; Kenwood TS-890S), মাঝে সার্ভার ছাড়া।
+Scegli prima il modello di radio.	আগে রেডিওর মডেল বেছে নিন।
+Scheda d'ingresso del server (audio della radio)	সার্ভারের ইনপুট সাউন্ড কার্ড (রেডিও অডিও)
+Scheda d'uscita del server (audio verso la radio)	সার্ভারের আউটপুট সাউন্ড কার্ড (রেডিওর দিকে অডিও)
+Schede audio del server	সার্ভারের সাউন্ড কার্ড
+SCHEDE AUDIO DEL SERVER\nIl client vede se le schede del server sono silenziate dal sistema operativo e può togliere il mute.\nDal riquadro «Schede audio del server» il client sceglie anche quali schede usa il server (ingresso = audio della\nradio, uscita = audio verso la radio): il server riavvia l'audio sulle schede nuove e, se non si aprono, torna a\nquelle di prima e lo segnala. La scelta resta salvata sul server.	সার্ভারের সাউন্ড কার্ড\nক্লায়েন্ট দেখে সার্ভারের কার্ড অপারেটিং সিস্টেম নিঃশব্দ করেছে কিনা এবং নিঃশব্দ তুলতে পারে।\n«সার্ভারের সাউন্ড কার্ড» ঘর থেকে ক্লায়েন্ট এটিও বাছে সার্ভার কোন কার্ড ব্যবহার করবে (ইনপুট = রেডিও\nঅডিও, আউটপুট = রেডিওর দিকে অডিও): সার্ভার নতুন কার্ডে অডিও আবার শুরু করে এবং না খুললে\nআগেরগুলোতে ফিরে জানায়। পছন্দটি সার্ভারে সংরক্ষিত থাকে।
+Schede audio del server non apribili (	সার্ভারের সাউন্ড কার্ড খোলা যায় না (
+sconosciuto (un solo server STUN)	অজানা (কেবল একটি STUN সার্ভার)
+Scrivi due porte diverse tra 1024 e 65535: la prima per il controllo (TCP), la seconda per l'audio (TCP e UDP).	1024 ও 65535-এর মধ্যে দুটি আলাদা পোর্ট লিখুন: প্রথমটি নিয়ন্ত্রণের (TCP), দ্বিতীয়টি অডিওর (TCP ও UDP)।
+Scrivi il nome utente impostato nella radio (Network User1).	রেডিওতে সেট করা ব্যবহারকারীর নাম লিখুন (Network User1)।
+Scrivi il nominativo del corrispondente.	প্রতিপক্ষ স্টেশনের কল সাইন লিখুন।
+Scrivi il numero di 10 cifre che compare sul server (vale 10 minuti) oppure il codice fisso del server (12 cifre). Ogni server abbinato resta nell'elenco del client: dopo si sceglie da lì, senza numero.	সার্ভারে দেখানো 10 অঙ্কের সংখ্যা লিখুন (10 মিনিট বৈধ), বা সার্ভারের স্থায়ী কোড (12 অঙ্ক)। প্রতিটি জোড়া লাগানো সার্ভার ক্লায়েন্টের তালিকায় থাকে: পরে সেখান থেকে বেছে নিন, সংখ্যা ছাড়া।
+Scrivi l'indirizzo della radio (quello che mostra il menu Network della radio).	রেডিওর ঠিকানা লিখুন (যা রেডিওর Network মেনু দেখায়)।
+Scrivi la frequenza in Hz, per esempio 14025000.	ফ্রিকোয়েন্সি Hz-এ লিখুন, যেমন 14025000।
+Scrivi una nota e premi Invio	একটি নোট লিখে Enter চাপুন
+Se non è questo, UPnP è spento sul router: entra nella pagina del router (di solito 192.168.1.1 o 192.168.0.1), cerca la voce «UPnP» (spesso in Rete, NAT, Avanzate o Servizi) e attivala. Sul FRITZ!Box va abilitata anche per il singolo PC (Internet › Abilitazioni, «abilitazione porte automatica»).	এটি না হলে রাউটারে UPnP বন্ধ: রাউটারের পৃষ্ঠা খুলুন (সাধারণত 192.168.1.1 বা 192.168.0.1), «UPnP» আইটেম খুঁজুন (প্রায়ই নেটওয়ার্ক, NAT, উন্নত বা পরিষেবা-র অধীনে) এবং চালু করুন। FRITZ!Box-এ সংশ্লিষ্ট কম্পিউটারের জন্যও অনুমতি দিতে হবে (Internet › Permit Access, «স্বয়ংক্রিয় পোর্ট মুক্তি»)।
+Se è la 0.2.0 mancano la scelta delle schede audio del server (0.2.1) e il collegamento sulla rete locale (0.2.2). Conviene aggiornarlo.	এটি 0.2.0 হলে সার্ভারের সাউন্ড কার্ড বাছাই (0.2.1) ও লোকাল নেটওয়ার্কে সংযোগ (0.2.2) নেই। আপডেট করা ভালো।
+secondi	সেকেন্ড
+Sei in solo ascolto: trasmette 	আপনি শুধু শুনছেন · ট্রান্সমিট করছে: 
+sei in solo ascolto: trasmette 	আপনি শুধু শুনছেন · ট্রান্সমিট করছে: 
+SERVER\nla radio è collegata a questo PC	সার্ভার\nরেডিও এই কম্পিউটারে সংযুক্ত
+Server (la radio è collegata qui)	সার্ভার (রেডিও এখানে সংযুক্ত)
+SERVER (STAZIONE RADIO)	সার্ভার (রেডিও স্টেশন)
+Server abbinati (il client si collega a uno per volta: si sceglie nella finestra principale)	জোড়া লাগানো সার্ভার (ক্লায়েন্ট একবারে একটিতে সংযুক্ত হয়: প্রধান উইন্ডোতে বাছা)
+Server abbinati: scegliendone un altro, il collegamento in corso si chiude	জোড়া লাগানো সার্ভার: অন্যটি বাছলে বর্তমান সংযোগ বন্ধ হয়
+Server non raggiungibile	সার্ভার পৌঁছানো যায় না
+Server non raggiungibile · giro 	সার্ভার পৌঁছানো যায় না · রাউন্ড 
+Server non raggiungibile, riprovo…	সার্ভার পৌঁছানো যায় না, আবার চেষ্টা…
+Server TCI	TCI সার্ভার
+SERVER TCI PER JTDX (CLIENT)	JTDX-এর জন্য TCI সার্ভার (ক্লায়েন্ট)
+Server TCI per JTDX, WSJT-X improved, MSHV e gli altri programmi TCI (CAT e audio senza cavi virtuali)	JTDX, WSJT-X improved, MSHV ও অন্যান্য TCI প্রোগ্রামের জন্য TCI সার্ভার (ভার্চুয়াল কেবল ছাড়া CAT ও অডিও)
+Servono quando il router non apre le porte da solo (UPnP spento, doppio NAT, ripetitore o nodo mesh che risponde al posto del router): inoltra sul router principale queste due porte verso questo PC, stesso numero dentro e fuori, poi premi «Usa queste porte». 	দরকার যখন রাউটার নিজে পোর্ট খোলে না (UPnP বন্ধ, ডবল NAT, রিপিটার বা mesh নোড যা রাউটারের বদলে সাড়া দেয়): এই দুটি পোর্ট প্রধান রাউটারে এই কম্পিউটারের দিকে ফরোয়ার্ড করুন, ভেতরে ও বাইরে একই নম্বর, তারপর «এই পোর্টগুলো ব্যবহার করুন» চাপুন। 
+Sessione con la radio interrotta, riapro…	রেডিওর সাথে সেশন বিঘ্নিত, আবার খুলছি…
+Si attiva sul server. Da qui puoi salvare la pagina «Trova il server» da tenere sul telefono o su un altro PC.	সার্ভারে চালু করা হয়। এখান থেকে «সার্ভার খুঁজুন» পৃষ্ঠা সংরক্ষণ করতে পারেন যাতে ফোনে বা অন্য কম্পিউটারে থাকে।
+SICUREZZA DELLA 0.3.8\n- Broker cifrati: il collegamento ai broker usa TLS (broker.hivemq.com:8883, test.mosquitto.org:8886,\n  broker.emqx.io:8883) con il certificato verificato dalle autorità del sistema; se una rete o un PC vecchio non ci\n  riescono si torna da soli alla 1883. I programmi in chiaro e quelli cifrati si trovano lo stesso.\n- Segretezza futura: tra due programmi 0.3.8 ogni sessione ha chiavi effimere (ECDH P-256) oltre alla chiave\n  dell'abbinamento; chi la rubasse un giorno non potrebbe decifrare il traffico registrato prima. Con le versioni\n  precedenti resta l'handshake di prima.\n- Codici: oltre al blocco per indirizzo, dopo 30 codici sbagliati in 10 minuti da qualunque indirizzo abbinamenti\n  e accessi dal browser si sospendono per 15 minuti; i client già abbinati si collegano normalmente.	0.3.8-এ নিরাপত্তা\n- এনক্রিপ্ট করা brokers: brokers-এর সাথে সংযোগ TLS ব্যবহার করে (broker.hivemq.com:8883, test.mosquitto.org:8886,\n  broker.emqx.io:8883) সিস্টেমের ইস্যুয়ারদের যাচাইকৃত সার্টিফিকেটসহ; কোনো নেটওয়ার্ক বা পুরোনো কম্পিউটার\n  এটি সামলাতে না পারলে নিজে 1883-এ ফেরে। এনক্রিপ্ট করা ও না-করা প্রোগ্রাম সব সময় পরস্পরকে খুঁজে পায়।\n- ফরোয়ার্ড সিক্রেসি: দুটি 0.3.8 প্রোগ্রামের মধ্যে প্রতিটি সেশনের অস্থায়ী কী থাকে (ECDH P-256) জোড়া লাগানোর\n  কী-র পাশাপাশি; যে কোনোদিন এটি চুরি করে সে আগে রেকর্ড করা ট্রাফিক ডিক্রিপ্ট করতে পারে না। পুরোনো\n  সংস্করণের সাথে আগের হ্যান্ডশেক থাকে।\n- কোড: ঠিকানা অনুযায়ী ব্লকের পাশাপাশি, যেকোনো ঠিকানা থেকে 10 মিনিটে 30টি ভুল কোডের পর জোড়া লাগানো ও ব্রাউজার থেকে প্রবেশ\n  15 মিনিটের জন্য ব্লক হয়; আগে জোড়া লাগানো ক্লায়েন্ট স্বাভাবিকভাবে সংযুক্ত হয়।
+SICUREZZA IN TRASMISSIONE	প্রেরণ নিরাপত্তা
+SICUREZZA IN TRASMISSIONE (SERVER)	প্রেরণ নিরাপত্তা (সার্ভার)
+SICUREZZA IN TRASMISSIONE (server, dalla 0.3.0)\nImpostazioni › Sicurezza in trasmissione (server), valgono per tutti i client:\n- Tempo massimo di una trasmissione (attivo, 180 s; da 30 a 600): allo scadere il PTT si toglie e resta tolto\n  finché non lo rilasci. 15 secondi prima la riga sotto il PTT diventa rossa.\n- Niente cambi di frequenza, modo, filtro, VFO B e split mentre la radio trasmette (attivo).\n- Precedenza a chi è alla radio (attiva, 3 minuti; da 1 a 30): se la radio trasmette senza che il programma l'abbia\n  comandata, o se si preme il PTT del programma sul server, il client non trasmette per quei minuti. Sul server un\n  clic sulla riga sotto il PTT toglie il blocco. Serve una radio che dica via CAT quando trasmette.\n- Solo ascolto: in Impostazioni › Abbinamento il server sceglie per ogni client «Può trasmettere» o no. Chi si\n  abbina con il codice fisso parte in solo ascolto (opzione attiva di serie).	প্রেরণ নিরাপত্তা (সার্ভার, 0.3.0 থেকে)\nসেটিংস › প্রেরণ নিরাপত্তা (সার্ভার), সব ক্লায়েন্টে প্রযোজ্য:\n- প্রেরণের সর্বোচ্চ সময় (চালু, 180 সে; 30 থেকে 600): শেষ হলে PTT ছাড়ে এবং ছাড়া থাকে\n  যতক্ষণ না আপনি এটি ছাড়েন। 15 সেকেন্ড আগে PTT-এর নিচের লাইন লাল হয়।\n- রেডিও ট্রান্সমিট করার সময় ফ্রিকোয়েন্সি, মোড, ফিল্টার, VFO B ও split-এ কোনো পরিবর্তন নয় (চালু)।\n- রেডিওর কাছে থাকা ব্যক্তির অগ্রাধিকার (চালু, 3 মিনিট; 1 থেকে 30): প্রোগ্রাম চালু না করলেও রেডিও\n  ট্রান্সমিট করলে, বা সার্ভারে প্রোগ্রামের PTT চাপলে, ক্লায়েন্ট সেই মিনিটগুলোতে ট্রান্সমিট করে না। সার্ভারে\n  PTT-এর নিচের লাইনে ক্লিক করলে ব্লক ওঠে। এমন রেডিও দরকার যা CAT দিয়ে জানায় কখন ট্রান্সমিট করছে।\n- শুধু শোনা: সেটিংস › জোড়া লাগানো-তে সার্ভার প্রতিটি ক্লায়েন্টের জন্য «ট্রান্সমিট করতে পারে» বা না বাছে। যে\n  স্থায়ী কোড দিয়ে জোড়া লাগায় সে শুধু শোনা দিয়ে শুরু করে (ডিফল্টে চালু বিকল্প)।
+simmetrico (porte 	প্রতিসম (পোর্ট 
+SINTONIA CON LA ROTELLA\nMouse su una cifra della QRG (VFO A o VFO B) e rotella: quella cifra sale o scende di uno, con riporto sulle\ncifre a sinistra (sulle centinaia di Hz un passo = 100 Hz, sui kHz = 1 kHz…). La radio riceve la frequenza\nmentre giri; il numero mostrato è quello scelto finché la radio non conferma.	হুইল দিয়ে টিউনিং\nফ্রিকোয়েন্সির অঙ্কের উপর মাউস (VFO A বা VFO B) ও হুইল: সেই অঙ্ক এক বাড়ে বা কমে, বামের\nঅঙ্কে ক্যারিসহ (Hz-এর শতকে এক ধাপ = 100 Hz, kHz-এ = 1 kHz…)। ঘোরানোর সময় রেডিও\nফ্রিকোয়েন্সি পায়; দেখানো সংখ্যাটি বাছা সংখ্যা, যতক্ষণ না রেডিও নিশ্চিত করে।
+SkyRoof chiara	SkyRoof হালকা
+SkyRoof classica	SkyRoof ক্লাসিক
+SkyRoof fuoco	SkyRoof আগুন
+SkyRoof spettro	SkyRoof স্পেকট্রাম
+SkyRoof verde	SkyRoof সবুজ
+SkyRoof viola	SkyRoof বেগুনি
+Soglia	সীমা
+Soglie e attivazione: Impostazioni › Radio (server) › Protezione ROS. Ogni blocco è scritto in sessioni.log.	সীমা ও সক্রিয়করণ: সেটিংস › রেডিও (সার্ভার) › SWR সুরক্ষা। প্রতিটি ব্লক sessioni.log-এ লেখা হয়।
+solo ascolto	শুধু শোনা
+Sopra la soglia di avviso la barra del ROS lampeggia; sopra la soglia di blocco, per due letture di fila, il PTT si toglie, i messaggi e il CW si fermano e la trasmissione resta bloccata finché l'operatore non la sblocca dalla finestra che compare sul client (e qui).	সতর্কতা সীমার উপরে SWR বার জ্বলে-নেভে; ব্লক সীমার উপরে পরপর দুটি রিডিংয়ে PTT ছাড়ে, বার্তা ও CW থামে, এবং প্রেরণ ব্লক থাকে যতক্ষণ না অপারেটর ক্লায়েন্টে (ও এখানে) দেখানো উইন্ডোতে আনলক করেন।
+spento	বন্ধ
+spento (Impostazioni › Panadapter)	বন্ধ (সেটিংস › Panadapter)
+spento nelle Impostazioni	সেটিংসে বন্ধ
+SPLIT\nVFO B = VFO A + offset, da −50 a +50 kHz; passo 1 kHz in fonia, 0,1 kHz in CW.	SPLIT\nVFO B = VFO A + সরণ, −50 থেকে +50 kHz; ফোনে 1 kHz ধাপ, CW-তে 0.1 kHz।
+SPLIT attivo · RX su VFO A, TX su VFO B	SPLIT চালু · RX VFO A-তে, TX VFO B-তে
+Squelch vocale	কণ্ঠ squelch
+Squelch vocale in SSB, AM e FM: apre solo con la voce, non con portanti o scariche	SSB, AM ও FM-এ কণ্ঠ squelch: কেবল কথায় খোলে, ক্যারিয়ার বা গোলমালে নয়
+statistiche audio: pacchetti ricevuti 	অডিও পরিসংখ্যান: প্রাপ্ত প্যাকেট 
+Stato	অবস্থা
+stato sconosciuto	অজানা অবস্থা
+STAZIONE	স্টেশন
+stessa porta per PTT e CW: CW su 	PTT ও CW-এর জন্য একই পোর্ট: CW এখানে 
+Sto cercando il router: attendi qualche secondo.	রাউটার খুঁজছি: কয়েক সেকেন্ড অপেক্ষা করুন।
+STRUMENTI	মিটার
+Strumento ALC	ALC মিটার
+Su di un passo	এক ধাপ উপরে
+Su Windows serve una coppia di porte virtuali com0com (per esempio COM10 e COM11): qui scegli una delle due, nel programma di log l'altra come porta del WinKeyer.	Windows-এ ভার্চুয়াল com0com পোর্টের একটি জোড়া দরকার (যেমন COM10 ও COM11): একটি এখানে বাছুন আর অন্যটি লগ প্রোগ্রামে WinKeyer পোর্ট হিসেবে।
+Sul server (comune a tutti i client)	সার্ভারে (সব ক্লায়েন্টের মধ্যে শেয়ার্ড)
+Tasti globali non disponibili senza X11 (Wayland)	X11 ছাড়া (Wayland) বৈশ্বিক শর্টকাট উপলব্ধ নয়
+Tasti globali non disponibili: 	বৈশ্বিক শর্টকাট উপলব্ধ নয়: 
+tasto CW manuale	ম্যানুয়াল CW কী
+Tasto CW manuale: sul server imposta l'invio CW su una linea DTR o RTS	ম্যানুয়াল CW কী: সার্ভারে CW প্রেরণ DTR বা RTS লাইনে সেট করুন
+TASTO CW USB E MIDI	USB ও MIDI CW কী
+TASTO CW USB E MIDI (client, dalla 0.3.6)\nImpostazioni › Tasto CW USB e MIDI. Modo tastiera (VBand, Vail e simili): Ctrl sinistro = punto, Ctrl destro =\nlinea. Manipolatore iambico modo A o B, oppure tasto verticale; velocità 5-60 WPM, scambio punto/linea, tono di\nascolto sul PC al pitch CW. MIDI (Vail in modo MIDI, TinyMIDI): Do = verticale, Do# = punto, Re = linea; Windows\ne Linux (gruppo «audio»), non sul Mac. Il manipolatore è sul client e manda i tempi del tasto al server, che li\nripete con il ritardo fisso del tasto CW. Nella pagina web: Impostazioni › Tasto CW (tastiera; MIDI con Chrome/Edge).	USB ও MIDI CW কী (ক্লায়েন্ট, 0.3.6 থেকে)\nসেটিংস › USB ও MIDI CW কী। কীবোর্ড মোড (VBand, Vail ও অনুরূপ): বাম Ctrl = ডট, ডান Ctrl =\nড্যাশ। Iambic কী মোড A বা B, বা সোজা কী; গতি 5-60 WPM, ডট/ড্যাশ উল্টানো, কম্পিউটারে\nCW টোনে পর্যবেক্ষণ আওয়াজ। MIDI (MIDI মোডে Vail, TinyMIDI): C = সোজা, C# = ডট, D = ড্যাশ; Windows\nও Linux («audio» গ্রুপ), Mac-এ নয়। কী ক্লায়েন্টে আছে এবং কিয়িংয়ের সময় সার্ভারে পাঠায়, যা\nCW কী-র স্থির বিলম্বে এগুলো পুনরাবৃত্তি করে। ওয়েব পৃষ্ঠায়: সেটিংস › CW কী (কীবোর্ড; Chrome/Edge-এ MIDI)।
+Tasto MIDI (Vail in modo MIDI, TinyMIDI): nota Do = verticale, Do# = punto, Re = linea	MIDI কী (MIDI মোডে Vail, TinyMIDI): নোট C = সোজা, C# = ডট, D = ড্যাশ
+Tasto MIDI non disponibile: 	MIDI কী উপলব্ধ নয়: 
+Tasto su linea DTR	DTR লাইনে কিয়িং
+Tasto su linea RTS	RTS লাইনে কিয়িং
+tasto su porta seriale	সিরিয়াল পোর্টে কিয়িং
+Tasto USB in modo tastiera (VBand, Vail): Ctrl sinistro = punto, Ctrl destro = linea	কীবোর্ড মোডে USB কী (VBand, Vail): বাম Ctrl = ডট, ডান Ctrl = ড্যাশ
+Tasto verticale	সোজা কী
+Tavolozze di SkyRoof (VE3NEA) o quella originale; valgono anche per il panadapter.	SkyRoof (VE3NEA)-এর প্যালেট বা মূলগুলো; এগুলো panadapter-এও প্রযোজ্য।
+TCI (ExpertSDR, Thetis e altri SDR)	TCI (ExpertSDR, Thetis ও অন্যান্য SDR)
+TCI non collegato	TCI সংযুক্ত নয়
+TCI · audio della radio	TCI · রেডিও অডিও
+TCI · flusso IQ	TCI · IQ স্ট্রিম
+TCI: collegamento in corso	TCI: সংযুক্ত হচ্ছি
+Tempo massimo (da 30 a 600 s): conta le trasmissioni comandate dal programma (PTT, messaggi, tasto CW su linea seriale, programmi digitali); allo scadere il PTT si toglie e resta tolto finché l'operatore non lo rilascia. Precedenza: se la radio trasmette senza che il programma l'abbia comandata (microfono o PTT della radio), o se si preme il PTT di questo programma sul server, la trasmissione del client si blocca per i minuti scelti (da 1 a 30); funziona con le radio che dicono via CAT quando sono in trasmissione. Il blocco si toglie prima con un clic sulla riga sotto il PTT.	সর্বোচ্চ সময় (30 থেকে 600 সে): প্রোগ্রামের চালু করা প্রেরণ গোনে (PTT, বার্তা, সিরিয়াল লাইনে CW কী, ডিজিটাল প্রোগ্রাম); শেষ হলে PTT ছাড়ে এবং ছাড়া থাকে যতক্ষণ না অপারেটর এটি ছাড়েন। অগ্রাধিকার: প্রোগ্রাম চালু না করলেও রেডিও ট্রান্সমিট করলে (রেডিওর মাইক্রোফোন বা PTT), বা সার্ভারে এই প্রোগ্রামের PTT চাপলে, ক্লায়েন্টের প্রেরণ বাছা মিনিটের জন্য ব্লক হয় (1 থেকে 30); যেসব রেডিও CAT দিয়ে প্রেরণ জানায় সেগুলোতে কাজ করে। PTT-এর নিচের লাইনে ক্লিক করে ব্লক আগেই তোলা যায়।
+Tempo massimo di trasmissione (	প্রেরণের সর্বোচ্চ সময় (
+Tempo massimo di trasmissione raggiunto: rilascia il PTT per trasmettere di nuovo.	প্রেরণের সর্বোচ্চ সময় পূর্ণ: আবার ট্রান্সমিট করতে PTT ছাড়ুন।
+Tempo massimo di trasmissione, blocco dei cambi di frequenza in trasmissione, precedenza a chi è alla radio e solo ascolto si impostano sul server: valgono per tutti i client.	প্রেরণের সর্বোচ্চ সময়, প্রেরণের সময় ফ্রিকোয়েন্সি বদলে ব্লক, রেডিওর কাছে থাকা ব্যক্তির অগ্রাধিকার ও শুধু শোনা সার্ভারে সেট হয়: সব ক্লায়েন্টে প্রযোজ্য।
+Tempo massimo di una trasmissione	প্রেরণের সর্বোচ্চ সময়
+tentativo 	চেষ্টা 
+tenuta dello squelch	squelch হোল্ড সময়
+Testo da trasmettere	পাঠানোর লেখা
+Togli accesso	প্রবেশাধিকার প্রত্যাহার
+Togli dall'elenco	তালিকা থেকে সরান
+Togli il mute da solo	নিঃশব্দ স্বয়ংক্রিয়ভাবে তুলুন
+Togli mute	নিঃশব্দ তুলুন
+Toglie i blocchi del firewall di Windows per questo programma (anche quelli creati premendo «Annulla» alla prima richiesta di Windows) e consente le connessioni in arrivo su tutte le reti. Chiede la conferma di amministratore.	এই প্রোগ্রামের জন্য Windows ফায়ারওয়ালের ব্লক সরায় (Windows-এর প্রথম প্রশ্নে «বাতিল» চাপায় তৈরি হওয়াগুলোও) এবং সব নেটওয়ার্কে আগত সংযোগের অনুমতি দেয়। প্রশাসকের নিশ্চিতকরণ চায়।
+Tolgo il blocco della trasmissione remota? Il client potrà trasmettere subito.	দূরবর্তী প্রেরণের ব্লক তুলবেন? ক্লায়েন্ট সঙ্গে সঙ্গে ট্রান্সমিট করতে পারবে।
+Tolgo l'accesso a «	প্রবেশাধিকার প্রত্যাহার করছি «
+Tolgo «	সরাচ্ছি «
+Tono di ascolto qui (al pitch CW del programma)	এখানে পর্যবেক্ষণ আওয়াজ (প্রোগ্রামের CW টোনে)
+Trasmissione bloccata per ROS alto: testo CW non inviato	উচ্চ SWR-এর কারণে প্রেরণ ব্লক: CW লেখা পাঠানো হয়নি
+Trasmissione bloccata: ROS 	প্রেরণ ব্লক: SWR 
+trasmissione dalla radio	রেডিও থেকে প্রেরণ
+Trasmissione del client bloccata per 	ক্লায়েন্টের প্রেরণ ব্লক, সময় 
+Trasmissione non permessa: 	প্রেরণ অনুমোদিত নয়: 
+Trasmissione sbloccata.	প্রেরণ আনলক হয়েছে।
+Trasmissione sbloccata: controlla antenna e cavi prima di trasmettere	প্রেরণ আনলক হয়েছে: ট্রান্সমিট করার আগে অ্যান্টেনা ও কেবল দেখুন
+Troppi codici sbagliati (	অনেক ভুল কোড (
+Troppi tentativi sbagliati: riprova tra qualche minuto.	অনেক ভুল চেষ্টা: কয়েক মিনিট পরে আবার চেষ্টা করুন।
+Trovata su 	পাওয়া গেছে, এখানে 
+Trovati 	পাওয়া গেছে 
+trovato il router giusto con UPnP · IP esterno dichiarato: 	UPnP দিয়ে সঠিক রাউটার পাওয়া গেছে · জানানো বাহ্যিক IP: 
+Trovato un cavo virtuale: funziona in semi-duplex (ricezione e trasmissione si alternano sullo stesso cavo).	একটি ভার্চুয়াল কেবল পাওয়া গেছে: হাফ ডুপ্লেক্সে কাজ করে (গ্রহণ ও প্রেরণ একই কেবলে পালাক্রমে)।
+TX e RX su VFO A	TX ও RX VFO A-তে
+TX · audio inviato	TX · পাঠানো অডিও
+TX · MESSAGGIO	TX · বার্তা
+UDP bloccato o STUN non raggiungibile	UDP ব্লক বা STUN পৌঁছানো যায় না
+ULTIMI QSO	শেষ QSO
+Un client in solo ascolto non può cambiare la protezione ROS.	শুধু শোনার ক্লায়েন্ট SWR সুরক্ষা বদলাতে পারে না।
+Un client in solo ascolto non può chiedere lo scambio dei ruoli.	শুধু শোনার ক্লায়েন্ট ভূমিকা বদল চাইতে পারে না।
+Un client in solo ascolto non può sbloccare la trasmissione.	শুধু শোনার ক্লায়েন্ট প্রেরণ আনলক করতে পারে না।
+UPnP attivo (	UPnP চালু (
+UPnP attivo sul router (	রাউটারে UPnP চালু (
+UPnP da un apparecchio della rete (	নেটওয়ার্কের ডিভাইস থেকে UPnP (
+UPNP E LED\nAll'avvio (server e client) una finestra dice se il router ha UPnP attivo e, se manca, la causa probabile e cosa\nfare. Il LED «UPnP» in alto è verde lampeggiante finché il router risponde (controllo ogni 60 s), rosso se manca,\ngrigio durante la ricerca. Clic sul LED per riaprire la finestra.	UPNP ও নির্দেশক\nশুরুতে (সার্ভার ও ক্লায়েন্ট) একটি উইন্ডো দেখায় রাউটারে UPnP চালু কিনা এবং না থাকলে সম্ভাব্য কারণ ও কী\nকরতে হবে। উপরের «UPnP» নির্দেশক রাউটার সাড়া দেওয়া পর্যন্ত সবুজ জ্বলে-নেভে (প্রতি 60 সে যাচাই), না থাকলে লাল,\nখোঁজের সময় ধূসর। উইন্ডো আবার খুলতে নির্দেশকে ক্লিক করুন।
+UPnP era attivo ma il router ha smesso di rispondere.\n\n	UPnP চালু ছিল কিন্তু রাউটার সাড়া দেওয়া বন্ধ করেছে।\n\n
+UPnP non disponibile · 	UPnP উপলব্ধ নয় · 
+UPnP non disponibile: 	UPnP উপলব্ধ নয়: 
+UPnP non risponde: provo NAT-PMP	UPnP সাড়া দেয় না: NAT-PMP চেষ্টা করছি
+UPnP non trovato sul router (	রাউটারে UPnP পাওয়া যায়নি (
+UPnP non trovato sul router: clic per i dettagli	রাউটারে UPnP পাওয়া যায়নি: বিস্তারিত জানতে ক্লিক করুন
+UPnP solo su un altro apparecchio della rete (	UPnP কেবল নেটওয়ার্কের অন্য ডিভাইসে (
+UPnP sul router: ricerca in corso	রাউটারে UPnP: খোঁজা হচ্ছে
+UPnP: ricerca in corso	UPnP: খোঁজা হচ্ছে
+UPnP: tentativo 	UPnP: চেষ্টা 
+Usa programmi digitali (WSJT-X, JTDX, JS8Call, fldigi…) con questo client	এই ক্লায়েন্টের সাথে ডিজিটাল প্রোগ্রাম (WSJT-X, JTDX, JS8Call, fldigi…) ব্যবহার করুন
+Usa queste porte	এই পোর্টগুলো ব্যবহার করুন
+Usa un rigctld esterno già avviato	ইতিমধ্যে চলমান বাহ্যিক rigctld ব্যবহার করুন
+Uscita: verso l'ingresso TX della radio	আউটপুট: রেডিওর TX ইনপুটের দিকে
+Utente	ব্যবহারকারী
+utente	ব্যবহারকারী
+Vai	যান
+Variabili: {MYCALL} mio nominativo · {CALL} corrispondente · {NR} numero progressivo · {RST} rapporto. Prova = ascolto in sidetone locale, senza trasmettere. In trasmissione il testo è inviato con il keyer interno della radio (send_morse).	চলক: {MYCALL} আমার কল সাইন · {CALL} প্রতিপক্ষ · {NR} ক্রমিক সংখ্যা · {RST} রিপোর্ট। চেষ্টা = স্থানীয় পর্যবেক্ষণ আওয়াজে শুনুন, ট্রান্সমিট না করে। প্রেরণে লেখাটি রেডিওর অন্তর্নির্মিত কিয়ার দিয়ে পাঠানো হয় (send_morse)।
+Velocità	গতি
+velocità	গতি
+Velocità RX	RX গতি
+Velocità TX	TX গতি
+Verde	সবুজ
+verde	সবুজ
+verifico IPv4 / IPv6…	IPv4 / IPv6 যাচাই করছি…
+versione non supportata	সংস্করণ সমর্থিত নয়
+VERSIONI COMPATIBILI\nServer e client devono avere versioni dello stesso «protocollo». La versione di questo PC è nella finestra «Informazioni e licenze».\n  Versioni          Protocollo   Compatibili con\n  0.1.0 – 0.1.3     1            solo 0.1.x\n  0.2.0 – 0.2.8     2            tutte le 0.2.x\n  0.3.0 - 0.6.0     3            solo 0.3.x (numero a 10 cifre, codice fisso, più client, sicurezza TX, panadapter; 0.3.1 browser;\n                                 0.3.2 aggiornamenti automatici)\nDentro la serie 0.2 alcune funzioni servono su tutti e due i PC:\n  scelta delle schede audio del server dal client ......... 0.2.1 o successiva\n  server senza UPnP e collegamento sulla rete locale ...... 0.2.2 o successiva\n  scambio della versione e controllo automatico ........... 0.2.3 o successiva\n  porte in uscita del client comunicate al server ......... 0.2.4 o successiva\n  protezione ROS (avviso e blocco della trasmissione) ..... 0.2.4 o successiva\n  CAT e audio del server via TCI ......................... 0.2.5 sul server\n  ciclo delle porte anche nell'abbinamento ............... 0.2.7 su entrambi i PC\n  numero a 10 cifre ed elenco dei server sul client ....... 0.3.0 su entrambi i PC\n  più client sul server e codice fisso del server ......... 0.3.0 su entrambi i PC\n  sicurezza in trasmissione, comandi radio, panadapter .... 0.3.0 su entrambi i PC\n  accesso dal browser (pagina web HTTPS) .................. 0.3.1 sul server\n  aggiornamenti automatici ............................... 0.3.2 su ciascun PC (ognuno si aggiorna per sé)\nDalla 0.2.3 i due PC si scambiano la versione (sul broker MQTT durante l'abbinamento e all'inizio di ogni\ncollegamento). Se il protocollo è diverso l'abbinamento si ferma e compare una finestra; se l'altro PC è\npiù vecchio compare un avviso. La versione dell'altro PC si vede nella riga della sua rete.	সামঞ্জস্যপূর্ণ সংস্করণ\nসার্ভার ও ক্লায়েন্টের সংস্করণ একই «প্রোটোকল»-এর হতে হবে। এই কম্পিউটারের সংস্করণ «পরিচিতি ও লাইসেন্স» উইন্ডোতে।\n  সংস্করণ           প্রোটোকল     সামঞ্জস্যপূর্ণ\n  0.1.0 – 0.1.3     1            কেবল 0.1.x\n  0.2.0 – 0.2.8     2            সব 0.2.x\n  0.3.0 - 0.6.0     3            কেবল 0.3.x (10 অঙ্কের সংখ্যা, স্থায়ী কোড, একাধিক ক্লায়েন্ট, প্রেরণ নিরাপত্তা, panadapter; 0.3.1 ব্রাউজার;\n                                 0.3.2 স্বয়ংক্রিয় আপডেট)\n0.2 সিরিজে কিছু বৈশিষ্ট্য দুটি কম্পিউটারেই দরকার:\n  ক্লায়েন্ট থেকে সার্ভারের সাউন্ড কার্ড বাছাই ..... 0.2.1 বা নতুন\n  UPnP ছাড়া সার্ভার ও লোকাল নেটওয়ার্কে সংযোগ ... 0.2.2 বা নতুন\n  সংস্করণ বিনিময় ও স্বয়ংক্রিয় যাচাই ........... 0.2.3 বা নতুন\n  ক্লায়েন্টের বহির্গামী পোর্ট সার্ভারকে জানানো . 0.2.4 বা নতুন\n  SWR সুরক্ষা (সতর্কতা ও প্রেরণ ব্লক) ........... 0.2.4 বা নতুন\n  TCI দিয়ে সার্ভারের CAT ও অডিও ................ সার্ভারে 0.2.5\n  জোড়া লাগানোতেও পোর্ট চক্র .................. দুটি কম্পিউটারে 0.2.7\n  10 অঙ্কের সংখ্যা ও ক্লায়েন্টে সার্ভার তালিকা ... দুটি কম্পিউটারে 0.3.0\n  সার্ভারে একাধিক ক্লায়েন্ট ও স্থায়ী কোড ....... দুটি কম্পিউটারে 0.3.0\n  প্রেরণ নিরাপত্তা, রেডিও কমান্ড, panadapter ..... দুটি কম্পিউটারে 0.3.0\n  ব্রাউজার থেকে প্রবেশ (HTTPS ওয়েব পৃষ্ঠা) ....... সার্ভারে 0.3.1\n  স্বয়ংক্রিয় আপডেট ............................ প্রতিটি কম্পিউটারে 0.3.2 (প্রত্যেকে নিজেকে আপডেট করে)\n0.2.3 থেকে দুটি কম্পিউটার নিজেদের সংস্করণ বিনিময় করে (জোড়া লাগানোর সময় ও প্রতিটি সংযোগের শুরুতে MQTT broker\nদিয়ে)। প্রোটোকল আলাদা হলে জোড়া লাগানো থামে ও উইন্ডো দেখায়; অন্য কম্পিউটার\nপুরোনো হলে সতর্কতা দেখায়। অন্য কম্পিউটারের সংস্করণ তার নেটওয়ার্ক লাইনে দেখা যায়।
+Versioni non compatibili	সংস্করণগুলো সামঞ্জস্যপূর্ণ নয়
+verso il programma: 	প্রোগ্রামের দিকে: 
+Viola	বেগুনি
+viola	বেগুনি
+virtuale	ভার্চুয়াল
+VOICE KEYER · 8 messaggi WAV	ভয়েস কী · 8টি WAV বার্তা
+Vol. ingr.	ইনপুট ভলিউম
+Vol. usc.	আউটপুট ভলিউম
+VOX (nessun comando)	VOX (কমান্ড নেই)
+VOX (si accende solo con il pulsante «VOX» accanto al PTT del client, ed è spento a ogni avvio): soglia in dBFS sul microfono (più bassa = più sensibile, di solito tra -40 e -25) e tenuta in millisecondi dopo l'ultima parola. Serve la cuffia: con l'altoparlante il VOX si accenderebbe con l'audio della radio (il programma prova a riconoscerlo e lo ignora). Opus: banda dell'audio compresso in ciascun verso; 16 kbit/s va bene quasi sempre, 8 kbit/s per il telefono in giro, 24-32 per la musica dei net.	VOX (কেবল ক্লায়েন্টের PTT-এর পাশের «VOX» বোতামে চালু হয় এবং প্রতিবার চালুতে বন্ধ থাকে): মাইক্রোফোনে dBFS-এ সীমা (কম = বেশি সংবেদনশীল, সাধারণত -40 ও -25-এর মধ্যে) এবং শেষ শব্দের পর মিলিসেকেন্ডে হোল্ড সময়। হেডফোন দরকার: স্পিকারে VOX রেডিওর আওয়াজে চালু হয়ে যাবে (প্রোগ্রাম এটি চিনে উপেক্ষা করার চেষ্টা করে)। Opus: প্রতি দিকে সংকুচিত অডিওর ব্যান্ডউইথ; 16 kbit/s প্রায় সব সময় যথেষ্ট, 8 kbit/s চলার পথে ফোনের জন্য, 24-32 রাউন্ডে সংগীতের জন্য।
+VOX, SQUELCH VOCALE E REGISTRAZIONE	VOX, কণ্ঠ SQUELCH ও রেকর্ডিং
+VOX: soglia	VOX: সীমা
+Vuoi chiedere al peer di invertire i ruoli? Il server diventerà client e viceversa.	প্রতিপক্ষ স্টেশনকে ভূমিকা বদলের অনুরোধ? সার্ভার ক্লায়েন্ট হয় এবং উল্টোটা।
+WEB porta 	WEB পোর্ট 
+Windows nega l'accesso al microfono: sbloccalo in Impostazioni › Privacy › Microfono sul server.	Windows মাইক্রোফোনে প্রবেশ প্রত্যাখ্যান করে: সার্ভারে সেটিংস › গোপনীয়তা › মাইক্রোফোন-এ অনুমতি দিন।
+WinKeyer non avviato: 	WinKeyer শুরু হয়নি: 
+WINKEYER PER I PROGRAMMI DI LOG (CLIENT)	লগ প্রোগ্রামের জন্য WINKEYER (ক্লায়েন্ট)
+WinKeyer per i programmi di log (N1MM, DXLog, TR4W, Win-Test, QLog…): il CW che mandano parte dalla radio	লগ প্রোগ্রামের জন্য WinKeyer (N1MM, DXLog, TR4W, Win-Test, QLog…): তাদের পাঠানো CW রেডিও থেকে বের হয়
+«Aggiorna adesso» la installa e riavvia il programma.	«এখন আপডেট করুন» এটি ইনস্টল করে প্রোগ্রাম আবার চালু করে।
+«Porta al pitch» sposta il VFO A perché questo segnale cada sul pitch del decodificatore principale.	«টোনে» VFO A সরায় যাতে এই সিগন্যাল প্রধান ডিকোডারের টোনে পড়ে।
+«virtuale» crea una porta seriale finta: nel programma di log indica come porta del WinKeyer il percorso «winkeyer» nella cartella delle impostazioni (	«ভার্চুয়াল» একটি অনুকৃত সিরিয়াল পোর্ট তৈরি করে: লগ প্রোগ্রামে WinKeyer পোর্ট হিসেবে সেটিংস ফোল্ডারে «winkeyer» পথ দিন (
+»  · Esc interrompe	»  · Esc থামায়
+» dall'elenco e cancello la sua chiave? Per usarlo di nuovo servirà un nuovo numero di abbinamento.	» তালিকা থেকে সরিয়ে এর কী মুছবেন? আবার ব্যবহার করতে নতুন জোড়া লাগানোর সংখ্যা লাগবে।
+» e come PTT «CAT». Non serve la porta seriale. La password resta cifrata su questo PC.	» এবং PTT হিসেবে «CAT»। সিরিয়াল পোর্ট দরকার নেই। পাসওয়ার্ড এই কম্পিউটারে এনক্রিপ্ট করা থাকে।
+» e mi collego a «	» এবং সংযুক্ত হন «
+» non si legge: abbinalo di nuovo.	» পড়া যায় না: আবার জোড়া লাগান।
+», uscita «	», আউটপুট «
+»? Cancello la sua chiave: non potrà più collegarsi	»? এর কী মুছছি: এটি আর সংযুক্ত হতে পারবে না
+È disponibile IP-TRX-CTRL 	উপলব্ধ: IP-TRX-CTRL 
+■ Ferma	■ থামান
+▶ inviato · ◀ ricevuto	▶ পাঠানো · ◀ প্রাপ্ত
+● Registra	● রেকর্ড করুন
+Lingua dell'interfaccia. Le scritte non ancora tradotte si vedono in inglese (in italiano per l'inglese). Cambia al riavvio del programma.	ইন্টারফেসের ভাষা। যে লেখা এখনো অনূদিত নয় সেগুলো ইংরেজিতে দেখায়। পরিবর্তন প্রোগ্রাম আবার চালু হলে কার্যকর হয়।
+Ingr.	ইন
+Porta 	পোর্ট 
+Motivo: 	কারণ: 
+Stato: 	অবস্থা: 
+Nominativo: 	কল সাইন: 
+Memoria: 	মেমোরি: 

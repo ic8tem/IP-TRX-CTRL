@@ -1,0 +1,1133 @@
+# IP-TRX-CTRL - Dansk (da) translation of the user interface. UTF-8. Same method as YA-NEC.
+# One entry per line: <Italian key><TAB><translation>. Keys are listed in chiavi.txt (same folder).
+# In both columns the two characters \n mean a line break. Keep the placeholders {MYCALL}, {CALL}, {NR}, {RST}.
+# Keys that start or end with a space or punctuation are pieces of longer sentences: keep those spaces.
+# Lines starting with # are comments. Missing entries are shown in English.
+\n\nIn alternativa: attivare UPnP sul router principale, mettere in DMZ il PC 	\n\nAlternativt: slå UPnP til i hovedrouteren, sæt denne pc i DMZ 
+\n\nPorte da aprire sul router principale verso questo PC (	\n\nPorte der skal videresendes i hovedrouteren til denne pc (
+\n\nQueste porte cambiano a ogni avvio: per inoltrarle a mano scegline due fisse in Impostazioni › PORTE APERTE SUL ROUTER.	\n\nDisse porte skifter ved hver start: for at videresende dem manuelt skal du vælge to faste i Indstillinger › PORTE ÅBNET I ROUTEREN.
+\n\nSono le porte che hai scelto: controlla che l'inoltro sul router punti a questo PC.	\n\nDet er de porte, du har valgt: tjek, at videresendelsen i routeren peger på denne pc.
+\nIP pubblico 	\nOffentlig IP 
+\nRete di questo PC: 	\nDenne pc's netværk: 
+  (si gestisce nelle Impostazioni)	  (styres i Indstillinger)
+  HELLO cifrato	  krypteret HELLO
+  · in coda: 	  · i kø: 
+ (aperte anche con UPnP)	 (også åbnet med UPnP)
+ (atteso: il server ha verificato che da internet non si entra)	 (forventet: serveren har tjekket, at ingen kommer ind fra internettet)
+ (funziona con DMZ, inoltro manuale sul router o sulla stessa rete locale)	 (virker med DMZ, manuel videresendelse i routeren eller på samme lokale netværk)
+ (inoltro manuale sul router)	 (manuel videresendelse i routeren)
+ (molti router non permettono di rientrare dal proprio IP pubblico)	 (mange routere tillader ikke at komme ind igen via sin egen offentlige IP)
+ (normale se questo PC non è sulla rete di casa del server)	 (normalt, hvis denne pc ikke er på serverens hjemmenetværk)
+ (pedale / tasto) non apribile: 	 (pedal / nøgle) kan ikke åbnes: 
+ (porta del PC 	 (pc'ens port 
+ (prima 	 (før 
+ (protocollo 	 (protokol 
+ (questa è la 	 (det er 
+ (serve DMZ o inoltro manuale)	 (kræver DMZ eller manuel videresendelse)
+ (soglia di blocco 	 (spærregrænse 
+ (sorgente 	 (kilde 
+ (spesso è l'IP condiviso dell'operatore, CGNAT).	 (ofte udbyderens delte IP, CGNAT).
+ (tentativo 	 (forsøg 
+ (una porta nuova per lato a ogni giro)…	 (en ny port på hver side i hver runde)…
+ (vale in rete locale, con DMZ o inoltro manuale)	 (gælder på det lokale netværk, med DMZ eller manuel videresendelse)
+ (vale in rete locale, con DMZ o inoltro manuale; da fuori serve il collegamento inverso)	 (gælder på det lokale netværk, med DMZ eller manuel videresendelse; udefra kræves den omvendte forbindelse)
+ aperta sul router	 åben i routeren
+ aperta sul router con 	 åben i routeren med 
+ aperta sul router verso la porta 	 åben i routeren mod port 
+ broker ok	 broker OK
+ broker. Impronta del certificato: 	 broker. Certifikatets fingeraftryk: 
+ caratteri, come nel menu della radio (Icom Network User 16, Kenwood KNS 32).	 tegn, som i radioens menu (Icom Network User 16, Kenwood KNS 32).
+ CAT tramite rigctld con il modello Hamlib scelto sopra (vuoto: quello della radio riconosciuta). Salva, riapri le Impostazioni e come scheda audio del server scegli «	 CAT via rigctld med Hamlib-modellen valgt ovenfor (tom: den genkendte radios). Gem, åbn Indstillinger igen og vælg som serverens lydkort «
+ cavi virtuali: usa un cavo per direzione.	 virtuelle kabler: brug ét kabel per retning.
+ chiede di invertire i ruoli. Accetti?	 beder om at bytte roller. Accepterer du?
+ chiusa sul router	 lukket i routeren
+ cifre, o 	 cifre, eller 
+ client abbinati	 parrede klienter
+ collegato	 forbundet
+ collegato con TLS (certificato verificato)	 forbundet med TLS (certifikat kontrolleret)
+ collegato, attendo lo stato della radio	 forbundet, venter på radioens status
+ con 	 med 
+ con il protocollo UDP di WSJT-X (GridTracker, JTAlert, Log4OM, N1MM…). Si cambia in Impostazioni › REGISTRO DEI QSO.	 med WSJT-X' UDP-protokol (GridTracker, JTAlert, Log4OM, N1MM…). Ændres i Indstillinger › QSO-LOG.
+ con passo 	 med trin 
+ dal server (sparisce per tutti i client)?	 fra serveren (forsvinder for alle klienter)?
+ del client	 klientens
+ del PC	 pc'ens
+ del server precedente, salto	 den forrige servers, springer over
+ diverso da quello visto da internet: CGNAT o doppio NAT	 anderledes end den, der ses fra internettet: CGNAT eller dobbelt NAT
+ e altri 	 og andre 
+ e fermato messaggi WAV e CW: la radio non trasmette finché non sblocchi.\n\n	 og stoppet WAV-meddelelser og CW: radioen sender ikke, før du låser op.\n\n
+ e viene scollegato subito	 og afbrydes med det samme
+ giri né il server né il client hanno aperto una porta raggiungibile	 runder har hverken serveren eller klienten åbnet en port, der kan nås
+ Hz, ricampionato a 	 Hz, omsamplet til 
+ Il CAT passa da rigctld con il modello Hamlib della radio (scelto qui o riconosciuto dall'indirizzo CI-V), l'audio della radio arriva al microfono e all'altoparlante di questo PC, PTT e CW via CAT, panadapter dallo scopio della radio. La password resta cifrata su questo PC.	 CAT går via rigctld med radioens Hamlib-model (valgt her eller genkendt ud fra CI-V-adressen), radioens lyd kommer til mikrofonen og højttaleren på denne pc, PTT og CW via CAT, panadapter fra radioens scope. Adgangskoden forbliver krypteret på denne pc.
+ in 10 minuti, ultimo: 	 på 10 minutter, sidst: 
+ in rete (	 på netværket (
+ in uso	 i brug
+ kHz (torna all'ultima frequenza usata sulla banda)	 kHz (går tilbage til den sidst brugte frekvens på båndet)
+ NON aperta sul router	 IKKE åben i routeren
+ non apribile o chiusa: 	 kan ikke åbnes eller er lukket: 
+ non apribile: 	 kan ikke åbnes: 
+ non raggiungibile da internet: provo la successiva	 kan ikke nås fra internettet: jeg prøver den næste
+ non raggiungibile: 	 kan ikke nås: 
+ non riuscita: 	 mislykkedes: 
+ non riuscito: 	 mislykkedes: 
+ non è raggiungibile da internet; la tengo per la rete locale	 kan ikke nås fra internettet; jeg beholder den til det lokale netværk
+ occupata (	 optaget (
+ per il codice fisso del server.	 til serverens faste kode.
+ perso dopo 12 tentativi	 mistet efter 12 forsøg
+ programma/i collegato/i	 program(mer) forbundet
+ pronta	 klar
+ QSO. Il file ADIF va bene per LoTW (TQSL), QRZ, Club Log e gli altri programmi di log.	 QSO'er. ADIF-filen passer til LoTW (TQSL), QRZ, Club Log og de andre logprogrammer.
+ Ricorda di aggiornare anche l'altro PC.	 Husk også at opdatere den anden pc.
+ rifiutata dal router (	 afvist af routeren (
+ s): ho tolto il PTT. Rilascialo e premilo di nuovo per trasmettere ancora.	 s): jeg slap PTT. Slip den, og tryk igen for at sende igen.
+ sulla porta del CAT: lo comanda rigctld	 på CAT-porten: rigctld styrer den
+ tasti già usati da altri programmi	 taster allerede brugt af andre programmer
+ tasti non registrati	 taster ikke registreret
+ TCP (controllo)	 TCP (styring)
+ TCP (controllo)\n• 	 TCP (styring)\n• 
+ TCP e UDP (audio)	 TCP og UDP (lyd)
+ tentativi	 forsøg
+ usa la 	 bruger 
+ usa la versione 	 bruger version 
+ usa una versione precedente alla 0.2.3: funziona, ma non dice la sua versione. 	 bruger en version ældre end 0.2.3: den virker, men oplyser ikke sin version. 
+ · abbinato il 	 · parret den 
+ · aperte con PCP	 · åbnet med PCP
+ · ascoltano 	 · lytter: 
+ · audio cifrato AES-256	 · AES-256-krypteret lyd
+ · audio LPCM 16 bit a 	 · LPCM-lyd 16 bit med 
+ · client del server di 	 · klient til serveren hos 
+ · client diretto alla radio 	 · direkte klient til radioen 
+ · Codice di accesso: 	 · Adgangskode: 
+ · coincide	 · stemmer
+ · COLLEGAMENTO DIRETTO	 · DIREKTE FORBINDELSE
+ · collegamento diretto	 · direkte forbindelse
+ · collegamento inverso sulla porta 	 · omvendt forbindelse på port 
+ · collegamento inverso sulle porte del client 	 · omvendt forbindelse på klientens porte 
+ · COLLEGATO ORA	 · FORBUNDET NU
+ · compatibili	 · kompatible
+ · controllato ogni 60 s	 · tjekkes hvert 60. s
+ · da internet NON raggiungibili: controlla l'inoltro sul router verso 	 · kan IKKE nås fra internettet: tjek videresendelsen i routeren til 
+ · dal programma: 	 · fra programmet: 
+ · dalla sua rete escono solo le porte 	 · fra dens netværk går kun disse porte ud: 
+ · Esc interrompe	 · Esc afbryder
+ · frequenze RX 	 · RX-frekvenser 
+ · in ascolto: 	 · lytter på: 
+ · IN USO	 · I BRUG
+ · indirizzo 	 · adresse 
+ · IP esterno 	 · ekstern IP 
+ · IP esterno dichiarato dal router: 	 · ekstern IP oplyst af routeren: 
+ · la sua rete fa uscire solo le porte 	 · dens netværk lukker kun disse porte ud: 
+ · le comunico al broker MQTT	 · jeg melder dem til MQTT-brokeren
+ · massimo 	 · højst 
+ · modello non riconosciuto	 · model ikke genkendt
+ · NON coincide con quello del router: probabile CGNAT o doppio NAT	 · stemmer IKKE med routerens: sandsynligvis CGNAT eller dobbelt NAT
+ · offset: passo 	 · forskydning: trin 
+ · PCP non riuscito: firewall IPv6 da aprire a mano	 · PCP mislykkedes: IPv6-firewallen skal åbnes manuelt
+ · porte 	 · porte 
+ · porte NON raggiungibili da internet	 · porte, der IKKE kan nås fra internettet
+ · profilo 	 · profil 
+ · QSO iniziato alle 	 · QSO startet kl. 
+ · raggiungibili da internet	 · kan nås fra internettet
+ · rete locale 	 · lokalt netværk 
+ · server: la radio è collegata qui · audio cifrato AES-256	 · server: radioen er tilsluttet her · AES-256-krypteret lyd
+ · SOLO ASCOLTO	 · KUN LYTNING
+ · tu sei in solo ascolto	 · du lytter kun
+ · uguale a quello del server: siete sulla stessa rete, provo prima la rete locale	 · samme som serverens: I er på samme netværk, jeg prøver det lokale netværk først
+ · ultimo uso 	 · sidst brugt 
+ · verifica da internet: 	 · kontrol fra internettet: 
+ · versione 	 · version 
+ è aperta sul router ma non è raggiungibile da internet: la chiudo e ne provo un'altra (	 er åben i routeren, men kan ikke nås fra internettet: jeg lukker den og prøver en anden (
+ è chiusa)	 er lukket)
+ è pronta: si installa da sola e il programma si riavvia appena finisce la sessione.	 er klar: den installeres af sig selv, og programmet genstarter, så snart sessionen slutter.
+ è raggiungibile da internet	 kan nås fra internettet
+ è raggiungibile: ora è la porta di controllo del server (la 	 kan nås: den er nu serverens styringsport (den 
+ → il PC server scarta le connessioni: quasi certamente il firewall di Windows sul server (Impostazioni › Rete › «Consenti nel firewall»)	 → server-pc'en afviser forbindelserne: næsten sikkert Windows-firewallen på serveren (Indstillinger › Netværk › «Tillad i firewallen»)
+(file assente)\n	(filen mangler)\n
+(nessuna radio)	(ingen radio)
+(nessuna)	(ingen)
+(non leggibile: 	(ulæselig: 
+(protezione disattivata 	(beskyttelse slået fra 
+(stessa porta del CAT)	(samme port som CAT)
+(stessa porta del PTT)	(samme port som PTT)
+(… solo l'ultima parte: 	(… kun sidste del: 
+) al tentativo 	) ved forsøg 
+) non è scrivibile con il tuo utente: installa la versione nuova a mano	) er ikke skrivbar for din bruger: installer den nye version manuelt
+) · Ctrl+Alt+F1..F8 da altri programmi · Esc interrompe	) · Ctrl+Alt+F1..F8 fra andre programmer · Esc afbryder
+) · IP esterno 	) · ekstern IP 
+) · le comunico al broker MQTT	) · jeg melder dem til MQTT-brokeren
+) · senza server	) · uden server
+), non dal router principale: non lo considero	), ikke fra hovedrouteren: jeg ser bort fra den
+), non il router che porta a internet: le porte aperte lì non arrivano da fuori. Cerco un altro router UPnP…	), ikke routeren mod internettet: porte åbnet der når ikke ind udefra. Jeg leder efter en anden UPnP-router…
+), non sul router principale	), ikke i hovedrouteren
+), questo PC la 	), denne pc 
+): abbinamenti e accessi dal browser sospesi per 15 minuti. I client già abbinati si collegano normalmente.	): parring og adgang via browseren spærret i 15 minutter. Allerede parrede klienter forbinder som normalt.
+): chiudi ARCP-890 o un altro programma KNS; il CAT funziona, l'audio no	): luk ARCP-890 eller et andet KNS-program; CAT virker, lyden ikke
+): chiudi l'altro programma TCI o cambia porta	): luk det andet TCI-program eller skift port
+): chiudi l'altro rigctld o cambia porta	): luk den anden rigctld eller skift port
+): la trasmissione remota è bloccata per 	): fjernsending er spærret i 
+): le chiedo al router come porte esterne	): jeg beder routeren om dem som eksterne porte
+): nessuna risposta	): intet svar
+): restano quelle di prima.	): de tidligere bliver.
+): se è una VPN, spegnila e riavvia il programma.	): hvis det er et VPN, så slå det fra og genstart programmet.
+): visto come 	): set som 
+, audio TCP e UDP 	, lyd TCP og UDP 
+, audio TCP/UDP 	, lyd TCP/UDP 
+, audio UDP 	, lyd UDP 
+, da −50 a +50 kHz, rotella del mouse = un passo	, fra −50 til +50 kHz, musehjul = ét trin
+, di altre sessioni 	, fra andre sessioner 
+, doppioni 	, dubletter 
+, identificativo 	, ID 
+, in ritardo 	, forsinkede 
+, internet non raggiungibile)	, internettet kan ikke nås)
+, inviati 	, sendt 
+, oppure attivare UPnP sul router del client (allora apre le porte il client).\n\nDalla stessa rete locale il collegamento funziona comunque.	, eller slå UPnP til i klientens router (så åbner klienten portene).\n\nFra samme lokale netværk virker forbindelsen alligevel.
+, pronto 	, klar 
+, PTT spostato su 	, PTT flyttet til 
+, verso questo PC 	, til denne pc 
+. Attiva l'UPnP sul router principale (di solito 192.168.1.1 o 192.168.0.1), oppure scegli due porte in Impostazioni › PORTE APERTE SUL ROUTER e inoltrale a mano	. Slå UPnP til i hovedrouteren (normalt 192.168.1.1 eller 192.168.0.1), eller vælg to porte i Indstillinger › PORTE ÅBNET I ROUTEREN og videresend dem manuelt
+. Clic sulla barra del ROS per sbloccare.	. Klik på SWR-bjælken for at låse op.
+. Indirizzi: 	. Adresser: 
+. Per farlo rientrare servirà un nuovo abbinamento.	. For at lukke den ind igen kræves en ny parring.
+. Pubblicati su 	. Udgivet på 
+. Quando si scollega, il primo che si ricollega prende la radio.	. Når den afbryder, overtager den første, der forbinder igen, radioen.
+. Riprovo da solo tra 30 secondi.	. Jeg prøver selv igen om 30 sekunder.
+. Riprovo più tardi, oppure scaricalo dalla pagina.	. Jeg prøver igen senere, eller download den fra siden.
+. Scaricala dalla pagina delle release.	. Download den fra versionssiden.
+. Tabella delle versioni compatibili: Aiuto › Versioni compatibili.	. Tabel over kompatible versioner: Hjælp › Kompatible versioner.
+/2 senza risposta, riprovo	/2 uden svar, prøver igen
+/3: router non trovato (	/3: routeren blev ikke fundet (
+0,1 kHz in CW	0,1 kHz i CW
+0.2.2 o precedente	0.2.2 eller ældre
+1 kHz in fonia	1 kHz i telefoni
+: aggiunto ai candidati	: føjet til kandidaterne
+: avvio…	: starter…
+: c'è un operatore alla radio. Clic qui per togliere il blocco.	: der er en operatør ved radioen. Klik her for at fjerne spærringen.
+: chiusura non riuscita (	: lukning mislykkedes (
+: doppio NAT (davanti c'è un altro router)	: dobbelt NAT (der står endnu en router foran)
+: funziona, ma mancano alcune funzioni nuove. Conviene aggiornarlo alla 	: virker, men nogle nye funktioner mangler. Det er bedst at opdatere til 
+: già usata da un altro programma di questo PC, torno alle porte automatiche	: bruges allerede af et andet program på denne pc, går tilbage til automatiske porte
+: il programma può aprire da solo le porte. IP esterno dichiarato dal router: 	: programmet kan selv åbne portene. Ekstern IP oplyst af routeren: 
+: il router non apre porte, uso la porta del PC 	: routeren åbner ikke porte, jeg bruger pc'ens port 
+: il router non risponde	: routeren svarer ikke
+: il router rifiuta tutte le porte	: routeren afviser alle porte
+: IP condiviso dell'operatore (CGNAT)	: udbyderens delte IP (CGNAT)
+: la porta 	: port 
+: macro vuota (usa il pulsante Macro…)	: tom makro (brug knappen Makro…)
+: nessun dato della cascata (controlla porta, velocità, indirizzo e che la porta sia impostata come CI-V)	: ingen vandfaldsdata (tjek port, hastighed, adresse, og at porten er sat som CI-V)
+: nessun dato della cascata, la riaccendo	: ingen vandfaldsdata, jeg tænder det igen
+: nessun file assegnato (usa il pulsante File WAV…)	: ingen fil tildelt (brug knappen WAV-filer…)
+: nessun router UPnP, porta non aperta	: ingen UPnP-router, porten ikke åbnet
+: nessuna in questo momento. Scegli due porte qui sopra (per esempio 47001 e 47002) e inoltrale sul router verso 	: ingen lige nu. Vælg to porte heroppe (for eksempel 47001 og 47002), og videresend dem i routeren til 
+: nessuna porta aperta dopo 	: ingen port åbnet efter 
+: nome non risolto	: navnet kunne ikke slås op
+: non disponibile con questa radio (o non ancora letto)	: ikke tilgængelig med denne radio (eller ikke læst endnu)
+: panadapter in rete non ancora disponibile	: netværkspanadapter ikke tilgængelig endnu
+: porta 	: port 
+: porta esterna 	: ekstern port 
+: porta TCP 	: TCP-port 
+: porta UDP 	: UDP-port 
+: propongo le mie porte	: jeg foreslår mine porte
+: provo con 	: jeg prøver 
+: provo una sola porta (le altre sarebbero bloccate allo stesso modo)	: jeg prøver kun én port (de andre ville blive spærret på samme måde)
+: riconosciuta come 	: genkendt som 
+: rilascia il PTT e riprova.	: slip PTT, og prøv igen.
+: ripetitore o nodo mesh in modo router, decoder, router in cascata), 	: repeater eller mesh-knude i routertilstand, dekoder, routere i kaskade), 
+: ripetitore, nodo mesh, decoder o router in cascata), quindi le porte non sono state aperte sul router giusto.	: repeater, mesh-knude, dekoder eller router i kaskade), så portene blev ikke åbnet i den rigtige router.
+: riprovo le porte	: jeg prøver portene igen
+: router senza UPnP, provo la porta locale 	: router uden UPnP, jeg prøver den lokale port 
+: router senza UPnP, uso la porta del PC 	: router uden UPnP, jeg bruger pc'ens port 
+: se il client non entra, si passa al ciclo delle porte con il collegamento inverso	: kommer klienten ikke ind, går man videre til portcyklussen med den omvendte forbindelse
+: serve UPnP, DMZ o un inoltro manuale sul router di questo PC, oppure i due PC sulla stessa rete	: der kræves UPnP, DMZ eller manuel videresendelse i denne pc's router, eller begge pc'er på samme netværk
+: stesso indirizzo 	: samme adresse 
+; le porte IPv6 vanno aperte a mano nel router (firewall IPv6)	; IPv6-porte skal åbnes manuelt i routeren (IPv6-firewall)
+a cono (mappatura stabile)	kegle (stabil tildeling)
+Abbina	Par
+Abbina un altro server	Par en anden server
+Abbina un altro server; quelli già abbinati restano nell'elenco	Par en anden server; de allerede parrede bliver i listen
+Abbina un nuovo client	Par en ny klient
+Abbinamento	Parring
+ABBINAMENTO (una sola volta per server)\nIl server mostra un NUMERO DI 10 CIFRE (es. 482 913 0571), valido 10 minuti e una sola volta: il client lo scrive\ne preme «Abbina». Il numero non contiene l'indirizzo del server: il client lo riceve cifrato (AES-256-GCM) dal\nbroker MQTT, quindi per abbinare serve almeno un broker raggiungibile. Il calcolo della chiave dal numero è\nvolutamente lento (qualche secondo sul client) e cambia ogni 10 minuti: provare tutti i numeri non serve.\nLa finestra mostra il dialogo con i broker MQTT e con il server: ▶ inviato, ◀ ricevuto, ✗ errore, ✓ completato.\n«Copia registro» mette il testo negli appunti.\nSERVER ABBINATI (client): ogni server abbinato resta in un elenco con la sua chiave. Nel riquadro del server della\nfinestra principale si sceglie a quale collegarsi (uno solo per volta: scegliendone un altro il collegamento in\ncorso si chiude); «Abbina nuovo…» aggiunge un server. In Impostazioni › Abbinamento si rinomina o si toglie un\nserver.\nCLIENT ABBINATI (server): anche il server tiene un elenco di client, ognuno con la sua chiave; un abbinamento nuovo\nnon toglie gli altri. Si collega un client per volta: un secondo client trova «server occupato» con il nominativo\ndi chi opera e riprova da solo ogni 30 secondi. In Impostazioni › Abbinamento si rinomina un client o gli si\ntoglie l'accesso (chiave cancellata, scollegato subito se è collegato).\nCODICE FISSO DEL SERVER: opzione delle Impostazioni (disattivata all'installazione). Un codice di 12 cifre che vale\nfinché non lo cambi: chi lo riceve si abbina quando vuole, scrivendolo al posto del numero. Comodo ma meno sicuro\ndel numero temporaneo: dallo solo a persone fidate e cambialo se è circolato troppo. Cambiarlo non toglie\nl'accesso ai client già abbinati.\nINDIRIZZI CIFRATI: l'indirizzo IP del server passa solo cifrato sui broker MQTT (abbinamento e riconnessioni) e\nnei codici di riserva; i nomi dei canali MQTT sono impronte che non rivelano nulla.	PARRING (kun én gang per server)\nServeren viser et 10-CIFRET NUMMER (f.eks. 482 913 0571), gyldigt i 10 minutter og kun én gang: klienten skriver det\nog trykker «Par». Nummeret indeholder ikke serverens adresse: klienten får den krypteret (AES-256-GCM) fra\nMQTT-brokeren, så for at parre kræves mindst én broker, der kan nås. Beregningen af nøglen ud fra nummeret er\nbevidst langsom (nogle sekunder på klienten) og skifter hvert 10. minut: at prøve alle numre nytter ikke.\nVinduet viser dialogen med MQTT-brokerne og med serveren: ▶ sendt, ◀ modtaget, ✗ fejl, ✓ færdig.\n«Kopier loggen» lægger teksten i udklipsholderen.\nPARREDE SERVERE (klient): hver parret server bliver i en liste med sin egen nøgle. I serverfeltet i\nhovedvinduet vælger man, hvilken man forbinder til (én ad gangen: vælger man en anden, lukkes den\nigangværende forbindelse); «Par ny…» tilføjer en server. I Indstillinger › Parring omdøber eller fjerner man en\nserver.\nPARREDE KLIENTER (server): også serveren har en liste over klienter, hver med sin egen nøgle; en ny parring\nfjerner ikke de andre. Én klient forbinder ad gangen: en anden klient får «serveren er optaget» med kaldesignalet\npå den, der kører, og prøver selv igen hvert 30. sekund. I Indstillinger › Parring omdøber man en klient eller\nfjerner dens adgang (nøglen slettet, afbrudt med det samme, hvis den er forbundet).\nSERVERENS FASTE KODE: valg i Indstillinger (slået fra ved installationen). En 12-cifret kode, der gælder,\nindtil du ændrer den: den, der får den, parrer, når den vil, ved at skrive den i stedet for nummeret. Praktisk, men mindre sikkert\nend det midlertidige nummer: giv den kun til folk, du stoler på, og ændr den, hvis den er kommet for meget rundt. At ændre den fjerner ikke\nadgangen for allerede parrede klienter.\nKRYPTEREDE ADRESSER: serverens IP-adresse går kun krypteret via MQTT-brokerne (parring og genforbindelser) og\ni reservekoderne; navnene på MQTT-kanalerne er fingeraftryk, der ikke afslører noget.
+Abbinamento completato. Da ora il collegamento è automatico.	Parring fuldført. Fra nu af sker forbindelsen automatisk.
+Abbinamento completato: il client è stato aggiunto all'elenco. Da ora il collegamento è automatico.	Parring fuldført: klienten er føjet til listen. Fra nu af sker forbindelsen automatisk.
+Abbinamento con l'altro PC	Parring med den anden pc
+abbinamento da 	parring fra 
+ABBINAMENTO E REGISTRI	PARRING OG LOGFILER
+Abbinamento in corso…	Parring i gang…
+Abbinamento non riuscito dopo il ciclo delle porte (vedi il registro).	Parringen mislykkedes efter portcyklussen (se loggen).
+abbinamento precedente	forrige parring
+Abbina…	Par…
+ACCESSO DAL BROWSER	ADGANG VIA BROWSEREN
+ACCESSO DAL BROWSER (SERVER)	ADGANG VIA BROWSEREN (SERVER)
+ACCESSO DAL BROWSER (server, dalla 0.3.1)\nImpostazioni › Accesso dal browser: il server serve una pagina HTTPS (porta 8443) per telefono, tablet e PC, senza\ninstallare niente. Si entra con il codice fisso del server: il codice non passa in rete (sfida e risposta).\nLa pagina «Trova il server» (Impostazioni › «Salva la pagina…», da tenere come file sul telefono o sul PC) chiede\nl'indirizzo ai broker MQTT con il codice fisso: arriva cifrato insieme all'impronta del certificato. Prova prima\nla VPN, poi la rete di casa, poi l'IP pubblico. Da fuori casa serve una VPN (Tailscale, WireGuard…) o la porta\naperta sul router; dietro CGNAT solo la VPN. La prima volta il browser avvisa del certificato fatto dal server:\nsi confronta l'impronta e si accetta (iPhone: si installa il certificato come profilo). Il browser compare\nnell'elenco dei client come «Browser»: lì si sceglie se può trasmettere. Un operatore per volta, come sempre.	ADGANG VIA BROWSEREN (server, siden 0.3.1)\nIndstillinger › Adgang via browseren: serveren stiller en HTTPS-side til rådighed (port 8443) for telefon, tablet og pc, uden\nat installere noget. Man logger ind med serverens faste kode: koden går ikke over netværket (udfordring og svar).\nSiden «Find serveren» (Indstillinger › «Gem siden…», som gemmes som fil på telefonen eller pc'en) spørger\nMQTT-brokerne om adressen med den faste kode: den kommer krypteret sammen med certifikatets fingeraftryk. Den prøver først\nVPN, så hjemmenetværket, så den offentlige IP. Uden for hjemmet kræves et VPN (Tailscale, WireGuard…) eller porten\nåben i routeren; bag CGNAT kun VPN. Første gang advarer browseren om certifikatet, som serveren har lavet:\nman sammenligner fingeraftrykket og accepterer (iPhone: installer certifikatet som profil). Browseren vises\ni klientlisten som «Browser»: der vælger man, om den må sende. Én operatør ad gangen, som altid.
+Accesso dal browser: pagina web HTTPS della stazione (si entra con il codice fisso)	Adgang via browseren: stationens HTTPS-webside (log ind med den faste kode)
+accesso rifiutato (nome utente o password): riprovo	adgang nægtet (brugernavn eller adgangskode): prøver igen
+accesso rifiutato dalla radio (sessione precedente ancora aperta?): mi ricollego	adgang nægtet af radioen (forrige session stadig åben?): forbinder igen
+accesso rifiutato, riprovo come 	adgang nægtet, prøver igen som 
+accesso riuscito	adgang givet
+Accetta nuovi client con il codice fisso del server	Modtag nye klienter med serverens faste kode
+AGC: veloce, medio, lento	AGC: hurtig, mellem, langsom
+Aggiorna adesso	Opdater nu
+AGGIORNAMENTI AUTOMATICI (dalla 0.3.2)\nSe la release è più nuova, il programma scarica il pacchetto adatto a questo PC, ne controlla dimensione e impronta\nSHA-256 e si riavvia nella versione nuova, solo quando non c'è una sessione in corso e non si trasmette: con la\nsessione aperta la versione nuova resta pronta e si installa appena finisce. Il server riparte da solo con le stesse\nimpostazioni; impostazioni, chiavi, abbinamenti e registri non si toccano.\nSi aggiornano da soli: Setup e zip di Windows, tar.gz portatili (Linux, Raspberry Pi, Alpine), AppImage,\nIP-TRX-CTRL.app sul Mac (in Applicazioni o in un'altra cartella scrivibile).\nNON si aggiornano da soli i pacchetti di sistema .deb, .rpm, Arch e Slackware (installati da root in /opt): compare\nsolo la riga della versione nuova; si installa il pacchetto nuovo con lo stesso comando della prima volta.\nCon gli aggiornamenti automatici spenti (Impostazioni › Finestra principale) resta la riga in alto con «Aggiorna\nadesso». La 0.3.0 e la 0.3.1 non si aggiornano da sole: la 0.3.2 si installa a mano una volta.	AUTOMATISKE OPDATERINGER (siden 0.3.2)\nHvis versionen er nyere, downloader programmet den pakke, der passer til denne pc, tjekker størrelse og SHA-256-\nfingeraftryk og genstarter i den nye version, kun når ingen session er i gang, og der ikke sendes: med\nåben session ligger den nye version klar og installeres, så snart den slutter. Serveren genstarter af sig selv med de samme\nindstillinger; indstillinger, nøgler, parringer og logfiler røres ikke.\nOpdateres af sig selv: Windows Setup og zip, bærbare tar.gz (Linux, Raspberry Pi, Alpine), AppImage,\nIP-TRX-CTRL.app på Mac (i Programmer eller en anden skrivbar mappe).\nOpdateres IKKE af sig selv: systempakkerne .deb, .rpm, Arch og Slackware (installeret af root i /opt): kun\nlinjen om den nye version vises; den nye pakke installeres med samme kommando som første gang.\nMed automatiske opdateringer slået fra (Indstillinger › Hovedvindue) bliver linjen øverst med «Opdater\nnu» stående. 0.3.0 og 0.3.1 opdateres ikke af sig selv: 0.3.2 installeres manuelt én gang.
+Aggiornamenti automatici non disponibili su questo PC: 	Automatiske opdateringer ikke tilgængelige på denne pc: 
+Aggiornamenti automatici: scarica e installa da solo la versione nuova e riavvia il programma, solo quando non c'è una sessione in corso e non si trasmette	Automatiske opdateringer: downloader og installerer selv den nye version og genstarter programmet, kun når ingen session er i gang, og der ikke sendes
+aggiornamento	opdatering
+Aggiornamento a 	Opdatering til 
+alcune porte risultavano raggiungibili ma la connessione non è riuscita: controlla il firewall di Windows su entrambi i PC	nogle porte kunne nås, men forbindelsen mislykkedes: tjek Windows-firewallen på begge pc'er
+All'UPnP non risponde il router che porta a internet ma un altro apparecchio della rete (	På UPnP svarer ikke routeren mod internettet, men en anden enhed på netværket (
+All'UPnP risponde un altro apparecchio della rete (	En anden enhed på netværket svarer på UPnP (
+ALSA non disponibile: 	ALSA ikke tilgængelig: 
+ALSA: formato 8 kHz non accettato da 	ALSA: 8 kHz-format accepteres ikke af 
+ALSA: impossibile aprire 	ALSA: kan ikke åbne 
+Altoparlante (dalla radio)	Højttaler (fra radioen)
+Altri client e pagine web possono collegarsi in solo ascolto mentre un operatore usa la radio (fino a 8)	Andre klienter og websider kan forbinde til kun lytning, mens en operatør bruger radioen (op til 8)
+amministratore	administrator
+Anche con la barra spaziatrice	Også med mellemrumstasten
+Annulla	Annuller
+Apertura porte sul router…	Åbner porte i routeren…
+Apri cartella dati	Åbn datamappen
+Apri il filtro della radio in CW	Åbn radioens filter i CW
+Apri la pagina	Åbn siden
+Apri la pagina delle segnalazioni	Åbn siden til fejlmeldinger
+Apri la porta anche sul router (UPnP): accesso da internet senza VPN	Åbn også porten i routeren (UPnP): adgang fra internettet uden VPN
+Ascolto F	Lyt F
+Attenuatore: ogni clic passa al valore successivo che la radio accetta, poi spento	Dæmper: hvert klik går til den næste værdi, radioen accepterer, derefter fra
+Attiva il TCI nel programma della radio (ExpertSDR: Opzioni › TCI, porta 40001 di serie; Thetis: Setup › Network › TCI). Dal TCI arrivano frequenze, modo, split, potenza, S-meter, potenza in uscita e ROS; il PTT «CAT» diventa il PTT TCI. Con l'audio TCI l'audio di ricezione e trasmissione passa dal WebSocket, senza schede né cavi.	Slå TCI til i radioens program (ExpertSDR: Indstillinger › TCI, port 40001 som standard; Thetis: Setup › Network › TCI). Via TCI kommer frekvens, mode, split, effekt, S-meter, udgangseffekt og SWR; PTT «CAT» bliver til TCI-PTT. Med TCI-lyd går modtage- og sendelyd via WebSocket, uden lydkort eller kabler.
+Attiva il VOX: il PTT parte da solo quando parli e si rilascia dopo la tenuta. Resta attivo finché non lo spegni; alla riapertura del programma è spento. Usa la cuffia. Soglia e tenuta in Impostazioni.	Slå VOX til: PTT slår til af sig selv, når du taler, og slipper efter holdetiden. Den er tændt, til du slukker den; når programmet åbnes igen, er den slukket. Brug hovedtelefoner. Tærskel og holdetid i Indstillinger.
+Attiva UPnP almeno su uno dei due router (meglio su tutti e due), controlla che il server sia acceso, poi riavvia il programma. Ogni giro è scritto nel registro sessioni.log (Impostazioni › Apri cartella dati). Guida: Aiuto › Porte e collegamento.	Slå UPnP til i mindst én af de to routere (helst begge), tjek, at serveren er tændt, og genstart så programmet. Hver runde skrives i loggen sessioni.log (Indstillinger › Åbn datamappen). Vejledning: Hjælp › Porte og forbindelse.
+attivo	aktiv
+Attivo sulla porta 	Aktiv på port 
+AUDIO\nSempre 8 kHz, 16 bit mono, cifrato AES-256-GCM.	LYD\nAltid 8 kHz, 16 bit mono, krypteret med AES-256-GCM.
+Audio (TCP e UDP)	Lyd (TCP og UDP)
+Audio dal client · verso la radio	Lyd fra klienten · til radioen
+Audio dal programma (il programma lo usa come USCITA)	Lyd fra programmet (programmet bruger den som UDGANG)
+Audio della radio via TCI (niente schede audio né cavi virtuali sul server)	Radioens lyd via TCI (ingen lydkort eller virtuelle kabler på serveren)
+Audio della radio · verso il client	Radioens lyd · til klienten
+AUDIO OPUS (dalla 0.3.6)\nTra due programmi 0.3.6 o successivi l'audio viaggia compresso con Opus (16 kbit/s, voce a 8 kHz) invece che PCM:\nmeno banda, correzione degli errori (FEC) e riempimento dei buchi quando un pacchetto si perde. Con versioni\nprecedenti e con la pagina web resta PCM a 8 kHz; non c'è niente da impostare.	OPUS-LYD (siden 0.3.6)\nMellem to programmer 0.3.6 eller nyere går lyden komprimeret med Opus (16 kbit/s, tale med 8 kHz) i stedet for PCM:\nmindre båndbredde, fejlretning (FEC) og udfyldning af huller, når en pakke går tabt. Med ældre\nversioner og med websiden forbliver det PCM med 8 kHz; der er intet at indstille.
+Audio verso il programma (il programma lo usa come INGRESSO)	Lyd til programmet (programmet bruger den som INDGANG)
+AUDIO · 8 kHz, 16 bit mono · modalità condivisa	LYD · 8 kHz, 16 bit mono · delt tilstand
+automatico	automatisk
+Avvio…	Starter…
+Avviso da ROS	SWR-advarsel
+BANDE, PASSO E MEMORIE (dalla 0.3.0)\nBande da 160 m a 70 cm: un clic porta all'ultima frequenza usata su quella banda. Passo di sintonia da 1 Hz a\n25 kHz con ◀ ▶ (anche la rotella sopra i pulsanti). Memorie: «Salva…» le mette in questo PC oppure sul server,\ncomuni a tutti i client; «Vai» (o doppio clic) le richiama.	BÅND, TRIN OG HUKOMMELSER (siden 0.3.0)\nBånd fra 160 m til 70 cm: ét klik fører til den sidst brugte frekvens på båndet. Afstemningstrin fra 1 Hz til\n25 kHz med ◀ ▶ (også musehjulet over knapperne). Hukommelser: «Gem…» lægger dem på denne pc eller på serveren,\nfælles for alle klienter; «Gå» (eller dobbeltklik) henter dem.
+Benvenuto in IP-TRX-CTRL	Velkommen til IP-TRX-CTRL
+Blocco da ROS	SWR-spærring
+Blu	Blå
+blu	blå
+Boost oltre soglia %	Forstærkning over tærsklen %
+Brevi note tra chi opera e chi ascolta (anche dalla pagina web): «sono sui 40 m in FT8 fino alle 16:30», «dopo il net posso prenderla io?». Restano sul server per un'ora.	Korte noter mellem den, der kører, og dem, der lytter (også fra websiden): «jeg er på 40 m FT8 til 16:30», «må jeg tage den efter runden?». De bliver på serveren i en time.
+Broker MQTT (uno per riga, host:porta)	MQTT-brokere (én per linje, vært:port)
+c'è un operatore alla radio (trasmissione remota bloccata ancora 	der er en operatør ved radioen (fjernsending stadig spærret i 
+C'è una sessione in corso: aggiornando, il programma si riavvia e il collegamento si interrompe per qualche secondo. Aggiorno adesso?	En session er i gang: ved opdatering genstarter programmet, og forbindelsen afbrydes i nogle sekunder. Opdater nu?
+Cambia codice	Skift kode
+cambio scheda…	skifter lydkort…
+Cartella	Mappe
+CAT (keyer della radio, send_morse)	CAT (radioens nøgling, send_morse)
+CAT del server non disponibile	Serverens CAT ikke tilgængelig
+CAT non risponde: 	CAT svarer ikke: 
+CAT ok · rigctld	CAT OK · rigctld
+CAT ok · TCI	CAT OK · TCI
+CAT VIA TCI (ExpertSDR, Thetis e altri SDR)\nImpostazioni › Radio (server) › Collegamento CAT: «TCI», con indirizzo e porta del programma della radio (di serie\n127.0.0.1 e 40001). Frequenze, modo, split, potenza, S-meter, potenza in uscita e ROS arrivano dal TCI; il PTT\n«CAT» diventa il PTT TCI e il testo CW parte con il keyer del programma della radio. Con «Audio della radio via\nTCI» anche l'audio di ricezione e trasmissione passa dal TCI: niente schede audio né cavi virtuali sul server.\nI programmi digitali del client funzionano come con Hamlib. Il pitch CW non arriva dal TCI: va regolato uguale\nnel programma e nella radio.\nFonti usate per il protocollo (confrontate tra loro; dove non concordano il programma legge i dati di ogni blocco):\n- Hamlib TCI Audio Sidechannel Protocol: intestazione audio di 64 byte, formati, TX_CHRONO\n  https://raw.githubusercontent.com/jfrancis42/hamlib-tci-sidecar/HEAD/PROTOCOL.md\n- JTDX, interfaccia TCI: tipi di flusso e comandi vfo, modulation, trx, split_enable, drive\n  https://deepwiki.com/jtdx-project/jtdx/4.1-tci-transceiver-interface\n- PE5JW, panoramica del protocollo TCI: comandi audio, sensori (rx_smeter, tx_sensors) e differenze tra programmi\n  https://github.com/pe5jw/tci-protocol-overview	CAT VIA TCI (ExpertSDR, Thetis og andre SDR)\nIndstillinger › Radio (server) › CAT-forbindelse: «TCI», med adresse og port til radioens program (standard\n127.0.0.1 og 40001). Frekvens, mode, split, effekt, S-meter, udgangseffekt og SWR kommer via TCI; PTT\n«CAT» bliver til TCI-PTT, og CW-tekst går ud med nøglingen i radioens program. Med «Radioens lyd via\nTCI» går også modtage- og sendelyd via TCI: ingen lydkort eller virtuelle kabler på serveren.\nKlientens digitalprogrammer virker som med Hamlib. CW-tonehøjden kommer ikke via TCI: indstil den ens\ni programmet og i radioen.\nKilder til protokollen (sammenlignet med hinanden; hvor de er uenige, læser programmet dataene i hver blok):\n- Hamlib TCI Audio Sidechannel Protocol: 64-byte lydheader, formater, TX_CHRONO\n  https://raw.githubusercontent.com/jfrancis42/hamlib-tci-sidecar/HEAD/PROTOCOL.md\n- JTDX, TCI-grænseflade: strømtyper og kommandoerne vfo, modulation, trx, split_enable, drive\n  https://deepwiki.com/jtdx-project/jtdx/4.1-tci-transceiver-interface\n- PE5JW, oversigt over TCI-protokollen: lydkommandoer, sensorer (rx_smeter, tx_sensors) og forskelle mellem programmer\n  https://github.com/pe5jw/tci-protocol-overview
+CAVI creato il cavo virtuale 	KABLER oprettede det virtuelle kabel 
+cavi IP-TRX-CTRL RX (il programma ascolta da «Monitor of IP-TRX-CTRL RX») e TX (il programma trasmette su «IP-TRX-CTRL TX»)	kabler IP-TRX-CTRL RX (programmet lytter fra «Monitor of IP-TRX-CTRL RX») og TX (programmet sender på «IP-TRX-CTRL TX»)
+CAVI pactl non disponibile: 	KABLER pactl ikke tilgængelig: 
+Cerco il server…	Leder efter serveren…
+CGNAT o doppio NAT	CGNAT eller dobbelt NAT
+Chi ascolta sente anche l'operatore che trasmette (utile per i net; non nei modi dati e in CW)	Dem, der lytter, hører også operatøren, der sender (nyttigt til runder; ikke i datamodes og CW)
+Chiaro	Lys
+chiaro	lys
+Chiedi al router di aprire le porte IPv6 con PCP (RFC 6887)	Bed routeren om at åbne IPv6-portene med PCP (RFC 6887)
+Chiudi	Luk
+Chiudi le Impostazioni: si apre la finestra con il numero di abbinamento per il nuovo client. I client già abbinati restano.	Luk Indstillinger: vinduet med parringsnummeret til den nye klient åbnes. Allerede parrede klienter bliver.
+Chiudi le Impostazioni: si apre la finestra per il numero del nuovo server.	Luk Indstillinger: vinduet til den nye servers nummer åbnes.
+Ci sono altre schede di rete attive (	Der er andre aktive netværkskort (
+Ciclo delle porte: giro 	Portcyklus: runde 
+Classico	Klassisk
+Clic = sintonia sul punto · rotella = un passo di sintonia · linea rossa = frequenza di ricezione, fascia chiara = filtro	Klik = afstem der · hjul = ét afstemningstrin · rød linje = modtagefrekvens, lyst bånd = filter
+Clic su un segnale nel campo del pitch = pitch su quel segnale · fuori dal pitch = finestra di decodifica in più · F1..F8 mandano le macro CW anche da questa scheda	Klik på et signal i tonehøjdeområdet = tonehøjde på det signal · uden for tonehøjden = ekstra dekodningsvindue · F1..F8 sender CW-makroerne også fra denne fane
+CLIENT\ncomando la radio da remoto	KLIENT\njeg styrer radioen på afstand
+CLIENT (OPERATORE REMOTO)	KLIENT (FJERNOPERATØR)
+Client (operatore remoto)	Klient (fjernoperatør)
+Client abbinati (ognuno con la sua chiave; si collega uno per volta, gli altri trovano il server occupato)	Parrede klienter (hver med sin nøgle; én forbinder ad gangen, de andre finder serveren optaget)
+CLIENT DIRETTO\nradio in rete (Icom, Kenwood), senza server	DIREKTE KLIENT\nradio på netværket (Icom, Kenwood), uden server
+Client diretto (radio Icom o Kenwood in rete, senza server)	Direkte klient (Icom- eller Kenwood-radio på netværket, uden server)
+Client diretto: dopo il riavvio apri le Impostazioni e scrivi indirizzo, utente e password della radio Icom nel riquadro «Radio Icom in rete».	Direkte klient: efter genstarten skal du åbne Indstillinger og skrive adresse, bruger og adgangskode til Icom-radioen i feltet «Icom-radio på netværket».
+codice 	kode 
+Codice accettato, mi collego…	Koden accepteret, forbinder…
+Codice di abbinamento errato.	Forkert parringskode.
+Codice di riserva: il punto d'incontro non risponde, dettalo al client	Reservekode: mødestedet svarer ikke, læs den op for klienten
+codice fisso	fast kode
+Codice fisso del server, sempre valido: 	Serverens faste kode, altid gyldig: 
+Codice non valido: controlla di averlo scritto bene.	Ugyldig kode: tjek, at du har skrevet den rigtigt.
+Codice sbagliato.	Forkert kode.
+Collegamento	Forbindelse
+collegamento a 	forbindelse til 
+Collegamento CAT	CAT-forbindelse
+collegamento chiuso durante lo scambio	forbindelsen lukket under udvekslingen
+collegamento diretto	direkte forbindelse
+Collegamento diretto IPv6 quando entrambi i PC hanno IPv6 (passa anche il CGNAT)	Direkte IPv6-forbindelse, når begge pc'er har IPv6 (kommer også igennem CGNAT)
+Collegamento interrotto, riconnessione…	Forbindelsen afbrudt, forbinder igen…
+Collegato	Forbundet
+collegato a 	forbundet til 
+collegato al TS-890S 	forbundet til TS-890S 
+Collegato alla radio (diretto)	Forbundet til radioen (direkte)
+Collegato da	Forbundet fra
+Colori	Farver
+COMANDI DELLA RADIO (dalla 0.3.0)\nNR, NB, NOTCH (notch automatico ANF), COMP (compressore della radio): acceso/spento. ATT e PRE: ogni clic passa al\nvalore successivo che la radio accetta, poi spento. AGC: veloce, medio, lento. SQL: squelch 0-100 %. Strumenti\nALC e Po accanto al ROS. Sono comandi standard di Hamlib: un pulsante grigio = la radio non lo fornisce.\nCon il CAT via TCI funzionano NR, NB, NOTCH e SQL.	RADIOKOMMANDOER (siden 0.3.0)\nNR, NB, NOTCH (automatisk notch ANF), COMP (radioens kompressor): til/fra. ATT og PRE: hvert klik går til den\nnæste værdi, radioen accepterer, derefter fra. AGC: hurtig, mellem, langsom. SQL: squelch 0-100 %. Instrumenter\nALC og Po ved siden af SWR. Det er standardkommandoer i Hamlib: en grå knap = radioen tilbyder det ikke.\nMed CAT via TCI virker NR, NB, NOTCH og SQL.
+Comandi della radio (NR, NB, Notch, ATT, preamplificatore, AGC, compressore, squelch)	Radiokommandoer (NR, NB, Notch, ATT, forforstærker, AGC, kompressor, squelch)
+Comando non riuscito: 	Kommandoen mislykkedes: 
+Compressore 	Kompressor 
+Compressore del microfono della radio (COMP)	Radioens mikrofonkompressor (COMP)
+Compressore del microfono della radio (Hamlib COMP)	Radioens mikrofonkompressor (Hamlib COMP)
+Compressore off	Kompressor fra
+Con IPv6 non c'è NAT: il server ascolta anche sul suo indirizzo IPv6 con le stesse porte e il client prova prima quello. Se il router non ha PCP, le due porte vanno permesse nel firewall IPv6 del router per questo PC; altrimenti si resta su IPv4 senza perdere tempo.	Med IPv6 er der ingen NAT: serveren lytter også på sin IPv6-adresse med de samme porte, og klienten prøver den først. Hvis routeren ikke har PCP, skal de to porte tillades i routerens IPv6-firewall for denne pc; ellers bliver det IPv4 uden tidstab.
+Conferma di amministratore annullata: la regola del firewall non è stata aggiunta.	Administratorbekræftelsen blev annulleret: firewallreglen blev ikke tilføjet.
+connessione rifiutata (nessun programma in ascolto su quella porta)	forbindelsen afvist (intet program lytter på den port)
+Connetti	Forbind
+Consenti nel firewall di Windows	Tillad i Windows-firewallen
+Continua	Fortsæt
+Contrasto	Kontrast
+Controlla se su GitHub c'è una versione nuova (all'avvio e ogni 6 ore)	Tjek på GitHub, om der er en ny version (ved start og hver 6. time)
+Controllo (TCP)	Styring (TCP)
+Copia codice	Kopier koden
+Copia l'elenco	Kopier listen
+Copia nominativo	Kopier kaldesignalet
+Copia numero	Kopier nummeret
+Copia registro	Kopier loggen
+Corrispondente	Modstation
+Cosa è successo, quando, cosa ti aspettavi (facoltativo)	Hvad skete der, hvornår, hvad forventede du (valgfrit)
+CTS (contatto con RTS)	CTS (kontakt med RTS)
+CW KEYER · 8 macro di testo	CW-NØGLING · 8 tekstmakroer
+CW non trasmesso: 	CW ikke sendt: 
+CW · cascata e decodifica	CW · vandfald og dekodning
+Da fuori casa questo server non è raggiungibile	Denne server kan ikke nås uden for hjemmet
+Dal browser di telefono, tablet o PC, senza installare niente. La pagina «Trova il server» (si salva qui sotto e si tiene come file) chiede l'indirizzo ai broker MQTT con il codice fisso: arriva cifrato. Da fuori casa il browser raggiunge il server con una VPN (Tailscale, WireGuard…) o con la porta aperta sul router; dietro CGNAT solo con la VPN. La prima volta il browser avvisa del certificato: si confronta l'impronta e si accetta. Sulla rete di casa la pagina si scarica anche da https://<indirizzo del server>:<porta>/trova-server.html.	Fra browseren på telefon, tablet eller pc, uden at installere noget. Siden «Find serveren» (gemmes herunder og beholdes som fil) spørger MQTT-brokerne om adressen med den faste kode: den kommer krypteret. Uden for hjemmet når browseren serveren via et VPN (Tailscale, WireGuard…) eller med porten åben i routeren; bag CGNAT kun med VPN. Første gang advarer browseren om certifikatet: sammenlign fingeraftrykket, og accepter. På hjemmenetværket kan siden også downloades fra https://<serverens adresse>:<port>/trova-server.html.
+dal client	fra klienten
+dal server	fra serveren
+Dalla pagina web non si scambiano i ruoli.	Fra websiden kan man ikke bytte roller.
+dBFS · tenuta	dBFS · holdetid
+DCD (contatto con DTR)	DCD (kontakt med DTR)
+Decodifica	Dekodning
+Decodifica · 	Dekodning · 
+DeepCW (rete neurale)	DeepCW (neuralt netværk)
+DeepCW non disponibile: 	DeepCW ikke tilgængelig: 
+DeepCW: rete neurale (modello di deepcw-engine, basato su DeepCW di VE3NEA), legge il CW anche sotto il rumore; la larghezza diventa il campo della sintonia fine automatica. Classico: il decodificatore a soglia delle versioni precedenti (usa velocità e soglia).	DeepCW: neuralt netværk (model fra deepcw-engine, baseret på DeepCW af VE3NEA), læser CW selv under støjen; bredden bliver området for den automatiske finafstemning. Klassisk: tærskeldekoderen fra tidligere versioner (bruger hastighed og tærskel).
+del server	serverens
+Destinazione: radio remota, tramite il server (come in locale)	Mål: fjernradio, via serveren (som lokalt)
+Detta questo numero a chi usa il client. Vale 10 minuti e una sola volta; non contiene l'indirizzo del server, che il client riceve cifrato. Dopo l'abbinamento chiavi, porte e riconnessioni sono automatiche.	Læs dette nummer op for den, der bruger klienten. Det gælder i 10 minutter og kun én gang; det indeholder ikke serverens adresse, som klienten får krypteret. Efter parringen sker nøgler, porte og genforbindelser automatisk.
+DIALOGO CON IL SERVER MQTT	DIALOG MED MQTT-SERVEREN
+Dichiaro che userò il programma per attività radioamatoriale, nel rispetto della mia licenza.	Jeg erklærer, at jeg bruger programmet til amatørradioaktivitet i overensstemmelse med min licens.
+DIGITALE 	DIGITAL 
+DIGITALE audio avviato con pacat/parec	DIGITAL lyd startet med pacat/parec
+DIGITALE audio avviato: 	DIGITAL lyd startet: 
+DIRETTO	DIREKTE
+disattivato	slået fra
+Disattivi la protezione ROS? Con il ROS alto la radio continuerà a trasmettere e lo stadio finale potrebbe danneggiarsi.	Slå SWR-beskyttelsen fra? Med høj SWR bliver radioen ved med at sende, og slutforstærkeren kan tage skade.
+Display X11 non raggiungibile	X11-skærmen kan ikke nås
+Dispositivo MIDI	MIDI-enhed
+dopo 	efter 
+dove	hvor
+DSR (contatto con DTR)	DSR (kontakt med DTR)
+Elimina	Slet
+Elimino la memoria «	Jeg sletter hukommelsen «
+errore di rete 	netværksfejl 
+Errore di rete: 	Netværksfejl: 
+ERRORI E REGISTRI\nImpostazioni › «Apri cartella dati»: errori.log (errori imprevisti) e sessioni.log (collegamenti e abbinamento).\nWindows: %APPDATA%\IP-TRX-CTRL · Linux, Raspberry Pi e macOS: ~/.config/IP-TRX-CTRL	FEJL OG LOGFILER\nIndstillinger › «Åbn datamappen»: errori.log (uventede fejl) og sessioni.log (forbindelser og parring).\nWindows: %APPDATA%\IP-TRX-CTRL · Linux, Raspberry Pi og macOS: ~/.config/IP-TRX-CTRL
+es. 482 913 0571  oppure  4829 1305 7712	f.eks. 482 913 0571  eller  4829 1305 7712
+Esporta ADIF…	Eksporter ADIF…
+Esporta chiavi e registro per le autorità	Eksporter nøgler og log til myndighederne
+Esporta chiavi per le autorità	Eksporter nøgler til myndighederne
+Esporta il registro (ADIF)	Eksporter logbogen (ADIF)
+Fatto: il firewall di Windows ora consente le connessioni in arrivo a IP-TRX-CTRL su tutte le reti.	Færdig: Windows-firewallen tillader nu indgående forbindelser til IP-TRX-CTRL på alle netværk.
+File esportato. Conservalo in un luogo sicuro: chi lo possiede può decifrare il traffico.	Filen eksporteret. Opbevar den sikkert: den, der har den, kan dekryptere trafikken.
+File WAV	WAV-filer
+File WAV…	WAV-filer…
+filtrata: escono solo le porte 	filtreret: kun disse porte går ud: 
+filtrata: non esce nessuna delle porte provate	filtreret: ingen af de prøvede porte går ud
+filtro	filter
+Filtro radio: 	Radioens filter: 
+Filtro radio: —	Radioens filter: —
+FINESTRA PRINCIPALE	HOVEDVINDUE
+FINESTRA PRINCIPALE (dalla 0.3.0)\nPiù piccola: tre colonne in alto (radio · strumenti e PTT · l'altro PC), panadapter se attivo, schede in basso\n(Keyer, CW in modo CW, Audio, Collegamento). Reti, metodo PTT e schede audio del server sono riquadri richiudibili.\nBande, passo, comandi della radio, memorie, ALC, panadapter e controllo della versione nuova si nascondono da\nImpostazioni › Finestra principale.	HOVEDVINDUE (siden 0.3.0)\nMindre: tre kolonner øverst (radio · instrumenter og PTT · den anden pc), panadapter hvis den er tændt, faner nederst\n(Nøgling, CW i CW-mode, Lyd, Forbindelse). Netværk, PTT-metode og serverens lydkort er sammenklappelige felter.\nBånd, trin, radiokommandoer, hukommelser, ALC, panadapter og tjek af ny version kan skjules i\nIndstillinger › Hovedvindue.
+FIREWALL regola non aggiunta (codice 	FIREWALL-regel ikke tilføjet (kode 
+frequenza	frekvens
+Frequenza della radio non disponibile: la memoria si salva con la radio collegata.	Radioens frekvens ikke tilgængelig: hukommelsen gemmes med radioen forbundet.
+Frequenza fuori dal campo dello scopio della radio	Frekvensen ligger uden for området for radioens scope
+FUNZIONI DELLA 0.3.7 (prese da remoteAudio, PiRO, rustyrig, rigcontrol e CAESAR)\n- VOX (client): pulsante «VOX» accanto al PTT. Il PTT parte da solo quando parli e si rilascia dopo la tenuta.\n  Si accende solo con il pulsante ed è spento a ogni avvio. Soglia e tenuta in Impostazioni › VOX, squelch\n  vocale e registrazione. Serve la cuffia.\n- NR neurale (client): scheda Audio › «NR neurale». Rete neurale HamNoise (di e04, la stessa di PiRO) addestrata\n  su segnali HF, con un modello per la fonia (SSB, AM, FM) e uno per il CW; nei modi dati non agisce. Il valore\n  25-100 % dice quanto filtrare: con segnali deboli un valore più basso lascia passare più segnale. ~60 ms di ritardo.\n- Squelch vocale (client): scheda Audio › «Squelch vocale». In SSB, AM e FM toglie il fruscio tra un intervento e\n  l'altro: apre quando riconosce una voce, non con portanti, toni CW o scariche. Nessuna soglia da regolare.\n- Registrazione: scheda Audio › «● Registra» salva un WAV (8 kHz) con ricezione e trasmissione nella cartella\n  «registrazioni»; con l'opzione «Registra l'audio di ogni QSO» parte da sola quando scrivi un nominativo nel\n  Registro e si chiude con «Registra», con il nominativo nel nome del file.\n- Note: scheda «Note». Brevi messaggi tra chi opera e chi ascolta, anche dalla pagina web; restano un'ora.\n- Ascolto della trasmissione: chi è in solo ascolto sente anche l'operatore quando trasmette (net); si toglie in\n  Impostazioni › Sicurezza in trasmissione (server). Non nei modi dati e in CW.\n- Bitrate Opus: da 8 a 32 kbit/s in Impostazioni (16 di serie).\n- IPv6 diretto: se server e client hanno IPv6 pubblico il client prova prima IPv6 (niente NAT, passa il CGNAT).\n  Il server chiede al router con PCP di lasciar passare le sue porte; senza PCP vanno permesse a mano nel firewall\n  IPv6 del router. Se IPv6 non risponde si resta su IPv4.\n- Server senza finestra: «IP-TRX-CTRL --senza-finestra» avvia il server con le impostazioni salvate (Raspberry Pi\n  senza schermo). Con il pacchetto .deb: sudo systemctl enable --now ip-trx-ctrl-server@NOMEUTENTE\n- WinKeyer per i programmi di log (client): Impostazioni › WinKeyer. N1MM, DXLog, TR4W, Win-Test, QLog vedono un\n  WinKeyer e il loro CW parte dalla radio. Windows: coppia di porte com0com; Linux e Mac: porta «virtuale».	FUNKTIONER I 0.3.7 (hentet fra remoteAudio, PiRO, rustyrig, rigcontrol og CAESAR)\n- VOX (klient): knappen «VOX» ved siden af PTT. PTT slår til af sig selv, når du taler, og slipper efter holdetiden.\n  Den tændes kun med knappen og er slukket ved hver start. Tærskel og holdetid i Indstillinger › VOX, tale-\n  squelch og optagelse. Der kræves hovedtelefoner.\n- Neural NR (klient): fanen Lyd › «Neural NR». Neuralt netværk HamNoise (fra e04, det samme som PiRO) trænet\n  på HF-signaler, med én model til telefoni (SSB, AM, FM) og én til CW; i datamodes gør det intet. Værdien\n  25-100 % angiver, hvor meget der filtreres: med svage signaler lukker en lavere værdi mere signal igennem. ~60 ms forsinkelse.\n- Talesquelch (klient): fanen Lyd › «Talesquelch». I SSB, AM og FM fjerner den suset mellem to sendinger:\n  den åbner, når den genkender en stemme, ikke ved bærebølger, CW-toner eller støj. Ingen tærskel at indstille.\n- Optagelse: fanen Lyd › «● Optag» gemmer en WAV (8 kHz) med modtagelse og sending i mappen\n  «registrazioni»; med valget «Optag lyden fra hver QSO» starter den af sig selv, når du skriver et kaldesignal i\n  Logbogen, og stopper med «Log», med kaldesignalet i filnavnet.\n- Noter: fanen «Noter». Korte meddelelser mellem den, der kører, og dem, der lytter, også fra websiden; de bliver i en time.\n- Medhør af sendingen: dem, der kun lytter, hører også operatøren, når den sender (runder); slås fra i\n  Indstillinger › Sendesikkerhed (server). Ikke i datamodes og CW.\n- Opus-bithastighed: fra 8 til 32 kbit/s i Indstillinger (16 som standard).\n- Direkte IPv6: hvis server og klient har offentlig IPv6, prøver klienten IPv6 først (ingen NAT, kommer igennem CGNAT).\n  Serveren beder routeren med PCP om at lukke dens porte igennem; uden PCP skal de tillades manuelt i routerens\n  IPv6-firewall. Svarer IPv6 ikke, bliver det IPv4.\n- Server uden vindue: «IP-TRX-CTRL --senza-finestra» starter serveren med de gemte indstillinger (Raspberry Pi uden skærm).\n  Med .deb-pakken: sudo systemctl enable --now ip-trx-ctrl-server@BRUGERNAVN\n- WinKeyer til logprogrammer (klient): Indstillinger › WinKeyer. N1MM, DXLog, TR4W, Win-Test, QLog ser en\n  WinKeyer, og deres CW går ud fra radioen. Windows: com0com-portpar; Linux og Mac: «virtuel» port.
+Genero un codice fisso nuovo? Quello attuale smette subito di valere; i client già abbinati restano.	Lave en ny fast kode? Den nuværende holder op med at gælde med det samme; allerede parrede klienter bliver.
+Giù di un passo (anche la rotella sul pulsante)	Ét trin ned (også musehjulet på knappen)
+Guadagno TX della radio	Radioens TX-forstærkning
+Hamlib (porta seriale o rete)	Hamlib (seriel port eller netværk)
+Hamlib non incluso: imposta il percorso di rigctld.exe nelle Impostazioni.	Hamlib ikke inkluderet: angiv stien til rigctld.exe i Indstillinger.
+Hamlib non trovato: installalo con «brew install hamlib» oppure imposta il percorso di rigctld.	Hamlib blev ikke fundet: installer det med «brew install hamlib», eller angiv stien til rigctld.
+Ho capito	Forstået
+I client che si abbinano con il codice fisso partono in solo ascolto	Klienter, der parrer med den faste kode, starter i kun lytning
+i VFO	VFO'erne
+Icom in rete · 	Icom på netværket · 
+Icom in rete: attendo il collegamento alla radio	Icom på netværket: venter på forbindelsen til radioen
+ICOM LAN la radio risponde all'indirizzo CI-V 	ICOM LAN radioen svarer på CI-V-adresse 
+Icom LAN · audio della radio	Icom LAN · radioens lyd
+Il browser parte in solo ascolto (poi si abilita nell'elenco dei client)	Browseren starter i kun lytning (aktiveres derefter i klientlisten)
+Il CAT passa dal TCI: il panadapter usa il flusso IQ del programma della radio (ExpertSDR, Thetis…), senza altre impostazioni.	CAT går via TCI: panadapteren bruger IQ-strømmen fra radioens program (ExpertSDR, Thetis…), uden andre indstillinger.
+il client	klienten
+Il client funziona lo stesso se il server ha le porte aperte; senza UPnP però non può proporre le sue porte quando quelle del server non bastano.\n\n	Klienten virker alligevel, hvis serveren har åbne porte; uden UPnP kan den dog ikke foreslå egne porte, når serverens ikke slår til.\n\n
+Il client ha cambiato le schede audio: ingresso «	Klienten skiftede lydkort: indgang «
+Il client le propone al server per il collegamento inverso (il server si collega a questo PC).	Klienten foreslår dem til serveren til den omvendte forbindelse (serveren forbinder til denne pc).
+il codice di abbinamento non corrisponde	parringskoden stemmer ikke
+Il codice fisso (12 cifre) vale finché non lo cambi o non disattivi l'opzione: chi lo riceve si abbina quando vuole, anche dopo giorni, e poi entra nell'elenco dei client. È comodo ma meno sicuro del numero temporaneo: chi lo scopre può abbinarsi. Dallo solo a persone fidate, cambialo se è circolato troppo e togli dall'elenco i client che non devono più entrare. Cambiare il codice non toglie l'accesso ai client già abbinati.	Den faste kode (12 cifre) gælder, indtil du ændrer den eller slår valget fra: den, der får den, parrer, når den vil, også dage senere, og kommer så ind i klientlisten. Praktisk, men mindre sikkert end det midlertidige nummer: den, der finder den, kan parre. Giv den kun til folk, du stoler på, ændr den, hvis den er kommet for meget rundt, og fjern klienter, der ikke længere skal ind, fra listen. At ændre koden fjerner ikke adgangen for allerede parrede klienter.
+Il comando non è partito.	Kommandoen startede ikke.
+Il controllo legge la pagina pubblica delle release (api.github.com) e scarica il pacchetto da GitHub, senza account: GitHub vede l'indirizzo IP di chi chiede, come per qualunque pagina web. Nient'altro viene mandato. Impostazioni, chiavi e abbinamenti non si toccano.	Tjekket læser den offentlige versionsside (api.github.com) og downloader pakken fra GitHub, uden konto: GitHub ser IP-adressen på den, der spørger, som ved enhver webside. Intet andet sendes. Indstillinger, nøgler og parringer røres ikke.
+Il dettaglio è nel registro sessioni.log (Impostazioni › Apri cartella dati). Guida: Aiuto › Porte e collegamento.	Detaljerne står i loggen sessioni.log (Indstillinger › Åbn datamappen). Vejledning: Hjælp › Porte og forbindelse.
+Il firewall non ha accettato la regola: prova da Sicurezza di Windows › Firewall e protezione rete › Consenti app attraverso il firewall.	Firewallen accepterede ikke reglen: prøv via Windows Sikkerhed › Firewall og netværksbeskyttelse › Tillad en app gennem firewall.
+Il LED verde «UPnP» in alto lampeggia finché il router continua a rispondere (controllo ogni 60 secondi).	Den grønne lampe «UPnP» øverst blinker, så længe routeren svarer (tjek hvert 60. sekund).
+Il manipolatore è su questo PC e manda al server i tempi del tasto, come il tasto verticale sulla seriale: il server li ripete con il ritardo fisso impostato qui sopra. Con il tasto in modo tastiera i tasti Ctrl non servono ad altro in questa finestra. Anche nella pagina web funzionano il modo tastiera e il MIDI (Chrome, Edge).	Nøglen sidder på denne pc og sender nøglingstiderne til serveren, som den rette nøgle på den serielle port: serveren gentager dem med den faste forsinkelse, der er sat ovenfor. Med nøglen i tastaturtilstand gør Ctrl-tasterne ikke andet i dette vindue. Også på websiden virker tastaturtilstand og MIDI (Chrome, Edge).
+Il mio locatore	Min lokator
+Il numero è scaduto (vale 10 minuti): premi Riprova per averne uno nuovo.	Nummeret er udløbet (det gælder 10 minutter): tryk Prøv igen for at få et nyt.
+Il peer ha rifiutato lo scambio dei ruoli.	Modparten afslog rollebyttet.
+Il programma continua a riprovare da solo. Intanto puoi chiedere a chi sta al server il codice di riserva.	Programmet bliver ved med at prøve selv. I mellemtiden kan du bede den, der sidder ved serveren, om reservekoden.
+Il programma ha tolto il PTT	Programmet slap PTT
+Il programma si riavvia con il nuovo ruolo.	Programmet genstarter med den nye rolle.
+Il rapporto raccoglie versione, sistema, impostazioni principali (senza chiavi né codici) e gli ultimi registri errori.log e sessioni.log. Gli indirizzi IP pubblici diventano [IP-1], [IP-2]…; restano solo gli indirizzi di rete locale. Prima di allegarlo puoi aprirlo e leggerlo.	Rapporten samler version, system, vigtigste indstillinger (uden nøgler eller koder) og de seneste logfiler errori.log og sessioni.log. Offentlige IP-adresser bliver til [IP-1], [IP-2]…; kun lokale netværksadresser bliver. Før du vedhæfter den, kan du åbne og læse den.
+Il registro si apre con il pulsante «Registro» in alto. Frequenza, banda, modo e orari si prendono dalla radio; il file ADIF esportato va bene per LoTW, QRZ e Club Log. Porta 2237 = quella di WSJT-X: se WSJT-X è aperto sullo stesso PC, nel programma di log aggiungi una seconda porta o usa l'inoltro (multicast 224.0.0.1).	Logbogen åbnes med knappen «Logbog» øverst. Frekvens, bånd, mode og tider hentes fra radioen; den eksporterede ADIF-fil passer til LoTW, QRZ og Club Log. Port 2237 = WSJT-X': hvis WSJT-X er åben på samme pc, så tilføj en anden port i logprogrammet, eller brug videresendelse (multicast 224.0.0.1).
+Il registro viene salvato anche nel log delle sessioni.	Logbogen gemmes også i sessionsloggen.
+Il registro è il file registro.adi nella cartella dei dati del programma.	Logbogen er filen registro.adi i programmets datamappe.
+Il ROS ha raggiunto 	SWR nåede 
+il router del server non accetta altre porte	serverens router accepterer ikke flere porte
+Il router di questo PC non risponde con UPnP, quindi le porte non sono state aperte.	Denne pc's router svarer ikke på UPnP, så portene blev ikke åbnet.
+il router di questo PC non risponde con UPnP: uso porte del PC, che funzionano solo con DMZ o inoltro manuale. Per inoltrarle a mano scegli due porte fisse in Impostazioni › PORTE APERTE SUL ROUTER	denne pc's router svarer ikke på UPnP: jeg bruger pc'ens porte, som kun virker med DMZ eller manuel videresendelse. For at videresende dem manuelt skal du vælge to faste porte i Indstillinger › PORTE ÅBNET I ROUTEREN
+Il router ha accettato le porte con UPnP, ma da internet non si entra	Routeren accepterede portene med UPnP, men fra internettet kommer man ikke ind
+il router non ha aperto la nuova porta audio (	routeren åbnede ikke den nye lydport (
+il router non ha aperto porte raggiungibili da internet (	routeren åbnede ingen porte, der kan nås fra internettet (
+il router non può aprire la porta (in uso o politica)	routeren kan ikke åbne porten (i brug eller politik)
+il router non risponde a PCP	routeren svarer ikke på PCP
+il router non risponde con UPnP (	routeren svarer ikke på UPnP (
+il router non risponde più a UPnP: ricomincio la ricerca	routeren svarer ikke længere på UPnP: jeg begynder søgningen forfra
+il router rifiuta le porte con 	routeren afviser portene med 
+Il router risponde con 	Routeren svarer med 
+il server	serveren
+Il server ha tolto il PTT	Serveren slap PTT
+Il server le usa al posto delle porte automatiche, che cambiano a ogni avvio.	Serveren bruger dem i stedet for de automatiske porte, som skifter ved hver start.
+Il server sta preparando l'accesso: riprova tra qualche secondo.	Serveren forbereder adgangen: prøv igen om nogle sekunder.
+il server ti ha impostato in solo ascolto	serveren har sat dig i kun lytning
+Il server userà porte locali: vanno bene dalla stessa rete locale, oppure da fuori con una DMZ o un inoltro manuale sul router.\n\n	Serveren vil bruge lokale porte: de virker fra samme lokale netværk eller udefra med DMZ eller manuel videresendelse i routeren.\n\n
+il server è dietro CGNAT o un firewall e il router di questo PC non apre porte con UPnP	serveren er bag CGNAT eller en firewall, og denne pc's router åbner ikke porte med UPnP
+il server è dietro CGNAT o un firewall e nemmeno le porte di questo PC sono raggiungibili da internet (anche qui CGNAT o firewall)	serveren er bag CGNAT eller en firewall, og heller ikke denne pc's porte kan nås fra internettet (også her CGNAT eller firewall)
+Il server è occupato: è collegato 	Serveren er optaget, operatør forbundet: 
+Il tuo operatore sembra usare il CGNAT: il server potrebbe non essere raggiungibile da internet.	Din udbyder ser ud til at bruge CGNAT: serveren kan måske ikke nås fra internettet.
+Impossibile aprire l'ingresso audio	Kan ikke åbne lydindgangen
+Impossibile aprire l'uscita audio	Kan ikke åbne lydudgangen
+Imposta	Indstil
+Impostazioni	Indstillinger
+Impronta dell'abbinamento	Parringens fingeraftryk
+in ascolto su HTTPS porta 	lytter på HTTPS-port 
+in ascolto su ws://127.0.0.1:	lytter på ws://127.0.0.1:
+In attesa dei dati del panadapter…	Venter på panadapterdata…
+In attesa del client	Venter på klienten
+In attesa del client…	Venter på klienten…
+In attesa dell'abbinamento	Venter på parringen
+In avvio…	Starter…
+In questo PC	På denne pc
+In SSB gli stessi tasti tornano messaggi WAV	I SSB bliver de samme taster til WAV-meddelelser igen
+In SSB, AM e FM toglie il fruscio tra un intervento e l'altro: apre solo quando sente una voce, non con portanti o scariche.	I SSB, AM og FM fjerner den suset mellem to sendinger: den åbner kun, når den hører en stemme, ikke ved bærebølger eller støj.
+IN TRASMISSIONE	SENDER
+In trasmissione da 	Sender siden 
+In trasmissione non cambio 	Under sending ændrer jeg ikke 
+Indirizzo	Adresse
+indirizzo annunciato dalla radio	adresse oplyst af radioen
+Indirizzo del programma della radio (TCI)	Adresse på radioens program (TCI)
+indirizzo dell'IC-7300	IC-7300's adresse
+indirizzo dell'IC-7300MK2	IC-7300MK2's adresse
+Indirizzo della radio	Radioens adresse
+indirizzo di fabbrica	fabriksadresse
+indirizzo pubblico	offentlig adresse
+Informazioni e licenze	Om og licenser
+Ingresso del PTT	PTT-indgang
+Ingresso del tasto CW	CW-nøglens indgang
+ingresso seriale	seriel indgang
+Ingresso: audio RX della radio (va al client)	Indgang: radioens RX-lyd (går til klienten)
+Inserisci il nominativo.	Skriv kaldesignalet.
+installato come Flatpak: per aggiornarlo scarica il file .flatpak nuovo dalla pagina delle versioni e installalo con «flatpak install --user ./IP-TRX-CTRL-…flatpak» (o aprilo con un doppio clic)	installeret som Flatpak: for at opdatere skal du downloade den nye .flatpak-fil fra versionssiden og installere den med «flatpak install --user ./IP-TRX-CTRL-…flatpak» (eller åbne den med dobbeltklik)
+installato con il gestore dei pacchetti del sistema: per aggiornarlo installa il pacchetto nuovo allo stesso modo	installeret med systemets pakkehåndtering: for at opdatere skal du installere den nye pakke på samme måde
+installato con il pacchetto di Slackware: per aggiornarlo scarica il .txz nuovo e installalo da root con «upgradepkg ip-trx-ctrl-…txz»	installeret med Slackware-pakken: for at opdatere skal du downloade den nye .txz og installere den som root med «upgradepkg ip-trx-ctrl-…txz»
+Installazione di IP-TRX-CTRL 	Installation af IP-TRX-CTRL 
+Intensità	Intensitet
+Intensità cascata	Vandfaldets intensitet
+Interrotto	Afbrudt
+Inverti ruoli	Byt roller
+Invia	Send
+Invio ai programmi di log spento: si accende in Impostazioni › REGISTRO DEI QSO.	Afsendelse til logprogrammer er slået fra: slå den til i Indstillinger › QSO-LOG.
+Invio CW (testo delle macro dal client)	CW-afsendelse (makrotekst fra klienten)
+IP pubblico non verificabile dai servizi esterni	Offentlig IP kan ikke kontrolleres af eksterne tjenester
+IP pubblico visto da internet: 	Offentlig IP kan ikke kontrolleres af eksterne tjenester 
+IP server	Offentlig IP set fra internettet:
+IP-TRX-CTRL abbinamento	IP-TRX-CTRL parring
+IP-TRX-CTRL abbinamento client	IP-TRX-CTRL klientparring
+IP-TRX-CTRL azzurra	IP-TRX-CTRL lyseblå
+IP-TRX-CTRL pagina web	IP-TRX-CTRL webside
+IP-TRX-CTRL · prima configurazione	IP-TRX-CTRL · første opsætning
+IP-TRX-CTRL · protezione ROS	IP-TRX-CTRL · SWR-beskyttelse
+IP-TRX-CTRL · versioni	IP-TRX-CTRL · versioner
+IP-TRX-CTRL – GUIDA RAPIDA	IP-TRX-CTRL – HURTIG VEJLEDNING
+IP-TRX-CTRL.app è in una cartella in cui non puoi scrivere (o è ancora dentro il .dmg): spostalo in Applicazioni	IP-TRX-CTRL.app ligger i en mappe, du ikke kan skrive i (eller stadig i .dmg-filen): flyt den til Programmer
+IPv4 sì (	IPv4 ja (
+IPv6 solo locale (	IPv6 kun lokalt (
+IPv6 sì (	IPv6 ja (
+Jitter buffer (pre-riempimento): 	Jitterbuffer (forudfyldning): 
+KEYER (solo client)\nSSB: F1..F8 trasmettono messaggi WAV (pulsante «File WAV…»). Filtro, compressore e volume come in WavPTT.\nCW: F1..F8 trasmettono testi in CW con il keyer interno della radio (pulsante «Macro…»).\nVariabili: {MYCALL} {CALL} {NR} {RST}. Ctrl+Alt+F1..F8 funzionano anche da altri programmi. Esc interrompe.	NØGLING (kun klient)\nSSB: F1..F8 sender WAV-meddelelser (knappen «WAV-filer…»). Filter, kompressor og lydstyrke som i WavPTT.\nCW: F1..F8 sender CW-tekster med radioens indbyggede nøgling (knappen «Makro…»).\nVariabler: {MYCALL} {CALL} {NR} {RST}. Ctrl+Alt+F1..F8 virker også fra andre programmer. Esc afbryder.
+keyer della radio via CAT	radioens nøgling via CAT
+l'altro PC chiede di tornare a TCP	den anden pc beder om at gå tilbage til TCP
+L'altro PC ha una versione più vecchia	Den anden pc har en ældre version
+l'altro PC riceve su UDP	den anden pc modtager på UDP
+l'operatore si è scollegato: il primo che si ricollega trasmette	operatøren afbrød: den, der forbinder først igen, sender
+l'UPnP l'ha dato un altro apparecchio della rete (	UPnP kom fra en anden enhed på netværket (
+la cartella del programma (	programmappen (
+La chiave del server «	Serverens nøgle «
+la frequenza del VFO B	VFO B's frekvens
+la porta CW coincide con quella del CAT (aperta da rigctld): il CW viene inviato via CAT; scegli la seconda porta seriale della radio o un adattatore	CW-porten er den samme som CAT-porten (åbnet af rigctld): CW sendes via CAT; vælg radioens anden serielle port eller en adapter
+la radio accetta il collegamento, accesso in corso…	radioen accepterer forbindelsen, logger ind…
+la radio concede CI-V e audio, apertura dei flussi…	radioen giver CI-V og lyd, åbner strømmene…
+la radio ha chiuso i flussi di CI-V e audio	radioen lukkede CI-V- og lydstrømmene
+la radio ha chiuso il collegamento	radioen lukkede forbindelsen
+la radio ha chiuso la sessione: mi ricollego	radioen lukkede sessionen: forbinder igen
+la radio ha rifiutato il rinnovo dell'accesso: mi ricollego	radioen afviste fornyet login: forbinder igen
+la radio ha tolto CI-V e audio (un altro programma?): mi ricollego	radioen trak CI-V og lyd tilbage (et andet program?): forbinder igen
+La radio non accetta testo CW via CAT (send_morse)	Radioen accepterer ikke CW-tekst via CAT (send_morse)
+La radio non risponde su nessuna porta: controlla cavo, alimentazione e impostazioni CI-V/CAT.	Radioen svarer ikke på nogen port: tjek kabel, strømforsyning og CI-V/CAT-indstillinger.
+la radio rifiuta il collegamento: un altro programma (ARCP-890, wfview…) è già collegato, o KNS è spento nel menu	radioen afviser forbindelsen: et andet program (ARCP-890, wfview…) er allerede forbundet, eller KNS er slået fra i menuen
+la radio risponde ma non dà l'identificativo	radioen svarer, men oplyser ikke noget ID
+la radio risponde, accesso in corso…	radioen svarer, logger ind…
+la radio risponde, identificativo 	radioen svarer, ID 
+La radio è collegata in rete (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705…; Kenwood TS-890S): niente cavi USB al PC	Radioen er tilsluttet netværket (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705…; Kenwood TS-890S): ingen USB-kabler til pc'en
+la radio è in uso da 	radioen bruges af 
+La rete di Windows è impostata come «Pubblica»: Windows blocca le risposte del router. Impostazioni › Rete e Internet › proprietà della rete › scegli «Privata», poi riavvia il programma.	Windows-netværket er sat til «Offentligt»: Windows blokerer routerens svar. Indstillinger › Netværk og internet › netværkets egenskaber › vælg «Privat», og genstart derefter programmet.
+LAN Icom	Icom LAN
+Larghezza	Bredde
+Lascia bloccata	Lad være spærret
+Latenza	Forsinkelse
+Le impostazioni valgono sul server (è lui che misura il ROS e blocca la trasmissione): vengono mandate al server al salvataggio.	Indstillingerne gælder på serveren (det er den, der måler SWR og spærrer sendingen): de sendes til serveren, når du gemmer.
+Le impostazioni valgono sul server. Per cambiarle da qui collega il client a un server 0.2.4 o successivo con la radio in funzione.	Indstillingerne gælder på serveren. For at ændre dem herfra skal du forbinde klienten til en server 0.2.4 eller nyere med radioen tændt.
+Le memorie del server le cambia solo un client che può trasmettere (	Serverens hukommelser kan kun ændres af en klient, der må sende (
+Le parti nuove si possono nascondere per tenere la finestra più piccola.	De nye dele kan skjules for at holde vinduet mindre.
+Leggi dalla radio	Læs fra radioen
+Leggo l'elenco delle radio da Hamlib…	Læser listen over radioer fra Hamlib…
+libX11 non disponibile: 	libX11 ikke tilgængelig: 
+Linux / Raspberry: il programma crea da solo due cavi (IP-TRX-CTRL RX e TX) con pactl.	Linux / Raspberry: programmet laver selv to kabler (IP-TRX-CTRL RX og TX) med pactl.
+Livello	Niveau
+Livello audio ricevuto dal client	Lydniveau modtaget fra klienten
+Livello audio ricevuto dal server	Lydniveau modtaget fra serveren
+Livello audio ricevuto dalla radio	Lydniveau modtaget fra radioen
+Livello Hamlib per il guadagno TX (es. MICGAIN)	Hamlib-niveau for TX-forstærkning (f.eks. MICGAIN)
+lo split	split
+Locatore	Lokator
+Macro CW (F1 – F8)	CW-makroer (F1 – F8)
+Manda ogni QSO ai programmi di log con il protocollo UDP di WSJT-X (GridTracker, JTAlert, Log4OM, N1MM…)	Send hver QSO til logprogrammer med WSJT-X' UDP-protokol (GridTracker, JTAlert, Log4OM, N1MM…)
+manipolatore CW	CW-nøgle
+Manipolatore iambico, modo A	Jambisk nøgle, tilstand A
+Manipolatore iambico, modo B	Jambisk nøgle, tilstand B
+Memorie	Hukommelser
+Memorie (di questo PC e del server)	Hukommelser (denne pc's og serverens)
+Memorie WAV (F1 – F8)	WAV-hukommelser (F1 – F8)
+messaggio di controllo 	styringsmeddelelse 
+metodo non permesso	metoden ikke tilladt
+Metodo PTT e CW	PTT- og CW-metode
+Metti mute	Dæmp
+Mi scollego da «	Jeg afbryder fra «
+Microfono (verso la radio)	Mikrofon (til radioen)
+Microfono non disponibile (permesso negato?)	Mikrofonen ikke tilgængelig (adgang nægtet?)
+MIDI non disponibile sul Mac: usa il modo tastiera. 	MIDI ikke tilgængelig på Mac: brug tastaturtilstand. 
+minuti	minutter
+Mio IP	Min IP
+Mio IP (client)	Min IP (klient)
+Mio nominativo	Mit kaldesignal
+Modello (Hamlib)	Model (Hamlib)
+modello e indirizzo dell'IC-7300	IC-7300's model og adresse
+modo	mode
+MODO CW\nCascata 0-2000 Hz e decodificatore sul pitch (200-1000 Hz, letto dalla radio). Clic su un segnale nella fascia\ndel pitch per spostare il pitch; clic fuori dalla fascia per aprire una finestra di decodifica in più.\nDecodifica (dalla 0.3.9): «DeepCW (rete neurale)» o «Classico». DeepCW è la rete di deepcw-engine (e04, MIT)\nriscritta in C#: ascolta 25 Hz attorno al segnale e legge anche segnali sotto il rumore; il testo esce con 2-3\nsecondi di ritardo, quando è sicuro. La «Larghezza» diventa il campo in cui la sintonia fine automatica\ncerca il segnale (±25-100 Hz). Il Classico usa soglia e velocità RX come prima.	CW-MODE\nVandfald 0-2000 Hz og dekoder på tonehøjden (200-1000 Hz, læst fra radioen). Klik på et signal i tonehøjde-\nbåndet for at flytte tonehøjden; klik uden for båndet for at åbne et ekstra dekodningsvindue.\nDekodning (siden 0.3.9): «DeepCW (neuralt netværk)» eller «Klassisk». DeepCW er netværket fra deepcw-engine (e04, MIT)\nomskrevet i C#: det lytter 25 Hz omkring signalet og læser også signaler under støjen; teksten kommer 2-3\nsekunder senere, når den er sikker. «Bredde» bliver området, hvor den automatiske finafstemning\nleder efter signalet (±25-100 Hz). Klassisk bruger tærskel og RX-hastighed som før.
+MODO CW: FILTRO E CASCATA\nEntrando in CW il programma chiede alla radio il filtro largo (3000 Hz di serie, scelta 1200-3600 Hz) così la\ncascata mostra tutta la banda 0-2000 Hz; togli «Filtro largo» per tornare al filtro stretto. Il cursore\n«Intensità» abbassa il colore del rumore e fa risaltare i segnali; dalla 0.3.9, come in SkyRoof di VE3NEA, ci\nsono anche «Contrasto» e «Colori» (le tavolozze di SkyRoof, valide anche per il panadapter), ogni riga è riferita\nal suo rumore e i segnali stretti non spariscono quando la cascata è bassa. Dalla 0.2.5 la cascata scorre 3 volte più\nveloce (una colonna ogni 21 ms circa, circa 14 secondi visibili). A destra lo scostamento dal pitch (000 sul\npitch), a sinistra la QRG reale dei segnali; col mouse sulla cascata si legge la QRG precisa del punto.	CW-MODE: FILTER OG VANDFALD\nVed skift til CW beder programmet radioen om det brede filter (3000 Hz som standard, valg 1200-3600 Hz), så\nvandfaldet viser hele båndet 0-2000 Hz; fjern fluebenet ved «Bredt filter» for at gå tilbage til det smalle filter. Skyderen\n«Intensitet» sænker støjens farve og får signalerne til at træde frem; siden 0.3.9 findes der, som i SkyRoof af VE3NEA,\nogså «Kontrast» og «Farver» (SkyRoofs paletter, gælder også panadapteren), hver linje ses i forhold\ntil sin egen støj, og smalle signaler forsvinder ikke, når vandfaldet er lavt. Siden 0.2.5 ruller vandfaldet 3 gange\nhurtigere (en kolonne cirka hvert 21. ms, cirka 14 sekunder synlige). Til højre afvigelsen fra tonehøjden (000 på\ntonehøjden), til venstre signalernes virkelige frekvens; med musen på vandfaldet aflæser man punktets nøjagtige frekvens.
+Mute / inibizione: 	Dæmpning / spærring: 
+Mute / inibizione: —	Dæmpning / spærring: —
+Mute dell'ingresso audio del server tolto in automatico.	Dæmpningen af serverens lydindgang fjernet automatisk.
+Mute dell'uscita audio del server tolto in automatico.	Dæmpningen af serverens lydudgang fjernet automatisk.
+Nel menu della radio: Set › Network › Network Control ON, e un utente in Network User1 (nome e password, al massimo 16 caratteri; IC-705: anche Wi-Fi o rete LAN attiva e collegata). Il programma parla con la radio come RS-BA1, wfview e Hamlib: tre porte UDP (controllo 50001, poi CI-V e audio sulle porte che la radio assegna), audio LPCM 16 bit a 48 kHz ricampionato a 8 kHz. Radio previste: IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705, IC-905. Lascia il modello su «Automatico»: il programma riconosce da solo la radio (dal nome con cui si presenta in rete e dall'identificativo che dà al comando CI-V 19 00) e trova l'indirizzo CI-V che risponde, anche se cambiato nel menu. Kenwood TS-890S: menu KNS acceso con un utente (fino a 32 caratteri), porta 60000; il programma accede con KNS (CAT su TCP 60000, audio VoIP RTP a 16 kHz su UDP 60001) e nel menu della radio l'ingresso audio di trasmissione va messo su LAN. Da fuori casa: VPN (Tailscale, WireGuard) verso la rete della radio, oppure le porte aperte sul router (Icom UDP 50001-50003, Kenwood TCP 60000 e UDP 60001).	I radioens menu: Set › Network › Network Control ON og en bruger i Network User1 (navn og adgangskode, højst 16 tegn; IC-705: også Wi-Fi eller LAN aktivt og forbundet). Programmet taler med radioen som RS-BA1, wfview og Hamlib: tre UDP-porte (styring 50001, derefter CI-V og lyd på de porte, radioen tildeler), LPCM-lyd 16 bit med 48 kHz omsamplet til 8 kHz. Understøttede radioer: IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705, IC-905. Lad modellen stå på «Automatisk»: programmet genkender selv radioen (på det navn, den viser på netværket, og det ID, den giver på CI-V-kommandoen 19 00) og finder den CI-V-adresse, der svarer, også hvis den er ændret i menuen. Kenwood TS-890S: KNS-menuen slået til med en bruger (op til 32 tegn), port 60000; programmet logger ind med KNS (CAT på TCP 60000, VoIP-lyd RTP med 16 kHz på UDP 60001), og i radioens menu skal lydindgangen til sending stå på LAN. Uden for hjemmet: VPN (Tailscale, WireGuard) til radioens netværk eller portene åbne i routeren (Icom UDP 50001-50003, Kenwood TCP 60000 og UDP 60001).
+Nel programma digitale scegli la radio «TCI Client» (JTDX: Impostazioni › Radio › TCI) con indirizzo 127.0.0.1 e questa porta (di serie 40001): frequenza, modo, split e PTT passano alla radio, l'audio ricevuto arriva al programma e quello che trasmette va alla radio, come per una radio SDR con TCI. Il server ascolta solo su questo PC. Stato: 	I digitalprogrammet skal du vælge radioen «TCI Client» (JTDX: Indstillinger › Radio › TCI) med adressen 127.0.0.1 og denne port (40001 som standard): frekvens, mode, split og PTT går til radioen, den modtagne lyd kommer til programmet, og det, programmet sender, går til radioen, som for en SDR-radio med TCI. Serveren lytter kun på denne pc. Status: 
+Nero	Sort
+nero	sort
+nessun abbinamento	ingen parring
+nessun altro router UPnP: non uso l'apparecchio 	ingen anden UPnP-router: jeg bruger ikke enheden 
+nessun broker	ingen broker
+Nessun cavo trovato: installa BlackHole 2ch (brew install blackhole-2ch) e riavvia il programma.	Intet kabel fundet: installer BlackHole 2ch (brew install blackhole-2ch), og genstart programmet.
+Nessun cavo trovato: installa VB-CABLE (lo propone l'installatore) e riavvia il PC.	Intet kabel fundet: installer VB-CABLE (installationsprogrammet tilbyder det), og genstart pc'en.
+Nessun client abbinato.	Ingen parret klient.
+Nessun dispositivo MIDI trovato. 	Ingen MIDI-enhed fundet. 
+Nessun filtro	Intet filter
+nessun filtro: escono anche le porte alte	intet filter: også høje porte går ud
+nessun indirizzo del server sul broker	ingen serveradresse på brokeren
+nessun indirizzo IPv6 pubblico su questo PC	ingen offentlig IPv6-adresse på denne pc
+nessun pacchetto UDP da 4 s	ingen UDP-pakke i 4 s
+nessun server abbinato	ingen parret server
+Nessun server abbinato.	Ingen parret server.
+Nessun server ha risposto a questo codice fisso (cifre sbagliate, codice fisso disattivato o cambiato, server spento).	Ingen server svarede på denne faste kode (forkerte cifre, fast kode slået fra eller ændret, server slukket).
+Nessun server ha risposto a questo numero (cifre sbagliate, numero scaduto o broker MQTT irraggiungibili).	Ingen server svarede på dette nummer (forkerte cifre, nummeret udløbet eller MQTT-brokerne kan ikke nås).
+nessuna memoria	ingen hukommelser
+Nessuna porta aperta sul router: aspetto le porte del client	Ingen port åben i routeren: venter på klientens porte
+Nessuna porta apribile	Ingen port kan åbnes
+nessuna porta per il CW: il CW viene inviato via CAT	ingen port til CW: CW sendes via CAT
+Nessuna porta è apribile: io mi spengo perché non riesco a funzionare.	Ingen port kan åbnes: jeg slukker, fordi jeg ikke kan fungere.
+nessuna porta è risultata raggiungibile da internet su nessuno dei due lati	ingen port viste sig at kunne nås fra internettet på nogen af siderne
+nessuna risorsa libera	ingen ledige ressourcer
+nessuna risposta	intet svar
+nessuna risposta (i pacchetti vengono scartati: firewall, router senza inoltro o CGNAT)	intet svar (pakkerne kasseres: firewall, router uden videresendelse eller CGNAT)
+Niente cambi di frequenza, modo, filtro e split durante la trasmissione	Ingen ændringer af frekvens, mode, filter og split under sending
+Nome	Navn
+nome del client	klientens navn
+nome del server	serverens navn
+Nome sul tasto	Navn på knappen
+nome utente (da 1 a 32 caratteri) e password (al massimo 32) dell'utente KNS della radio	brugernavn (1 til 32 tegn) og adgangskode (højst 32) til radioens KNS-bruger
+Nome utente e password della radio: al massimo 	Radioens brugernavn og adgangskode: højst 
+nome utente e password della radio: al massimo 16 caratteri (come nel menu Network User della radio)	radioens brugernavn og adgangskode: højst 16 tegn (som i radioens menu Network User)
+nome utente o password della radio sbagliati	forkert brugernavn eller adgangskode til radioen
+nome utente o password KNS sbagliati (provati amministratore e utente): controlla il menu KNS della radio	forkert KNS-brugernavn eller -adgangskode (administrator og bruger prøvet): tjek radioens KNS-menu
+Nominativo	Kaldesignal
+nominativo	kaldesignal
+non autorizzato (PCP disattivato o vietato per questo PC nel router)	ikke autoriseret (PCP slået fra eller forbudt for denne pc i routeren)
+non avviata: 	ikke startet: 
+Non c'è ancora un abbinamento da esportare.	Der er ingen parring at eksportere endnu.
+Non collegato al server	Ikke forbundet til serveren
+non configurata	ikke konfigureret
+non disponibile su Windows 32 bit	ikke tilgængelig på 32-bit Windows
+Non disponibile su Windows 32 bit.	Ikke tilgængelig på 32-bit Windows.
+non disponibile: 	ikke tilgængelig: 
+Non disponibili nella versione per Windows 32 bit.	Ikke tilgængelige i versionen til 32-bit Windows.
+non il router che porta a internet: le porte aperte lì non arrivano da fuori.\nAttiva l'UPnP sul router principale (di solito 192.168.1.1 o 192.168.0.1) e, se puoi, spegnilo sull'altro apparecchio. Oppure scegli due porte in Impostazioni › PORTE APERTE SUL ROUTER e inoltrale a mano verso questo PC.	ikke routeren mod internettet: porte åbnet der når ikke ind udefra.\nSlå UPnP til i hovedrouteren (normalt 192.168.1.1 eller 192.168.0.1), og slå det om muligt fra i den anden enhed. Eller vælg to porte i Indstillinger › PORTE ÅBNET I ROUTEREN, og videresend dem manuelt til denne pc.
+NON raggiungibile	kan IKKE nås
+Non riesco a preparare l'abbinamento: il motivo è nell'ultima riga del registro qui sotto. Poi premi Riprova.	Jeg kan ikke forberede parringen: årsagen står på sidste linje i loggen herunder. Tryk derefter Prøv igen.
+Non riesco a salvare: 	Kan ikke gemme: 
+Non riesco a salvarla: 	Kan ikke gemme den: 
+Non riesco a salvarlo: 	Kan ikke gemme den: 
+Non riesco a scrivere il registro: 	Kan ikke skrive logbogen: 
+non risponde	svarer ikke
+non sono compatibili. Aggiorna tutti e due i PC alla stessa versione.	er ikke kompatible. Opdater begge pc'er til samme version.
+non verificabile	kan ikke kontrolleres
+non verificabile (portquiz.net non risponde)	kan ikke kontrolleres (portquiz.net svarer ikke)
+non verificabile (servizi esterni non disponibili): la considero buona	kan ikke kontrolleres (eksterne tjenester ikke tilgængelige): jeg regner den for god
+Notch automatico (ANF)	Automatisk notch (ANF)
+Notch automatico (Hamlib ANF)	Automatisk notch (Hamlib ANF)
+Note	Noter
+Note (	Noter (
+Notte	Nat
+notte	nat
+NOVITÀ DELLA 0.3.9\n- Decodifica CW con la rete neurale DeepCW (scheda CW › «Decodifica»), cascata in stile SkyRoof con «Contrasto»\n  e «Colori»: vedi MODO CW più sotto.\n- Meno RAM: l'eseguibile non è più compresso (26-40 MB in meno mentre il programma è aperto).\n- Ricerca del router (UPnP): il programma chiede prima al router se risponde e solo dopo usa Open.NAT; prima\n  la ricerca poteva occupare fino a tre core per 30 secondi ogni minuto e mezzo.\n- Linux: niente giri a vuoto se la scheda audio USB si stacca.	NYT I 0.3.9\n- CW-dekodning med det neurale netværk DeepCW (fanen CW › «Dekodning»), vandfald i SkyRoof-stil med «Kontrast»\n  og «Farver»: se CW-MODE længere nede.\n- Mindre RAM: programfilen er ikke længere komprimeret (26-40 MB mindre, mens programmet er åbent).\n- Routersøgning (UPnP): programmet spørger først, om routeren svarer, og bruger først derefter Open.NAT; tidligere\n  kunne søgningen belaste op til tre kerner i 30 sekunder hvert halvandet minut.\n- Linux: ingen tomme løkker, hvis USB-lydkortet tages ud.
+NOVITÀ DELLA 0.4.0\n- .NET 10: .NET 8 non riceve più correzioni di sicurezza dal 10 novembre 2026 (Windows 7 resta su .NET 6).\n- Aggiornamenti firmati: l'aggiornamento automatico installa solo versioni firmate dall'autore (SHA256SUMS\n  firmato); un file sostituito su GitHub o una versione senza firma non si installano da soli.\n- Flatpak per Linux (x86_64 e ARM64) con Hamlib e i cavi audio virtuali; Homebrew sui Mac; winget su Windows.\n- Audio Opus con meno memoria temporanea (Concentus 2.2).	NYT I 0.4.0\n- .NET 10: .NET 8 får ingen sikkerhedsrettelser siden den 10. november 2026 (Windows 7 bliver på .NET 6).\n- Signerede opdateringer: den automatiske opdatering installerer kun versioner signeret af forfatteren (signeret\n  SHA256SUMS); en fil, der er skiftet ud på GitHub, eller en version uden signatur installeres ikke af sig selv.\n- Flatpak til Linux (x86_64 og ARM64) med Hamlib og de virtuelle lydkabler; Homebrew på Mac; winget på Windows.\n- Opus-lyd med mindre midlertidig hukommelse (Concentus 2.2).
+NR neurale	Neural NR
+NR neurale spento: 	Neural NR fra: 
+Numero	Nummer
+Numero di abbinamento (10 cifre) mostrato dal server, o codice fisso del server (12 cifre)	Parringsnummer (10 cifre) vist af serveren, eller serverens faste kode (12 cifre)
+Numero di abbinamento da dettare al client (10 minuti, una sola volta)	Parringsnummer, der skal læses op for klienten (10 minutter, kun én gang)
+Numero non valido: servono 	Ugyldigt nummer: der kræves 
+numero temporaneo	midlertidigt nummer
+nuova	ny
+Nuova QRG (Hz)	Ny frekvens (Hz)
+Ogni QSO va anche a 	Hver QSO går også til 
+Operatore alla radio (	Operatør ved radioen (
+pacat/parec non disponibili: 	pacat/parec ikke tilgængelige: 
+Pacchetti persi	Tabte pakker
+PACCHETTO	PAKKE
+pactl non disponibile (installa pulseaudio-utils o pipewire-pulse)	pactl ikke tilgængelig (installer pulseaudio-utils eller pipewire-pulse)
+pagina non trovata	siden blev ikke fundet
+pagina web	webside
+pagina web da 	webside fra 
+Panadapter dallo scopio della radio (comandi CI-V 27 10 e 27 11 sul flusso di rete)	Panadapter fra radioens scope (CI-V-kommandoer 27 10 og 27 11 via netværksstrømmen)
+PANADAPTER DELLA RADIO	RADIOENS PANADAPTER
+PANADAPTER DELLA RADIO (dalla 0.3.0)\nLo spettro della radio, a scelta: sul server Impostazioni › Panadapter (spento all'installazione), su ogni PC\nImpostazioni › Finestra principale. SDR con CAT via TCI: flusso IQ, niente altro da impostare. Icom con scopio:\nuna porta CI-V che Hamlib non usa (per esempio la seconda porta USB impostata come CI-V), velocità e indirizzo\nCI-V della radio. Clic sullo spettro = sintonia lì, rotella = un passo. Funzione nuova: se resta in attesa dei\ndati, la riga di stato e sessioni.log (righe PANADAPTER) dicono cosa manca.\nFonti: Icom CI-V Reference Guide IC-9700 e IC-7300MK2 (comandi 27 00, 27 10, 27 11)\n  https://www.icomfrance.com/uploads/files/produit/not-IC-9700_ENG_CI-V_1-en.pdf\n  https://icomuk.co.uk/files/icom/PDF/productAdditionalFile/IC-7300MK2_ENG_CI-V_0.pdf\n  Libreria TCI github.com/ftl/tci (iq_start, iq_samplerate, dds, rx_nr_enable, rx_nb_enable, rx_anf_enable, sql_enable)\n  https://pkg.go.dev/github.com/ftl/tci/client\n  Manuale di rigctl (funzioni NR, NB, ANF, COMP; livelli ATT, PREAMP, AGC, SQL, ALC)\n  https://hamlib.sourceforge.net/html/rigctl.1.html	RADIOENS PANADAPTER (siden 0.3.0)\nRadioens spektrum, valgfrit: på serveren Indstillinger › Panadapter (slået fra ved installationen), på hver pc\nIndstillinger › Hovedvindue. SDR med CAT via TCI: IQ-strøm, intet andet at indstille. Icom med scope:\nen CI-V-port, som Hamlib ikke bruger (for eksempel den anden USB-port sat som CI-V), radioens hastighed og CI-V-\nadresse. Klik på spektret = afstem der, hjul = ét trin. Ny funktion: hvis den bliver ved med at vente på\ndata, siger statuslinjen og sessioni.log (linjer PANADAPTER), hvad der mangler.\nKilder: Icom CI-V Reference Guide IC-9700 og IC-7300MK2 (kommandoer 27 00, 27 10, 27 11)\n  https://www.icomfrance.com/uploads/files/produit/not-IC-9700_ENG_CI-V_1-en.pdf\n  https://icomuk.co.uk/files/icom/PDF/productAdditionalFile/IC-7300MK2_ENG_CI-V_0.pdf\n  TCI-bibliotek github.com/ftl/tci (iq_start, iq_samplerate, dds, rx_nr_enable, rx_nb_enable, rx_anf_enable, sql_enable)\n  https://pkg.go.dev/github.com/ftl/tci/client\n  rigctl-manualen (funktioner NR, NB, ANF, COMP; niveauer ATT, PREAMP, AGC, SQL, ALC)\n  https://hamlib.sourceforge.net/html/rigctl.1.html
+Panadapter della radio (se il server lo fornisce)	Radioens panadapter (hvis serveren tilbyder den)
+PANADAPTER DELLA RADIO (SERVER)	RADIOENS PANADAPTER (SERVER)
+Panadapter della radio per i client e per questa finestra	Radioens panadapter til klienterne og til dette vindue
+Passo di sintonia	Afstemningstrin
+PEDALE PTT E TASTO CW (CLIENT)	PTT-PEDAL OG CW-NØGLE (KLIENT)
+PEDALE PTT E TASTO CW (client)\nImpostazioni › «Pedale PTT e tasto CW». Collega un pedale tra RTS e CTS e un tasto verticale tra DTR e DSR di una\nporta seriale (anche adattatore USB): il programma alza RTS e DTR e legge CTS/DSR/DCD ogni millisecondo.\nIl tasto viene ripetuto sul server con un ritardo fisso (250 ms di serie) che assorbe i ritardi di internet.\nVa bene anche la porta virtuale di un altro programma: su Windows una coppia com0com (RTS→CTS, DTR→DSR).	PTT-PEDAL OG CW-NØGLE (klient)\nIndstillinger › «PTT-pedal og CW-nøgle». Tilslut en pedal mellem RTS og CTS og en ret nøgle mellem DTR og DSR på en\nseriel port (også USB-adapter): programmet sætter RTS og DTR og læser CTS/DSR/DCD hvert millisekund.\nNøglingen gentages på serveren med en fast forsinkelse (250 ms som standard), der opsuger internettets forsinkelser.\nOgså et andet programs virtuelle port virker: på Windows et com0com-par (RTS→CTS, DTR→DSR).
+Per 20 giri il server e il client si sono scambiati sul broker MQTT le porte aperte con UPnP e hanno provato a collegarsi in tutti e due i versi, senza riuscirci.	I 20 runder har serveren og klienten udvekslet de med UPnP åbnede porte via MQTT-brokeren og prøvet at forbinde i begge retninger uden held.
+Per invertire i ruoli i due programmi devono essere collegati.	For at bytte roller skal de to programmer være forbundet.
+Per mandare una nota il client dev'essere collegato al server.	For at sende en note skal klienten være forbundet til serveren.
+per questo sistema non c'è un pacchetto che si aggiorna da solo	til dette system findes der ingen pakke, der opdaterer sig selv
+Per usare il programma serve la dichiarazione d'uso radioamatoriale.	For at bruge programmet kræves erklæringen om amatørradiobrug.
+Percorso del programma non disponibile.	Programmets sti ikke tilgængelig.
+Percorso di rigctld	Sti til rigctld
+Percorso di rigctld (vuoto = automatico)	Sti til rigctld (tom = automatisk)
+perforazione non riuscita dopo 	hulslagning mislykkedes efter 
+perforazione non riuscita: l'audio resta su TCP	hulslagning mislykkedes: lyden bliver på TCP
+perforazione riuscita in 	hulslagning lykkedes på 
+perforazione riuscita verso 	hulslagning lykkedes til 
+PIÙ ASCOLTATORI (server, dalla 0.3.6)\nImpostazioni › Sicurezza in trasmissione (server) › «Altri client e pagine web possono collegarsi in solo ascolto»\n(attiva di serie). Mentre un operatore usa la radio, fino a 8 altri client abbinati o pagine web si collegano lo\nstesso: sentono l'audio della radio e vedono frequenza e strumenti, ma non trasmettono né cambiano nulla. In alto\ncompare «tu sei in solo ascolto: trasmette X»; sul server il riquadro dell'altro PC mostra gli ascoltatori.\nQuando l'operatore si scollega gli ascoltatori vengono scollegati e il primo che si ricollega diventa operatore.	FLERE LYTTERE (server, siden 0.3.6)\nIndstillinger › Sendesikkerhed (server) › «Andre klienter og websider kan forbinde til kun lytning»\n(slået til som standard). Mens en operatør bruger radioen, kan op til 8 andre parrede klienter eller websider forbinde\nalligevel: de hører radioens lyd og ser frekvens og instrumenter, men sender ikke og ændrer intet. Øverst\nvises «du lytter kun: X sender»; på serveren viser feltet for den anden pc lytterne.\nNår operatøren afbryder, afbrydes lytterne, og den, der forbinder først igen, bliver operatør.
+Play: ascolto sull'uscita audio locale, senza PTT.	Play: lyt på den lokale lydudgang, uden PTT.
+Porta	Port
+porta 	port 
+Porta al pitch (QSY)	Til tonehøjden (QSY)
+Porta CI-V	CI-V-port
+porta CI-V non scelta	CI-V-port ikke valgt
+Porta CW 	CW-port 
+porta del PC occupata	pc'ens port optaget
+Porta di controllo della radio non valida (di solito 50001).	Ugyldig styringsport til radioen (normalt 50001).
+Porta HTTPS	HTTPS-port
+porta nuova del server	ny port til serveren
+porta nuova in rete locale	ny port på det lokale netværk
+Porta PTT 	PTT-port 
+Porta seriale	Seriel port
+Porta seriale 	Seriel port 
+Porta seriale del client letta come ingresso: un pedale tra RTS e CTS, un tasto verticale tra DTR e DSR. Va bene anche la porta virtuale di un altro programma (su Windows una coppia com0com).	Klientens serielle port læst som indgang: en pedal mellem RTS og CTS, en ret nøgle mellem DTR og DSR. Også et andet programs virtuelle port virker (på Windows et com0com-par).
+Porta seriale per il CW	Seriel port til CW
+Porta seriale per RTS/DTR	Seriel port til RTS/DTR
+Porta seriale – DTR	Seriel port – DTR
+Porta seriale – RTS	Seriel port – RTS
+Porta TCI	TCI-port
+Porta UDP	UDP-port
+porta UDP 	UDP-port 
+PORTE 	PORTE 
+Porte 8883 e 8886: collegamento cifrato (TLS) con il certificato verificato; se non riesce il programma usa la 1883 da solo. I messaggi sono comunque cifrati con la chiave dell'abbinamento. Di serie: 	Port 8883 og 8886: krypteret forbindelse (TLS) med kontrolleret certifikat; lykkes den ikke, bruger programmet selv 1883. Meddelelserne er under alle omstændigheder krypteret med parringsnøglen. Standard: 
+PORTE APERTE SUL ROUTER	PORTE ÅBNET I ROUTEREN
+Porte automatiche	Automatiske porte
+Porte automatiche in uso adesso (cambiano a ogni avvio)	Automatiske porte i brug nu (skifter ved hver start)
+PORTE con le porte del client non sono riuscito ad aprirne due: torno alle porte casuali	PORTE med klientens porte kunne jeg ikke åbne to: går tilbage til tilfældige porte
+porte del server non pronte	serverens porte ikke klar
+PORTE E COLLEGAMENTO\nIl server apre due porte con UPnP (controllo TCP, audio TCP+UDP) e chiede a un server esterno se sono davvero\nraggiungibili da internet; le prime due porte utili vanno sul broker MQTT. Il client le prova; se non riesce apre\nle sue porte, le verifica e le manda al server sul broker MQTT: il server si collega al client (collegamento\ninverso) oppure cambia le sue porte. Il ciclo si ripete per 20 giri; dopo il ventesimo compare «Nessuna porta è\napribile» e il client si chiude con «Exit». Attiva UPnP su almeno uno dei due router.\nRouter senza UPnP: il server usa comunque due porte locali (vanno bene con DMZ o inoltro manuale, e sempre dalla\nstessa rete locale). Se i due PC sono nella stessa casa il client prova anche l'indirizzo locale del server.\nSe le porte del server non sono raggiungibili da internet compare un avviso con le porte da inoltrare.\nA collegamento fatto l'audio prova anche UDP (STUN e perforazione del NAT); se UDP non passa resta su TCP.\nIl percorso in uso compare nella riga della rete dell'altro PC («audio UDP» o «audio TCP»).\nRETI FILTRATE (dalla 0.2.4): all'avvio il client prova quali porte escono dalla sua rete (443, 80, 8443, 8080…).\nSe la rete le filtra (aziende, alberghi, Wi-Fi pubblici) manda l'elenco al server sul broker MQTT e il server\nchiede al router proprio quelle come porte esterne, inoltrate verso porte libere del PC.\nABBINAMENTO CON IL CICLO DELLE PORTE (dalla 0.2.7): il server dice al client se le sue porte sono raggiungibili da\ninternet (e se è dietro CGNAT). Se i due PC escono con lo stesso IP pubblico il client prova prima la rete locale.\nSe il collegamento diretto non riesce partono fino a 20 giri: in ognuno il client apre una porta NUOVA (a giri\nalterni una comune come 443, 80, 8080 o una a caso), la verifica e la propone al server sul broker; il server\nprova a collegarsi a lei (collegamento inverso), poi apre anche lui una porta nuova, la verifica e la comunica;\nil client la prova subito. Nessuna porta viene provata due volte. Una porta del server raggiungibile da internet\ndiventa la sua porta di controllo. Tutto lo scambio compare riga per riga nella finestra di abbinamento.\nROUTER (dalla 0.2.8): il router si cerca prima con UPnP e solo se non risponde con NAT-PMP. Se rifiuta le porte\nil programma prova l'altro protocollo; se le rifiuta comunque usa una porta del PC (rete locale, DMZ, inoltro\nmanuale) e l'abbinamento continua con il ciclo delle porte e il collegamento inverso.\nPORTE APERTE SUL ROUTER (dalla 0.3.4): in Impostazioni si scrivono due porte, controllo (TCP) e audio\n(TCP e UDP), da inoltrare a mano sul router principale verso il PC con lo stesso numero dentro e fuori. Il server\nle usa al posto di quelle casuali; il client le propone per il collegamento inverso. Sotto c'è l'elenco delle due\nporte da aprire, con «Copia l'elenco». Se all'UPnP risponde un altro apparecchio della rete (ripetitore, nodo\nmesh, router in cascata: il suo IP esterno è nella stessa rete del PC) il programma non lo usa e lo scrive nel\nregistro; con doppio NAT o CGNAT prova una sola porta invece di 6.\nFIREWALL DI WINDOWS: l'installatore consente il programma su tutte le reti; con le versioni portatili usa\nImpostazioni › Rete e audio › «Consenti nel firewall di Windows» (serve soprattutto sul server).	PORTE OG FORBINDELSE\nServeren åbner to porte med UPnP (styring TCP, lyd TCP+UDP) og spørger en ekstern server, om de virkelig kan\nnås fra internettet; de to første brugbare porte lægges på MQTT-brokeren. Klienten prøver dem; lykkes det ikke, åbner den\nsine egne porte, tjekker dem og sender dem til serveren via MQTT-brokeren: serveren forbinder til klienten (omvendt\nforbindelse) eller skifter sine porte. Cyklussen gentages i 20 runder; efter den tyvende vises «Ingen port kan\nåbnes», og klienten lukkes med «Exit». Slå UPnP til i mindst én af de to routere.\nRouter uden UPnP: serveren bruger alligevel to lokale porte (virker med DMZ eller manuel videresendelse og altid fra\nsamme lokale netværk). Hvis de to pc'er er i samme hus, prøver klienten også serverens lokale adresse.\nHvis serverens porte ikke kan nås fra internettet, vises en meddelelse med de porte, der skal videresendes.\nNår forbindelsen er oprettet, prøver lyden også UDP (STUN og NAT-hulslagning); kommer UDP ikke igennem, bliver den på TCP.\nDen vej, der bruges, vises på den anden pc's netværkslinje («lyd UDP» eller «lyd TCP»).\nFILTREREDE NETVÆRK (siden 0.2.4): ved start prøver klienten, hvilke porte der går ud fra dens netværk (443, 80, 8443, 8080…).\nHvis netværket filtrerer dem (virksomheder, hoteller, offentligt Wi-Fi), sender den listen til serveren via MQTT-brokeren, og serveren\nbeder routeren om netop de porte som eksterne porte, videresendt til ledige porte på pc'en.\nPARRING MED PORTCYKLUSSEN (siden 0.2.7): serveren fortæller klienten, om dens porte kan nås fra\ninternettet (og om den er bag CGNAT). Hvis begge pc'er går ud med samme offentlige IP, prøver klienten det lokale netværk først.\nHvis den direkte forbindelse mislykkes, starter op til 20 runder: i hver runde åbner klienten en NY port (hver anden\nrunde en almindelig som 443, 80, 8080 eller en tilfældig), tjekker den og foreslår den til serveren via brokeren; serveren\nprøver at forbinde til den (omvendt forbindelse), åbner derefter selv en ny port, tjekker den og melder den;\nklienten prøver den straks. Ingen port prøves to gange. En serverport, der kan nås fra internettet,\nbliver dens styringsport. Hele udvekslingen vises linje for linje i parringsvinduet.\nROUTER (siden 0.2.8): routeren søges først med UPnP og kun, hvis den ikke svarer, med NAT-PMP. Afviser den portene,\nprøver programmet den anden protokol; afviser den dem alligevel, bruger det en port på pc'en (lokalt netværk, DMZ, manuel\nvideresendelse), og parringen fortsætter med portcyklussen og den omvendte forbindelse.\nPORTE ÅBNET I ROUTEREN (siden 0.3.4): i Indstillinger skriver man to porte, styring (TCP) og lyd\n(TCP og UDP), som videresendes manuelt i hovedrouteren til pc'en med samme nummer indenfor og udenfor. Serveren\nbruger dem i stedet for de tilfældige; klienten foreslår dem til den omvendte forbindelse. Nedenfor står listen over de to\nporte, der skal åbnes, med «Kopier listen». Hvis en anden enhed på netværket svarer på UPnP (repeater, mesh-\nknude, router i kaskade: dens eksterne IP ligger på samme netværk som pc'en), bruger programmet den ikke og skriver det i\nloggen; med dobbelt NAT eller CGNAT prøver det kun én port i stedet for 6.\nWINDOWS-FIREWALLEN: installationsprogrammet tillader programmet på alle netværk; med de bærbare versioner skal du bruge\nIndstillinger › Netværk og lyd › «Tillad i Windows-firewallen» (behøves især på serveren).
+PORTE ifconfig.co ha provato 	PORTE ifconfig.co prøvede 
+PORTE ifconfig.co non disponibile: 	PORTE ifconfig.co ikke tilgængelig: 
+PORTE ifconfig.co: risposta 	PORTE ifconfig.co: svar 
+PORTE il client esce solo da alcune porte (	PORTE klienten går kun ud gennem nogle porte (
+PORTE la porta 	PORTE porten 
+PORTE porta esterna 	PORTE ekstern port 
+PORTE porta scelta 	PORTE valgt port 
+PORTE portchecker.io ha provato la porta 	PORTE portchecker.io prøvede porten 
+PORTE portchecker.io non disponibile: 	PORTE portchecker.io ikke tilgængelig: 
+PORTE portchecker.io: risposta 	PORTE portchecker.io: svar 
+PORTE porte scelte dall'utente tolte: si torna alle porte automatiche	PORTE porte valgt af brugeren fjernet: tilbage til automatiske porte
+PORTE porte scelte per il client: controllo 	PORTE porte valgt til klienten: styring 
+PORTE prime due porte utili del server: controllo TCP 	PORTE serverens to første brugbare porte: styring TCP 
+Porte scelte da aprire sul router	Valgte porte, der skal åbnes i routeren
+PORTE uscita del client: 	PORTE klientens udgang: 
+PORTE uso le porte scelte: controllo TCP 	PORTE jeg bruger de valgte porte: styring TCP 
+PORTE verifica esterna TCP 	PORTE ekstern TCP-kontrol 
+Porte, chiavi e riconnessione sono gestite in automatico.	Porte, nøgler og genforbindelse styres automatisk.
+Potenza	Effekt
+POTENZA\nCursore da 1 a 100 W se la radio converte in watt, altrimenti da 1 a 100 %.	EFFEKT\nSkyder fra 1 til 100 W, hvis radioen omregner til watt, ellers fra 1 til 100 %.
+Preamplificatore: ogni clic passa al valore successivo, poi spento	Forforstærker: hvert klik går til den næste værdi, derefter fra
+Precedenza a chi è alla radio: dopo una trasmissione locale il client non trasmette per	Fortrinsret til den, der er ved radioen: efter en lokal sending sender klienten ikke i
+predefinito	standard
+Preparo il numero…	Forbereder nummeret…
+previsione porta: provo 32 porte da 	portforudsigelse: jeg prøver 32 porte fra 
+Prima di sbloccare controlla antenna, cavo e connettori, l'accordatore e che la frequenza sia nella banda dell'antenna.	Før du låser op, skal du tjekke antenne, kabel og stik, antennetuneren, og at frekvensen ligger inden for antennens bånd.
+PROBE ricevuto da 	PROBE modtaget fra 
+PROGRAMMI DIGITALI (CLIENT)	DIGITALPROGRAMMER (KLIENT)
+PROGRAMMI DIGITALI (client, non su Windows 32 bit)\nImpostazioni › «Programmi digitali». Nel programma (WSJT-X, JTDX, JS8Call, fldigi…) scegli la radio Hamlib\n«NET rigctl», indirizzo 127.0.0.1:4532, PTT «CAT». Audio:\n- Windows 64 bit: VB-CABLE (lo propone l'installatore). Con un cavo il programma usa «CABLE Output» come ingresso\n  e «CABLE Input» come uscita; IP-TRX-CTRL fa il contrario e lavora in semi-duplex. Con due cavi uno per direzione.\n- macOS: BlackHole 2ch (brew install blackhole-2ch).\n- Linux / Raspberry: il programma crea da solo i cavi IPTRX_RX e IPTRX_TX con pactl. Nel programma digitale:\n  ingresso «Monitor of IP-TRX-CTRL_RX», uscita «IP-TRX-CTRL_TX».\nQuando il programma chiede il PTT, IP-TRX-CTRL trasmette con l'audio del programma invece del microfono.	DIGITALPROGRAMMER (klient, ikke på 32-bit Windows)\nIndstillinger › «Digitalprogrammer». I programmet (WSJT-X, JTDX, JS8Call, fldigi…) skal du vælge Hamlib-radioen\n«NET rigctl», adresse 127.0.0.1:4532, PTT «CAT». Lyd:\n- 64-bit Windows: VB-CABLE (installationsprogrammet tilbyder det). Med ét kabel bruger programmet «CABLE Output» som indgang\n  og «CABLE Input» som udgang; IP-TRX-CTRL gør det modsatte og arbejder i halv dupleks. Med to kabler, ét per retning.\n- macOS: BlackHole 2ch (brew install blackhole-2ch).\n- Linux / Raspberry: programmet laver selv kablerne IPTRX_RX og IPTRX_TX med pactl. I digitalprogrammet:\n  indgang «Monitor of IP-TRX-CTRL_RX», udgang «IP-TRX-CTRL_TX».\nNår programmet beder om PTT, sender IP-TRX-CTRL med programmets lyd i stedet for mikrofonen.
+Programmi digitali: 	Digitalprogrammer: 
+Programmi digitali: audio non avviato (	Digitalprogrammer: lyden ikke startet (
+Pronto	Klar
+Pronto · F1..F8 (Ctrl+Alt+F1..F8 da altri programmi), Esc interrompe · il microfono è escluso mentre parte un messaggio	Klar · F1..F8 (Ctrl+Alt+F1..F8 fra andre programmer), Esc afbryder · mikrofonen er slået fra, mens en meddelelse afspilles
+Pronto · F1..F8 mandano il testo della macro al server, che lo trasmette in CW (	Klar · F1..F8 sender makroteksten til serveren, som sender den i CW (
+PROTEZIONE ROS\nIl server legge il ROS (SWR) della radio mentre trasmette. Con ROS da 1.9 in su la barra del ROS lampeggia in\nrosso (avviso). Con ROS da 2.5 in su per due letture di fila (circa un secondo) il server toglie il PTT, ferma\nmessaggi WAV, CW e audio verso la radio e blocca la trasmissione; sul client (e sul server) compare una finestra.\nLa trasmissione resta bloccata finché non premi «Sblocca la trasmissione»: se hai chiuso la finestra, clic sulla\nbarra del ROS per riaprirla. Controlla antenna, cavi, accordatore e banda prima di sbloccare.\nLa protezione è attiva dall'installazione; si disattiva o si cambiano le soglie in Impostazioni › Radio (server),\nanche dal client quando è collegato. Funziona se la radio fornisce il ROS a Hamlib (livello SWR).	SWR-BESKYTTELSE\nServeren læser radioens SWR under sending. Ved SWR 1,9 eller mere blinker SWR-bjælken\nrødt (advarsel). Ved SWR 2,5 eller mere to aflæsninger i træk (cirka ét sekund) slipper serveren PTT, stopper\nWAV-meddelelser, CW og lyd til radioen og spærrer sendingen; på klienten (og på serveren) vises et vindue.\nSendingen forbliver spærret, indtil du trykker «Lås sendingen op»: hvis du har lukket vinduet, så klik på\nSWR-bjælken for at åbne det igen. Tjek antenne, kabler, antennetuner og bånd, før du låser op.\nBeskyttelsen er slået til fra installationen; den slås fra, eller tærsklerne ændres i Indstillinger › Radio (server),\nogså fra klienten, når den er forbundet. Den virker, hvis radioen giver SWR til Hamlib (niveau SWR).
+Protezione ROS (consigliata, attiva dall'installazione)	SWR-beskyttelse (anbefalet, slået til fra installationen)
+Prova	Prøv
+Provo 	Prøver 
+PTT\nPulsante «premi e tieni» o barra spaziatrice. Il server manda in trasmissione la radio con il metodo scelto:\nCAT, RTS, DTR, VOX o TCI. Per sicurezza il PTT si rilascia se il collegamento cade o la finestra perde il fuoco.\nLa spia RX/TX lampeggia di rosso quando la radio trasmette. Sotto il PTT una riga dice da quanto dura la\ntrasmissione e il tempo massimo, oppure perché la trasmissione non è permessa.	PTT\nKnappen «tryk og hold» eller mellemrum. Serveren sætter radioen på sending med den valgte metode:\nCAT, RTS, DTR, VOX eller TCI. Af sikkerhedshensyn slipper PTT, hvis forbindelsen falder ud, eller vinduet mister fokus.\nRX/TX-lampen blinker rødt, når radioen sender. Under PTT viser en linje, hvor længe\nsendingen har varet, og den maksimale tid, eller hvorfor sending ikke er tilladt.
+PTT (PREMI E TIENI)	PTT (TRYK OG HOLD)
+PTT attivo, attendo 	PTT til, venter 
+PTT del programma sul server	Programmets PTT på serveren
+PTT NON PERMESSO	PTT IKKE TILLADT
+PTT non riuscito: 	PTT mislykkedes: 
+PTT verso la radio	PTT til radioen
+Pulisci	Ryd
+Pulsanti delle bande e passo di sintonia	Båndknapper og afstemningstrin
+PUNCH da indirizzo nuovo 	PUNCH fra ny adresse 
+PUNCH ricevuto	PUNCH modtaget
+PUNCH_ACK ricevuto	PUNCH_ACK modtaget
+Punto d'incontro MQTT	MQTT-mødested
+può trasmettere	må sende
+Può trasmettere (altrimenti solo ascolto)	Må sende (ellers kun lytning)
+Quanto filtrare: con i segnali deboli un valore più basso lascia passare più segnale	Hvor meget der filtreres: med svage signaler lukker en lavere værdi mere signal igennem
+questo PC	denne pc
+Questo PC: IP-TRX-CTRL 	Denne pc: IP-TRX-CTRL 
+RADIO (SOLO SERVER)	RADIO (KUN SERVER)
+RADIO ICOM IN RETE (SERVER)	ICOM-RADIO PÅ NETVÆRKET (SERVER)
+RADIO ICOM IN RETE (server, dalla 0.3.6)\nPer IC-7610, IC-9700, IC-705, IC-7300MK2, IC-905 e altre Icom con la rete: il server parla con la radio come\nRS-BA1 e wfview, senza cavi USB e senza un PC accanto alla radio. Sulla radio: Set › Network › Network Control ON\ne un utente in Network User1. Impostazioni › Radio Icom in rete (server): indirizzo della radio, porta 50001,\nutente e password (cifrata su questo PC). Poi: modello Hamlib della radio, PTT «CAT», scheda audio del server\n«Icom LAN · audio della radio» (ricezione e trasmissione a 8 kHz). Il CAT passa da rigctld collegato a un ponte\ninterno verso il flusso CI-V della radio. Protocollo dalle fonti di wfview (GPL 3) e kappanhang.\n  https://gitlab.com/eliggett/wfview   https://github.com/nonoo/kappanhang	ICOM-RADIO PÅ NETVÆRKET (server, siden 0.3.6)\nTil IC-7610, IC-9700, IC-705, IC-7300MK2, IC-905 og andre Icom med netværk: serveren taler med radioen som\nRS-BA1 og wfview, uden USB-kabler og uden en pc ved siden af radioen. På radioen: Set › Network › Network Control ON\nog en bruger i Network User1. Indstillinger › Icom-radio på netværket (server): radioens adresse, port 50001,\nbruger og adgangskode (krypteret på denne pc). Derefter: radioens Hamlib-model, PTT «CAT», serverens lydkort\n«Icom LAN · radioens lyd» (modtagelse og sending med 8 kHz). CAT går via rigctld forbundet til en intern\nbro mod radioens CI-V-strøm. Protokollen fra kilderne til wfview (GPL 3) og kappanhang.\n  https://gitlab.com/eliggett/wfview   https://github.com/nonoo/kappanhang
+Radio Icom in rete: indirizzo non impostato (Impostazioni › Radio Icom in rete)	Icom-radio på netværket: adresse ikke angivet (Indstillinger › Icom-radio på netværket)
+Radio Icom: serve una porta CI-V che Hamlib non usa, per esempio la seconda porta USB delle radio che la offrono come CI-V, impostata nel menu della radio. Indirizzo CI-V della radio in esadecimale (IC-7300 94, IC-705 A4, IC-9700 A2, IC-7610 98: controlla nel menu della radio). Il programma accende lo scopio e l'uscita dei dati della cascata (comandi CI-V 27 10 e 27 11). Con altre marche, per ora, il panadapter c'è solo via TCI.	Icom-radio: der kræves en CI-V-port, som Hamlib ikke bruger, for eksempel den anden USB-port på radioer, der tilbyder den som CI-V, sat i radioens menu. Radioens CI-V-adresse hexadecimalt (IC-7300 94, IC-705 A4, IC-9700 A2, IC-7610 98: tjek i radioens menu). Programmet tænder scopet og udsendelsen af vandfaldsdata (CI-V-kommandoer 27 10 og 27 11). Med andre mærker findes panadapteren indtil videre kun via TCI.
+RADIO IN RETE (CLIENT DIRETTO)	RADIO PÅ NETVÆRKET (DIREKTE KLIENT)
+RADIO IN RETE (COLLEGAMENTO DIRETTO)	RADIO PÅ NETVÆRKET (DIREKTE FORBINDELSE)
+RADIO IN RETE · 	RADIO PÅ NETVÆRKET · 
+Radio in rete: 	Radio på netværket: 
+Radio in rete: nome utente e password al massimo 	Radio på netværket: brugernavn og adgangskode højst 
+Radio non configurata	Radioen ikke konfigureret
+Radio non configurata (Impostazioni)	Radioen ikke konfigureret (Indstillinger)
+RADIO REMOTA	FJERNRADIO
+RADIO · IN LOCALE · 	RADIO · LOKALT · 
+Radio: frequenza non ancora nota (la prende dal CAT)	Radio: frekvensen ikke kendt endnu (hentes via CAT)
+Radio: — (pitch non letto)	Radio: — (tonehøjden ikke læst)
+RAGGIUNGIBILE	KAN NÅS
+raggiungibile	kan nås
+Rapporto per segnalare un problema	Rapport til at melde et problem
+RAPPORTO PER UN PROBLEMA E VERSIONE NUOVA (dalla 0.3.0)\nImpostazioni › Abbinamento e registri › «Rapporto per un problema…»: salva un file con versione, sistema,\nimpostazioni principali e gli ultimi registri, con gli indirizzi IP pubblici sostituiti da [IP-1], [IP-2]…; poi\n«Apri la pagina delle segnalazioni» apre le Issue su GitHub, dove si allega il file.\nAll'avvio e ogni 6 ore il programma chiede a GitHub l'ultima release (api.github.com, senza account).	FEJLRAPPORT OG NY VERSION (siden 0.3.0)\nIndstillinger › Parring og logfiler › «Fejlrapport…»: gemmer en fil med version, system,\nvigtigste indstillinger og de seneste logfiler, med offentlige IP-adresser erstattet af [IP-1], [IP-2]…; derefter\nåbner «Åbn siden til fejlmeldinger» Issues på GitHub, hvor man vedhæfter filen.\nVed start og hver 6. time spørger programmet GitHub om den nyeste version (api.github.com, uden konto).
+Rapporto per un problema…	Fejlrapport…
+Registra	Log
+Registra l'audio di ogni QSO aperto nel «Registro» (dal nominativo scritto fino a «Registra»)	Optag lyden fra hver QSO, der åbnes i «Logbogen» (fra det indtastede kaldesignal til «Log»)
+Registrazione non avviata: 	Optagelsen ikke startet: 
+registrazioni WAV nella cartella «registrazioni»	WAV-optagelser i mappen «registrazioni»
+Registro	Logbog
+REGISTRO DEI QSO	QSO-LOG
+Registro dei QSO (ADIF e invio a GridTracker, JTAlert, Log4OM)	QSO-log (ADIF og afsendelse til GridTracker, JTAlert, Log4OM)
+REGISTRO DEI QSO (dalla 0.3.6)\nPulsante «Registro» in alto: nominativo, RST, locatore, nome, QTH e note; frequenza, banda, modo e orari arrivano\ndalla radio. «Registra» salva in registro.adi nella cartella delle impostazioni e, se attivo, manda il QSO ai\nprogrammi di log con il protocollo UDP di WSJT-X (messaggi «QSO Logged» e «Logged ADIF», porta 2237 di serie):\nGridTracker, JTAlert, Log4OM, N1MM, HRD e altri lo registrano come un QSO di WSJT-X. «Esporta ADIF…» salva un file\nper LoTW (TQSL), QRZ e Club Log. Impostazioni › Registro dei QSO: indirizzo, porta, il mio locatore.	QSO-LOG (siden 0.3.6)\nKnappen «Logbog» øverst: kaldesignal, RST, lokator, navn, QTH og noter; frekvens, bånd, mode og tider kommer\nfra radioen. «Log» gemmer i registro.adi i indstillingsmappen og sender, hvis det er slået til, QSO'en til\nlogprogrammer med WSJT-X' UDP-protokol (meddelelserne «QSO Logged» og «Logged ADIF», port 2237 som standard):\nGridTracker, JTAlert, Log4OM, N1MM, HRD og andre logger den som en QSO fra WSJT-X. «Eksporter ADIF…» gemmer en fil\ntil LoTW (TQSL), QRZ og Club Log. Indstillinger › QSO-log: adresse, port, min lokator.
+Registro esportato: 	Logbogen eksporteret: 
+Registro QSO	QSO-log
+registro verboso acceso	udførlig log slået til
+Registro verboso per il debug (debug.log nella cartella dei dati: pacchetti delle radio in rete, CAT, TCI, statistiche dell'audio)	Udførlig log til fejlfinding (debug.log i datamappen: pakker fra netværksradioer, CAT, TCI, lydstatistik)
+registro verboso spento	udførlig log slået fra
+registro… 	log… 
+Rete client	Klientens netværk
+RETE E AUDIO	NETVÆRK OG LYD
+Rete filtrata: chiedo al server porte 	Filtreret netværk: jeg beder serveren om porte 
+rete locale	lokalt netværk
+rete locale 	lokalt netværk 
+rete locale —	lokalt netværk —
+Rete server	Serverens netværk
+Reti dei due PC	De to pc'ers netværk
+ricerca del router: prima UPnP (2 tentativi da 8 s), poi NAT-PMP…	routersøgning: først UPnP (2 forsøg à 8 s), derefter NAT-PMP…
+richiesta non valida	ugyldig forespørgsel
+Riduzione del rumore (Hamlib NR)	Støjreduktion (Hamlib NR)
+Riduzione del rumore (NR)	Støjreduktion (NR)
+Riduzione del rumore con la rete neurale HamNoise, addestrata su segnali HF: modello per la fonia in SSB/AM/FM e per il CW. Non agisce nei modi dati. Aggiunge circa 60 ms di ritardo.	Støjreduktion med det neurale netværk HamNoise, trænet på HF-signaler: én model til telefoni i SSB/AM/FM og én til CW. Det gør intet i datamodes. Det tilføjer cirka 60 ms forsinkelse.
+RIGCTL programma digitale collegato (#	RIGCTL digitalprogram forbundet (#
+RIGCTL programma digitale scollegato (#	RIGCTL digitalprogram afbrudt (#
+rigctld esterno: indirizzo e porta	ekstern rigctld: adresse og port
+Rileva	Genkend
+Rinomina	Omdøb
+Riprova	Prøv igen
+risorse esaurite sul router	ressourcerne i routeren er opbrugt
+ritardo 	forsinkelse 
+Ritardo fisso del tasto sul server (ms): assorbe i ritardi di internet	Fast nøglingsforsinkelse på serveren (ms): opsuger internettets forsinkelser
+Ritardo PTT (ms)	PTT-forsinkelse (ms)
+ROS	SWR
+Rotella del mouse su una cifra: cambia quella cifra	Musehjul på et ciffer: ændrer det ciffer
+router con IP 	router med IP 
+router trovato (	router fundet (
+router trovato anche con 	router også fundet med 
+router trovato con 	router fundet med 
+router UPnP non trovato: 	UPnP-router blev ikke fundet: 
+RST dato	RST givet
+RST ricevuto	RST modtaget
+RUOLI\nServer = il PC collegato alla radio (audio, CAT con Hamlib o TCI, PTT).\nClient = il PC dell'operatore. «Inverti ruoli» scambia i ruoli tra i due PC collegati.	ROLLER\nServer = pc'en, der er tilsluttet radioen (lyd, CAT med Hamlib eller TCI, PTT).\nKlient = operatørens pc. «Byt roller» bytter roller mellem de to forbundne pc'er.
+Ruoli invertiti: questo PC ora è il CLIENT.	Rollerne byttet: denne pc er nu KLIENTEN.
+Ruoli invertiti: questo PC ora è il SERVER.	Rollerne byttet: denne pc er nu SERVEREN.
+Ruolo di questo PC	Denne pc's rolle
+RX · audio ricevuto	RX · modtaget lyd
+Salva	Gem
+Salva copia i file scelti nella cartella WAV del programma.	Gem kopierer de valgte filer til programmets WAV-mappe.
+Salva il rapporto	Gem rapporten
+Salva il rapporto…	Gem rapporten…
+Salva la frequenza e il modo attuali (in questo PC o sul server, comuni a tutti i client)	Gem aktuel frekvens og mode (på denne pc eller på serveren, fælles for alle klienter)
+Salva la pagina «Trova il server»	Gem siden «Find serveren»
+Salva la pagina «Trova il server»…	Gem siden «Find serveren»…
+Salva memoria	Gem hukommelse
+Salvata. Copiala sul telefono o sul PC e aprila con il browser: chiede il codice fisso del server e trova l'indirizzo.	Gemt. Kopier den til telefonen eller pc'en, og åbn den med browseren: den spørger om serverens faste kode og finder adressen.
+Salvato. Apri una segnalazione (Issue) su GitHub e allega il file.	Gemt. Åbn en fejlmelding (Issue) på GitHub, og vedhæft filen.
+Salva…	Gem…
+Sblocca la trasmissione	Lås sendingen op
+scaduto	udløbet
+Scambia punto e linea	Byt prik og streg
+scambio dei ruoli	rollebytte
+Scarico IP-TRX-CTRL 	Downloader IP-TRX-CTRL 
+Scegli i cavi in automatico	Vælg kablerne automatisk
+scegli i due cavi nelle impostazioni	vælg de to kabler i Indstillinger
+Scegli il file WAV per F	Vælg WAV-filen til F
+Scegli il ruolo di questo PC. I ruoli si possono invertire in seguito con «Inverti ruoli». Client diretto: questo PC comanda da solo una radio con la presa di rete (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705; Kenwood TS-890S), senza un server in mezzo.	Vælg denne pc's rolle. Rollerne kan byttes senere med «Byt roller». Direkte klient: denne pc styrer alene en radio med netværksstik (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705; Kenwood TS-890S), uden en server imellem.
+Scegli prima il modello di radio.	Vælg radiomodel først.
+Scheda d'ingresso del server (audio della radio)	Serverens indgangslydkort (radioens lyd)
+Scheda d'uscita del server (audio verso la radio)	Serverens udgangslydkort (lyd til radioen)
+Schede audio del server	Serverens lydkort
+SCHEDE AUDIO DEL SERVER\nIl client vede se le schede del server sono silenziate dal sistema operativo e può togliere il mute.\nDal riquadro «Schede audio del server» il client sceglie anche quali schede usa il server (ingresso = audio della\nradio, uscita = audio verso la radio): il server riavvia l'audio sulle schede nuove e, se non si aprono, torna a\nquelle di prima e lo segnala. La scelta resta salvata sul server.	SERVERENS LYDKORT\nKlienten ser, om serverens kort er dæmpet af operativsystemet, og kan fjerne dæmpningen.\nFra feltet «Serverens lydkort» vælger klienten også, hvilke kort serveren bruger (indgang = radioens\nlyd, udgang = lyd til radioen): serveren genstarter lyden på de nye kort og går, hvis de ikke åbnes, tilbage til\nde forrige og melder det. Valget bliver gemt på serveren.
+Schede audio del server non apribili (	Serverens lydkort kan ikke åbnes (
+sconosciuto (un solo server STUN)	ukendt (kun én STUN-server)
+Scrivi due porte diverse tra 1024 e 65535: la prima per il controllo (TCP), la seconda per l'audio (TCP e UDP).	Skriv to forskellige porte mellem 1024 og 65535: den første til styring (TCP), den anden til lyd (TCP og UDP).
+Scrivi il nome utente impostato nella radio (Network User1).	Skriv det brugernavn, der er sat i radioen (Network User1).
+Scrivi il nominativo del corrispondente.	Skriv modstationens kaldesignal.
+Scrivi il numero di 10 cifre che compare sul server (vale 10 minuti) oppure il codice fisso del server (12 cifre). Ogni server abbinato resta nell'elenco del client: dopo si sceglie da lì, senza numero.	Skriv det 10-cifrede nummer, der vises på serveren (gælder i 10 minutter), eller serverens faste kode (12 cifre). Hver parret server bliver i klientens liste: derefter vælger man den der, uden nummer.
+Scrivi l'indirizzo della radio (quello che mostra il menu Network della radio).	Skriv radioens adresse (den, radioens Network-menu viser).
+Scrivi la frequenza in Hz, per esempio 14025000.	Skriv frekvensen i Hz, for eksempel 14025000.
+Scrivi una nota e premi Invio	Skriv en note, og tryk Enter
+Se non è questo, UPnP è spento sul router: entra nella pagina del router (di solito 192.168.1.1 o 192.168.0.1), cerca la voce «UPnP» (spesso in Rete, NAT, Avanzate o Servizi) e attivala. Sul FRITZ!Box va abilitata anche per il singolo PC (Internet › Abilitazioni, «abilitazione porte automatica»).	Hvis det ikke er denne, er UPnP slået fra i routeren: åbn routerens side (normalt 192.168.1.1 eller 192.168.0.1), find punktet «UPnP» (ofte under Netværk, NAT, Avanceret eller Tjenester), og slå det til. På FRITZ!Box skal det også tillades for den enkelte pc (Internet › Frigivelser, «automatisk portfrigivelse»).
+Se è la 0.2.0 mancano la scelta delle schede audio del server (0.2.1) e il collegamento sulla rete locale (0.2.2). Conviene aggiornarlo.	Hvis det er 0.2.0, mangler valget af serverens lydkort (0.2.1) og forbindelsen på det lokale netværk (0.2.2). Det er bedst at opdatere.
+secondi	sekunder
+Sei in solo ascolto: trasmette 	Du lytter kun · sender: 
+sei in solo ascolto: trasmette 	du lytter kun · sender: 
+SERVER\nla radio è collegata a questo PC	SERVER\nradioen er tilsluttet denne pc
+Server (la radio è collegata qui)	Server (radioen er tilsluttet her)
+SERVER (STAZIONE RADIO)	SERVER (RADIOSTATION)
+Server abbinati (il client si collega a uno per volta: si sceglie nella finestra principale)	Parrede servere (klienten forbinder til én ad gangen: vælges i hovedvinduet)
+Server abbinati: scegliendone un altro, il collegamento in corso si chiude	Parrede servere: vælger man en anden, lukkes den igangværende forbindelse
+Server non raggiungibile	Serveren kan ikke nås
+Server non raggiungibile · giro 	Serveren kan ikke nås · runde 
+Server non raggiungibile, riprovo…	Serveren kan ikke nås, prøver igen…
+Server TCI	TCI-server
+SERVER TCI PER JTDX (CLIENT)	TCI-SERVER TIL JTDX (KLIENT)
+Server TCI per JTDX, WSJT-X improved, MSHV e gli altri programmi TCI (CAT e audio senza cavi virtuali)	TCI-server til JTDX, WSJT-X improved, MSHV og andre TCI-programmer (CAT og lyd uden virtuelle kabler)
+Servono quando il router non apre le porte da solo (UPnP spento, doppio NAT, ripetitore o nodo mesh che risponde al posto del router): inoltra sul router principale queste due porte verso questo PC, stesso numero dentro e fuori, poi premi «Usa queste porte». 	De skal bruges, når routeren ikke selv åbner portene (UPnP slået fra, dobbelt NAT, repeater eller mesh-knude, der svarer i stedet for routeren): videresend disse to porte i hovedrouteren til denne pc, samme nummer indenfor og udenfor, og tryk derefter «Brug disse porte». 
+Sessione con la radio interrotta, riapro…	Sessionen med radioen afbrudt, åbner igen…
+Si attiva sul server. Da qui puoi salvare la pagina «Trova il server» da tenere sul telefono o su un altro PC.	Slås til på serveren. Herfra kan du gemme siden «Find serveren» for at have den på telefonen eller en anden pc.
+SICUREZZA DELLA 0.3.8\n- Broker cifrati: il collegamento ai broker usa TLS (broker.hivemq.com:8883, test.mosquitto.org:8886,\n  broker.emqx.io:8883) con il certificato verificato dalle autorità del sistema; se una rete o un PC vecchio non ci\n  riescono si torna da soli alla 1883. I programmi in chiaro e quelli cifrati si trovano lo stesso.\n- Segretezza futura: tra due programmi 0.3.8 ogni sessione ha chiavi effimere (ECDH P-256) oltre alla chiave\n  dell'abbinamento; chi la rubasse un giorno non potrebbe decifrare il traffico registrato prima. Con le versioni\n  precedenti resta l'handshake di prima.\n- Codici: oltre al blocco per indirizzo, dopo 30 codici sbagliati in 10 minuti da qualunque indirizzo abbinamenti\n  e accessi dal browser si sospendono per 15 minuti; i client già abbinati si collegano normalmente.	SIKKERHED I 0.3.8\n- Krypterede brokere: forbindelsen til brokerne bruger TLS (broker.hivemq.com:8883, test.mosquitto.org:8886,\n  broker.emqx.io:8883) med certifikatet kontrolleret af systemets udstedere; hvis et netværk eller en gammel pc ikke\n  klarer det, går det selv tilbage til 1883. Ukrypterede og krypterede programmer finder hinanden alligevel.\n- Fremadrettet hemmeligholdelse: mellem to programmer 0.3.8 har hver session kortvarige nøgler (ECDH P-256) ud over\n  parringsnøglen; den, der en dag stjæler den, kan ikke dekryptere trafik optaget tidligere. Med ældre\n  versioner bliver det tidligere håndtryk.\n- Koder: ud over spærringen per adresse spærres parring og adgang via browseren i 15 minutter efter 30 forkerte koder\n  på 10 minutter fra en hvilken som helst adresse; allerede parrede klienter forbinder som normalt.
+SICUREZZA IN TRASMISSIONE	SENDESIKKERHED
+SICUREZZA IN TRASMISSIONE (SERVER)	SENDESIKKERHED (SERVER)
+SICUREZZA IN TRASMISSIONE (server, dalla 0.3.0)\nImpostazioni › Sicurezza in trasmissione (server), valgono per tutti i client:\n- Tempo massimo di una trasmissione (attivo, 180 s; da 30 a 600): allo scadere il PTT si toglie e resta tolto\n  finché non lo rilasci. 15 secondi prima la riga sotto il PTT diventa rossa.\n- Niente cambi di frequenza, modo, filtro, VFO B e split mentre la radio trasmette (attivo).\n- Precedenza a chi è alla radio (attiva, 3 minuti; da 1 a 30): se la radio trasmette senza che il programma l'abbia\n  comandata, o se si preme il PTT del programma sul server, il client non trasmette per quei minuti. Sul server un\n  clic sulla riga sotto il PTT toglie il blocco. Serve una radio che dica via CAT quando trasmette.\n- Solo ascolto: in Impostazioni › Abbinamento il server sceglie per ogni client «Può trasmettere» o no. Chi si\n  abbina con il codice fisso parte in solo ascolto (opzione attiva di serie).	SENDESIKKERHED (server, siden 0.3.0)\nIndstillinger › Sendesikkerhed (server), gælder alle klienter:\n- Maksimal tid for en sending (slået til, 180 s; fra 30 til 600): når den udløber, slipper PTT og forbliver sluppet,\n  indtil du slipper den. 15 sekunder før bliver linjen under PTT rød.\n- Ingen ændringer af frekvens, mode, filter, VFO B og split, mens radioen sender (slået til).\n- Fortrinsret til den, der er ved radioen (slået til, 3 minutter; fra 1 til 30): hvis radioen sender, uden at programmet har\n  slået den til, eller hvis programmets PTT trykkes på serveren, sender klienten ikke i de minutter. På serveren fjerner et\n  klik på linjen under PTT spærringen. Det kræver en radio, der via CAT melder, når den sender.\n- Kun lytning: i Indstillinger › Parring vælger serveren for hver klient «Må sende» eller ej. Den, der\n  parrer med den faste kode, starter i kun lytning (valget slået til som standard).
+simmetrico (porte 	symmetrisk (porte 
+SINTONIA CON LA ROTELLA\nMouse su una cifra della QRG (VFO A o VFO B) e rotella: quella cifra sale o scende di uno, con riporto sulle\ncifre a sinistra (sulle centinaia di Hz un passo = 100 Hz, sui kHz = 1 kHz…). La radio riceve la frequenza\nmentre giri; il numero mostrato è quello scelto finché la radio non conferma.	AFSTEMNING MED HJULET\nMusen på et ciffer i frekvensen (VFO A eller VFO B) og hjulet: det ciffer går én op eller ned, med mente til\ncifrene til venstre (på hundrederne Hz ét trin = 100 Hz, på kHz = 1 kHz…). Radioen får frekvensen,\nmens du drejer; det viste tal er det valgte, indtil radioen bekræfter.
+SkyRoof chiara	SkyRoof lys
+SkyRoof classica	SkyRoof klassisk
+SkyRoof fuoco	SkyRoof ild
+SkyRoof spettro	SkyRoof spektrum
+SkyRoof verde	SkyRoof grøn
+SkyRoof viola	SkyRoof violet
+Soglia	Tærskel
+Soglie e attivazione: Impostazioni › Radio (server) › Protezione ROS. Ogni blocco è scritto in sessioni.log.	Tærskler og aktivering: Indstillinger › Radio (server) › SWR-beskyttelse. Hver spærring skrives i sessioni.log.
+solo ascolto	kun lytning
+Sopra la soglia di avviso la barra del ROS lampeggia; sopra la soglia di blocco, per due letture di fila, il PTT si toglie, i messaggi e il CW si fermano e la trasmissione resta bloccata finché l'operatore non la sblocca dalla finestra che compare sul client (e qui).	Over advarselstærsklen blinker SWR-bjælken; over spærretærsklen slipper PTT ved to aflæsninger i træk, meddelelser og CW stopper, og sendingen forbliver spærret, indtil operatøren låser den op i vinduet, der vises på klienten (og her).
+spento	fra
+spento (Impostazioni › Panadapter)	fra (Indstillinger › Panadapter)
+spento nelle Impostazioni	slået fra i Indstillinger
+SPLIT\nVFO B = VFO A + offset, da −50 a +50 kHz; passo 1 kHz in fonia, 0,1 kHz in CW.	SPLIT\nVFO B = VFO A + forskydning, fra −50 til +50 kHz; trin 1 kHz i telefoni, 0,1 kHz i CW.
+SPLIT attivo · RX su VFO A, TX su VFO B	SPLIT til · RX på VFO A, TX på VFO B
+Squelch vocale	Talesquelch
+Squelch vocale in SSB, AM e FM: apre solo con la voce, non con portanti o scariche	Talesquelch i SSB, AM og FM: åbner kun ved tale, ikke ved bærebølger eller støj
+statistiche audio: pacchetti ricevuti 	lydstatistik: modtagne pakker 
+Stato	Status
+stato sconosciuto	ukendt status
+STAZIONE	STATION
+stessa porta per PTT e CW: CW su 	samme port til PTT og CW: CW på 
+Sto cercando il router: attendi qualche secondo.	Leder efter routeren: vent nogle sekunder.
+STRUMENTI	INSTRUMENTER
+Strumento ALC	ALC-instrument
+Su di un passo	Ét trin op
+Su Windows serve una coppia di porte virtuali com0com (per esempio COM10 e COM11): qui scegli una delle due, nel programma di log l'altra come porta del WinKeyer.	På Windows kræves et par virtuelle com0com-porte (for eksempel COM10 og COM11): vælg den ene her og den anden i logprogrammet som WinKeyer-port.
+Sul server (comune a tutti i client)	På serveren (fælles for alle klienter)
+Tasti globali non disponibili senza X11 (Wayland)	Globale genvejstaster ikke tilgængelige uden X11 (Wayland)
+Tasti globali non disponibili: 	Globale genvejstaster ikke tilgængelige: 
+tasto CW manuale	manuel CW-nøgle
+Tasto CW manuale: sul server imposta l'invio CW su una linea DTR o RTS	Manuel CW-nøgle: indstil CW-afsendelse på serveren til en DTR- eller RTS-linje
+TASTO CW USB E MIDI	USB- OG MIDI-CW-NØGLE
+TASTO CW USB E MIDI (client, dalla 0.3.6)\nImpostazioni › Tasto CW USB e MIDI. Modo tastiera (VBand, Vail e simili): Ctrl sinistro = punto, Ctrl destro =\nlinea. Manipolatore iambico modo A o B, oppure tasto verticale; velocità 5-60 WPM, scambio punto/linea, tono di\nascolto sul PC al pitch CW. MIDI (Vail in modo MIDI, TinyMIDI): Do = verticale, Do# = punto, Re = linea; Windows\ne Linux (gruppo «audio»), non sul Mac. Il manipolatore è sul client e manda i tempi del tasto al server, che li\nripete con il ritardo fisso del tasto CW. Nella pagina web: Impostazioni › Tasto CW (tastiera; MIDI con Chrome/Edge).	USB- OG MIDI-CW-NØGLE (klient, siden 0.3.6)\nIndstillinger › USB- og MIDI-CW-nøgle. Tastaturtilstand (VBand, Vail og lignende): venstre Ctrl = prik, højre Ctrl =\nstreg. Jambisk nøgle tilstand A eller B, eller ret nøgle; hastighed 5-60 WPM, byt prik/streg, medhørs-\ntone på pc'en med CW-tonehøjden. MIDI (Vail i MIDI-tilstand, TinyMIDI): C = ret, C# = prik, D = streg; Windows\nog Linux (gruppen «audio»), ikke på Mac. Nøglen sidder på klienten og sender nøglingstiderne til serveren, som\ngentager dem med CW-nøglens faste forsinkelse. På websiden: Indstillinger › CW-nøgle (tastatur; MIDI med Chrome/Edge).
+Tasto MIDI (Vail in modo MIDI, TinyMIDI): nota Do = verticale, Do# = punto, Re = linea	MIDI-nøgle (Vail i MIDI-tilstand, TinyMIDI): tone C = ret, C# = prik, D = streg
+Tasto MIDI non disponibile: 	MIDI-nøgle ikke tilgængelig: 
+Tasto su linea DTR	Nøgle på DTR-linje
+Tasto su linea RTS	Nøgle på RTS-linje
+tasto su porta seriale	nøgle på seriel port
+Tasto USB in modo tastiera (VBand, Vail): Ctrl sinistro = punto, Ctrl destro = linea	USB-nøgle i tastaturtilstand (VBand, Vail): venstre Ctrl = prik, højre Ctrl = streg
+Tasto verticale	Ret nøgle
+Tavolozze di SkyRoof (VE3NEA) o quella originale; valgono anche per il panadapter.	SkyRoofs paletter (VE3NEA) eller originalen; de gælder også panadapteren.
+TCI (ExpertSDR, Thetis e altri SDR)	TCI (ExpertSDR, Thetis og andre SDR)
+TCI non collegato	TCI ikke forbundet
+TCI · audio della radio	TCI · radioens lyd
+TCI · flusso IQ	TCI · IQ-strøm
+TCI: collegamento in corso	TCI: forbinder
+Tempo massimo (da 30 a 600 s): conta le trasmissioni comandate dal programma (PTT, messaggi, tasto CW su linea seriale, programmi digitali); allo scadere il PTT si toglie e resta tolto finché l'operatore non lo rilascia. Precedenza: se la radio trasmette senza che il programma l'abbia comandata (microfono o PTT della radio), o se si preme il PTT di questo programma sul server, la trasmissione del client si blocca per i minuti scelti (da 1 a 30); funziona con le radio che dicono via CAT quando sono in trasmissione. Il blocco si toglie prima con un clic sulla riga sotto il PTT.	Maksimal tid (fra 30 til 600 s): tæller sendinger, programmet har slået til (PTT, meddelelser, CW-nøgle på seriel linje, digitalprogrammer); når den udløber, slipper PTT og forbliver sluppet, indtil operatøren slipper den. Fortrinsret: hvis radioen sender, uden at programmet har slået den til (radioens mikrofon eller PTT), eller hvis dette programs PTT trykkes på serveren, spærres klientens sending i de valgte minutter (fra 1 til 30); det virker med radioer, der via CAT melder, når de sender. Spærringen fjernes tidligere med et klik på linjen under PTT.
+Tempo massimo di trasmissione (	Maksimal sendetid (
+Tempo massimo di trasmissione raggiunto: rilascia il PTT per trasmettere di nuovo.	Maksimal sendetid nået: slip PTT for at sende igen.
+Tempo massimo di trasmissione, blocco dei cambi di frequenza in trasmissione, precedenza a chi è alla radio e solo ascolto si impostano sul server: valgono per tutti i client.	Maksimal sendetid, spærring af frekvensændringer under sending, fortrinsret til den, der er ved radioen, og kun lytning indstilles på serveren: de gælder alle klienter.
+Tempo massimo di una trasmissione	Maksimal tid for en sending
+tentativo 	forsøg 
+tenuta dello squelch	squelchens holdetid
+Testo da trasmettere	Tekst, der skal sendes
+Togli accesso	Fjern adgang
+Togli dall'elenco	Fjern fra listen
+Togli il mute da solo	Fjern dæmpningen selv
+Togli mute	Fjern dæmpning
+Toglie i blocchi del firewall di Windows per questo programma (anche quelli creati premendo «Annulla» alla prima richiesta di Windows) e consente le connessioni in arrivo su tutte le reti. Chiede la conferma di amministratore.	Fjerner Windows-firewallens spærringer for dette program (også dem, der blev oprettet ved at trykke «Annuller» ved Windows' første spørgsmål) og tillader indgående forbindelser på alle netværk. Beder om administratorbekræftelse.
+Tolgo il blocco della trasmissione remota? Il client potrà trasmettere subito.	Fjerne spærringen for fjernsending? Klienten kan sende med det samme.
+Tolgo l'accesso a «	Jeg fjerner adgangen for «
+Tolgo «	Jeg fjerner «
+Tono di ascolto qui (al pitch CW del programma)	Medhørstone her (med programmets CW-tonehøjde)
+Trasmissione bloccata per ROS alto: testo CW non inviato	Sendingen spærret på grund af høj SWR: CW-teksten ikke sendt
+Trasmissione bloccata: ROS 	Sendingen spærret: SWR 
+trasmissione dalla radio	sending fra radioen
+Trasmissione del client bloccata per 	Klientens sending spærret i 
+Trasmissione non permessa: 	Sending ikke tilladt: 
+Trasmissione sbloccata.	Sendingen låst op.
+Trasmissione sbloccata: controlla antenna e cavi prima di trasmettere	Sendingen låst op: tjek antenne og kabler, før du sender
+Troppi codici sbagliati (	For mange forkerte koder (
+Troppi tentativi sbagliati: riprova tra qualche minuto.	For mange forkerte forsøg: prøv igen om nogle minutter.
+Trovata su 	Fundet på 
+Trovati 	Fandt 
+trovato il router giusto con UPnP · IP esterno dichiarato: 	fandt den rigtige router med UPnP · oplyst ekstern IP: 
+Trovato un cavo virtuale: funziona in semi-duplex (ricezione e trasmissione si alternano sullo stesso cavo).	Fandt ét virtuelt kabel: det virker i halv dupleks (modtagelse og sending skifter på samme kabel).
+TX e RX su VFO A	TX og RX på VFO A
+TX · audio inviato	TX · sendt lyd
+TX · MESSAGGIO	TX · MEDDELELSE
+UDP bloccato o STUN non raggiungibile	UDP spærret eller STUN kan ikke nås
+ULTIMI QSO	SENESTE QSO'ER
+Un client in solo ascolto non può cambiare la protezione ROS.	En klient i kun lytning kan ikke ændre SWR-beskyttelsen.
+Un client in solo ascolto non può chiedere lo scambio dei ruoli.	En klient i kun lytning kan ikke bede om rollebytte.
+Un client in solo ascolto non può sbloccare la trasmissione.	En klient i kun lytning kan ikke låse sendingen op.
+UPnP attivo (	UPnP til (
+UPnP attivo sul router (	UPnP til i routeren (
+UPnP da un apparecchio della rete (	UPnP fra en enhed på netværket (
+UPNP E LED\nAll'avvio (server e client) una finestra dice se il router ha UPnP attivo e, se manca, la causa probabile e cosa\nfare. Il LED «UPnP» in alto è verde lampeggiante finché il router risponde (controllo ogni 60 s), rosso se manca,\ngrigio durante la ricerca. Clic sul LED per riaprire la finestra.	UPNP OG LAMPE\nVed start (server og klient) viser et vindue, om routeren har UPnP slået til, og hvis det mangler, den sandsynlige årsag og hvad\nman skal gøre. Lampen «UPnP» øverst blinker grønt, så længe routeren svarer (tjek hvert 60. s), rødt, hvis det mangler,\ngråt under søgningen. Klik på lampen for at åbne vinduet igen.
+UPnP era attivo ma il router ha smesso di rispondere.\n\n	UPnP var slået til, men routeren er holdt op med at svare.\n\n
+UPnP non disponibile · 	UPnP ikke tilgængelig · 
+UPnP non disponibile: 	UPnP ikke tilgængelig: 
+UPnP non risponde: provo NAT-PMP	UPnP svarer ikke: jeg prøver NAT-PMP
+UPnP non trovato sul router (	UPnP blev ikke fundet i routeren (
+UPnP non trovato sul router: clic per i dettagli	UPnP blev ikke fundet i routeren: klik for detaljer
+UPnP solo su un altro apparecchio della rete (	UPnP kun i en anden enhed på netværket (
+UPnP sul router: ricerca in corso	UPnP i routeren: søger
+UPnP: ricerca in corso	UPnP: søger
+UPnP: tentativo 	UPnP: forsøg 
+Usa programmi digitali (WSJT-X, JTDX, JS8Call, fldigi…) con questo client	Brug digitalprogrammer (WSJT-X, JTDX, JS8Call, fldigi…) med denne klient
+Usa queste porte	Brug disse porte
+Usa un rigctld esterno già avviato	Brug en ekstern rigctld, der allerede kører
+Uscita: verso l'ingresso TX della radio	Udgang: til radioens TX-indgang
+Utente	Bruger
+utente	bruger
+Vai	Gå
+Variabili: {MYCALL} mio nominativo · {CALL} corrispondente · {NR} numero progressivo · {RST} rapporto. Prova = ascolto in sidetone locale, senza trasmettere. In trasmissione il testo è inviato con il keyer interno della radio (send_morse).	Variabler: {MYCALL} mit kaldesignal · {CALL} modstation · {NR} løbenummer · {RST} rapport. Prøv = lyt med lokal medhørstone, uden at sende. Ved sending sendes teksten med radioens indbyggede nøgling (send_morse).
+Velocità	Hastighed
+velocità	hastighed
+Velocità RX	RX-hastighed
+Velocità TX	TX-hastighed
+Verde	Grøn
+verde	grøn
+verifico IPv4 / IPv6…	tjekker IPv4 / IPv6…
+versione non supportata	version, der ikke understøttes
+VERSIONI COMPATIBILI\nServer e client devono avere versioni dello stesso «protocollo». La versione di questo PC è nella finestra «Informazioni e licenze».\n  Versioni          Protocollo   Compatibili con\n  0.1.0 – 0.1.3     1            solo 0.1.x\n  0.2.0 – 0.2.8     2            tutte le 0.2.x\n  0.3.0 - 0.6.0     3            solo 0.3.x (numero a 10 cifre, codice fisso, più client, sicurezza TX, panadapter; 0.3.1 browser;\n                                 0.3.2 aggiornamenti automatici)\nDentro la serie 0.2 alcune funzioni servono su tutti e due i PC:\n  scelta delle schede audio del server dal client ......... 0.2.1 o successiva\n  server senza UPnP e collegamento sulla rete locale ...... 0.2.2 o successiva\n  scambio della versione e controllo automatico ........... 0.2.3 o successiva\n  porte in uscita del client comunicate al server ......... 0.2.4 o successiva\n  protezione ROS (avviso e blocco della trasmissione) ..... 0.2.4 o successiva\n  CAT e audio del server via TCI ......................... 0.2.5 sul server\n  ciclo delle porte anche nell'abbinamento ............... 0.2.7 su entrambi i PC\n  numero a 10 cifre ed elenco dei server sul client ....... 0.3.0 su entrambi i PC\n  più client sul server e codice fisso del server ......... 0.3.0 su entrambi i PC\n  sicurezza in trasmissione, comandi radio, panadapter .... 0.3.0 su entrambi i PC\n  accesso dal browser (pagina web HTTPS) .................. 0.3.1 sul server\n  aggiornamenti automatici ............................... 0.3.2 su ciascun PC (ognuno si aggiorna per sé)\nDalla 0.2.3 i due PC si scambiano la versione (sul broker MQTT durante l'abbinamento e all'inizio di ogni\ncollegamento). Se il protocollo è diverso l'abbinamento si ferma e compare una finestra; se l'altro PC è\npiù vecchio compare un avviso. La versione dell'altro PC si vede nella riga della sua rete.	KOMPATIBLE VERSIONER\nServer og klient skal have versioner af samme «protokol». Denne pc's version står i vinduet «Om og licenser».\n  Versioner         Protokol     Kompatible med\n  0.1.0 – 0.1.3     1            kun 0.1.x\n  0.2.0 – 0.2.8     2            alle 0.2.x\n  0.3.0 - 0.6.0     3            kun 0.3.x (10-cifret nummer, fast kode, flere klienter, sendesikkerhed, panadapter; 0.3.1 browser;\n                                 0.3.2 automatiske opdateringer)\nInden for serie 0.2 kræves nogle funktioner på begge pc'er:\n  valg af serverens lydkort fra klienten ................. 0.2.1 eller nyere\n  server uden UPnP og forbindelse på lokalt netværk ....... 0.2.2 eller nyere\n  versionsudveksling og automatisk kontrol ............... 0.2.3 eller nyere\n  klientens udgående porte meldt til serveren ............ 0.2.4 eller nyere\n  SWR-beskyttelse (advarsel og sendespærring) ............ 0.2.4 eller nyere\n  serverens CAT og lyd via TCI ........................... 0.2.5 på serveren\n  portcyklus også ved parring ............................ 0.2.7 på begge pc'er\n  10-cifret nummer og serverliste på klienten ............ 0.3.0 på begge pc'er\n  flere klienter på serveren og fast kode ................ 0.3.0 på begge pc'er\n  sendesikkerhed, radiokommandoer, panadapter ............ 0.3.0 på begge pc'er\n  adgang via browseren (HTTPS-webside) ................... 0.3.1 på serveren\n  automatiske opdateringer ............................... 0.3.2 på hver pc (hver opdaterer sig selv)\nSiden 0.2.3 udveksler de to pc'er deres versioner (via MQTT-brokeren ved parringen og i starten af hver\nforbindelse). Hvis protokollen er forskellig, stopper parringen, og et vindue vises; hvis den anden pc er\nældre, vises en advarsel. Den anden pc's version vises på dens netværkslinje.
+Versioni non compatibili	Versionerne er ikke kompatible
+verso il programma: 	til programmet: 
+Viola	Violet
+viola	violet
+virtuale	virtuel
+VOICE KEYER · 8 messaggi WAV	TALENØGLING · 8 WAV-meddelelser
+Vol. ingr.	Vol. ind
+Vol. usc.	Vol. ud
+VOX (nessun comando)	VOX (ingen kommando)
+VOX (si accende solo con il pulsante «VOX» accanto al PTT del client, ed è spento a ogni avvio): soglia in dBFS sul microfono (più bassa = più sensibile, di solito tra -40 e -25) e tenuta in millisecondi dopo l'ultima parola. Serve la cuffia: con l'altoparlante il VOX si accenderebbe con l'audio della radio (il programma prova a riconoscerlo e lo ignora). Opus: banda dell'audio compresso in ciascun verso; 16 kbit/s va bene quasi sempre, 8 kbit/s per il telefono in giro, 24-32 per la musica dei net.	VOX (tændes kun med knappen «VOX» ved siden af klientens PTT og er slukket ved hver start): tærskel i dBFS på mikrofonen (lavere = mere følsom, normalt mellem -40 og -25) og holdetid i millisekunder efter sidste ord. Der kræves hovedtelefoner: med højttaleren ville VOX slå til på radioens lyd (programmet prøver at genkende den og ser bort fra den). Opus: båndbredde for den komprimerede lyd i hver retning; 16 kbit/s er næsten altid nok, 8 kbit/s til telefonen på farten, 24-32 til musik i runder.
+VOX, SQUELCH VOCALE E REGISTRAZIONE	VOX, TALESQUELCH OG OPTAGELSE
+VOX: soglia	VOX: tærskel
+Vuoi chiedere al peer di invertire i ruoli? Il server diventerà client e viceversa.	Vil du bede modparten om at bytte roller? Serveren bliver klient og omvendt.
+WEB porta 	WEB port 
+Windows nega l'accesso al microfono: sbloccalo in Impostazioni › Privacy › Microfono sul server.	Windows nægter adgang til mikrofonen: åbn for den på serveren i Indstillinger › Beskyttelse af personlige oplysninger › Mikrofon.
+WinKeyer non avviato: 	WinKeyer ikke startet: 
+WINKEYER PER I PROGRAMMI DI LOG (CLIENT)	WINKEYER TIL LOGPROGRAMMER (KLIENT)
+WinKeyer per i programmi di log (N1MM, DXLog, TR4W, Win-Test, QLog…): il CW che mandano parte dalla radio	WinKeyer til logprogrammer (N1MM, DXLog, TR4W, Win-Test, QLog…): den CW, de sender, går ud fra radioen
+«Aggiorna adesso» la installa e riavvia il programma.	«Opdater nu» installerer den og genstarter programmet.
+«Porta al pitch» sposta il VFO A perché questo segnale cada sul pitch del decodificatore principale.	«Til tonehøjden» flytter VFO A, så dette signal lander på hoveddekoderens tonehøjde.
+«virtuale» crea una porta seriale finta: nel programma di log indica come porta del WinKeyer il percorso «winkeyer» nella cartella delle impostazioni (	«virtuel» laver en simuleret seriel port: i logprogrammet angiver du som WinKeyer-port stien «winkeyer» i indstillingsmappen (
+»  · Esc interrompe	»  · Esc afbryder
+» dall'elenco e cancello la sua chiave? Per usarlo di nuovo servirà un nuovo numero di abbinamento.	» fra listen og slette dens nøgle? For at bruge den igen kræves et nyt parringsnummer.
+» e come PTT «CAT». Non serve la porta seriale. La password resta cifrata su questo PC.	» og som PTT «CAT». Den serielle port skal ikke bruges. Adgangskoden forbliver krypteret på denne pc.
+» e mi collego a «	» og forbinder til «
+» non si legge: abbinalo di nuovo.	» kan ikke læses: par den igen.
+», uscita «	», udgang «
+»? Cancello la sua chiave: non potrà più collegarsi	»? Jeg sletter dens nøgle: den vil ikke længere kunne forbinde
+È disponibile IP-TRX-CTRL 	Tilgængelig: IP-TRX-CTRL 
+■ Ferma	■ Stop
+▶ inviato · ◀ ricevuto	▶ sendt · ◀ modtaget
+● Registra	● Optag
+Lingua dell'interfaccia. Le scritte non ancora tradotte si vedono in inglese (in italiano per l'inglese). Cambia al riavvio del programma.	Grænsefladens sprog. Tekster, der endnu ikke er oversat, vises på engelsk. Ændringen gælder, når programmet genstartes.
+Ingr.	Ind
+Porta 	Port 
+Motivo: 	Årsag: 
+Stato: 	Status: 
+Nominativo: 	Kaldesignal: 
+Memoria: 	Hukommelse: 

@@ -1,0 +1,1133 @@
+# IP-TRX-CTRL - 繁體中文 (zh-tw) translation of the user interface. UTF-8. Same method as YA-NEC.
+# One entry per line: <Italian key><TAB><translation>. Keys are listed in chiavi.txt (same folder).
+# In both columns the two characters \n mean a line break. Keep the placeholders {MYCALL}, {CALL}, {NR}, {RST}.
+# Keys that start or end with a space or punctuation are pieces of longer sentences: keep those spaces.
+# Lines starting with # are comments. Missing entries are shown in English.
+\n\nIn alternativa: attivare UPnP sul router principale, mettere in DMZ il PC 	\n\n或者：在主路由器上啟用 UPnP，或把這台電腦放入 DMZ 
+\n\nPorte da aprire sul router principale verso questo PC (	\n\n需要在主路由器上轉送到這台電腦的連接埠（
+\n\nQueste porte cambiano a ogni avvio: per inoltrarle a mano scegline due fisse in Impostazioni › PORTE APERTE SUL ROUTER.	\n\n這些連接埠每次啟動都會變化：要手動轉送，請在 設置 › 路由器中開放的連接埠 裡選擇兩個固定連接埠。
+\n\nSono le porte che hai scelto: controlla che l'inoltro sul router punti a questo PC.	\n\n這些是你選擇的連接埠：請確認路由器中的轉送指向這台電腦。
+\nIP pubblico 	\n公網 IP 
+\nRete di questo PC: 	\n這台電腦的網路： 
+  (si gestisce nelle Impostazioni)	  （在設置中管理）
+  HELLO cifrato	  加密的 HELLO
+  · in coda: 	  · 排隊中： 
+ (aperte anche con UPnP)	 （也已透過 UPnP 開啟）
+ (atteso: il server ha verificato che da internet non si entra)	 （預期：伺服器已確認沒有人能從網際網路進入）
+ (funziona con DMZ, inoltro manuale sul router o sulla stessa rete locale)	 （可在 DMZ、路由器手動轉送或同一區域網路下使用）
+ (inoltro manuale sul router)	 （路由器手動轉送）
+ (molti router non permettono di rientrare dal proprio IP pubblico)	 （許多路由器不允許透過自己的公網 IP 回連）
+ (normale se questo PC non è sulla rete di casa del server)	 （如果這台電腦不在伺服器的家庭網路中，這是正常的）
+ (pedale / tasto) non apribile: 	 （踏板 / 電鍵）無法開啟： 
+ (porta del PC 	 （電腦連接埠 
+ (prima 	 （在 
+ (protocollo 	 （協議 
+ (questa è la 	 （即 
+ (serve DMZ o inoltro manuale)	 （需要 DMZ 或手動轉送）
+ (soglia di blocco 	 （阻斷閾值 
+ (sorgente 	 （來源 
+ (spesso è l'IP condiviso dell'operatore, CGNAT).	 （通常是電信業者的共享 IP，CGNAT）。
+ (tentativo 	 （嘗試 
+ (una porta nuova per lato a ogni giro)…	 （每輪雙方各開一個新連接埠）…
+ (vale in rete locale, con DMZ o inoltro manuale)	 （在區域網路中有效，需 DMZ 或手動轉送）
+ (vale in rete locale, con DMZ o inoltro manuale; da fuori serve il collegamento inverso)	 （在區域網路中有效，需 DMZ 或手動轉送；從外部需要反向連接）
+ aperta sul router	 已在路由器中開啟
+ aperta sul router con 	 已在路由器中開啟，方式 
+ aperta sul router verso la porta 	 已在路由器中開啟，指向連接埠 
+ broker ok	 broker 正常
+ broker. Impronta del certificato: 	 broker。憑證指紋： 
+ caratteri, come nel menu della radio (Icom Network User 16, Kenwood KNS 32).	 個字符，與電台選單中一致（Icom Network User 16，Kenwood KNS 32）。
+ CAT tramite rigctld con il modello Hamlib scelto sopra (vuoto: quello della radio riconosciuta). Salva, riapri le Impostazioni e come scheda audio del server scegli «	 CAT 透過 rigctld，使用上面選擇的 Hamlib 型號（留空：使用識別到的電台型號）。儲存後重新開啟設置，並將伺服器音效卡選為«
+ cavi virtuali: usa un cavo per direzione.	 虛擬線材：每個方向使用一條線材。
+ chiede di invertire i ruoli. Accetti?	 請求交換角色。是否同意？
+ chiusa sul router	 已在路由器中關閉
+ cifre, o 	 位數字，或 
+ client abbinati	 已配對的用戶端
+ collegato	 已連接
+ collegato con TLS (certificato verificato)	 已透過 TLS 連接（憑證已驗證）
+ collegato, attendo lo stato della radio	 已連接，正在等待電台狀態
+ con 	 使用 
+ con il protocollo UDP di WSJT-X (GridTracker, JTAlert, Log4OM, N1MM…). Si cambia in Impostazioni › REGISTRO DEI QSO.	 使用 WSJT-X UDP 協議（GridTracker、JTAlert、Log4OM、N1MM…）。在 設置 › QSO 日誌 中修改。
+ con passo 	 步進 
+ dal server (sparisce per tutti i client)?	 從伺服器刪除（所有用戶端都將看不到）？
+ del client	 用戶端
+ del PC	 電腦
+ del server precedente, salto	 來自上一個伺服器，已忽略
+ diverso da quello visto da internet: CGNAT o doppio NAT	 與從網際網路看到的不同：CGNAT 或雙重 NAT
+ e altri 	 及其他 
+ e fermato messaggi WAV e CW: la radio non trasmette finché non sblocchi.\n\n	 並已停止 WAV 消息和 CW：在你解除鎖定之前電台不會發射。\n\n
+ e viene scollegato subito	 並立即斷開
+ giri né il server né il client hanno aperto una porta raggiungibile	 輪中，伺服器和用戶端都未能開啟可存取的連接埠
+ Hz, ricampionato a 	 Hz，重新取樣為 
+ Il CAT passa da rigctld con il modello Hamlib della radio (scelto qui o riconosciuto dall'indirizzo CI-V), l'audio della radio arriva al microfono e all'altoparlante di questo PC, PTT e CW via CAT, panadapter dallo scopio della radio. La password resta cifrata su questo PC.	 CAT 透過 rigctld，使用電台的 Hamlib 型號（在此選擇或根據 CI-V 位址識別），電台音訊從這台電腦的麥克風和喇叭進出，PTT 和 CW 透過 CAT，panadapter 來自電台螢幕。密碼在這台電腦上加密儲存。
+ in 10 minuti, ultimo: 	 10 分鐘內，最後一次： 
+ in rete (	 在網路上（
+ in uso	 使用中
+ kHz (torna all'ultima frequenza usata sulla banda)	 kHz（回到該波段上次使用的頻率）
+ NON aperta sul router	 未在路由器中開啟
+ non apribile o chiusa: 	 無法開啟或已關閉： 
+ non apribile: 	 無法開啟： 
+ non raggiungibile da internet: provo la successiva	 無法從網際網路存取：嘗試下一個
+ non raggiungibile: 	 無法存取： 
+ non riuscita: 	 失敗： 
+ non riuscito: 	 失敗： 
+ non è raggiungibile da internet; la tengo per la rete locale	 無法從網際網路存取；保留用於區域網路
+ occupata (	 忙（
+ per il codice fisso del server.	 改用伺服器固定碼。
+ perso dopo 12 tentativi	 12 次嘗試後丟失
+ programma/i collegato/i	 個程式已連接
+ pronta	 就緒
+ QSO. Il file ADIF va bene per LoTW (TQSL), QRZ, Club Log e gli altri programmi di log.	 條 QSO。ADIF 檔案適用於 LoTW（TQSL）、QRZ、Club Log 及其他日誌程式。
+ Ricorda di aggiornare anche l'altro PC.	 別忘了也更新另一台電腦。
+ rifiutata dal router (	 被路由器拒絕（
+ s): ho tolto il PTT. Rilascialo e premilo di nuovo per trasmettere ancora.	 秒）：已釋放 PTT。鬆開後再按一次即可重新發射。
+ sulla porta del CAT: lo comanda rigctld	 在 CAT 連接埠上：由 rigctld 管理
+ tasti già usati da altri programmi	 個按鍵已被其他程式占用
+ tasti non registrati	 個按鍵未注冊
+ TCP (controllo)	 TCP（控制）
+ TCP (controllo)\n• 	 TCP（控制）\n• 
+ TCP e UDP (audio)	 TCP 和 UDP（音訊）
+ tentativi	 次嘗試
+ usa la 	 使用 
+ usa la versione 	 使用版本 
+ usa una versione precedente alla 0.2.3: funziona, ma non dice la sua versione. 	 使用的版本早於 0.2.3：可以工作，但不會報告其版本。 
+ · abbinato il 	 · 已配對 
+ · aperte con PCP	 · 已透過 PCP 開啟
+ · ascoltano 	 · 收聽者： 
+ · audio cifrato AES-256	 · AES-256 加密音訊
+ · audio LPCM 16 bit a 	 · LPCM 音訊 16 位元，取樣率 
+ · client del server di 	 · 伺服器的用戶端，位址 
+ · client diretto alla radio 	 · 電台的直連用戶端 
+ · Codice di accesso: 	 · 密碼： 
+ · coincide	 · 一致
+ · COLLEGAMENTO DIRETTO	 · 直接連接
+ · collegamento diretto	 · 直接連接
+ · collegamento inverso sulla porta 	 · 在連接埠上反向連接 
+ · collegamento inverso sulle porte del client 	 · 在用戶端連接埠上反向連接 
+ · COLLEGATO ORA	 · 現已連接
+ · compatibili	 · 相容
+ · controllato ogni 60 s	 · 每 60 秒檢查一次
+ · da internet NON raggiungibili: controlla l'inoltro sul router verso 	 · 無法從網際網路存取：請檢查路由器中指向以下位址的轉送 
+ · dal programma: 	 · 程式的： 
+ · dalla sua rete escono solo le porte 	 · 其網路只放行這些連接埠： 
+ · Esc interrompe	 · Esc 中斷
+ · frequenze RX 	 · RX 頻率 
+ · in ascolto: 	 · 監聽於： 
+ · IN USO	 · 使用中
+ · indirizzo 	 · 位址 
+ · IP esterno 	 · 外部 IP 
+ · IP esterno dichiarato dal router: 	 · 路由器報告的外部 IP： 
+ · la sua rete fa uscire solo le porte 	 · 其網路只放行這些連接埠： 
+ · le comunico al broker MQTT	 · 正在 MQTT broker 上公布
+ · massimo 	 · 最多 
+ · modello non riconosciuto	 · 型號未識別
+ · NON coincide con quello del router: probabile CGNAT o doppio NAT	 · 與路由器的不一致：可能是 CGNAT 或雙重 NAT
+ · offset: passo 	 · 偏移：步進 
+ · PCP non riuscito: firewall IPv6 da aprire a mano	 · PCP 失敗：必須手動開啟 IPv6 防火牆
+ · porte 	 · 連接埠 
+ · porte NON raggiungibili da internet	 · 連接埠無法從網際網路存取
+ · profilo 	 · 配置 
+ · QSO iniziato alle 	 · QSO 開始於 
+ · raggiungibili da internet	 · 可從網際網路存取
+ · rete locale 	 · 區域網路 
+ · server: la radio è collegata qui · audio cifrato AES-256	 · 伺服器：電台連接在這裡 · AES-256 加密音訊
+ · SOLO ASCOLTO	 · 僅收聽
+ · tu sei in solo ascolto	 · 你只是在收聽
+ · uguale a quello del server: siete sulla stessa rete, provo prima la rete locale	 · 與伺服器相同：你們在同一網路，先嘗試區域網路
+ · ultimo uso 	 · 上次使用 
+ · verifica da internet: 	 · 來自網際網路的檢查： 
+ · versione 	 · 版本 
+ è aperta sul router ma non è raggiungibile da internet: la chiudo e ne provo un'altra (	 已在路由器中開啟但無法從網際網路存取：關閉後嘗試另一個（
+ è chiusa)	 已關閉）
+ è pronta: si installa da sola e il programma si riavvia appena finisce la sessione.	 已就緒：會話結束後將自動安裝並重新啟動程式。
+ è raggiungibile da internet	 可從網際網路存取
+ è raggiungibile: ora è la porta di controllo del server (la 	 可存取：現在它是伺服器的控制連接埠（即 
+ → il PC server scarta le connessioni: quasi certamente il firewall di Windows sul server (Impostazioni › Rete › «Consenti nel firewall»)	 → 伺服器電腦拒絕連接：幾乎可以肯定是伺服器上的 Windows 防火牆（設置 › 網路 ›「在防火牆中允許」）
+(file assente)\n	（檔案缺失）\n
+(nessuna radio)	（無電台）
+(nessuna)	（無）
+(non leggibile: 	（無法讀取： 
+(protezione disattivata 	（保護已關閉 
+(stessa porta del CAT)	（與 CAT 相同連接埠）
+(stessa porta del PTT)	（與 PTT 相同連接埠）
+(… solo l'ultima parte: 	（… 僅最後一部分： 
+) al tentativo 	），嘗試次數 
+) non è scrivibile con il tuo utente: installa la versione nuova a mano	）當前使用者無法寫入：請手動安裝新版本
+) · Ctrl+Alt+F1..F8 da altri programmi · Esc interrompe	）· 其他程式中可用 Ctrl+Alt+F1..F8 · Esc 中斷
+) · IP esterno 	）· 外部 IP 
+) · le comunico al broker MQTT	）· 正在 MQTT broker 上公布
+) · senza server	）· 無伺服器
+), non dal router principale: non lo considero	），不是來自主路由器：已忽略
+), non il router che porta a internet: le porte aperte lì non arrivano da fuori. Cerco un altro router UPnP…	），不是連接網際網路的路由器：在那裡開啟的連接埠無法讓外部進入。正在尋找其他 UPnP 路由器…
+), non sul router principale	），不在主路由器上
+), questo PC la 	），這台電腦 
+): abbinamenti e accessi dal browser sospesi per 15 minuti. I client già abbinati si collegano normalmente.	）：配對和瀏覽器存取被阻止 15 分鐘。已配對的用戶端照常連接。
+): chiudi ARCP-890 o un altro programma KNS; il CAT funziona, l'audio no	）：請關閉 ARCP-890 或其他 KNS 程式；CAT 可用，音訊不可用
+): chiudi l'altro programma TCI o cambia porta	）：請關閉另一個 TCI 程式或更改連接埠
+): chiudi l'altro rigctld o cambia porta	）：請關閉另一個 rigctld 或更改連接埠
+): la trasmissione remota è bloccata per 	）：遠程發射被阻止，時長 
+): le chiedo al router come porte esterne	）：向路由器申請作為外部連接埠
+): nessuna risposta	）：無響應
+): restano quelle di prima.	）：保留之前的。
+): se è una VPN, spegnila e riavvia il programma.	）：如果是 VPN，請關閉後重新啟動程式。
+): visto come 	）：顯示為 
+, audio TCP e UDP 	，音訊 TCP 和 UDP 
+, audio TCP/UDP 	，音訊 TCP/UDP 
+, audio UDP 	，音訊 UDP 
+, da −50 a +50 kHz, rotella del mouse = un passo	，範圍 −50 到 +50 kHz，滑鼠滾輪 = 一步
+, di altre sessioni 	，來自其他會話 
+, doppioni 	，重複 
+, identificativo 	，ID 
+, in ritardo 	，允許 
+, internet non raggiungibile)	，無法存取網際網路）
+, inviati 	，已發送 
+, oppure attivare UPnP sul router del client (allora apre le porte il client).\n\nDalla stessa rete locale il collegamento funziona comunque.	，或在用戶端的路由器上啟用 UPnP（這樣由用戶端開啟連接埠）。\n\n在同一區域網路中無論如何都能連接。
+, pronto 	，就緒 
+, PTT spostato su 	，PTT 已移至 
+, verso questo PC 	，指向這台電腦 
+. Attiva l'UPnP sul router principale (di solito 192.168.1.1 o 192.168.0.1), oppure scegli due porte in Impostazioni › PORTE APERTE SUL ROUTER e inoltrale a mano	。請在主路由器上啟用 UPnP（通常是 192.168.1.1 或 192.168.0.1），或在 設置 › 路由器中開放的連接埠 中選擇兩個連接埠並手動轉送
+. Clic sulla barra del ROS per sbloccare.	。點擊 SWR 條以解除鎖定。
+. Indirizzi: 	。位址： 
+. Per farlo rientrare servirà un nuovo abbinamento.	。若要再次允許其進入，需要重新配對。
+. Pubblicati su 	。發布於 
+. Quando si scollega, il primo che si ricollega prende la radio.	。斷開後，第一個重新連接的人接管電台。
+. Riprovo da solo tra 30 secondi.	。30 秒後將自動重試。
+. Riprovo più tardi, oppure scaricalo dalla pagina.	。稍後將重試，或從頁面下載。
+. Scaricala dalla pagina delle release.	。請從版本頁面下載。
+. Tabella delle versioni compatibili: Aiuto › Versioni compatibili.	。相容版本表：說明 › 相容版本。
+/2 senza risposta, riprovo	/2 無響應，正在重試
+/3: router non trovato (	/3：未找到路由器（
+0,1 kHz in CW	CW 下 0.1 kHz
+0.2.2 o precedente	0.2.2 或更早
+1 kHz in fonia	話音下 1 kHz
+: aggiunto ai candidati	：已加入候選
+: avvio…	：正在啟動…
+: c'è un operatore alla radio. Clic qui per togliere il blocco.	：有操作員在電台旁。點擊此處解除阻止。
+: chiusura non riuscita (	：關閉失敗（
+: doppio NAT (davanti c'è un altro router)	：雙重 NAT（前面還有一台路由器）
+: funziona, ma mancano alcune funzioni nuove. Conviene aggiornarlo alla 	：可以工作，但缺少一些新功能。建議更新到 
+: già usata da un altro programma di questo PC, torno alle porte automatiche	：已被這台電腦上的其他程式使用，改回自動連接埠
+: il programma può aprire da solo le porte. IP esterno dichiarato dal router: 	：程式可以自行開啟連接埠。路由器報告的外部 IP： 
+: il router non apre porte, uso la porta del PC 	：路由器不開啟連接埠，改用電腦連接埠 
+: il router non risponde	：路由器無響應
+: il router rifiuta tutte le porte	：路由器拒絕所有連接埠
+: IP condiviso dell'operatore (CGNAT)	：電信業者共享 IP（CGNAT）
+: la porta 	：連接埠 
+: macro vuota (usa il pulsante Macro…)	：巨集為空（使用“巨集…”按鈕）
+: nessun dato della cascata (controlla porta, velocità, indirizzo e che la porta sia impostata come CI-V)	：沒有瀑布圖資料（檢查連接埠、速率、位址，以及連接埠是否設為 CI-V）
+: nessun dato della cascata, la riaccendo	：沒有瀑布圖資料，正在重新啟用
+: nessun file assegnato (usa il pulsante File WAV…)	：未分配檔案（使用“WAV 檔案…”按鈕）
+: nessun router UPnP, porta non aperta	：沒有 UPnP 路由器，連接埠未開啟
+: nessuna in questo momento. Scegli due porte qui sopra (per esempio 47001 e 47002) e inoltrale sul router verso 	：暫時沒有。請在上方選擇兩個連接埠（例如 47001 和 47002），並在路由器中轉送到 
+: nessuna porta aperta dopo 	：未能開啟連接埠，已嘗試 
+: nome non risolto	：無法解析名稱
+: non disponibile con questa radio (o non ancora letto)	：此電台不支援（或尚未讀取）
+: panadapter in rete non ancora disponibile	：網路 panadapter 暫不可用
+: porta 	：連接埠 
+: porta esterna 	：外部連接埠 
+: porta TCP 	：TCP 連接埠 
+: porta UDP 	：UDP 連接埠 
+: propongo le mie porte	：提出我的連接埠
+: provo con 	：正在嘗試 
+: provo una sola porta (le altre sarebbero bloccate allo stesso modo)	：只嘗試一個連接埠（另一個也會以同樣方式被阻止）
+: riconosciuta come 	：識別為 
+: rilascia il PTT e riprova.	：請鬆開 PTT 後重試。
+: ripetitore o nodo mesh in modo router, decoder, router in cascata), 	：路由器模式的中繼器或 mesh 節點、解碼器、串接路由器）， 
+: ripetitore, nodo mesh, decoder o router in cascata), quindi le porte non sono state aperte sul router giusto.	：中繼器、mesh 節點、解碼器或串接路由器），因此連接埠沒有在正確的路由器上開啟。
+: riprovo le porte	：正在重試連接埠
+: router senza UPnP, provo la porta locale 	：路由器不支援 UPnP，嘗試本地連接埠 
+: router senza UPnP, uso la porta del PC 	：路由器不支援 UPnP，使用電腦連接埠 
+: se il client non entra, si passa al ciclo delle porte con il collegamento inverso	：如果用戶端無法進入，我們轉入帶反向連接的連接埠循環
+: serve UPnP, DMZ o un inoltro manuale sul router di questo PC, oppure i due PC sulla stessa rete	：需要在這台電腦的路由器上啟用 UPnP、DMZ 或手動轉送，或兩台電腦在同一網路
+: stesso indirizzo 	：相同位址 
+; le porte IPv6 vanno aperte a mano nel router (firewall IPv6)	；IPv6 連接埠需要在路由器中手動開啟（IPv6 防火牆）
+a cono (mappatura stabile)	錐型（穩定映射）
+Abbina	配對
+Abbina un altro server	配對另一台伺服器
+Abbina un altro server; quelli già abbinati restano nell'elenco	配對另一台伺服器；已配對的仍保留在清單中
+Abbina un nuovo client	配對新用戶端
+Abbinamento	配對
+ABBINAMENTO (una sola volta per server)\nIl server mostra un NUMERO DI 10 CIFRE (es. 482 913 0571), valido 10 minuti e una sola volta: il client lo scrive\ne preme «Abbina». Il numero non contiene l'indirizzo del server: il client lo riceve cifrato (AES-256-GCM) dal\nbroker MQTT, quindi per abbinare serve almeno un broker raggiungibile. Il calcolo della chiave dal numero è\nvolutamente lento (qualche secondo sul client) e cambia ogni 10 minuti: provare tutti i numeri non serve.\nLa finestra mostra il dialogo con i broker MQTT e con il server: ▶ inviato, ◀ ricevuto, ✗ errore, ✓ completato.\n«Copia registro» mette il testo negli appunti.\nSERVER ABBINATI (client): ogni server abbinato resta in un elenco con la sua chiave. Nel riquadro del server della\nfinestra principale si sceglie a quale collegarsi (uno solo per volta: scegliendone un altro il collegamento in\ncorso si chiude); «Abbina nuovo…» aggiunge un server. In Impostazioni › Abbinamento si rinomina o si toglie un\nserver.\nCLIENT ABBINATI (server): anche il server tiene un elenco di client, ognuno con la sua chiave; un abbinamento nuovo\nnon toglie gli altri. Si collega un client per volta: un secondo client trova «server occupato» con il nominativo\ndi chi opera e riprova da solo ogni 30 secondi. In Impostazioni › Abbinamento si rinomina un client o gli si\ntoglie l'accesso (chiave cancellata, scollegato subito se è collegato).\nCODICE FISSO DEL SERVER: opzione delle Impostazioni (disattivata all'installazione). Un codice di 12 cifre che vale\nfinché non lo cambi: chi lo riceve si abbina quando vuole, scrivendolo al posto del numero. Comodo ma meno sicuro\ndel numero temporaneo: dallo solo a persone fidate e cambialo se è circolato troppo. Cambiarlo non toglie\nl'accesso ai client già abbinati.\nINDIRIZZI CIFRATI: l'indirizzo IP del server passa solo cifrato sui broker MQTT (abbinamento e riconnessioni) e\nnei codici di riserva; i nomi dei canali MQTT sono impronte che non rivelano nulla.	配對（每台伺服器只需一次）\n伺服器顯示一個 10 位數字（例如 482 913 0571），10 分鐘內有效且只能使用一次：用戶端輸入它\n並按「配對」。該數字不包含伺服器位址：用戶端會從\nMQTT broker 收到加密（AES-256-GCM）的位址，因此配對至少需要一個可存取的 broker。由數字計算金鑰\n故意很慢（用戶端需幾秒鐘），且每 10 分鐘變化一次：窮舉所有數字沒有意義。\n視窗顯示與 MQTT broker 和伺服器的對話：▶ 已發送，◀ 已接收，✗ 錯誤，✓ 完成。\n「複製日誌」將文字複製到剪貼簿。\n已配對的伺服器（用戶端）：每台已配對的伺服器都儲存在清單中並有自己的金鑰。在主視窗的伺服器欄中\n選擇要連接哪一台（一次一台：選擇另一台會關閉\n當前連接）；「配對新的…」可添加伺服器。在 設置 › 配對 中可重命名或刪除\n伺服器。\n已配對的用戶端（伺服器）：伺服器也有用戶端清單，每個都有自己的金鑰；新的配對\n不會刪除其他用戶端。同一時間只能連接一個用戶端：其他用戶端會收到「伺服器忙」以及正在使用者的呼號，\n並每 30 秒自動重試。在 設置 › 配對 中可重命名用戶端或\n撤銷其存取（刪除金鑰，如已連接則立即斷開）。\n伺服器固定碼：設置中的選項（安裝時關閉）。一個 12 位的碼，在你更改之前\n一直有效：持有者可隨時用它代替數字進行配對。方便，但不如\n臨時數字安全：只交給你信任的人，傳播過廣時請更換。更換它不會撤銷\n已配對用戶端的存取。\n加密位址：伺服器的 IP 位址只以加密形式經過 MQTT broker（配對和重連）以及\n備用碼；MQTT 頻道名稱是不洩露任何訊息的指紋。
+Abbinamento completato. Da ora il collegamento è automatico.	配對完成。從現在起將自動連接。
+Abbinamento completato: il client è stato aggiunto all'elenco. Da ora il collegamento è automatico.	配對完成：用戶端已加入清單。從現在起將自動連接。
+Abbinamento con l'altro PC	與另一台電腦配對
+abbinamento da 	配對來自 
+ABBINAMENTO E REGISTRI	配對與日誌
+Abbinamento in corso…	正在配對…
+Abbinamento non riuscito dopo il ciclo delle porte (vedi il registro).	連接埠循環後配對失敗（見日誌）。
+abbinamento precedente	之前的配對
+Abbina…	配對…
+ACCESSO DAL BROWSER	瀏覽器存取
+ACCESSO DAL BROWSER (SERVER)	瀏覽器存取（伺服器）
+ACCESSO DAL BROWSER (server, dalla 0.3.1)\nImpostazioni › Accesso dal browser: il server serve una pagina HTTPS (porta 8443) per telefono, tablet e PC, senza\ninstallare niente. Si entra con il codice fisso del server: il codice non passa in rete (sfida e risposta).\nLa pagina «Trova il server» (Impostazioni › «Salva la pagina…», da tenere come file sul telefono o sul PC) chiede\nl'indirizzo ai broker MQTT con il codice fisso: arriva cifrato insieme all'impronta del certificato. Prova prima\nla VPN, poi la rete di casa, poi l'IP pubblico. Da fuori casa serve una VPN (Tailscale, WireGuard…) o la porta\naperta sul router; dietro CGNAT solo la VPN. La prima volta il browser avvisa del certificato fatto dal server:\nsi confronta l'impronta e si accetta (iPhone: si installa il certificato come profilo). Il browser compare\nnell'elenco dei client come «Browser»: lì si sceglie se può trasmettere. Un operatore per volta, come sempre.	瀏覽器存取（伺服器，自 0.3.1 起）\n設置 › 瀏覽器存取：伺服器為手機、平板和電腦提供一個 HTTPS 頁面（連接埠 8443），無需\n安裝任何東西。使用伺服器固定碼登錄：該碼不會在網路上傳輸（挑戰-應答）。\n「查找伺服器」頁面（設置 ›「儲存頁面…」，以檔案形式儲存在手機或電腦上）用固定碼向\nMQTT broker 查詢位址：位址以加密形式隨憑證指紋一起返回。它先嘗試\nVPN，然後家庭網路，然後公網 IP。在外面需要 VPN（Tailscale、WireGuard…）或在路由器中\n開啟連接埠；在 CGNAT 後面只能用 VPN。首次存取時瀏覽器會對伺服器生成的憑證發出警告：\n比對指紋後接受（iPhone：將憑證作為描述檔安裝）。瀏覽器會以「瀏覽器」出現在\n用戶端清單中：在那裡選擇它是否可以發射。同一時間只有一個操作員，與往常一樣。
+Accesso dal browser: pagina web HTTPS della stazione (si entra con il codice fisso)	瀏覽器存取：電台的 HTTPS 網頁（使用固定碼登錄）
+accesso rifiutato (nome utente o password): riprovo	存取被拒絕（使用者名稱或密碼）：正在重試
+accesso rifiutato dalla radio (sessione precedente ancora aperta?): mi ricollego	電台拒絕存取（之前的會話仍未關閉？）：正在重新連接
+accesso rifiutato, riprovo come 	存取被拒絕，正在以以下身份重試： 
+accesso riuscito	已授予存取
+Accetta nuovi client con il codice fisso del server	接受使用伺服器固定碼的新用戶端
+AGC: veloce, medio, lento	AGC：快、中、慢
+Aggiorna adesso	立即更新
+AGGIORNAMENTI AUTOMATICI (dalla 0.3.2)\nSe la release è più nuova, il programma scarica il pacchetto adatto a questo PC, ne controlla dimensione e impronta\nSHA-256 e si riavvia nella versione nuova, solo quando non c'è una sessione in corso e non si trasmette: con la\nsessione aperta la versione nuova resta pronta e si installa appena finisce. Il server riparte da solo con le stesse\nimpostazioni; impostazioni, chiavi, abbinamenti e registri non si toccano.\nSi aggiornano da soli: Setup e zip di Windows, tar.gz portatili (Linux, Raspberry Pi, Alpine), AppImage,\nIP-TRX-CTRL.app sul Mac (in Applicazioni o in un'altra cartella scrivibile).\nNON si aggiornano da soli i pacchetti di sistema .deb, .rpm, Arch e Slackware (installati da root in /opt): compare\nsolo la riga della versione nuova; si installa il pacchetto nuovo con lo stesso comando della prima volta.\nCon gli aggiornamenti automatici spenti (Impostazioni › Finestra principale) resta la riga in alto con «Aggiorna\nadesso». La 0.3.0 e la 0.3.1 non si aggiornano da sole: la 0.3.2 si installa a mano una volta.	自動更新（自 0.3.2 起）\n如果版本較新，程式會下載適合這台電腦的安裝套件，檢查大小和 SHA-256\n指紋，並且只在沒有進行中的會話且未發射時才以新版本重新啟動：\n有會話開啟時，新版本準備好等待，會話結束後立即安裝。伺服器會以相同\n設置自動重新啟動；設置、金鑰、配對和日誌保持不變。\n可自動更新：Windows Setup 和 zip、可攜式 tar.gz（Linux、Raspberry Pi、Alpine）、AppImage、\nMac 上的 IP-TRX-CTRL.app（位於“應用程式”或其他可寫資料夾中）。\n不會自動更新：系統套件 .deb、.rpm、Arch 和 Slackware（由 root 安裝在 /opt）：只會\n顯示新版本提示行；新套件用與首次相同的指令安裝。\n關閉自動更新時（設置 › 主視窗）提示行會留在頂部並帶有「立即\n更新」。0.3.0 和 0.3.1 不會自動更新：需要手動安裝一次 0.3.2。
+Aggiornamenti automatici non disponibili su questo PC: 	這台電腦不支援自動更新： 
+Aggiornamenti automatici: scarica e installa da solo la versione nuova e riavvia il programma, solo quando non c'è una sessione in corso e non si trasmette	自動更新：自行下載並安裝新版本，只在沒有進行中的會話且未發射時重新啟動程式
+aggiornamento	更新
+Aggiornamento a 	更新到 
+alcune porte risultavano raggiungibili ma la connessione non è riuscita: controlla il firewall di Windows su entrambi i PC	部分連接埠可以存取但連接失敗：請檢查兩台電腦上的 Windows 防火牆
+All'UPnP non risponde il router che porta a internet ma un altro apparecchio della rete (	響應 UPnP 的不是連接網際網路的路由器，而是網路上的其他設備（
+All'UPnP risponde un altro apparecchio della rete (	網路上的其他設備響應了 UPnP（
+ALSA non disponibile: 	ALSA 不可用： 
+ALSA: formato 8 kHz non accettato da 	ALSA：8 kHz 格式不被接受： 
+ALSA: impossibile aprire 	ALSA：無法開啟 
+Altoparlante (dalla radio)	喇叭（來自電台）
+Altri client e pagine web possono collegarsi in solo ascolto mentre un operatore usa la radio (fino a 8)	在操作員使用電台時，其他用戶端和網頁可以僅收聽方式連接（最多 8 個）
+amministratore	管理員
+Anche con la barra spaziatrice	也可用空格鍵
+Annulla	取消
+Apertura porte sul router…	在路由器中開啟連接埠…
+Apri cartella dati	開啟資料資料夾
+Apri il filtro della radio in CW	CW 下開啟電台濾波器
+Apri la pagina	開啟頁面
+Apri la pagina delle segnalazioni	開啟問題報告頁面
+Apri la porta anche sul router (UPnP): accesso da internet senza VPN	同時在路由器中開啟連接埠（UPnP）：無需 VPN 即可從網際網路存取
+Ascolto F	收聽 F
+Attenuatore: ogni clic passa al valore successivo che la radio accetta, poi spento	衰減器：每次點擊切換到電台接受的下一個值，然後關閉
+Attiva il TCI nel programma della radio (ExpertSDR: Opzioni › TCI, porta 40001 di serie; Thetis: Setup › Network › TCI). Dal TCI arrivano frequenze, modo, split, potenza, S-meter, potenza in uscita e ROS; il PTT «CAT» diventa il PTT TCI. Con l'audio TCI l'audio di ricezione e trasmissione passa dal WebSocket, senza schede né cavi.	在電台程式中啟用 TCI（ExpertSDR：Options › TCI，預設連接埠 40001；Thetis：Setup › Network › TCI）。透過 TCI 獲取頻率、模式、split、功率、S 表、輸出功率和 SWR；PTT「CAT」變為 TCI PTT。使用 TCI 音訊時，收發音訊透過 WebSocket 傳輸，無需音效卡或線材。
+Attiva il VOX: il PTT parte da solo quando parli e si rilascia dopo la tenuta. Resta attivo finché non lo spegni; alla riapertura del programma è spento. Usa la cuffia. Soglia e tenuta in Impostazioni.	啟用 VOX：說話時 PTT 自動開啟，保持時間後釋放。在你關閉前一直有效；重新開啟程式時為關閉狀態。請使用耳機。閾值和保持時間在設置中。
+Attiva UPnP almeno su uno dei due router (meglio su tutti e due), controlla che il server sia acceso, poi riavvia il programma. Ogni giro è scritto nel registro sessioni.log (Impostazioni › Apri cartella dati). Guida: Aiuto › Porte e collegamento.	請在兩台路由器中至少一台上啟用 UPnP（最好兩台都啟用），確認伺服器已開啟，然後重新啟動程式。每一輪都會寫入日誌 sessioni.log（設置 › 開啟資料資料夾）。指南：說明 › 連接埠與連接。
+attivo	已啟用
+Attivo sulla porta 	已在連接埠上啟用 
+AUDIO\nSempre 8 kHz, 16 bit mono, cifrato AES-256-GCM.	音訊\n始終為 8 kHz、16 位元單聲道，使用 AES-256-GCM 加密。
+Audio (TCP e UDP)	音訊（TCP 和 UDP）
+Audio dal client · verso la radio	來自用戶端的音訊 · 發往電台
+Audio dal programma (il programma lo usa come USCITA)	來自程式的音訊（程式將其用作輸出）
+Audio della radio via TCI (niente schede audio né cavi virtuali sul server)	透過 TCI 的電台音訊（伺服器無需音效卡或虛擬線材）
+Audio della radio · verso il client	電台音訊 · 發往用戶端
+AUDIO OPUS (dalla 0.3.6)\nTra due programmi 0.3.6 o successivi l'audio viaggia compresso con Opus (16 kbit/s, voce a 8 kHz) invece che PCM:\nmeno banda, correzione degli errori (FEC) e riempimento dei buchi quando un pacchetto si perde. Con versioni\nprecedenti e con la pagina web resta PCM a 8 kHz; non c'è niente da impostare.	OPUS 音訊（自 0.3.6 起）\n在兩個 0.3.6 或更新版本的程式之間，音訊使用 Opus 壓縮（16 kbit/s，8 kHz 語音）代替 PCM：\n頻寬更小，有糾錯（FEC），丟包時可填補空隙。與較舊\n版本及網頁之間仍為 8 kHz PCM；無需設置。
+Audio verso il programma (il programma lo usa come INGRESSO)	發往程式的音訊（程式將其用作輸入）
+AUDIO · 8 kHz, 16 bit mono · modalità condivisa	音訊 · 8 kHz，16 位元單聲道 · 共享模式
+automatico	自動
+Avvio…	正在啟動…
+Avviso da ROS	SWR 警告
+BANDE, PASSO E MEMORIE (dalla 0.3.0)\nBande da 160 m a 70 cm: un clic porta all'ultima frequenza usata su quella banda. Passo di sintonia da 1 Hz a\n25 kHz con ◀ ▶ (anche la rotella sopra i pulsanti). Memorie: «Salva…» le mette in questo PC oppure sul server,\ncomuni a tutti i client; «Vai» (o doppio clic) le richiama.	波段、步進和記憶（自 0.3.0 起）\n波段從 160 m 到 70 cm：點擊一次即回到該波段上次使用的頻率。調諧步進從 1 Hz 到\n25 kHz，使用 ◀ ▶（在按鈕上滾動滑鼠滾輪也可）。記憶：「儲存…」將其存到這台電腦或伺服器上，\n伺服器上的由所有用戶端共享；「轉到」（或雙擊）調出。
+Benvenuto in IP-TRX-CTRL	歡迎使用 IP-TRX-CTRL
+Blocco da ROS	SWR 鎖定
+Blu	藍色
+blu	藍色
+Boost oltre soglia %	超過閾值的增益 %
+Brevi note tra chi opera e chi ascolta (anche dalla pagina web): «sono sui 40 m in FT8 fino alle 16:30», «dopo il net posso prenderla io?». Restano sul server per un'ora.	工作者與收聽者之間的簡短便條（網頁也可用）：「我在 40 m FT8 到 16:30」，「這輪結束後我能接手嗎？」。便條在伺服器上保留一小時。
+Broker MQTT (uno per riga, host:porta)	MQTT broker（每行一個，host:port）
+c'è un operatore alla radio (trasmissione remota bloccata ancora 	有操作員在電台旁（遠程發射仍被阻止，時長 
+C'è una sessione in corso: aggiornando, il programma si riavvia e il collegamento si interrompe per qualche secondo. Aggiorno adesso?	會話進行中：更新時程式會重新啟動，連接會中斷幾秒。現在更新嗎？
+Cambia codice	更換碼
+cambio scheda…	更換音效卡…
+Cartella	指南
+CAT (keyer della radio, send_morse)	CAT（電台內建電鍵器，send_morse）
+CAT del server non disponibile	伺服器 CAT 不可用
+CAT non risponde: 	CAT 無響應： 
+CAT ok · rigctld	CAT 正常 · rigctld
+CAT ok · TCI	CAT 正常 · TCI
+CAT VIA TCI (ExpertSDR, Thetis e altri SDR)\nImpostazioni › Radio (server) › Collegamento CAT: «TCI», con indirizzo e porta del programma della radio (di serie\n127.0.0.1 e 40001). Frequenze, modo, split, potenza, S-meter, potenza in uscita e ROS arrivano dal TCI; il PTT\n«CAT» diventa il PTT TCI e il testo CW parte con il keyer del programma della radio. Con «Audio della radio via\nTCI» anche l'audio di ricezione e trasmissione passa dal TCI: niente schede audio né cavi virtuali sul server.\nI programmi digitali del client funzionano come con Hamlib. Il pitch CW non arriva dal TCI: va regolato uguale\nnel programma e nella radio.\nFonti usate per il protocollo (confrontate tra loro; dove non concordano il programma legge i dati di ogni blocco):\n- Hamlib TCI Audio Sidechannel Protocol: intestazione audio di 64 byte, formati, TX_CHRONO\n  https://raw.githubusercontent.com/jfrancis42/hamlib-tci-sidecar/HEAD/PROTOCOL.md\n- JTDX, interfaccia TCI: tipi di flusso e comandi vfo, modulation, trx, split_enable, drive\n  https://deepwiki.com/jtdx-project/jtdx/4.1-tci-transceiver-interface\n- PE5JW, panoramica del protocollo TCI: comandi audio, sensori (rx_smeter, tx_sensors) e differenze tra programmi\n  https://github.com/pe5jw/tci-protocol-overview	透過 TCI 的 CAT（ExpertSDR、Thetis 及其他 SDR）\n設置 › 電台（伺服器） › CAT 連接：「TCI」，填寫電台程式的位址和連接埠（預設\n127.0.0.1 和 40001）。透過 TCI 獲取頻率、模式、split、功率、S 表、輸出功率和 SWR；PTT\n「CAT」變為 TCI PTT，CW 文字由電台程式的電鍵器發出。啟用「透過 TCI 的電台\n音訊」時，收發音訊也經由 TCI：伺服器無需音效卡或虛擬線材。\n用戶端的數字程式與使用 Hamlib 時一樣工作。CW 音調不透過 TCI 傳送：請在程式和\n電台中設為相同。\n協議來源（相互比對；不一致之處，程式會讀取每個資料塊中的資料）：\n- Hamlib TCI Audio Sidechannel Protocol：64 位元元組音訊頭、格式、TX_CHRONO\n  https://raw.githubusercontent.com/jfrancis42/hamlib-tci-sidecar/HEAD/PROTOCOL.md\n- JTDX，TCI 介面：流類型以及指令 vfo、modulation、trx、split_enable、drive\n  https://deepwiki.com/jtdx-project/jtdx/4.1-tci-transceiver-interface\n- PE5JW，TCI 協議概覽：音訊指令、傳感器（rx_smeter、tx_sensors）及各程式差異\n  https://github.com/pe5jw/tci-protocol-overview
+CAVI creato il cavo virtuale 	線材 已建立虛擬線材 
+cavi IP-TRX-CTRL RX (il programma ascolta da «Monitor of IP-TRX-CTRL RX») e TX (il programma trasmette su «IP-TRX-CTRL TX»)	線材 IP-TRX-CTRL RX（程式從「Monitor of IP-TRX-CTRL RX」收聽）和 TX（程式在「IP-TRX-CTRL TX」上發射）
+CAVI pactl non disponibile: 	線材 pactl 不可用： 
+Cerco il server…	正在查找伺服器…
+CGNAT o doppio NAT	CGNAT 或雙重 NAT
+Chi ascolta sente anche l'operatore che trasmette (utile per i net; non nei modi dati e in CW)	收聽者也能聽到正在發射的操作員（適合輪流通聯；數字模式和 CW 下不適用）
+Chiaro	淺色
+chiaro	淺色
+Chiedi al router di aprire le porte IPv6 con PCP (RFC 6887)	請求路由器透過 PCP 開啟 IPv6 連接埠（RFC 6887）
+Chiudi	關閉
+Chiudi le Impostazioni: si apre la finestra con il numero di abbinamento per il nuovo client. I client già abbinati restano.	關閉設置：將開啟新用戶端的配對數字視窗。已配對的用戶端保留。
+Chiudi le Impostazioni: si apre la finestra per il numero del nuovo server.	關閉設置：將開啟新伺服器的數字視窗。
+Ci sono altre schede di rete attive (	還有其他活動的網卡（
+Ciclo delle porte: giro 	連接埠循環：輪次 
+Classico	經典
+Clic = sintonia sul punto · rotella = un passo di sintonia · linea rossa = frequenza di ricezione, fascia chiara = filtro	點擊 = 調諧到該處 · 滾輪 = 一個調諧步進 · 紅線 = 接收頻率，淺色帶 = 濾波器
+Clic su un segnale nel campo del pitch = pitch su quel segnale · fuori dal pitch = finestra di decodifica in più · F1..F8 mandano le macro CW anche da questa scheda	點擊音調區域內的訊號 = 將音調對準該訊號 · 音調外 = 額外解碼視窗 · F1..F8 在此分頁也可發送 CW 巨集
+CLIENT\ncomando la radio da remoto	用戶端\n我遠程控制電台
+CLIENT (OPERATORE REMOTO)	用戶端（遠程操作員）
+Client (operatore remoto)	用戶端（遠程操作員）
+Client abbinati (ognuno con la sua chiave; si collega uno per volta, gli altri trovano il server occupato)	已配對的用戶端（各有金鑰；同一時間只連接一個，其他會看到伺服器忙）
+CLIENT DIRETTO\nradio in rete (Icom, Kenwood), senza server	直連用戶端\n網路上的電台（Icom、Kenwood），無伺服器
+Client diretto (radio Icom o Kenwood in rete, senza server)	直連用戶端（網路上的 Icom 或 Kenwood 電台，無伺服器）
+Client diretto: dopo il riavvio apri le Impostazioni e scrivi indirizzo, utente e password della radio Icom nel riquadro «Radio Icom in rete».	直連用戶端：重新啟動後開啟設置，在「網路上的 Icom 電台」欄中輸入 Icom 電台的位址、使用者名稱和密碼。
+codice 	碼 
+Codice accettato, mi collego…	碼已接受，正在連接…
+Codice di abbinamento errato.	配對碼錯誤。
+Codice di riserva: il punto d'incontro non risponde, dettalo al client	備用碼：匯合點無響應，請讀給用戶端
+codice fisso	固定碼
+Codice fisso del server, sempre valido: 	伺服器固定碼，始終有效： 
+Codice non valido: controlla di averlo scritto bene.	碼無效：請確認輸入正確。
+Codice sbagliato.	碼錯誤。
+Collegamento	連接
+collegamento a 	連接到 
+Collegamento CAT	CAT 連接
+collegamento chiuso durante lo scambio	交換過程中連接已關閉
+collegamento diretto	直接連接
+Collegamento diretto IPv6 quando entrambi i PC hanno IPv6 (passa anche il CGNAT)	兩台電腦都有 IPv6 時使用 IPv6 直連（也可穿過 CGNAT）
+Collegamento interrotto, riconnessione…	連接丟失，正在重新連接…
+Collegato	已連接
+collegato a 	已連接到 
+collegato al TS-890S 	已連接到 TS-890S 
+Collegato alla radio (diretto)	已連接到電台（直連）
+Collegato da	已連接，來自
+Colori	顏色
+COMANDI DELLA RADIO (dalla 0.3.0)\nNR, NB, NOTCH (notch automatico ANF), COMP (compressore della radio): acceso/spento. ATT e PRE: ogni clic passa al\nvalore successivo che la radio accetta, poi spento. AGC: veloce, medio, lento. SQL: squelch 0-100 %. Strumenti\nALC e Po accanto al ROS. Sono comandi standard di Hamlib: un pulsante grigio = la radio non lo fornisce.\nCon il CAT via TCI funzionano NR, NB, NOTCH e SQL.	電台指令（自 0.3.0 起）\nNR、NB、NOTCH（自動陷波 ANF）、COMP（電台壓縮器）：開/關。ATT 和 PRE：每次點擊切換到\n電台接受的下一個值，然後關閉。AGC：快、中、慢。SQL：靜噪 0-100 %。表頭\nALC 和 Po 位於 SWR 旁。這些是標準 Hamlib 指令：按鈕灰色 = 電台不支援。\n透過 TCI 的 CAT 下 NR、NB、NOTCH 和 SQL 可用。
+Comandi della radio (NR, NB, Notch, ATT, preamplificatore, AGC, compressore, squelch)	電台指令（NR、NB、陷波、ATT、前置放大、AGC、壓縮器、靜噪）
+Comando non riuscito: 	指令失敗： 
+Compressore 	壓縮器 
+Compressore del microfono della radio (COMP)	電台麥克風壓縮器（COMP）
+Compressore del microfono della radio (Hamlib COMP)	電台麥克風壓縮器（Hamlib COMP）
+Compressore off	壓縮器關閉
+Con IPv6 non c'è NAT: il server ascolta anche sul suo indirizzo IPv6 con le stesse porte e il client prova prima quello. Se il router non ha PCP, le due porte vanno permesse nel firewall IPv6 del router per questo PC; altrimenti si resta su IPv4 senza perdere tempo.	IPv6 沒有 NAT：伺服器也在其 IPv6 位址上以相同連接埠監聽，用戶端會先嘗試它。如果路由器沒有 PCP，必須在路由器的 IPv6 防火牆中為這台電腦放行這兩個連接埠；否則會繼續使用 IPv4，不浪費時間。
+Conferma di amministratore annullata: la regola del firewall non è stata aggiunta.	管理員確認已取消：未添加防火牆規則。
+connessione rifiutata (nessun programma in ascolto su quella porta)	連接被拒絕（該連接埠上沒有程式在監聽）
+Connetti	連接
+Consenti nel firewall di Windows	在 Windows 防火牆中允許
+Continua	繼續
+Contrasto	對比度
+Controlla se su GitHub c'è una versione nuova (all'avvio e ogni 6 ore)	在 GitHub 上檢查是否有新版本（啟動時及每 6 小時）
+Controllo (TCP)	控制（TCP）
+Copia codice	複製碼
+Copia l'elenco	複製清單
+Copia nominativo	複製呼號
+Copia numero	複製數字
+Copia registro	複製日誌
+Corrispondente	對方
+Cosa è successo, quando, cosa ti aspettavi (facoltativo)	發生了什麼、何時、你期望的結果（可選）
+CTS (contatto con RTS)	CTS（與 RTS 接通）
+CW KEYER · 8 macro di testo	CW 電鍵 · 8 個文字巨集
+CW non trasmesso: 	CW 未發送： 
+CW · cascata e decodifica	CW · 瀑布圖與解碼
+Da fuori casa questo server non è raggiungibile	此伺服器在家庭以外無法存取
+Dal browser di telefono, tablet o PC, senza installare niente. La pagina «Trova il server» (si salva qui sotto e si tiene come file) chiede l'indirizzo ai broker MQTT con il codice fisso: arriva cifrato. Da fuori casa il browser raggiunge il server con una VPN (Tailscale, WireGuard…) o con la porta aperta sul router; dietro CGNAT solo con la VPN. La prima volta il browser avvisa del certificato: si confronta l'impronta e si accetta. Sulla rete di casa la pagina si scarica anche da https://<indirizzo del server>:<porta>/trova-server.html.	在手機、平板或電腦的瀏覽器中使用，無需安裝任何東西。「查找伺服器」頁面（在下方儲存並以檔案形式保留）用固定碼向 MQTT broker 查詢位址：位址以加密形式返回。在外面，瀏覽器透過 VPN（Tailscale、WireGuard…）或路由器中開啟的連接埠存取伺服器；在 CGNAT 後面只能用 VPN。首次存取時瀏覽器會對憑證發出警告：比對指紋後接受。在家庭網路中也可從 https://<伺服器位址>:<連接埠>/trova-server.html 下載該頁面。
+dal client	來自用戶端
+dal server	來自伺服器
+Dalla pagina web non si scambiano i ruoli.	無法在網頁上交換角色。
+dBFS · tenuta	dBFS · 保持
+DCD (contatto con DTR)	DCD（與 DTR 接通）
+Decodifica	解碼
+Decodifica · 	解碼 · 
+DeepCW (rete neurale)	DeepCW（神經網路）
+DeepCW non disponibile: 	DeepCW 不可用： 
+DeepCW: rete neurale (modello di deepcw-engine, basato su DeepCW di VE3NEA), legge il CW anche sotto il rumore; la larghezza diventa il campo della sintonia fine automatica. Classico: il decodificatore a soglia delle versioni precedenti (usa velocità e soglia).	DeepCW：神經網路（來自 deepcw-engine 的模型，基於 VE3NEA 的 DeepCW），即使在噪聲之下也能讀取 CW；寬度即為自動微調的範圍。經典：以前版本的閾值解碼器（使用速度和閾值）。
+del server	伺服器
+Destinazione: radio remota, tramite il server (come in locale)	目標：遠程電台，經由伺服器（與本地相同）
+Detta questo numero a chi usa il client. Vale 10 minuti e una sola volta; non contiene l'indirizzo del server, che il client riceve cifrato. Dopo l'abbinamento chiavi, porte e riconnessioni sono automatiche.	把這個數字讀給使用用戶端的人。它 10 分鐘內有效且只能使用一次；不包含伺服器位址，用戶端會收到加密的位址。配對後，金鑰、連接埠和重連都會自動進行。
+DIALOGO CON IL SERVER MQTT	與 MQTT 伺服器的對話
+Dichiaro che userò il programma per attività radioamatoriale, nel rispetto della mia licenza.	我聲明按照我的執照將本程式用於業餘無線電活動。
+DIGITALE 	數字 
+DIGITALE audio avviato con pacat/parec	數字音訊已透過 pacat/parec 啟動
+DIGITALE audio avviato: 	數字音訊啟動： 
+DIRETTO	直連
+disattivato	已停用
+Disattivi la protezione ROS? Con il ROS alto la radio continuerà a trasmettere e lo stadio finale potrebbe danneggiarsi.	要關閉 SWR 保護嗎？SWR 過高時電台仍會繼續發射，末級可能損壞。
+Display X11 non raggiungibile	無法存取 X11 顯示
+Dispositivo MIDI	MIDI 設備
+dopo 	之後 
+dove	其中
+DSR (contatto con DTR)	DSR（與 DTR 接通）
+Elimina	刪除
+Elimino la memoria «	正在刪除記憶«
+errore di rete 	網路錯誤 
+Errore di rete: 	網路錯誤： 
+ERRORI E REGISTRI\nImpostazioni › «Apri cartella dati»: errori.log (errori imprevisti) e sessioni.log (collegamenti e abbinamento).\nWindows: %APPDATA%\IP-TRX-CTRL · Linux, Raspberry Pi e macOS: ~/.config/IP-TRX-CTRL	錯誤與日誌\n設置 ›「開啟資料資料夾」：errori.log（意外錯誤）和 sessioni.log（連接與配對）。\nWindows：%APPDATA%\IP-TRX-CTRL · Linux、Raspberry Pi 和 macOS：~/.config/IP-TRX-CTRL
+es. 482 913 0571  oppure  4829 1305 7712	例如 482 913 0571  或  4829 1305 7712
+Esporta ADIF…	匯出 ADIF…
+Esporta chiavi e registro per le autorità	為主管部門匯出金鑰和日誌
+Esporta chiavi per le autorità	為主管部門匯出金鑰
+Esporta il registro (ADIF)	匯出電台日誌（ADIF）
+Fatto: il firewall di Windows ora consente le connessioni in arrivo a IP-TRX-CTRL su tutte le reti.	完成：Windows 防火牆現在在所有網路上允許到 IP-TRX-CTRL 的傳入連接。
+File esportato. Conservalo in un luogo sicuro: chi lo possiede può decifrare il traffico.	檔案已匯出。請妥善保管：持有者可以解密通信。
+File WAV	WAV 檔案
+File WAV…	WAV 檔案…
+filtrata: escono solo le porte 	已過濾：只放行這些連接埠： 
+filtrata: non esce nessuna delle porte provate	已過濾：測試的連接埠都無法出站
+filtro	濾波器
+Filtro radio: 	電台濾波器： 
+Filtro radio: —	電台濾波器：—
+FINESTRA PRINCIPALE	主視窗
+FINESTRA PRINCIPALE (dalla 0.3.0)\nPiù piccola: tre colonne in alto (radio · strumenti e PTT · l'altro PC), panadapter se attivo, schede in basso\n(Keyer, CW in modo CW, Audio, Collegamento). Reti, metodo PTT e schede audio del server sono riquadri richiudibili.\nBande, passo, comandi della radio, memorie, ALC, panadapter e controllo della versione nuova si nascondono da\nImpostazioni › Finestra principale.	主視窗（自 0.3.0 起）\n更緊湊：上方三列（電台 · 表頭和 PTT · 另一台電腦），啟用時顯示 panadapter，下方分頁\n（電鍵、CW 模式下的 CW、音訊、連接）。網路、PTT 方式和伺服器音效卡為可折疊欄。\n波段、步進、電台指令、記憶、ALC、panadapter 和新版本檢查可在\n設置 › 主視窗 中隱藏。
+FIREWALL regola non aggiunta (codice 	未添加防火牆規則（代碼 
+frequenza	頻率
+Frequenza della radio non disponibile: la memoria si salva con la radio collegata.	無法獲取電台頻率：記憶需在電台連接時儲存。
+Frequenza fuori dal campo dello scopio della radio	頻率超出電台螢幕範圍
+FUNZIONI DELLA 0.3.7 (prese da remoteAudio, PiRO, rustyrig, rigcontrol e CAESAR)\n- VOX (client): pulsante «VOX» accanto al PTT. Il PTT parte da solo quando parli e si rilascia dopo la tenuta.\n  Si accende solo con il pulsante ed è spento a ogni avvio. Soglia e tenuta in Impostazioni › VOX, squelch\n  vocale e registrazione. Serve la cuffia.\n- NR neurale (client): scheda Audio › «NR neurale». Rete neurale HamNoise (di e04, la stessa di PiRO) addestrata\n  su segnali HF, con un modello per la fonia (SSB, AM, FM) e uno per il CW; nei modi dati non agisce. Il valore\n  25-100 % dice quanto filtrare: con segnali deboli un valore più basso lascia passare più segnale. ~60 ms di ritardo.\n- Squelch vocale (client): scheda Audio › «Squelch vocale». In SSB, AM e FM toglie il fruscio tra un intervento e\n  l'altro: apre quando riconosce una voce, non con portanti, toni CW o scariche. Nessuna soglia da regolare.\n- Registrazione: scheda Audio › «● Registra» salva un WAV (8 kHz) con ricezione e trasmissione nella cartella\n  «registrazioni»; con l'opzione «Registra l'audio di ogni QSO» parte da sola quando scrivi un nominativo nel\n  Registro e si chiude con «Registra», con il nominativo nel nome del file.\n- Note: scheda «Note». Brevi messaggi tra chi opera e chi ascolta, anche dalla pagina web; restano un'ora.\n- Ascolto della trasmissione: chi è in solo ascolto sente anche l'operatore quando trasmette (net); si toglie in\n  Impostazioni › Sicurezza in trasmissione (server). Non nei modi dati e in CW.\n- Bitrate Opus: da 8 a 32 kbit/s in Impostazioni (16 di serie).\n- IPv6 diretto: se server e client hanno IPv6 pubblico il client prova prima IPv6 (niente NAT, passa il CGNAT).\n  Il server chiede al router con PCP di lasciar passare le sue porte; senza PCP vanno permesse a mano nel firewall\n  IPv6 del router. Se IPv6 non risponde si resta su IPv4.\n- Server senza finestra: «IP-TRX-CTRL --senza-finestra» avvia il server con le impostazioni salvate (Raspberry Pi\n  senza schermo). Con il pacchetto .deb: sudo systemctl enable --now ip-trx-ctrl-server@NOMEUTENTE\n- WinKeyer per i programmi di log (client): Impostazioni › WinKeyer. N1MM, DXLog, TR4W, Win-Test, QLog vedono un\n  WinKeyer e il loro CW parte dalla radio. Windows: coppia di porte com0com; Linux e Mac: porta «virtuale».	0.3.7 的功能（來自 remoteAudio、PiRO、rustyrig、rigcontrol 和 CAESAR）\n- VOX（用戶端）：PTT 旁的「VOX」按鈕。說話時 PTT 自動開啟，保持時間後釋放。\n  只能用按鈕開啟，每次啟動時為關閉狀態。閾值和保持時間在 設置 › VOX、語音\n  靜噪與錄音。需要耳機。\n- 神經 NR（用戶端）：音訊分頁 ›「神經 NR」。神經網路 HamNoise（來自 e04，與 PiRO 相同）\n  以 HF 訊號訓練，話音（SSB、AM、FM）和 CW 各有一個模型；數字模式下不起作用。數值\n  25-100 % 表示過濾程度：訊號弱時數值越低保留的訊號越多。約 60 ms 延遲。\n- 語音靜噪（用戶端）：音訊分頁 ›「語音靜噪」。在 SSB、AM 和 FM 下去除兩次發射之間的噪聲：\n  識別到人聲時開啟，不會因載波、CW 音調或噪聲開啟。無需設置閾值。\n- 錄音：音訊分頁 ›「● 錄音」將收發音訊儲存為 WAV（8 kHz），存於資料夾\n  「registrazioni」；啟用「錄制每個 QSO 的音訊」後，在日誌本中輸入呼號時自動開始，\n  按「記入日誌」時停止，檔案名中含呼號。\n- 便條：「便條」分頁。工作者與收聽者之間的簡短消息，網頁也可用；保留一小時。\n- 發射監聽：僅收聽者也能在操作員發射時聽到其聲音（輪流通聯）；可在\n  設置 › 發射安全（伺服器） 中關閉。數字模式和 CW 下不適用。\n- Opus 位元率：設置中 8 到 32 kbit/s（預設 16）。\n- IPv6 直連：如果伺服器和用戶端都有公網 IPv6，用戶端會先嘗試 IPv6（無 NAT，可穿過 CGNAT）。\n  伺服器透過 PCP 請求路由器放行其連接埠；沒有 PCP 時需要在路由器的\n  IPv6 防火牆中手動放行。如果 IPv6 無響應，則繼續使用 IPv4。\n- 無視窗伺服器：「IP-TRX-CTRL --senza-finestra」以儲存的設置啟動伺服器（無螢幕的 Raspberry Pi）。\n  使用 .deb 套件時：sudo systemctl enable --now ip-trx-ctrl-server@使用者名稱\n- 供日誌程式使用的 WinKeyer（用戶端）：設置 › WinKeyer。N1MM、DXLog、TR4W、Win-Test、QLog 會看到\n  一個 WinKeyer，它們的 CW 由電台發出。Windows：com0com 連接埠對；Linux 和 Mac：「虛擬」連接埠。
+Genero un codice fisso nuovo? Quello attuale smette subito di valere; i client già abbinati restano.	要生成新的固定碼嗎？當前碼將立即失效；已配對的用戶端保留。
+Giù di un passo (anche la rotella sul pulsante)	下降一步（也可在按鈕上滾動滑鼠滾輪）
+Guadagno TX della radio	電台 TX 增益
+Hamlib (porta seriale o rete)	Hamlib（序列埠或網路）
+Hamlib non incluso: imposta il percorso di rigctld.exe nelle Impostazioni.	未包含 Hamlib：請在設置中指定 rigctld.exe 的路徑。
+Hamlib non trovato: installalo con «brew install hamlib» oppure imposta il percorso di rigctld.	未找到 Hamlib：請用「brew install hamlib」安裝，或指定 rigctld 的路徑。
+Ho capito	明白了
+I client che si abbinano con il codice fisso partono in solo ascolto	使用固定碼配對的用戶端以僅收聽開始
+i VFO	VFO
+Icom in rete · 	網路上的 Icom · 
+Icom in rete: attendo il collegamento alla radio	網路上的 Icom：正在等待與電台連接
+ICOM LAN la radio risponde all'indirizzo CI-V 	ICOM LAN 電台在 CI-V 位址上響應 
+Icom LAN · audio della radio	Icom LAN · 電台音訊
+Il browser parte in solo ascolto (poi si abilita nell'elenco dei client)	瀏覽器以僅收聽開始（之後可在用戶端清單中啟用）
+Il CAT passa dal TCI: il panadapter usa il flusso IQ del programma della radio (ExpertSDR, Thetis…), senza altre impostazioni.	CAT 經由 TCI：panadapter 使用電台程式（ExpertSDR、Thetis…）的 IQ 流，無需其他設置。
+il client	用戶端
+Il client funziona lo stesso se il server ha le porte aperte; senza UPnP però non può proporre le sue porte quando quelle del server non bastano.\n\n	如果伺服器有開放連接埠，用戶端照樣可用；但沒有 UPnP 時，伺服器連接埠不可用時用戶端無法提出自己的連接埠。\n\n
+Il client ha cambiato le schede audio: ingresso «	用戶端更換了音效卡：輸入«
+Il client le propone al server per il collegamento inverso (il server si collega a questo PC).	用戶端將其提供給伺服器用於反向連接（伺服器連接到這台電腦）。
+il codice di abbinamento non corrisponde	配對碼不一致
+Il codice fisso (12 cifre) vale finché non lo cambi o non disattivi l'opzione: chi lo riceve si abbina quando vuole, anche dopo giorni, e poi entra nell'elenco dei client. È comodo ma meno sicuro del numero temporaneo: chi lo scopre può abbinarsi. Dallo solo a persone fidate, cambialo se è circolato troppo e togli dall'elenco i client che non devono più entrare. Cambiare il codice non toglie l'accesso ai client già abbinati.	固定碼（12 位）在你更改或關閉該選項之前一直有效：持有者可隨時配對，即使幾天之後，然後進入用戶端清單。方便，但不如臨時數字安全：任何得到它的人都能配對。只交給你信任的人，傳播過廣時更換，並從清單中刪除不應再進入的用戶端。更換碼不會撤銷已配對用戶端的存取。
+Il comando non è partito.	指令未啟動。
+Il controllo legge la pagina pubblica delle release (api.github.com) e scarica il pacchetto da GitHub, senza account: GitHub vede l'indirizzo IP di chi chiede, come per qualunque pagina web. Nient'altro viene mandato. Impostazioni, chiavi e abbinamenti non si toccano.	檢查會讀取公開的版本頁面（api.github.com）並從 GitHub 下載安裝套件，無需帳號：GitHub 會看到請求者的 IP 位址，與存取任何網頁一樣。不會發送其他任何內容。設置、金鑰和配對保持不變。
+Il dettaglio è nel registro sessioni.log (Impostazioni › Apri cartella dati). Guida: Aiuto › Porte e collegamento.	詳情見日誌 sessioni.log（設置 › 開啟資料資料夾）。指南：說明 › 連接埠與連接。
+Il firewall non ha accettato la regola: prova da Sicurezza di Windows › Firewall e protezione rete › Consenti app attraverso il firewall.	防火牆未接受該規則：請嘗試 Windows 安全中心 › 防火牆和網路保護 › 允許應用透過防火牆。
+Il LED verde «UPnP» in alto lampeggia finché il router continua a rispondere (controllo ogni 60 secondi).	只要路由器有響應，頂部的綠色「UPnP」指示燈就會閃爍（每 60 秒檢查一次）。
+Il manipolatore è su questo PC e manda al server i tempi del tasto, come il tasto verticale sulla seriale: il server li ripete con il ritardo fisso impostato qui sopra. Con il tasto in modo tastiera i tasti Ctrl non servono ad altro in questa finestra. Anche nella pagina web funzionano il modo tastiera e il MIDI (Chrome, Edge).	電鍵在這台電腦上，將按鍵時間發送給伺服器，就像序列埠上的手鍵：伺服器以上方設置的固定延遲重放。電鍵處於鍵盤模式時，Ctrl 鍵在此視窗中不做其他用途。網頁上鍵盤模式和 MIDI 也可用（Chrome、Edge）。
+Il mio locatore	我的網格
+Il numero è scaduto (vale 10 minuti): premi Riprova per averne uno nuovo.	數字已過期（有效期 10 分鐘）：按「重試」獲取新數字。
+Il peer ha rifiutato lo scambio dei ruoli.	對方拒絕了角色交換。
+Il programma continua a riprovare da solo. Intanto puoi chiedere a chi sta al server il codice di riserva.	程式會繼續自動嘗試。在此期間，你可以向伺服器旁的人索取備用碼。
+Il programma ha tolto il PTT	程式已釋放 PTT
+Il programma si riavvia con il nuovo ruolo.	程式將以新角色重新啟動。
+Il rapporto raccoglie versione, sistema, impostazioni principali (senza chiavi né codici) e gli ultimi registri errori.log e sessioni.log. Gli indirizzi IP pubblici diventano [IP-1], [IP-2]…; restano solo gli indirizzi di rete locale. Prima di allegarlo puoi aprirlo e leggerlo.	報告會收集版本、系統、主要設置（不含金鑰或碼）以及最近的日誌 errori.log 和 sessioni.log。公網 IP 位址會替換為 [IP-1]、[IP-2]…；只保留區域網路位址。附加之前你可以開啟閱讀。
+Il registro si apre con il pulsante «Registro» in alto. Frequenza, banda, modo e orari si prendono dalla radio; il file ADIF esportato va bene per LoTW, QRZ e Club Log. Porta 2237 = quella di WSJT-X: se WSJT-X è aperto sullo stesso PC, nel programma di log aggiungi una seconda porta o usa l'inoltro (multicast 224.0.0.1).	點擊頂部的「日誌本」按鈕開啟日誌本。頻率、波段、模式和時間取自電台；匯出的 ADIF 檔案適用於 LoTW、QRZ 和 Club Log。連接埠 2237 = WSJT-X 使用的連接埠：如果同一台電腦上開著 WSJT-X，請在日誌程式中添加另一個連接埠或使用轉送（多播 224.0.0.1）。
+Il registro viene salvato anche nel log delle sessioni.	日誌本也會儲存到會話日誌中。
+Il registro è il file registro.adi nella cartella dei dati del programma.	日誌本是程式資料資料夾中的 registro.adi 檔案。
+Il ROS ha raggiunto 	SWR 達到 
+il router del server non accetta altre porte	伺服器的路由器不再接受連接埠
+Il router di questo PC non risponde con UPnP, quindi le porte non sono state aperte.	這台電腦的路由器不響應 UPnP，因此連接埠未開啟。
+il router di questo PC non risponde con UPnP: uso porte del PC, che funzionano solo con DMZ o inoltro manuale. Per inoltrarle a mano scegli due porte fisse in Impostazioni › PORTE APERTE SUL ROUTER	這台電腦的路由器不響應 UPnP：改用電腦連接埠，只在 DMZ 或手動轉送下可用。要手動轉送，請在 設置 › 路由器中開放的連接埠 中選擇兩個固定連接埠
+Il router ha accettato le porte con UPnP, ma da internet non si entra	路由器已透過 UPnP 接受連接埠，但無法從網際網路進入
+il router non ha aperto la nuova porta audio (	路由器未開啟新的音訊連接埠（
+il router non ha aperto porte raggiungibili da internet (	路由器未開啟任何可從網際網路存取的連接埠（
+il router non può aprire la porta (in uso o politica)	路由器無法開啟該連接埠（已占用或策略限制）
+il router non risponde a PCP	路由器不響應 PCP
+il router non risponde con UPnP (	路由器不響應 UPnP（
+il router non risponde più a UPnP: ricomincio la ricerca	路由器不再響應 UPnP：重新開始搜索
+il router rifiuta le porte con 	路由器拒絕連接埠，方式 
+Il router risponde con 	路由器響應： 
+il server	伺服器
+Il server ha tolto il PTT	伺服器已釋放 PTT
+Il server le usa al posto delle porte automatiche, che cambiano a ogni avvio.	伺服器將用它們代替每次啟動都會變化的自動連接埠。
+Il server sta preparando l'accesso: riprova tra qualche secondo.	伺服器正在準備存取：請幾秒後重試。
+il server ti ha impostato in solo ascolto	伺服器已將你設為僅收聽
+Il server userà porte locali: vanno bene dalla stessa rete locale, oppure da fuori con una DMZ o un inoltro manuale sul router.\n\n	伺服器將使用本地連接埠：在同一區域網路中可用，或從外部在路由器配置 DMZ 或手動轉送後可用。\n\n
+il server è dietro CGNAT o un firewall e il router di questo PC non apre porte con UPnP	伺服器位於 CGNAT 或防火牆之後，且這台電腦的路由器不透過 UPnP 開啟連接埠
+il server è dietro CGNAT o un firewall e nemmeno le porte di questo PC sono raggiungibili da internet (anche qui CGNAT o firewall)	伺服器位於 CGNAT 或防火牆之後，且這台電腦的連接埠也無法從網際網路存取（這裡同樣是 CGNAT 或防火牆）
+Il server è occupato: è collegato 	伺服器忙，操作員已連接： 
+Il tuo operatore sembra usare il CGNAT: il server potrebbe non essere raggiungibile da internet.	你的電信業者似乎使用 CGNAT：伺服器可能無法從網際網路存取。
+Impossibile aprire l'ingresso audio	無法開啟音訊輸入
+Impossibile aprire l'uscita audio	無法開啟音訊輸出
+Imposta	設置
+Impostazioni	設置
+Impronta dell'abbinamento	配對指紋
+in ascolto su HTTPS porta 	正在監聽 HTTPS 連接埠 
+in ascolto su ws://127.0.0.1:	正在監聽 ws://127.0.0.1:
+In attesa dei dati del panadapter…	正在等待 panadapter 資料…
+In attesa del client	正在等待用戶端
+In attesa del client…	正在等待用戶端…
+In attesa dell'abbinamento	正在等待配對
+In avvio…	正在啟動…
+In questo PC	在這台電腦上
+In SSB gli stessi tasti tornano messaggi WAV	在 SSB 下這些按鍵恢復為 WAV 消息
+In SSB, AM e FM toglie il fruscio tra un intervento e l'altro: apre solo quando sente una voce, non con portanti o scariche.	在 SSB、AM 和 FM 下去除兩次發射之間的噪聲：只在聽到人聲時開啟，不會因載波或噪聲開啟。
+IN TRASMISSIONE	發射中
+In trasmissione da 	發射開始於 
+In trasmissione non cambio 	發射期間不更改 
+Indirizzo	位址
+indirizzo annunciato dalla radio	電台報告的位址
+Indirizzo del programma della radio (TCI)	電台程式位址（TCI）
+indirizzo dell'IC-7300	IC-7300 位址
+indirizzo dell'IC-7300MK2	IC-7300MK2 位址
+Indirizzo della radio	電台位址
+indirizzo di fabbrica	出廠位址
+indirizzo pubblico	公網位址
+Informazioni e licenze	關於與授權
+Ingresso del PTT	PTT 輸入
+Ingresso del tasto CW	CW 電鍵輸入
+ingresso seriale	序列埠輸入
+Ingresso: audio RX della radio (va al client)	輸入：電台的 RX 音訊（發往用戶端）
+Inserisci il nominativo.	請輸入呼號。
+installato come Flatpak: per aggiornarlo scarica il file .flatpak nuovo dalla pagina delle versioni e installalo con «flatpak install --user ./IP-TRX-CTRL-…flatpak» (o aprilo con un doppio clic)	以 Flatpak 安裝：要更新，請從版本頁面下載新的 .flatpak 檔案，並用「flatpak install --user ./IP-TRX-CTRL-…flatpak」安裝（或雙擊開啟）
+installato con il gestore dei pacchetti del sistema: per aggiornarlo installa il pacchetto nuovo allo stesso modo	透過系統套件管理器安裝：要更新，請用同樣方式安裝新套件
+installato con il pacchetto di Slackware: per aggiornarlo scarica il .txz nuovo e installalo da root con «upgradepkg ip-trx-ctrl-…txz»	透過 Slackware 套件安裝：要更新，請下載新的 .txz 並以 root 身份用「upgradepkg ip-trx-ctrl-…txz」安裝
+Installazione di IP-TRX-CTRL 	安裝 IP-TRX-CTRL 
+Intensità	強度
+Intensità cascata	瀑布圖強度
+Interrotto	中斷
+Inverti ruoli	交換角色
+Invia	發送
+Invio ai programmi di log spento: si accende in Impostazioni › REGISTRO DEI QSO.	發送到日誌程式已關閉：請在 設置 › QSO 日誌 中啟用。
+Invio CW (testo delle macro dal client)	CW 發送（來自用戶端的巨集文字）
+IP pubblico non verificabile dai servizi esterni	無法透過外部服務驗證公網 IP
+IP pubblico visto da internet: 	無法透過外部服務驗證公網 IP 
+IP server	從網際網路看到的公網 IP：
+IP-TRX-CTRL abbinamento	IP-TRX-CTRL 配對
+IP-TRX-CTRL abbinamento client	IP-TRX-CTRL 用戶端配對
+IP-TRX-CTRL azzurra	IP-TRX-CTRL 淺藍
+IP-TRX-CTRL pagina web	IP-TRX-CTRL 網頁
+IP-TRX-CTRL · prima configurazione	IP-TRX-CTRL · 初始設置
+IP-TRX-CTRL · protezione ROS	IP-TRX-CTRL · SWR 保護
+IP-TRX-CTRL · versioni	IP-TRX-CTRL · 版本
+IP-TRX-CTRL – GUIDA RAPIDA	IP-TRX-CTRL – 簡明指南
+IP-TRX-CTRL.app è in una cartella in cui non puoi scrivere (o è ancora dentro il .dmg): spostalo in Applicazioni	IP-TRX-CTRL.app 位於你無法寫入的資料夾中（或仍在 .dmg 檔案內）：請將其移到“應用程式”
+IPv4 sì (	IPv4 可用（
+IPv6 solo locale (	IPv6 僅本地（
+IPv6 sì (	IPv6 可用（
+Jitter buffer (pre-riempimento): 	抖動緩衝（預填充）： 
+KEYER (solo client)\nSSB: F1..F8 trasmettono messaggi WAV (pulsante «File WAV…»). Filtro, compressore e volume come in WavPTT.\nCW: F1..F8 trasmettono testi in CW con il keyer interno della radio (pulsante «Macro…»).\nVariabili: {MYCALL} {CALL} {NR} {RST}. Ctrl+Alt+F1..F8 funzionano anche da altri programmi. Esc interrompe.	電鍵（僅用戶端）\nSSB：F1..F8 發送 WAV 消息（「WAV 檔案…」按鈕）。濾波器、壓縮器和音量與 WavPTT 相同。\nCW：F1..F8 使用電台內建電鍵器發送 CW 文字（「巨集…」按鈕）。\n變數：{MYCALL} {CALL} {NR} {RST}。Ctrl+Alt+F1..F8 在其他程式中也可用。Esc 中斷。
+keyer della radio via CAT	透過 CAT 使用電台電鍵器
+l'altro PC chiede di tornare a TCP	另一台電腦請求回到 TCP
+L'altro PC ha una versione più vecchia	另一台電腦的版本較舊
+l'altro PC riceve su UDP	另一台電腦正在透過 UDP 接收
+l'operatore si è scollegato: il primo che si ricollega trasmette	操作員已斷開：第一個重新連接的人可以發射
+l'UPnP l'ha dato un altro apparecchio della rete (	UPnP 來自網路上的其他設備（
+la cartella del programma (	程式資料夾（
+La chiave del server «	伺服器的金鑰«
+la frequenza del VFO B	VFO B 頻率
+la porta CW coincide con quella del CAT (aperta da rigctld): il CW viene inviato via CAT; scegli la seconda porta seriale della radio o un adattatore	CW 連接埠與 CAT 連接埠相同（由 rigctld 開啟）：CW 透過 CAT 發送；請選擇電台的另一個序列埠或轉接器
+la radio accetta il collegamento, accesso in corso…	電台接受連接，正在登錄…
+la radio concede CI-V e audio, apertura dei flussi…	電台提供 CI-V 和音訊，正在開啟資料流…
+la radio ha chiuso i flussi di CI-V e audio	電台關閉了 CI-V 和音訊流
+la radio ha chiuso il collegamento	電台關閉了連接
+la radio ha chiuso la sessione: mi ricollego	電台關閉了會話：正在重新連接
+la radio ha rifiutato il rinnovo dell'accesso: mi ricollego	電台拒絕重新登錄：正在重新連接
+la radio ha tolto CI-V e audio (un altro programma?): mi ricollego	電台收回了 CI-V 和音訊（其他程式？）：正在重新連接
+La radio non accetta testo CW via CAT (send_morse)	電台不接受透過 CAT 發送的 CW 文字（send_morse）
+La radio non risponde su nessuna porta: controlla cavo, alimentazione e impostazioni CI-V/CAT.	電台在任何連接埠上都無響應：請檢查線材、電源和 CI-V/CAT 設置。
+la radio rifiuta il collegamento: un altro programma (ARCP-890, wfview…) è già collegato, o KNS è spento nel menu	電台拒絕連接：已有其他程式（ARCP-890、wfview…）連接，或選單中已關閉 KNS
+la radio risponde ma non dà l'identificativo	電台有響應但未報告 ID
+la radio risponde, accesso in corso…	電台有響應，正在登錄…
+la radio risponde, identificativo 	電台有響應，ID 
+La radio è collegata in rete (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705…; Kenwood TS-890S): niente cavi USB al PC	電台已連接到網路（Icom IC-9700、IC-7610、IC-7760、IC-7300MK2、IC-705…；Kenwood TS-890S）：無需 USB 線連接電腦
+la radio è in uso da 	電台正被以下使用者使用： 
+La rete di Windows è impostata come «Pubblica»: Windows blocca le risposte del router. Impostazioni › Rete e Internet › proprietà della rete › scegli «Privata», poi riavvia il programma.	Windows 網路被設為「公用」：Windows 會阻止路由器的響應。設置 › 網路和 Internet › 網路屬性 › 選擇「專用」，然後重新啟動程式。
+LAN Icom	Icom LAN
+Larghezza	寬度
+Lascia bloccata	允許被阻止的項
+Latenza	延遲
+Le impostazioni valgono sul server (è lui che misura il ROS e blocca la trasmissione): vengono mandate al server al salvataggio.	這些設置作用於伺服器（由它測量 SWR 並阻止發射）：儲存時會發送到伺服器。
+Le impostazioni valgono sul server. Per cambiarle da qui collega il client a un server 0.2.4 o successivo con la radio in funzione.	這些設置作用於伺服器。要在這裡修改，請在電台開機時將用戶端連接到 0.2.4 或更新版本的伺服器。
+Le memorie del server le cambia solo un client che può trasmettere (	伺服器上的記憶只能由允許發射的用戶端修改（
+Le parti nuove si possono nascondere per tenere la finestra più piccola.	新增的部分可以隱藏，使視窗更小。
+Leggi dalla radio	從電台讀取
+Leggo l'elenco delle radio da Hamlib…	從 Hamlib 讀取電台清單…
+libX11 non disponibile: 	libX11 不可用： 
+Linux / Raspberry: il programma crea da solo due cavi (IP-TRX-CTRL RX e TX) con pactl.	Linux / Raspberry：程式會用 pactl 自動建立兩條線材（IP-TRX-CTRL RX 和 TX）。
+Livello	電平
+Livello audio ricevuto dal client	從用戶端收到的音訊電平
+Livello audio ricevuto dal server	從伺服器收到的音訊電平
+Livello audio ricevuto dalla radio	從電台收到的音訊電平
+Livello Hamlib per il guadagno TX (es. MICGAIN)	TX 增益的 Hamlib 電平（例如 MICGAIN）
+lo split	split
+Locatore	網格
+Macro CW (F1 – F8)	CW 巨集（F1 – F8）
+Manda ogni QSO ai programmi di log con il protocollo UDP di WSJT-X (GridTracker, JTAlert, Log4OM, N1MM…)	透過 WSJT-X UDP 協議將每個 QSO 發送到日誌程式（GridTracker、JTAlert、Log4OM、N1MM…）
+manipolatore CW	CW 電鍵
+Manipolatore iambico, modo A	自動電鍵，模式 A
+Manipolatore iambico, modo B	自動電鍵，模式 B
+Memorie	記憶
+Memorie (di questo PC e del server)	記憶（這台電腦和伺服器）
+Memorie WAV (F1 – F8)	WAV 記憶（F1 – F8）
+messaggio di controllo 	控制消息 
+metodo non permesso	方法不允許
+Metodo PTT e CW	PTT 與 CW 方式
+Metti mute	靜音
+Mi scollego da «	正在斷開«
+Microfono (verso la radio)	麥克風（發往電台）
+Microfono non disponibile (permesso negato?)	麥克風不可用（存取被拒絕？）
+MIDI non disponibile sul Mac: usa il modo tastiera. 	Mac 上不支援 MIDI：請使用鍵盤模式。 
+minuti	分鐘
+Mio IP	我的 IP
+Mio IP (client)	我的 IP（用戶端）
+Mio nominativo	我的呼號
+Modello (Hamlib)	型號（Hamlib）
+modello e indirizzo dell'IC-7300	IC-7300 型號與位址
+modo	模式
+MODO CW\nCascata 0-2000 Hz e decodificatore sul pitch (200-1000 Hz, letto dalla radio). Clic su un segnale nella fascia\ndel pitch per spostare il pitch; clic fuori dalla fascia per aprire una finestra di decodifica in più.\nDecodifica (dalla 0.3.9): «DeepCW (rete neurale)» o «Classico». DeepCW è la rete di deepcw-engine (e04, MIT)\nriscritta in C#: ascolta 25 Hz attorno al segnale e legge anche segnali sotto il rumore; il testo esce con 2-3\nsecondi di ritardo, quando è sicuro. La «Larghezza» diventa il campo in cui la sintonia fine automatica\ncerca il segnale (±25-100 Hz). Il Classico usa soglia e velocità RX come prima.	CW 模式\n0-2000 Hz 瀑布圖和音調上的解碼器（200-1000 Hz，從電台讀取）。點擊音調帶內的訊號\n可移動音調；點擊帶外可開啟額外的解碼視窗。\n解碼（自 0.3.9 起）：「DeepCW（神經網路）」或「經典」。DeepCW 是 deepcw-engine（e04，MIT）的網路，\n用 C# 重寫：在訊號周圍 25 Hz 內收聽，也能讀取噪聲之下的訊號；文字在 2-3\n秒後出現，確認後才輸出。「寬度」即為自動微調\n搜索訊號的範圍（±25-100 Hz）。經典模式與以前一樣使用閾值和 RX 速度。
+MODO CW: FILTRO E CASCATA\nEntrando in CW il programma chiede alla radio il filtro largo (3000 Hz di serie, scelta 1200-3600 Hz) così la\ncascata mostra tutta la banda 0-2000 Hz; togli «Filtro largo» per tornare al filtro stretto. Il cursore\n«Intensità» abbassa il colore del rumore e fa risaltare i segnali; dalla 0.3.9, come in SkyRoof di VE3NEA, ci\nsono anche «Contrasto» e «Colori» (le tavolozze di SkyRoof, valide anche per il panadapter), ogni riga è riferita\nal suo rumore e i segnali stretti non spariscono quando la cascata è bassa. Dalla 0.2.5 la cascata scorre 3 volte più\nveloce (una colonna ogni 21 ms circa, circa 14 secondi visibili). A destra lo scostamento dal pitch (000 sul\npitch), a sinistra la QRG reale dei segnali; col mouse sulla cascata si legge la QRG precisa del punto.	CW 模式：濾波器與瀑布圖\n切換到 CW 時，程式會請求電台使用寬濾波器（預設 3000 Hz，可選 1200-3600 Hz），使\n瀑布圖顯示整個 0-2000 Hz 頻帶；取消勾選「寬濾波器」即回到窄濾波器。滑桿\n「強度」降低噪聲顏色、突出訊號；自 0.3.9 起，與 VE3NEA 的 SkyRoof 一樣，還有\n「對比度」和「顏色」（SkyRoof 調色板，也用於 panadapter），每一行都相對於自身\n噪聲顯示，瀑布圖較低時窄訊號也不會消失。自 0.2.5 起瀑布圖滾動速度提高到\n3 倍（大約每 21 ms 一列，可見約 14 秒）。右側是相對音調的偏移（音調處為\n000），左側是訊號的實際頻率；滑鼠放在瀑布圖上可讀取該點的精確頻率。
+Mute / inibizione: 	靜音 / 阻止： 
+Mute / inibizione: —	靜音 / 阻止：—
+Mute dell'ingresso audio del server tolto in automatico.	已自動取消伺服器音訊輸入的靜音。
+Mute dell'uscita audio del server tolto in automatico.	已自動取消伺服器音訊輸出的靜音。
+Nel menu della radio: Set › Network › Network Control ON, e un utente in Network User1 (nome e password, al massimo 16 caratteri; IC-705: anche Wi-Fi o rete LAN attiva e collegata). Il programma parla con la radio come RS-BA1, wfview e Hamlib: tre porte UDP (controllo 50001, poi CI-V e audio sulle porte che la radio assegna), audio LPCM 16 bit a 48 kHz ricampionato a 8 kHz. Radio previste: IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705, IC-905. Lascia il modello su «Automatico»: il programma riconosce da solo la radio (dal nome con cui si presenta in rete e dall'identificativo che dà al comando CI-V 19 00) e trova l'indirizzo CI-V che risponde, anche se cambiato nel menu. Kenwood TS-890S: menu KNS acceso con un utente (fino a 32 caratteri), porta 60000; il programma accede con KNS (CAT su TCP 60000, audio VoIP RTP a 16 kHz su UDP 60001) e nel menu della radio l'ingresso audio di trasmissione va messo su LAN. Da fuori casa: VPN (Tailscale, WireGuard) verso la rete della radio, oppure le porte aperte sul router (Icom UDP 50001-50003, Kenwood TCP 60000 e UDP 60001).	在電台選單中：Set › Network › Network Control ON，並在 Network User1 中設置一個使用者（名稱和密碼，最多 16 個字符；IC-705：還需啟用並連接 Wi-Fi 或 LAN）。程式與電台通信的方式與 RS-BA1、wfview 和 Hamlib 相同：三個 UDP 連接埠（控制 50001，然後 CI-V 和音訊使用電台分配的連接埠），LPCM 音訊 16 位元 48 kHz 重新取樣為 8 kHz。支援的電台：IC-9700、IC-7610、IC-7760、IC-7300MK2、IC-705、IC-905。型號保持「自動」：程式會自行識別電台（根據其在網路上顯示的名稱以及對 CI-V 指令 19 00 返回的 ID），並找到響應的 CI-V 位址，即使在選單中修改過。Kenwood TS-890S：啟用 KNS 選單並設置一個使用者（最多 32 個字符），連接埠 60000；程式以 KNS 登錄（CAT 走 TCP 60000，VoIP 音訊 RTP 16 kHz 走 UDP 60001），電台選單中發射音訊輸入必須設為 LAN。在外面：透過 VPN（Tailscale、WireGuard）連接到電台所在網路，或在路由器中開放連接埠（Icom UDP 50001-50003，Kenwood TCP 60000 和 UDP 60001）。
+Nel programma digitale scegli la radio «TCI Client» (JTDX: Impostazioni › Radio › TCI) con indirizzo 127.0.0.1 e questa porta (di serie 40001): frequenza, modo, split e PTT passano alla radio, l'audio ricevuto arriva al programma e quello che trasmette va alla radio, come per una radio SDR con TCI. Il server ascolta solo su questo PC. Stato: 	在數字程式中選擇電台「TCI Client」（JTDX：Settings › Radio › TCI），位址 127.0.0.1，連接埠為此處設置（預設 40001）：頻率、模式、split 和 PTT 發往電台，接收音訊送到程式，程式發射的內容發往電台，就像使用支援 TCI 的 SDR 電台一樣。伺服器只在這台電腦上監聽。狀態： 
+Nero	黑色
+nero	黑色
+nessun abbinamento	無配對
+nessun altro router UPnP: non uso l'apparecchio 	沒有其他 UPnP 路由器：不使用該設備 
+nessun broker	無 broker
+Nessun cavo trovato: installa BlackHole 2ch (brew install blackhole-2ch) e riavvia il programma.	未找到線材：請安裝 BlackHole 2ch（brew install blackhole-2ch）並重新啟動程式。
+Nessun cavo trovato: installa VB-CABLE (lo propone l'installatore) e riavvia il PC.	未找到線材：請安裝 VB-CABLE（安裝程式會提供）並重新啟動電腦。
+Nessun client abbinato.	沒有已配對的用戶端。
+Nessun dispositivo MIDI trovato. 	未找到 MIDI 設備。 
+Nessun filtro	無濾波器
+nessun filtro: escono anche le porte alte	無過濾：高連接埠也能出站
+nessun indirizzo del server sul broker	broker 上沒有伺服器位址
+nessun indirizzo IPv6 pubblico su questo PC	這台電腦沒有公網 IPv6 位址
+nessun pacchetto UDP da 4 s	4 秒內沒有 UDP 封包
+nessun server abbinato	沒有已配對的伺服器
+Nessun server abbinato.	沒有已配對的伺服器。
+Nessun server ha risposto a questo codice fisso (cifre sbagliate, codice fisso disattivato o cambiato, server spento).	沒有伺服器響應此固定碼（數字錯誤、固定碼已關閉或已更換、伺服器關機）。
+Nessun server ha risposto a questo numero (cifre sbagliate, numero scaduto o broker MQTT irraggiungibili).	沒有伺服器響應此數字（數字錯誤、數字已過期或 MQTT broker 無法存取）。
+nessuna memoria	無記憶
+Nessuna porta aperta sul router: aspetto le porte del client	路由器中沒有開放連接埠：等待用戶端的連接埠
+Nessuna porta apribile	無法開啟任何連接埠
+nessuna porta per il CW: il CW viene inviato via CAT	沒有用於 CW 的連接埠：CW 透過 CAT 發送
+Nessuna porta è apribile: io mi spengo perché non riesco a funzionare.	無法開啟任何連接埠：由於無法工作，程式將關閉。
+nessuna porta è risultata raggiungibile da internet su nessuno dei due lati	雙方都沒有連接埠被證實可從網際網路存取
+nessuna risorsa libera	沒有空閒資源
+nessuna risposta	無響應
+nessuna risposta (i pacchetti vengono scartati: firewall, router senza inoltro o CGNAT)	無響應（封包被丟棄：防火牆、未轉送的路由器或 CGNAT）
+Niente cambi di frequenza, modo, filtro e split durante la trasmissione	發射期間不更改頻率、模式、濾波器和 split
+Nome	名稱
+nome del client	用戶端名稱
+nome del server	伺服器名稱
+Nome sul tasto	按鈕名稱
+nome utente (da 1 a 32 caratteri) e password (al massimo 32) dell'utente KNS della radio	電台 KNS 使用者的使用者名稱（1 到 32 個字符）和密碼（最多 32 個）
+Nome utente e password della radio: al massimo 	電台使用者名稱和密碼：最多 
+nome utente e password della radio: al massimo 16 caratteri (come nel menu Network User della radio)	電台使用者名稱和密碼：最多 16 個字符（與電台選單 Network User 中一致）
+nome utente o password della radio sbagliati	電台使用者名稱或密碼錯誤
+nome utente o password KNS sbagliati (provati amministratore e utente): controlla il menu KNS della radio	KNS 使用者名稱或密碼錯誤（已嘗試管理員和使用者）：請檢查電台的 KNS 選單
+Nominativo	呼號
+nominativo	呼號
+non autorizzato (PCP disattivato o vietato per questo PC nel router)	未授權（PCP 已關閉或路由器禁止這台電腦使用）
+non avviata: 	未啟動： 
+Non c'è ancora un abbinamento da esportare.	還沒有可匯出的配對。
+Non collegato al server	未連接到伺服器
+non configurata	未設置
+non disponibile su Windows 32 bit	32 位元 Windows 上不可用
+Non disponibile su Windows 32 bit.	32 位元 Windows 上不可用。
+non disponibile: 	不可用： 
+Non disponibili nella versione per Windows 32 bit.	32 位元 Windows 版本中不可用。
+non il router che porta a internet: le porte aperte lì non arrivano da fuori.\nAttiva l'UPnP sul router principale (di solito 192.168.1.1 o 192.168.0.1) e, se puoi, spegnilo sull'altro apparecchio. Oppure scegli due porte in Impostazioni › PORTE APERTE SUL ROUTER e inoltrale a mano verso questo PC.	而不是連接網際網路的路由器：在那裡開啟的連接埠無法讓外部進入。\n請在主路由器上啟用 UPnP（通常是 192.168.1.1 或 192.168.0.1），如有可能，在另一台設備上關閉它。或者在 設置 › 路由器中開放的連接埠 中選擇兩個連接埠，並手動轉送到這台電腦。
+NON raggiungibile	無法存取
+Non riesco a preparare l'abbinamento: il motivo è nell'ultima riga del registro qui sotto. Poi premi Riprova.	無法準備配對：原因在下方日誌的最後一行。然後按「重試」。
+Non riesco a salvare: 	無法儲存： 
+Non riesco a salvarla: 	無法儲存： 
+Non riesco a salvarlo: 	無法儲存： 
+Non riesco a scrivere il registro: 	無法寫入日誌本： 
+non risponde	無響應
+non sono compatibili. Aggiorna tutti e due i PC alla stessa versione.	不相容。請將兩台電腦更新到相同版本。
+non verificabile	無法驗證
+non verificabile (portquiz.net non risponde)	無法驗證（portquiz.net 無響應）
+non verificabile (servizi esterni non disponibili): la considero buona	無法驗證（外部服務不可用）：視為正常
+Notch automatico (ANF)	自動陷波（ANF）
+Notch automatico (Hamlib ANF)	自動陷波（Hamlib ANF）
+Note	便條
+Note (	便條（
+Notte	夜間
+notte	夜間
+NOVITÀ DELLA 0.3.9\n- Decodifica CW con la rete neurale DeepCW (scheda CW › «Decodifica»), cascata in stile SkyRoof con «Contrasto»\n  e «Colori»: vedi MODO CW più sotto.\n- Meno RAM: l'eseguibile non è più compresso (26-40 MB in meno mentre il programma è aperto).\n- Ricerca del router (UPnP): il programma chiede prima al router se risponde e solo dopo usa Open.NAT; prima\n  la ricerca poteva occupare fino a tre core per 30 secondi ogni minuto e mezzo.\n- Linux: niente giri a vuoto se la scheda audio USB si stacca.	0.3.9 新功能\n- 使用神經網路 DeepCW 進行 CW 解碼（CW 分頁 ›「解碼」），SkyRoof 風格瀑布圖，帶「對比度」\n  和「顏色」：見下方 CW 模式。\n- 記憶體更少：程式檔案不再壓縮（程式開啟時少占 26-40 MB）。\n- 路由器搜索（UPnP）：程式先詢問路由器是否響應，然後才使用 Open.NAT；以前\n  搜索可能每一分半鐘占用多達三個核心 30 秒。\n- Linux：拔出 USB 音效卡時不再空轉。
+NOVITÀ DELLA 0.4.0\n- .NET 10: .NET 8 non riceve più correzioni di sicurezza dal 10 novembre 2026 (Windows 7 resta su .NET 6).\n- Aggiornamenti firmati: l'aggiornamento automatico installa solo versioni firmate dall'autore (SHA256SUMS\n  firmato); un file sostituito su GitHub o una versione senza firma non si installano da soli.\n- Flatpak per Linux (x86_64 e ARM64) con Hamlib e i cavi audio virtuali; Homebrew sui Mac; winget su Windows.\n- Audio Opus con meno memoria temporanea (Concentus 2.2).	0.4.0 新功能\n- .NET 10：.NET 8 自 2026 年 11 月 10 日起不再獲得安全修復（Windows 7 仍使用 .NET 6）。\n- 簽名更新：自動更新只安裝作者簽名的版本（已簽名的\n  SHA256SUMS）；在 GitHub 上被替換的檔案或未簽名的版本不會自動安裝。\n- 適用於 Linux（x86_64 和 ARM64）的 Flatpak，含 Hamlib 和虛擬音訊線材；Mac 上的 Homebrew；Windows 上的 winget。\n- Opus 音訊占用更少臨時記憶體（Concentus 2.2）。
+NR neurale	神經 NR
+NR neurale spento: 	神經 NR 已關閉： 
+Numero	數字
+Numero di abbinamento (10 cifre) mostrato dal server, o codice fisso del server (12 cifre)	伺服器顯示的配對數字（10 位），或伺服器固定碼（12 位）
+Numero di abbinamento da dettare al client (10 minuti, una sola volta)	要讀給用戶端的配對數字（10 分鐘，僅一次）
+Numero non valido: servono 	數字無效：需要 
+numero temporaneo	臨時數字
+nuova	新
+Nuova QRG (Hz)	新頻率（Hz）
+Ogni QSO va anche a 	每個 QSO 也會發往 
+Operatore alla radio (	操作員在電台旁（
+pacat/parec non disponibili: 	pacat/parec 不可用： 
+Pacchetti persi	遺失的封包
+PACCHETTO	封包
+pactl non disponibile (installa pulseaudio-utils o pipewire-pulse)	pactl 不可用（請安裝 pulseaudio-utils 或 pipewire-pulse）
+pagina non trovata	頁面未找到
+pagina web	網頁
+pagina web da 	網頁，來自 
+Panadapter dallo scopio della radio (comandi CI-V 27 10 e 27 11 sul flusso di rete)	來自電台螢幕的 panadapter（透過網路流發送 CI-V 指令 27 10 和 27 11）
+PANADAPTER DELLA RADIO	電台 PANADAPTER
+PANADAPTER DELLA RADIO (dalla 0.3.0)\nLo spettro della radio, a scelta: sul server Impostazioni › Panadapter (spento all'installazione), su ogni PC\nImpostazioni › Finestra principale. SDR con CAT via TCI: flusso IQ, niente altro da impostare. Icom con scopio:\nuna porta CI-V che Hamlib non usa (per esempio la seconda porta USB impostata come CI-V), velocità e indirizzo\nCI-V della radio. Clic sullo spettro = sintonia lì, rotella = un passo. Funzione nuova: se resta in attesa dei\ndati, la riga di stato e sessioni.log (righe PANADAPTER) dicono cosa manca.\nFonti: Icom CI-V Reference Guide IC-9700 e IC-7300MK2 (comandi 27 00, 27 10, 27 11)\n  https://www.icomfrance.com/uploads/files/produit/not-IC-9700_ENG_CI-V_1-en.pdf\n  https://icomuk.co.uk/files/icom/PDF/productAdditionalFile/IC-7300MK2_ENG_CI-V_0.pdf\n  Libreria TCI github.com/ftl/tci (iq_start, iq_samplerate, dds, rx_nr_enable, rx_nb_enable, rx_anf_enable, sql_enable)\n  https://pkg.go.dev/github.com/ftl/tci/client\n  Manuale di rigctl (funzioni NR, NB, ANF, COMP; livelli ATT, PREAMP, AGC, SQL, ALC)\n  https://hamlib.sourceforge.net/html/rigctl.1.html	電台 PANADAPTER（自 0.3.0 起）\n電台的頻譜，可選：伺服器上 設置 › Panadapter（安裝時關閉），每台電腦上\n設置 › 主視窗。CAT 經由 TCI 的 SDR：IQ 流，無需其他設置。帶螢幕的 Icom：\n一個 Hamlib 未使用的 CI-V 連接埠（例如設為 CI-V 的第二個 USB 連接埠）、電台速率和 CI-V\n位址。點擊頻譜 = 調諧到該處，滾輪 = 一步。新增：如果一直在等待\n資料，狀態行和 sessioni.log（PANADAPTER 行）會說明缺少什麼。\n來源：Icom CI-V Reference Guide IC-9700 和 IC-7300MK2（指令 27 00、27 10、27 11）\n  https://www.icomfrance.com/uploads/files/produit/not-IC-9700_ENG_CI-V_1-en.pdf\n  https://icomuk.co.uk/files/icom/PDF/productAdditionalFile/IC-7300MK2_ENG_CI-V_0.pdf\n  TCI 庫 github.com/ftl/tci（iq_start、iq_samplerate、dds、rx_nr_enable、rx_nb_enable、rx_anf_enable、sql_enable）\n  https://pkg.go.dev/github.com/ftl/tci/client\n  rigctl 手冊（功能 NR、NB、ANF、COMP；電平 ATT、PREAMP、AGC、SQL、ALC）\n  https://hamlib.sourceforge.net/html/rigctl.1.html
+Panadapter della radio (se il server lo fornisce)	電台 panadapter（如果伺服器提供）
+PANADAPTER DELLA RADIO (SERVER)	電台 PANADAPTER（伺服器）
+Panadapter della radio per i client e per questa finestra	為用戶端和此視窗提供電台 panadapter
+Passo di sintonia	調諧步進
+PEDALE PTT E TASTO CW (CLIENT)	PTT 踏板與 CW 電鍵（用戶端）
+PEDALE PTT E TASTO CW (client)\nImpostazioni › «Pedale PTT e tasto CW». Collega un pedale tra RTS e CTS e un tasto verticale tra DTR e DSR di una\nporta seriale (anche adattatore USB): il programma alza RTS e DTR e legge CTS/DSR/DCD ogni millisecondo.\nIl tasto viene ripetuto sul server con un ritardo fisso (250 ms di serie) che assorbe i ritardi di internet.\nVa bene anche la porta virtuale di un altro programma: su Windows una coppia com0com (RTS→CTS, DTR→DSR).	PTT 踏板與 CW 電鍵（用戶端）\n設置 ›「PTT 踏板與 CW 電鍵」。在序列埠（也可用 USB 轉接器）上將踏板接在 RTS 與 CTS 之間、手鍵接在 DTR 與 DSR 之間：\n程式設置 RTS 和 DTR，並每毫秒讀取 CTS/DSR/DCD。\n按鍵在伺服器上以固定延遲（預設 250 ms）重放，以吸收網際網路延遲。\n其他程式的虛擬連接埠也可用：Windows 上使用一對 com0com（RTS→CTS，DTR→DSR）。
+Per 20 giri il server e il client si sono scambiati sul broker MQTT le porte aperte con UPnP e hanno provato a collegarsi in tutti e due i versi, senza riuscirci.	在 20 輪中，伺服器和用戶端透過 MQTT broker 交換了用 UPnP 開啟的連接埠，並在兩個方向嘗試連接，均未成功。
+Per invertire i ruoli i due programmi devono essere collegati.	要交換角色，兩個程式必須已連接。
+Per mandare una nota il client dev'essere collegato al server.	要發送便條，用戶端必須已連接到伺服器。
+per questo sistema non c'è un pacchetto che si aggiorna da solo	此系統沒有可自動更新的安裝套件
+Per usare il programma serve la dichiarazione d'uso radioamatoriale.	使用本程式需要聲明用於業餘無線電。
+Percorso del programma non disponibile.	程式路徑不可用。
+Percorso di rigctld	rigctld 路徑
+Percorso di rigctld (vuoto = automatico)	rigctld 路徑（留空 = 自動）
+perforazione non riuscita dopo 	打洞失敗，嘗試後： 
+perforazione non riuscita: l'audio resta su TCP	打洞失敗：音訊保持 TCP
+perforazione riuscita in 	打洞成功，連接埠 
+perforazione riuscita verso 	打洞成功，目標 
+PIÙ ASCOLTATORI (server, dalla 0.3.6)\nImpostazioni › Sicurezza in trasmissione (server) › «Altri client e pagine web possono collegarsi in solo ascolto»\n(attiva di serie). Mentre un operatore usa la radio, fino a 8 altri client abbinati o pagine web si collegano lo\nstesso: sentono l'audio della radio e vedono frequenza e strumenti, ma non trasmettono né cambiano nulla. In alto\ncompare «tu sei in solo ascolto: trasmette X»; sul server il riquadro dell'altro PC mostra gli ascoltatori.\nQuando l'operatore si scollega gli ascoltatori vengono scollegati e il primo che si ricollega diventa operatore.	多個收聽者（伺服器，自 0.3.6 起）\n設置 › 發射安全（伺服器） ›「其他用戶端和網頁可以僅收聽方式連接」\n（預設啟用）。在操作員使用電台時，最多 8 個其他已配對的用戶端或網頁仍可\n連接：他們能聽到電台音訊、看到頻率和表頭，但不能發射也不能更改任何設置。頂部\n顯示「你只是在收聽：X 正在發射」；伺服器上另一台電腦的欄中會顯示收聽者。\n操作員斷開後，收聽者也會被斷開，第一個重新連接的人成為操作員。
+Play: ascolto sull'uscita audio locale, senza PTT.	播放：在本地音訊輸出上收聽，不按 PTT。
+Porta	連接埠
+porta 	連接埠 
+Porta al pitch (QSY)	對準音調（QSY）
+Porta CI-V	CI-V 連接埠
+porta CI-V non scelta	未選擇 CI-V 連接埠
+Porta CW 	CW 連接埠 
+porta del PC occupata	電腦連接埠被占用
+Porta di controllo della radio non valida (di solito 50001).	電台控制連接埠無效（通常為 50001）。
+Porta HTTPS	HTTPS 連接埠
+porta nuova del server	伺服器的新連接埠
+porta nuova in rete locale	區域網路上的新連接埠
+Porta PTT 	PTT 連接埠 
+Porta seriale	序列埠
+Porta seriale 	序列埠 
+Porta seriale del client letta come ingresso: un pedale tra RTS e CTS, un tasto verticale tra DTR e DSR. Va bene anche la porta virtuale di un altro programma (su Windows una coppia com0com).	用戶端的序列埠作為輸入讀取：踏板接在 RTS 與 CTS 之間，手鍵接在 DTR 與 DSR 之間。其他程式的虛擬連接埠也可用（Windows 上使用一對 com0com）。
+Porta seriale per il CW	用於 CW 的序列埠
+Porta seriale per RTS/DTR	用於 RTS/DTR 的序列埠
+Porta seriale – DTR	序列埠 – DTR
+Porta seriale – RTS	序列埠 – RTS
+Porta TCI	TCI 連接埠
+Porta UDP	UDP 連接埠
+porta UDP 	UDP 連接埠 
+PORTE 	連接埠 
+Porte 8883 e 8886: collegamento cifrato (TLS) con il certificato verificato; se non riesce il programma usa la 1883 da solo. I messaggi sono comunque cifrati con la chiave dell'abbinamento. Di serie: 	連接埠 8883 和 8886：使用經過驗證憑證的加密連接（TLS）；如果失敗，程式會自動使用 1883。消息無論如何都用配對金鑰加密。預設： 
+PORTE APERTE SUL ROUTER	路由器中開放的連接埠
+Porte automatiche	自動連接埠
+Porte automatiche in uso adesso (cambiano a ogni avvio)	當前使用的自動連接埠（每次啟動都會變化）
+PORTE con le porte del client non sono riuscito ad aprirne due: torno alle porte casuali	連接埠 無法用用戶端的連接埠開啟兩個：改回隨機連接埠
+porte del server non pronte	伺服器連接埠未就緒
+PORTE E COLLEGAMENTO\nIl server apre due porte con UPnP (controllo TCP, audio TCP+UDP) e chiede a un server esterno se sono davvero\nraggiungibili da internet; le prime due porte utili vanno sul broker MQTT. Il client le prova; se non riesce apre\nle sue porte, le verifica e le manda al server sul broker MQTT: il server si collega al client (collegamento\ninverso) oppure cambia le sue porte. Il ciclo si ripete per 20 giri; dopo il ventesimo compare «Nessuna porta è\napribile» e il client si chiude con «Exit». Attiva UPnP su almeno uno dei due router.\nRouter senza UPnP: il server usa comunque due porte locali (vanno bene con DMZ o inoltro manuale, e sempre dalla\nstessa rete locale). Se i due PC sono nella stessa casa il client prova anche l'indirizzo locale del server.\nSe le porte del server non sono raggiungibili da internet compare un avviso con le porte da inoltrare.\nA collegamento fatto l'audio prova anche UDP (STUN e perforazione del NAT); se UDP non passa resta su TCP.\nIl percorso in uso compare nella riga della rete dell'altro PC («audio UDP» o «audio TCP»).\nRETI FILTRATE (dalla 0.2.4): all'avvio il client prova quali porte escono dalla sua rete (443, 80, 8443, 8080…).\nSe la rete le filtra (aziende, alberghi, Wi-Fi pubblici) manda l'elenco al server sul broker MQTT e il server\nchiede al router proprio quelle come porte esterne, inoltrate verso porte libere del PC.\nABBINAMENTO CON IL CICLO DELLE PORTE (dalla 0.2.7): il server dice al client se le sue porte sono raggiungibili da\ninternet (e se è dietro CGNAT). Se i due PC escono con lo stesso IP pubblico il client prova prima la rete locale.\nSe il collegamento diretto non riesce partono fino a 20 giri: in ognuno il client apre una porta NUOVA (a giri\nalterni una comune come 443, 80, 8080 o una a caso), la verifica e la propone al server sul broker; il server\nprova a collegarsi a lei (collegamento inverso), poi apre anche lui una porta nuova, la verifica e la comunica;\nil client la prova subito. Nessuna porta viene provata due volte. Una porta del server raggiungibile da internet\ndiventa la sua porta di controllo. Tutto lo scambio compare riga per riga nella finestra di abbinamento.\nROUTER (dalla 0.2.8): il router si cerca prima con UPnP e solo se non risponde con NAT-PMP. Se rifiuta le porte\nil programma prova l'altro protocollo; se le rifiuta comunque usa una porta del PC (rete locale, DMZ, inoltro\nmanuale) e l'abbinamento continua con il ciclo delle porte e il collegamento inverso.\nPORTE APERTE SUL ROUTER (dalla 0.3.4): in Impostazioni si scrivono due porte, controllo (TCP) e audio\n(TCP e UDP), da inoltrare a mano sul router principale verso il PC con lo stesso numero dentro e fuori. Il server\nle usa al posto di quelle casuali; il client le propone per il collegamento inverso. Sotto c'è l'elenco delle due\nporte da aprire, con «Copia l'elenco». Se all'UPnP risponde un altro apparecchio della rete (ripetitore, nodo\nmesh, router in cascata: il suo IP esterno è nella stessa rete del PC) il programma non lo usa e lo scrive nel\nregistro; con doppio NAT o CGNAT prova una sola porta invece di 6.\nFIREWALL DI WINDOWS: l'installatore consente il programma su tutte le reti; con le versioni portatili usa\nImpostazioni › Rete e audio › «Consenti nel firewall di Windows» (serve soprattutto sul server).	連接埠與連接\n伺服器透過 UPnP 開啟兩個連接埠（控制 TCP，音訊 TCP+UDP），並詢問外部伺服器它們是否真的\n可從網際網路存取；前兩個可用的連接埠會放到 MQTT broker 上。用戶端嘗試這些連接埠；如果失敗，就開啟\n自己的連接埠，檢查後透過 MQTT broker 發給伺服器：伺服器連接到用戶端（反向\n連接）或更換自己的連接埠。循環重複 20 輪；第 20 輪之後顯示「無法開啟任何\n連接埠」，用戶端以「Exit」關閉。請在兩台路由器中至少一台上啟用 UPnP。\n不支援 UPnP 的路由器：伺服器仍會使用兩個本地連接埠（在 DMZ 或手動轉送下可用，且始終可在\n同一區域網路中使用）。如果兩台電腦在同一個家中，用戶端也會嘗試伺服器的區域網路位址。\n如果伺服器連接埠無法從網際網路存取，會顯示一條消息，列出需要轉送的連接埠。\n連接建立後，音訊還會嘗試 UDP（STUN 和 NAT 打洞）；如果 UDP 不通，則保持 TCP。\n使用的路徑會顯示在另一台電腦的網路行中（「音訊 UDP」或「音訊 TCP」）。\n受過濾的網路（自 0.2.4 起）：啟動時用戶端會測試哪些連接埠能從其網路出站（443、80、8443、8080…）。\n如果網路進行過濾（公司、酒店、公共 Wi-Fi），它會透過 MQTT broker 把清單發給伺服器，伺服器\n再向路由器申請完全相同的連接埠作為外部連接埠，並轉送到電腦上的空閒連接埠。\n帶連接埠循環的配對（自 0.2.7 起）：伺服器告訴用戶端其連接埠是否可從\n網際網路存取（以及是否位於 CGNAT 之後）。如果兩台電腦使用相同的公網 IP 出站，用戶端先嘗試區域網路。\n如果直接連接失敗，會開始最多 20 輪：每輪用戶端開啟一個新連接埠（每隔一\n輪使用常見連接埠如 443、80、8080，或隨機連接埠），檢查後透過 broker 提供給伺服器；伺服器\n嘗試連接它（反向連接），然後自己開啟一個新連接埠，檢查並公布；\n用戶端立即嘗試。任何連接埠都不會嘗試兩次。可從網際網路存取的伺服器連接埠\n成為其控制連接埠。整個交換過程會在配對視窗中逐行顯示。\n路由器（自 0.2.8 起）：先用 UPnP 搜索路由器，只有在無響應時才用 NAT-PMP。如果路由器拒絕連接埠，\n程式會嘗試另一種協議；如果仍被拒絕，則使用電腦上的連接埠（區域網路、DMZ、手動\n轉送），配對繼續進行連接埠循環和反向連接。\n路由器中開放的連接埠（自 0.3.4 起）：在設置中輸入兩個連接埠，控制（TCP）和音訊\n（TCP 和 UDP），在主路由器中手動轉送到這台電腦，內外連接埠號相同。伺服器\n用它們代替隨機連接埠；用戶端將其提供用於反向連接。下方是要開放的兩個\n連接埠的清單，帶有「複製清單」。如果網路上的其他設備響應 UPnP（中繼器、mesh\n節點、串接路由器：其外部 IP 與電腦在同一網路），程式不會使用它，並寫入\n日誌；遇到雙重 NAT 或 CGNAT 時只嘗試一個連接埠而不是 6 個。\nWINDOWS 防火牆：安裝程式會在所有網路上允許本程式；可攜式版請使用\n設置 › 網路與音訊 ›「在 Windows 防火牆中允許」（伺服器上尤其需要）。
+PORTE ifconfig.co ha provato 	連接埠 ifconfig.co 已嘗試 
+PORTE ifconfig.co non disponibile: 	連接埠 ifconfig.co 不可用： 
+PORTE ifconfig.co: risposta 	連接埠 ifconfig.co：響應 
+PORTE il client esce solo da alcune porte (	連接埠 用戶端只能從部分連接埠出站（
+PORTE la porta 	連接埠 連接埠 
+PORTE porta esterna 	連接埠 外部連接埠 
+PORTE porta scelta 	連接埠 選定連接埠 
+PORTE portchecker.io ha provato la porta 	連接埠 portchecker.io 已嘗試連接埠 
+PORTE portchecker.io non disponibile: 	連接埠 portchecker.io 不可用： 
+PORTE portchecker.io: risposta 	連接埠 portchecker.io：響應 
+PORTE porte scelte dall'utente tolte: si torna alle porte automatiche	連接埠 已刪除使用者選擇的連接埠：回到自動連接埠
+PORTE porte scelte per il client: controllo 	連接埠 為用戶端選擇的連接埠：控制 
+PORTE prime due porte utili del server: controllo TCP 	連接埠 伺服器前兩個可用連接埠：控制 TCP 
+Porte scelte da aprire sul router	選定要在路由器中開放的連接埠
+PORTE uscita del client: 	連接埠 用戶端出口： 
+PORTE uso le porte scelte: controllo TCP 	連接埠 使用選定連接埠：控制 TCP 
+PORTE verifica esterna TCP 	連接埠 外部 TCP 檢查 
+Porte, chiavi e riconnessione sono gestite in automatico.	連接埠、金鑰和重連均自動管理。
+Potenza	功率
+POTENZA\nCursore da 1 a 100 W se la radio converte in watt, altrimenti da 1 a 100 %.	功率\n如果電台換算為瓦，滑桿範圍 1 到 100 W，否則為 1 到 100 %。
+Preamplificatore: ogni clic passa al valore successivo, poi spento	前置放大：每次點擊切換到下一個值，然後關閉
+Precedenza a chi è alla radio: dopo una trasmissione locale il client non trasmette per	電台旁的人優先：本地發射後，用戶端在以下時間內不發射：
+predefinito	預設
+Preparo il numero…	正在準備數字…
+previsione porta: provo 32 porte da 	連接埠預測：嘗試 32 個連接埠，起始於 
+Prima di sbloccare controlla antenna, cavo e connettori, l'accordatore e che la frequenza sia nella banda dell'antenna.	解除鎖定前，請檢查天線、電纜和連接、天調，以及頻率是否在天線的波段內。
+PROBE ricevuto da 	PROBE 收到，來自 
+PROGRAMMI DIGITALI (CLIENT)	數字程式（用戶端）
+PROGRAMMI DIGITALI (client, non su Windows 32 bit)\nImpostazioni › «Programmi digitali». Nel programma (WSJT-X, JTDX, JS8Call, fldigi…) scegli la radio Hamlib\n«NET rigctl», indirizzo 127.0.0.1:4532, PTT «CAT». Audio:\n- Windows 64 bit: VB-CABLE (lo propone l'installatore). Con un cavo il programma usa «CABLE Output» come ingresso\n  e «CABLE Input» come uscita; IP-TRX-CTRL fa il contrario e lavora in semi-duplex. Con due cavi uno per direzione.\n- macOS: BlackHole 2ch (brew install blackhole-2ch).\n- Linux / Raspberry: il programma crea da solo i cavi IPTRX_RX e IPTRX_TX con pactl. Nel programma digitale:\n  ingresso «Monitor of IP-TRX-CTRL_RX», uscita «IP-TRX-CTRL_TX».\nQuando il programma chiede il PTT, IP-TRX-CTRL trasmette con l'audio del programma invece del microfono.	數字程式（用戶端，32 位元 Windows 不支援）\n設置 ›「數字程式」。在程式中（WSJT-X、JTDX、JS8Call、fldigi…）選擇 Hamlib 電台\n「NET rigctl」，位址 127.0.0.1:4532，PTT「CAT」。音訊：\n- 64 位元 Windows：VB-CABLE（安裝程式會提供）。使用一條線材時，程式以「CABLE Output」為輸入\n  「CABLE Input」為輸出；IP-TRX-CTRL 則相反，以半雙工工作。使用兩條線材時每個方向一條。\n- macOS：BlackHole 2ch（brew install blackhole-2ch）。\n- Linux / Raspberry：程式用 pactl 自動建立線材 IPTRX_RX 和 IPTRX_TX。在數字程式中：\n  輸入「Monitor of IP-TRX-CTRL_RX」，輸出「IP-TRX-CTRL_TX」。\n當程式請求 PTT 時，IP-TRX-CTRL 用程式的音訊代替麥克風進行發射。
+Programmi digitali: 	數字程式： 
+Programmi digitali: audio non avviato (	數字程式：音訊未啟動（
+Pronto	就緒
+Pronto · F1..F8 (Ctrl+Alt+F1..F8 da altri programmi), Esc interrompe · il microfono è escluso mentre parte un messaggio	就緒 · F1..F8（其他程式中 Ctrl+Alt+F1..F8），Esc 中斷 · 播放消息時麥克風靜音
+Pronto · F1..F8 mandano il testo della macro al server, che lo trasmette in CW (	就緒 · F1..F8 將巨集文字發送到伺服器，由伺服器以 CW 發射（
+PROTEZIONE ROS\nIl server legge il ROS (SWR) della radio mentre trasmette. Con ROS da 1.9 in su la barra del ROS lampeggia in\nrosso (avviso). Con ROS da 2.5 in su per due letture di fila (circa un secondo) il server toglie il PTT, ferma\nmessaggi WAV, CW e audio verso la radio e blocca la trasmissione; sul client (e sul server) compare una finestra.\nLa trasmissione resta bloccata finché non premi «Sblocca la trasmissione»: se hai chiuso la finestra, clic sulla\nbarra del ROS per riaprirla. Controlla antenna, cavi, accordatore e banda prima di sbloccare.\nLa protezione è attiva dall'installazione; si disattiva o si cambiano le soglie in Impostazioni › Radio (server),\nanche dal client quando è collegato. Funziona se la radio fornisce il ROS a Hamlib (livello SWR).	SWR 保護\n伺服器在發射時讀取電台的 SWR。SWR 達到 1.9 或以上時，SWR 條\n紅色閃爍（警告）。連續兩次讀數（約一秒）SWR 達到 2.5 或以上時，伺服器釋放 PTT，停止\nWAV 消息、CW 和發往電台的音訊，並阻止發射；用戶端（和伺服器）上會彈出視窗。\n發射一直被阻止，直到你按下「解除發射鎖定」：如果已關閉視窗，點擊\nSWR 條即可重新開啟。解除鎖定前請檢查天線、電纜、天調和波段。\n保護自安裝起即啟用；可在 設置 › 電台（伺服器） 中關閉或修改閾值，\n連接時也可在用戶端修改。前提是電台向 Hamlib 提供 SWR（電平 SWR）。
+Protezione ROS (consigliata, attiva dall'installazione)	SWR 保護（建議，安裝時即啟用）
+Prova	試聽
+Provo 	試聽 
+PTT\nPulsante «premi e tieni» o barra spaziatrice. Il server manda in trasmissione la radio con il metodo scelto:\nCAT, RTS, DTR, VOX o TCI. Per sicurezza il PTT si rilascia se il collegamento cade o la finestra perde il fuoco.\nLa spia RX/TX lampeggia di rosso quando la radio trasmette. Sotto il PTT una riga dice da quanto dura la\ntrasmissione e il tempo massimo, oppure perché la trasmissione non è permessa.	PTT\n「按住」按鈕或空格鍵。伺服器以所選方式讓電台進入發射：\nCAT、RTS、DTR、VOX 或 TCI。為安全起見，連接中斷或視窗失去焦點時 PTT 會釋放。\n電台發射時 RX/TX 指示燈紅色閃爍。按下 PTT 期間，有一行顯示\n發射已持續多久和最長時間，或者為什麼不允許發射。
+PTT (PREMI E TIENI)	PTT（按住）
+PTT attivo, attendo 	PTT 已開啟，請稍候 
+PTT del programma sul server	伺服器上的程式 PTT
+PTT NON PERMESSO	不允許 PTT
+PTT non riuscito: 	PTT 失敗： 
+PTT verso la radio	發往電台的 PTT
+Pulisci	清除
+Pulsanti delle bande e passo di sintonia	波段按鈕和調諧步進
+PUNCH da indirizzo nuovo 	來自新位址的 PUNCH 
+PUNCH ricevuto	收到 PUNCH
+PUNCH_ACK ricevuto	收到 PUNCH_ACK
+Punto d'incontro MQTT	MQTT 匯合點
+può trasmettere	可以發射
+Può trasmettere (altrimenti solo ascolto)	可以發射（否則僅收聽）
+Quanto filtrare: con i segnali deboli un valore più basso lascia passare più segnale	過濾程度：訊號弱時數值越低保留的訊號越多
+questo PC	這台電腦
+Questo PC: IP-TRX-CTRL 	這台電腦：IP-TRX-CTRL 
+RADIO (SOLO SERVER)	電台（僅伺服器）
+RADIO ICOM IN RETE (SERVER)	網路上的 ICOM 電台（伺服器）
+RADIO ICOM IN RETE (server, dalla 0.3.6)\nPer IC-7610, IC-9700, IC-705, IC-7300MK2, IC-905 e altre Icom con la rete: il server parla con la radio come\nRS-BA1 e wfview, senza cavi USB e senza un PC accanto alla radio. Sulla radio: Set › Network › Network Control ON\ne un utente in Network User1. Impostazioni › Radio Icom in rete (server): indirizzo della radio, porta 50001,\nutente e password (cifrata su questo PC). Poi: modello Hamlib della radio, PTT «CAT», scheda audio del server\n«Icom LAN · audio della radio» (ricezione e trasmissione a 8 kHz). Il CAT passa da rigctld collegato a un ponte\ninterno verso il flusso CI-V della radio. Protocollo dalle fonti di wfview (GPL 3) e kappanhang.\n  https://gitlab.com/eliggett/wfview   https://github.com/nonoo/kappanhang	網路上的 ICOM 電台（伺服器，自 0.3.6 起）\n適用於 IC-7610、IC-9700、IC-705、IC-7300MK2、IC-905 及其他帶網路的 Icom：伺服器與電台通信的方式與\nRS-BA1 和 wfview 相同，無需 USB 線，也無需電台旁放電腦。在電台上：Set › Network › Network Control ON\n並在 Network User1 中設置一個使用者。設置 › 網路上的 Icom 電台（伺服器）：電台位址、連接埠 50001、\n使用者名稱和密碼（在這台電腦上加密儲存）。然後：電台的 Hamlib 型號、PTT「CAT」、伺服器音效卡\n「Icom LAN · 電台音訊」（收發均為 8 kHz）。CAT 經由 rigctld，連接到通往電台 CI-V 流的\n內部橋接。協議參考 wfview（GPL 3）和 kappanhang 的源代碼。\n  https://gitlab.com/eliggett/wfview   https://github.com/nonoo/kappanhang
+Radio Icom in rete: indirizzo non impostato (Impostazioni › Radio Icom in rete)	網路上的 Icom 電台：未指定位址（設置 › 網路上的 Icom 電台）
+Radio Icom: serve una porta CI-V che Hamlib non usa, per esempio la seconda porta USB delle radio che la offrono come CI-V, impostata nel menu della radio. Indirizzo CI-V della radio in esadecimale (IC-7300 94, IC-705 A4, IC-9700 A2, IC-7610 98: controlla nel menu della radio). Il programma accende lo scopio e l'uscita dei dati della cascata (comandi CI-V 27 10 e 27 11). Con altre marche, per ora, il panadapter c'è solo via TCI.	Icom 電台：需要一個 Hamlib 未使用的 CI-V 連接埠，例如在提供第二個 USB 連接埠作為 CI-V 的電台上，在電台選單中設置。電台的 CI-V 位址為十六進位（IC-7300 94、IC-705 A4、IC-9700 A2、IC-7610 98：請在電台選單中確認）。程式會開啟螢幕並啟用瀑布圖資料發送（CI-V 指令 27 10 和 27 11）。其他品牌目前僅能透過 TCI 使用 panadapter。
+RADIO IN RETE (CLIENT DIRETTO)	網路上的電台（直連用戶端）
+RADIO IN RETE (COLLEGAMENTO DIRETTO)	網路上的電台（直接連接）
+RADIO IN RETE · 	網路上的電台 · 
+Radio in rete: 	網路上的電台： 
+Radio in rete: nome utente e password al massimo 	網路上的電台：使用者名稱和密碼最多 
+Radio non configurata	電台未設置
+Radio non configurata (Impostazioni)	電台未設置（設置）
+RADIO REMOTA	遠程電台
+RADIO · IN LOCALE · 	電台 · 本地 · 
+Radio: frequenza non ancora nota (la prende dal CAT)	電台：頻率尚未知（透過 CAT 獲取）
+Radio: — (pitch non letto)	電台：—（未讀取音調）
+RAGGIUNGIBILE	可存取
+raggiungibile	可存取
+Rapporto per segnalare un problema	用於報告問題的報告
+RAPPORTO PER UN PROBLEMA E VERSIONE NUOVA (dalla 0.3.0)\nImpostazioni › Abbinamento e registri › «Rapporto per un problema…»: salva un file con versione, sistema,\nimpostazioni principali e gli ultimi registri, con gli indirizzi IP pubblici sostituiti da [IP-1], [IP-2]…; poi\n«Apri la pagina delle segnalazioni» apre le Issue su GitHub, dove si allega il file.\nAll'avvio e ogni 6 ore il programma chiede a GitHub l'ultima release (api.github.com, senza account).	錯誤報告與新版本（自 0.3.0 起）\n設置 › 配對與日誌 ›「錯誤報告…」：儲存一個包含版本、系統、\n主要設置和最近日誌的檔案，公網 IP 位址替換為 [IP-1]、[IP-2]…；然後\n「開啟問題報告頁面」會開啟 GitHub 上的 Issues，在那裡附上該檔案。\n啟動時及每 6 小時，程式會向 GitHub 查詢最新版本（api.github.com，無需帳號）。
+Rapporto per un problema…	錯誤報告…
+Registra	記入日誌
+Registra l'audio di ogni QSO aperto nel «Registro» (dal nominativo scritto fino a «Registra»)	錄制在「日誌本」中開啟的每個 QSO 的音訊（從輸入呼號到「記入日誌」）
+Registrazione non avviata: 	錄音未啟動： 
+registrazioni WAV nella cartella «registrazioni»	WAV 錄音儲存在「registrazioni」資料夾中
+Registro	日誌本
+REGISTRO DEI QSO	QSO 日誌
+Registro dei QSO (ADIF e invio a GridTracker, JTAlert, Log4OM)	QSO 日誌（ADIF 及發送到 GridTracker、JTAlert、Log4OM）
+REGISTRO DEI QSO (dalla 0.3.6)\nPulsante «Registro» in alto: nominativo, RST, locatore, nome, QTH e note; frequenza, banda, modo e orari arrivano\ndalla radio. «Registra» salva in registro.adi nella cartella delle impostazioni e, se attivo, manda il QSO ai\nprogrammi di log con il protocollo UDP di WSJT-X (messaggi «QSO Logged» e «Logged ADIF», porta 2237 di serie):\nGridTracker, JTAlert, Log4OM, N1MM, HRD e altri lo registrano come un QSO di WSJT-X. «Esporta ADIF…» salva un file\nper LoTW (TQSL), QRZ e Club Log. Impostazioni › Registro dei QSO: indirizzo, porta, il mio locatore.	QSO 日誌（自 0.3.6 起）\n頂部的「日誌本」按鈕：呼號、RST、網格、姓名、QTH 和備注；頻率、波段、模式和時間\n來自電台。「記入日誌」儲存到設置資料夾中的 registro.adi，如果啟用，還會透過 WSJT-X UDP 協議將 QSO 發送到\n日誌程式（消息「QSO Logged」和「Logged ADIF」，預設連接埠 2237）：\nGridTracker、JTAlert、Log4OM、N1MM、HRD 等會像記錄 WSJT-X 的 QSO 一樣記錄它。「匯出 ADIF…」儲存\n適用於 LoTW（TQSL）、QRZ 和 Club Log 的檔案。設置 › QSO 日誌：位址、連接埠、我的網格。
+Registro esportato: 	日誌本已匯出： 
+Registro QSO	QSO 日誌
+registro verboso acceso	詳細日誌已開啟
+Registro verboso per il debug (debug.log nella cartella dei dati: pacchetti delle radio in rete, CAT, TCI, statistiche dell'audio)	用於診斷的詳細日誌（資料資料夾中的 debug.log：網路電台封包、CAT、TCI、音訊統計）
+registro verboso spento	詳細日誌已關閉
+registro… 	日誌… 
+Rete client	用戶端網路
+RETE E AUDIO	網路與音訊
+Rete filtrata: chiedo al server porte 	受過濾的網路：向伺服器申請連接埠 
+rete locale	區域網路
+rete locale 	區域網路 
+rete locale —	區域網路 —
+Rete server	伺服器網路
+Reti dei due PC	兩台電腦的網路
+ricerca del router: prima UPnP (2 tentativi da 8 s), poi NAT-PMP…	搜索路由器：先 UPnP（2 次，每次 8 秒），再 NAT-PMP…
+richiesta non valida	無效請求
+Riduzione del rumore (Hamlib NR)	降噪（Hamlib NR）
+Riduzione del rumore (NR)	降噪（NR）
+Riduzione del rumore con la rete neurale HamNoise, addestrata su segnali HF: modello per la fonia in SSB/AM/FM e per il CW. Non agisce nei modi dati. Aggiunge circa 60 ms di ritardo.	使用以 HF 訊號訓練的神經網路 HamNoise 降噪：SSB/AM/FM 話音一個模型，CW 一個模型。數字模式下不起作用。增加約 60 ms 延遲。
+RIGCTL programma digitale collegato (#	RIGCTL 數字程式已連接（#
+RIGCTL programma digitale scollegato (#	RIGCTL 數字程式已斷開（#
+rigctld esterno: indirizzo e porta	外部 rigctld：位址和連接埠
+Rileva	識別
+Rinomina	重命名
+Riprova	重試
+risorse esaurite sul router	路由器資源耗盡
+ritardo 	延遲 
+Ritardo fisso del tasto sul server (ms): assorbe i ritardi di internet	伺服器上的固定按鍵延遲（ms）：吸收網際網路延遲
+Ritardo PTT (ms)	PTT 延遲（ms）
+ROS	SWR
+Rotella del mouse su una cifra: cambia quella cifra	在某一位數字上滾動滑鼠滾輪：修改該位
+router con IP 	路由器 IP 
+router trovato (	已找到路由器（
+router trovato anche con 	還找到路由器，方式 
+router trovato con 	已找到路由器，方式 
+router UPnP non trovato: 	未找到 UPnP 路由器： 
+RST dato	發出的 RST
+RST ricevuto	收到的 RST
+RUOLI\nServer = il PC collegato alla radio (audio, CAT con Hamlib o TCI, PTT).\nClient = il PC dell'operatore. «Inverti ruoli» scambia i ruoli tra i due PC collegati.	角色\n伺服器 = 連接電台的電腦（音訊、透過 Hamlib 或 TCI 的 CAT、PTT）。\n用戶端 = 操作員的電腦。「交換角色」會在兩台已連接的電腦之間交換角色。
+Ruoli invertiti: questo PC ora è il CLIENT.	角色已交換：這台電腦現在是用戶端。
+Ruoli invertiti: questo PC ora è il SERVER.	角色已交換：這台電腦現在是伺服器。
+Ruolo di questo PC	這台電腦的角色
+RX · audio ricevuto	RX · 接收音訊
+Salva	儲存
+Salva copia i file scelti nella cartella WAV del programma.	儲存會將所選檔案複製到程式的 WAV 資料夾。
+Salva il rapporto	儲存報告
+Salva il rapporto…	儲存報告…
+Salva la frequenza e il modo attuali (in questo PC o sul server, comuni a tutti i client)	儲存當前頻率和模式（存到這台電腦或伺服器，伺服器上的由所有用戶端共享）
+Salva la pagina «Trova il server»	儲存「查找伺服器」頁面
+Salva la pagina «Trova il server»…	儲存「查找伺服器」頁面…
+Salva memoria	儲存記憶
+Salvata. Copiala sul telefono o sul PC e aprila con il browser: chiede il codice fisso del server e trova l'indirizzo.	已儲存。將其複製到手機或電腦並用瀏覽器開啟：它會要求輸入伺服器固定碼並查找位址。
+Salvato. Apri una segnalazione (Issue) su GitHub e allega il file.	已儲存。在 GitHub 上新建一個報告（Issue）並附上該檔案。
+Salva…	儲存…
+Sblocca la trasmissione	解除發射鎖定
+scaduto	已過期
+Scambia punto e linea	交換點和劃
+scambio dei ruoli	角色交換
+Scarico IP-TRX-CTRL 	下載 IP-TRX-CTRL 
+Scegli i cavi in automatico	自動選擇線材
+scegli i due cavi nelle impostazioni	在設置中選擇兩條線材
+Scegli il file WAV per F	選擇 WAV 檔案，對應 F
+Scegli il ruolo di questo PC. I ruoli si possono invertire in seguito con «Inverti ruoli». Client diretto: questo PC comanda da solo una radio con la presa di rete (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705; Kenwood TS-890S), senza un server in mezzo.	選擇這台電腦的角色。之後可透過「交換角色」交換。直連用戶端：這台電腦單獨控制一台帶網路介面的電台（Icom IC-9700、IC-7610、IC-7760、IC-7300MK2、IC-705；Kenwood TS-890S），中間不需要伺服器。
+Scegli prima il modello di radio.	請先選擇電台型號。
+Scheda d'ingresso del server (audio della radio)	伺服器輸入音效卡（電台音訊）
+Scheda d'uscita del server (audio verso la radio)	伺服器輸出音效卡（發往電台的音訊）
+Schede audio del server	伺服器音效卡
+SCHEDE AUDIO DEL SERVER\nIl client vede se le schede del server sono silenziate dal sistema operativo e può togliere il mute.\nDal riquadro «Schede audio del server» il client sceglie anche quali schede usa il server (ingresso = audio della\nradio, uscita = audio verso la radio): il server riavvia l'audio sulle schede nuove e, se non si aprono, torna a\nquelle di prima e lo segnala. La scelta resta salvata sul server.	伺服器音效卡\n用戶端能看到伺服器的音效卡是否被作業系統靜音，並可以取消靜音。\n在「伺服器音效卡」欄中，用戶端還能選擇伺服器使用哪些音效卡（輸入 = 電台\n音訊，輸出 = 發往電台的音訊）：伺服器會在新音效卡上重新啟動音訊，如果無法開啟則回到\n之前的音效卡並報告。選擇會儲存在伺服器上。
+Schede audio del server non apribili (	無法開啟伺服器音效卡（
+sconosciuto (un solo server STUN)	未知（只有一個 STUN 伺服器）
+Scrivi due porte diverse tra 1024 e 65535: la prima per il controllo (TCP), la seconda per l'audio (TCP e UDP).	輸入兩個 1024 到 65535 之間的不同連接埠：第一個用於控制（TCP），第二個用於音訊（TCP 和 UDP）。
+Scrivi il nome utente impostato nella radio (Network User1).	輸入電台中設置的使用者名稱（Network User1）。
+Scrivi il nominativo del corrispondente.	輸入對方的呼號。
+Scrivi il numero di 10 cifre che compare sul server (vale 10 minuti) oppure il codice fisso del server (12 cifre). Ogni server abbinato resta nell'elenco del client: dopo si sceglie da lì, senza numero.	輸入伺服器上顯示的 10 位數字（10 分鐘內有效），或伺服器固定碼（12 位）。每台已配對的伺服器都會保留在用戶端的清單中：之後在清單中選擇即可，無需數字。
+Scrivi l'indirizzo della radio (quello che mostra il menu Network della radio).	輸入電台位址（電台 Network 選單中顯示的位址）。
+Scrivi la frequenza in Hz, per esempio 14025000.	以 Hz 為單位輸入頻率，例如 14025000。
+Scrivi una nota e premi Invio	輸入便條並按 Enter
+Se non è questo, UPnP è spento sul router: entra nella pagina del router (di solito 192.168.1.1 o 192.168.0.1), cerca la voce «UPnP» (spesso in Rete, NAT, Avanzate o Servizi) e attivala. Sul FRITZ!Box va abilitata anche per il singolo PC (Internet › Abilitazioni, «abilitazione porte automatica»).	如果不是這個，說明路由器中的 UPnP 已關閉：開啟路由器頁面（通常是 192.168.1.1 或 192.168.0.1），找到「UPnP」項（通常在網路、NAT、高級或服務下）並啟用。在 FRITZ!Box 上還需要為相應的電腦允許（Internet › Permit Access，「自動連接埠開放」）。
+Se è la 0.2.0 mancano la scelta delle schede audio del server (0.2.1) e il collegamento sulla rete locale (0.2.2). Conviene aggiornarlo.	如果是 0.2.0，則缺少伺服器音效卡選擇（0.2.1）和區域網路連接（0.2.2）。建議更新。
+secondi	秒
+Sei in solo ascolto: trasmette 	你只是在收聽 · 正在發射： 
+sei in solo ascolto: trasmette 	你只是在收聽 · 正在發射： 
+SERVER\nla radio è collegata a questo PC	伺服器\n電台連接在這台電腦上
+Server (la radio è collegata qui)	伺服器（電台連接在這裡）
+SERVER (STAZIONE RADIO)	伺服器（電台站）
+Server abbinati (il client si collega a uno per volta: si sceglie nella finestra principale)	已配對的伺服器（用戶端一次連接一台：在主視窗中選擇）
+Server abbinati: scegliendone un altro, il collegamento in corso si chiude	已配對的伺服器：選擇另一台會關閉當前連接
+Server non raggiungibile	無法存取伺服器
+Server non raggiungibile · giro 	無法存取伺服器 · 輪次 
+Server non raggiungibile, riprovo…	無法存取伺服器，正在重試…
+Server TCI	TCI 伺服器
+SERVER TCI PER JTDX (CLIENT)	用於 JTDX 的 TCI 伺服器（用戶端）
+Server TCI per JTDX, WSJT-X improved, MSHV e gli altri programmi TCI (CAT e audio senza cavi virtuali)	用於 JTDX、WSJT-X improved、MSHV 及其他 TCI 程式的 TCI 伺服器（CAT 和音訊無需虛擬線材）
+Servono quando il router non apre le porte da solo (UPnP spento, doppio NAT, ripetitore o nodo mesh che risponde al posto del router): inoltra sul router principale queste due porte verso questo PC, stesso numero dentro e fuori, poi premi «Usa queste porte». 	當路由器不會自行開啟連接埠時需要（UPnP 關閉、雙重 NAT、中繼器或 mesh 節點代替路由器響應）：在主路由器上將這兩個連接埠轉送到這台電腦，內外連接埠號相同，然後按「使用這些連接埠」。 
+Sessione con la radio interrotta, riapro…	與電台的會話中斷，正在重新開啟…
+Si attiva sul server. Da qui puoi salvare la pagina «Trova il server» da tenere sul telefono o su un altro PC.	在伺服器上啟用。在這裡可以儲存「查找伺服器」頁面，放到手機或其他電腦上。
+SICUREZZA DELLA 0.3.8\n- Broker cifrati: il collegamento ai broker usa TLS (broker.hivemq.com:8883, test.mosquitto.org:8886,\n  broker.emqx.io:8883) con il certificato verificato dalle autorità del sistema; se una rete o un PC vecchio non ci\n  riescono si torna da soli alla 1883. I programmi in chiaro e quelli cifrati si trovano lo stesso.\n- Segretezza futura: tra due programmi 0.3.8 ogni sessione ha chiavi effimere (ECDH P-256) oltre alla chiave\n  dell'abbinamento; chi la rubasse un giorno non potrebbe decifrare il traffico registrato prima. Con le versioni\n  precedenti resta l'handshake di prima.\n- Codici: oltre al blocco per indirizzo, dopo 30 codici sbagliati in 10 minuti da qualunque indirizzo abbinamenti\n  e accessi dal browser si sospendono per 15 minuti; i client già abbinati si collegano normalmente.	0.3.8 的安全性\n- 加密 broker：與 broker 的連接使用 TLS（broker.hivemq.com:8883、test.mosquitto.org:8886、\n  broker.emqx.io:8883），憑證由系統頒發機構驗證；如果某個網路或舊電腦\n  不支援，會自動回退到 1883。加密和未加密的程式仍能互相找到。\n- 前向保密：兩個 0.3.8 程式之間，每次會話除配對金鑰外還有臨時金鑰（ECDH P-256）；\n  即使有人某天竊取了配對金鑰，也無法解密之前錄下的通信。與較舊\n  版本之間仍使用之前的握手。\n- 碼：除按位址阻止外，任意位址 10 分鐘內輸錯 30 次後，配對和瀏覽器存取會被阻止\n  15 分鐘；已配對的用戶端照常連接。
+SICUREZZA IN TRASMISSIONE	發射安全
+SICUREZZA IN TRASMISSIONE (SERVER)	發射安全（伺服器）
+SICUREZZA IN TRASMISSIONE (server, dalla 0.3.0)\nImpostazioni › Sicurezza in trasmissione (server), valgono per tutti i client:\n- Tempo massimo di una trasmissione (attivo, 180 s; da 30 a 600): allo scadere il PTT si toglie e resta tolto\n  finché non lo rilasci. 15 secondi prima la riga sotto il PTT diventa rossa.\n- Niente cambi di frequenza, modo, filtro, VFO B e split mentre la radio trasmette (attivo).\n- Precedenza a chi è alla radio (attiva, 3 minuti; da 1 a 30): se la radio trasmette senza che il programma l'abbia\n  comandata, o se si preme il PTT del programma sul server, il client non trasmette per quei minuti. Sul server un\n  clic sulla riga sotto il PTT toglie il blocco. Serve una radio che dica via CAT quando trasmette.\n- Solo ascolto: in Impostazioni › Abbinamento il server sceglie per ogni client «Può trasmettere» o no. Chi si\n  abbina con il codice fisso parte in solo ascolto (opzione attiva di serie).	發射安全（伺服器，自 0.3.0 起）\n設置 › 發射安全（伺服器），適用於所有用戶端：\n- 單次發射最長時間（啟用，180 秒；30 到 600）：到時 PTT 釋放並保持釋放，\n  直到你鬆開。提前 15 秒，PTT 下方的一行變紅。\n- 電台發射時不更改頻率、模式、濾波器、VFO B 和 split（啟用）。\n- 電台旁的人優先（啟用，3 分鐘；1 到 30）：如果電台在程式未開啟的情況下\n  發射，或在伺服器上按下了程式的 PTT，用戶端在這段時間內不發射。在伺服器上\n  點擊 PTT 下方的一行可解除阻止。需要電台能透過 CAT 報告發射狀態。\n- 僅收聽：在 設置 › 配對 中，伺服器為每個用戶端選擇「可以發射」與否。\n  使用固定碼配對的用戶端以僅收聽開始（該選項預設啟用）。
+simmetrico (porte 	對稱（連接埠 
+SINTONIA CON LA ROTELLA\nMouse su una cifra della QRG (VFO A o VFO B) e rotella: quella cifra sale o scende di uno, con riporto sulle\ncifre a sinistra (sulle centinaia di Hz un passo = 100 Hz, sui kHz = 1 kHz…). La radio riceve la frequenza\nmentre giri; il numero mostrato è quello scelto finché la radio non conferma.	滾輪調諧\n將滑鼠放在頻率（VFO A 或 VFO B）的某一位上並滾動滾輪：該位加一或減一，並向\n左側各位進位（在百 Hz 位一步 = 100 Hz，在 kHz 位 = 1 kHz…）。滾動時電台即接收\n頻率；顯示的數字為所選值，直到電台確認。
+SkyRoof chiara	SkyRoof 淺色
+SkyRoof classica	SkyRoof 經典
+SkyRoof fuoco	SkyRoof 火焰
+SkyRoof spettro	SkyRoof 光譜
+SkyRoof verde	SkyRoof 綠色
+SkyRoof viola	SkyRoof 紫色
+Soglia	閾值
+Soglie e attivazione: Impostazioni › Radio (server) › Protezione ROS. Ogni blocco è scritto in sessioni.log.	閾值與啟用：設置 › 電台（伺服器） › SWR 保護。每次鎖定都會寫入 sessioni.log。
+solo ascolto	僅收聽
+Sopra la soglia di avviso la barra del ROS lampeggia; sopra la soglia di blocco, per due letture di fila, il PTT si toglie, i messaggi e il CW si fermano e la trasmissione resta bloccata finché l'operatore non la sblocca dalla finestra che compare sul client (e qui).	超過警告閾值時 SWR 條閃爍；連續兩次讀數超過鎖定閾值時 PTT 釋放，消息和 CW 停止，發射一直被阻止，直到操作員在用戶端（和這裡）彈出的視窗中解除鎖定。
+spento	關閉
+spento (Impostazioni › Panadapter)	關閉（設置 › Panadapter）
+spento nelle Impostazioni	在設置中已關閉
+SPLIT\nVFO B = VFO A + offset, da −50 a +50 kHz; passo 1 kHz in fonia, 0,1 kHz in CW.	SPLIT\nVFO B = VFO A + 偏移，範圍 −50 到 +50 kHz；話音步進 1 kHz，CW 步進 0.1 kHz。
+SPLIT attivo · RX su VFO A, TX su VFO B	SPLIT 開啟 · RX 在 VFO A，TX 在 VFO B
+Squelch vocale	語音靜噪
+Squelch vocale in SSB, AM e FM: apre solo con la voce, non con portanti o scariche	SSB、AM 和 FM 下的語音靜噪：只在有人聲時開啟，不會因載波或噪聲開啟
+statistiche audio: pacchetti ricevuti 	音訊統計：已收到的封包 
+Stato	狀態
+stato sconosciuto	未知狀態
+STAZIONE	電台站
+stessa porta per PTT e CW: CW su 	PTT 和 CW 使用同一連接埠：CW 在 
+Sto cercando il router: attendi qualche secondo.	正在搜索路由器：請稍候幾秒。
+STRUMENTI	表頭
+Strumento ALC	ALC 表
+Su di un passo	上升一步
+Su Windows serve una coppia di porte virtuali com0com (per esempio COM10 e COM11): qui scegli una delle due, nel programma di log l'altra come porta del WinKeyer.	在 Windows 上需要一對 com0com 虛擬連接埠（例如 COM10 和 COM11）：在這裡選擇一個，在日誌程式中將另一個設為 WinKeyer 連接埠。
+Sul server (comune a tutti i client)	在伺服器上（所有用戶端共享）
+Tasti globali non disponibili senza X11 (Wayland)	沒有 X11（Wayland）時全局快速鍵不可用
+Tasti globali non disponibili: 	全局快速鍵不可用： 
+tasto CW manuale	手動 CW 電鍵
+Tasto CW manuale: sul server imposta l'invio CW su una linea DTR o RTS	手動 CW 電鍵：在伺服器上將 CW 發送設在 DTR 或 RTS 線上
+TASTO CW USB E MIDI	USB 和 MIDI CW 電鍵
+TASTO CW USB E MIDI (client, dalla 0.3.6)\nImpostazioni › Tasto CW USB e MIDI. Modo tastiera (VBand, Vail e simili): Ctrl sinistro = punto, Ctrl destro =\nlinea. Manipolatore iambico modo A o B, oppure tasto verticale; velocità 5-60 WPM, scambio punto/linea, tono di\nascolto sul PC al pitch CW. MIDI (Vail in modo MIDI, TinyMIDI): Do = verticale, Do# = punto, Re = linea; Windows\ne Linux (gruppo «audio»), non sul Mac. Il manipolatore è sul client e manda i tempi del tasto al server, che li\nripete con il ritardo fisso del tasto CW. Nella pagina web: Impostazioni › Tasto CW (tastiera; MIDI con Chrome/Edge).	USB 和 MIDI CW 電鍵（用戶端，自 0.3.6 起）\n設置 › USB 和 MIDI CW 電鍵。鍵盤模式（VBand、Vail 等）：左 Ctrl = 點，右 Ctrl =\n劃。自動電鍵模式 A 或 B，或手鍵；速度 5-60 WPM，交換點/劃，電腦上\n以 CW 音調播放側音。MIDI（MIDI 模式的 Vail、TinyMIDI）：C = 手鍵，C# = 點，D = 劃；支援 Windows\n和 Linux（「audio」組），不支援 Mac。電鍵在用戶端，將按鍵時間發送給伺服器，伺服器\n以 CW 電鍵的固定延遲重放。網頁上：設置 › CW 電鍵（鍵盤；MIDI 需 Chrome/Edge）。
+Tasto MIDI (Vail in modo MIDI, TinyMIDI): nota Do = verticale, Do# = punto, Re = linea	MIDI 電鍵（MIDI 模式的 Vail、TinyMIDI）：音符 C = 手鍵，C# = 點，D = 劃
+Tasto MIDI non disponibile: 	MIDI 電鍵不可用： 
+Tasto su linea DTR	在 DTR 線上鍵控
+Tasto su linea RTS	在 RTS 線上鍵控
+tasto su porta seriale	在序列埠上鍵控
+Tasto USB in modo tastiera (VBand, Vail): Ctrl sinistro = punto, Ctrl destro = linea	鍵盤模式的 USB 電鍵（VBand、Vail）：左 Ctrl = 點，右 Ctrl = 劃
+Tasto verticale	手鍵
+Tavolozze di SkyRoof (VE3NEA) o quella originale; valgono anche per il panadapter.	SkyRoof（VE3NEA）調色板或原始調色板；也用於 panadapter。
+TCI (ExpertSDR, Thetis e altri SDR)	TCI（ExpertSDR、Thetis 及其他 SDR）
+TCI non collegato	TCI 未連接
+TCI · audio della radio	TCI · 電台音訊
+TCI · flusso IQ	TCI · IQ 流
+TCI: collegamento in corso	TCI：正在連接
+Tempo massimo (da 30 a 600 s): conta le trasmissioni comandate dal programma (PTT, messaggi, tasto CW su linea seriale, programmi digitali); allo scadere il PTT si toglie e resta tolto finché l'operatore non lo rilascia. Precedenza: se la radio trasmette senza che il programma l'abbia comandata (microfono o PTT della radio), o se si preme il PTT di questo programma sul server, la trasmissione del client si blocca per i minuti scelti (da 1 a 30); funziona con le radio che dicono via CAT quando sono in trasmissione. Il blocco si toglie prima con un clic sulla riga sotto il PTT.	最長時間（30 到 600 秒）：統計由程式開啟的發射（PTT、消息、序列埠線上的 CW 電鍵、數字程式）；到時 PTT 釋放並保持釋放，直到操作員鬆開。優先：如果電台在程式未開啟的情況下發射（電台的麥克風或 PTT），或在伺服器上按下了本程式的 PTT，用戶端的發射會被阻止所選的分鐘數（1 到 30）；適用於能透過 CAT 報告發射的電台。點擊 PTT 下方的一行可提前解除阻止。
+Tempo massimo di trasmissione (	最長發射時間（
+Tempo massimo di trasmissione raggiunto: rilascia il PTT per trasmettere di nuovo.	已達到最長發射時間：鬆開 PTT 後可再次發射。
+Tempo massimo di trasmissione, blocco dei cambi di frequenza in trasmissione, precedenza a chi è alla radio e solo ascolto si impostano sul server: valgono per tutti i client.	最長發射時間、發射時禁止改頻、電台旁的人優先以及僅收聽都在伺服器上設置：適用於所有用戶端。
+Tempo massimo di una trasmissione	單次發射最長時間
+tentativo 	次嘗試 
+tenuta dello squelch	靜噪保持時間
+Testo da trasmettere	要發送的文字
+Togli accesso	撤銷存取
+Togli dall'elenco	從清單中刪除
+Togli il mute da solo	自動取消靜音
+Togli mute	取消靜音
+Toglie i blocchi del firewall di Windows per questo programma (anche quelli creati premendo «Annulla» alla prima richiesta di Windows) e consente le connessioni in arrivo su tutte le reti. Chiede la conferma di amministratore.	刪除 Windows 防火牆對本程式的阻止（包括在 Windows 首次詢問時按「取消」造成的阻止），並在所有網路上允許傳入連接。需要管理員確認。
+Tolgo il blocco della trasmissione remota? Il client potrà trasmettere subito.	要解除遠程發射的阻止嗎？用戶端將立即可以發射。
+Tolgo l'accesso a «	正在撤銷«
+Tolgo «	正在刪除«
+Tono di ascolto qui (al pitch CW del programma)	在這裡播放側音（使用程式的 CW 音調）
+Trasmissione bloccata per ROS alto: testo CW non inviato	因 SWR 過高發射被阻止：CW 文字未發送
+Trasmissione bloccata: ROS 	發射被阻止：SWR 
+trasmissione dalla radio	電台發射
+Trasmissione del client bloccata per 	用戶端發射被阻止，時長 
+Trasmissione non permessa: 	不允許發射： 
+Trasmissione sbloccata.	發射已解除鎖定。
+Trasmissione sbloccata: controlla antenna e cavi prima di trasmettere	發射已解除鎖定：發射前請檢查天線和電纜
+Troppi codici sbagliati (	錯誤碼次數過多（
+Troppi tentativi sbagliati: riprova tra qualche minuto.	錯誤嘗試次數過多：請幾分鐘後重試。
+Trovata su 	找到於 
+Trovati 	已找到 
+trovato il router giusto con UPnP · IP esterno dichiarato: 	已透過 UPnP 找到正確的路由器 · 報告的外部 IP： 
+Trovato un cavo virtuale: funziona in semi-duplex (ricezione e trasmissione si alternano sullo stesso cavo).	只找到一條虛擬線材：以半雙工工作（收發在同一線材上交替）。
+TX e RX su VFO A	TX 和 RX 都在 VFO A
+TX · audio inviato	TX · 發送的音訊
+TX · MESSAGGIO	TX · 消息
+UDP bloccato o STUN non raggiungibile	UDP 被阻止或 STUN 無法存取
+ULTIMI QSO	最近的 QSO
+Un client in solo ascolto non può cambiare la protezione ROS.	僅收聽的用戶端不能修改 SWR 保護。
+Un client in solo ascolto non può chiedere lo scambio dei ruoli.	僅收聽的用戶端不能請求交換角色。
+Un client in solo ascolto non può sbloccare la trasmissione.	僅收聽的用戶端不能解除發射鎖定。
+UPnP attivo (	UPnP 已啟用（
+UPnP attivo sul router (	路由器中 UPnP 已啟用（
+UPnP da un apparecchio della rete (	來自網路設備的 UPnP（
+UPNP E LED\nAll'avvio (server e client) una finestra dice se il router ha UPnP attivo e, se manca, la causa probabile e cosa\nfare. Il LED «UPnP» in alto è verde lampeggiante finché il router risponde (controllo ogni 60 s), rosso se manca,\ngrigio durante la ricerca. Clic sul LED per riaprire la finestra.	UPNP 與指示燈\n啟動時（伺服器和用戶端）會有視窗顯示路由器是否啟用了 UPnP，如果沒有，說明可能的原因和\n處理方法。頂部的「UPnP」指示燈在路由器響應期間綠色閃爍（每 60 秒檢查），缺失時為紅色，\n搜索時為灰色。點擊指示燈可重新開啟視窗。
+UPnP era attivo ma il router ha smesso di rispondere.\n\n	UPnP 原本已啟用，但路由器停止了響應。\n\n
+UPnP non disponibile · 	UPnP 不可用 · 
+UPnP non disponibile: 	UPnP 不可用： 
+UPnP non risponde: provo NAT-PMP	UPnP 無響應：嘗試 NAT-PMP
+UPnP non trovato sul router (	路由器中未找到 UPnP（
+UPnP non trovato sul router: clic per i dettagli	路由器中未找到 UPnP：點擊查看詳情
+UPnP solo su un altro apparecchio della rete (	只有網路上的其他設備有 UPnP（
+UPnP sul router: ricerca in corso	路由器中的 UPnP：正在搜索
+UPnP: ricerca in corso	UPnP：正在搜索
+UPnP: tentativo 	UPnP：嘗試 
+Usa programmi digitali (WSJT-X, JTDX, JS8Call, fldigi…) con questo client	在此用戶端上使用數字程式（WSJT-X、JTDX、JS8Call、fldigi…）
+Usa queste porte	使用這些連接埠
+Usa un rigctld esterno già avviato	使用已在運行的外部 rigctld
+Uscita: verso l'ingresso TX della radio	輸出：發往電台的 TX 輸入
+Utente	使用者
+utente	使用者
+Vai	轉到
+Variabili: {MYCALL} mio nominativo · {CALL} corrispondente · {NR} numero progressivo · {RST} rapporto. Prova = ascolto in sidetone locale, senza trasmettere. In trasmissione il testo è inviato con il keyer interno della radio (send_morse).	變數：{MYCALL} 我的呼號 · {CALL} 對方 · {NR} 序號 · {RST} 報告。試聽 = 用本地側音收聽，不發射。發射時文字由電台內建電鍵器發送（send_morse）。
+Velocità	速度
+velocità	速度
+Velocità RX	RX 速度
+Velocità TX	TX 速度
+Verde	綠色
+verde	綠色
+verifico IPv4 / IPv6…	正在檢查 IPv4 / IPv6…
+versione non supportata	不支援的版本
+VERSIONI COMPATIBILI\nServer e client devono avere versioni dello stesso «protocollo». La versione di questo PC è nella finestra «Informazioni e licenze».\n  Versioni          Protocollo   Compatibili con\n  0.1.0 – 0.1.3     1            solo 0.1.x\n  0.2.0 – 0.2.8     2            tutte le 0.2.x\n  0.3.0 - 0.6.0     3            solo 0.3.x (numero a 10 cifre, codice fisso, più client, sicurezza TX, panadapter; 0.3.1 browser;\n                                 0.3.2 aggiornamenti automatici)\nDentro la serie 0.2 alcune funzioni servono su tutti e due i PC:\n  scelta delle schede audio del server dal client ......... 0.2.1 o successiva\n  server senza UPnP e collegamento sulla rete locale ...... 0.2.2 o successiva\n  scambio della versione e controllo automatico ........... 0.2.3 o successiva\n  porte in uscita del client comunicate al server ......... 0.2.4 o successiva\n  protezione ROS (avviso e blocco della trasmissione) ..... 0.2.4 o successiva\n  CAT e audio del server via TCI ......................... 0.2.5 sul server\n  ciclo delle porte anche nell'abbinamento ............... 0.2.7 su entrambi i PC\n  numero a 10 cifre ed elenco dei server sul client ....... 0.3.0 su entrambi i PC\n  più client sul server e codice fisso del server ......... 0.3.0 su entrambi i PC\n  sicurezza in trasmissione, comandi radio, panadapter .... 0.3.0 su entrambi i PC\n  accesso dal browser (pagina web HTTPS) .................. 0.3.1 sul server\n  aggiornamenti automatici ............................... 0.3.2 su ciascun PC (ognuno si aggiorna per sé)\nDalla 0.2.3 i due PC si scambiano la versione (sul broker MQTT durante l'abbinamento e all'inizio di ogni\ncollegamento). Se il protocollo è diverso l'abbinamento si ferma e compare una finestra; se l'altro PC è\npiù vecchio compare un avviso. La versione dell'altro PC si vede nella riga della sua rete.	相容版本\n伺服器和用戶端的版本必須屬於同一「協議」。這台電腦的版本在「關於與授權」視窗中。\n  版本              協議         相容\n  0.1.0 – 0.1.3     1            僅 0.1.x\n  0.2.0 – 0.2.8     2            所有 0.2.x\n  0.3.0 - 0.6.0     3            僅 0.3.x（10 位數字、固定碼、多用戶端、發射安全、panadapter；0.3.1 瀏覽器；\n                                 0.3.2 自動更新）\n在 0.2 系列中，部分功能需要兩台電腦都支援：\n  從用戶端選擇伺服器音效卡 ............ 0.2.1 或更新\n  無 UPnP 的伺服器和區域網路連接 ...... 0.2.2 或更新\n  版本交換與自動檢查 ................ 0.2.3 或更新\n  向伺服器報告用戶端出站連接埠 ........ 0.2.4 或更新\n  SWR 保護（警告與發射鎖定） ........ 0.2.4 或更新\n  伺服器的 CAT 和音訊經由 TCI ........ 伺服器 0.2.5\n  配對時也使用連接埠循環 .............. 兩台電腦 0.2.7\n  10 位數字和用戶端伺服器清單 ....... 兩台電腦 0.3.0\n  伺服器多用戶端和固定碼 ............ 兩台電腦 0.3.0\n  發射安全、電台指令、panadapter ..... 兩台電腦 0.3.0\n  瀏覽器存取（HTTPS 網頁） ........... 伺服器 0.3.1\n  自動更新 .......................... 每台電腦 0.3.2（各自更新）\n自 0.2.3 起兩台電腦會交換版本（配對時和每次連接開始時透過 MQTT broker）。\n如果協議不同，配對會停止並彈出視窗；如果另一台電腦\n較舊，會顯示警告。另一台電腦的版本顯示在其網路行中。
+Versioni non compatibili	版本不相容
+verso il programma: 	發往程式： 
+Viola	紫色
+viola	紫色
+virtuale	虛擬
+VOICE KEYER · 8 messaggi WAV	語音電鍵 · 8 條 WAV 消息
+Vol. ingr.	輸入音量
+Vol. usc.	輸出音量
+VOX (nessun comando)	VOX（無指令）
+VOX (si accende solo con il pulsante «VOX» accanto al PTT del client, ed è spento a ogni avvio): soglia in dBFS sul microfono (più bassa = più sensibile, di solito tra -40 e -25) e tenuta in millisecondi dopo l'ultima parola. Serve la cuffia: con l'altoparlante il VOX si accenderebbe con l'audio della radio (il programma prova a riconoscerlo e lo ignora). Opus: banda dell'audio compresso in ciascun verso; 16 kbit/s va bene quasi sempre, 8 kbit/s per il telefono in giro, 24-32 per la musica dei net.	VOX（只能透過用戶端 PTT 旁的「VOX」按鈕開啟，每次啟動時為關閉狀態）：麥克風上的閾值，單位 dBFS（越低越靈敏，通常在 -40 到 -25 之間），以及最後一個字之後的保持時間（毫秒）。需要耳機：使用喇叭時 VOX 會被電台音訊觸發（程式會嘗試識別並忽略）。Opus：每個方向的壓縮音訊頻寬；16 kbit/s 幾乎總是足夠，在路上用手機時 8 kbit/s，輪流通聯中播放音樂用 24-32。
+VOX, SQUELCH VOCALE E REGISTRAZIONE	VOX、語音靜噪與錄音
+VOX: soglia	VOX：閾值
+Vuoi chiedere al peer di invertire i ruoli? Il server diventerà client e viceversa.	請求對方交換角色？伺服器變為用戶端，反之亦然。
+WEB porta 	WEB 連接埠 
+Windows nega l'accesso al microfono: sbloccalo in Impostazioni › Privacy › Microfono sul server.	Windows 拒絕存取麥克風：請在伺服器上的 設置 › 隱私 › 麥克風 中允許。
+WinKeyer non avviato: 	WinKeyer 未啟動： 
+WINKEYER PER I PROGRAMMI DI LOG (CLIENT)	供日誌程式使用的 WINKEYER（用戶端）
+WinKeyer per i programmi di log (N1MM, DXLog, TR4W, Win-Test, QLog…): il CW che mandano parte dalla radio	供日誌程式使用的 WinKeyer（N1MM、DXLog、TR4W、Win-Test、QLog…）：它們發送的 CW 由電台發出
+«Aggiorna adesso» la installa e riavvia il programma.	「立即更新」會安裝並重新啟動程式。
+«Porta al pitch» sposta il VFO A perché questo segnale cada sul pitch del decodificatore principale.	「對準音調」會移動 VFO A，使此訊號落在主解碼器的音調上。
+«virtuale» crea una porta seriale finta: nel programma di log indica come porta del WinKeyer il percorso «winkeyer» nella cartella delle impostazioni (	「虛擬」會建立一個模擬序列埠：在日誌程式中將設置資料夾中的路徑「winkeyer」設為 WinKeyer 連接埠（
+»  · Esc interrompe	» · Esc 中斷
+» dall'elenco e cancello la sua chiave? Per usarlo di nuovo servirà un nuovo numero di abbinamento.	»從清單中刪除並清除其金鑰？要再次使用需要新的配對數字。
+» e come PTT «CAT». Non serve la porta seriale. La password resta cifrata su questo PC.	»並將 PTT 設為「CAT」。不需要序列埠。密碼在這台電腦上加密儲存。
+» e mi collego a «	»並連接到«
+» non si legge: abbinalo di nuovo.	»無法讀取：請重新配對。
+», uscita «	»，輸出«
+»? Cancello la sua chiave: non potrà più collegarsi	»？將刪除其金鑰：它將無法再連接
+È disponibile IP-TRX-CTRL 	可用：IP-TRX-CTRL 
+■ Ferma	■ 停止
+▶ inviato · ◀ ricevuto	▶ 已發送 · ◀ 已接收
+● Registra	● 錄音
+Lingua dell'interfaccia. Le scritte non ancora tradotte si vedono in inglese (in italiano per l'inglese). Cambia al riavvio del programma.	界面語言。尚未翻譯的文字以英文顯示。更改在程式重新啟動後生效。
+Ingr.	輸入
+Porta 	連接埠 
+Motivo: 	原因： 
+Stato: 	狀態： 
+Nominativo: 	呼號： 
+Memoria: 	記憶： 

@@ -43,6 +43,8 @@
     <PackageReference Include="MQTTnet" Version="4.3.7.1207" />
     <PackageReference Include="Concentus" Version="2.2.2" />
     <PackageReference Include="Open.NAT" Version="2.1.0" />
+    <!-- 0.6.0: QSO direttamente nel database SQLite di QLog (Microsoft.Data.Sqlite MIT, SQLitePCLRaw Apache-2.0, SQLite pubblico dominio) -->
+    <PackageReference Include="Microsoft.Data.Sqlite" Version="8.0.11" />
   </ItemGroup>
   <ItemGroup Condition="'$(Windows7)' != 'true'">
     <PackageReference Include="System.IO.Ports" Version="10.0.0" />
@@ -68,6 +70,8 @@
     <EmbeddedResource Include="models\hamnoise-voice.bin" LogicalName="hamnoise/voice" />
     <EmbeddedResource Include="models\hamnoise-cw.bin" LogicalName="hamnoise/cw" />
     <EmbeddedResource Include="models\deepcw-narrow.bin" LogicalName="deepcw/narrow" />
+    <!-- 0.6.0: traduzioni dell'interfaccia (metodo di YA-NEC): lingue/<codice>.txt, chiave italiana TAB traduzione -->
+    <EmbeddedResource Include="lingue\*.txt" Exclude="lingue\chiavi.txt" LogicalName="lingue/%(Filename)%(Extension)" />
     <!-- pagina web (accesso dal browser): servita dal server; «trova-server.html» si salva anche su file -->
     <EmbeddedResource Include="web\**\*" LogicalName="web/%(RecursiveDir)%(Filename)%(Extension)" />
   </ItemGroup>

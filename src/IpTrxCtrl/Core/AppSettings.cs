@@ -78,6 +78,8 @@ namespace IpTrxCtrl.Core
         public string PeerCallsign { get; set; } = "";
         public bool DeclarationAccepted { get; set; }
         public string Theme { get; set; } = "chiaro";
+        /// <summary>0.6.0: lingua dell'interfaccia (codice di UI/Lang.cs: it, en, de…); vuota = mai scelta, si prende quella del sistema.</summary>
+        public string Language { get; set; } = "";
 
         // ---------------- Radio (solo server)
         public int RigModel { get; set; }
@@ -134,6 +136,9 @@ namespace IpTrxCtrl.Core
         public bool QsoUdpEnabled { get; set; } = true;
         public string QsoUdpHost { get; set; } = "127.0.0.1";
         public int QsoUdpPort { get; set; } = 2237;
+        // 0.6.0 (Claude, richiesta di IC8TEM): ogni QSO anche direttamente nel database SQLite di QLog
+        public bool QLogDbEnabled { get; set; }
+        public string QLogDbPath { get; set; } = "";         // vuoto = percorso predefinito di QLog (Core.QLogDb.DefaultPath)
         public string QsoLastRstSent { get; set; } = "59";
         public string MyGrid { get; set; } = "";
         // 0.3.6: radio Icom collegata in rete (protocollo LAN Icom, come RS-BA1 e wfview), senza cavi al PC
@@ -168,6 +173,10 @@ namespace IpTrxCtrl.Core
         public bool PcpEnabled { get; set; } = true;         // apertura delle porte con PCP (RFC 6887), anche IPv6
         public bool WinKeyerEnabled { get; set; }            // client: emulazione WinKeyer per i programmi di log (CAESAR)
         public string WinKeyerPort { get; set; } = "";       // porta seriale (Windows: un lato della coppia com0com) o «virtuale»
+        // 0.6.0 (Claude, richiesta di S55OO): radio Kenwood finta sul client per il CAT dei programmi di log (N1MM+…)
+        public bool KenwoodCatEnabled { get; set; }
+        public string KenwoodCatPort { get; set; } = "";     // porta seriale (Windows: un lato della coppia com0com) o «virtuale»
+        public int KenwoodCatModel { get; set; }             // 0 TS-2000, 1 TS-480, 2 TS-590SG (Rig.KenwoodCatEmu.Models)
         public int WebPort { get; set; } = 8443;
         public bool WebOpenRouter { get; set; }             // apre la porta anche sul router (UPnP)
         public bool WebRxOnly { get; set; }                  // il browser parte in solo ascolto
@@ -229,6 +238,9 @@ namespace IpTrxCtrl.Core
         public bool ShowRadioControls { get; set; } = true;  // NR, NB, Notch, ATT, preamplificatore, AGC, compressore, squelch
         public bool ShowMemories { get; set; } = true;
         public bool ShowPanadapter { get; set; } = true;     // se il server lo fornisce
+        // 0.6.0 (Claude, su richiesta di IC8TEM): flusso a banda larga (panadapter) facoltativo.
+        // 0 = automatico: solo quando il collegamento è stabile; 1 = sempre; 2 = mai (solo comandi e audio in cuffia).
+        public int WideBandMode { get; set; }
         public bool ShowAlc { get; set; } = true;            // strumento ALC accanto a ROS e Po
         public int TuneStepHz { get; set; } = 100;
         public Dictionary<string, BandSlot> BandLast { get; set; } = new();
@@ -314,18 +326,40 @@ namespace IpTrxCtrl.Core
         }
 
         private static string FilePath => Path.Combine(Folder, "settings.json");
+        private static string BackupPath => FilePath + ".bak";
+
+        /// <summary>0.6.0: legge un file di impostazioni; null se manca, è vuoto o non è JSON valido.</summary>
+        private static AppSettings? TryRead(string path)
+        {
+            try
+            {
+                if (!File.Exists(path)) return null;
+                string text = File.ReadAllText(path);
+                if (string.IsNullOrWhiteSpace(text)) return null;
+                return JsonSerializer.Deserialize<AppSettings>(text);
+            }
+            catch { return null; }
+        }
         private static readonly JsonSerializerOptions JsonOpts = new() { WriteIndented = true };
 
         public static AppSettings Load()
         {
-            AppSettings s;
-            try
+            // 0.6.0: se settings.json si è rovinato (crash o corrente mancata durante il salvataggio) si riparte
+            // dalla copia di sicurezza settings.json.bak; il file rovinato si conserva a parte e non si sovrascrive
+            AppSettings s = TryRead(FilePath) ?? new AppSettings();
+            if (File.Exists(FilePath) && TryRead(FilePath) == null)
             {
-                s = File.Exists(FilePath)
-                    ? JsonSerializer.Deserialize<AppSettings>(File.ReadAllText(FilePath)) ?? new AppSettings()
-                    : new AppSettings();
+                string broken = Path.Combine(Folder, $"settings.rovinato-{DateTime.Now:yyyyMMdd-HHmmss}.json");
+                try { File.Copy(FilePath, broken, true); } catch { }
+                var bak = TryRead(BackupPath);
+                if (bak != null)
+                {
+                    s = bak;
+                    try { File.Copy(BackupPath, FilePath, true); } catch { }
+                    SessionLog.Write($"IMPOSTAZIONI settings.json rovinato: riprese dalla copia di sicurezza (il file rovinato è in {Path.GetFileName(broken)})");
+                }
+                else SessionLog.Write($"IMPOSTAZIONI settings.json rovinato e nessuna copia di sicurezza leggibile: si riparte dalle impostazioni iniziali (il file rovinato è in {Path.GetFileName(broken)})");
             }
-            catch { s = new AppSettings(); }
             while (s.WavMemories.Count < 8) s.WavMemories.Add("");
             var def = DefaultMacros();
             while (s.CwMacros.Count < 8) s.CwMacros.Add(def[s.CwMacros.Count]);
@@ -352,7 +386,27 @@ namespace IpTrxCtrl.Core
             if (Transient) { try { SaveTo?.Invoke(this); } catch { } return; }
             lock (_saveLock)
             {
-                try { File.WriteAllText(FilePath, JsonSerializer.Serialize(this, JsonOpts)); } catch { }
+                // 0.6.0: prima su un file temporaneo scritto fino in fondo sul disco, poi lo scambio: il vecchio
+                // settings.json diventa la copia di sicurezza settings.json.bak. Un crash o la corrente che manca
+                // a metà salvataggio lasciano intatto il file buono.
+                string tmp = FilePath + ".tmp";
+                try
+                {
+                    using (var fs = new FileStream(tmp, FileMode.Create, FileAccess.Write, FileShare.None))
+                    using (var w = new StreamWriter(fs))
+                    {
+                        w.Write(JsonSerializer.Serialize(this, JsonOpts));
+                        w.Flush();
+                        fs.Flush(true);
+                    }
+                    if (File.Exists(FilePath) && TryRead(FilePath) != null) File.Replace(tmp, FilePath, BackupPath, true);
+                    else File.Move(tmp, FilePath, true);
+                }
+                catch
+                {
+                    try { File.WriteAllText(FilePath, JsonSerializer.Serialize(this, JsonOpts)); } catch { }
+                    try { File.Delete(tmp); } catch { }
+                }
             }
         }
 

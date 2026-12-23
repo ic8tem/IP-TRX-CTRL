@@ -282,6 +282,7 @@ namespace IpTrxCtrl.UI
                 _node.SetSpectrumWanted(show);
             }
             TxtPanStatus.Text = IsClient ? _tel.PanStatus : _node.Pan.Status;
+            if (IsClient && _node.WideBandNote.Length > 0) TxtPanStatus.Text = _node.WideBandNote;   // 0.6.0 (Claude): banda larga sospesa o spenta
         }
 
         // ================================================================ aggiornamento

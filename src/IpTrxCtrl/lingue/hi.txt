@@ -1,0 +1,1133 @@
+# IP-TRX-CTRL - हिन्दी (hi) translation of the user interface. UTF-8. Same method as YA-NEC.
+# One entry per line: <Italian key><TAB><translation>. Keys are listed in chiavi.txt (same folder).
+# In both columns the two characters \n mean a line break. Keep the placeholders {MYCALL}, {CALL}, {NR}, {RST}.
+# Keys that start or end with a space or punctuation are pieces of longer sentences: keep those spaces.
+# Lines starting with # are comments. Missing entries are shown in English.
+\n\nIn alternativa: attivare UPnP sul router principale, mettere in DMZ il PC 	\n\nया: मुख्य राउटर में UPnP चालू करें, इस कंप्यूटर को DMZ में रखें 
+\n\nPorte da aprire sul router principale verso questo PC (	\n\nवे पोर्ट जिन्हें मुख्य राउटर में इस कंप्यूटर की ओर फ़ॉरवर्ड करना है (
+\n\nQueste porte cambiano a ogni avvio: per inoltrarle a mano scegline due fisse in Impostazioni › PORTE APERTE SUL ROUTER.	\n\nये पोर्ट हर शुरुआत पर बदलते हैं: इन्हें हाथ से फ़ॉरवर्ड करने के लिए सेटिंग्स › राउटर में खुले पोर्ट में दो स्थायी पोर्ट चुनें।
+\n\nSono le porte che hai scelto: controlla che l'inoltro sul router punti a questo PC.	\n\nये वे पोर्ट हैं जो आपने चुने: जाँचें कि राउटर में फ़ॉरवर्डिंग इस कंप्यूटर की ओर है।
+\nIP pubblico 	\nसार्वजनिक IP 
+\nRete di questo PC: 	\nइस कंप्यूटर का नेटवर्क: 
+  (si gestisce nelle Impostazioni)	  (सेटिंग्स में प्रबंधित)
+  HELLO cifrato	  एन्क्रिप्टेड HELLO
+  · in coda: 	  · कतार में: 
+ (aperte anche con UPnP)	 (UPnP से भी खुला)
+ (atteso: il server ha verificato che da internet non si entra)	 (अपेक्षित: सर्वर ने जाँचा कि इंटरनेट से कोई अंदर नहीं आता)
+ (funziona con DMZ, inoltro manuale sul router o sulla stessa rete locale)	 (DMZ, राउटर में मैनुअल फ़ॉरवर्डिंग या उसी लोकल नेटवर्क से काम करता है)
+ (inoltro manuale sul router)	 (राउटर में मैनुअल फ़ॉरवर्डिंग)
+ (molti router non permettono di rientrare dal proprio IP pubblico)	 (कई राउटर अपने ही सार्वजनिक IP से वापस आने नहीं देते)
+ (normale se questo PC non è sulla rete di casa del server)	 (सामान्य है अगर यह कंप्यूटर सर्वर के घरेलू नेटवर्क पर नहीं है)
+ (pedale / tasto) non apribile: 	 (पैडल / की) खोला नहीं जा सकता: 
+ (porta del PC 	 (कंप्यूटर का पोर्ट 
+ (prima 	 (पहले 
+ (protocollo 	 (प्रोटोकॉल 
+ (questa è la 	 (यह है 
+ (serve DMZ o inoltro manuale)	 (DMZ या मैनुअल फ़ॉरवर्डिंग आवश्यक)
+ (soglia di blocco 	 (ब्लॉक सीमा 
+ (sorgente 	 (स्रोत 
+ (spesso è l'IP condiviso dell'operatore, CGNAT).	 (अक्सर प्रदाता का साझा IP, CGNAT)।
+ (tentativo 	 (प्रयास 
+ (una porta nuova per lato a ogni giro)…	 (हर दौर में दोनों तरफ़ नया पोर्ट)…
+ (vale in rete locale, con DMZ o inoltro manuale)	 (लोकल नेटवर्क पर मान्य, DMZ या मैनुअल फ़ॉरवर्डिंग के साथ)
+ (vale in rete locale, con DMZ o inoltro manuale; da fuori serve il collegamento inverso)	 (लोकल नेटवर्क पर मान्य, DMZ या मैनुअल फ़ॉरवर्डिंग के साथ; बाहर से उल्टा कनेक्शन चाहिए)
+ aperta sul router	 राउटर में खुला
+ aperta sul router con 	 राउटर में खुला, के साथ 
+ aperta sul router verso la porta 	 राउटर में पोर्ट की ओर खुला 
+ broker ok	 broker ठीक
+ broker. Impronta del certificato: 	 broker। प्रमाणपत्र का फ़िंगरप्रिंट: 
+ caratteri, come nel menu della radio (Icom Network User 16, Kenwood KNS 32).	 अक्षर, जैसे रेडियो के मेनू में (Icom Network User 16, Kenwood KNS 32)।
+ CAT tramite rigctld con il modello Hamlib scelto sopra (vuoto: quello della radio riconosciuta). Salva, riapri le Impostazioni e come scheda audio del server scegli «	 CAT, rigctld से ऊपर चुने Hamlib मॉडल के साथ (खाली: पहचाने गए रेडियो का)। सहेजें, सेटिंग्स दोबारा खोलें और सर्वर के साउंड कार्ड के रूप में चुनें «
+ cavi virtuali: usa un cavo per direzione.	 वर्चुअल केबल: हर दिशा के लिए एक केबल इस्तेमाल करें।
+ chiede di invertire i ruoli. Accetti?	 भूमिकाएँ बदलने का अनुरोध करता है। क्या आप स्वीकार करते हैं?
+ chiusa sul router	 राउटर में बंद
+ cifre, o 	 अंक, या 
+ client abbinati	 जोड़े गए क्लाइंट
+ collegato	 कनेक्टेड
+ collegato con TLS (certificato verificato)	 TLS से कनेक्टेड (प्रमाणपत्र सत्यापित)
+ collegato, attendo lo stato della radio	 कनेक्टेड, रेडियो की स्थिति की प्रतीक्षा
+ con 	 के साथ 
+ con il protocollo UDP di WSJT-X (GridTracker, JTAlert, Log4OM, N1MM…). Si cambia in Impostazioni › REGISTRO DEI QSO.	 WSJT-X UDP प्रोटोकॉल से (GridTracker, JTAlert, Log4OM, N1MM…)। बदलने के लिए: सेटिंग्स › QSO लॉग।
+ con passo 	 स्टेप के साथ 
+ dal server (sparisce per tutti i client)?	 सर्वर से (सभी क्लाइंट से गायब हो जाएगी)?
+ del client	 क्लाइंट का
+ del PC	 कंप्यूटर का
+ del server precedente, salto	 पिछले सर्वर से, अनदेखा
+ diverso da quello visto da internet: CGNAT o doppio NAT	 इंटरनेट से दिखने वाले से अलग: CGNAT या डबल NAT
+ e altri 	 और अन्य 
+ e fermato messaggi WAV e CW: la radio non trasmette finché non sblocchi.\n\n	 और WAV संदेश व CW रोक दिए: जब तक आप अनलॉक नहीं करते रेडियो ट्रांसमिट नहीं करेगा।\n\n
+ e viene scollegato subito	 और तुरंत डिस्कनेक्ट करें
+ giri né il server né il client hanno aperto una porta raggiungibile	 दौरों में न सर्वर ने न क्लाइंट ने पहुँच योग्य पोर्ट खोला
+ Hz, ricampionato a 	 Hz, पुनः सैंपल किया गया 
+ Il CAT passa da rigctld con il modello Hamlib della radio (scelto qui o riconosciuto dall'indirizzo CI-V), l'audio della radio arriva al microfono e all'altoparlante di questo PC, PTT e CW via CAT, panadapter dallo scopio della radio. La password resta cifrata su questo PC.	 CAT रेडियो के Hamlib मॉडल के साथ rigctld से जाता है (यहाँ चुना गया या CI-V पते से पहचाना गया), रेडियो की आवाज़ इस कंप्यूटर के माइक्रोफ़ोन और स्पीकर से निकलती है, PTT और CW, CAT से, panadapter रेडियो की स्क्रीन से। पासवर्ड इस कंप्यूटर पर एन्क्रिप्टेड रहता है।
+ in 10 minuti, ultimo: 	 10 मिनट में, अंतिम: 
+ in rete (	 नेटवर्क पर (
+ in uso	 उपयोग में
+ kHz (torna all'ultima frequenza usata sulla banda)	 kHz (बैंड पर आख़िरी इस्तेमाल हुई फ़्रीक्वेंसी पर लौटता है)
+ NON aperta sul router	 राउटर में नहीं खुला
+ non apribile o chiusa: 	 खोला नहीं जा सकता या बंद: 
+ non apribile: 	 खोला नहीं जा सकता: 
+ non raggiungibile da internet: provo la successiva	 इंटरनेट से पहुँच योग्य नहीं: अगला आज़माता हूँ
+ non raggiungibile: 	 पहुँच योग्य नहीं: 
+ non riuscita: 	 विफल: 
+ non riuscito: 	 विफल: 
+ non è raggiungibile da internet; la tengo per la rete locale	 इंटरनेट से पहुँच योग्य नहीं; लोकल नेटवर्क के लिए रखता हूँ
+ occupata (	 व्यस्त (
+ per il codice fisso del server.	 सर्वर के स्थायी कोड पर।
+ perso dopo 12 tentativi	 12 प्रयासों के बाद खो गया
+ programma/i collegato/i	 प्रोग्राम कनेक्टेड
+ pronta	 तैयार
+ QSO. Il file ADIF va bene per LoTW (TQSL), QRZ, Club Log e gli altri programmi di log.	 QSO। ADIF फ़ाइल LoTW (TQSL), QRZ, Club Log और अन्य लॉग प्रोग्राम के लिए उपयुक्त है।
+ Ricorda di aggiornare anche l'altro PC.	 दूसरे कंप्यूटर को भी अपडेट करना याद रखें।
+ rifiutata dal router (	 राउटर ने अस्वीकार किया (
+ s): ho tolto il PTT. Rilascialo e premilo di nuovo per trasmettere ancora.	 सेकंड): मैंने PTT छोड़ दिया। फिर से ट्रांसमिट करने के लिए छोड़ें और दोबारा दबाएँ।
+ sulla porta del CAT: lo comanda rigctld	 CAT पोर्ट पर: rigctld इसे संभालता है
+ tasti già usati da altri programmi	 कुंजियाँ जो अन्य प्रोग्राम इस्तेमाल कर रहे हैं
+ tasti non registrati	 कुंजियाँ पंजीकृत नहीं
+ TCP (controllo)	 TCP (नियंत्रण)
+ TCP (controllo)\n• 	 TCP (नियंत्रण)\n• 
+ TCP e UDP (audio)	 TCP और UDP (ऑडियो)
+ tentativi	 प्रयास
+ usa la 	 इस्तेमाल करता है 
+ usa la versione 	 संस्करण इस्तेमाल करता है 
+ usa una versione precedente alla 0.2.3: funziona, ma non dice la sua versione. 	 0.2.3 से पुराना संस्करण इस्तेमाल करता है: काम करता है, लेकिन अपना संस्करण नहीं बताता। 
+ · abbinato il 	 · ने जोड़ा 
+ · aperte con PCP	 · PCP से खुला
+ · ascoltano 	 · श्रोता: 
+ · audio cifrato AES-256	 · AES-256 एन्क्रिप्टेड ऑडियो
+ · audio LPCM 16 bit a 	 · LPCM ऑडियो 16 बिट, दर 
+ · client del server di 	 · सर्वर का क्लाइंट, पता 
+ · client diretto alla radio 	 · रेडियो का सीधा क्लाइंट 
+ · Codice di accesso: 	 · पासवर्ड: 
+ · coincide	 · मेल खाता है
+ · COLLEGAMENTO DIRETTO	 · सीधा कनेक्शन
+ · collegamento diretto	 · सीधा कनेक्शन
+ · collegamento inverso sulla porta 	 · पोर्ट पर उल्टा कनेक्शन 
+ · collegamento inverso sulle porte del client 	 · क्लाइंट के पोर्ट पर उल्टा कनेक्शन 
+ · COLLEGATO ORA	 · अभी कनेक्टेड
+ · compatibili	 · संगत
+ · controllato ogni 60 s	 · हर 60 सेकंड जाँच
+ · da internet NON raggiungibili: controlla l'inoltro sul router verso 	 · इंटरनेट से पहुँच योग्य नहीं: राउटर में फ़ॉरवर्डिंग जाँचें, की ओर 
+ · dal programma: 	 · प्रोग्राम का: 
+ · dalla sua rete escono solo le porte 	 · उसके नेटवर्क से केवल ये पोर्ट बाहर जाते हैं: 
+ · Esc interrompe	 · Esc रोकता है
+ · frequenze RX 	 · RX फ़्रीक्वेंसी 
+ · in ascolto: 	 · सुन रहा है: 
+ · IN USO	 · उपयोग में
+ · indirizzo 	 · पता 
+ · IP esterno 	 · बाहरी IP 
+ · IP esterno dichiarato dal router: 	 · राउटर द्वारा बताया बाहरी IP: 
+ · la sua rete fa uscire solo le porte 	 · उसका नेटवर्क केवल ये पोर्ट बाहर जाने देता है: 
+ · le comunico al broker MQTT	 · इन्हें MQTT broker पर घोषित करता हूँ
+ · massimo 	 · अधिकतम 
+ · modello non riconosciuto	 · मॉडल पहचाना नहीं गया
+ · NON coincide con quello del router: probabile CGNAT o doppio NAT	 · राउटर वाले से मेल नहीं खाता: संभवतः CGNAT या डबल NAT
+ · offset: passo 	 · शिफ़्ट: स्टेप 
+ · PCP non riuscito: firewall IPv6 da aprire a mano	 · PCP विफल: IPv6 फ़ायरवॉल हाथ से खोलना होगा
+ · porte 	 · पोर्ट 
+ · porte NON raggiungibili da internet	 · पोर्ट इंटरनेट से पहुँच योग्य नहीं
+ · profilo 	 · प्रोफ़ाइल 
+ · QSO iniziato alle 	 · QSO शुरू हुआ 
+ · raggiungibili da internet	 · इंटरनेट से पहुँच योग्य
+ · rete locale 	 · लोकल नेटवर्क 
+ · server: la radio è collegata qui · audio cifrato AES-256	 · सर्वर: रेडियो यहाँ कनेक्टेड है · AES-256 एन्क्रिप्टेड ऑडियो
+ · SOLO ASCOLTO	 · केवल सुनना
+ · tu sei in solo ascolto	 · आप केवल सुन रहे हैं
+ · uguale a quello del server: siete sulla stessa rete, provo prima la rete locale	 · सर्वर वाले जैसा: आप एक ही नेटवर्क पर हैं, पहले लोकल नेटवर्क आज़माता हूँ
+ · ultimo uso 	 · अंतिम उपयोग 
+ · verifica da internet: 	 · इंटरनेट से जाँच: 
+ · versione 	 · संस्करण 
+ è aperta sul router ma non è raggiungibile da internet: la chiudo e ne provo un'altra (	 राउटर में खुला है पर इंटरनेट से पहुँच योग्य नहीं: इसे बंद कर दूसरा आज़माता हूँ (
+ è chiusa)	 बंद है)
+ è pronta: si installa da sola e il programma si riavvia appena finisce la sessione.	 तैयार है: अपने आप इंस्टॉल होगा और सत्र ख़त्म होते ही प्रोग्राम फिर से शुरू होगा।
+ è raggiungibile da internet	 इंटरनेट से पहुँच योग्य
+ è raggiungibile: ora è la porta di controllo del server (la 	 पहुँच योग्य: अब यह सर्वर का नियंत्रण पोर्ट है (यह 
+ → il PC server scarta le connessioni: quasi certamente il firewall di Windows sul server (Impostazioni › Rete › «Consenti nel firewall»)	 → सर्वर का कंप्यूटर कनेक्शन अस्वीकार करता है: लगभग निश्चित रूप से सर्वर पर Windows फ़ायरवॉल (सेटिंग्स › नेटवर्क › «फ़ायरवॉल में अनुमति दें»)
+(file assente)\n	(फ़ाइल नहीं मिली)\n
+(nessuna radio)	(कोई रेडियो नहीं)
+(nessuna)	(कोई नहीं)
+(non leggibile: 	(अपठनीय: 
+(protezione disattivata 	(सुरक्षा बंद 
+(stessa porta del CAT)	(CAT वाला पोर्ट)
+(stessa porta del PTT)	(PTT वाला पोर्ट)
+(… solo l'ultima parte: 	(… केवल अंतिम भाग: 
+) al tentativo 	) प्रयास में 
+) non è scrivibile con il tuo utente: installa la versione nuova a mano	) आपके उपयोगकर्ता के लिए लिखने योग्य नहीं: नया संस्करण हाथ से इंस्टॉल करें
+) · Ctrl+Alt+F1..F8 da altri programmi · Esc interrompe	) · अन्य प्रोग्राम से Ctrl+Alt+F1..F8 · Esc रोकता है
+) · IP esterno 	) · बाहरी IP 
+) · le comunico al broker MQTT	) · इन्हें MQTT broker पर घोषित करता हूँ
+) · senza server	) · सर्वर के बिना
+), non dal router principale: non lo considero	), मुख्य राउटर से नहीं: अनदेखा
+), non il router che porta a internet: le porte aperte lì non arrivano da fuori. Cerco un altro router UPnP…	), इंटरनेट वाला राउटर नहीं: वहाँ खुले पोर्ट बाहर से अंदर आने नहीं देते। दूसरा UPnP राउटर खोज रहा हूँ…
+), non sul router principale	), मुख्य राउटर में नहीं
+), questo PC la 	), यह कंप्यूटर 
+): abbinamenti e accessi dal browser sospesi per 15 minuti. I client già abbinati si collegano normalmente.	): जोड़ना और ब्राउज़र से पहुँच 15 मिनट के लिए ब्लॉक। पहले से जोड़े गए क्लाइंट सामान्य रूप से जुड़ते हैं।
+): chiudi ARCP-890 o un altro programma KNS; il CAT funziona, l'audio no	): ARCP-890 या कोई अन्य KNS प्रोग्राम बंद करें; CAT काम करता है, ऑडियो नहीं
+): chiudi l'altro programma TCI o cambia porta	): दूसरा TCI प्रोग्राम बंद करें या पोर्ट बदलें
+): chiudi l'altro rigctld o cambia porta	): दूसरा rigctld बंद करें या पोर्ट बदलें
+): la trasmissione remota è bloccata per 	): रिमोट ट्रांसमिशन ब्लॉक है 
+): le chiedo al router come porte esterne	): इन्हें राउटर से बाहरी पोर्ट के रूप में माँगता हूँ
+): nessuna risposta	): कोई जवाब नहीं
+): restano quelle di prima.	): पिछला बना रहता है।
+): se è una VPN, spegnila e riavvia il programma.	): अगर यह VPN है तो इसे बंद करें और प्रोग्राम फिर से शुरू करें।
+): visto come 	): इस रूप में दिखा 
+, audio TCP e UDP 	, ऑडियो TCP और UDP 
+, audio TCP/UDP 	, ऑडियो TCP/UDP 
+, audio UDP 	, ऑडियो UDP 
+, da −50 a +50 kHz, rotella del mouse = un passo	, −50 से +50 kHz तक, माउस व्हील = एक स्टेप
+, di altre sessioni 	, अन्य सत्रों से 
+, doppioni 	, डुप्लिकेट 
+, identificativo 	, ID 
+, in ritardo 	, दें 
+, internet non raggiungibile)	, इंटरनेट पहुँच योग्य नहीं)
+, inviati 	, भेजा 
+, oppure attivare UPnP sul router del client (allora apre le porte il client).\n\nDalla stessa rete locale il collegamento funziona comunque.	, या क्लाइंट के राउटर में UPnP चालू करें (तब क्लाइंट पोर्ट खोलता है)।\n\nउसी लोकल नेटवर्क से कनेक्शन हर हाल में काम करता है।
+, pronto 	, तैयार 
+, PTT spostato su 	, PTT ले जाया गया 
+, verso questo PC 	, इस कंप्यूटर की ओर 
+. Attiva l'UPnP sul router principale (di solito 192.168.1.1 o 192.168.0.1), oppure scegli due porte in Impostazioni › PORTE APERTE SUL ROUTER e inoltrale a mano	। मुख्य राउटर में UPnP चालू करें (आमतौर पर 192.168.1.1 या 192.168.0.1), या सेटिंग्स › राउटर में खुले पोर्ट में दो पोर्ट चुनकर हाथ से फ़ॉरवर्ड करें
+. Clic sulla barra del ROS per sbloccare.	। अनलॉक करने के लिए SWR बार पर क्लिक करें।
+. Indirizzi: 	। पते: 
+. Per farlo rientrare servirà un nuovo abbinamento.	। इसे फिर से आने देने के लिए नई जोड़ी चाहिए।
+. Pubblicati su 	। प्रकाशित 
+. Quando si scollega, il primo che si ricollega prende la radio.	। जब यह डिस्कनेक्ट हो, फिर से जुड़ने वाला पहला रेडियो संभालता है।
+. Riprovo da solo tra 30 secondi.	। मैं 30 सेकंड बाद अपने आप फिर कोशिश करूँगा।
+. Riprovo più tardi, oppure scaricalo dalla pagina.	। मैं बाद में फिर कोशिश करूँगा, या इसे पेज से डाउनलोड करें।
+. Scaricala dalla pagina delle release.	। इसे संस्करण पेज से डाउनलोड करें।
+. Tabella delle versioni compatibili: Aiuto › Versioni compatibili.	। संगत संस्करणों की तालिका: सहायता › संगत संस्करण।
+/2 senza risposta, riprovo	/2 बिना जवाब, फिर कोशिश
+/3: router non trovato (	/3: राउटर नहीं मिला (
+0,1 kHz in CW	CW में 0.1 kHz
+0.2.2 o precedente	0.2.2 या पुराना
+1 kHz in fonia	फ़ोन में 1 kHz
+: aggiunto ai candidati	: उम्मीदवारों में जोड़ा
+: avvio…	: शुरू हो रहा है…
+: c'è un operatore alla radio. Clic qui per togliere il blocco.	: रेडियो के पास एक ऑपरेटर है। ब्लॉक हटाने के लिए यहाँ क्लिक करें।
+: chiusura non riuscita (	: बंद करना विफल (
+: doppio NAT (davanti c'è un altro router)	: डबल NAT (इसके आगे एक और राउटर है)
+: funziona, ma mancano alcune funzioni nuove. Conviene aggiornarlo alla 	: काम करता है, लेकिन कुछ नई सुविधाएँ नहीं हैं। अपडेट करना बेहतर है 
+: già usata da un altro programma di questo PC, torno alle porte automatiche	: इस कंप्यूटर पर कोई अन्य प्रोग्राम पहले से इस्तेमाल कर रहा है, स्वचालित पोर्ट पर वापस
+: il programma può aprire da solo le porte. IP esterno dichiarato dal router: 	: प्रोग्राम ख़ुद पोर्ट खोल सकता है। राउटर द्वारा बताया बाहरी IP: 
+: il router non apre porte, uso la porta del PC 	: राउटर पोर्ट नहीं खोलता, कंप्यूटर का पोर्ट इस्तेमाल करता हूँ 
+: il router non risponde	: राउटर जवाब नहीं देता
+: il router rifiuta tutte le porte	: राउटर सभी पोर्ट अस्वीकार करता है
+: IP condiviso dell'operatore (CGNAT)	: प्रदाता का साझा IP (CGNAT)
+: la porta 	: पोर्ट 
+: macro vuota (usa il pulsante Macro…)	: खाली मैक्रो (मैक्रो… बटन इस्तेमाल करें)
+: nessun dato della cascata (controlla porta, velocità, indirizzo e che la porta sia impostata come CI-V)	: वॉटरफ़ॉल डेटा नहीं (पोर्ट, गति, पता और कि पोर्ट CI-V के रूप में सेट है जाँचें)
+: nessun dato della cascata, la riaccendo	: वॉटरफ़ॉल डेटा नहीं, फिर से चालू कर रहा हूँ
+: nessun file assegnato (usa il pulsante File WAV…)	: कोई फ़ाइल निर्दिष्ट नहीं (WAV फ़ाइलें… बटन इस्तेमाल करें)
+: nessun router UPnP, porta non aperta	: कोई UPnP राउटर नहीं, पोर्ट नहीं खुला
+: nessuna in questo momento. Scegli due porte qui sopra (per esempio 47001 e 47002) e inoltrale sul router verso 	: अभी कोई नहीं। ऊपर दो पोर्ट चुनें (जैसे 47001 और 47002) और राउटर में फ़ॉरवर्ड करें, की ओर 
+: nessuna porta aperta dopo 	: कोई पोर्ट नहीं खुला, बाद 
+: nome non risolto	: नाम हल नहीं हो सकता
+: non disponibile con questa radio (o non ancora letto)	: इस रेडियो के साथ उपलब्ध नहीं (या अभी पढ़ा नहीं गया)
+: panadapter in rete non ancora disponibile	: नेटवर्क panadapter अभी उपलब्ध नहीं
+: porta 	: पोर्ट 
+: porta esterna 	: बाहरी पोर्ट 
+: porta TCP 	: TCP पोर्ट 
+: porta UDP 	: UDP पोर्ट 
+: propongo le mie porte	: अपने पोर्ट सुझाता हूँ
+: provo con 	: आज़मा रहा हूँ 
+: provo una sola porta (le altre sarebbero bloccate allo stesso modo)	: केवल एक पोर्ट आज़माता हूँ (दूसरा भी इसी तरह ब्लॉक होगा)
+: riconosciuta come 	: पहचाना गया 
+: rilascia il PTT e riprova.	: PTT छोड़ें और फिर कोशिश करें।
+: ripetitore o nodo mesh in modo router, decoder, router in cascata), 	: रिपीटर या राउटर मोड में mesh नोड, डिकोडर, श्रृंखला में राउटर), 
+: ripetitore, nodo mesh, decoder o router in cascata), quindi le porte non sono state aperte sul router giusto.	: रिपीटर, mesh नोड, डिकोडर या श्रृंखला में राउटर), इसलिए पोर्ट सही राउटर में नहीं खुले।
+: riprovo le porte	: पोर्ट फिर से आज़मा रहा हूँ
+: router senza UPnP, provo la porta locale 	: UPnP के बिना राउटर, लोकल पोर्ट आज़माता हूँ 
+: router senza UPnP, uso la porta del PC 	: UPnP के बिना राउटर, कंप्यूटर का पोर्ट इस्तेमाल करता हूँ 
+: se il client non entra, si passa al ciclo delle porte con il collegamento inverso	: अगर क्लाइंट अंदर न आए तो उल्टे कनेक्शन के साथ पोर्ट चक्र पर जाते हैं
+: serve UPnP, DMZ o un inoltro manuale sul router di questo PC, oppure i due PC sulla stessa rete	: इस कंप्यूटर के राउटर में UPnP, DMZ या मैनुअल फ़ॉरवर्डिंग चाहिए, या दोनों कंप्यूटर एक ही नेटवर्क पर
+: stesso indirizzo 	: वही पता 
+; le porte IPv6 vanno aperte a mano nel router (firewall IPv6)	; IPv6 पोर्ट राउटर में हाथ से खोलने होंगे (IPv6 फ़ायरवॉल)
+a cono (mappatura stabile)	कोन (स्थिर मैपिंग)
+Abbina	जोड़ें
+Abbina un altro server	दूसरा सर्वर जोड़ें
+Abbina un altro server; quelli già abbinati restano nell'elenco	दूसरा सर्वर जोड़ें; पहले से जोड़े गए सूची में रहते हैं
+Abbina un nuovo client	नया क्लाइंट जोड़ें
+Abbinamento	जोड़ना
+ABBINAMENTO (una sola volta per server)\nIl server mostra un NUMERO DI 10 CIFRE (es. 482 913 0571), valido 10 minuti e una sola volta: il client lo scrive\ne preme «Abbina». Il numero non contiene l'indirizzo del server: il client lo riceve cifrato (AES-256-GCM) dal\nbroker MQTT, quindi per abbinare serve almeno un broker raggiungibile. Il calcolo della chiave dal numero è\nvolutamente lento (qualche secondo sul client) e cambia ogni 10 minuti: provare tutti i numeri non serve.\nLa finestra mostra il dialogo con i broker MQTT e con il server: ▶ inviato, ◀ ricevuto, ✗ errore, ✓ completato.\n«Copia registro» mette il testo negli appunti.\nSERVER ABBINATI (client): ogni server abbinato resta in un elenco con la sua chiave. Nel riquadro del server della\nfinestra principale si sceglie a quale collegarsi (uno solo per volta: scegliendone un altro il collegamento in\ncorso si chiude); «Abbina nuovo…» aggiunge un server. In Impostazioni › Abbinamento si rinomina o si toglie un\nserver.\nCLIENT ABBINATI (server): anche il server tiene un elenco di client, ognuno con la sua chiave; un abbinamento nuovo\nnon toglie gli altri. Si collega un client per volta: un secondo client trova «server occupato» con il nominativo\ndi chi opera e riprova da solo ogni 30 secondi. In Impostazioni › Abbinamento si rinomina un client o gli si\ntoglie l'accesso (chiave cancellata, scollegato subito se è collegato).\nCODICE FISSO DEL SERVER: opzione delle Impostazioni (disattivata all'installazione). Un codice di 12 cifre che vale\nfinché non lo cambi: chi lo riceve si abbina quando vuole, scrivendolo al posto del numero. Comodo ma meno sicuro\ndel numero temporaneo: dallo solo a persone fidate e cambialo se è circolato troppo. Cambiarlo non toglie\nl'accesso ai client già abbinati.\nINDIRIZZI CIFRATI: l'indirizzo IP del server passa solo cifrato sui broker MQTT (abbinamento e riconnessioni) e\nnei codici di riserva; i nomi dei canali MQTT sono impronte che non rivelano nulla.	जोड़ना (हर सर्वर के लिए केवल एक बार)\nसर्वर 10 अंकों की संख्या दिखाता है (जैसे 482 913 0571), 10 मिनट और केवल एक बार के लिए मान्य: क्लाइंट इसे टाइप करता है\nऔर «जोड़ें» दबाता है। संख्या में सर्वर का पता नहीं होता: क्लाइंट इसे एन्क्रिप्टेड (AES-256-GCM) रूप में\nMQTT broker से पाता है, इसलिए जोड़ने के लिए कम से कम एक पहुँच योग्य broker चाहिए। संख्या से कुंजी की गणना\nजानबूझकर धीमी है (क्लाइंट पर कुछ सेकंड) और हर 10 मिनट बदलती है: सभी संख्याएँ आज़माना बेकार है।\nविंडो MQTT brokers और सर्वर से संवाद दिखाती है: ▶ भेजा, ◀ प्राप्त, ✗ त्रुटि, ✓ पूर्ण।\n«लॉग कॉपी करें» पाठ को क्लिपबोर्ड पर रखता है।\nजोड़े गए सर्वर (क्लाइंट): हर जोड़ा गया सर्वर अपनी कुंजी के साथ सूची में रहता है। मुख्य\nविंडो के सर्वर फ़ील्ड में चुनें किससे जुड़ना है (एक बार में एक: दूसरा चुनने पर\nवर्तमान कनेक्शन बंद होता है); «नया जोड़ें…» सर्वर जोड़ता है। सेटिंग्स › जोड़ना में सर्वर का नाम बदलें या उसे\nहटाएँ।\nजोड़े गए क्लाइंट (सर्वर): सर्वर के पास भी क्लाइंट की सूची है, हर एक अपनी कुंजी के साथ; नई जोड़ी\nदूसरों को नहीं हटाती। एक बार में एक क्लाइंट जुड़ता है: दूसरे क्लाइंट को «सर्वर व्यस्त है» मिलता है, इस्तेमाल करने वाले\nके कॉल साइन के साथ, और वह हर 30 सेकंड अपने आप फिर कोशिश करता है। सेटिंग्स › जोड़ना में क्लाइंट का नाम बदलें या\nउसकी पहुँच वापस लें (कुंजी हटाई, जुड़ा हो तो तुरंत डिस्कनेक्ट)।\nसर्वर का स्थायी कोड: सेटिंग्स में विकल्प (इंस्टॉल पर बंद)। 12 अंकों का कोड जो\nबदलने तक मान्य है: जिसके पास हो वह संख्या की जगह इसे टाइप कर जब चाहे जोड़ता है। सुविधाजनक, लेकिन अस्थायी संख्या\nसे कम सुरक्षित: केवल भरोसेमंद लोगों को दें और ज़्यादा फैल जाए तो बदल दें। इसे बदलने से\nपहले से जोड़े गए क्लाइंट की पहुँच नहीं हटती।\nएन्क्रिप्टेड पते: सर्वर का IP पता केवल एन्क्रिप्टेड रूप में MQTT brokers से गुज़रता है (जोड़ना और पुनः कनेक्शन) और\nबैकअप कोड में; MQTT चैनलों के नाम फ़िंगरप्रिंट हैं जो कुछ प्रकट नहीं करते।
+Abbinamento completato. Da ora il collegamento è automatico.	जोड़ना पूर्ण। अब से कनेक्शन स्वचालित होगा।
+Abbinamento completato: il client è stato aggiunto all'elenco. Da ora il collegamento è automatico.	जोड़ना पूर्ण: क्लाइंट सूची में जोड़ा गया। अब से कनेक्शन स्वचालित होगा।
+Abbinamento con l'altro PC	दूसरे कंप्यूटर के साथ जोड़ना
+abbinamento da 	जोड़ना, से 
+ABBINAMENTO E REGISTRI	जोड़ना और लॉग
+Abbinamento in corso…	जोड़ना जारी है…
+Abbinamento non riuscito dopo il ciclo delle porte (vedi il registro).	पोर्ट चक्र के बाद जोड़ना विफल (लॉग देखें)।
+abbinamento precedente	पिछली जोड़ी
+Abbina…	जोड़ें…
+ACCESSO DAL BROWSER	ब्राउज़र से पहुँच
+ACCESSO DAL BROWSER (SERVER)	ब्राउज़र से पहुँच (सर्वर)
+ACCESSO DAL BROWSER (server, dalla 0.3.1)\nImpostazioni › Accesso dal browser: il server serve una pagina HTTPS (porta 8443) per telefono, tablet e PC, senza\ninstallare niente. Si entra con il codice fisso del server: il codice non passa in rete (sfida e risposta).\nLa pagina «Trova il server» (Impostazioni › «Salva la pagina…», da tenere come file sul telefono o sul PC) chiede\nl'indirizzo ai broker MQTT con il codice fisso: arriva cifrato insieme all'impronta del certificato. Prova prima\nla VPN, poi la rete di casa, poi l'IP pubblico. Da fuori casa serve una VPN (Tailscale, WireGuard…) o la porta\naperta sul router; dietro CGNAT solo la VPN. La prima volta il browser avvisa del certificato fatto dal server:\nsi confronta l'impronta e si accetta (iPhone: si installa il certificato come profilo). Il browser compare\nnell'elenco dei client come «Browser»: lì si sceglie se può trasmettere. Un operatore per volta, come sempre.	ब्राउज़र से पहुँच (सर्वर, 0.3.1 से)\nसेटिंग्स › ब्राउज़र से पहुँच: सर्वर फ़ोन, टैबलेट और कंप्यूटर के लिए HTTPS पेज (पोर्ट 8443) देता है, बिना\nकुछ इंस्टॉल किए। सर्वर के स्थायी कोड से प्रवेश करें: कोड नेटवर्क पर नहीं जाता (चुनौती और उत्तर)।\n«सर्वर खोजें» पेज (सेटिंग्स › «पेज सहेजें…», फ़ोन या कंप्यूटर पर फ़ाइल के रूप में) स्थायी कोड के साथ\nMQTT brokers से पता माँगता है: यह प्रमाणपत्र के फ़िंगरप्रिंट के साथ एन्क्रिप्टेड आता है। यह पहले\nVPN आज़माता है, फिर घरेलू नेटवर्क, फिर सार्वजनिक IP। घर से बाहर VPN (Tailscale, WireGuard…) या पोर्ट\nराउटर में खुला चाहिए; CGNAT के पीछे केवल VPN। पहली बार ब्राउज़र सर्वर के बनाए प्रमाणपत्र के बारे में चेतावनी देता है:\nफ़िंगरप्रिंट की तुलना करें और स्वीकार करें (iPhone: प्रमाणपत्र को प्रोफ़ाइल के रूप में इंस्टॉल करें)। ब्राउज़र\nक्लाइंट सूची में «ब्राउज़र» के रूप में दिखता है: वहाँ चुनें कि वह ट्रांसमिट कर सकता है या नहीं। एक बार में एक ऑपरेटर, हमेशा की तरह।
+Accesso dal browser: pagina web HTTPS della stazione (si entra con il codice fisso)	ब्राउज़र से पहुँच: स्टेशन का HTTPS वेब पेज (स्थायी कोड से प्रवेश)
+accesso rifiutato (nome utente o password): riprovo	पहुँच अस्वीकृत (उपयोगकर्ता नाम या पासवर्ड): फिर कोशिश
+accesso rifiutato dalla radio (sessione precedente ancora aperta?): mi ricollego	रेडियो ने पहुँच अस्वीकार की (पिछला सत्र अभी खुला?): फिर से जुड़ रहा हूँ
+accesso rifiutato, riprovo come 	पहुँच अस्वीकृत, फिर कोशिश इस रूप में 
+accesso riuscito	पहुँच दी गई
+Accetta nuovi client con il codice fisso del server	सर्वर के स्थायी कोड से नए क्लाइंट स्वीकार करें
+AGC: veloce, medio, lento	AGC: तेज़, मध्यम, धीमा
+Aggiorna adesso	अभी अपडेट करें
+AGGIORNAMENTI AUTOMATICI (dalla 0.3.2)\nSe la release è più nuova, il programma scarica il pacchetto adatto a questo PC, ne controlla dimensione e impronta\nSHA-256 e si riavvia nella versione nuova, solo quando non c'è una sessione in corso e non si trasmette: con la\nsessione aperta la versione nuova resta pronta e si installa appena finisce. Il server riparte da solo con le stesse\nimpostazioni; impostazioni, chiavi, abbinamenti e registri non si toccano.\nSi aggiornano da soli: Setup e zip di Windows, tar.gz portatili (Linux, Raspberry Pi, Alpine), AppImage,\nIP-TRX-CTRL.app sul Mac (in Applicazioni o in un'altra cartella scrivibile).\nNON si aggiornano da soli i pacchetti di sistema .deb, .rpm, Arch e Slackware (installati da root in /opt): compare\nsolo la riga della versione nuova; si installa il pacchetto nuovo con lo stesso comando della prima volta.\nCon gli aggiornamenti automatici spenti (Impostazioni › Finestra principale) resta la riga in alto con «Aggiorna\nadesso». La 0.3.0 e la 0.3.1 non si aggiornano da sole: la 0.3.2 si installa a mano una volta.	स्वचालित अपडेट (0.3.2 से)\nअगर संस्करण नया है, प्रोग्राम इस कंप्यूटर के अनुकूल पैकेज डाउनलोड करता है, आकार और SHA-256\nफ़िंगरप्रिंट जाँचता है और नए संस्करण में तभी फिर से शुरू होता है जब कोई सत्र चालू न हो और ट्रांसमिशन न हो:\nखुले सत्र के साथ नया संस्करण तैयार प्रतीक्षा करता है और सत्र ख़त्म होते ही इंस्टॉल होता है। सर्वर उन्हीं\nसेटिंग्स के साथ अपने आप फिर शुरू होता है; सेटिंग्स, कुंजियाँ, जोड़ियाँ और लॉग वैसे ही रहते हैं।\nअपने आप अपडेट होते हैं: Windows Setup और zip, पोर्टेबल tar.gz (Linux, Raspberry Pi, Alpine), AppImage,\nMac पर IP-TRX-CTRL.app (एप्लिकेशन या किसी अन्य लिखने योग्य फ़ोल्डर में)।\nअपने आप अपडेट नहीं होते: सिस्टम पैकेज .deb, .rpm, Arch और Slackware (root द्वारा /opt में इंस्टॉल): केवल\nनए संस्करण की पंक्ति दिखती है; नया पैकेज पहली बार वाले आदेश से इंस्टॉल होता है।\nस्वचालित अपडेट बंद होने पर (सेटिंग्स › मुख्य विंडो) पंक्ति ऊपर «अभी अपडेट\nकरें» के साथ रहती है। 0.3.0 और 0.3.1 अपने आप अपडेट नहीं होते: 0.3.2 एक बार हाथ से इंस्टॉल होता है।
+Aggiornamenti automatici non disponibili su questo PC: 	इस कंप्यूटर पर स्वचालित अपडेट उपलब्ध नहीं: 
+Aggiornamenti automatici: scarica e installa da solo la versione nuova e riavvia il programma, solo quando non c'è una sessione in corso e non si trasmette	स्वचालित अपडेट: नया संस्करण ख़ुद डाउनलोड और इंस्टॉल करता है और प्रोग्राम तभी फिर शुरू करता है जब कोई सत्र चालू न हो और ट्रांसमिशन न हो
+aggiornamento	अपडेट
+Aggiornamento a 	अपडेट, की ओर 
+alcune porte risultavano raggiungibili ma la connessione non è riuscita: controlla il firewall di Windows su entrambi i PC	कुछ पोर्ट पहुँच योग्य थे पर कनेक्शन विफल: दोनों कंप्यूटर पर Windows फ़ायरवॉल जाँचें
+All'UPnP non risponde il router che porta a internet ma un altro apparecchio della rete (	UPnP पर इंटरनेट वाला राउटर नहीं बल्कि नेटवर्क का कोई अन्य उपकरण जवाब देता है (
+All'UPnP risponde un altro apparecchio della rete (	नेटवर्क का कोई अन्य उपकरण UPnP पर जवाब देता है (
+ALSA non disponibile: 	ALSA उपलब्ध नहीं: 
+ALSA: formato 8 kHz non accettato da 	ALSA: 8 kHz फ़ॉर्मेट स्वीकार नहीं किया 
+ALSA: impossibile aprire 	ALSA: खोला नहीं जा सकता 
+Altoparlante (dalla radio)	स्पीकर (रेडियो से)
+Altri client e pagine web possono collegarsi in solo ascolto mentre un operatore usa la radio (fino a 8)	जब ऑपरेटर रेडियो इस्तेमाल कर रहा हो, अन्य क्लाइंट और वेब पेज केवल सुनने के लिए जुड़ सकते हैं (8 तक)
+amministratore	प्रशासक
+Anche con la barra spaziatrice	स्पेस बार से भी
+Annulla	रद्द करें
+Apertura porte sul router…	राउटर में पोर्ट खोलें…
+Apri cartella dati	डेटा फ़ोल्डर खोलें
+Apri il filtro della radio in CW	CW में रेडियो का फ़िल्टर खोलें
+Apri la pagina	पेज खोलें
+Apri la pagina delle segnalazioni	रिपोर्ट पेज खोलें
+Apri la porta anche sul router (UPnP): accesso da internet senza VPN	पोर्ट राउटर में भी खोलें (UPnP): बिना VPN इंटरनेट से पहुँच
+Ascolto F	सुनें F
+Attenuatore: ogni clic passa al valore successivo che la radio accetta, poi spento	एटेन्यूएटर: हर क्लिक रेडियो द्वारा स्वीकार अगले मान पर, फिर बंद
+Attiva il TCI nel programma della radio (ExpertSDR: Opzioni › TCI, porta 40001 di serie; Thetis: Setup › Network › TCI). Dal TCI arrivano frequenze, modo, split, potenza, S-meter, potenza in uscita e ROS; il PTT «CAT» diventa il PTT TCI. Con l'audio TCI l'audio di ricezione e trasmissione passa dal WebSocket, senza schede né cavi.	रेडियो के प्रोग्राम में TCI चालू करें (ExpertSDR: Options › TCI, पोर्ट 40001 डिफ़ॉल्ट; Thetis: Setup › Network › TCI)। TCI से फ़्रीक्वेंसी, मोड, split, पावर, S-meter, आउटपुट पावर और SWR आते हैं; PTT «CAT», TCI PTT बन जाता है। TCI ऑडियो के साथ रिसेप्शन और ट्रांसमिशन की आवाज़ WebSocket से जाती है, बिना साउंड कार्ड या केबल के।
+Attiva il VOX: il PTT parte da solo quando parli e si rilascia dopo la tenuta. Resta attivo finché non lo spegni; alla riapertura del programma è spento. Usa la cuffia. Soglia e tenuta in Impostazioni.	VOX चालू करें: बोलने पर PTT अपने आप चालू होता है और होल्ड समय के बाद छूटता है। आपके बंद करने तक चालू रहता है; प्रोग्राम फिर खुलने पर बंद होता है। हेडफ़ोन इस्तेमाल करें। सीमा और होल्ड सेटिंग्स में।
+Attiva UPnP almeno su uno dei due router (meglio su tutti e due), controlla che il server sia acceso, poi riavvia il programma. Ogni giro è scritto nel registro sessioni.log (Impostazioni › Apri cartella dati). Guida: Aiuto › Porte e collegamento.	दोनों राउटर में से कम से कम एक में UPnP चालू करें (बेहतर दोनों में), जाँचें कि सर्वर चालू है, फिर प्रोग्राम फिर शुरू करें। हर दौर लॉग sessioni.log में लिखा जाता है (सेटिंग्स › डेटा फ़ोल्डर खोलें)। गाइड: सहायता › पोर्ट और कनेक्शन।
+attivo	सक्रिय
+Attivo sulla porta 	पोर्ट पर सक्रिय 
+AUDIO\nSempre 8 kHz, 16 bit mono, cifrato AES-256-GCM.	ऑडियो\nहमेशा 8 kHz, 16 बिट मोनो, AES-256-GCM से एन्क्रिप्टेड।
+Audio (TCP e UDP)	ऑडियो (TCP और UDP)
+Audio dal client · verso la radio	क्लाइंट से ऑडियो · रेडियो की ओर
+Audio dal programma (il programma lo usa come USCITA)	प्रोग्राम से ऑडियो (प्रोग्राम इसे आउटपुट के रूप में इस्तेमाल करता है)
+Audio della radio via TCI (niente schede audio né cavi virtuali sul server)	TCI से रेडियो ऑडियो (सर्वर पर साउंड कार्ड या वर्चुअल केबल के बिना)
+Audio della radio · verso il client	रेडियो ऑडियो · क्लाइंट की ओर
+AUDIO OPUS (dalla 0.3.6)\nTra due programmi 0.3.6 o successivi l'audio viaggia compresso con Opus (16 kbit/s, voce a 8 kHz) invece che PCM:\nmeno banda, correzione degli errori (FEC) e riempimento dei buchi quando un pacchetto si perde. Con versioni\nprecedenti e con la pagina web resta PCM a 8 kHz; non c'è niente da impostare.	OPUS ऑडियो (0.3.6 से)\n0.3.6 या नए दो प्रोग्राम के बीच आवाज़ PCM की जगह Opus से संपीड़ित होकर जाती है (16 kbit/s, 8 kHz पर आवाज़):\nकम बैंडविड्थ, त्रुटि सुधार (FEC) और पैकेट खोने पर अंतराल भरना। पुराने\nसंस्करणों और वेब पेज के साथ 8 kHz पर PCM रहता है; सेट करने को कुछ नहीं।
+Audio verso il programma (il programma lo usa come INGRESSO)	प्रोग्राम की ओर ऑडियो (प्रोग्राम इसे इनपुट के रूप में इस्तेमाल करता है)
+AUDIO · 8 kHz, 16 bit mono · modalità condivisa	ऑडियो · 8 kHz, 16 बिट मोनो · साझा मोड
+automatico	स्वचालित
+Avvio…	शुरू हो रहा है…
+Avviso da ROS	SWR चेतावनी
+BANDE, PASSO E MEMORIE (dalla 0.3.0)\nBande da 160 m a 70 cm: un clic porta all'ultima frequenza usata su quella banda. Passo di sintonia da 1 Hz a\n25 kHz con ◀ ▶ (anche la rotella sopra i pulsanti). Memorie: «Salva…» le mette in questo PC oppure sul server,\ncomuni a tutti i client; «Vai» (o doppio clic) le richiama.	बैंड, स्टेप और मेमोरी (0.3.0 से)\n160 m से 70 cm तक बैंड: एक क्लिक बैंड पर आख़िरी इस्तेमाल हुई फ़्रीक्वेंसी पर ले जाता है। ट्यूनिंग स्टेप 1 Hz से\n25 kHz तक ◀ ▶ से (बटनों पर माउस व्हील भी)। मेमोरी: «सहेजें…» इन्हें इस कंप्यूटर या सर्वर पर रखता है,\nसभी क्लाइंट में साझा; «जाएँ» (या डबल क्लिक) इन्हें वापस लाता है।
+Benvenuto in IP-TRX-CTRL	IP-TRX-CTRL में स्वागत है
+Blocco da ROS	SWR ब्लॉक
+Blu	नीला
+blu	नीला
+Boost oltre soglia %	सीमा से ऊपर गेन %
+Brevi note tra chi opera e chi ascolta (anche dalla pagina web): «sono sui 40 m in FT8 fino alle 16:30», «dopo il net posso prenderla io?». Restano sul server per un'ora.	काम करने वाले और सुनने वाले के बीच छोटे नोट (वेब पेज से भी): «मैं 16:30 तक 40 m FT8 पर हूँ», «राउंड के बाद संभाल लूँ?»। ये सर्वर पर एक घंटा रहते हैं।
+Broker MQTT (uno per riga, host:porta)	MQTT brokers (हर पंक्ति में एक, host:port)
+c'è un operatore alla radio (trasmissione remota bloccata ancora 	रेडियो के पास एक ऑपरेटर है (रिमोट ट्रांसमिशन अभी ब्लॉक है 
+C'è una sessione in corso: aggiornando, il programma si riavvia e il collegamento si interrompe per qualche secondo. Aggiorno adesso?	सत्र चालू है: अपडेट से प्रोग्राम फिर शुरू होगा और कनेक्शन कुछ सेकंड के लिए टूटेगा। अभी अपडेट करें?
+Cambia codice	कोड बदलें
+cambio scheda…	साउंड कार्ड बदलें…
+Cartella	गाइड
+CAT (keyer della radio, send_morse)	CAT (रेडियो का कीयर, send_morse)
+CAT del server non disponibile	सर्वर CAT उपलब्ध नहीं
+CAT non risponde: 	CAT जवाब नहीं देता: 
+CAT ok · rigctld	CAT ठीक · rigctld
+CAT ok · TCI	CAT ठीक · TCI
+CAT VIA TCI (ExpertSDR, Thetis e altri SDR)\nImpostazioni › Radio (server) › Collegamento CAT: «TCI», con indirizzo e porta del programma della radio (di serie\n127.0.0.1 e 40001). Frequenze, modo, split, potenza, S-meter, potenza in uscita e ROS arrivano dal TCI; il PTT\n«CAT» diventa il PTT TCI e il testo CW parte con il keyer del programma della radio. Con «Audio della radio via\nTCI» anche l'audio di ricezione e trasmissione passa dal TCI: niente schede audio né cavi virtuali sul server.\nI programmi digitali del client funzionano come con Hamlib. Il pitch CW non arriva dal TCI: va regolato uguale\nnel programma e nella radio.\nFonti usate per il protocollo (confrontate tra loro; dove non concordano il programma legge i dati di ogni blocco):\n- Hamlib TCI Audio Sidechannel Protocol: intestazione audio di 64 byte, formati, TX_CHRONO\n  https://raw.githubusercontent.com/jfrancis42/hamlib-tci-sidecar/HEAD/PROTOCOL.md\n- JTDX, interfaccia TCI: tipi di flusso e comandi vfo, modulation, trx, split_enable, drive\n  https://deepwiki.com/jtdx-project/jtdx/4.1-tci-transceiver-interface\n- PE5JW, panoramica del protocollo TCI: comandi audio, sensori (rx_smeter, tx_sensors) e differenze tra programmi\n  https://github.com/pe5jw/tci-protocol-overview	TCI से CAT (ExpertSDR, Thetis और अन्य SDR)\nसेटिंग्स › रेडियो (सर्वर) › CAT कनेक्शन: «TCI», रेडियो के प्रोग्राम के पते और पोर्ट के साथ (डिफ़ॉल्ट\n127.0.0.1 और 40001)। TCI से फ़्रीक्वेंसी, मोड, split, पावर, S-meter, आउटपुट पावर और SWR आते हैं; PTT\n«CAT», TCI PTT बन जाता है और CW पाठ रेडियो के प्रोग्राम के कीयर से निकलता है। «TCI से रेडियो\nऑडियो» के साथ रिसेप्शन और ट्रांसमिशन की आवाज़ भी TCI से जाती है: सर्वर पर साउंड कार्ड या वर्चुअल केबल नहीं।\nक्लाइंट के डिजिटल प्रोग्राम Hamlib की तरह काम करते हैं। CW टोन TCI से नहीं आती: इसे प्रोग्राम और\nरेडियो में एक जैसी सेट करें।\nप्रोटोकॉल के स्रोत (आपस में तुलना की; जहाँ भिन्न हों, प्रोग्राम हर ब्लॉक में डेटा पढ़ता है):\n- Hamlib TCI Audio Sidechannel Protocol: 64 बाइट ऑडियो हेडर, फ़ॉर्मेट, TX_CHRONO\n  https://raw.githubusercontent.com/jfrancis42/hamlib-tci-sidecar/HEAD/PROTOCOL.md\n- JTDX, TCI इंटरफ़ेस: स्ट्रीम प्रकार और आदेश vfo, modulation, trx, split_enable, drive\n  https://deepwiki.com/jtdx-project/jtdx/4.1-tci-transceiver-interface\n- PE5JW, TCI प्रोटोकॉल का अवलोकन: ऑडियो आदेश, सेंसर (rx_smeter, tx_sensors) और प्रोग्रामों के अंतर\n  https://github.com/pe5jw/tci-protocol-overview
+CAVI creato il cavo virtuale 	केबल: वर्चुअल केबल बनाई 
+cavi IP-TRX-CTRL RX (il programma ascolta da «Monitor of IP-TRX-CTRL RX») e TX (il programma trasmette su «IP-TRX-CTRL TX»)	केबल IP-TRX-CTRL RX (प्रोग्राम «Monitor of IP-TRX-CTRL RX» से सुनता है) और TX (प्रोग्राम «IP-TRX-CTRL TX» पर ट्रांसमिट करता है)
+CAVI pactl non disponibile: 	केबल: pactl उपलब्ध नहीं: 
+Cerco il server…	सर्वर खोज रहा हूँ…
+CGNAT o doppio NAT	CGNAT या डबल NAT
+Chi ascolta sente anche l'operatore che trasmette (utile per i net; non nei modi dati e in CW)	सुनने वाला ट्रांसमिट कर रहे ऑपरेटर को भी सुनता है (राउंड में उपयोगी; डिजिटल मोड और CW में नहीं)
+Chiaro	हल्का
+chiaro	हल्का
+Chiedi al router di aprire le porte IPv6 con PCP (RFC 6887)	राउटर से PCP द्वारा IPv6 पोर्ट खोलने को कहें (RFC 6887)
+Chiudi	बंद करें
+Chiudi le Impostazioni: si apre la finestra con il numero di abbinamento per il nuovo client. I client già abbinati restano.	सेटिंग्स बंद करें: नए क्लाइंट के लिए जोड़ने की संख्या वाली विंडो खुलती है। पहले से जोड़े गए क्लाइंट रहते हैं।
+Chiudi le Impostazioni: si apre la finestra per il numero del nuovo server.	सेटिंग्स बंद करें: नए सर्वर की संख्या वाली विंडो खुलती है।
+Ci sono altre schede di rete attive (	अन्य सक्रिय नेटवर्क कार्ड हैं (
+Ciclo delle porte: giro 	पोर्ट चक्र: दौर 
+Classico	क्लासिक
+Clic = sintonia sul punto · rotella = un passo di sintonia · linea rossa = frequenza di ricezione, fascia chiara = filtro	क्लिक = वहाँ ट्यून · व्हील = एक ट्यूनिंग स्टेप · लाल रेखा = रिसेप्शन फ़्रीक्वेंसी, हल्की पट्टी = फ़िल्टर
+Clic su un segnale nel campo del pitch = pitch su quel segnale · fuori dal pitch = finestra di decodifica in più · F1..F8 mandano le macro CW anche da questa scheda	टोन क्षेत्र में सिग्नल पर क्लिक = उस सिग्नल पर टोन · टोन से बाहर = अतिरिक्त डिकोड विंडो · F1..F8 इस टैब से भी CW मैक्रो भेजते हैं
+CLIENT\ncomando la radio da remoto	क्लाइंट\nमैं रेडियो को दूर से नियंत्रित करता हूँ
+CLIENT (OPERATORE REMOTO)	क्लाइंट (रिमोट ऑपरेटर)
+Client (operatore remoto)	क्लाइंट (रिमोट ऑपरेटर)
+Client abbinati (ognuno con la sua chiave; si collega uno per volta, gli altri trovano il server occupato)	जोड़े गए क्लाइंट (हर एक अपनी कुंजी के साथ; एक बार में एक जुड़ता है, बाकी सर्वर व्यस्त पाते हैं)
+CLIENT DIRETTO\nradio in rete (Icom, Kenwood), senza server	सीधा क्लाइंट\nनेटवर्क पर रेडियो (Icom, Kenwood), सर्वर के बिना
+Client diretto (radio Icom o Kenwood in rete, senza server)	सीधा क्लाइंट (नेटवर्क पर Icom या Kenwood रेडियो, सर्वर के बिना)
+Client diretto: dopo il riavvio apri le Impostazioni e scrivi indirizzo, utente e password della radio Icom nel riquadro «Radio Icom in rete».	सीधा क्लाइंट: पुनः आरंभ के बाद सेटिंग्स खोलें और «नेटवर्क पर Icom रेडियो» फ़ील्ड में Icom रेडियो का पता, उपयोगकर्ता और पासवर्ड लिखें।
+codice 	कोड 
+Codice accettato, mi collego…	कोड स्वीकृत, जुड़ रहा हूँ…
+Codice di abbinamento errato.	गलत जोड़ने का कोड।
+Codice di riserva: il punto d'incontro non risponde, dettalo al client	बैकअप कोड: मिलन बिंदु जवाब नहीं देता, इसे क्लाइंट को पढ़कर सुनाएँ
+codice fisso	स्थायी कोड
+Codice fisso del server, sempre valido: 	सर्वर का स्थायी कोड, हमेशा मान्य: 
+Codice non valido: controlla di averlo scritto bene.	अमान्य कोड: जाँचें कि सही टाइप किया।
+Codice sbagliato.	गलत कोड।
+Collegamento	कनेक्शन
+collegamento a 	कनेक्शन, के साथ 
+Collegamento CAT	CAT कनेक्शन
+collegamento chiuso durante lo scambio	आदान-प्रदान के दौरान कनेक्शन बंद हुआ
+collegamento diretto	सीधा कनेक्शन
+Collegamento diretto IPv6 quando entrambi i PC hanno IPv6 (passa anche il CGNAT)	सीधा IPv6 कनेक्शन जब दोनों कंप्यूटर के पास IPv6 हो (CGNAT से भी गुज़रता है)
+Collegamento interrotto, riconnessione…	कनेक्शन टूटा, फिर से जुड़ रहा हूँ…
+Collegato	कनेक्टेड
+collegato a 	कनेक्टेड: 
+collegato al TS-890S 	TS-890S से कनेक्टेड 
+Collegato alla radio (diretto)	रेडियो से कनेक्टेड (सीधा)
+Collegato da	कनेक्टेड, यहाँ से:
+Colori	रंग
+COMANDI DELLA RADIO (dalla 0.3.0)\nNR, NB, NOTCH (notch automatico ANF), COMP (compressore della radio): acceso/spento. ATT e PRE: ogni clic passa al\nvalore successivo che la radio accetta, poi spento. AGC: veloce, medio, lento. SQL: squelch 0-100 %. Strumenti\nALC e Po accanto al ROS. Sono comandi standard di Hamlib: un pulsante grigio = la radio non lo fornisce.\nCon il CAT via TCI funzionano NR, NB, NOTCH e SQL.	रेडियो आदेश (0.3.0 से)\nNR, NB, NOTCH (स्वचालित notch ANF), COMP (रेडियो का कंप्रेसर): चालू/बंद। ATT और PRE: हर क्लिक\nरेडियो द्वारा स्वीकार अगले मान पर, फिर बंद। AGC: तेज़, मध्यम, धीमा। SQL: squelch 0-100 %। मीटर\nALC और Po, SWR के बगल में। ये मानक Hamlib आदेश हैं: स्लेटी बटन = रेडियो यह नहीं देता।\nTCI से CAT के साथ NR, NB, NOTCH और SQL काम करते हैं।
+Comandi della radio (NR, NB, Notch, ATT, preamplificatore, AGC, compressore, squelch)	रेडियो आदेश (NR, NB, Notch, ATT, प्रीएम्प, AGC, कंप्रेसर, squelch)
+Comando non riuscito: 	आदेश विफल: 
+Compressore 	कंप्रेसर 
+Compressore del microfono della radio (COMP)	रेडियो का माइक्रोफ़ोन कंप्रेसर (COMP)
+Compressore del microfono della radio (Hamlib COMP)	रेडियो का माइक्रोफ़ोन कंप्रेसर (Hamlib COMP)
+Compressore off	कंप्रेसर बंद
+Con IPv6 non c'è NAT: il server ascolta anche sul suo indirizzo IPv6 con le stesse porte e il client prova prima quello. Se il router non ha PCP, le due porte vanno permesse nel firewall IPv6 del router per questo PC; altrimenti si resta su IPv4 senza perdere tempo.	IPv6 के साथ NAT नहीं होता: सर्वर अपने IPv6 पते पर भी उन्हीं पोर्ट पर सुनता है और क्लाइंट पहले उसे आज़माता है। अगर राउटर में PCP नहीं है, तो इस कंप्यूटर के लिए दोनों पोर्ट राउटर के IPv6 फ़ायरवॉल में अनुमति देने होंगे; वरना IPv4 रहता है, बिना समय गँवाए।
+Conferma di amministratore annullata: la regola del firewall non è stata aggiunta.	प्रशासक पुष्टि रद्द: फ़ायरवॉल नियम नहीं जोड़ा।
+connessione rifiutata (nessun programma in ascolto su quella porta)	कनेक्शन अस्वीकृत (उस पोर्ट पर कोई प्रोग्राम नहीं सुन रहा)
+Connetti	जोड़ें
+Consenti nel firewall di Windows	Windows फ़ायरवॉल में अनुमति दें
+Continua	जारी रखें
+Contrasto	कंट्रास्ट
+Controlla se su GitHub c'è una versione nuova (all'avvio e ogni 6 ore)	GitHub पर नया संस्करण जाँचें (शुरुआत में और हर 6 घंटे)
+Controllo (TCP)	नियंत्रण (TCP)
+Copia codice	कोड कॉपी करें
+Copia l'elenco	सूची कॉपी करें
+Copia nominativo	कॉल साइन कॉपी करें
+Copia numero	संख्या कॉपी करें
+Copia registro	लॉग कॉपी करें
+Corrispondente	सामने वाला स्टेशन
+Cosa è successo, quando, cosa ti aspettavi (facoltativo)	क्या हुआ, कब, आप क्या उम्मीद कर रहे थे (वैकल्पिक)
+CTS (contatto con RTS)	CTS (RTS से संपर्क)
+CW KEYER · 8 macro di testo	CW की · 8 पाठ मैक्रो
+CW non trasmesso: 	CW नहीं भेजा: 
+CW · cascata e decodifica	CW · वॉटरफ़ॉल और डिकोडिंग
+Da fuori casa questo server non è raggiungibile	यह सर्वर घर से बाहर पहुँच योग्य नहीं
+Dal browser di telefono, tablet o PC, senza installare niente. La pagina «Trova il server» (si salva qui sotto e si tiene come file) chiede l'indirizzo ai broker MQTT con il codice fisso: arriva cifrato. Da fuori casa il browser raggiunge il server con una VPN (Tailscale, WireGuard…) o con la porta aperta sul router; dietro CGNAT solo con la VPN. La prima volta il browser avvisa del certificato: si confronta l'impronta e si accetta. Sulla rete di casa la pagina si scarica anche da https://<indirizzo del server>:<porta>/trova-server.html.	फ़ोन, टैबलेट या कंप्यूटर के ब्राउज़र से, कुछ इंस्टॉल किए बिना। «सर्वर खोजें» पेज (नीचे सहेजकर फ़ाइल के रूप में रखा) स्थायी कोड के साथ MQTT brokers से पता माँगता है: यह एन्क्रिप्टेड आता है। घर से बाहर ब्राउज़र VPN (Tailscale, WireGuard…) से या राउटर में खुले पोर्ट से सर्वर तक पहुँचता है; CGNAT के पीछे केवल VPN से। पहली बार ब्राउज़र प्रमाणपत्र के बारे में चेतावनी देता है: फ़िंगरप्रिंट की तुलना करें और स्वीकार करें। घरेलू नेटवर्क पर पेज https://<सर्वर का पता>:<पोर्ट>/trova-server.html से भी डाउनलोड किया जा सकता है।
+dal client	क्लाइंट से
+dal server	सर्वर से
+Dalla pagina web non si scambiano i ruoli.	वेब पेज से भूमिकाएँ नहीं बदली जा सकतीं।
+dBFS · tenuta	dBFS · होल्ड
+DCD (contatto con DTR)	DCD (DTR से संपर्क)
+Decodifica	डिकोडिंग
+Decodifica · 	डिकोडिंग · 
+DeepCW (rete neurale)	DeepCW (न्यूरल नेटवर्क)
+DeepCW non disponibile: 	DeepCW उपलब्ध नहीं: 
+DeepCW: rete neurale (modello di deepcw-engine, basato su DeepCW di VE3NEA), legge il CW anche sotto il rumore; la larghezza diventa il campo della sintonia fine automatica. Classico: il decodificatore a soglia delle versioni precedenti (usa velocità e soglia).	DeepCW: न्यूरल नेटवर्क (deepcw-engine का मॉडल, VE3NEA के DeepCW पर आधारित), शोर के नीचे भी CW पढ़ता है; चौड़ाई स्वचालित सूक्ष्म ट्यूनिंग की सीमा बन जाती है। क्लासिक: पिछले संस्करणों का सीमा डिकोडर (गति और सीमा इस्तेमाल करता है)।
+del server	सर्वर का
+Destinazione: radio remota, tramite il server (come in locale)	गंतव्य: रिमोट रेडियो, सर्वर के माध्यम से (जैसे स्थानीय रूप से)
+Detta questo numero a chi usa il client. Vale 10 minuti e una sola volta; non contiene l'indirizzo del server, che il client riceve cifrato. Dopo l'abbinamento chiavi, porte e riconnessioni sono automatiche.	यह संख्या क्लाइंट इस्तेमाल करने वाले को पढ़कर सुनाएँ। यह 10 मिनट और केवल एक बार मान्य है; इसमें सर्वर का पता नहीं, जो क्लाइंट को एन्क्रिप्टेड मिलता है। जोड़ने के बाद कुंजियाँ, पोर्ट और पुनः कनेक्शन स्वचालित होते हैं।
+DIALOGO CON IL SERVER MQTT	MQTT सर्वर से संवाद
+Dichiaro che userò il programma per attività radioamatoriale, nel rispetto della mia licenza.	मैं घोषणा करता हूँ कि प्रोग्राम अपने लाइसेंस के अनुसार शौकिया रेडियो गतिविधि के लिए इस्तेमाल करता हूँ।
+DIGITALE 	डिजिटल 
+DIGITALE audio avviato con pacat/parec	डिजिटल ऑडियो pacat/parec से शुरू
+DIGITALE audio avviato: 	डिजिटल ऑडियो की शुरुआत: 
+DIRETTO	सीधा
+disattivato	बंद
+Disattivi la protezione ROS? Con il ROS alto la radio continuerà a trasmettere e lo stadio finale potrebbe danneggiarsi.	SWR सुरक्षा बंद करें? उच्च SWR के साथ रेडियो ट्रांसमिट करता रहता है और आउटपुट चरण क्षतिग्रस्त हो सकता है।
+Display X11 non raggiungibile	X11 डिस्प्ले पहुँच योग्य नहीं
+Dispositivo MIDI	MIDI उपकरण
+dopo 	बाद 
+dove	जहाँ
+DSR (contatto con DTR)	DSR (DTR से संपर्क)
+Elimina	हटाएँ
+Elimino la memoria «	मेमोरी हटा रहा हूँ «
+errore di rete 	नेटवर्क त्रुटि 
+Errore di rete: 	नेटवर्क त्रुटि: 
+ERRORI E REGISTRI\nImpostazioni › «Apri cartella dati»: errori.log (errori imprevisti) e sessioni.log (collegamenti e abbinamento).\nWindows: %APPDATA%\IP-TRX-CTRL · Linux, Raspberry Pi e macOS: ~/.config/IP-TRX-CTRL	त्रुटियाँ और लॉग\nसेटिंग्स › «डेटा फ़ोल्डर खोलें»: errori.log (अप्रत्याशित त्रुटियाँ) और sessioni.log (कनेक्शन और जोड़ना)।\nWindows: %APPDATA%\IP-TRX-CTRL · Linux, Raspberry Pi और macOS: ~/.config/IP-TRX-CTRL
+es. 482 913 0571  oppure  4829 1305 7712	जैसे 482 913 0571  या  4829 1305 7712
+Esporta ADIF…	ADIF निर्यात करें…
+Esporta chiavi e registro per le autorità	अधिकारियों के लिए कुंजियाँ और लॉग निर्यात करें
+Esporta chiavi per le autorità	अधिकारियों के लिए कुंजियाँ निर्यात करें
+Esporta il registro (ADIF)	स्टेशन लॉग निर्यात करें (ADIF)
+Fatto: il firewall di Windows ora consente le connessioni in arrivo a IP-TRX-CTRL su tutte le reti.	हो गया: Windows फ़ायरवॉल अब सभी नेटवर्क पर IP-TRX-CTRL की ओर आने वाले कनेक्शन की अनुमति देता है।
+File esportato. Conservalo in un luogo sicuro: chi lo possiede può decifrare il traffico.	फ़ाइल निर्यात हुई। इसे सुरक्षित रखें: जिसके पास हो वह ट्रैफ़िक डिक्रिप्ट कर सकता है।
+File WAV	WAV फ़ाइलें
+File WAV…	WAV फ़ाइलें…
+filtrata: escono solo le porte 	फ़िल्टर्ड: केवल ये पोर्ट बाहर जाते हैं: 
+filtrata: non esce nessuna delle porte provate	फ़िल्टर्ड: आज़माए गए कोई पोर्ट बाहर नहीं जाते
+filtro	फ़िल्टर
+Filtro radio: 	रेडियो का फ़िल्टर: 
+Filtro radio: —	रेडियो का फ़िल्टर: —
+FINESTRA PRINCIPALE	मुख्य विंडो
+FINESTRA PRINCIPALE (dalla 0.3.0)\nPiù piccola: tre colonne in alto (radio · strumenti e PTT · l'altro PC), panadapter se attivo, schede in basso\n(Keyer, CW in modo CW, Audio, Collegamento). Reti, metodo PTT e schede audio del server sono riquadri richiudibili.\nBande, passo, comandi della radio, memorie, ALC, panadapter e controllo della versione nuova si nascondono da\nImpostazioni › Finestra principale.	मुख्य विंडो (0.3.0 से)\nछोटी: ऊपर तीन कॉलम (रेडियो · मीटर और PTT · दूसरा कंप्यूटर), चालू हो तो panadapter, नीचे टैब\n(की, CW मोड में CW, ऑडियो, कनेक्शन)। नेटवर्क, PTT विधि और सर्वर के साउंड कार्ड समेटे जा सकने वाले फ़ील्ड हैं।\nबैंड, स्टेप, रेडियो आदेश, मेमोरी, ALC, panadapter और नए संस्करण की जाँच छिपाई जा सकती हैं\nसेटिंग्स › मुख्य विंडो में।
+FIREWALL regola non aggiunta (codice 	फ़ायरवॉल नियम नहीं जोड़ा (कोड 
+frequenza	फ़्रीक्वेंसी
+Frequenza della radio non disponibile: la memoria si salva con la radio collegata.	रेडियो की फ़्रीक्वेंसी उपलब्ध नहीं: मेमोरी रेडियो जुड़ा होने पर सहेजी जाती है।
+Frequenza fuori dal campo dello scopio della radio	फ़्रीक्वेंसी रेडियो की स्क्रीन की सीमा से बाहर है
+FUNZIONI DELLA 0.3.7 (prese da remoteAudio, PiRO, rustyrig, rigcontrol e CAESAR)\n- VOX (client): pulsante «VOX» accanto al PTT. Il PTT parte da solo quando parli e si rilascia dopo la tenuta.\n  Si accende solo con il pulsante ed è spento a ogni avvio. Soglia e tenuta in Impostazioni › VOX, squelch\n  vocale e registrazione. Serve la cuffia.\n- NR neurale (client): scheda Audio › «NR neurale». Rete neurale HamNoise (di e04, la stessa di PiRO) addestrata\n  su segnali HF, con un modello per la fonia (SSB, AM, FM) e uno per il CW; nei modi dati non agisce. Il valore\n  25-100 % dice quanto filtrare: con segnali deboli un valore più basso lascia passare più segnale. ~60 ms di ritardo.\n- Squelch vocale (client): scheda Audio › «Squelch vocale». In SSB, AM e FM toglie il fruscio tra un intervento e\n  l'altro: apre quando riconosce una voce, non con portanti, toni CW o scariche. Nessuna soglia da regolare.\n- Registrazione: scheda Audio › «● Registra» salva un WAV (8 kHz) con ricezione e trasmissione nella cartella\n  «registrazioni»; con l'opzione «Registra l'audio di ogni QSO» parte da sola quando scrivi un nominativo nel\n  Registro e si chiude con «Registra», con il nominativo nel nome del file.\n- Note: scheda «Note». Brevi messaggi tra chi opera e chi ascolta, anche dalla pagina web; restano un'ora.\n- Ascolto della trasmissione: chi è in solo ascolto sente anche l'operatore quando trasmette (net); si toglie in\n  Impostazioni › Sicurezza in trasmissione (server). Non nei modi dati e in CW.\n- Bitrate Opus: da 8 a 32 kbit/s in Impostazioni (16 di serie).\n- IPv6 diretto: se server e client hanno IPv6 pubblico il client prova prima IPv6 (niente NAT, passa il CGNAT).\n  Il server chiede al router con PCP di lasciar passare le sue porte; senza PCP vanno permesse a mano nel firewall\n  IPv6 del router. Se IPv6 non risponde si resta su IPv4.\n- Server senza finestra: «IP-TRX-CTRL --senza-finestra» avvia il server con le impostazioni salvate (Raspberry Pi\n  senza schermo). Con il pacchetto .deb: sudo systemctl enable --now ip-trx-ctrl-server@NOMEUTENTE\n- WinKeyer per i programmi di log (client): Impostazioni › WinKeyer. N1MM, DXLog, TR4W, Win-Test, QLog vedono un\n  WinKeyer e il loro CW parte dalla radio. Windows: coppia di porte com0com; Linux e Mac: porta «virtuale».	0.3.7 की सुविधाएँ (remoteAudio, PiRO, rustyrig, rigcontrol और CAESAR से)\n- VOX (क्लाइंट): PTT के बगल में «VOX» बटन। बोलने पर PTT अपने आप चालू होता है और होल्ड समय के बाद छूटता है।\n  केवल बटन से चालू होता है और हर शुरुआत पर बंद होता है। सीमा और होल्ड सेटिंग्स › VOX, आवाज़\n  squelch और रिकॉर्डिंग में। हेडफ़ोन ज़रूरी हैं।\n- न्यूरल NR (क्लाइंट): ऑडियो टैब › «न्यूरल NR»। न्यूरल नेटवर्क HamNoise (e04 का, PiRO वाला ही) HF सिग्नलों पर\n  प्रशिक्षित, फ़ोन (SSB, AM, FM) के लिए एक मॉडल और CW के लिए एक; डिजिटल मोड में कुछ नहीं करता। मान\n  25-100 % बताता है कितना फ़िल्टर करना है: कमज़ोर सिग्नल के साथ कम मान ज़्यादा सिग्नल गुज़ारता है। ~60 ms विलंब।\n- आवाज़ squelch (क्लाइंट): ऑडियो टैब › «आवाज़ squelch»। SSB, AM और FM में दो ट्रांसमिशन के बीच का शोर हटाता है:\n  आवाज़ पहचानने पर खुलता है, कैरियर, CW टोन या शोर पर नहीं। सेट करने को कोई सीमा नहीं।\n- रिकॉर्डिंग: ऑडियो टैब › «● रिकॉर्ड करें» रिसेप्शन और ट्रांसमिशन के साथ WAV (8 kHz) सहेजता है, फ़ोल्डर\n  «registrazioni» में; «हर QSO की आवाज़ रिकॉर्ड करें» विकल्प के साथ लॉगबुक में कॉल साइन लिखते ही अपने आप शुरू होता है\n  और «लॉग में दर्ज करें» पर रुकता है, फ़ाइल नाम में कॉल साइन के साथ।\n- नोट: «नोट» टैब। काम करने वाले और सुनने वाले के बीच छोटे संदेश, वेब पेज से भी; एक घंटा रहते हैं।\n- ट्रांसमिशन की निगरानी: केवल सुनने वाला ट्रांसमिट करते ऑपरेटर को भी सुनता है (राउंड); बंद करें\n  सेटिंग्स › ट्रांसमिशन सुरक्षा (सर्वर) में। डिजिटल मोड और CW में नहीं।\n- Opus बिटरेट: सेटिंग्स में 8 से 32 kbit/s (16 डिफ़ॉल्ट)।\n- सीधा IPv6: अगर सर्वर और क्लाइंट के पास सार्वजनिक IPv6 है, क्लाइंट पहले IPv6 आज़माता है (NAT नहीं, CGNAT से गुज़रता है)।\n  सर्वर राउटर से PCP द्वारा अपने पोर्ट गुज़ारने को कहता है; PCP के बिना इन्हें राउटर के\n  IPv6 फ़ायरवॉल में हाथ से अनुमति देनी होगी। अगर IPv6 जवाब न दे, IPv4 रहता है।\n- विंडो के बिना सर्वर: «IP-TRX-CTRL --senza-finestra» सहेजी सेटिंग्स के साथ सर्वर शुरू करता है (बिना स्क्रीन Raspberry Pi)।\n  .deb पैकेज के साथ: sudo systemctl enable --now ip-trx-ctrl-server@उपयोगकर्ता_नाम\n- लॉग प्रोग्राम के लिए WinKeyer (क्लाइंट): सेटिंग्स › WinKeyer। N1MM, DXLog, TR4W, Win-Test, QLog\n  WinKeyer देखते हैं और उनका CW रेडियो से निकलता है। Windows: com0com पोर्ट जोड़ी; Linux और Mac: «वर्चुअल» पोर्ट।
+Genero un codice fisso nuovo? Quello attuale smette subito di valere; i client già abbinati restano.	नया स्थायी कोड बनाएँ? वर्तमान तुरंत अमान्य हो जाता है; पहले से जोड़े गए क्लाइंट रहते हैं।
+Giù di un passo (anche la rotella sul pulsante)	एक स्टेप नीचे (बटन पर माउस व्हील भी)
+Guadagno TX della radio	रेडियो का TX गेन
+Hamlib (porta seriale o rete)	Hamlib (सीरियल पोर्ट या नेटवर्क)
+Hamlib non incluso: imposta il percorso di rigctld.exe nelle Impostazioni.	Hamlib शामिल नहीं: सेटिंग्स में rigctld.exe का पथ बताएँ।
+Hamlib non trovato: installalo con «brew install hamlib» oppure imposta il percorso di rigctld.	Hamlib नहीं मिला: «brew install hamlib» से इंस्टॉल करें, या rigctld का पथ बताएँ।
+Ho capito	समझ गया
+I client che si abbinano con il codice fisso partono in solo ascolto	स्थायी कोड से जोड़ने वाले क्लाइंट केवल सुनने से शुरू करते हैं
+i VFO	VFO
+Icom in rete · 	नेटवर्क पर Icom · 
+Icom in rete: attendo il collegamento alla radio	नेटवर्क पर Icom: रेडियो से कनेक्शन की प्रतीक्षा
+ICOM LAN la radio risponde all'indirizzo CI-V 	ICOM LAN रेडियो CI-V पते पर जवाब देता है 
+Icom LAN · audio della radio	Icom LAN · रेडियो ऑडियो
+Il browser parte in solo ascolto (poi si abilita nell'elenco dei client)	ब्राउज़र केवल सुनने से शुरू होता है (बाद में क्लाइंट सूची में सक्रिय होता है)
+Il CAT passa dal TCI: il panadapter usa il flusso IQ del programma della radio (ExpertSDR, Thetis…), senza altre impostazioni.	CAT, TCI से जाता है: panadapter रेडियो के प्रोग्राम (ExpertSDR, Thetis…) की IQ स्ट्रीम इस्तेमाल करता है, अन्य सेटिंग्स के बिना।
+il client	क्लाइंट
+Il client funziona lo stesso se il server ha le porte aperte; senza UPnP però non può proporre le sue porte quando quelle del server non bastano.\n\n	अगर सर्वर के पोर्ट खुले हैं तो क्लाइंट हर हाल में काम करता है; लेकिन UPnP के बिना वह अपने पोर्ट नहीं सुझा सकता जब सर्वर वाले काम न करें।\n\n
+Il client ha cambiato le schede audio: ingresso «	क्लाइंट ने साउंड कार्ड बदले: इनपुट «
+Il client le propone al server per il collegamento inverso (il server si collega a questo PC).	क्लाइंट इन्हें उल्टे कनेक्शन के लिए सर्वर को सुझाता है (सर्वर इस कंप्यूटर से जुड़ता है)।
+il codice di abbinamento non corrisponde	जोड़ने का कोड मेल नहीं खाता
+Il codice fisso (12 cifre) vale finché non lo cambi o non disattivi l'opzione: chi lo riceve si abbina quando vuole, anche dopo giorni, e poi entra nell'elenco dei client. È comodo ma meno sicuro del numero temporaneo: chi lo scopre può abbinarsi. Dallo solo a persone fidate, cambialo se è circolato troppo e togli dall'elenco i client che non devono più entrare. Cambiare il codice non toglie l'accesso ai client già abbinati.	स्थायी कोड (12 अंक) तब तक मान्य है जब तक आप इसे बदलें या विकल्प बंद करें: जिसके पास हो वह जब चाहे जोड़ता है, दिनों बाद भी, फिर क्लाइंट सूची में आता है। सुविधाजनक, लेकिन अस्थायी संख्या से कम सुरक्षित: जिसे मिल जाए वह जोड़ सकता है। केवल भरोसेमंद लोगों को दें, ज़्यादा फैल जाए तो बदलें, और जिन्हें अब अंदर नहीं आना उन्हें सूची से हटाएँ। कोड बदलने से पहले से जोड़े गए क्लाइंट की पहुँच नहीं हटती।
+Il comando non è partito.	आदेश शुरू नहीं हुआ।
+Il controllo legge la pagina pubblica delle release (api.github.com) e scarica il pacchetto da GitHub, senza account: GitHub vede l'indirizzo IP di chi chiede, come per qualunque pagina web. Nient'altro viene mandato. Impostazioni, chiavi e abbinamenti non si toccano.	जाँच सार्वजनिक संस्करण पेज (api.github.com) पढ़ती है और पैकेज GitHub से डाउनलोड करती है, बिना खाते के: GitHub माँगने वाले का IP पता देखता है, जैसे किसी भी वेब पेज में। और कुछ नहीं भेजा जाता। सेटिंग्स, कुंजियाँ और जोड़ियाँ वैसी ही रहती हैं।
+Il dettaglio è nel registro sessioni.log (Impostazioni › Apri cartella dati). Guida: Aiuto › Porte e collegamento.	विवरण लॉग sessioni.log में (सेटिंग्स › डेटा फ़ोल्डर खोलें)। गाइड: सहायता › पोर्ट और कनेक्शन।
+Il firewall non ha accettato la regola: prova da Sicurezza di Windows › Firewall e protezione rete › Consenti app attraverso il firewall.	फ़ायरवॉल ने नियम स्वीकार नहीं किया: Windows सुरक्षा › फ़ायरवॉल और नेटवर्क सुरक्षा › फ़ायरवॉल से ऐप को अनुमति दें से आज़माएँ।
+Il LED verde «UPnP» in alto lampeggia finché il router continua a rispondere (controllo ogni 60 secondi).	ऊपर हरा «UPnP» संकेतक जब तक राउटर जवाब दे टिमटिमाता है (हर 60 सेकंड जाँच)।
+Il manipolatore è su questo PC e manda al server i tempi del tasto, come il tasto verticale sulla seriale: il server li ripete con il ritardo fisso impostato qui sopra. Con il tasto in modo tastiera i tasti Ctrl non servono ad altro in questa finestra. Anche nella pagina web funzionano il modo tastiera e il MIDI (Chrome, Edge).	की इस कंप्यूटर पर है और कीइंग समय सर्वर को भेजती है, सीरियल पोर्ट पर सीधी की की तरह: सर्वर इन्हें ऊपर सेट स्थिर विलंब से दोहराता है। कीबोर्ड मोड में की के साथ Ctrl कुंजियाँ इस विंडो में कुछ और नहीं करतीं। वेब पेज पर भी कीबोर्ड मोड और MIDI काम करते हैं (Chrome, Edge)।
+Il mio locatore	मेरा लोकेटर
+Il numero è scaduto (vale 10 minuti): premi Riprova per averne uno nuovo.	संख्या की अवधि समाप्त (10 मिनट मान्य): नई पाने के लिए फिर कोशिश दबाएँ।
+Il peer ha rifiutato lo scambio dei ruoli.	सामने वाले स्टेशन ने भूमिका बदलना अस्वीकार किया।
+Il programma continua a riprovare da solo. Intanto puoi chiedere a chi sta al server il codice di riserva.	प्रोग्राम अपने आप कोशिश करता रहता है। इस बीच सर्वर के पास वाले व्यक्ति से बैकअप कोड माँग सकते हैं।
+Il programma ha tolto il PTT	प्रोग्राम ने PTT छोड़ दिया
+Il programma si riavvia con il nuovo ruolo.	प्रोग्राम नई भूमिका के साथ फिर शुरू होता है।
+Il rapporto raccoglie versione, sistema, impostazioni principali (senza chiavi né codici) e gli ultimi registri errori.log e sessioni.log. Gli indirizzi IP pubblici diventano [IP-1], [IP-2]…; restano solo gli indirizzi di rete locale. Prima di allegarlo puoi aprirlo e leggerlo.	रिपोर्ट संस्करण, सिस्टम, मुख्य सेटिंग्स (कुंजियों या कोड के बिना) और नवीनतम लॉग errori.log और sessioni.log एकत्र करती है। सार्वजनिक IP पते [IP-1], [IP-2]… बन जाते हैं; केवल लोकल नेटवर्क पते रहते हैं। संलग्न करने से पहले आप इसे खोलकर पढ़ सकते हैं।
+Il registro si apre con il pulsante «Registro» in alto. Frequenza, banda, modo e orari si prendono dalla radio; il file ADIF esportato va bene per LoTW, QRZ e Club Log. Porta 2237 = quella di WSJT-X: se WSJT-X è aperto sullo stesso PC, nel programma di log aggiungi una seconda porta o usa l'inoltro (multicast 224.0.0.1).	लॉगबुक ऊपर «लॉगबुक» बटन से खुलती है। फ़्रीक्वेंसी, बैंड, मोड और समय रेडियो से लिए जाते हैं; निर्यात की गई ADIF फ़ाइल LoTW, QRZ और Club Log के लिए उपयुक्त है। पोर्ट 2237 = WSJT-X वाला: अगर WSJT-X उसी कंप्यूटर पर खुला है, लॉग प्रोग्राम में दूसरा पोर्ट जोड़ें या फ़ॉरवर्डिंग इस्तेमाल करें (multicast 224.0.0.1)।
+Il registro viene salvato anche nel log delle sessioni.	लॉगबुक सत्र लॉग में भी सहेजी जाती है।
+Il registro è il file registro.adi nella cartella dei dati del programma.	लॉगबुक प्रोग्राम के डेटा फ़ोल्डर में फ़ाइल registro.adi है।
+Il ROS ha raggiunto 	SWR पहुँचा 
+il router del server non accetta altre porte	सर्वर का राउटर अब पोर्ट स्वीकार नहीं करता
+Il router di questo PC non risponde con UPnP, quindi le porte non sono state aperte.	इस कंप्यूटर का राउटर UPnP पर जवाब नहीं देता, इसलिए पोर्ट नहीं खुले।
+il router di questo PC non risponde con UPnP: uso porte del PC, che funzionano solo con DMZ o inoltro manuale. Per inoltrarle a mano scegli due porte fisse in Impostazioni › PORTE APERTE SUL ROUTER	इस कंप्यूटर का राउटर UPnP पर जवाब नहीं देता: कंप्यूटर के पोर्ट इस्तेमाल करता हूँ, जो केवल DMZ या मैनुअल फ़ॉरवर्डिंग से काम करते हैं। इन्हें हाथ से फ़ॉरवर्ड करने के लिए सेटिंग्स › राउटर में खुले पोर्ट में दो स्थायी पोर्ट चुनें
+Il router ha accettato le porte con UPnP, ma da internet non si entra	राउटर ने UPnP से पोर्ट स्वीकार किए, पर इंटरनेट से अंदर नहीं आया जा सकता
+il router non ha aperto la nuova porta audio (	राउटर ने नया ऑडियो पोर्ट नहीं खोला (
+il router non ha aperto porte raggiungibili da internet (	राउटर ने इंटरनेट से पहुँच योग्य कोई पोर्ट नहीं खोला (
+il router non può aprire la porta (in uso o politica)	राउटर पोर्ट नहीं खोल सकता (उपयोग में या नीति)
+il router non risponde a PCP	राउटर PCP पर जवाब नहीं देता
+il router non risponde con UPnP (	राउटर UPnP पर जवाब नहीं देता (
+il router non risponde più a UPnP: ricomincio la ricerca	राउटर अब UPnP पर जवाब नहीं देता: खोज शुरू से फिर
+il router rifiuta le porte con 	राउटर पोर्ट अस्वीकार करता है, के साथ 
+Il router risponde con 	राउटर जवाब देता है 
+il server	सर्वर
+Il server ha tolto il PTT	सर्वर ने PTT छोड़ दिया
+Il server le usa al posto delle porte automatiche, che cambiano a ogni avvio.	सर्वर इन्हें स्वचालित पोर्ट की जगह इस्तेमाल करता है, जो हर शुरुआत पर बदलते हैं।
+Il server sta preparando l'accesso: riprova tra qualche secondo.	सर्वर पहुँच तैयार कर रहा है: कुछ सेकंड बाद फिर कोशिश करें।
+il server ti ha impostato in solo ascolto	सर्वर ने आपको केवल सुनने पर रखा
+Il server userà porte locali: vanno bene dalla stessa rete locale, oppure da fuori con una DMZ o un inoltro manuale sul router.\n\n	सर्वर लोकल पोर्ट इस्तेमाल करेगा: ये उसी लोकल नेटवर्क से या बाहर से राउटर में DMZ या मैनुअल फ़ॉरवर्डिंग के साथ काम करते हैं।\n\n
+il server è dietro CGNAT o un firewall e il router di questo PC non apre porte con UPnP	सर्वर CGNAT या फ़ायरवॉल के पीछे है और इस कंप्यूटर का राउटर UPnP से पोर्ट नहीं खोलता
+il server è dietro CGNAT o un firewall e nemmeno le porte di questo PC sono raggiungibili da internet (anche qui CGNAT o firewall)	सर्वर CGNAT या फ़ायरवॉल के पीछे है और इस कंप्यूटर के पोर्ट भी इंटरनेट से पहुँच योग्य नहीं (यहाँ भी CGNAT या फ़ायरवॉल)
+Il server è occupato: è collegato 	सर्वर व्यस्त, ऑपरेटर कनेक्टेड: 
+Il tuo operatore sembra usare il CGNAT: il server potrebbe non essere raggiungibile da internet.	लगता है आपका प्रदाता CGNAT इस्तेमाल करता है: हो सकता है सर्वर इंटरनेट से पहुँच योग्य न हो।
+Impossibile aprire l'ingresso audio	ऑडियो इनपुट नहीं खुल सकता
+Impossibile aprire l'uscita audio	ऑडियो आउटपुट नहीं खुल सकता
+Imposta	सेट करें
+Impostazioni	सेटिंग्स
+Impronta dell'abbinamento	जोड़ने का फ़िंगरप्रिंट
+in ascolto su HTTPS porta 	HTTPS पोर्ट पर सुन रहा है 
+in ascolto su ws://127.0.0.1:	ws://127.0.0.1: पर सुन रहा है
+In attesa dei dati del panadapter…	panadapter डेटा की प्रतीक्षा…
+In attesa del client	क्लाइंट की प्रतीक्षा
+In attesa del client…	क्लाइंट की प्रतीक्षा…
+In attesa dell'abbinamento	जोड़ने की प्रतीक्षा
+In avvio…	शुरू हो रहा है…
+In questo PC	इस कंप्यूटर पर
+In SSB gli stessi tasti tornano messaggi WAV	SSB में वही कुंजियाँ फिर से WAV संदेश बन जाती हैं
+In SSB, AM e FM toglie il fruscio tra un intervento e l'altro: apre solo quando sente una voce, non con portanti o scariche.	SSB, AM और FM में दो ट्रांसमिशन के बीच का शोर हटाता है: केवल आवाज़ सुनने पर खुलता है, कैरियर या शोर पर नहीं।
+IN TRASMISSIONE	ट्रांसमिशन
+In trasmissione da 	ट्रांसमिट कर रहा है, से 
+In trasmissione non cambio 	ट्रांसमिशन के दौरान मैं नहीं बदलता 
+Indirizzo	पता
+indirizzo annunciato dalla radio	रेडियो द्वारा बताया पता
+Indirizzo del programma della radio (TCI)	रेडियो के प्रोग्राम का पता (TCI)
+indirizzo dell'IC-7300	IC-7300 का पता
+indirizzo dell'IC-7300MK2	IC-7300MK2 का पता
+Indirizzo della radio	रेडियो का पता
+indirizzo di fabbrica	फ़ैक्टरी पता
+indirizzo pubblico	सार्वजनिक पता
+Informazioni e licenze	परिचय और लाइसेंस
+Ingresso del PTT	PTT इनपुट
+Ingresso del tasto CW	CW की इनपुट
+ingresso seriale	सीरियल इनपुट
+Ingresso: audio RX della radio (va al client)	इनपुट: रेडियो की RX आवाज़ (क्लाइंट को जाती है)
+Inserisci il nominativo.	कॉल साइन दर्ज करें।
+installato come Flatpak: per aggiornarlo scarica il file .flatpak nuovo dalla pagina delle versioni e installalo con «flatpak install --user ./IP-TRX-CTRL-…flatpak» (o aprilo con un doppio clic)	Flatpak के रूप में इंस्टॉल: अपडेट के लिए संस्करण पेज से नई .flatpak फ़ाइल डाउनलोड करें और «flatpak install --user ./IP-TRX-CTRL-…flatpak» से इंस्टॉल करें (या डबल क्लिक से खोलें)
+installato con il gestore dei pacchetti del sistema: per aggiornarlo installa il pacchetto nuovo allo stesso modo	सिस्टम के पैकेज मैनेजर से इंस्टॉल: अपडेट के लिए नया पैकेज उसी तरह इंस्टॉल करें
+installato con il pacchetto di Slackware: per aggiornarlo scarica il .txz nuovo e installalo da root con «upgradepkg ip-trx-ctrl-…txz»	Slackware पैकेज से इंस्टॉल: अपडेट के लिए नया .txz डाउनलोड करें और root के रूप में «upgradepkg ip-trx-ctrl-…txz» से इंस्टॉल करें
+Installazione di IP-TRX-CTRL 	IP-TRX-CTRL का इंस्टॉलेशन 
+Intensità	तीव्रता
+Intensità cascata	वॉटरफ़ॉल की तीव्रता
+Interrotto	रोकें
+Inverti ruoli	भूमिकाएँ बदलें
+Invia	भेजें
+Invio ai programmi di log spento: si accende in Impostazioni › REGISTRO DEI QSO.	लॉग प्रोग्राम को भेजना बंद है: सेटिंग्स › QSO लॉग में चालू करें।
+Invio CW (testo delle macro dal client)	CW ट्रांसमिशन (क्लाइंट से मैक्रो पाठ)
+IP pubblico non verificabile dai servizi esterni	सार्वजनिक IP बाहरी सेवाओं से सत्यापित नहीं हो सकता
+IP pubblico visto da internet: 	सार्वजनिक IP बाहरी सेवाओं से सत्यापित नहीं हो सकता 
+IP server	इंटरनेट से दिखने वाला सार्वजनिक IP:
+IP-TRX-CTRL abbinamento	IP-TRX-CTRL जोड़ना
+IP-TRX-CTRL abbinamento client	IP-TRX-CTRL क्लाइंट जोड़ना
+IP-TRX-CTRL azzurra	IP-TRX-CTRL हल्का नीला
+IP-TRX-CTRL pagina web	IP-TRX-CTRL वेब पेज
+IP-TRX-CTRL · prima configurazione	IP-TRX-CTRL · पहली सेटिंग
+IP-TRX-CTRL · protezione ROS	IP-TRX-CTRL · SWR सुरक्षा
+IP-TRX-CTRL · versioni	IP-TRX-CTRL · संस्करण
+IP-TRX-CTRL – GUIDA RAPIDA	IP-TRX-CTRL – संक्षिप्त गाइड
+IP-TRX-CTRL.app è in una cartella in cui non puoi scrivere (o è ancora dentro il .dmg): spostalo in Applicazioni	IP-TRX-CTRL.app ऐसे फ़ोल्डर में है जहाँ आप लिख नहीं सकते (या अभी .dmg फ़ाइल के अंदर): इसे एप्लिकेशन में ले जाएँ
+IPv4 sì (	IPv4 हाँ (
+IPv6 solo locale (	IPv6 केवल स्थानीय (
+IPv6 sì (	IPv6 हाँ (
+Jitter buffer (pre-riempimento): 	Jitter बफ़र (पूर्व भराई): 
+KEYER (solo client)\nSSB: F1..F8 trasmettono messaggi WAV (pulsante «File WAV…»). Filtro, compressore e volume come in WavPTT.\nCW: F1..F8 trasmettono testi in CW con il keyer interno della radio (pulsante «Macro…»).\nVariabili: {MYCALL} {CALL} {NR} {RST}. Ctrl+Alt+F1..F8 funzionano anche da altri programmi. Esc interrompe.	की (केवल क्लाइंट)\nSSB: F1..F8 WAV संदेश भेजते हैं («WAV फ़ाइलें…» बटन)। फ़िल्टर, कंप्रेसर और वॉल्यूम WavPTT की तरह।\nCW: F1..F8 रेडियो के अंतर्निहित कीयर से CW पाठ भेजते हैं («मैक्रो…» बटन)।\nचर: {MYCALL} {CALL} {NR} {RST}। Ctrl+Alt+F1..F8 अन्य प्रोग्राम से भी काम करते हैं। Esc रोकता है।
+keyer della radio via CAT	CAT के माध्यम से रेडियो का कीयर
+l'altro PC chiede di tornare a TCP	दूसरा कंप्यूटर TCP पर लौटने को कहता है
+L'altro PC ha una versione più vecchia	दूसरे कंप्यूटर का संस्करण पुराना है
+l'altro PC riceve su UDP	दूसरा कंप्यूटर UDP पर प्राप्त कर रहा है
+l'operatore si è scollegato: il primo che si ricollega trasmette	ऑपरेटर डिस्कनेक्ट हुआ: पहले फिर जुड़ने वाला ट्रांसमिट करता है
+l'UPnP l'ha dato un altro apparecchio della rete (	UPnP नेटवर्क के किसी अन्य उपकरण से आया (
+la cartella del programma (	प्रोग्राम का फ़ोल्डर (
+La chiave del server «	सर्वर की कुंजी «
+la frequenza del VFO B	VFO B की फ़्रीक्वेंसी
+la porta CW coincide con quella del CAT (aperta da rigctld): il CW viene inviato via CAT; scegli la seconda porta seriale della radio o un adattatore	CW पोर्ट वही है जो CAT पोर्ट (rigctld ने खोला): CW, CAT से भेजा जाता है; रेडियो का दूसरा सीरियल पोर्ट या एडैप्टर चुनें
+la radio accetta il collegamento, accesso in corso…	रेडियो कनेक्शन स्वीकार करता है, लॉग इन हो रहा हूँ…
+la radio concede CI-V e audio, apertura dei flussi…	रेडियो CI-V और ऑडियो देता है, स्ट्रीम खोल रहा हूँ…
+la radio ha chiuso i flussi di CI-V e audio	रेडियो ने CI-V और ऑडियो स्ट्रीम बंद कीं
+la radio ha chiuso il collegamento	रेडियो ने कनेक्शन बंद किया
+la radio ha chiuso la sessione: mi ricollego	रेडियो ने सत्र बंद किया: फिर से जुड़ रहा हूँ
+la radio ha rifiutato il rinnovo dell'accesso: mi ricollego	रेडियो ने पुनः लॉगिन अस्वीकार किया: फिर से जुड़ रहा हूँ
+la radio ha tolto CI-V e audio (un altro programma?): mi ricollego	रेडियो ने CI-V और ऑडियो वापस ले लिए (कोई अन्य प्रोग्राम?): फिर से जुड़ रहा हूँ
+La radio non accetta testo CW via CAT (send_morse)	रेडियो CAT से CW पाठ स्वीकार नहीं करता (send_morse)
+La radio non risponde su nessuna porta: controlla cavo, alimentazione e impostazioni CI-V/CAT.	रेडियो किसी पोर्ट पर जवाब नहीं देता: केबल, बिजली और CI-V/CAT सेटिंग्स जाँचें।
+la radio rifiuta il collegamento: un altro programma (ARCP-890, wfview…) è già collegato, o KNS è spento nel menu	रेडियो कनेक्शन अस्वीकार करता है: कोई अन्य प्रोग्राम (ARCP-890, wfview…) पहले से जुड़ा है, या मेनू में KNS बंद है
+la radio risponde ma non dà l'identificativo	रेडियो जवाब देता है पर ID नहीं बताता
+la radio risponde, accesso in corso…	रेडियो जवाब देता है, लॉग इन हो रहा हूँ…
+la radio risponde, identificativo 	रेडियो जवाब देता है, ID 
+La radio è collegata in rete (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705…; Kenwood TS-890S): niente cavi USB al PC	रेडियो नेटवर्क से जुड़ा है (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705…; Kenwood TS-890S): कंप्यूटर तक USB केबल नहीं
+la radio è in uso da 	रेडियो इस्तेमाल कर रहा है 
+La rete di Windows è impostata come «Pubblica»: Windows blocca le risposte del router. Impostazioni › Rete e Internet › proprietà della rete › scegli «Privata», poi riavvia il programma.	Windows नेटवर्क «सार्वजनिक» पर सेट है: Windows राउटर के जवाब ब्लॉक करता है। सेटिंग्स › नेटवर्क और इंटरनेट › नेटवर्क गुण › «निजी» चुनें, फिर प्रोग्राम फिर शुरू करें।
+LAN Icom	Icom LAN
+Larghezza	चौड़ाई
+Lascia bloccata	ब्लॉक किए गए को अनुमति दें
+Latenza	विलंब
+Le impostazioni valgono sul server (è lui che misura il ROS e blocca la trasmissione): vengono mandate al server al salvataggio.	सेटिंग्स सर्वर पर लागू होती हैं (वह SWR मापता और ट्रांसमिशन ब्लॉक करता है): सहेजने पर सर्वर को भेजी जाती हैं।
+Le impostazioni valgono sul server. Per cambiarle da qui collega il client a un server 0.2.4 o successivo con la radio in funzione.	सेटिंग्स सर्वर पर लागू होती हैं। यहाँ से बदलने के लिए क्लाइंट को 0.2.4 या नए सर्वर से जोड़ें जब रेडियो चालू हो।
+Le memorie del server le cambia solo un client che può trasmettere (	सर्वर की मेमोरी केवल वह क्लाइंट बदल सकता है जिसे ट्रांसमिट की अनुमति हो (
+Le parti nuove si possono nascondere per tenere la finestra più piccola.	विंडो छोटी रखने के लिए नए हिस्से छिपाए जा सकते हैं।
+Leggi dalla radio	रेडियो से पढ़ें
+Leggo l'elenco delle radio da Hamlib…	Hamlib से रेडियो की सूची पढ़ें…
+libX11 non disponibile: 	libX11 उपलब्ध नहीं: 
+Linux / Raspberry: il programma crea da solo due cavi (IP-TRX-CTRL RX e TX) con pactl.	Linux / Raspberry: प्रोग्राम pactl से ख़ुद दो केबल (IP-TRX-CTRL RX और TX) बनाता है।
+Livello	स्तर
+Livello audio ricevuto dal client	क्लाइंट से प्राप्त ऑडियो का स्तर
+Livello audio ricevuto dal server	सर्वर से प्राप्त ऑडियो का स्तर
+Livello audio ricevuto dalla radio	रेडियो से प्राप्त ऑडियो का स्तर
+Livello Hamlib per il guadagno TX (es. MICGAIN)	TX गेन के लिए Hamlib स्तर (जैसे MICGAIN)
+lo split	split
+Locatore	लोकेटर
+Macro CW (F1 – F8)	CW मैक्रो (F1 – F8)
+Manda ogni QSO ai programmi di log con il protocollo UDP di WSJT-X (GridTracker, JTAlert, Log4OM, N1MM…)	हर QSO को WSJT-X UDP प्रोटोकॉल से लॉग प्रोग्राम को भेजें (GridTracker, JTAlert, Log4OM, N1MM…)
+manipolatore CW	CW की
+Manipolatore iambico, modo A	Iambic की, मोड A
+Manipolatore iambico, modo B	Iambic की, मोड B
+Memorie	मेमोरी
+Memorie (di questo PC e del server)	मेमोरी (इस कंप्यूटर और सर्वर की)
+Memorie WAV (F1 – F8)	WAV मेमोरी (F1 – F8)
+messaggio di controllo 	नियंत्रण संदेश 
+metodo non permesso	विधि की अनुमति नहीं
+Metodo PTT e CW	PTT और CW विधि
+Metti mute	म्यूट
+Mi scollego da «	डिस्कनेक्ट कर रहा हूँ «
+Microfono (verso la radio)	माइक्रोफ़ोन (रेडियो की ओर)
+Microfono non disponibile (permesso negato?)	माइक्रोफ़ोन उपलब्ध नहीं (पहुँच अस्वीकृत?)
+MIDI non disponibile sul Mac: usa il modo tastiera. 	Mac पर MIDI उपलब्ध नहीं: कीबोर्ड मोड इस्तेमाल करें। 
+minuti	मिनट
+Mio IP	मेरा IP
+Mio IP (client)	मेरा IP (क्लाइंट)
+Mio nominativo	मेरा कॉल साइन
+Modello (Hamlib)	मॉडल (Hamlib)
+modello e indirizzo dell'IC-7300	IC-7300 का मॉडल और पता
+modo	मोड
+MODO CW\nCascata 0-2000 Hz e decodificatore sul pitch (200-1000 Hz, letto dalla radio). Clic su un segnale nella fascia\ndel pitch per spostare il pitch; clic fuori dalla fascia per aprire una finestra di decodifica in più.\nDecodifica (dalla 0.3.9): «DeepCW (rete neurale)» o «Classico». DeepCW è la rete di deepcw-engine (e04, MIT)\nriscritta in C#: ascolta 25 Hz attorno al segnale e legge anche segnali sotto il rumore; il testo esce con 2-3\nsecondi di ritardo, quando è sicuro. La «Larghezza» diventa il campo in cui la sintonia fine automatica\ncerca il segnale (±25-100 Hz). Il Classico usa soglia e velocità RX come prima.	CW मोड\nवॉटरफ़ॉल 0-2000 Hz और टोन पर डिकोडर (200-1000 Hz, रेडियो से पढ़ी गई)। टोन की पट्टी में सिग्नल पर\nक्लिक करें ताकि टोन खिसके; पट्टी से बाहर क्लिक से अतिरिक्त डिकोड विंडो खुलती है।\nडिकोडिंग (0.3.9 से): «DeepCW (न्यूरल नेटवर्क)» या «क्लासिक»। DeepCW, deepcw-engine (e04, MIT) का नेटवर्क है\nजो C# में फिर से लिखा गया: सिग्नल के चारों ओर 25 Hz सुनता है और शोर के नीचे के सिग्नल भी पढ़ता है; पाठ 2-3\nसेकंड बाद आता है, जब निश्चित हो। «चौड़ाई» वह क्षेत्र बन जाती है जहाँ स्वचालित सूक्ष्म ट्यूनिंग\nसिग्नल खोजती है (±25-100 Hz)। क्लासिक पहले की तरह सीमा और RX गति इस्तेमाल करता है।
+MODO CW: FILTRO E CASCATA\nEntrando in CW il programma chiede alla radio il filtro largo (3000 Hz di serie, scelta 1200-3600 Hz) così la\ncascata mostra tutta la banda 0-2000 Hz; togli «Filtro largo» per tornare al filtro stretto. Il cursore\n«Intensità» abbassa il colore del rumore e fa risaltare i segnali; dalla 0.3.9, come in SkyRoof di VE3NEA, ci\nsono anche «Contrasto» e «Colori» (le tavolozze di SkyRoof, valide anche per il panadapter), ogni riga è riferita\nal suo rumore e i segnali stretti non spariscono quando la cascata è bassa. Dalla 0.2.5 la cascata scorre 3 volte più\nveloce (una colonna ogni 21 ms circa, circa 14 secondi visibili). A destra lo scostamento dal pitch (000 sul\npitch), a sinistra la QRG reale dei segnali; col mouse sulla cascata si legge la QRG precisa del punto.	CW मोड: फ़िल्टर और वॉटरफ़ॉल\nCW पर जाने पर प्रोग्राम रेडियो से चौड़ा फ़िल्टर माँगता है (डिफ़ॉल्ट 3000 Hz, चुनाव 1200-3600 Hz), ताकि\nवॉटरफ़ॉल पूरी पट्टी 0-2000 Hz दिखाए; संकरे फ़िल्टर पर लौटने के लिए «चौड़ा फ़िल्टर» का चिह्न हटाएँ। स्लाइडर\n«तीव्रता» शोर का रंग कम करता है और सिग्नल उभारता है; 0.3.9 से, VE3NEA के SkyRoof की तरह,\n«कंट्रास्ट» और «रंग» भी हैं (SkyRoof पैलेट, panadapter पर भी लागू), हर पंक्ति अपने\nशोर के सापेक्ष दिखाई जाती है और वॉटरफ़ॉल कम होने पर संकरे सिग्नल गायब नहीं होते। 0.2.5 से वॉटरफ़ॉल 3 गुना\nतेज़ चलता है (लगभग हर 21 ms एक कॉलम, लगभग 14 सेकंड दिखते हैं)। दाईं ओर टोन से विचलन (टोन पर 000),\nबाईं ओर सिग्नलों की वास्तविक फ़्रीक्वेंसी; वॉटरफ़ॉल पर माउस से बिंदु की सटीक फ़्रीक्वेंसी पढ़ें।
+Mute / inibizione: 	म्यूट / ब्लॉक: 
+Mute / inibizione: —	म्यूट / ब्लॉक: —
+Mute dell'ingresso audio del server tolto in automatico.	सर्वर के ऑडियो इनपुट का म्यूट अपने आप हटाया।
+Mute dell'uscita audio del server tolto in automatico.	सर्वर के ऑडियो आउटपुट का म्यूट अपने आप हटाया।
+Nel menu della radio: Set › Network › Network Control ON, e un utente in Network User1 (nome e password, al massimo 16 caratteri; IC-705: anche Wi-Fi o rete LAN attiva e collegata). Il programma parla con la radio come RS-BA1, wfview e Hamlib: tre porte UDP (controllo 50001, poi CI-V e audio sulle porte che la radio assegna), audio LPCM 16 bit a 48 kHz ricampionato a 8 kHz. Radio previste: IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705, IC-905. Lascia il modello su «Automatico»: il programma riconosce da solo la radio (dal nome con cui si presenta in rete e dall'identificativo che dà al comando CI-V 19 00) e trova l'indirizzo CI-V che risponde, anche se cambiato nel menu. Kenwood TS-890S: menu KNS acceso con un utente (fino a 32 caratteri), porta 60000; il programma accede con KNS (CAT su TCP 60000, audio VoIP RTP a 16 kHz su UDP 60001) e nel menu della radio l'ingresso audio di trasmissione va messo su LAN. Da fuori casa: VPN (Tailscale, WireGuard) verso la rete della radio, oppure le porte aperte sul router (Icom UDP 50001-50003, Kenwood TCP 60000 e UDP 60001).	रेडियो के मेनू में: Set › Network › Network Control ON और Network User1 में एक उपयोगकर्ता (नाम और पासवर्ड, अधिकतम 16 अक्षर; IC-705: Wi-Fi या LAN भी सक्रिय और जुड़ा)। प्रोग्राम रेडियो से RS-BA1, wfview और Hamlib की तरह बात करता है: तीन UDP पोर्ट (नियंत्रण 50001, फिर CI-V और ऑडियो रेडियो द्वारा दिए पोर्ट पर), LPCM ऑडियो 16 बिट 48 kHz पर, 8 kHz पर पुनः सैंपल। समर्थित रेडियो: IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705, IC-905। मॉडल «स्वचालित» पर छोड़ें: प्रोग्राम रेडियो को ख़ुद पहचानता है (नेटवर्क पर दिखाए नाम और CI-V आदेश 19 00 पर दिए ID से) और जवाब देने वाला CI-V पता ढूँढता है, भले मेनू में बदला गया हो। Kenwood TS-890S: KNS मेनू सक्रिय एक उपयोगकर्ता के साथ (32 अक्षर तक), पोर्ट 60000; प्रोग्राम KNS से लॉग इन करता है (TCP 60000 पर CAT, UDP 60001 पर 16 kHz का VoIP RTP ऑडियो), और रेडियो के मेनू में ट्रांसमिशन का ऑडियो इनपुट LAN पर सेट होना चाहिए। घर से बाहर: रेडियो के नेटवर्क तक VPN (Tailscale, WireGuard) या राउटर में खुले पोर्ट (Icom UDP 50001-50003, Kenwood TCP 60000 और UDP 60001)।
+Nel programma digitale scegli la radio «TCI Client» (JTDX: Impostazioni › Radio › TCI) con indirizzo 127.0.0.1 e questa porta (di serie 40001): frequenza, modo, split e PTT passano alla radio, l'audio ricevuto arriva al programma e quello che trasmette va alla radio, come per una radio SDR con TCI. Il server ascolta solo su questo PC. Stato: 	डिजिटल प्रोग्राम में रेडियो «TCI Client» चुनें (JTDX: Settings › Radio › TCI) पता 127.0.0.1 और यह पोर्ट (डिफ़ॉल्ट 40001) के साथ: फ़्रीक्वेंसी, मोड, split और PTT रेडियो को जाते हैं, प्राप्त ऑडियो प्रोग्राम को आता है, और प्रोग्राम जो ट्रांसमिट करे वह रेडियो को जाता है, जैसे TCI वाले SDR रेडियो के लिए। सर्वर केवल इस कंप्यूटर पर सुनता है। स्थिति: 
+Nero	काला
+nero	काला
+nessun abbinamento	कोई जोड़ी नहीं
+nessun altro router UPnP: non uso l'apparecchio 	कोई अन्य UPnP राउटर नहीं: उपकरण इस्तेमाल नहीं करता 
+nessun broker	कोई broker नहीं
+Nessun cavo trovato: installa BlackHole 2ch (brew install blackhole-2ch) e riavvia il programma.	कोई केबल नहीं मिली: BlackHole 2ch इंस्टॉल करें (brew install blackhole-2ch) और प्रोग्राम फिर शुरू करें।
+Nessun cavo trovato: installa VB-CABLE (lo propone l'installatore) e riavvia il PC.	कोई केबल नहीं मिली: VB-CABLE इंस्टॉल करें (इंस्टॉलर देता है) और कंप्यूटर फिर शुरू करें।
+Nessun client abbinato.	कोई जोड़ा गया क्लाइंट नहीं।
+Nessun dispositivo MIDI trovato. 	कोई MIDI उपकरण नहीं मिला। 
+Nessun filtro	फ़िल्टर के बिना
+nessun filtro: escono anche le porte alte	फ़िल्टर नहीं: ऊँचे पोर्ट भी बाहर जाते हैं
+nessun indirizzo del server sul broker	broker पर सर्वर का कोई पता नहीं
+nessun indirizzo IPv6 pubblico su questo PC	इस कंप्यूटर पर कोई सार्वजनिक IPv6 पता नहीं
+nessun pacchetto UDP da 4 s	4 सेकंड में कोई UDP पैकेट नहीं
+nessun server abbinato	कोई जोड़ा गया सर्वर नहीं
+Nessun server abbinato.	कोई जोड़ा गया सर्वर नहीं।
+Nessun server ha risposto a questo codice fisso (cifre sbagliate, codice fisso disattivato o cambiato, server spento).	इस स्थायी कोड पर किसी सर्वर ने जवाब नहीं दिया (गलत अंक, स्थायी कोड बंद या बदला, सर्वर बंद)।
+Nessun server ha risposto a questo numero (cifre sbagliate, numero scaduto o broker MQTT irraggiungibili).	इस संख्या पर किसी सर्वर ने जवाब नहीं दिया (गलत अंक, संख्या की अवधि समाप्त या MQTT brokers पहुँच योग्य नहीं)।
+nessuna memoria	कोई मेमोरी नहीं
+Nessuna porta aperta sul router: aspetto le porte del client	राउटर में कोई पोर्ट खुला नहीं: क्लाइंट के पोर्ट की प्रतीक्षा
+Nessuna porta apribile	कोई पोर्ट नहीं खुल सकता
+nessuna porta per il CW: il CW viene inviato via CAT	CW के लिए कोई पोर्ट नहीं: CW, CAT से भेजा जाता है
+Nessuna porta è apribile: io mi spengo perché non riesco a funzionare.	कोई पोर्ट नहीं खुल सकता: बंद हो रहा हूँ क्योंकि काम नहीं कर सकता।
+nessuna porta è risultata raggiungibile da internet su nessuno dei due lati	किसी भी तरफ़ कोई पोर्ट इंटरनेट से पहुँच योग्य साबित नहीं हुआ
+nessuna risorsa libera	कोई खाली संसाधन नहीं
+nessuna risposta	कोई जवाब नहीं
+nessuna risposta (i pacchetti vengono scartati: firewall, router senza inoltro o CGNAT)	कोई जवाब नहीं (पैकेट फेंके जा रहे हैं: फ़ायरवॉल, फ़ॉरवर्डिंग के बिना राउटर या CGNAT)
+Niente cambi di frequenza, modo, filtro e split durante la trasmissione	ट्रांसमिशन के दौरान फ़्रीक्वेंसी, मोड, फ़िल्टर और split में कोई बदलाव नहीं
+Nome	नाम
+nome del client	क्लाइंट का नाम
+nome del server	सर्वर का नाम
+Nome sul tasto	बटन का नाम
+nome utente (da 1 a 32 caratteri) e password (al massimo 32) dell'utente KNS della radio	रेडियो के KNS उपयोगकर्ता का उपयोगकर्ता नाम (1 से 32 अक्षर) और पासवर्ड (अधिकतम 32)
+Nome utente e password della radio: al massimo 	रेडियो का उपयोगकर्ता नाम और पासवर्ड: अधिकतम 
+nome utente e password della radio: al massimo 16 caratteri (come nel menu Network User della radio)	रेडियो का उपयोगकर्ता नाम और पासवर्ड: अधिकतम 16 अक्षर (जैसे रेडियो के मेनू Network User में)
+nome utente o password della radio sbagliati	रेडियो का उपयोगकर्ता नाम या पासवर्ड गलत
+nome utente o password KNS sbagliati (provati amministratore e utente): controlla il menu KNS della radio	KNS उपयोगकर्ता नाम या पासवर्ड गलत (प्रशासक और उपयोगकर्ता आज़माए गए): रेडियो का KNS मेनू जाँचें
+Nominativo	कॉल साइन
+nominativo	कॉल साइन
+non autorizzato (PCP disattivato o vietato per questo PC nel router)	अधिकृत नहीं (PCP बंद या राउटर में इस कंप्यूटर के लिए वर्जित)
+non avviata: 	शुरू नहीं हुआ: 
+Non c'è ancora un abbinamento da esportare.	निर्यात के लिए अभी कोई जोड़ी नहीं।
+Non collegato al server	सर्वर से कनेक्टेड नहीं
+non configurata	सेट नहीं
+non disponibile su Windows 32 bit	32 बिट Windows पर उपलब्ध नहीं
+Non disponibile su Windows 32 bit.	32 बिट Windows पर उपलब्ध नहीं।
+non disponibile: 	उपलब्ध नहीं: 
+Non disponibili nella versione per Windows 32 bit.	32 बिट Windows के संस्करण में उपलब्ध नहीं।
+non il router che porta a internet: le porte aperte lì non arrivano da fuori.\nAttiva l'UPnP sul router principale (di solito 192.168.1.1 o 192.168.0.1) e, se puoi, spegnilo sull'altro apparecchio. Oppure scegli due porte in Impostazioni › PORTE APERTE SUL ROUTER e inoltrale a mano verso questo PC.	इंटरनेट वाला राउटर नहीं: वहाँ खुले पोर्ट बाहर से अंदर आने नहीं देते।\nमुख्य राउटर में UPnP चालू करें (आमतौर पर 192.168.1.1 या 192.168.0.1) और संभव हो तो दूसरे उपकरण पर बंद करें। या सेटिंग्स › राउटर में खुले पोर्ट में दो पोर्ट चुनकर हाथ से इस कंप्यूटर की ओर फ़ॉरवर्ड करें।
+NON raggiungibile	पहुँच योग्य नहीं
+Non riesco a preparare l'abbinamento: il motivo è nell'ultima riga del registro qui sotto. Poi premi Riprova.	जोड़ना तैयार नहीं कर सकता: कारण नीचे लॉग की अंतिम पंक्ति में है। फिर दोबारा कोशिश दबाएँ।
+Non riesco a salvare: 	सहेजा नहीं जा सकता: 
+Non riesco a salvarla: 	इसे सहेजा नहीं जा सकता: 
+Non riesco a salvarlo: 	इसे सहेजा नहीं जा सकता: 
+Non riesco a scrivere il registro: 	लॉगबुक लिखी नहीं जा सकती: 
+non risponde	जवाब नहीं देता
+non sono compatibili. Aggiorna tutti e due i PC alla stessa versione.	संगत नहीं। दोनों कंप्यूटर को एक ही संस्करण पर अपडेट करें।
+non verificabile	सत्यापित नहीं हो सकता
+non verificabile (portquiz.net non risponde)	सत्यापित नहीं हो सकता (portquiz.net जवाब नहीं देता)
+non verificabile (servizi esterni non disponibili): la considero buona	सत्यापित नहीं हो सकता (बाहरी सेवाएँ उपलब्ध नहीं): ठीक मान लेता हूँ
+Notch automatico (ANF)	स्वचालित Notch (ANF)
+Notch automatico (Hamlib ANF)	स्वचालित Notch (Hamlib ANF)
+Note	नोट
+Note (	नोट (
+Notte	रात
+notte	रात
+NOVITÀ DELLA 0.3.9\n- Decodifica CW con la rete neurale DeepCW (scheda CW › «Decodifica»), cascata in stile SkyRoof con «Contrasto»\n  e «Colori»: vedi MODO CW più sotto.\n- Meno RAM: l'eseguibile non è più compresso (26-40 MB in meno mentre il programma è aperto).\n- Ricerca del router (UPnP): il programma chiede prima al router se risponde e solo dopo usa Open.NAT; prima\n  la ricerca poteva occupare fino a tre core per 30 secondi ogni minuto e mezzo.\n- Linux: niente giri a vuoto se la scheda audio USB si stacca.	0.3.9 में नया\n- न्यूरल नेटवर्क DeepCW से CW डिकोडिंग (CW टैब › «डिकोडिंग»), SkyRoof शैली का वॉटरफ़ॉल «कंट्रास्ट»\n  और «रंग» के साथ: नीचे CW मोड देखें।\n- कम RAM: प्रोग्राम फ़ाइल अब संपीड़ित नहीं (प्रोग्राम खुला होने पर 26-40 MB कम)।\n- राउटर खोज (UPnP): प्रोग्राम पहले पूछता है कि राउटर जवाब देता है या नहीं और तभी Open.NAT इस्तेमाल करता है; पहले\n  खोज हर डेढ़ मिनट में 30 सेकंड के लिए तीन कोर तक व्यस्त रख सकती थी।\n- Linux: USB साउंड कार्ड निकालने पर खाली लूप नहीं।
+NOVITÀ DELLA 0.4.0\n- .NET 10: .NET 8 non riceve più correzioni di sicurezza dal 10 novembre 2026 (Windows 7 resta su .NET 6).\n- Aggiornamenti firmati: l'aggiornamento automatico installa solo versioni firmate dall'autore (SHA256SUMS\n  firmato); un file sostituito su GitHub o una versione senza firma non si installano da soli.\n- Flatpak per Linux (x86_64 e ARM64) con Hamlib e i cavi audio virtuali; Homebrew sui Mac; winget su Windows.\n- Audio Opus con meno memoria temporanea (Concentus 2.2).	0.4.0 में नया\n- .NET 10: .NET 8 को 10 नवंबर 2026 से सुरक्षा सुधार नहीं मिलते (Windows 7 .NET 6 पर रहता है)।\n- हस्ताक्षरित अपडेट: स्वचालित अपडेट केवल लेखक द्वारा हस्ताक्षरित संस्करण इंस्टॉल करता है (हस्ताक्षरित\n  SHA256SUMS); GitHub पर बदली गई फ़ाइल या बिना हस्ताक्षर का संस्करण अपने आप इंस्टॉल नहीं होता।\n- Linux के लिए Flatpak (x86_64 और ARM64) Hamlib और वर्चुअल ऑडियो केबल के साथ; Mac पर Homebrew; Windows पर winget।\n- कम अस्थायी मेमोरी के साथ Opus ऑडियो (Concentus 2.2)।
+NR neurale	न्यूरल NR
+NR neurale spento: 	न्यूरल NR बंद: 
+Numero	संख्या
+Numero di abbinamento (10 cifre) mostrato dal server, o codice fisso del server (12 cifre)	सर्वर द्वारा दिखाई जोड़ने की संख्या (10 अंक), या सर्वर का स्थायी कोड (12 अंक)
+Numero di abbinamento da dettare al client (10 minuti, una sola volta)	क्लाइंट को पढ़कर सुनाने की जोड़ने की संख्या (10 मिनट, एक बार)
+Numero non valido: servono 	अमान्य संख्या: चाहिए 
+numero temporaneo	अस्थायी संख्या
+nuova	नया
+Nuova QRG (Hz)	नई फ़्रीक्वेंसी (Hz)
+Ogni QSO va anche a 	हर QSO यहाँ भी जाता है 
+Operatore alla radio (	रेडियो के पास ऑपरेटर (
+pacat/parec non disponibili: 	pacat/parec उपलब्ध नहीं: 
+Pacchetti persi	खोए पैकेट
+PACCHETTO	पैकेट
+pactl non disponibile (installa pulseaudio-utils o pipewire-pulse)	pactl उपलब्ध नहीं (pulseaudio-utils या pipewire-pulse इंस्टॉल करें)
+pagina non trovata	पेज नहीं मिला
+pagina web	वेब पेज
+pagina web da 	वेब पेज, से 
+Panadapter dallo scopio della radio (comandi CI-V 27 10 e 27 11 sul flusso di rete)	रेडियो की स्क्रीन से panadapter (नेटवर्क स्ट्रीम पर CI-V आदेश 27 10 और 27 11)
+PANADAPTER DELLA RADIO	रेडियो का PANADAPTER
+PANADAPTER DELLA RADIO (dalla 0.3.0)\nLo spettro della radio, a scelta: sul server Impostazioni › Panadapter (spento all'installazione), su ogni PC\nImpostazioni › Finestra principale. SDR con CAT via TCI: flusso IQ, niente altro da impostare. Icom con scopio:\nuna porta CI-V che Hamlib non usa (per esempio la seconda porta USB impostata come CI-V), velocità e indirizzo\nCI-V della radio. Clic sullo spettro = sintonia lì, rotella = un passo. Funzione nuova: se resta in attesa dei\ndati, la riga di stato e sessioni.log (righe PANADAPTER) dicono cosa manca.\nFonti: Icom CI-V Reference Guide IC-9700 e IC-7300MK2 (comandi 27 00, 27 10, 27 11)\n  https://www.icomfrance.com/uploads/files/produit/not-IC-9700_ENG_CI-V_1-en.pdf\n  https://icomuk.co.uk/files/icom/PDF/productAdditionalFile/IC-7300MK2_ENG_CI-V_0.pdf\n  Libreria TCI github.com/ftl/tci (iq_start, iq_samplerate, dds, rx_nr_enable, rx_nb_enable, rx_anf_enable, sql_enable)\n  https://pkg.go.dev/github.com/ftl/tci/client\n  Manuale di rigctl (funzioni NR, NB, ANF, COMP; livelli ATT, PREAMP, AGC, SQL, ALC)\n  https://hamlib.sourceforge.net/html/rigctl.1.html	रेडियो का PANADAPTER (0.3.0 से)\nरेडियो का स्पेक्ट्रम, वैकल्पिक: सर्वर पर सेटिंग्स › Panadapter (इंस्टॉल पर बंद), हर कंप्यूटर पर\nसेटिंग्स › मुख्य विंडो। TCI से CAT वाला SDR: IQ स्ट्रीम, और कुछ सेट नहीं करना। स्क्रीन वाला Icom:\nएक CI-V पोर्ट जो Hamlib इस्तेमाल न करे (जैसे दूसरा USB पोर्ट CI-V के रूप में सेट), रेडियो की गति और CI-V\nपता। स्पेक्ट्रम पर क्लिक = वहाँ ट्यून, व्हील = एक स्टेप। नया: अगर यह डेटा की प्रतीक्षा करता रहे,\nतो स्थिति पंक्ति और sessioni.log (PANADAPTER पंक्तियाँ) बताते हैं क्या कमी है।\nस्रोत: Icom CI-V Reference Guide IC-9700 और IC-7300MK2 (आदेश 27 00, 27 10, 27 11)\n  https://www.icomfrance.com/uploads/files/produit/not-IC-9700_ENG_CI-V_1-en.pdf\n  https://icomuk.co.uk/files/icom/PDF/productAdditionalFile/IC-7300MK2_ENG_CI-V_0.pdf\n  TCI लाइब्रेरी github.com/ftl/tci (iq_start, iq_samplerate, dds, rx_nr_enable, rx_nb_enable, rx_anf_enable, sql_enable)\n  https://pkg.go.dev/github.com/ftl/tci/client\n  rigctl मैनुअल (फ़ंक्शन NR, NB, ANF, COMP; स्तर ATT, PREAMP, AGC, SQL, ALC)\n  https://hamlib.sourceforge.net/html/rigctl.1.html
+Panadapter della radio (se il server lo fornisce)	रेडियो का panadapter (अगर सर्वर देता है)
+PANADAPTER DELLA RADIO (SERVER)	रेडियो का PANADAPTER (सर्वर)
+Panadapter della radio per i client e per questa finestra	क्लाइंट और इस विंडो के लिए रेडियो का panadapter
+Passo di sintonia	ट्यूनिंग स्टेप
+PEDALE PTT E TASTO CW (CLIENT)	PTT पैडल और CW की (क्लाइंट)
+PEDALE PTT E TASTO CW (client)\nImpostazioni › «Pedale PTT e tasto CW». Collega un pedale tra RTS e CTS e un tasto verticale tra DTR e DSR di una\nporta seriale (anche adattatore USB): il programma alza RTS e DTR e legge CTS/DSR/DCD ogni millisecondo.\nIl tasto viene ripetuto sul server con un ritardo fisso (250 ms di serie) che assorbe i ritardi di internet.\nVa bene anche la porta virtuale di un altro programma: su Windows una coppia com0com (RTS→CTS, DTR→DSR).	PTT पैडल और CW की (क्लाइंट)\nसेटिंग्स › «PTT पैडल और CW की»। RTS और CTS के बीच पैडल और DTR और DSR के बीच सीधी की\nसीरियल पोर्ट पर जोड़ें (USB एडैप्टर भी): प्रोग्राम RTS और DTR सेट करता है और हर मिलीसेकंड CTS/DSR/DCD पढ़ता है।\nकीइंग सर्वर पर स्थिर विलंब (डिफ़ॉल्ट 250 ms) से दोहराई जाती है जो इंटरनेट के विलंब सोख लेता है।\nकिसी अन्य प्रोग्राम का वर्चुअल पोर्ट भी काम करता है: Windows पर com0com जोड़ी (RTS→CTS, DTR→DSR)।
+Per 20 giri il server e il client si sono scambiati sul broker MQTT le porte aperte con UPnP e hanno provato a collegarsi in tutti e due i versi, senza riuscirci.	20 दौरों तक सर्वर और क्लाइंट ने MQTT broker के ज़रिए UPnP से खुले पोर्ट का आदान-प्रदान किया और दोनों दिशाओं में जुड़ने की कोशिश की, बिना सफलता।
+Per invertire i ruoli i due programmi devono essere collegati.	भूमिकाएँ बदलने के लिए दोनों प्रोग्राम जुड़े होने चाहिए।
+Per mandare una nota il client dev'essere collegato al server.	नोट भेजने के लिए क्लाइंट का सर्वर से जुड़ा होना ज़रूरी है।
+per questo sistema non c'è un pacchetto che si aggiorna da solo	इस सिस्टम के लिए अपने आप अपडेट होने वाला कोई पैकेज नहीं
+Per usare il programma serve la dichiarazione d'uso radioamatoriale.	प्रोग्राम इस्तेमाल करने के लिए शौकिया रेडियो उपयोग की घोषणा ज़रूरी है।
+Percorso del programma non disponibile.	प्रोग्राम का पथ उपलब्ध नहीं।
+Percorso di rigctld	rigctld का पथ
+Percorso di rigctld (vuoto = automatico)	rigctld का पथ (खाली = स्वचालित)
+perforazione non riuscita dopo 	hole punching विफल, बाद 
+perforazione non riuscita: l'audio resta su TCP	hole punching विफल: ऑडियो TCP पर रहता है
+perforazione riuscita in 	hole punching सफल, पर 
+perforazione riuscita verso 	hole punching सफल, की ओर 
+PIÙ ASCOLTATORI (server, dalla 0.3.6)\nImpostazioni › Sicurezza in trasmissione (server) › «Altri client e pagine web possono collegarsi in solo ascolto»\n(attiva di serie). Mentre un operatore usa la radio, fino a 8 altri client abbinati o pagine web si collegano lo\nstesso: sentono l'audio della radio e vedono frequenza e strumenti, ma non trasmettono né cambiano nulla. In alto\ncompare «tu sei in solo ascolto: trasmette X»; sul server il riquadro dell'altro PC mostra gli ascoltatori.\nQuando l'operatore si scollega gli ascoltatori vengono scollegati e il primo che si ricollega diventa operatore.	कई श्रोता (सर्वर, 0.3.6 से)\nसेटिंग्स › ट्रांसमिशन सुरक्षा (सर्वर) › «अन्य क्लाइंट और वेब पेज केवल सुनने के लिए जुड़ सकते हैं»\n(डिफ़ॉल्ट चालू)। जब ऑपरेटर रेडियो इस्तेमाल कर रहा हो, 8 तक अन्य जोड़े गए क्लाइंट या वेब पेज फिर भी\nजुड़ सकते हैं: वे रेडियो की आवाज़ सुनते और फ़्रीक्वेंसी व मीटर देखते हैं, पर ट्रांसमिट नहीं करते और कुछ नहीं बदलते। ऊपर\n«आप केवल सुन रहे हैं: X ट्रांसमिट कर रहा है» दिखता है; सर्वर पर दूसरे कंप्यूटर का फ़ील्ड श्रोता दिखाता है।\nजब ऑपरेटर डिस्कनेक्ट हो, श्रोता डिस्कनेक्ट होते हैं और पहले फिर जुड़ने वाला ऑपरेटर बनता है।
+Play: ascolto sull'uscita audio locale, senza PTT.	चलाएँ: स्थानीय ऑडियो आउटपुट पर सुनें, PTT के बिना।
+Porta	पोर्ट
+porta 	पोर्ट 
+Porta al pitch (QSY)	टोन पर (QSY)
+Porta CI-V	CI-V पोर्ट
+porta CI-V non scelta	CI-V पोर्ट नहीं चुना
+Porta CW 	CW पोर्ट 
+porta del PC occupata	कंप्यूटर का पोर्ट व्यस्त
+Porta di controllo della radio non valida (di solito 50001).	रेडियो का नियंत्रण पोर्ट अमान्य (आमतौर पर 50001)।
+Porta HTTPS	HTTPS पोर्ट
+porta nuova del server	सर्वर के लिए नया पोर्ट
+porta nuova in rete locale	लोकल नेटवर्क पर नया पोर्ट
+Porta PTT 	PTT पोर्ट 
+Porta seriale	सीरियल पोर्ट
+Porta seriale 	सीरियल पोर्ट 
+Porta seriale del client letta come ingresso: un pedale tra RTS e CTS, un tasto verticale tra DTR e DSR. Va bene anche la porta virtuale di un altro programma (su Windows una coppia com0com).	क्लाइंट का सीरियल पोर्ट इनपुट के रूप में पढ़ा जाता है: RTS और CTS के बीच पैडल, DTR और DSR के बीच सीधी की। किसी अन्य प्रोग्राम का वर्चुअल पोर्ट भी काम करता है (Windows पर com0com जोड़ी)।
+Porta seriale per il CW	CW के लिए सीरियल पोर्ट
+Porta seriale per RTS/DTR	RTS/DTR के लिए सीरियल पोर्ट
+Porta seriale – DTR	सीरियल पोर्ट – DTR
+Porta seriale – RTS	सीरियल पोर्ट – RTS
+Porta TCI	TCI पोर्ट
+Porta UDP	UDP पोर्ट
+porta UDP 	UDP पोर्ट 
+PORTE 	पोर्ट 
+Porte 8883 e 8886: collegamento cifrato (TLS) con il certificato verificato; se non riesce il programma usa la 1883 da solo. I messaggi sono comunque cifrati con la chiave dell'abbinamento. Di serie: 	पोर्ट 8883 और 8886: सत्यापित प्रमाणपत्र के साथ एन्क्रिप्टेड कनेक्शन (TLS); सफल न हो तो प्रोग्राम अपने आप 1883 इस्तेमाल करता है। संदेश हर हाल में जोड़ने की कुंजी से एन्क्रिप्टेड हैं। डिफ़ॉल्ट: 
+PORTE APERTE SUL ROUTER	राउटर में खुले पोर्ट
+Porte automatiche	स्वचालित पोर्ट
+Porte automatiche in uso adesso (cambiano a ogni avvio)	अभी उपयोग में स्वचालित पोर्ट (हर शुरुआत पर बदलते हैं)
+PORTE con le porte del client non sono riuscito ad aprirne due: torno alle porte casuali	पोर्ट: क्लाइंट के पोर्ट से दो नहीं खोल सका: यादृच्छिक पोर्ट पर वापस
+porte del server non pronte	सर्वर के पोर्ट तैयार नहीं
+PORTE E COLLEGAMENTO\nIl server apre due porte con UPnP (controllo TCP, audio TCP+UDP) e chiede a un server esterno se sono davvero\nraggiungibili da internet; le prime due porte utili vanno sul broker MQTT. Il client le prova; se non riesce apre\nle sue porte, le verifica e le manda al server sul broker MQTT: il server si collega al client (collegamento\ninverso) oppure cambia le sue porte. Il ciclo si ripete per 20 giri; dopo il ventesimo compare «Nessuna porta è\napribile» e il client si chiude con «Exit». Attiva UPnP su almeno uno dei due router.\nRouter senza UPnP: il server usa comunque due porte locali (vanno bene con DMZ o inoltro manuale, e sempre dalla\nstessa rete locale). Se i due PC sono nella stessa casa il client prova anche l'indirizzo locale del server.\nSe le porte del server non sono raggiungibili da internet compare un avviso con le porte da inoltrare.\nA collegamento fatto l'audio prova anche UDP (STUN e perforazione del NAT); se UDP non passa resta su TCP.\nIl percorso in uso compare nella riga della rete dell'altro PC («audio UDP» o «audio TCP»).\nRETI FILTRATE (dalla 0.2.4): all'avvio il client prova quali porte escono dalla sua rete (443, 80, 8443, 8080…).\nSe la rete le filtra (aziende, alberghi, Wi-Fi pubblici) manda l'elenco al server sul broker MQTT e il server\nchiede al router proprio quelle come porte esterne, inoltrate verso porte libere del PC.\nABBINAMENTO CON IL CICLO DELLE PORTE (dalla 0.2.7): il server dice al client se le sue porte sono raggiungibili da\ninternet (e se è dietro CGNAT). Se i due PC escono con lo stesso IP pubblico il client prova prima la rete locale.\nSe il collegamento diretto non riesce partono fino a 20 giri: in ognuno il client apre una porta NUOVA (a giri\nalterni una comune come 443, 80, 8080 o una a caso), la verifica e la propone al server sul broker; il server\nprova a collegarsi a lei (collegamento inverso), poi apre anche lui una porta nuova, la verifica e la comunica;\nil client la prova subito. Nessuna porta viene provata due volte. Una porta del server raggiungibile da internet\ndiventa la sua porta di controllo. Tutto lo scambio compare riga per riga nella finestra di abbinamento.\nROUTER (dalla 0.2.8): il router si cerca prima con UPnP e solo se non risponde con NAT-PMP. Se rifiuta le porte\nil programma prova l'altro protocollo; se le rifiuta comunque usa una porta del PC (rete locale, DMZ, inoltro\nmanuale) e l'abbinamento continua con il ciclo delle porte e il collegamento inverso.\nPORTE APERTE SUL ROUTER (dalla 0.3.4): in Impostazioni si scrivono due porte, controllo (TCP) e audio\n(TCP e UDP), da inoltrare a mano sul router principale verso il PC con lo stesso numero dentro e fuori. Il server\nle usa al posto di quelle casuali; il client le propone per il collegamento inverso. Sotto c'è l'elenco delle due\nporte da aprire, con «Copia l'elenco». Se all'UPnP risponde un altro apparecchio della rete (ripetitore, nodo\nmesh, router in cascata: il suo IP esterno è nella stessa rete del PC) il programma non lo usa e lo scrive nel\nregistro; con doppio NAT o CGNAT prova una sola porta invece di 6.\nFIREWALL DI WINDOWS: l'installatore consente il programma su tutte le reti; con le versioni portatili usa\nImpostazioni › Rete e audio › «Consenti nel firewall di Windows» (serve soprattutto sul server).	पोर्ट और कनेक्शन\nसर्वर UPnP से दो पोर्ट खोलता है (नियंत्रण TCP, ऑडियो TCP+UDP) और बाहरी सर्वर से पूछता है कि वे सचमुच\nइंटरनेट से पहुँच योग्य हैं; पहले दो सही पोर्ट MQTT broker पर रखता है। क्लाइंट उन्हें आज़माता है; सफल न हो तो\nअपने पोर्ट खोलता है, जाँचता है और MQTT broker से सर्वर को भेजता है: सर्वर क्लाइंट से जुड़ता है (उल्टा\nकनेक्शन) या अपने पोर्ट बदलता है। चक्र 20 दौर दोहराया जाता है; बीसवें के बाद «कोई पोर्ट नहीं\nखुल सकता» दिखता है और क्लाइंट «Exit» से बंद होता है। दोनों राउटर में से कम से कम एक में UPnP चालू करें।\nUPnP के बिना राउटर: सर्वर हर हाल में दो लोकल पोर्ट इस्तेमाल करता है (DMZ या मैनुअल फ़ॉरवर्डिंग से और हमेशा\nउसी लोकल नेटवर्क से काम करते हैं)। अगर दोनों कंप्यूटर एक ही घर में हों, क्लाइंट सर्वर का लोकल पता भी आज़माता है।\nअगर सर्वर के पोर्ट इंटरनेट से पहुँच योग्य न हों, फ़ॉरवर्ड करने वाले पोर्ट के साथ संदेश दिखता है।\nकनेक्शन बनने के बाद ऑडियो UDP भी आज़माता है (STUN और NAT hole punching); UDP न गुज़रे तो TCP पर रहता है।\nइस्तेमाल हुआ मार्ग दूसरे कंप्यूटर की नेटवर्क पंक्ति में दिखता है («ऑडियो UDP» या «ऑडियो TCP»)।\nफ़िल्टर्ड नेटवर्क (0.2.4 से): शुरुआत में क्लाइंट जाँचता है कि उसके नेटवर्क से कौन से पोर्ट बाहर जाते हैं (443, 80, 8443, 8080…)।\nअगर नेटवर्क उन्हें फ़िल्टर करे (कंपनियाँ, होटल, सार्वजनिक Wi-Fi), वह सूची MQTT broker से सर्वर को भेजता है, और सर्वर\nराउटर से ठीक वही पोर्ट बाहरी पोर्ट के रूप में माँगता है, कंप्यूटर के खाली पोर्ट की ओर फ़ॉरवर्ड।\nपोर्ट चक्र के साथ जोड़ना (0.2.7 से): सर्वर क्लाइंट को बताता है कि उसके पोर्ट\nइंटरनेट से पहुँच योग्य हैं या नहीं (और क्या वह CGNAT के पीछे है)। अगर दोनों कंप्यूटर एक ही सार्वजनिक IP से निकलें, क्लाइंट पहले लोकल नेटवर्क आज़माता है।\nसीधा कनेक्शन विफल हो तो 20 दौर तक शुरू होते हैं: हर दौर में क्लाइंट नया पोर्ट खोलता है (हर दूसरे\nदौर आम पोर्ट जैसे 443, 80, 8080 या यादृच्छिक), जाँचकर broker से सर्वर को सुझाता है; सर्वर\nउससे जुड़ने की कोशिश करता है (उल्टा कनेक्शन), फिर ख़ुद नया पोर्ट खोलता है, जाँचकर घोषित करता है;\nक्लाइंट तुरंत आज़माता है। कोई पोर्ट दो बार नहीं आज़माया जाता। इंटरनेट से पहुँच योग्य सर्वर पोर्ट\nउसका नियंत्रण पोर्ट बन जाता है। पूरा आदान-प्रदान जोड़ने की विंडो में पंक्ति दर पंक्ति दिखता है।\nराउटर (0.2.8 से): राउटर पहले UPnP से खोजा जाता है और केवल जवाब न दे तो NAT-PMP से। अगर पोर्ट अस्वीकार करे,\nप्रोग्राम दूसरा प्रोटोकॉल आज़माता है; वह भी अस्वीकार करे तो कंप्यूटर का पोर्ट इस्तेमाल करता है (लोकल नेटवर्क, DMZ, मैनुअल\nफ़ॉरवर्डिंग), और जोड़ना पोर्ट चक्र और उल्टे कनेक्शन के साथ जारी रहता है।\nराउटर में खुले पोर्ट (0.3.4 से): सेटिंग्स में दो पोर्ट लिखें, नियंत्रण (TCP) और ऑडियो\n(TCP और UDP), जो मुख्य राउटर में हाथ से कंप्यूटर की ओर अंदर और बाहर एक ही संख्या से फ़ॉरवर्ड हों। सर्वर\nइन्हें यादृच्छिक की जगह इस्तेमाल करता है; क्लाइंट इन्हें उल्टे कनेक्शन के लिए सुझाता है। नीचे खोलने वाले दो\nपोर्ट की सूची है, «सूची कॉपी करें» के साथ। अगर नेटवर्क का कोई अन्य उपकरण UPnP पर जवाब दे (रिपीटर, mesh\nनोड, श्रृंखला में राउटर: उसका बाहरी IP कंप्यूटर के नेटवर्क पर है), प्रोग्राम उसे इस्तेमाल नहीं करता और\nलॉग में लिखता है; डबल NAT या CGNAT के साथ 6 की जगह केवल एक पोर्ट आज़माता है।\nWINDOWS फ़ायरवॉल: इंस्टॉलर प्रोग्राम को सभी नेटवर्क पर अनुमति देता है; पोर्टेबल संस्करणों के साथ\nसेटिंग्स › नेटवर्क और ऑडियो › «Windows फ़ायरवॉल में अनुमति दें» इस्तेमाल करें (विशेषकर सर्वर पर ज़रूरी)।
+PORTE ifconfig.co ha provato 	पोर्ट: ifconfig.co ने आज़माया 
+PORTE ifconfig.co non disponibile: 	पोर्ट: ifconfig.co उपलब्ध नहीं: 
+PORTE ifconfig.co: risposta 	पोर्ट: ifconfig.co: जवाब 
+PORTE il client esce solo da alcune porte (	पोर्ट: क्लाइंट केवल कुछ पोर्ट से बाहर जाता है (
+PORTE la porta 	पोर्ट: पोर्ट 
+PORTE porta esterna 	पोर्ट: बाहरी पोर्ट 
+PORTE porta scelta 	पोर्ट: चुना पोर्ट 
+PORTE portchecker.io ha provato la porta 	पोर्ट: portchecker.io ने पोर्ट आज़माया 
+PORTE portchecker.io non disponibile: 	पोर्ट: portchecker.io उपलब्ध नहीं: 
+PORTE portchecker.io: risposta 	पोर्ट: portchecker.io: जवाब 
+PORTE porte scelte dall'utente tolte: si torna alle porte automatiche	पोर्ट: उपयोगकर्ता के चुने पोर्ट हटाए: स्वचालित पोर्ट पर वापस
+PORTE porte scelte per il client: controllo 	पोर्ट: क्लाइंट के लिए चुने पोर्ट: नियंत्रण 
+PORTE prime due porte utili del server: controllo TCP 	पोर्ट: सर्वर के पहले दो सही पोर्ट: नियंत्रण TCP 
+Porte scelte da aprire sul router	राउटर में खोलने के लिए चुने पोर्ट
+PORTE uscita del client: 	पोर्ट: क्लाइंट का निकास: 
+PORTE uso le porte scelte: controllo TCP 	पोर्ट: चुने पोर्ट इस्तेमाल करता हूँ: नियंत्रण TCP 
+PORTE verifica esterna TCP 	पोर्ट: बाहरी TCP जाँच 
+Porte, chiavi e riconnessione sono gestite in automatico.	पोर्ट, कुंजियाँ और पुनः कनेक्शन अपने आप प्रबंधित होते हैं।
+Potenza	पावर
+POTENZA\nCursore da 1 a 100 W se la radio converte in watt, altrimenti da 1 a 100 %.	पावर\nअगर रेडियो वाट में बदलता है तो 1 से 100 W तक स्लाइडर, वरना 1 से 100 %।
+Preamplificatore: ogni clic passa al valore successivo, poi spento	प्रीएम्प: हर क्लिक अगले मान पर, फिर बंद
+Precedenza a chi è alla radio: dopo una trasmissione locale il client non trasmette per	रेडियो के पास वाले को प्राथमिकता: स्थानीय ट्रांसमिशन के बाद क्लाइंट ट्रांसमिट नहीं करता
+predefinito	डिफ़ॉल्ट
+Preparo il numero…	संख्या तैयार कर रहा हूँ…
+previsione porta: provo 32 porte da 	पोर्ट पूर्वानुमान: 32 पोर्ट आज़माता हूँ, शुरुआत 
+Prima di sbloccare controlla antenna, cavo e connettori, l'accordatore e che la frequenza sia nella banda dell'antenna.	अनलॉक करने से पहले एंटीना, केबल और कनेक्शन, एंटीना ट्यूनर और कि फ़्रीक्वेंसी एंटीना के बैंड में है जाँचें।
+PROBE ricevuto da 	PROBE प्राप्त, से 
+PROGRAMMI DIGITALI (CLIENT)	डिजिटल प्रोग्राम (क्लाइंट)
+PROGRAMMI DIGITALI (client, non su Windows 32 bit)\nImpostazioni › «Programmi digitali». Nel programma (WSJT-X, JTDX, JS8Call, fldigi…) scegli la radio Hamlib\n«NET rigctl», indirizzo 127.0.0.1:4532, PTT «CAT». Audio:\n- Windows 64 bit: VB-CABLE (lo propone l'installatore). Con un cavo il programma usa «CABLE Output» come ingresso\n  e «CABLE Input» come uscita; IP-TRX-CTRL fa il contrario e lavora in semi-duplex. Con due cavi uno per direzione.\n- macOS: BlackHole 2ch (brew install blackhole-2ch).\n- Linux / Raspberry: il programma crea da solo i cavi IPTRX_RX e IPTRX_TX con pactl. Nel programma digitale:\n  ingresso «Monitor of IP-TRX-CTRL_RX», uscita «IP-TRX-CTRL_TX».\nQuando il programma chiede il PTT, IP-TRX-CTRL trasmette con l'audio del programma invece del microfono.	डिजिटल प्रोग्राम (क्लाइंट, 32 बिट Windows पर नहीं)\nसेटिंग्स › «डिजिटल प्रोग्राम»। प्रोग्राम में (WSJT-X, JTDX, JS8Call, fldigi…) Hamlib रेडियो चुनें\n«NET rigctl», पता 127.0.0.1:4532, PTT «CAT»। ऑडियो:\n- 64 बिट Windows: VB-CABLE (इंस्टॉलर देता है)। एक केबल से प्रोग्राम «CABLE Output» को इनपुट\n  और «CABLE Input» को आउटपुट इस्तेमाल करता है; IP-TRX-CTRL उल्टा करता है और हाफ़ डुप्लेक्स में काम करता है। दो केबल से, हर दिशा एक।\n- macOS: BlackHole 2ch (brew install blackhole-2ch)।\n- Linux / Raspberry: प्रोग्राम pactl से ख़ुद केबल IPTRX_RX और IPTRX_TX बनाता है। डिजिटल प्रोग्राम में:\n  इनपुट «Monitor of IP-TRX-CTRL_RX», आउटपुट «IP-TRX-CTRL_TX»।\nजब प्रोग्राम PTT माँगे, IP-TRX-CTRL माइक्रोफ़ोन की जगह प्रोग्राम की आवाज़ से ट्रांसमिट करता है।
+Programmi digitali: 	डिजिटल प्रोग्राम: 
+Programmi digitali: audio non avviato (	डिजिटल प्रोग्राम: ऑडियो शुरू नहीं हुआ (
+Pronto	तैयार
+Pronto · F1..F8 (Ctrl+Alt+F1..F8 da altri programmi), Esc interrompe · il microfono è escluso mentre parte un messaggio	तैयार · F1..F8 (अन्य प्रोग्राम से Ctrl+Alt+F1..F8), Esc रोकता है · संदेश चलने के दौरान माइक्रोफ़ोन म्यूट है
+Pronto · F1..F8 mandano il testo della macro al server, che lo trasmette in CW (	तैयार · F1..F8 मैक्रो पाठ सर्वर को भेजते हैं, जो इसे CW में ट्रांसमिट करता है (
+PROTEZIONE ROS\nIl server legge il ROS (SWR) della radio mentre trasmette. Con ROS da 1.9 in su la barra del ROS lampeggia in\nrosso (avviso). Con ROS da 2.5 in su per due letture di fila (circa un secondo) il server toglie il PTT, ferma\nmessaggi WAV, CW e audio verso la radio e blocca la trasmissione; sul client (e sul server) compare una finestra.\nLa trasmissione resta bloccata finché non premi «Sblocca la trasmissione»: se hai chiuso la finestra, clic sulla\nbarra del ROS per riaprirla. Controlla antenna, cavi, accordatore e banda prima di sbloccare.\nLa protezione è attiva dall'installazione; si disattiva o si cambiano le soglie in Impostazioni › Radio (server),\nanche dal client quando è collegato. Funziona se la radio fornisce il ROS a Hamlib (livello SWR).	SWR सुरक्षा\nसर्वर ट्रांसमिशन के दौरान रेडियो का SWR पढ़ता है। SWR 1.9 या अधिक पर SWR बार\nलाल टिमटिमाता है (चेतावनी)। SWR 2.5 या अधिक पर लगातार दो रीडिंग (लगभग एक सेकंड) में सर्वर PTT छोड़ता है,\nWAV संदेश, CW और रेडियो की ओर ऑडियो रोकता है और ट्रांसमिशन ब्लॉक करता है; क्लाइंट (और सर्वर) पर विंडो दिखती है।\nट्रांसमिशन तब तक ब्लॉक रहता है जब तक «ट्रांसमिशन अनलॉक करें» न दबाएँ: अगर विंडो बंद कर दी तो\nSWR बार पर क्लिक से फिर खोलें। अनलॉक करने से पहले एंटीना, केबल, ट्यूनर और बैंड जाँचें।\nसुरक्षा इंस्टॉल से चालू है; इसे बंद करना या सीमाएँ बदलना सेटिंग्स › रेडियो (सर्वर) में,\nजुड़ा होने पर क्लाइंट से भी। यह तब काम करती है जब रेडियो Hamlib को SWR दे (स्तर SWR)।
+Protezione ROS (consigliata, attiva dall'installazione)	SWR सुरक्षा (अनुशंसित, इंस्टॉल से चालू)
+Prova	आज़माएँ
+Provo 	आज़माएँ 
+PTT\nPulsante «premi e tieni» o barra spaziatrice. Il server manda in trasmissione la radio con il metodo scelto:\nCAT, RTS, DTR, VOX o TCI. Per sicurezza il PTT si rilascia se il collegamento cade o la finestra perde il fuoco.\nLa spia RX/TX lampeggia di rosso quando la radio trasmette. Sotto il PTT una riga dice da quanto dura la\ntrasmissione e il tempo massimo, oppure perché la trasmissione non è permessa.	PTT\n«दबाएँ और पकड़े रखें» बटन या स्पेस बार। सर्वर चुनी विधि से रेडियो को ट्रांसमिशन पर डालता है:\nCAT, RTS, DTR, VOX या TCI। सुरक्षा के लिए कनेक्शन टूटने या विंडो का फ़ोकस जाने पर PTT छूट जाता है।\nरेडियो ट्रांसमिट करे तो RX/TX संकेतक लाल टिमटिमाता है। PTT के दौरान एक पंक्ति दिखाती है कि ट्रांसमिशन\nकितनी देर से चल रहा है और अधिकतम समय, या ट्रांसमिशन की अनुमति क्यों नहीं।
+PTT (PREMI E TIENI)	PTT (दबाएँ और पकड़े रखें)
+PTT attivo, attendo 	PTT चालू, प्रतीक्षा करें 
+PTT del programma sul server	सर्वर पर प्रोग्राम का PTT
+PTT NON PERMESSO	PTT की अनुमति नहीं
+PTT non riuscito: 	PTT विफल: 
+PTT verso la radio	रेडियो की ओर PTT
+Pulisci	साफ़ करें
+Pulsanti delle bande e passo di sintonia	बैंड बटन और ट्यूनिंग स्टेप
+PUNCH da indirizzo nuovo 	नए पते से PUNCH 
+PUNCH ricevuto	PUNCH प्राप्त
+PUNCH_ACK ricevuto	PUNCH_ACK प्राप्त
+Punto d'incontro MQTT	MQTT मिलन बिंदु
+può trasmettere	ट्रांसमिट कर सकता है
+Può trasmettere (altrimenti solo ascolto)	ट्रांसमिट कर सकता है (वरना केवल सुनना)
+Quanto filtrare: con i segnali deboli un valore più basso lascia passare più segnale	कितना फ़िल्टर करना है: कमज़ोर सिग्नल के साथ कम मान ज़्यादा सिग्नल गुज़ारता है
+questo PC	यह कंप्यूटर
+Questo PC: IP-TRX-CTRL 	यह कंप्यूटर: IP-TRX-CTRL 
+RADIO (SOLO SERVER)	रेडियो (केवल सर्वर)
+RADIO ICOM IN RETE (SERVER)	नेटवर्क पर ICOM रेडियो (सर्वर)
+RADIO ICOM IN RETE (server, dalla 0.3.6)\nPer IC-7610, IC-9700, IC-705, IC-7300MK2, IC-905 e altre Icom con la rete: il server parla con la radio come\nRS-BA1 e wfview, senza cavi USB e senza un PC accanto alla radio. Sulla radio: Set › Network › Network Control ON\ne un utente in Network User1. Impostazioni › Radio Icom in rete (server): indirizzo della radio, porta 50001,\nutente e password (cifrata su questo PC). Poi: modello Hamlib della radio, PTT «CAT», scheda audio del server\n«Icom LAN · audio della radio» (ricezione e trasmissione a 8 kHz). Il CAT passa da rigctld collegato a un ponte\ninterno verso il flusso CI-V della radio. Protocollo dalle fonti di wfview (GPL 3) e kappanhang.\n  https://gitlab.com/eliggett/wfview   https://github.com/nonoo/kappanhang	नेटवर्क पर ICOM रेडियो (सर्वर, 0.3.6 से)\nIC-7610, IC-9700, IC-705, IC-7300MK2, IC-905 और अन्य नेटवर्क वाले Icom के लिए: सर्वर रेडियो से\nRS-BA1 और wfview की तरह बात करता है, USB केबल और रेडियो के पास कंप्यूटर के बिना। रेडियो पर: Set › Network › Network Control ON\nऔर Network User1 में उपयोगकर्ता। सेटिंग्स › नेटवर्क पर Icom रेडियो (सर्वर): रेडियो का पता, पोर्ट 50001,\nउपयोगकर्ता और पासवर्ड (इस कंप्यूटर पर एन्क्रिप्टेड)। फिर: रेडियो का Hamlib मॉडल, PTT «CAT», सर्वर का साउंड कार्ड\n«Icom LAN · रेडियो ऑडियो» (8 kHz पर रिसेप्शन और ट्रांसमिशन)। CAT, rigctld से जाता है जो रेडियो की CI-V\nस्ट्रीम की ओर आंतरिक पुल से जुड़ा है। प्रोटोकॉल wfview (GPL 3) और kappanhang के स्रोतों से।\n  https://gitlab.com/eliggett/wfview   https://github.com/nonoo/kappanhang
+Radio Icom in rete: indirizzo non impostato (Impostazioni › Radio Icom in rete)	नेटवर्क पर Icom रेडियो: पता नहीं बताया (सेटिंग्स › नेटवर्क पर Icom रेडियो)
+Radio Icom: serve una porta CI-V che Hamlib non usa, per esempio la seconda porta USB delle radio che la offrono come CI-V, impostata nel menu della radio. Indirizzo CI-V della radio in esadecimale (IC-7300 94, IC-705 A4, IC-9700 A2, IC-7610 98: controlla nel menu della radio). Il programma accende lo scopio e l'uscita dei dati della cascata (comandi CI-V 27 10 e 27 11). Con altre marche, per ora, il panadapter c'è solo via TCI.	Icom रेडियो: ऐसा CI-V पोर्ट चाहिए जो Hamlib इस्तेमाल न करे, जैसे उन रेडियो पर दूसरा USB पोर्ट जो इसे CI-V के रूप में देते हैं, रेडियो के मेनू में सेट। रेडियो का CI-V पता हेक्साडेसिमल में (IC-7300 94, IC-705 A4, IC-9700 A2, IC-7610 98: रेडियो के मेनू में जाँचें)। प्रोग्राम स्क्रीन और वॉटरफ़ॉल डेटा भेजना चालू करता है (CI-V आदेश 27 10 और 27 11)। अन्य ब्रांड के साथ panadapter फ़िलहाल केवल TCI से।
+RADIO IN RETE (CLIENT DIRETTO)	नेटवर्क पर रेडियो (सीधा क्लाइंट)
+RADIO IN RETE (COLLEGAMENTO DIRETTO)	नेटवर्क पर रेडियो (सीधा कनेक्शन)
+RADIO IN RETE · 	नेटवर्क पर रेडियो · 
+Radio in rete: 	नेटवर्क पर रेडियो: 
+Radio in rete: nome utente e password al massimo 	नेटवर्क पर रेडियो: उपयोगकर्ता नाम और पासवर्ड अधिकतम 
+Radio non configurata	रेडियो सेट नहीं
+Radio non configurata (Impostazioni)	रेडियो सेट नहीं (सेटिंग्स)
+RADIO REMOTA	रिमोट रेडियो
+RADIO · IN LOCALE · 	रेडियो · स्थानीय · 
+Radio: frequenza non ancora nota (la prende dal CAT)	रेडियो: फ़्रीक्वेंसी अभी ज्ञात नहीं (CAT से आती है)
+Radio: — (pitch non letto)	रेडियो: — (टोन नहीं पढ़ी गई)
+RAGGIUNGIBILE	पहुँच योग्य
+raggiungibile	पहुँच योग्य
+Rapporto per segnalare un problema	समस्या की रिपोर्ट करने के लिए रिपोर्ट
+RAPPORTO PER UN PROBLEMA E VERSIONE NUOVA (dalla 0.3.0)\nImpostazioni › Abbinamento e registri › «Rapporto per un problema…»: salva un file con versione, sistema,\nimpostazioni principali e gli ultimi registri, con gli indirizzi IP pubblici sostituiti da [IP-1], [IP-2]…; poi\n«Apri la pagina delle segnalazioni» apre le Issue su GitHub, dove si allega il file.\nAll'avvio e ogni 6 ore il programma chiede a GitHub l'ultima release (api.github.com, senza account).	त्रुटि रिपोर्ट और नया संस्करण (0.3.0 से)\nसेटिंग्स › जोड़ना और लॉग › «त्रुटि रिपोर्ट…»: संस्करण, सिस्टम,\nमुख्य सेटिंग्स और नवीनतम लॉग के साथ फ़ाइल सहेजता है, सार्वजनिक IP पते [IP-1], [IP-2]… से बदले; फिर\n«रिपोर्ट पेज खोलें» GitHub पर Issues खोलता है, जहाँ फ़ाइल संलग्न करें।\nशुरुआत में और हर 6 घंटे प्रोग्राम GitHub से नवीनतम संस्करण पूछता है (api.github.com, बिना खाते के)।
+Rapporto per un problema…	त्रुटि रिपोर्ट…
+Registra	लॉग में दर्ज करें
+Registra l'audio di ogni QSO aperto nel «Registro» (dal nominativo scritto fino a «Registra»)	«लॉगबुक» में खुलने वाले हर QSO की आवाज़ रिकॉर्ड करें (लिखे गए कॉल साइन से «लॉग में दर्ज करें» तक)
+Registrazione non avviata: 	रिकॉर्डिंग शुरू नहीं हुई: 
+registrazioni WAV nella cartella «registrazioni»	फ़ोल्डर «registrazioni» में WAV रिकॉर्डिंग
+Registro	लॉगबुक
+REGISTRO DEI QSO	QSO लॉग
+Registro dei QSO (ADIF e invio a GridTracker, JTAlert, Log4OM)	QSO लॉग (ADIF और GridTracker, JTAlert, Log4OM को भेजना)
+REGISTRO DEI QSO (dalla 0.3.6)\nPulsante «Registro» in alto: nominativo, RST, locatore, nome, QTH e note; frequenza, banda, modo e orari arrivano\ndalla radio. «Registra» salva in registro.adi nella cartella delle impostazioni e, se attivo, manda il QSO ai\nprogrammi di log con il protocollo UDP di WSJT-X (messaggi «QSO Logged» e «Logged ADIF», porta 2237 di serie):\nGridTracker, JTAlert, Log4OM, N1MM, HRD e altri lo registrano come un QSO di WSJT-X. «Esporta ADIF…» salva un file\nper LoTW (TQSL), QRZ e Club Log. Impostazioni › Registro dei QSO: indirizzo, porta, il mio locatore.	QSO लॉग (0.3.6 से)\nऊपर «लॉगबुक» बटन: कॉल साइन, RST, लोकेटर, नाम, QTH और नोट; फ़्रीक्वेंसी, बैंड, मोड और समय\nरेडियो से आते हैं। «लॉग में दर्ज करें» सेटिंग्स फ़ोल्डर में registro.adi में सहेजता है और चालू हो तो QSO\nलॉग प्रोग्राम को WSJT-X UDP प्रोटोकॉल से भेजता है (संदेश «QSO Logged» और «Logged ADIF», डिफ़ॉल्ट पोर्ट 2237):\nGridTracker, JTAlert, Log4OM, N1MM, HRD और अन्य इसे WSJT-X के QSO की तरह दर्ज करते हैं। «ADIF निर्यात करें…» फ़ाइल सहेजता है\nLoTW (TQSL), QRZ और Club Log के लिए। सेटिंग्स › QSO लॉग: पता, पोर्ट, मेरा लोकेटर।
+Registro esportato: 	लॉगबुक निर्यात हुई: 
+Registro QSO	QSO लॉग
+registro verboso acceso	विस्तृत लॉग चालू
+Registro verboso per il debug (debug.log nella cartella dei dati: pacchetti delle radio in rete, CAT, TCI, statistiche dell'audio)	निदान के लिए विस्तृत लॉग (डेटा फ़ोल्डर में debug.log: नेटवर्क रेडियो के पैकेट, CAT, TCI, ऑडियो आँकड़े)
+registro verboso spento	विस्तृत लॉग बंद
+registro… 	लॉग… 
+Rete client	क्लाइंट का नेटवर्क
+RETE E AUDIO	नेटवर्क और ऑडियो
+Rete filtrata: chiedo al server porte 	फ़िल्टर्ड नेटवर्क: सर्वर से पोर्ट माँगता हूँ 
+rete locale	लोकल नेटवर्क
+rete locale 	लोकल नेटवर्क 
+rete locale —	लोकल नेटवर्क —
+Rete server	सर्वर का नेटवर्क
+Reti dei due PC	दोनों कंप्यूटर का नेटवर्क
+ricerca del router: prima UPnP (2 tentativi da 8 s), poi NAT-PMP…	राउटर खोज: पहले UPnP (8 सेकंड के 2 प्रयास), फिर NAT-PMP…
+richiesta non valida	अमान्य अनुरोध
+Riduzione del rumore (Hamlib NR)	शोर में कमी (Hamlib NR)
+Riduzione del rumore (NR)	शोर में कमी (NR)
+Riduzione del rumore con la rete neurale HamNoise, addestrata su segnali HF: modello per la fonia in SSB/AM/FM e per il CW. Non agisce nei modi dati. Aggiunge circa 60 ms di ritardo.	न्यूरल नेटवर्क HamNoise से शोर में कमी, HF सिग्नलों पर प्रशिक्षित: SSB/AM/FM में फ़ोन के लिए एक मॉडल और CW के लिए एक। डिजिटल मोड में कुछ नहीं करता। लगभग 60 ms विलंब जोड़ता है।
+RIGCTL programma digitale collegato (#	RIGCTL डिजिटल प्रोग्राम जुड़ा (#
+RIGCTL programma digitale scollegato (#	RIGCTL डिजिटल प्रोग्राम डिस्कनेक्ट (#
+rigctld esterno: indirizzo e porta	बाहरी rigctld: पता और पोर्ट
+Rileva	पहचानें
+Rinomina	नाम बदलें
+Riprova	फिर कोशिश करें
+risorse esaurite sul router	राउटर के संसाधन समाप्त
+ritardo 	विलंब 
+Ritardo fisso del tasto sul server (ms): assorbe i ritardi di internet	सर्वर पर स्थिर कीइंग विलंब (ms): इंटरनेट के विलंब सोख लेता है
+Ritardo PTT (ms)	PTT विलंब (ms)
+ROS	SWR
+Rotella del mouse su una cifra: cambia quella cifra	अंक पर माउस व्हील: वह अंक बदलता है
+router con IP 	IP वाला राउटर 
+router trovato (	राउटर मिला (
+router trovato anche con 	राउटर यह भी मिला, के साथ 
+router trovato con 	राउटर मिला, के साथ 
+router UPnP non trovato: 	UPnP राउटर नहीं मिला: 
+RST dato	दिया गया RST
+RST ricevuto	प्राप्त RST
+RUOLI\nServer = il PC collegato alla radio (audio, CAT con Hamlib o TCI, PTT).\nClient = il PC dell'operatore. «Inverti ruoli» scambia i ruoli tra i due PC collegati.	भूमिकाएँ\nसर्वर = रेडियो से जुड़ा कंप्यूटर (ऑडियो, Hamlib या TCI से CAT, PTT)।\nक्लाइंट = ऑपरेटर का कंप्यूटर। «भूमिकाएँ बदलें» दोनों जुड़े कंप्यूटरों के बीच भूमिकाएँ बदलता है।
+Ruoli invertiti: questo PC ora è il CLIENT.	भूमिकाएँ बदलीं: यह कंप्यूटर अब क्लाइंट है।
+Ruoli invertiti: questo PC ora è il SERVER.	भूमिकाएँ बदलीं: यह कंप्यूटर अब सर्वर है।
+Ruolo di questo PC	इस कंप्यूटर की भूमिका
+RX · audio ricevuto	RX · प्राप्त ऑडियो
+Salva	सहेजें
+Salva copia i file scelti nella cartella WAV del programma.	सहेजना चुनी फ़ाइलों को प्रोग्राम के WAV फ़ोल्डर में कॉपी करता है।
+Salva il rapporto	रिपोर्ट सहेजें
+Salva il rapporto…	रिपोर्ट सहेजें…
+Salva la frequenza e il modo attuali (in questo PC o sul server, comuni a tutti i client)	वर्तमान फ़्रीक्वेंसी और मोड सहेजें (इस कंप्यूटर पर या सर्वर पर, सभी क्लाइंट में साझा)
+Salva la pagina «Trova il server»	«सर्वर खोजें» पेज सहेजें
+Salva la pagina «Trova il server»…	«सर्वर खोजें» पेज सहेजें…
+Salva memoria	मेमोरी सहेजें
+Salvata. Copiala sul telefono o sul PC e aprila con il browser: chiede il codice fisso del server e trova l'indirizzo.	सहेजा गया। इसे फ़ोन या कंप्यूटर पर कॉपी करें और ब्राउज़र से खोलें: यह सर्वर का स्थायी कोड माँगेगा और पता ढूँढेगा।
+Salvato. Apri una segnalazione (Issue) su GitHub e allega il file.	सहेजा गया। GitHub पर रिपोर्ट (Issue) खोलें और फ़ाइल संलग्न करें।
+Salva…	सहेजें…
+Sblocca la trasmissione	ट्रांसमिशन अनलॉक करें
+scaduto	अवधि समाप्त
+Scambia punto e linea	डॉट और डैश उलटें
+scambio dei ruoli	भूमिका परिवर्तन
+Scarico IP-TRX-CTRL 	IP-TRX-CTRL डाउनलोड करें 
+Scegli i cavi in automatico	केबल अपने आप चुनें
+scegli i due cavi nelle impostazioni	सेटिंग्स में दोनों केबल चुनें
+Scegli il file WAV per F	WAV फ़ाइल चुनें, F के लिए
+Scegli il ruolo di questo PC. I ruoli si possono invertire in seguito con «Inverti ruoli». Client diretto: questo PC comanda da solo una radio con la presa di rete (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705; Kenwood TS-890S), senza un server in mezzo.	इस कंप्यूटर की भूमिका चुनें। भूमिकाएँ बाद में «भूमिकाएँ बदलें» से बदली जा सकती हैं। सीधा क्लाइंट: यह कंप्यूटर अकेले नेटवर्क कनेक्शन वाले रेडियो को नियंत्रित करता है (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705; Kenwood TS-890S), बीच में सर्वर के बिना।
+Scegli prima il modello di radio.	पहले रेडियो का मॉडल चुनें।
+Scheda d'ingresso del server (audio della radio)	सर्वर का इनपुट साउंड कार्ड (रेडियो ऑडियो)
+Scheda d'uscita del server (audio verso la radio)	सर्वर का आउटपुट साउंड कार्ड (रेडियो की ओर ऑडियो)
+Schede audio del server	सर्वर के साउंड कार्ड
+SCHEDE AUDIO DEL SERVER\nIl client vede se le schede del server sono silenziate dal sistema operativo e può togliere il mute.\nDal riquadro «Schede audio del server» il client sceglie anche quali schede usa il server (ingresso = audio della\nradio, uscita = audio verso la radio): il server riavvia l'audio sulle schede nuove e, se non si aprono, torna a\nquelle di prima e lo segnala. La scelta resta salvata sul server.	सर्वर के साउंड कार्ड\nक्लाइंट देखता है कि सर्वर के कार्ड ऑपरेटिंग सिस्टम ने म्यूट किए हैं या नहीं और म्यूट हटा सकता है।\n«सर्वर के साउंड कार्ड» फ़ील्ड से क्लाइंट यह भी चुनता है कि सर्वर कौन से कार्ड इस्तेमाल करे (इनपुट = रेडियो\nऑडियो, आउटपुट = रेडियो की ओर ऑडियो): सर्वर नए कार्ड पर ऑडियो फिर शुरू करता है और अगर न खुलें तो\nपिछले पर लौटकर सूचित करता है। चुनाव सर्वर पर सहेजा रहता है।
+Schede audio del server non apribili (	सर्वर के साउंड कार्ड नहीं खुल सकते (
+sconosciuto (un solo server STUN)	अज्ञात (केवल एक STUN सर्वर)
+Scrivi due porte diverse tra 1024 e 65535: la prima per il controllo (TCP), la seconda per l'audio (TCP e UDP).	1024 और 65535 के बीच दो अलग पोर्ट लिखें: पहला नियंत्रण (TCP) के लिए, दूसरा ऑडियो (TCP और UDP) के लिए।
+Scrivi il nome utente impostato nella radio (Network User1).	रेडियो में सेट उपयोगकर्ता नाम लिखें (Network User1)।
+Scrivi il nominativo del corrispondente.	सामने वाले स्टेशन का कॉल साइन लिखें।
+Scrivi il numero di 10 cifre che compare sul server (vale 10 minuti) oppure il codice fisso del server (12 cifre). Ogni server abbinato resta nell'elenco del client: dopo si sceglie da lì, senza numero.	सर्वर पर दिखाई गई 10 अंकों की संख्या लिखें (10 मिनट मान्य), या सर्वर का स्थायी कोड (12 अंक)। हर जोड़ा गया सर्वर क्लाइंट की सूची में रहता है: बाद में उसे वहाँ से चुनें, बिना संख्या।
+Scrivi l'indirizzo della radio (quello che mostra il menu Network della radio).	रेडियो का पता लिखें (जो रेडियो का Network मेनू दिखाता है)।
+Scrivi la frequenza in Hz, per esempio 14025000.	फ़्रीक्वेंसी Hz में लिखें, जैसे 14025000।
+Scrivi una nota e premi Invio	नोट लिखें और Enter दबाएँ
+Se non è questo, UPnP è spento sul router: entra nella pagina del router (di solito 192.168.1.1 o 192.168.0.1), cerca la voce «UPnP» (spesso in Rete, NAT, Avanzate o Servizi) e attivala. Sul FRITZ!Box va abilitata anche per il singolo PC (Internet › Abilitazioni, «abilitazione porte automatica»).	अगर यह नहीं है, तो राउटर में UPnP बंद है: राउटर का पेज खोलें (आमतौर पर 192.168.1.1 या 192.168.0.1), «UPnP» आइटम खोजें (अक्सर नेटवर्क, NAT, उन्नत या सेवाएँ के अंतर्गत) और चालू करें। FRITZ!Box पर इसे संबंधित कंप्यूटर के लिए भी अनुमति देनी होगी (Internet › Permit Access, «स्वचालित पोर्ट रिलीज़»)।
+Se è la 0.2.0 mancano la scelta delle schede audio del server (0.2.1) e il collegamento sulla rete locale (0.2.2). Conviene aggiornarlo.	अगर यह 0.2.0 है, तो सर्वर के साउंड कार्ड का चुनाव (0.2.1) और लोकल नेटवर्क पर कनेक्शन (0.2.2) नहीं हैं। अपडेट करना बेहतर है।
+secondi	सेकंड
+Sei in solo ascolto: trasmette 	आप केवल सुन रहे हैं · ट्रांसमिट कर रहा है: 
+sei in solo ascolto: trasmette 	आप केवल सुन रहे हैं · ट्रांसमिट कर रहा है: 
+SERVER\nla radio è collegata a questo PC	सर्वर\nरेडियो इस कंप्यूटर से जुड़ा है
+Server (la radio è collegata qui)	सर्वर (रेडियो यहाँ जुड़ा है)
+SERVER (STAZIONE RADIO)	सर्वर (रेडियो स्टेशन)
+Server abbinati (il client si collega a uno per volta: si sceglie nella finestra principale)	जोड़े गए सर्वर (क्लाइंट एक बार में एक से जुड़ता है: मुख्य विंडो में चुना)
+Server abbinati: scegliendone un altro, il collegamento in corso si chiude	जोड़े गए सर्वर: दूसरा चुनने पर वर्तमान कनेक्शन बंद होता है
+Server non raggiungibile	सर्वर पहुँच योग्य नहीं
+Server non raggiungibile · giro 	सर्वर पहुँच योग्य नहीं · दौर 
+Server non raggiungibile, riprovo…	सर्वर पहुँच योग्य नहीं, फिर कोशिश…
+Server TCI	TCI सर्वर
+SERVER TCI PER JTDX (CLIENT)	JTDX के लिए TCI सर्वर (क्लाइंट)
+Server TCI per JTDX, WSJT-X improved, MSHV e gli altri programmi TCI (CAT e audio senza cavi virtuali)	JTDX, WSJT-X improved, MSHV और अन्य TCI प्रोग्राम के लिए TCI सर्वर (वर्चुअल केबल के बिना CAT और ऑडियो)
+Servono quando il router non apre le porte da solo (UPnP spento, doppio NAT, ripetitore o nodo mesh che risponde al posto del router): inoltra sul router principale queste due porte verso questo PC, stesso numero dentro e fuori, poi premi «Usa queste porte». 	ज़रूरी हैं जब राउटर ख़ुद पोर्ट न खोले (UPnP बंद, डबल NAT, रिपीटर या mesh नोड जो राउटर की जगह जवाब दे): ये दो पोर्ट मुख्य राउटर में इस कंप्यूटर की ओर फ़ॉरवर्ड करें, अंदर और बाहर एक ही संख्या, फिर «ये पोर्ट इस्तेमाल करें» दबाएँ। 
+Sessione con la radio interrotta, riapro…	रेडियो के साथ सत्र टूटा, फिर खोल रहा हूँ…
+Si attiva sul server. Da qui puoi salvare la pagina «Trova il server» da tenere sul telefono o su un altro PC.	सर्वर पर चालू होता है। यहाँ से «सर्वर खोजें» पेज सहेज सकते हैं ताकि फ़ोन या दूसरे कंप्यूटर पर हो।
+SICUREZZA DELLA 0.3.8\n- Broker cifrati: il collegamento ai broker usa TLS (broker.hivemq.com:8883, test.mosquitto.org:8886,\n  broker.emqx.io:8883) con il certificato verificato dalle autorità del sistema; se una rete o un PC vecchio non ci\n  riescono si torna da soli alla 1883. I programmi in chiaro e quelli cifrati si trovano lo stesso.\n- Segretezza futura: tra due programmi 0.3.8 ogni sessione ha chiavi effimere (ECDH P-256) oltre alla chiave\n  dell'abbinamento; chi la rubasse un giorno non potrebbe decifrare il traffico registrato prima. Con le versioni\n  precedenti resta l'handshake di prima.\n- Codici: oltre al blocco per indirizzo, dopo 30 codici sbagliati in 10 minuti da qualunque indirizzo abbinamenti\n  e accessi dal browser si sospendono per 15 minuti; i client già abbinati si collegano normalmente.	0.3.8 में सुरक्षा\n- एन्क्रिप्टेड brokers: brokers से कनेक्शन TLS इस्तेमाल करता है (broker.hivemq.com:8883, test.mosquitto.org:8886,\n  broker.emqx.io:8883) सिस्टम के जारीकर्ताओं से सत्यापित प्रमाणपत्र के साथ; अगर कोई नेटवर्क या पुराना कंप्यूटर\n  इसे न संभाल सके तो अपने आप 1883 पर लौटता है। एन्क्रिप्टेड और बिना एन्क्रिप्शन वाले प्रोग्राम हर हाल में एक-दूसरे को ढूँढ लेते हैं।\n- फ़ॉरवर्ड सीक्रेसी: दो 0.3.8 प्रोग्राम के बीच हर सत्र की अस्थायी कुंजियाँ होती हैं (ECDH P-256) जोड़ने की\n  कुंजी के अलावा; जो उसे कभी चुरा ले वह पहले रिकॉर्ड किया ट्रैफ़िक डिक्रिप्ट नहीं कर सकता। पुराने\n  संस्करणों के साथ पिछला हैंडशेक रहता है।\n- कोड: पते के अनुसार ब्लॉक के अलावा, किसी भी पते से 10 मिनट में 30 गलत कोड के बाद जोड़ना और ब्राउज़र से पहुँच\n  15 मिनट के लिए ब्लॉक होती है; पहले से जोड़े गए क्लाइंट सामान्य रूप से जुड़ते हैं।
+SICUREZZA IN TRASMISSIONE	ट्रांसमिशन सुरक्षा
+SICUREZZA IN TRASMISSIONE (SERVER)	ट्रांसमिशन सुरक्षा (सर्वर)
+SICUREZZA IN TRASMISSIONE (server, dalla 0.3.0)\nImpostazioni › Sicurezza in trasmissione (server), valgono per tutti i client:\n- Tempo massimo di una trasmissione (attivo, 180 s; da 30 a 600): allo scadere il PTT si toglie e resta tolto\n  finché non lo rilasci. 15 secondi prima la riga sotto il PTT diventa rossa.\n- Niente cambi di frequenza, modo, filtro, VFO B e split mentre la radio trasmette (attivo).\n- Precedenza a chi è alla radio (attiva, 3 minuti; da 1 a 30): se la radio trasmette senza che il programma l'abbia\n  comandata, o se si preme il PTT del programma sul server, il client non trasmette per quei minuti. Sul server un\n  clic sulla riga sotto il PTT toglie il blocco. Serve una radio che dica via CAT quando trasmette.\n- Solo ascolto: in Impostazioni › Abbinamento il server sceglie per ogni client «Può trasmettere» o no. Chi si\n  abbina con il codice fisso parte in solo ascolto (opzione attiva di serie).	ट्रांसमिशन सुरक्षा (सर्वर, 0.3.0 से)\nसेटिंग्स › ट्रांसमिशन सुरक्षा (सर्वर), सभी क्लाइंट पर लागू:\n- ट्रांसमिशन का अधिकतम समय (चालू, 180 सेकंड; 30 से 600): समाप्त होने पर PTT छूटता है और छूटा रहता है\n  जब तक आप उसे न छोड़ें। 15 सेकंड पहले PTT के नीचे की पंक्ति लाल हो जाती है।\n- रेडियो के ट्रांसमिट करते समय फ़्रीक्वेंसी, मोड, फ़िल्टर, VFO B और split में कोई बदलाव नहीं (चालू)।\n- रेडियो के पास वाले को प्राथमिकता (चालू, 3 मिनट; 1 से 30): अगर रेडियो प्रोग्राम के चालू किए बिना\n  ट्रांसमिट करे, या सर्वर पर प्रोग्राम का PTT दबाया जाए, तो क्लाइंट उन मिनटों में ट्रांसमिट नहीं करता। सर्वर पर\n  PTT के नीचे की पंक्ति पर क्लिक ब्लॉक हटाता है। ऐसा रेडियो चाहिए जो CAT से बताए कि वह ट्रांसमिट कर रहा है।\n- केवल सुनना: सेटिंग्स › जोड़ना में सर्वर हर क्लाइंट के लिए «ट्रांसमिट कर सकता है» या नहीं चुनता है। जो\n  स्थायी कोड से जोड़े वह केवल सुनने से शुरू करता है (डिफ़ॉल्ट चालू विकल्प)।
+simmetrico (porte 	सममित (पोर्ट 
+SINTONIA CON LA ROTELLA\nMouse su una cifra della QRG (VFO A o VFO B) e rotella: quella cifra sale o scende di uno, con riporto sulle\ncifre a sinistra (sulle centinaia di Hz un passo = 100 Hz, sui kHz = 1 kHz…). La radio riceve la frequenza\nmentre giri; il numero mostrato è quello scelto finché la radio non conferma.	व्हील से ट्यूनिंग\nफ़्रीक्वेंसी के अंक पर माउस (VFO A या VFO B) और व्हील: वह अंक एक ऊपर या नीचे जाता है, बाएँ\nअंकों में कैरी के साथ (Hz के सैकड़ों पर एक स्टेप = 100 Hz, kHz पर = 1 kHz…)। रेडियो घुमाते समय\nफ़्रीक्वेंसी पाता है; दिखाई गई संख्या चुनी गई है जब तक रेडियो पुष्टि न करे।
+SkyRoof chiara	SkyRoof हल्का
+SkyRoof classica	SkyRoof क्लासिक
+SkyRoof fuoco	SkyRoof आग
+SkyRoof spettro	SkyRoof स्पेक्ट्रम
+SkyRoof verde	SkyRoof हरा
+SkyRoof viola	SkyRoof बैंगनी
+Soglia	सीमा
+Soglie e attivazione: Impostazioni › Radio (server) › Protezione ROS. Ogni blocco è scritto in sessioni.log.	सीमाएँ और सक्रियता: सेटिंग्स › रेडियो (सर्वर) › SWR सुरक्षा। हर ब्लॉक sessioni.log में लिखा जाता है।
+solo ascolto	केवल सुनना
+Sopra la soglia di avviso la barra del ROS lampeggia; sopra la soglia di blocco, per due letture di fila, il PTT si toglie, i messaggi e il CW si fermano e la trasmissione resta bloccata finché l'operatore non la sblocca dalla finestra che compare sul client (e qui).	चेतावनी सीमा से ऊपर SWR बार टिमटिमाता है; ब्लॉक सीमा से ऊपर लगातार दो रीडिंग पर PTT छूटता है, संदेश और CW रुकते हैं, और ट्रांसमिशन तब तक ब्लॉक रहता है जब तक ऑपरेटर क्लाइंट (और यहाँ) पर दिखने वाली विंडो में अनलॉक न करे।
+spento	बंद
+spento (Impostazioni › Panadapter)	बंद (सेटिंग्स › Panadapter)
+spento nelle Impostazioni	सेटिंग्स में बंद
+SPLIT\nVFO B = VFO A + offset, da −50 a +50 kHz; passo 1 kHz in fonia, 0,1 kHz in CW.	SPLIT\nVFO B = VFO A + शिफ़्ट, −50 से +50 kHz तक; फ़ोन में 1 kHz स्टेप, CW में 0.1 kHz।
+SPLIT attivo · RX su VFO A, TX su VFO B	SPLIT चालू · RX, VFO A पर, TX, VFO B पर
+Squelch vocale	आवाज़ squelch
+Squelch vocale in SSB, AM e FM: apre solo con la voce, non con portanti o scariche	SSB, AM और FM में आवाज़ squelch: केवल बोली पर खुलता है, कैरियर या शोर पर नहीं
+statistiche audio: pacchetti ricevuti 	ऑडियो आँकड़े: प्राप्त पैकेट 
+Stato	स्थिति
+stato sconosciuto	अज्ञात स्थिति
+STAZIONE	स्टेशन
+stessa porta per PTT e CW: CW su 	PTT और CW के लिए एक ही पोर्ट: CW, पर 
+Sto cercando il router: attendi qualche secondo.	राउटर खोज रहा हूँ: कुछ सेकंड प्रतीक्षा करें।
+STRUMENTI	मीटर
+Strumento ALC	ALC मीटर
+Su di un passo	एक स्टेप ऊपर
+Su Windows serve una coppia di porte virtuali com0com (per esempio COM10 e COM11): qui scegli una delle due, nel programma di log l'altra come porta del WinKeyer.	Windows पर वर्चुअल com0com पोर्ट की एक जोड़ी चाहिए (जैसे COM10 और COM11): एक यहाँ चुनें और दूसरा लॉग प्रोग्राम में WinKeyer पोर्ट के रूप में।
+Sul server (comune a tutti i client)	सर्वर पर (सभी क्लाइंट में साझा)
+Tasti globali non disponibili senza X11 (Wayland)	X11 के बिना (Wayland) वैश्विक शॉर्टकट उपलब्ध नहीं
+Tasti globali non disponibili: 	वैश्विक शॉर्टकट उपलब्ध नहीं: 
+tasto CW manuale	मैनुअल CW की
+Tasto CW manuale: sul server imposta l'invio CW su una linea DTR o RTS	मैनुअल CW की: सर्वर पर CW ट्रांसमिशन DTR या RTS लाइन पर सेट करें
+TASTO CW USB E MIDI	USB और MIDI CW की
+TASTO CW USB E MIDI (client, dalla 0.3.6)\nImpostazioni › Tasto CW USB e MIDI. Modo tastiera (VBand, Vail e simili): Ctrl sinistro = punto, Ctrl destro =\nlinea. Manipolatore iambico modo A o B, oppure tasto verticale; velocità 5-60 WPM, scambio punto/linea, tono di\nascolto sul PC al pitch CW. MIDI (Vail in modo MIDI, TinyMIDI): Do = verticale, Do# = punto, Re = linea; Windows\ne Linux (gruppo «audio»), non sul Mac. Il manipolatore è sul client e manda i tempi del tasto al server, che li\nripete con il ritardo fisso del tasto CW. Nella pagina web: Impostazioni › Tasto CW (tastiera; MIDI con Chrome/Edge).	USB और MIDI CW की (क्लाइंट, 0.3.6 से)\nसेटिंग्स › USB और MIDI CW की। कीबोर्ड मोड (VBand, Vail और समान): बायाँ Ctrl = डॉट, दायाँ Ctrl =\nडैश। Iambic की मोड A या B, या सीधी की; गति 5-60 WPM, डॉट/डैश उलटना, कंप्यूटर पर\nCW टोन के साथ निगरानी ध्वनि। MIDI (MIDI मोड में Vail, TinyMIDI): C = सीधी, C# = डॉट, D = डैश; Windows\nऔर Linux («audio» समूह), Mac पर नहीं। की क्लाइंट पर है और कीइंग समय सर्वर को भेजती है, जो\nइन्हें CW की के स्थिर विलंब से दोहराता है। वेब पेज पर: सेटिंग्स › CW की (कीबोर्ड; MIDI, Chrome/Edge के साथ)।
+Tasto MIDI (Vail in modo MIDI, TinyMIDI): nota Do = verticale, Do# = punto, Re = linea	MIDI की (MIDI मोड में Vail, TinyMIDI): नोट C = सीधी, C# = डॉट, D = डैश
+Tasto MIDI non disponibile: 	MIDI की उपलब्ध नहीं: 
+Tasto su linea DTR	DTR लाइन पर कीइंग
+Tasto su linea RTS	RTS लाइन पर कीइंग
+tasto su porta seriale	सीरियल पोर्ट पर कीइंग
+Tasto USB in modo tastiera (VBand, Vail): Ctrl sinistro = punto, Ctrl destro = linea	कीबोर्ड मोड में USB की (VBand, Vail): बायाँ Ctrl = डॉट, दायाँ Ctrl = डैश
+Tasto verticale	सीधी की
+Tavolozze di SkyRoof (VE3NEA) o quella originale; valgono anche per il panadapter.	SkyRoof (VE3NEA) के पैलेट या मूल वाले; ये panadapter पर भी लागू होते हैं।
+TCI (ExpertSDR, Thetis e altri SDR)	TCI (ExpertSDR, Thetis और अन्य SDR)
+TCI non collegato	TCI जुड़ा नहीं
+TCI · audio della radio	TCI · रेडियो ऑडियो
+TCI · flusso IQ	TCI · IQ स्ट्रीम
+TCI: collegamento in corso	TCI: जुड़ रहा हूँ
+Tempo massimo (da 30 a 600 s): conta le trasmissioni comandate dal programma (PTT, messaggi, tasto CW su linea seriale, programmi digitali); allo scadere il PTT si toglie e resta tolto finché l'operatore non lo rilascia. Precedenza: se la radio trasmette senza che il programma l'abbia comandata (microfono o PTT della radio), o se si preme il PTT di questo programma sul server, la trasmissione del client si blocca per i minuti scelti (da 1 a 30); funziona con le radio che dicono via CAT quando sono in trasmissione. Il blocco si toglie prima con un clic sulla riga sotto il PTT.	अधिकतम समय (30 से 600 सेकंड): प्रोग्राम द्वारा चालू ट्रांसमिशन गिनता है (PTT, संदेश, सीरियल लाइन पर CW की, डिजिटल प्रोग्राम); समाप्त होने पर PTT छूटता है और तब तक छूटा रहता है जब तक ऑपरेटर उसे न छोड़े। प्राथमिकता: अगर रेडियो प्रोग्राम के चालू किए बिना ट्रांसमिट करे (रेडियो का माइक्रोफ़ोन या PTT), या सर्वर पर इस प्रोग्राम का PTT दबाया जाए, तो क्लाइंट का ट्रांसमिशन चुने मिनटों के लिए ब्लॉक होता है (1 से 30); CAT से ट्रांसमिशन बताने वाले रेडियो के साथ काम करता है। ब्लॉक PTT के नीचे की पंक्ति पर क्लिक से पहले हटाया जा सकता है।
+Tempo massimo di trasmissione (	ट्रांसमिशन का अधिकतम समय (
+Tempo massimo di trasmissione raggiunto: rilascia il PTT per trasmettere di nuovo.	ट्रांसमिशन का अधिकतम समय पूरा: फिर से ट्रांसमिट करने के लिए PTT छोड़ें।
+Tempo massimo di trasmissione, blocco dei cambi di frequenza in trasmissione, precedenza a chi è alla radio e solo ascolto si impostano sul server: valgono per tutti i client.	ट्रांसमिशन का अधिकतम समय, ट्रांसमिशन के दौरान फ़्रीक्वेंसी बदलाव पर ब्लॉक, रेडियो के पास वाले को प्राथमिकता और केवल सुनना सर्वर पर सेट होते हैं: सभी क्लाइंट पर लागू।
+Tempo massimo di una trasmissione	ट्रांसमिशन का अधिकतम समय
+tentativo 	प्रयास 
+tenuta dello squelch	squelch होल्ड समय
+Testo da trasmettere	भेजने का पाठ
+Togli accesso	पहुँच वापस लें
+Togli dall'elenco	सूची से हटाएँ
+Togli il mute da solo	म्यूट अपने आप हटाएँ
+Togli mute	म्यूट हटाएँ
+Toglie i blocchi del firewall di Windows per questo programma (anche quelli creati premendo «Annulla» alla prima richiesta di Windows) e consente le connessioni in arrivo su tutte le reti. Chiede la conferma di amministratore.	इस प्रोग्राम के लिए Windows फ़ायरवॉल के ब्लॉक हटाता है (Windows के पहले प्रश्न पर «रद्द करें» दबाने से बने भी) और सभी नेटवर्क पर आने वाले कनेक्शन की अनुमति देता है। प्रशासक पुष्टि माँगता है।
+Tolgo il blocco della trasmissione remota? Il client potrà trasmettere subito.	रिमोट ट्रांसमिशन का ब्लॉक हटाएँ? क्लाइंट तुरंत ट्रांसमिट कर सकेगा।
+Tolgo l'accesso a «	पहुँच वापस ले रहा हूँ «
+Tolgo «	हटा रहा हूँ «
+Tono di ascolto qui (al pitch CW del programma)	यहाँ निगरानी ध्वनि (प्रोग्राम की CW टोन के साथ)
+Trasmissione bloccata per ROS alto: testo CW non inviato	उच्च SWR के कारण ट्रांसमिशन ब्लॉक: CW पाठ नहीं भेजा
+Trasmissione bloccata: ROS 	ट्रांसमिशन ब्लॉक: SWR 
+trasmissione dalla radio	रेडियो से ट्रांसमिशन
+Trasmissione del client bloccata per 	क्लाइंट का ट्रांसमिशन ब्लॉक, अवधि 
+Trasmissione non permessa: 	ट्रांसमिशन की अनुमति नहीं: 
+Trasmissione sbloccata.	ट्रांसमिशन अनलॉक।
+Trasmissione sbloccata: controlla antenna e cavi prima di trasmettere	ट्रांसमिशन अनलॉक: ट्रांसमिट करने से पहले एंटीना और केबल जाँचें
+Troppi codici sbagliati (	बहुत अधिक गलत कोड (
+Troppi tentativi sbagliati: riprova tra qualche minuto.	बहुत अधिक गलत प्रयास: कुछ मिनट बाद फिर कोशिश करें।
+Trovata su 	मिला, पर 
+Trovati 	मिला 
+trovato il router giusto con UPnP · IP esterno dichiarato: 	UPnP से सही राउटर मिला · बताया गया बाहरी IP: 
+Trovato un cavo virtuale: funziona in semi-duplex (ricezione e trasmissione si alternano sullo stesso cavo).	एक वर्चुअल केबल मिली: हाफ़ डुप्लेक्स में काम करता है (रिसेप्शन और ट्रांसमिशन एक ही केबल पर बारी-बारी)।
+TX e RX su VFO A	TX और RX, VFO A पर
+TX · audio inviato	TX · भेजा गया ऑडियो
+TX · MESSAGGIO	TX · संदेश
+UDP bloccato o STUN non raggiungibile	UDP ब्लॉक या STUN पहुँच योग्य नहीं
+ULTIMI QSO	अंतिम QSO
+Un client in solo ascolto non può cambiare la protezione ROS.	केवल सुनने वाला क्लाइंट SWR सुरक्षा नहीं बदल सकता।
+Un client in solo ascolto non può chiedere lo scambio dei ruoli.	केवल सुनने वाला क्लाइंट भूमिका परिवर्तन नहीं माँग सकता।
+Un client in solo ascolto non può sbloccare la trasmissione.	केवल सुनने वाला क्लाइंट ट्रांसमिशन अनलॉक नहीं कर सकता।
+UPnP attivo (	UPnP चालू (
+UPnP attivo sul router (	राउटर में UPnP चालू (
+UPnP da un apparecchio della rete (	नेटवर्क के उपकरण से UPnP (
+UPNP E LED\nAll'avvio (server e client) una finestra dice se il router ha UPnP attivo e, se manca, la causa probabile e cosa\nfare. Il LED «UPnP» in alto è verde lampeggiante finché il router risponde (controllo ogni 60 s), rosso se manca,\ngrigio durante la ricerca. Clic sul LED per riaprire la finestra.	UPNP और संकेतक\nशुरुआत में (सर्वर और क्लाइंट) एक विंडो दिखाती है कि राउटर में UPnP चालू है या नहीं और न हो तो संभावित कारण और क्या\nकरना है। ऊपर «UPnP» संकेतक राउटर के जवाब देने तक हरा टिमटिमाता है (हर 60 सेकंड जाँच), न हो तो लाल,\nखोज के दौरान स्लेटी। विंडो फिर खोलने के लिए संकेतक पर क्लिक करें।
+UPnP era attivo ma il router ha smesso di rispondere.\n\n	UPnP चालू था पर राउटर ने जवाब देना बंद कर दिया।\n\n
+UPnP non disponibile · 	UPnP उपलब्ध नहीं · 
+UPnP non disponibile: 	UPnP उपलब्ध नहीं: 
+UPnP non risponde: provo NAT-PMP	UPnP जवाब नहीं देता: NAT-PMP आज़माता हूँ
+UPnP non trovato sul router (	राउटर में UPnP नहीं मिला (
+UPnP non trovato sul router: clic per i dettagli	राउटर में UPnP नहीं मिला: विवरण के लिए क्लिक करें
+UPnP solo su un altro apparecchio della rete (	UPnP केवल नेटवर्क के किसी अन्य उपकरण में (
+UPnP sul router: ricerca in corso	राउटर में UPnP: खोज जारी
+UPnP: ricerca in corso	UPnP: खोज जारी
+UPnP: tentativo 	UPnP: प्रयास 
+Usa programmi digitali (WSJT-X, JTDX, JS8Call, fldigi…) con questo client	इस क्लाइंट के साथ डिजिटल प्रोग्राम (WSJT-X, JTDX, JS8Call, fldigi…) इस्तेमाल करें
+Usa queste porte	ये पोर्ट इस्तेमाल करें
+Usa un rigctld esterno già avviato	पहले से चल रहा बाहरी rigctld इस्तेमाल करें
+Uscita: verso l'ingresso TX della radio	आउटपुट: रेडियो के TX इनपुट की ओर
+Utente	उपयोगकर्ता
+utente	उपयोगकर्ता
+Vai	जाएँ
+Variabili: {MYCALL} mio nominativo · {CALL} corrispondente · {NR} numero progressivo · {RST} rapporto. Prova = ascolto in sidetone locale, senza trasmettere. In trasmissione il testo è inviato con il keyer interno della radio (send_morse).	चर: {MYCALL} मेरा कॉल साइन · {CALL} सामने वाला स्टेशन · {NR} क्रम संख्या · {RST} रिपोर्ट। आज़माएँ = स्थानीय निगरानी ध्वनि से सुनें, ट्रांसमिट किए बिना। ट्रांसमिशन में पाठ रेडियो के अंतर्निहित कीयर से भेजा जाता है (send_morse)।
+Velocità	गति
+velocità	गति
+Velocità RX	RX गति
+Velocità TX	TX गति
+Verde	हरा
+verde	हरा
+verifico IPv4 / IPv6…	IPv4 / IPv6 जाँच रहा हूँ…
+versione non supportata	संस्करण समर्थित नहीं
+VERSIONI COMPATIBILI\nServer e client devono avere versioni dello stesso «protocollo». La versione di questo PC è nella finestra «Informazioni e licenze».\n  Versioni          Protocollo   Compatibili con\n  0.1.0 – 0.1.3     1            solo 0.1.x\n  0.2.0 – 0.2.8     2            tutte le 0.2.x\n  0.3.0 - 0.6.0     3            solo 0.3.x (numero a 10 cifre, codice fisso, più client, sicurezza TX, panadapter; 0.3.1 browser;\n                                 0.3.2 aggiornamenti automatici)\nDentro la serie 0.2 alcune funzioni servono su tutti e due i PC:\n  scelta delle schede audio del server dal client ......... 0.2.1 o successiva\n  server senza UPnP e collegamento sulla rete locale ...... 0.2.2 o successiva\n  scambio della versione e controllo automatico ........... 0.2.3 o successiva\n  porte in uscita del client comunicate al server ......... 0.2.4 o successiva\n  protezione ROS (avviso e blocco della trasmissione) ..... 0.2.4 o successiva\n  CAT e audio del server via TCI ......................... 0.2.5 sul server\n  ciclo delle porte anche nell'abbinamento ............... 0.2.7 su entrambi i PC\n  numero a 10 cifre ed elenco dei server sul client ....... 0.3.0 su entrambi i PC\n  più client sul server e codice fisso del server ......... 0.3.0 su entrambi i PC\n  sicurezza in trasmissione, comandi radio, panadapter .... 0.3.0 su entrambi i PC\n  accesso dal browser (pagina web HTTPS) .................. 0.3.1 sul server\n  aggiornamenti automatici ............................... 0.3.2 su ciascun PC (ognuno si aggiorna per sé)\nDalla 0.2.3 i due PC si scambiano la versione (sul broker MQTT durante l'abbinamento e all'inizio di ogni\ncollegamento). Se il protocollo è diverso l'abbinamento si ferma e compare una finestra; se l'altro PC è\npiù vecchio compare un avviso. La versione dell'altro PC si vede nella riga della sua rete.	संगत संस्करण\nसर्वर और क्लाइंट के संस्करण एक ही «प्रोटोकॉल» के होने चाहिए। इस कंप्यूटर का संस्करण «परिचय और लाइसेंस» विंडो में है।\n  संस्करण          प्रोटोकॉल     संगत\n  0.1.0 – 0.1.3     1            केवल 0.1.x\n  0.2.0 – 0.2.8     2            सभी 0.2.x\n  0.3.0 - 0.6.0     3            केवल 0.3.x (10 अंकों की संख्या, स्थायी कोड, कई क्लाइंट, ट्रांसमिशन सुरक्षा, panadapter; 0.3.1 ब्राउज़र;\n                                 0.3.2 स्वचालित अपडेट)\n0.2 श्रृंखला में कुछ सुविधाएँ दोनों कंप्यूटर पर चाहिए:\n  क्लाइंट से सर्वर के साउंड कार्ड का चुनाव ...... 0.2.1 या नया\n  UPnP के बिना सर्वर और लोकल नेटवर्क पर कनेक्शन 0.2.2 या नया\n  संस्करणों का आदान-प्रदान और स्वचालित जाँच .... 0.2.3 या नया\n  क्लाइंट के बाहर जाने वाले पोर्ट सर्वर को बताए . 0.2.4 या नया\n  SWR सुरक्षा (चेतावनी और ट्रांसमिशन ब्लॉक) ..... 0.2.4 या नया\n  TCI से सर्वर का CAT और ऑडियो ................. सर्वर पर 0.2.5\n  जोड़ने में भी पोर्ट चक्र ..................... दोनों कंप्यूटर पर 0.2.7\n  10 अंकों की संख्या और क्लाइंट पर सर्वर सूची .. दोनों कंप्यूटर पर 0.3.0\n  सर्वर पर कई क्लाइंट और स्थायी कोड ........... दोनों कंप्यूटर पर 0.3.0\n  ट्रांसमिशन सुरक्षा, रेडियो आदेश, panadapter ... दोनों कंप्यूटर पर 0.3.0\n  ब्राउज़र से पहुँच (HTTPS वेब पेज) ............. सर्वर पर 0.3.1\n  स्वचालित अपडेट ............................. हर कंप्यूटर पर 0.3.2 (हर एक ख़ुद को अपडेट करता है)\n0.2.3 से दोनों कंप्यूटर अपने संस्करणों का आदान-प्रदान करते हैं (जोड़ते समय और हर कनेक्शन की शुरुआत में MQTT broker\nके ज़रिए)। अगर प्रोटोकॉल अलग हो तो जोड़ना रुकता है और विंडो दिखती है; अगर दूसरा कंप्यूटर\nपुराना हो तो चेतावनी दिखती है। दूसरे कंप्यूटर का संस्करण उसकी नेटवर्क पंक्ति में दिखता है।
+Versioni non compatibili	संस्करण संगत नहीं
+verso il programma: 	प्रोग्राम की ओर: 
+Viola	बैंगनी
+viola	बैंगनी
+virtuale	वर्चुअल
+VOICE KEYER · 8 messaggi WAV	वॉइस की · 8 WAV संदेश
+Vol. ingr.	इनपुट वॉल्यूम
+Vol. usc.	आउटपुट वॉल्यूम
+VOX (nessun comando)	VOX (आदेश नहीं)
+VOX (si accende solo con il pulsante «VOX» accanto al PTT del client, ed è spento a ogni avvio): soglia in dBFS sul microfono (più bassa = più sensibile, di solito tra -40 e -25) e tenuta in millisecondi dopo l'ultima parola. Serve la cuffia: con l'altoparlante il VOX si accenderebbe con l'audio della radio (il programma prova a riconoscerlo e lo ignora). Opus: banda dell'audio compresso in ciascun verso; 16 kbit/s va bene quasi sempre, 8 kbit/s per il telefono in giro, 24-32 per la musica dei net.	VOX (केवल क्लाइंट के PTT के बगल वाले «VOX» बटन से चालू होता है और हर शुरुआत पर बंद होता है): माइक्रोफ़ोन पर dBFS में सीमा (कम = ज़्यादा संवेदनशील, आमतौर पर -40 और -25 के बीच) और अंतिम शब्द के बाद मिलीसेकंड में होल्ड समय। हेडफ़ोन ज़रूरी हैं: स्पीकर से VOX रेडियो की आवाज़ पर चालू हो जाएगा (प्रोग्राम इसे पहचानकर अनदेखा करने की कोशिश करता है)। Opus: हर दिशा में संपीड़ित ऑडियो की बैंडविड्थ; 16 kbit/s लगभग हमेशा काफ़ी, 8 kbit/s यात्रा में फ़ोन के लिए, 24-32 राउंड में संगीत के लिए।
+VOX, SQUELCH VOCALE E REGISTRAZIONE	VOX, आवाज़ SQUELCH और रिकॉर्डिंग
+VOX: soglia	VOX: सीमा
+Vuoi chiedere al peer di invertire i ruoli? Il server diventerà client e viceversa.	सामने वाले स्टेशन से भूमिकाएँ बदलने का अनुरोध? सर्वर क्लाइंट बनता है और उल्टा।
+WEB porta 	WEB पोर्ट 
+Windows nega l'accesso al microfono: sbloccalo in Impostazioni › Privacy › Microfono sul server.	Windows माइक्रोफ़ोन तक पहुँच अस्वीकार करता है: सर्वर पर सेटिंग्स › गोपनीयता › माइक्रोफ़ोन में अनुमति दें।
+WinKeyer non avviato: 	WinKeyer शुरू नहीं हुआ: 
+WINKEYER PER I PROGRAMMI DI LOG (CLIENT)	लॉग प्रोग्राम के लिए WINKEYER (क्लाइंट)
+WinKeyer per i programmi di log (N1MM, DXLog, TR4W, Win-Test, QLog…): il CW che mandano parte dalla radio	लॉग प्रोग्राम के लिए WinKeyer (N1MM, DXLog, TR4W, Win-Test, QLog…): उनका भेजा CW रेडियो से निकलता है
+«Aggiorna adesso» la installa e riavvia il programma.	«अभी अपडेट करें» इसे इंस्टॉल करके प्रोग्राम फिर शुरू करता है।
+«Porta al pitch» sposta il VFO A perché questo segnale cada sul pitch del decodificatore principale.	«टोन पर» VFO A को खिसकाता है ताकि यह सिग्नल मुख्य डिकोडर की टोन पर आए।
+«virtuale» crea una porta seriale finta: nel programma di log indica come porta del WinKeyer il percorso «winkeyer» nella cartella delle impostazioni (	«वर्चुअल» नकली सीरियल पोर्ट बनाता है: लॉग प्रोग्राम में WinKeyer पोर्ट के रूप में सेटिंग्स फ़ोल्डर में पथ «winkeyer» बताएँ (
+»  · Esc interrompe	»  · Esc रोकता है
+» dall'elenco e cancello la sua chiave? Per usarlo di nuovo servirà un nuovo numero di abbinamento.	» सूची से हटाकर उसकी कुंजी मिटाएँ? फिर से इस्तेमाल के लिए नई जोड़ने की संख्या चाहिए।
+» e come PTT «CAT». Non serve la porta seriale. La password resta cifrata su questo PC.	» और PTT के रूप में «CAT»। सीरियल पोर्ट की ज़रूरत नहीं। पासवर्ड इस कंप्यूटर पर एन्क्रिप्टेड रहता है।
+» e mi collego a «	» और जुड़ें «
+» non si legge: abbinalo di nuovo.	» अपठनीय: फिर से जोड़ें।
+», uscita «	», आउटपुट «
+»? Cancello la sua chiave: non potrà più collegarsi	»? उसकी कुंजी मिटाता हूँ: यह अब नहीं जुड़ सकेगा
+È disponibile IP-TRX-CTRL 	उपलब्ध: IP-TRX-CTRL 
+■ Ferma	■ रोकें
+▶ inviato · ◀ ricevuto	▶ भेजा · ◀ प्राप्त
+● Registra	● रिकॉर्ड करें
+Lingua dell'interfaccia. Le scritte non ancora tradotte si vedono in inglese (in italiano per l'inglese). Cambia al riavvio del programma.	इंटरफ़ेस की भाषा। जो पाठ अभी अनुवादित नहीं हैं वे अंग्रेज़ी में दिखते हैं। बदलाव प्रोग्राम फिर शुरू करने पर लागू होता है।
+Ingr.	इन
+Porta 	पोर्ट 
+Motivo: 	कारण: 
+Stato: 	स्थिति: 
+Nominativo: 	कॉल साइन: 
+Memoria: 	मेमोरी: 

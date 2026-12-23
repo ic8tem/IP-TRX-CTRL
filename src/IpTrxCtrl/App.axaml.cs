@@ -33,6 +33,9 @@ namespace IpTrxCtrl
             {
                 var s = AppSettings.Load();
                 Themes.Apply(s.Theme);
+                // 0.6.0: lingua dell'interfaccia (metodo di YA-NEC), prima di aprire qualsiasi finestra
+                Lang.Init(s.Language, s.FirstRunDone);
+                Lang.Installa();
                 desktop.ShutdownMode = Avalonia.Controls.ShutdownMode.OnExplicitShutdown;
                 if (!s.FirstRunDone || !s.DeclarationAccepted)
                 {

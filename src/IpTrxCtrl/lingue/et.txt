@@ -1,0 +1,1133 @@
+# IP-TRX-CTRL - Eesti (et) translation of the user interface. UTF-8. Same method as YA-NEC.
+# One entry per line: <Italian key><TAB><translation>. Keys are listed in chiavi.txt (same folder).
+# In both columns the two characters \n mean a line break. Keep the placeholders {MYCALL}, {CALL}, {NR}, {RST}.
+# Keys that start or end with a space or punctuation are pieces of longer sentences: keep those spaces.
+# Lines starting with # are comments. Missing entries are shown in English.
+\n\nIn alternativa: attivare UPnP sul router principale, mettere in DMZ il PC 	\n\nTeise võimalusena: lülita pearuuteris sisse UPnP, pane see arvuti DMZ-i 
+\n\nPorte da aprire sul router principale verso questo PC (	\n\nPordid, mis tuleb pearuuteris sellele arvutile edasi suunata (
+\n\nQueste porte cambiano a ogni avvio: per inoltrarle a mano scegline due fisse in Impostazioni › PORTE APERTE SUL ROUTER.	\n\nNeed pordid muutuvad igal käivitusel: käsitsi edasisuunamiseks vali kaks püsivat menüüs Seaded › RUUTERIS AVATUD PORDID.
+\n\nSono le porte che hai scelto: controlla che l'inoltro sul router punti a questo PC.	\n\nNeed on sinu valitud pordid: kontrolli, et ruuteri edasisuunamine osutaks sellele arvutile.
+\nIP pubblico 	\nAvalik IP 
+\nRete di questo PC: 	\nSelle arvuti võrk: 
+  (si gestisce nelle Impostazioni)	  (juhitakse seadetes)
+  HELLO cifrato	  krüptitud HELLO
+  · in coda: 	  · järjekorras: 
+ (aperte anche con UPnP)	 (avatud ka UPnP-ga)
+ (atteso: il server ha verificato che da internet non si entra)	 (oodatud: server kontrollis, et internetist keegi sisse ei pääse)
+ (funziona con DMZ, inoltro manuale sul router o sulla stessa rete locale)	 (töötab DMZ-iga, ruuteri käsitsi edasisuunamisega või samas kohtvõrgus)
+ (inoltro manuale sul router)	 (käsitsi edasisuunamine ruuteris)
+ (molti router non permettono di rientrare dal proprio IP pubblico)	 (paljud ruuterid ei luba oma avaliku IP kaudu tagasi siseneda)
+ (normale se questo PC non è sulla rete di casa del server)	 (normaalne, kui see arvuti pole serveri koduvõrgus)
+ (pedale / tasto) non apribile: 	 (pedaal / võti) ei saa avada: 
+ (porta del PC 	 (arvuti port 
+ (prima 	 (enne 
+ (protocollo 	 (protokoll 
+ (questa è la 	 (see on 
+ (serve DMZ o inoltro manuale)	 (vajab DMZ-i või käsitsi edasisuunamist)
+ (soglia di blocco 	 (blokeerimislävi 
+ (sorgente 	 (allikas 
+ (spesso è l'IP condiviso dell'operatore, CGNAT).	 (sageli teenusepakkuja jagatud IP, CGNAT).
+ (tentativo 	 (katse 
+ (una porta nuova per lato a ogni giro)…	 (igas voorus mõlemal pool uus port)…
+ (vale in rete locale, con DMZ o inoltro manuale)	 (kehtib kohtvõrgus, DMZ-iga või käsitsi edasisuunamisega)
+ (vale in rete locale, con DMZ o inoltro manuale; da fuori serve il collegamento inverso)	 (kehtib kohtvõrgus, DMZ-iga või käsitsi edasisuunamisega; väljastpoolt on vaja pöördühendust)
+ aperta sul router	 ruuteris avatud
+ aperta sul router con 	 ruuteris avatud koos 
+ aperta sul router verso la porta 	 ruuteris avatud pordile 
+ broker ok	 vahendaja OK
+ broker. Impronta del certificato: 	 vahendaja. Sertifikaadi sõrmejälg: 
+ caratteri, come nel menu della radio (Icom Network User 16, Kenwood KNS 32).	 märki, nagu raadiojaama menüüs (Icom Network User 16, Kenwood KNS 32).
+ CAT tramite rigctld con il modello Hamlib scelto sopra (vuoto: quello della radio riconosciuta). Salva, riapri le Impostazioni e come scheda audio del server scegli «	 CAT rigctld kaudu ülal valitud Hamlibi mudeliga (tühi: tuvastatud jaama oma). Salvesta, ava Seaded uuesti ja vali serveri helikaardiks «
+ cavi virtuali: usa un cavo per direzione.	 virtuaalkaablid: kasuta üht kaablit kummagi suuna jaoks.
+ chiede di invertire i ruoli. Accetti?	 palub rollid vahetada. Kas nõustud?
+ chiusa sul router	 ruuteris suletud
+ cifre, o 	 numbrit või 
+ client abbinati	 seotud kliendid
+ collegato	 ühendatud
+ collegato con TLS (certificato verificato)	 ühendatud TLS-iga (sertifikaat kontrollitud)
+ collegato, attendo lo stato della radio	 ühendatud, ootan jaama olekut
+ con 	 koos 
+ con il protocollo UDP di WSJT-X (GridTracker, JTAlert, Log4OM, N1MM…). Si cambia in Impostazioni › REGISTRO DEI QSO.	 WSJT-X UDP-protokolliga (GridTracker, JTAlert, Log4OM, N1MM…). Muudetakse menüüs Seaded › QSO LOGI.
+ con passo 	 sammuga 
+ dal server (sparisce per tutti i client)?	 serverist (kaob kõigi klientide jaoks)?
+ del client	 kliendi
+ del PC	 arvuti
+ del server precedente, salto	 eelmise serveri oma, jätan vahele
+ diverso da quello visto da internet: CGNAT o doppio NAT	 erinev internetist nähtavast: CGNAT või topelt-NAT
+ e altri 	 ja teised 
+ e fermato messaggi WAV e CW: la radio non trasmette finché non sblocchi.\n\n	 ja peatasin WAV-sõnumid ja CW: jaam ei saada enne, kui sa lukust vabastad.\n\n
+ e viene scollegato subito	 ja katkestab kohe
+ giri né il server né il client hanno aperto una porta raggiungibile	 vooru jooksul pole ei server ega klient avanud ühtegi kättesaadavat porti
+ Hz, ricampionato a 	 Hz, ümberdiskreeditud 
+ Il CAT passa da rigctld con il modello Hamlib della radio (scelto qui o riconosciuto dall'indirizzo CI-V), l'audio della radio arriva al microfono e all'altoparlante di questo PC, PTT e CW via CAT, panadapter dallo scopio della radio. La password resta cifrata su questo PC.	 CAT käib rigctld kaudu jaama Hamlibi mudeliga (valitud siin või tuvastatud CI-V aadressi järgi), jaama heli tuleb selle arvuti mikrofoni ja kõlarisse, PTT ja CW CAT-i kaudu, panadapter jaama ekraanilt. Parool jääb selles arvutis krüptituks.
+ in 10 minuti, ultimo: 	 10 minutiga, viimane: 
+ in rete (	 võrgus (
+ in uso	 kasutusel
+ kHz (torna all'ultima frequenza usata sulla banda)	 kHz (naaseb ribal viimati kasutatud sagedusele)
+ NON aperta sul router	 ruuteris EI ole avatud
+ non apribile o chiusa: 	 ei saa avada või on suletud: 
+ non apribile: 	 ei saa avada: 
+ non raggiungibile da internet: provo la successiva	 pole internetist kättesaadav: proovin järgmist
+ non raggiungibile: 	 pole kättesaadav: 
+ non riuscita: 	 ebaõnnestus: 
+ non riuscito: 	 ebaõnnestus: 
+ non è raggiungibile da internet; la tengo per la rete locale	 pole internetist kättesaadav; jätan selle kohtvõrgu jaoks
+ occupata (	 hõivatud (
+ per il codice fisso del server.	 serveri püsikoodiks.
+ perso dopo 12 tentativi	 kadus pärast 12 katset
+ programma/i collegato/i	 programmi(d) ühendatud
+ pronta	 valmis
+ QSO. Il file ADIF va bene per LoTW (TQSL), QRZ, Club Log e gli altri programmi di log.	 QSO-d. ADIF-fail sobib LoTW (TQSL), QRZ, Club Logi ja teiste logiprogrammide jaoks.
+ Ricorda di aggiornare anche l'altro PC.	 Ära unusta ka teist arvutit uuendada.
+ rifiutata dal router (	 ruuter keeldus (
+ s): ho tolto il PTT. Rilascialo e premilo di nuovo per trasmettere ancora.	 s): vabastasin PTT. Vabasta ja vajuta uuesti, et uuesti saata.
+ sulla porta del CAT: lo comanda rigctld	 CAT-pordil: rigctld haldab seda
+ tasti già usati da altri programmi	 klahvid juba teiste programmide kasutuses
+ tasti non registrati	 klahvid registreerimata
+ TCP (controllo)	 TCP (juhtimine)
+ TCP (controllo)\n• 	 TCP (juhtimine)\n• 
+ TCP e UDP (audio)	 TCP ja UDP (heli)
+ tentativi	 katset
+ usa la 	 kasutab 
+ usa la versione 	 kasutab versiooni 
+ usa una versione precedente alla 0.2.3: funziona, ma non dice la sua versione. 	 kasutab versiooni, mis on vanem kui 0.2.3: see töötab, kuid ei teata oma versiooni. 
+ · abbinato il 	 · sidus selle 
+ · aperte con PCP	 · avatud PCP-ga
+ · ascoltano 	 · kuulaja: 
+ · audio cifrato AES-256	 · AES-256 krüptitud heli
+ · audio LPCM 16 bit a 	 · LPCM-heli 16 bitti sagedusel 
+ · client del server di 	 · serveri klient asukohas 
+ · client diretto alla radio 	 · otseklient jaamale 
+ · Codice di accesso: 	 · Parool: 
+ · coincide	 · ühtivad
+ · COLLEGAMENTO DIRETTO	 · OTSEÜHENDUS
+ · collegamento diretto	 · otseühendus
+ · collegamento inverso sulla porta 	 · pöördühendus pordil 
+ · collegamento inverso sulle porte del client 	 · pöördühendus kliendi portidel 
+ · COLLEGATO ORA	 · PRAEGU ÜHENDATUD
+ · compatibili	 · ühilduvad
+ · controllato ogni 60 s	 · kontrollitakse iga 60 s
+ · da internet NON raggiungibili: controlla l'inoltro sul router verso 	 · EI ole internetist kättesaadav: kontrolli ruuteri edasisuunamist 
+ · dal programma: 	 · programmist: 
+ · dalla sua rete escono solo le porte 	 · tema võrgust väljuvad ainult need pordid: 
+ · Esc interrompe	 · Esc katkestab
+ · frequenze RX 	 · RX-sagedused 
+ · in ascolto: 	 · kuulab: 
+ · IN USO	 · KASUTUSEL
+ · indirizzo 	 · aadress 
+ · IP esterno 	 · väline IP 
+ · IP esterno dichiarato dal router: 	 · ruuteri teatatud väline IP: 
+ · la sua rete fa uscire solo le porte 	 · tema võrk laseb välja ainult need pordid: 
+ · le comunico al broker MQTT	 · teatan need MQTT vahendajale
+ · massimo 	 · kuni 
+ · modello non riconosciuto	 · mudel tuvastamata
+ · NON coincide con quello del router: probabile CGNAT o doppio NAT	 · EI ühti ruuteri omaga: tõenäoliselt CGNAT või topelt-NAT
+ · offset: passo 	 · nihe: samm 
+ · PCP non riuscito: firewall IPv6 da aprire a mano	 · PCP ebaõnnestus: IPv6 tulemüür tuleb käsitsi avada
+ · porte 	 · pordid 
+ · porte NON raggiungibili da internet	 · pordid, mis EI ole internetist kättesaadavad
+ · profilo 	 · profiil 
+ · QSO iniziato alle 	 · QSO algas kell 
+ · raggiungibili da internet	 · internetist kättesaadav
+ · rete locale 	 · kohtvõrk 
+ · server: la radio è collegata qui · audio cifrato AES-256	 · server: jaam on siia ühendatud · AES-256 krüptitud heli
+ · SOLO ASCOLTO	 · AINULT KUULAMINE
+ · tu sei in solo ascolto	 · sa ainult kuulad
+ · uguale a quello del server: siete sulla stessa rete, provo prima la rete locale	 · sama mis serveril: olete samas võrgus, proovin kõigepealt kohtvõrku
+ · ultimo uso 	 · viimati kasutatud 
+ · verifica da internet: 	 · kontroll internetist: 
+ · versione 	 · versioon 
+ è aperta sul router ma non è raggiungibile da internet: la chiudo e ne provo un'altra (	 on ruuteris avatud, kuid internetist kättesaamatu: sulgen selle ja proovin teist (
+ è chiusa)	 on suletud)
+ è pronta: si installa da sola e il programma si riavvia appena finisce la sessione.	 on valmis: see paigaldub ise ja programm taaskäivitub kohe, kui seanss lõpeb.
+ è raggiungibile da internet	 internetist kättesaadav
+ è raggiungibile: ora è la porta di controllo del server (la 	 kättesaadav: see on nüüd serveri juhtport (see 
+ → il PC server scarta le connessioni: quasi certamente il firewall di Windows sul server (Impostazioni › Rete › «Consenti nel firewall»)	 → serveri arvuti lükkab ühendused tagasi: peaaegu kindlasti Windowsi tulemüür serveris (Seaded › Võrk › «Luba tulemüüris»)
+(file assente)\n	(fail puudub)\n
+(nessuna radio)	(jaama pole)
+(nessuna)	(puudub)
+(non leggibile: 	(loetamatu: 
+(protezione disattivata 	(kaitse välja lülitatud 
+(stessa porta del CAT)	(sama port mis CAT)
+(stessa porta del PTT)	(sama port mis PTT)
+(… solo l'ultima parte: 	(… ainult viimane osa: 
+) al tentativo 	) katsel 
+) non è scrivibile con il tuo utente: installa la versione nuova a mano	) pole sinu kasutajale kirjutatav: paigalda uus versioon käsitsi
+) · Ctrl+Alt+F1..F8 da altri programmi · Esc interrompe	) · Ctrl+Alt+F1..F8 teistest programmidest · Esc katkestab
+) · IP esterno 	) · väline IP 
+) · le comunico al broker MQTT	) · teatan need MQTT vahendajale
+) · senza server	) · ilma serverita
+), non dal router principale: non lo considero	), mitte pearuuterist: eiran seda
+), non il router che porta a internet: le porte aperte lì non arrivano da fuori. Cerco un altro router UPnP…	), mitte internetipoolne ruuter: sealt avatud pordid ei lase väljast sisse. Otsin teist UPnP ruuterit…
+), non sul router principale	), mitte pearuuteris
+), questo PC la 	), see arvuti 
+): abbinamenti e accessi dal browser sospesi per 15 minuti. I client già abbinati si collegano normalmente.	): sidumine ja brauseri kaudu juurdepääs blokeeritud 15 minutiks. Juba seotud kliendid ühenduvad tavapäraselt.
+): chiudi ARCP-890 o un altro programma KNS; il CAT funziona, l'audio no	): sulge ARCP-890 või muu KNS-programm; CAT töötab, heli mitte
+): chiudi l'altro programma TCI o cambia porta	): sulge teine TCI-programm või vaheta porti
+): chiudi l'altro rigctld o cambia porta	): sulge teine rigctld või vaheta porti
+): la trasmissione remota è bloccata per 	): kaugsaatmine on blokeeritud 
+): le chiedo al router come porte esterne	): küsin ruuterilt neid välisportidena
+): nessuna risposta	): vastust pole
+): restano quelle di prima.	): eelmised jäävad alles.
+): se è una VPN, spegnila e riavvia il programma.	): kui see on VPN, lülita see välja ja taaskäivita programm.
+): visto come 	): nähtud kui 
+, audio TCP e UDP 	, heli TCP ja UDP 
+, audio TCP/UDP 	, heli TCP/UDP 
+, audio UDP 	, heli UDP 
+, da −50 a +50 kHz, rotella del mouse = un passo	, −50 kuni +50 kHz, hiireratas = üks samm
+, di altre sessioni 	, teistest seanssidest 
+, doppioni 	, duplikaadid 
+, identificativo 	, ID 
+, in ritardo 	, hilinenud 
+, internet non raggiungibile)	, internet pole kättesaadav)
+, inviati 	, saadetud 
+, oppure attivare UPnP sul router del client (allora apre le porte il client).\n\nDalla stessa rete locale il collegamento funziona comunque.	, või lülita kliendi ruuteris sisse UPnP (siis avab pordid klient).\n\nSamast kohtvõrgust töötab ühendus ikkagi.
+, pronto 	, valmis 
+, PTT spostato su 	, PTT viidud 
+, verso questo PC 	, sellele arvutile 
+. Attiva l'UPnP sul router principale (di solito 192.168.1.1 o 192.168.0.1), oppure scegli due porte in Impostazioni › PORTE APERTE SUL ROUTER e inoltrale a mano	. Lülita pearuuteris sisse UPnP (tavaliselt 192.168.1.1 või 192.168.0.1) või vali kaks porti menüüs Seaded › RUUTERIS AVATUD PORDID ja suuna need käsitsi edasi
+. Clic sulla barra del ROS per sbloccare.	. Klõpsa SWR-ribal, et lukust vabastada.
+. Indirizzi: 	. Aadressid: 
+. Per farlo rientrare servirà un nuovo abbinamento.	. Tema uuesti sisselaskmiseks on vaja uut sidumist.
+. Pubblicati su 	. Avaldatud 
+. Quando si scollega, il primo che si ricollega prende la radio.	. Kui ta katkestab, võtab jaama üle esimene, kes uuesti ühendub.
+. Riprovo da solo tra 30 secondi.	. Proovin ise uuesti 30 sekundi pärast.
+. Riprovo più tardi, oppure scaricalo dalla pagina.	. Proovin hiljem uuesti või laadi see lehelt alla.
+. Scaricala dalla pagina delle release.	. Laadi see versioonide lehelt alla.
+. Tabella delle versioni compatibili: Aiuto › Versioni compatibili.	. Ühilduvate versioonide tabel: Abi › Ühilduvad versioonid.
+/2 senza risposta, riprovo	/2 vastuseta, proovin uuesti
+/3: router non trovato (	/3: ruuterit ei leitud (
+0,1 kHz in CW	0,1 kHz CW-s
+0.2.2 o precedente	0.2.2 või vanem
+1 kHz in fonia	1 kHz kõnes
+: aggiunto ai candidati	: lisatud kandidaatide hulka
+: avvio…	: käivitub…
+: c'è un operatore alla radio. Clic qui per togliere il blocco.	: jaama juures on operaator. Klõpsa siin, et blokeering eemaldada.
+: chiusura non riuscita (	: sulgemine ebaõnnestus (
+: doppio NAT (davanti c'è un altro router)	: topelt-NAT (ees on veel üks ruuter)
+: funziona, ma mancano alcune funzioni nuove. Conviene aggiornarlo alla 	: töötab, kuid mõned uued funktsioonid puuduvad. Parem uuendada versioonile 
+: già usata da un altro programma di questo PC, torno alle porte automatiche	: juba teise programmi kasutuses selles arvutis, naasen automaatsetele portidele
+: il programma può aprire da solo le porte. IP esterno dichiarato dal router: 	: programm saab pordid ise avada. Ruuteri teatatud väline IP: 
+: il router non apre porte, uso la porta del PC 	: ruuter ei ava porte, kasutan arvuti porti 
+: il router non risponde	: ruuter ei vasta
+: il router rifiuta tutte le porte	: ruuter keeldub kõigist portidest
+: IP condiviso dell'operatore (CGNAT)	: teenusepakkuja jagatud IP (CGNAT)
+: la porta 	: port 
+: macro vuota (usa il pulsante Macro…)	: tühi makro (kasuta nuppu Makro…)
+: nessun dato della cascata (controlla porta, velocità, indirizzo e che la porta sia impostata come CI-V)	: koseandmeid pole (kontrolli porti, kiirust, aadressi ja et port on seadistatud CI-V-ks)
+: nessun dato della cascata, la riaccendo	: koseandmeid pole, lülitan uuesti sisse
+: nessun file assegnato (usa il pulsante File WAV…)	: faili pole määratud (kasuta nuppu WAV-failid…)
+: nessun router UPnP, porta non aperta	: UPnP ruuterit pole, port avamata
+: nessuna in questo momento. Scegli due porte qui sopra (per esempio 47001 e 47002) e inoltrale sul router verso 	: hetkel pole. Vali siin üleval kaks porti (näiteks 47001 ja 47002) ja suuna need ruuteris edasi 
+: nessuna porta aperta dopo 	: ühtegi porti ei avatud pärast 
+: nome non risolto	: nime ei õnnestunud lahendada
+: non disponibile con questa radio (o non ancora letto)	: selle jaamaga pole saadaval (või veel lugemata)
+: panadapter in rete non ancora disponibile	: võrgu-panadapter pole veel saadaval
+: porta 	: port 
+: porta esterna 	: välisport 
+: porta TCP 	: TCP-port 
+: porta UDP 	: UDP-port 
+: propongo le mie porte	: pakun oma porte
+: provo con 	: proovin 
+: provo una sola porta (le altre sarebbero bloccate allo stesso modo)	: proovin ainult üht porti (teised blokeeritaks samamoodi)
+: riconosciuta come 	: tuvastatud kui 
+: rilascia il PTT e riprova.	: vabasta PTT ja proovi uuesti.
+: ripetitore o nodo mesh in modo router, decoder, router in cascata), 	: repiiter või mesh-sõlm ruuterirežiimis, dekooder, järjestikused ruuterid), 
+: ripetitore, nodo mesh, decoder o router in cascata), quindi le porte non sono state aperte sul router giusto.	: repiiter, mesh-sõlm, dekooder või järjestikune ruuter), seega pordid ei avanenud õiges ruuteris.
+: riprovo le porte	: proovin porte uuesti
+: router senza UPnP, provo la porta locale 	: ruuter ilma UPnP-ta, proovin kohalikku porti 
+: router senza UPnP, uso la porta del PC 	: ruuter ilma UPnP-ta, kasutan arvuti porti 
+: se il client non entra, si passa al ciclo delle porte con il collegamento inverso	: kui klient sisse ei pääse, minnakse edasi porditsüklile pöördühendusega
+: serve UPnP, DMZ o un inoltro manuale sul router di questo PC, oppure i due PC sulla stessa rete	: on vaja UPnP-d, DMZ-i või käsitsi edasisuunamist selle arvuti ruuteris või mõlemat arvutit samas võrgus
+: stesso indirizzo 	: sama aadress 
+; le porte IPv6 vanno aperte a mano nel router (firewall IPv6)	; IPv6 pordid tuleb ruuteris käsitsi avada (IPv6 tulemüür)
+a cono (mappatura stabile)	koonus (stabiilne eraldamine)
+Abbina	Seo
+Abbina un altro server	Seo teine server
+Abbina un altro server; quelli già abbinati restano nell'elenco	Seo teine server; juba seotud jäävad loendisse
+Abbina un nuovo client	Seo uus klient
+Abbinamento	Sidumine
+ABBINAMENTO (una sola volta per server)\nIl server mostra un NUMERO DI 10 CIFRE (es. 482 913 0571), valido 10 minuti e una sola volta: il client lo scrive\ne preme «Abbina». Il numero non contiene l'indirizzo del server: il client lo riceve cifrato (AES-256-GCM) dal\nbroker MQTT, quindi per abbinare serve almeno un broker raggiungibile. Il calcolo della chiave dal numero è\nvolutamente lento (qualche secondo sul client) e cambia ogni 10 minuti: provare tutti i numeri non serve.\nLa finestra mostra il dialogo con i broker MQTT e con il server: ▶ inviato, ◀ ricevuto, ✗ errore, ✓ completato.\n«Copia registro» mette il testo negli appunti.\nSERVER ABBINATI (client): ogni server abbinato resta in un elenco con la sua chiave. Nel riquadro del server della\nfinestra principale si sceglie a quale collegarsi (uno solo per volta: scegliendone un altro il collegamento in\ncorso si chiude); «Abbina nuovo…» aggiunge un server. In Impostazioni › Abbinamento si rinomina o si toglie un\nserver.\nCLIENT ABBINATI (server): anche il server tiene un elenco di client, ognuno con la sua chiave; un abbinamento nuovo\nnon toglie gli altri. Si collega un client per volta: un secondo client trova «server occupato» con il nominativo\ndi chi opera e riprova da solo ogni 30 secondi. In Impostazioni › Abbinamento si rinomina un client o gli si\ntoglie l'accesso (chiave cancellata, scollegato subito se è collegato).\nCODICE FISSO DEL SERVER: opzione delle Impostazioni (disattivata all'installazione). Un codice di 12 cifre che vale\nfinché non lo cambi: chi lo riceve si abbina quando vuole, scrivendolo al posto del numero. Comodo ma meno sicuro\ndel numero temporaneo: dallo solo a persone fidate e cambialo se è circolato troppo. Cambiarlo non toglie\nl'accesso ai client già abbinati.\nINDIRIZZI CIFRATI: l'indirizzo IP del server passa solo cifrato sui broker MQTT (abbinamento e riconnessioni) e\nnei codici di riserva; i nomi dei canali MQTT sono impronte che non rivelano nulla.	SIDUMINE (ainult üks kord serveri kohta)\nServer näitab 10-KOHALIST NUMBRIT (nt 482 913 0571), mis kehtib 10 minutit ja ainult üks kord: klient sisestab selle\nja vajutab «Seo». Number ei sisalda serveri aadressi: klient saab selle krüptituna (AES-256-GCM)\nMQTT vahendajalt, seega sidumiseks on vaja vähemalt üht kättesaadavat vahendajat. Võtme arvutamine numbrist on\nmeelega aeglane (mõni sekund kliendis) ja muutub iga 10 minuti järel: kõigi numbrite proovimine ei aita.\nAken näitab dialoogi MQTT vahendajate ja serveriga: ▶ saadetud, ◀ vastu võetud, ✗ viga, ✓ valmis.\n«Kopeeri logi» paneb teksti lõikelauale.\nSEOTUD SERVERID (klient): iga seotud server jääb loendisse oma võtmega. Peaakna serveri väljal\nvalitakse, millisega ühenduda (üks korraga: teise valimine sulgeb\nkäimasoleva ühenduse); «Seo uus…» lisab serveri. Menüüs Seaded › Sidumine nimetatakse server ümber või\neemaldatakse.\nSEOTUD KLIENDID (server): ka serveril on klientide loend, igaühel oma võti; uus sidumine\nei eemalda teisi. Korraga ühendub üks klient: teine klient saab teate «server on hõivatud» koos\nkasutaja kutsungiga ja proovib ise uuesti iga 30 sekundi järel. Menüüs Seaded › Sidumine nimetatakse klient ümber või\neemaldatakse tema juurdepääs (võti kustutatakse, ühendatuna katkestatakse kohe).\nSERVERI PÜSIKOOD: valik seadetes (paigaldamisel välja lülitatud). 12-kohaline kood, mis kehtib\nseni, kuni seda muudad: kes selle saab, seob millal tahes, sisestades selle numbri asemel. Mugav, kuid vähem turvaline\nkui ajutine number: anna seda ainult usaldusväärsetele inimestele ja muuda, kui see on liiga laialt levinud. Muutmine ei eemalda\njuba seotud klientide juurdepääsu.\nKRÜPTITUD AADRESSID: serveri IP-aadress liigub ainult krüptituna MQTT vahendajate kaudu (sidumine ja taasühendused) ning\nvarukoodides; MQTT kanalite nimed on sõrmejäljed, mis midagi ei paljasta.
+Abbinamento completato. Da ora il collegamento è automatico.	Sidumine lõpetatud. Edaspidi toimub ühendus automaatselt.
+Abbinamento completato: il client è stato aggiunto all'elenco. Da ora il collegamento è automatico.	Sidumine lõpetatud: klient lisati loendisse. Edaspidi toimub ühendus automaatselt.
+Abbinamento con l'altro PC	Sidumine teise arvutiga
+abbinamento da 	sidumine kohast 
+ABBINAMENTO E REGISTRI	SIDUMINE JA LOGID
+Abbinamento in corso…	Sidumine käib…
+Abbinamento non riuscito dopo il ciclo delle porte (vedi il registro).	Sidumine ebaõnnestus pärast porditsüklit (vaata logi).
+abbinamento precedente	eelmine sidumine
+Abbina…	Seo…
+ACCESSO DAL BROWSER	JUURDEPÄÄS BRAUSERI KAUDU
+ACCESSO DAL BROWSER (SERVER)	JUURDEPÄÄS BRAUSERI KAUDU (SERVER)
+ACCESSO DAL BROWSER (server, dalla 0.3.1)\nImpostazioni › Accesso dal browser: il server serve una pagina HTTPS (porta 8443) per telefono, tablet e PC, senza\ninstallare niente. Si entra con il codice fisso del server: il codice non passa in rete (sfida e risposta).\nLa pagina «Trova il server» (Impostazioni › «Salva la pagina…», da tenere come file sul telefono o sul PC) chiede\nl'indirizzo ai broker MQTT con il codice fisso: arriva cifrato insieme all'impronta del certificato. Prova prima\nla VPN, poi la rete di casa, poi l'IP pubblico. Da fuori casa serve una VPN (Tailscale, WireGuard…) o la porta\naperta sul router; dietro CGNAT solo la VPN. La prima volta il browser avvisa del certificato fatto dal server:\nsi confronta l'impronta e si accetta (iPhone: si installa il certificato come profilo). Il browser compare\nnell'elenco dei client come «Browser»: lì si sceglie se può trasmettere. Un operatore per volta, come sempre.	JUURDEPÄÄS BRAUSERI KAUDU (server, alates 0.3.1)\nSeaded › Juurdepääs brauseri kaudu: server pakub HTTPS-lehte (port 8443) telefonile, tahvlile ja arvutile, ilma\nmidagi paigaldamata. Sisse logitakse serveri püsikoodiga: kood ei liigu võrgus (väljakutse ja vastus).\nLeht «Leia server» (Seaded › «Salvesta leht…», hoitakse failina telefonis või arvutis) küsib\nMQTT vahendajatelt aadressi püsikoodiga: see saabub krüptituna koos sertifikaadi sõrmejäljega. Kõigepealt proovib see\nVPN-i, siis koduvõrku, siis avalikku IP-d. Väljaspool kodu on vaja VPN-i (Tailscale, WireGuard…) või porti\nruuteris avatuna; CGNAT-i taga ainult VPN. Esimesel korral hoiatab brauser serveri loodud sertifikaadi eest:\nvõrdle sõrmejälge ja nõustu (iPhone: paigalda sertifikaat profiilina). Brauser ilmub\nkliendiloendisse kui «Brauser»: seal valid, kas ta tohib saata. Üks operaator korraga, nagu alati.
+Accesso dal browser: pagina web HTTPS della stazione (si entra con il codice fisso)	Juurdepääs brauseri kaudu: jaama HTTPS-veebileht (sisselogimine püsikoodiga)
+accesso rifiutato (nome utente o password): riprovo	juurdepääs keelatud (kasutajanimi või parool): proovin uuesti
+accesso rifiutato dalla radio (sessione precedente ancora aperta?): mi ricollego	jaam keelas juurdepääsu (eelmine seanss veel avatud?): ühendun uuesti
+accesso rifiutato, riprovo come 	juurdepääs keelatud, proovin uuesti kui 
+accesso riuscito	juurdepääs antud
+Accetta nuovi client con il codice fisso del server	Võta uusi kliente vastu serveri püsikoodiga
+AGC: veloce, medio, lento	AGC: kiire, keskmine, aeglane
+Aggiorna adesso	Uuenda kohe
+AGGIORNAMENTI AUTOMATICI (dalla 0.3.2)\nSe la release è più nuova, il programma scarica il pacchetto adatto a questo PC, ne controlla dimensione e impronta\nSHA-256 e si riavvia nella versione nuova, solo quando non c'è una sessione in corso e non si trasmette: con la\nsessione aperta la versione nuova resta pronta e si installa appena finisce. Il server riparte da solo con le stesse\nimpostazioni; impostazioni, chiavi, abbinamenti e registri non si toccano.\nSi aggiornano da soli: Setup e zip di Windows, tar.gz portatili (Linux, Raspberry Pi, Alpine), AppImage,\nIP-TRX-CTRL.app sul Mac (in Applicazioni o in un'altra cartella scrivibile).\nNON si aggiornano da soli i pacchetti di sistema .deb, .rpm, Arch e Slackware (installati da root in /opt): compare\nsolo la riga della versione nuova; si installa il pacchetto nuovo con lo stesso comando della prima volta.\nCon gli aggiornamenti automatici spenti (Impostazioni › Finestra principale) resta la riga in alto con «Aggiorna\nadesso». La 0.3.0 e la 0.3.1 non si aggiornano da sole: la 0.3.2 si installa a mano una volta.	AUTOMAATSED UUENDUSED (alates 0.3.2)\nKui versioon on uuem, laadib programm alla sellele arvutile sobiva paketi, kontrollib suurust ja SHA-256\nsõrmejälge ning taaskäivitub uues versioonis ainult siis, kui ükski seanss ei käi ja saatmist pole: avatud\nseansi korral ootab uus versioon valmis ja paigaldatakse kohe, kui seanss lõpeb. Server taaskäivitub ise samade\nseadetega; seaded, võtmed, sidumised ja logid jäävad puutumata.\nUuenevad ise: Windows Setup ja zip, kaasaskantavad tar.gz (Linux, Raspberry Pi, Alpine), AppImage,\nIP-TRX-CTRL.app Macis (kaustas Rakendused või muus kirjutatavas kaustas).\nEI uuene ise: süsteemipaketid .deb, .rpm, Arch ja Slackware (root paigaldab kausta /opt): ilmub ainult\nuue versiooni rida; uus pakett paigaldatakse sama käsuga nagu esimesel korral.\nKui automaatsed uuendused on välja lülitatud (Seaded › Peaaken), jääb üles rida nupuga «Uuenda\nkohe». 0.3.0 ja 0.3.1 ise ei uuene: 0.3.2 paigaldatakse üks kord käsitsi.
+Aggiornamenti automatici non disponibili su questo PC: 	Automaatsed uuendused pole selles arvutis saadaval: 
+Aggiornamenti automatici: scarica e installa da solo la versione nuova e riavvia il programma, solo quando non c'è una sessione in corso e non si trasmette	Automaatsed uuendused: laadib alla ja paigaldab uue versiooni ise ning taaskäivitab programmi ainult siis, kui ükski seanss ei käi ja saatmist pole
+aggiornamento	uuendus
+Aggiornamento a 	Uuendus versioonile 
+alcune porte risultavano raggiungibili ma la connessione non è riuscita: controlla il firewall di Windows su entrambi i PC	mõned pordid olid kättesaadavad, kuid ühendus ebaõnnestus: kontrolli Windowsi tulemüüri mõlemas arvutis
+All'UPnP non risponde il router che porta a internet ma un altro apparecchio della rete (	UPnP-le ei vasta internetipoolne ruuter, vaid muu seade võrgus (
+All'UPnP risponde un altro apparecchio della rete (	Muu seade võrgus vastab UPnP-le (
+ALSA non disponibile: 	ALSA pole saadaval: 
+ALSA: formato 8 kHz non accettato da 	ALSA: 8 kHz vormingut ei aktsepteeri 
+ALSA: impossibile aprire 	ALSA: ei saa avada 
+Altoparlante (dalla radio)	Kõlar (jaamast)
+Altri client e pagine web possono collegarsi in solo ascolto mentre un operatore usa la radio (fino a 8)	Teised kliendid ja veebilehed saavad ühenduda ainult kuulamiseks, kui operaator kasutab jaama (kuni 8)
+amministratore	administraator
+Anche con la barra spaziatrice	Ka tühikuklahviga
+Annulla	Tühista
+Apertura porte sul router…	Avan pordid ruuteris…
+Apri cartella dati	Ava andmekaust
+Apri il filtro della radio in CW	Ava jaama filter CW-s
+Apri la pagina	Ava leht
+Apri la pagina delle segnalazioni	Ava vigade teatamise leht
+Apri la porta anche sul router (UPnP): accesso da internet senza VPN	Ava ka port ruuteris (UPnP): juurdepääs internetist ilma VPN-ita
+Ascolto F	Kuula F
+Attenuatore: ogni clic passa al valore successivo che la radio accetta, poi spento	Sumbuti: iga klõps läheb järgmisele jaama aktsepteeritud väärtusele, seejärel välja
+Attiva il TCI nel programma della radio (ExpertSDR: Opzioni › TCI, porta 40001 di serie; Thetis: Setup › Network › TCI). Dal TCI arrivano frequenze, modo, split, potenza, S-meter, potenza in uscita e ROS; il PTT «CAT» diventa il PTT TCI. Con l'audio TCI l'audio di ricezione e trasmissione passa dal WebSocket, senza schede né cavi.	Lülita TCI sisse jaama programmis (ExpertSDR: Options › TCI, vaikimisi port 40001; Thetis: Setup › Network › TCI). TCI kaudu tulevad sagedus, režiim, split, võimsus, S-meeter, väljundvõimsus ja SWR; PTT «CAT» muutub TCI PTT-ks. TCI heliga käivad vastuvõtu- ja saateheli WebSocketi kaudu, ilma helikaartide ja kaabliteta.
+Attiva il VOX: il PTT parte da solo quando parli e si rilascia dopo la tenuta. Resta attivo finché non lo spegni; alla riapertura del programma è spento. Usa la cuffia. Soglia e tenuta in Impostazioni.	Lülita VOX sisse: PTT lülitub rääkimisel ise sisse ja vabaneb pärast hoideaega. See jääb sisse, kuni selle välja lülitad; programmi uuesti avamisel on see väljas. Kasuta kõrvaklappe. Lävi ja hoideaeg seadetes.
+Attiva UPnP almeno su uno dei due router (meglio su tutti e due), controlla che il server sia acceso, poi riavvia il programma. Ogni giro è scritto nel registro sessioni.log (Impostazioni › Apri cartella dati). Guida: Aiuto › Porte e collegamento.	Lülita UPnP sisse vähemalt ühes kahest ruuterist (parem mõlemas), kontrolli, et server töötab, ja taaskäivita programm. Iga voor kirjutatakse logisse sessioni.log (Seaded › Ava andmekaust). Juhend: Abi › Pordid ja ühendus.
+attivo	aktiivne
+Attivo sulla porta 	Aktiivne pordil 
+AUDIO\nSempre 8 kHz, 16 bit mono, cifrato AES-256-GCM.	HELI\nAlati 8 kHz, 16 bitti mono, krüptitud AES-256-GCM-iga.
+Audio (TCP e UDP)	Heli (TCP ja UDP)
+Audio dal client · verso la radio	Heli kliendilt · jaamale
+Audio dal programma (il programma lo usa come USCITA)	Heli programmist (programm kasutab seda VÄLJUNDINA)
+Audio della radio via TCI (niente schede audio né cavi virtuali sul server)	Jaama heli TCI kaudu (serveris pole helikaarte ega virtuaalkaableid)
+Audio della radio · verso il client	Jaama heli · kliendile
+AUDIO OPUS (dalla 0.3.6)\nTra due programmi 0.3.6 o successivi l'audio viaggia compresso con Opus (16 kbit/s, voce a 8 kHz) invece che PCM:\nmeno banda, correzione degli errori (FEC) e riempimento dei buchi quando un pacchetto si perde. Con versioni\nprecedenti e con la pagina web resta PCM a 8 kHz; non c'è niente da impostare.	OPUS-HELI (alates 0.3.6)\nKahe programmi 0.3.6 või uuema vahel liigub heli Opusega tihendatuna (16 kbit/s, kõne 8 kHz) PCM-i asemel:\nväiksem ribalaius, veaparandus (FEC) ja aukude täitmine paketi kadumisel. Vanemate\nversioonide ja veebilehega jääb see 8 kHz PCM-iks; midagi pole vaja seadistada.
+Audio verso il programma (il programma lo usa come INGRESSO)	Heli programmile (programm kasutab seda SISENDINA)
+AUDIO · 8 kHz, 16 bit mono · modalità condivisa	HELI · 8 kHz, 16 bitti mono · jagatud režiim
+automatico	automaatne
+Avvio…	Käivitan…
+Avviso da ROS	SWR-hoiatus
+BANDE, PASSO E MEMORIE (dalla 0.3.0)\nBande da 160 m a 70 cm: un clic porta all'ultima frequenza usata su quella banda. Passo di sintonia da 1 Hz a\n25 kHz con ◀ ▶ (anche la rotella sopra i pulsanti). Memorie: «Salva…» le mette in questo PC oppure sul server,\ncomuni a tutti i client; «Vai» (o doppio clic) le richiama.	RIBAD, SAMMUD JA MÄLUD (alates 0.3.0)\nRibad 160 m kuni 70 cm: üks klõps viib ribal viimati kasutatud sagedusele. Häälestussamm 1 Hz kuni\n25 kHz nuppudega ◀ ▶ (ka hiireratas nuppude kohal). Mälud: «Salvesta…» paneb need sellesse arvutisse või serverisse,\nkõigile klientidele ühised; «Mine» (või topeltklõps) toob need tagasi.
+Benvenuto in IP-TRX-CTRL	Tere tulemast IP-TRX-CTRL-i
+Blocco da ROS	SWR-blokeering
+Blu	Sinine
+blu	sinine
+Boost oltre soglia %	Võimendus üle läve %
+Brevi note tra chi opera e chi ascolta (anche dalla pagina web): «sono sui 40 m in FT8 fino alle 16:30», «dopo il net posso prenderla io?». Restano sul server per un'ora.	Lühikesed märkmed juhtija ja kuulajate vahel (ka veebilehelt): «olen 40 m FT8-l kuni 16:30», «kas võin pärast ringi üle võtta?». Need jäävad serverisse üheks tunniks.
+Broker MQTT (uno per riga, host:porta)	MQTT vahendajad (üks rea kohta, host:port)
+c'è un operatore alla radio (trasmissione remota bloccata ancora 	jaama juures on operaator (kaugsaatmine veel blokeeritud 
+C'è una sessione in corso: aggiornando, il programma si riavvia e il collegamento si interrompe per qualche secondo. Aggiorno adesso?	Seanss käib: uuendamisel programm taaskäivitub ja ühendus katkeb mõneks sekundiks. Uuendada kohe?
+Cambia codice	Muuda koodi
+cambio scheda…	vahetan helikaarte…
+Cartella	Kaust
+CAT (keyer della radio, send_morse)	CAT (jaama manipulaator, send_morse)
+CAT del server non disponibile	Serveri CAT pole saadaval
+CAT non risponde: 	CAT ei vasta: 
+CAT ok · rigctld	CAT OK · rigctld
+CAT ok · TCI	CAT OK · TCI
+CAT VIA TCI (ExpertSDR, Thetis e altri SDR)\nImpostazioni › Radio (server) › Collegamento CAT: «TCI», con indirizzo e porta del programma della radio (di serie\n127.0.0.1 e 40001). Frequenze, modo, split, potenza, S-meter, potenza in uscita e ROS arrivano dal TCI; il PTT\n«CAT» diventa il PTT TCI e il testo CW parte con il keyer del programma della radio. Con «Audio della radio via\nTCI» anche l'audio di ricezione e trasmissione passa dal TCI: niente schede audio né cavi virtuali sul server.\nI programmi digitali del client funzionano come con Hamlib. Il pitch CW non arriva dal TCI: va regolato uguale\nnel programma e nella radio.\nFonti usate per il protocollo (confrontate tra loro; dove non concordano il programma legge i dati di ogni blocco):\n- Hamlib TCI Audio Sidechannel Protocol: intestazione audio di 64 byte, formati, TX_CHRONO\n  https://raw.githubusercontent.com/jfrancis42/hamlib-tci-sidecar/HEAD/PROTOCOL.md\n- JTDX, interfaccia TCI: tipi di flusso e comandi vfo, modulation, trx, split_enable, drive\n  https://deepwiki.com/jtdx-project/jtdx/4.1-tci-transceiver-interface\n- PE5JW, panoramica del protocollo TCI: comandi audio, sensori (rx_smeter, tx_sensors) e differenze tra programmi\n  https://github.com/pe5jw/tci-protocol-overview	CAT TCI KAUDU (ExpertSDR, Thetis ja muud SDR-id)\nSeaded › Jaam (server) › CAT-ühendus: «TCI», jaama programmi aadressi ja pordiga (vaikimisi\n127.0.0.1 ja 40001). Sagedus, režiim, split, võimsus, S-meeter, väljundvõimsus ja SWR tulevad TCI kaudu; PTT\n«CAT» muutub TCI PTT-ks ja CW-tekst läheb välja jaama programmi manipulaatoriga. Valikuga «Jaama heli\nTCI kaudu» käivad ka vastuvõtu- ja saateheli TCI kaudu: serveris pole helikaarte ega virtuaalkaableid.\nKliendi digiprogrammid töötavad nagu Hamlibiga. CW-tooni kõrgus TCI kaudu ei tule: seadista see võrdselt\nprogrammis ja jaamas.\nProtokolli allikad (omavahel võrreldud; kus need erinevad, loeb programm andmeid igast plokist):\n- Hamlib TCI Audio Sidechannel Protocol: 64-baidine helipäis, vormingud, TX_CHRONO\n  https://raw.githubusercontent.com/jfrancis42/hamlib-tci-sidecar/HEAD/PROTOCOL.md\n- JTDX, TCI liides: vootüübid ja käsud vfo, modulation, trx, split_enable, drive\n  https://deepwiki.com/jtdx-project/jtdx/4.1-tci-transceiver-interface\n- PE5JW, TCI protokolli ülevaade: helikäsud, andurid (rx_smeter, tx_sensors) ja erinevused programmide vahel\n  https://github.com/pe5jw/tci-protocol-overview
+CAVI creato il cavo virtuale 	KAABLID lõi virtuaalkaabli 
+cavi IP-TRX-CTRL RX (il programma ascolta da «Monitor of IP-TRX-CTRL RX») e TX (il programma trasmette su «IP-TRX-CTRL TX»)	kaablid IP-TRX-CTRL RX (programm kuulab allikast «Monitor of IP-TRX-CTRL RX») ja TX (programm saadab sihtkohta «IP-TRX-CTRL TX»)
+CAVI pactl non disponibile: 	KAABLID pactl pole saadaval: 
+Cerco il server…	Otsin serverit…
+CGNAT o doppio NAT	CGNAT või topelt-NAT
+Chi ascolta sente anche l'operatore che trasmette (utile per i net; non nei modi dati e in CW)	Kuulajad kuulevad ka saatvat operaatorit (kasulik ringides; mitte digirežiimides ja CW-s)
+Chiaro	Hele
+chiaro	hele
+Chiedi al router di aprire le porte IPv6 con PCP (RFC 6887)	Palu ruuteril avada IPv6 pordid PCP-ga (RFC 6887)
+Chiudi	Sulge
+Chiudi le Impostazioni: si apre la finestra con il numero di abbinamento per il nuovo client. I client già abbinati restano.	Sulge Seaded: avaneb aken uue kliendi sidumisnumbriga. Juba seotud kliendid jäävad.
+Chiudi le Impostazioni: si apre la finestra per il numero del nuovo server.	Sulge Seaded: avaneb aken uue serveri numbri jaoks.
+Ci sono altre schede di rete attive (	On teisi aktiivseid võrgukaarte (
+Ciclo delle porte: giro 	Porditsükkel: voor 
+Classico	Klassikaline
+Clic = sintonia sul punto · rotella = un passo di sintonia · linea rossa = frequenza di ricezione, fascia chiara = filtro	Klõps = häälesta sinna · ratas = üks häälestussamm · punane joon = vastuvõtusagedus, hele riba = filter
+Clic su un segnale nel campo del pitch = pitch su quel segnale · fuori dal pitch = finestra di decodifica in più · F1..F8 mandano le macro CW anche da questa scheda	Klõps signaalil tooni alas = toon sellele signaalile · väljaspool tooni = lisadekodeerimise aken · F1..F8 saadavad CW-makrosid ka sellelt vahekaardilt
+CLIENT\ncomando la radio da remoto	KLIENT\njuhin jaama eemalt
+CLIENT (OPERATORE REMOTO)	KLIENT (KAUGOPERAATOR)
+Client (operatore remoto)	Klient (kaugoperaator)
+Client abbinati (ognuno con la sua chiave; si collega uno per volta, gli altri trovano il server occupato)	Seotud kliendid (igaühel oma võti; korraga ühendub üks, teised leiavad serveri hõivatuna)
+CLIENT DIRETTO\nradio in rete (Icom, Kenwood), senza server	OTSEKLIENT\njaam võrgus (Icom, Kenwood), ilma serverita
+Client diretto (radio Icom o Kenwood in rete, senza server)	Otseklient (Icomi või Kenwoodi jaam võrgus, ilma serverita)
+Client diretto: dopo il riavvio apri le Impostazioni e scrivi indirizzo, utente e password della radio Icom nel riquadro «Radio Icom in rete».	Otseklient: pärast taaskäivitust ava Seaded ja sisesta väljal «Icomi jaam võrgus» Icomi jaama aadress, kasutaja ja parool.
+codice 	kood 
+Codice accettato, mi collego…	Kood vastu võetud, ühendun…
+Codice di abbinamento errato.	Vale sidumiskood.
+Codice di riserva: il punto d'incontro non risponde, dettalo al client	Varukood: kohtumispaik ei vasta, loe see kliendile ette
+codice fisso	püsikood
+Codice fisso del server, sempre valido: 	Serveri püsikood, alati kehtiv: 
+Codice non valido: controlla di averlo scritto bene.	Vigane kood: kontrolli, et sisestasid selle õigesti.
+Codice sbagliato.	Vale kood.
+Collegamento	Ühendus
+collegamento a 	ühendus aadressiga 
+Collegamento CAT	CAT-ühendus
+collegamento chiuso durante lo scambio	ühendus suleti vahetuse ajal
+collegamento diretto	otseühendus
+Collegamento diretto IPv6 quando entrambi i PC hanno IPv6 (passa anche il CGNAT)	Otsene IPv6-ühendus, kui mõlemal arvutil on IPv6 (läbib ka CGNAT-i)
+Collegamento interrotto, riconnessione…	Ühendus katkes, ühendun uuesti…
+Collegato	Ühendatud
+collegato a 	ühendatud aadressiga 
+collegato al TS-890S 	ühendatud TS-890S-iga 
+Collegato alla radio (diretto)	Ühendatud jaamaga (otse)
+Collegato da	Ühendatud kohast
+Colori	Värvid
+COMANDI DELLA RADIO (dalla 0.3.0)\nNR, NB, NOTCH (notch automatico ANF), COMP (compressore della radio): acceso/spento. ATT e PRE: ogni clic passa al\nvalore successivo che la radio accetta, poi spento. AGC: veloce, medio, lento. SQL: squelch 0-100 %. Strumenti\nALC e Po accanto al ROS. Sono comandi standard di Hamlib: un pulsante grigio = la radio non lo fornisce.\nCon il CAT via TCI funzionano NR, NB, NOTCH e SQL.	JAAMA KÄSUD (alates 0.3.0)\nNR, NB, NOTCH (automaatne notch ANF), COMP (jaama kompressor): sisse/välja. ATT ja PRE: iga klõps läheb\njärgmisele jaama aktsepteeritud väärtusele, seejärel välja. AGC: kiire, keskmine, aeglane. SQL: müravaigisti 0-100 %. Mõõdikud\nALC ja Po SWR-i kõrval. Need on Hamlibi standardkäsud: hall nupp = jaam seda ei paku.\nCAT-iga TCI kaudu töötavad NR, NB, NOTCH ja SQL.
+Comandi della radio (NR, NB, Notch, ATT, preamplificatore, AGC, compressore, squelch)	Jaama käsud (NR, NB, Notch, ATT, eelvõimendi, AGC, kompressor, müravaigisti)
+Comando non riuscito: 	Käsk ebaõnnestus: 
+Compressore 	Kompressor 
+Compressore del microfono della radio (COMP)	Jaama mikrofonikompressor (COMP)
+Compressore del microfono della radio (Hamlib COMP)	Jaama mikrofonikompressor (Hamlib COMP)
+Compressore off	Kompressor väljas
+Con IPv6 non c'è NAT: il server ascolta anche sul suo indirizzo IPv6 con le stesse porte e il client prova prima quello. Se il router non ha PCP, le due porte vanno permesse nel firewall IPv6 del router per questo PC; altrimenti si resta su IPv4 senza perdere tempo.	IPv6-ga NAT-i pole: server kuulab ka oma IPv6 aadressil samade portidega ja klient proovib seda esimesena. Kui ruuteril pole PCP-d, tuleb need kaks porti selle arvuti jaoks ruuteri IPv6 tulemüüris lubada; muidu jääb IPv4, ajakaota.
+Conferma di amministratore annullata: la regola del firewall non è stata aggiunta.	Administraatori kinnitus tühistati: tulemüüri reeglit ei lisatud.
+connessione rifiutata (nessun programma in ascolto su quella porta)	ühendus keelatud (sellel pordil ei kuula ükski programm)
+Connetti	Ühenda
+Consenti nel firewall di Windows	Luba Windowsi tulemüüris
+Continua	Jätka
+Contrasto	Kontrast
+Controlla se su GitHub c'è una versione nuova (all'avvio e ogni 6 ore)	Kontrolli GitHubist, kas on uus versioon (käivitusel ja iga 6 tunni järel)
+Controllo (TCP)	Juhtimine (TCP)
+Copia codice	Kopeeri kood
+Copia l'elenco	Kopeeri loend
+Copia nominativo	Kopeeri kutsung
+Copia numero	Kopeeri number
+Copia registro	Kopeeri logi
+Corrispondente	Vastaskorrespondent
+Cosa è successo, quando, cosa ti aspettavi (facoltativo)	Mis juhtus, millal, mida ootasid (valikuline)
+CTS (contatto con RTS)	CTS (kontakt RTS-iga)
+CW KEYER · 8 macro di testo	CW MANIPULAATOR · 8 tekstimakrot
+CW non trasmesso: 	CW saatmata: 
+CW · cascata e decodifica	CW · kosk ja dekodeerimine
+Da fuori casa questo server non è raggiungibile	See server pole väljaspool kodu kättesaadav
+Dal browser di telefono, tablet o PC, senza installare niente. La pagina «Trova il server» (si salva qui sotto e si tiene come file) chiede l'indirizzo ai broker MQTT con il codice fisso: arriva cifrato. Da fuori casa il browser raggiunge il server con una VPN (Tailscale, WireGuard…) o con la porta aperta sul router; dietro CGNAT solo con la VPN. La prima volta il browser avvisa del certificato: si confronta l'impronta e si accetta. Sulla rete di casa la pagina si scarica anche da https://<indirizzo del server>:<porta>/trova-server.html.	Telefoni, tahvli või arvuti brauserist, midagi paigaldamata. Leht «Leia server» (salvestatakse allpool ja hoitakse failina) küsib MQTT vahendajatelt aadressi püsikoodiga: see saabub krüptituna. Väljaspool kodu jõuab brauser serverini VPN-i kaudu (Tailscale, WireGuard…) või ruuteris avatud pordiga; CGNAT-i taga ainult VPN-iga. Esimesel korral hoiatab brauser sertifikaadi eest: võrdle sõrmejälge ja nõustu. Koduvõrgus saab lehe alla laadida ka aadressilt https://<serveri aadress>:<port>/trova-server.html.
+dal client	kliendilt
+dal server	serverist
+Dalla pagina web non si scambiano i ruoli.	Veebilehelt ei saa rolle vahetada.
+dBFS · tenuta	dBFS · hoideaeg
+DCD (contatto con DTR)	DCD (kontakt DTR-iga)
+Decodifica	Dekodeerimine
+Decodifica · 	Dekodeerimine · 
+DeepCW (rete neurale)	DeepCW (närvivõrk)
+DeepCW non disponibile: 	DeepCW pole saadaval: 
+DeepCW: rete neurale (modello di deepcw-engine, basato su DeepCW di VE3NEA), legge il CW anche sotto il rumore; la larghezza diventa il campo della sintonia fine automatica. Classico: il decodificatore a soglia delle versioni precedenti (usa velocità e soglia).	DeepCW: närvivõrk (mudel deepcw-engine'ist, põhineb VE3NEA DeepCW-l), loeb CW-d ka müra all; laiusest saab automaatse peenhäälestuse vahemik. Klassikaline: eelmiste versioonide lävidekooder (kasutab kiirust ja läve).
+del server	serveri
+Destinazione: radio remota, tramite il server (come in locale)	Sihtkoht: kaugjaam, serveri kaudu (nagu kohalik)
+Detta questo numero a chi usa il client. Vale 10 minuti e una sola volta; non contiene l'indirizzo del server, che il client riceve cifrato. Dopo l'abbinamento chiavi, porte e riconnessioni sono automatiche.	Loe see number ette kliendi kasutajale. See kehtib 10 minutit ja ainult üks kord; see ei sisalda serveri aadressi, mille klient saab krüptituna. Pärast sidumist toimuvad võtmed, pordid ja taasühendused automaatselt.
+DIALOGO CON IL SERVER MQTT	DIALOOG MQTT SERVERIGA
+Dichiaro che userò il programma per attività radioamatoriale, nel rispetto della mia licenza.	Kinnitan, et kasutan programmi raadioamatööride tegevuseks kooskõlas oma litsentsiga.
+DIGITALE 	DIGI 
+DIGITALE audio avviato con pacat/parec	DIGI-heli käivitatud pacat/pareci abil
+DIGITALE audio avviato: 	DIGI-heli käivitatud: 
+DIRETTO	OTSE
+disattivato	välja lülitatud
+Disattivi la protezione ROS? Con il ROS alto la radio continuerà a trasmettere e lo stadio finale potrebbe danneggiarsi.	Lülitada SWR-kaitse välja? Kõrge SWR-iga jätkab jaam saatmist ja lõppaste võib kahjustuda.
+Display X11 non raggiungibile	X11 kuvar pole kättesaadav
+Dispositivo MIDI	MIDI-seade
+dopo 	pärast 
+dove	kus
+DSR (contatto con DTR)	DSR (kontakt DTR-iga)
+Elimina	Kustuta
+Elimino la memoria «	Kustutan mälu «
+errore di rete 	võrguviga 
+Errore di rete: 	Võrguviga: 
+ERRORI E REGISTRI\nImpostazioni › «Apri cartella dati»: errori.log (errori imprevisti) e sessioni.log (collegamenti e abbinamento).\nWindows: %APPDATA%\IP-TRX-CTRL · Linux, Raspberry Pi e macOS: ~/.config/IP-TRX-CTRL	VEAD JA LOGID\nSeaded › «Ava andmekaust»: errori.log (ootamatud vead) ja sessioni.log (ühendused ja sidumine).\nWindows: %APPDATA%\IP-TRX-CTRL · Linux, Raspberry Pi ja macOS: ~/.config/IP-TRX-CTRL
+es. 482 913 0571  oppure  4829 1305 7712	nt 482 913 0571  või  4829 1305 7712
+Esporta ADIF…	Ekspordi ADIF…
+Esporta chiavi e registro per le autorità	Ekspordi võtmed ja logi ametiasutustele
+Esporta chiavi per le autorità	Ekspordi võtmed ametiasutustele
+Esporta il registro (ADIF)	Ekspordi logiraamat (ADIF)
+Fatto: il firewall di Windows ora consente le connessioni in arrivo a IP-TRX-CTRL su tutte le reti.	Valmis: Windowsi tulemüür lubab nüüd sissetulevaid ühendusi IP-TRX-CTRL-iga kõigis võrkudes.
+File esportato. Conservalo in un luogo sicuro: chi lo possiede può decifrare il traffico.	Fail eksporditud. Hoia seda turvaliselt: kellel see on, saab liikluse dekrüptida.
+File WAV	WAV-failid
+File WAV…	WAV-failid…
+filtrata: escono solo le porte 	filtreeritud: väljuvad ainult need pordid: 
+filtrata: non esce nessuna delle porte provate	filtreeritud: ükski proovitud port ei välju
+filtro	filter
+Filtro radio: 	Jaama filter: 
+Filtro radio: —	Jaama filter: —
+FINESTRA PRINCIPALE	PEAAKEN
+FINESTRA PRINCIPALE (dalla 0.3.0)\nPiù piccola: tre colonne in alto (radio · strumenti e PTT · l'altro PC), panadapter se attivo, schede in basso\n(Keyer, CW in modo CW, Audio, Collegamento). Reti, metodo PTT e schede audio del server sono riquadri richiudibili.\nBande, passo, comandi della radio, memorie, ALC, panadapter e controllo della versione nuova si nascondono da\nImpostazioni › Finestra principale.	PEAAKEN (alates 0.3.0)\nVäiksem: kolm veergu üleval (jaam · mõõdikud ja PTT · teine arvuti), panadapter kui sees, vahekaardid all\n(Manipulaator, CW CW-režiimis, Heli, Ühendus). Võrk, PTT meetod ja serveri helikaardid on kokkupandavad väljad.\nRibad, sammud, jaama käsud, mälud, ALC, panadapter ja uue versiooni kontrolli saab peita menüüs\nSeaded › Peaaken.
+FIREWALL regola non aggiunta (codice 	TULEMÜÜRI reeglit ei lisatud (kood 
+frequenza	sagedus
+Frequenza della radio non disponibile: la memoria si salva con la radio collegata.	Jaama sagedus pole saadaval: mälu salvestatakse ühendatud jaamaga.
+Frequenza fuori dal campo dello scopio della radio	Sagedus on väljaspool jaama ekraani vahemikku
+FUNZIONI DELLA 0.3.7 (prese da remoteAudio, PiRO, rustyrig, rigcontrol e CAESAR)\n- VOX (client): pulsante «VOX» accanto al PTT. Il PTT parte da solo quando parli e si rilascia dopo la tenuta.\n  Si accende solo con il pulsante ed è spento a ogni avvio. Soglia e tenuta in Impostazioni › VOX, squelch\n  vocale e registrazione. Serve la cuffia.\n- NR neurale (client): scheda Audio › «NR neurale». Rete neurale HamNoise (di e04, la stessa di PiRO) addestrata\n  su segnali HF, con un modello per la fonia (SSB, AM, FM) e uno per il CW; nei modi dati non agisce. Il valore\n  25-100 % dice quanto filtrare: con segnali deboli un valore più basso lascia passare più segnale. ~60 ms di ritardo.\n- Squelch vocale (client): scheda Audio › «Squelch vocale». In SSB, AM e FM toglie il fruscio tra un intervento e\n  l'altro: apre quando riconosce una voce, non con portanti, toni CW o scariche. Nessuna soglia da regolare.\n- Registrazione: scheda Audio › «● Registra» salva un WAV (8 kHz) con ricezione e trasmissione nella cartella\n  «registrazioni»; con l'opzione «Registra l'audio di ogni QSO» parte da sola quando scrivi un nominativo nel\n  Registro e si chiude con «Registra», con il nominativo nel nome del file.\n- Note: scheda «Note». Brevi messaggi tra chi opera e chi ascolta, anche dalla pagina web; restano un'ora.\n- Ascolto della trasmissione: chi è in solo ascolto sente anche l'operatore quando trasmette (net); si toglie in\n  Impostazioni › Sicurezza in trasmissione (server). Non nei modi dati e in CW.\n- Bitrate Opus: da 8 a 32 kbit/s in Impostazioni (16 di serie).\n- IPv6 diretto: se server e client hanno IPv6 pubblico il client prova prima IPv6 (niente NAT, passa il CGNAT).\n  Il server chiede al router con PCP di lasciar passare le sue porte; senza PCP vanno permesse a mano nel firewall\n  IPv6 del router. Se IPv6 non risponde si resta su IPv4.\n- Server senza finestra: «IP-TRX-CTRL --senza-finestra» avvia il server con le impostazioni salvate (Raspberry Pi\n  senza schermo). Con il pacchetto .deb: sudo systemctl enable --now ip-trx-ctrl-server@NOMEUTENTE\n- WinKeyer per i programmi di log (client): Impostazioni › WinKeyer. N1MM, DXLog, TR4W, Win-Test, QLog vedono un\n  WinKeyer e il loro CW parte dalla radio. Windows: coppia di porte com0com; Linux e Mac: porta «virtuale».	FUNKTSIOONID VERSIOONIS 0.3.7 (võetud remoteAudiost, PiRO-st, rustyrigist, rigcontrolist ja CAESAR-ist)\n- VOX (klient): nupp «VOX» PTT kõrval. PTT lülitub rääkimisel ise sisse ja vabaneb pärast hoideaega.\n  Lülitub sisse ainult nupuga ja on igal käivitusel väljas. Lävi ja hoideaeg menüüs Seaded › VOX, kõne-\n  müravaigisti ja salvestus. Vaja on kõrvaklappe.\n- Närvivõrgu NR (klient): vahekaart Heli › «Närvivõrgu NR». Närvivõrk HamNoise (e04-lt, sama mis PiRO-s), treenitud\n  HF-signaalidel, üks mudel kõnele (SSB, AM, FM) ja üks CW-le; digirežiimides ei tee midagi. Väärtus\n  25-100 % ütleb, kui palju filtreeritakse: nõrkade signaalidega laseb väiksem väärtus rohkem signaali läbi. ~60 ms viivitus.\n- Kõne müravaigisti (klient): vahekaart Heli › «Kõne müravaigisti». SSB-s, AM-is ja FM-is eemaldab sahina kahe saate vahel:\n  avaneb hääle tuvastamisel, mitte kandesageduse, CW-toonide või müra peale. Lävi pole vaja seadistada.\n- Salvestus: vahekaart Heli › «● Salvesta» salvestab WAV-i (8 kHz) vastuvõtu ja saatega kausta\n  «registrazioni»; valikuga «Salvesta iga QSO heli» algab see ise, kui sisestad kutsungi\n  Logiraamatusse, ja peatub nupuga «Logi», kutsung failinimes.\n- Märkmed: vahekaart «Märkmed». Lühisõnumid juhtija ja kuulajate vahel, ka veebilehelt; jäävad üheks tunniks.\n- Saate kuulamine: ainult kuulajad kuulevad ka operaatorit, kui ta saadab (ringid); lülitatakse välja menüüs\n  Seaded › Saateturvalisus (server). Mitte digirežiimides ja CW-s.\n- Opuse bitikiirus: 8 kuni 32 kbit/s seadetes (vaikimisi 16).\n- Otse IPv6: kui serveril ja kliendil on avalik IPv6, proovib klient kõigepealt IPv6 (NAT-i pole, läbib CGNAT-i).\n  Server palub ruuteril PCP-ga oma pordid läbi lasta; ilma PCP-ta tuleb need käsitsi lubada ruuteri\n  IPv6 tulemüüris. Kui IPv6 ei vasta, jääb IPv4.\n- Server ilma aknata: «IP-TRX-CTRL --senza-finestra» käivitab serveri salvestatud seadetega (Raspberry Pi ilma kuvarita).\n  .deb-paketiga: sudo systemctl enable --now ip-trx-ctrl-server@KASUTAJANIMI\n- WinKeyer logiprogrammidele (klient): Seaded › WinKeyer. N1MM, DXLog, TR4W, Win-Test, QLog näevad\n  WinKeyerit ja nende CW läheb välja jaamast. Windows: com0com portide paar; Linux ja Mac: «virtuaalne» port.
+Genero un codice fisso nuovo? Quello attuale smette subito di valere; i client già abbinati restano.	Luua uus püsikood? Praegune lakkab kohe kehtimast; juba seotud kliendid jäävad.
+Giù di un passo (anche la rotella sul pulsante)	Üks samm alla (ka hiireratas nupul)
+Guadagno TX della radio	Jaama TX-võimendus
+Hamlib (porta seriale o rete)	Hamlib (jadaport või võrk)
+Hamlib non incluso: imposta il percorso di rigctld.exe nelle Impostazioni.	Hamlib pole kaasas: määra seadetes rigctld.exe tee.
+Hamlib non trovato: installalo con «brew install hamlib» oppure imposta il percorso di rigctld.	Hamlibi ei leitud: paigalda see käsuga «brew install hamlib» või määra rigctld tee.
+Ho capito	Sain aru
+I client che si abbinano con il codice fisso partono in solo ascolto	Püsikoodiga siduvad kliendid alustavad ainult kuulamisega
+i VFO	VFO-d
+Icom in rete · 	Icom võrgus · 
+Icom in rete: attendo il collegamento alla radio	Icom võrgus: ootan ühendust jaamaga
+ICOM LAN la radio risponde all'indirizzo CI-V 	ICOM LAN jaam vastab CI-V aadressil 
+Icom LAN · audio della radio	Icom LAN · jaama heli
+Il browser parte in solo ascolto (poi si abilita nell'elenco dei client)	Brauser alustab ainult kuulamisega (lubatakse hiljem kliendiloendis)
+Il CAT passa dal TCI: il panadapter usa il flusso IQ del programma della radio (ExpertSDR, Thetis…), senza altre impostazioni.	CAT käib TCI kaudu: panadapter kasutab jaama programmi IQ-voogu (ExpertSDR, Thetis…), muid seadeid pole vaja.
+il client	klient
+Il client funziona lo stesso se il server ha le porte aperte; senza UPnP però non può proporre le sue porte quando quelle del server non bastano.\n\n	Klient töötab siiski, kui serveril on avatud pordid; ilma UPnP-ta ei saa see aga pakkuda oma porte, kui serveri omad ei toimi.\n\n
+Il client ha cambiato le schede audio: ingresso «	Klient vahetas helikaardid: sisend «
+Il client le propone al server per il collegamento inverso (il server si collega a questo PC).	Klient pakub neid serverile pöördühenduseks (server ühendub selle arvutiga).
+il codice di abbinamento non corrisponde	sidumiskood ei ühti
+Il codice fisso (12 cifre) vale finché non lo cambi o non disattivi l'opzione: chi lo riceve si abbina quando vuole, anche dopo giorni, e poi entra nell'elenco dei client. È comodo ma meno sicuro del numero temporaneo: chi lo scopre può abbinarsi. Dallo solo a persone fidate, cambialo se è circolato troppo e togli dall'elenco i client che non devono più entrare. Cambiare il codice non toglie l'accesso ai client già abbinati.	Püsikood (12 numbrit) kehtib seni, kuni seda muudad või valiku välja lülitad: kes selle saab, seob millal tahes, ka päevi hiljem, ja satub siis kliendiloendisse. Mugav, kuid vähem turvaline kui ajutine number: kes selle leiab, saab siduda. Anna seda ainult usaldusväärsetele inimestele, muuda seda, kui see on liiga laialt levinud, ja eemalda loendist kliendid, kes ei tohi enam sisse pääseda. Koodi muutmine ei eemalda juba seotud klientide juurdepääsu.
+Il comando non è partito.	Käsk ei käivitunud.
+Il controllo legge la pagina pubblica delle release (api.github.com) e scarica il pacchetto da GitHub, senza account: GitHub vede l'indirizzo IP di chi chiede, come per qualunque pagina web. Nient'altro viene mandato. Impostazioni, chiavi e abbinamenti non si toccano.	Kontroll loeb avalikku versioonide lehte (api.github.com) ja laadib paketi GitHubist, ilma kontota: GitHub näeb pärija IP-aadressi, nagu iga veebilehe puhul. Muud ei saadeta. Seaded, võtmed ja sidumised jäävad puutumata.
+Il dettaglio è nel registro sessioni.log (Impostazioni › Apri cartella dati). Guida: Aiuto › Porte e collegamento.	Üksikasjad on logis sessioni.log (Seaded › Ava andmekaust). Juhend: Abi › Pordid ja ühendus.
+Il firewall non ha accettato la regola: prova da Sicurezza di Windows › Firewall e protezione rete › Consenti app attraverso il firewall.	Tulemüür ei aktsepteerinud reeglit: proovi menüüst Windowsi turve › Tulemüür ja võrgukaitse › Luba rakendus läbi tulemüüri.
+Il LED verde «UPnP» in alto lampeggia finché il router continua a rispondere (controllo ogni 60 secondi).	Roheline tuli «UPnP» üleval vilgub, kuni ruuter vastab (kontroll iga 60 sekundi järel).
+Il manipolatore è su questo PC e manda al server i tempi del tasto, come il tasto verticale sulla seriale: il server li ripete con il ritardo fisso impostato qui sopra. Con il tasto in modo tastiera i tasti Ctrl non servono ad altro in questa finestra. Anche nella pagina web funzionano il modo tastiera e il MIDI (Chrome, Edge).	Võti on selles arvutis ja saadab manipuleerimise ajad serverile, nagu sirgvõti jadapordil: server kordab neid ülal seatud fikseeritud viivitusega. Võtmega klaviatuurirežiimis ei tee Ctrl-klahvid selles aknas muud. Ka veebilehel töötavad klaviatuurirežiim ja MIDI (Chrome, Edge).
+Il mio locatore	Minu lokaator
+Il numero è scaduto (vale 10 minuti): premi Riprova per averne uno nuovo.	Number on aegunud (kehtib 10 minutit): vajuta Proovi uuesti, et saada uus.
+Il peer ha rifiutato lo scambio dei ruoli.	Vastaspool keeldus rollivahetusest.
+Il programma continua a riprovare da solo. Intanto puoi chiedere a chi sta al server il codice di riserva.	Programm jätkab ise proovimist. Seni võid paluda serveri juures olijalt varukoodi.
+Il programma ha tolto il PTT	Programm vabastas PTT
+Il programma si riavvia con il nuovo ruolo.	Programm taaskäivitub uue rolliga.
+Il rapporto raccoglie versione, sistema, impostazioni principali (senza chiavi né codici) e gli ultimi registri errori.log e sessioni.log. Gli indirizzi IP pubblici diventano [IP-1], [IP-2]…; restano solo gli indirizzi di rete locale. Prima di allegarlo puoi aprirlo e leggerlo.	Aruanne kogub versiooni, süsteemi, peamised seaded (ilma võtmete ja koodideta) ning viimased logid errori.log ja sessioni.log. Avalikud IP-aadressid asendatakse [IP-1], [IP-2]…; alles jäävad ainult kohtvõrgu aadressid. Enne lisamist võid selle avada ja läbi lugeda.
+Il registro si apre con il pulsante «Registro» in alto. Frequenza, banda, modo e orari si prendono dalla radio; il file ADIF esportato va bene per LoTW, QRZ e Club Log. Porta 2237 = quella di WSJT-X: se WSJT-X è aperto sullo stesso PC, nel programma di log aggiungi una seconda porta o usa l'inoltro (multicast 224.0.0.1).	Logiraamat avaneb ülal nupuga «Logiraamat». Sagedus, riba, režiim ja ajad võetakse jaamast; eksporditud ADIF-fail sobib LoTW, QRZ ja Club Logi jaoks. Port 2237 = WSJT-X-i oma: kui WSJT-X on samas arvutis avatud, lisa logiprogrammis teine port või kasuta edasisaatmist (multicast 224.0.0.1).
+Il registro viene salvato anche nel log delle sessioni.	Logiraamat salvestatakse ka seansi logisse.
+Il registro è il file registro.adi nella cartella dei dati del programma.	Logiraamat on fail registro.adi programmi andmekaustas.
+Il ROS ha raggiunto 	SWR jõudis 
+il router del server non accetta altre porte	serveri ruuter ei aktsepteeri rohkem porte
+Il router di questo PC non risponde con UPnP, quindi le porte non sono state aperte.	Selle arvuti ruuter ei vasta UPnP-le, seega porte ei avatud.
+il router di questo PC non risponde con UPnP: uso porte del PC, che funzionano solo con DMZ o inoltro manuale. Per inoltrarle a mano scegli due porte fisse in Impostazioni › PORTE APERTE SUL ROUTER	selle arvuti ruuter ei vasta UPnP-le: kasutan arvuti porte, mis töötavad ainult DMZ-iga või käsitsi edasisuunamisega. Käsitsi edasisuunamiseks vali kaks püsivat porti menüüs Seaded › RUUTERIS AVATUD PORDID
+Il router ha accettato le porte con UPnP, ma da internet non si entra	Ruuter aktsepteeris pordid UPnP-ga, kuid internetist sisse ei pääse
+il router non ha aperto la nuova porta audio (	ruuter ei avanud uut heliporti (
+il router non ha aperto porte raggiungibili da internet (	ruuter ei avanud ühtegi internetist kättesaadavat porti (
+il router non può aprire la porta (in uso o politica)	ruuter ei saa porti avada (kasutusel või reegel)
+il router non risponde a PCP	ruuter ei vasta PCP-le
+il router non risponde con UPnP (	ruuter ei vasta UPnP-le (
+il router non risponde più a UPnP: ricomincio la ricerca	ruuter ei vasta enam UPnP-le: alustan otsingut uuesti
+il router rifiuta le porte con 	ruuter keeldub portidest koodiga 
+Il router risponde con 	Ruuter vastab koodiga 
+il server	server
+Il server ha tolto il PTT	Server vabastas PTT
+Il server le usa al posto delle porte automatiche, che cambiano a ogni avvio.	Server kasutab neid automaatsete portide asemel, mis muutuvad igal käivitusel.
+Il server sta preparando l'accesso: riprova tra qualche secondo.	Server valmistab juurdepääsu ette: proovi mõne sekundi pärast uuesti.
+il server ti ha impostato in solo ascolto	server pani sind ainult kuulama
+Il server userà porte locali: vanno bene dalla stessa rete locale, oppure da fuori con una DMZ o un inoltro manuale sul router.\n\n	Server kasutab kohalikke porte: need töötavad samast kohtvõrgust või väljastpoolt DMZ-i või ruuteri käsitsi edasisuunamisega.\n\n
+il server è dietro CGNAT o un firewall e il router di questo PC non apre porte con UPnP	server on CGNAT-i või tulemüüri taga ja selle arvuti ruuter ei ava UPnP-ga porte
+il server è dietro CGNAT o un firewall e nemmeno le porte di questo PC sono raggiungibili da internet (anche qui CGNAT o firewall)	server on CGNAT-i või tulemüüri taga ja ka selle arvuti pordid pole internetist kättesaadavad (ka siin CGNAT või tulemüür)
+Il server è occupato: è collegato 	Server on hõivatud, operaator ühendatud: 
+Il tuo operatore sembra usare il CGNAT: il server potrebbe non essere raggiungibile da internet.	Sinu teenusepakkuja näib kasutavat CGNAT-i: server ei pruugi internetist kättesaadav olla.
+Impossibile aprire l'ingresso audio	Ei saa avada helisisendit
+Impossibile aprire l'uscita audio	Ei saa avada heliväljundit
+Imposta	Seadista
+Impostazioni	Seaded
+Impronta dell'abbinamento	Sidumise sõrmejälg
+in ascolto su HTTPS porta 	kuulab HTTPS-pordil 
+in ascolto su ws://127.0.0.1:	kuulab ws://127.0.0.1:
+In attesa dei dati del panadapter…	Ootan panadapteri andmeid…
+In attesa del client	Ootan klienti
+In attesa del client…	Ootan klienti…
+In attesa dell'abbinamento	Ootan sidumist
+In avvio…	Käivitub…
+In questo PC	Selles arvutis
+In SSB gli stessi tasti tornano messaggi WAV	SSB-s muutuvad samad klahvid taas WAV-sõnumiteks
+In SSB, AM e FM toglie il fruscio tra un intervento e l'altro: apre solo quando sente una voce, non con portanti o scariche.	SSB-s, AM-is ja FM-is eemaldab sahina kahe saate vahel: avaneb ainult häält kuuldes, mitte kandesageduse või müra peale.
+IN TRASMISSIONE	SAATMINE
+In trasmissione da 	Saadab alates 
+In trasmissione non cambio 	Saatmise ajal ei muuda ma 
+Indirizzo	Aadress
+indirizzo annunciato dalla radio	jaama teatatud aadress
+Indirizzo del programma della radio (TCI)	Jaama programmi aadress (TCI)
+indirizzo dell'IC-7300	IC-7300 aadress
+indirizzo dell'IC-7300MK2	IC-7300MK2 aadress
+Indirizzo della radio	Jaama aadress
+indirizzo di fabbrica	tehase aadress
+indirizzo pubblico	avalik aadress
+Informazioni e licenze	Teave ja litsentsid
+Ingresso del PTT	PTT sisend
+Ingresso del tasto CW	CW võtme sisend
+ingresso seriale	jadasisend
+Ingresso: audio RX della radio (va al client)	Sisend: jaama RX-heli (läheb kliendile)
+Inserisci il nominativo.	Sisesta kutsung.
+installato come Flatpak: per aggiornarlo scarica il file .flatpak nuovo dalla pagina delle versioni e installalo con «flatpak install --user ./IP-TRX-CTRL-…flatpak» (o aprilo con un doppio clic)	paigaldatud Flatpakina: uuendamiseks laadi versioonide lehelt alla uus .flatpak-fail ja paigalda see käsuga «flatpak install --user ./IP-TRX-CTRL-…flatpak» (või ava topeltklõpsuga)
+installato con il gestore dei pacchetti del sistema: per aggiornarlo installa il pacchetto nuovo allo stesso modo	paigaldatud süsteemi paketihalduriga: uuendamiseks paigalda uus pakett samal viisil
+installato con il pacchetto di Slackware: per aggiornarlo scarica il .txz nuovo e installalo da root con «upgradepkg ip-trx-ctrl-…txz»	paigaldatud Slackware'i paketiga: uuendamiseks laadi alla uus .txz ja paigalda see rootina käsuga «upgradepkg ip-trx-ctrl-…txz»
+Installazione di IP-TRX-CTRL 	IP-TRX-CTRL paigaldamine 
+Intensità	Intensiivsus
+Intensità cascata	Kose intensiivsus
+Interrotto	Katkestatud
+Inverti ruoli	Vaheta rollid
+Invia	Saada
+Invio ai programmi di log spento: si accende in Impostazioni › REGISTRO DEI QSO.	Saatmine logiprogrammidele on välja lülitatud: lülita see sisse menüüs Seaded › QSO LOGI.
+Invio CW (testo delle macro dal client)	CW-saade (makrotekst kliendilt)
+IP pubblico non verificabile dai servizi esterni	Avalikku IP-d ei saa välisteenustega kontrollida
+IP pubblico visto da internet: 	Avalikku IP-d ei saa välisteenustega kontrollida 
+IP server	Avalik IP internetist nähtuna:
+IP-TRX-CTRL abbinamento	IP-TRX-CTRL sidumine
+IP-TRX-CTRL abbinamento client	IP-TRX-CTRL kliendi sidumine
+IP-TRX-CTRL azzurra	IP-TRX-CTRL helesinine
+IP-TRX-CTRL pagina web	IP-TRX-CTRL veebileht
+IP-TRX-CTRL · prima configurazione	IP-TRX-CTRL · esmane seadistus
+IP-TRX-CTRL · protezione ROS	IP-TRX-CTRL · SWR-kaitse
+IP-TRX-CTRL · versioni	IP-TRX-CTRL · versioonid
+IP-TRX-CTRL – GUIDA RAPIDA	IP-TRX-CTRL – LÜHIJUHEND
+IP-TRX-CTRL.app è in una cartella in cui non puoi scrivere (o è ancora dentro il .dmg): spostalo in Applicazioni	IP-TRX-CTRL.app on kaustas, kuhu sa ei saa kirjutada (või veel .dmg-failis): teisalda see kausta Rakendused
+IPv4 sì (	IPv4 jah (
+IPv6 solo locale (	IPv6 ainult kohalik (
+IPv6 sì (	IPv6 jah (
+Jitter buffer (pre-riempimento): 	Värinapuhver (eeltäitmine): 
+KEYER (solo client)\nSSB: F1..F8 trasmettono messaggi WAV (pulsante «File WAV…»). Filtro, compressore e volume come in WavPTT.\nCW: F1..F8 trasmettono testi in CW con il keyer interno della radio (pulsante «Macro…»).\nVariabili: {MYCALL} {CALL} {NR} {RST}. Ctrl+Alt+F1..F8 funzionano anche da altri programmi. Esc interrompe.	MANIPULAATOR (ainult klient)\nSSB: F1..F8 saadavad WAV-sõnumeid (nupp «WAV-failid…»). Filter, kompressor ja helitugevus nagu WavPTT-s.\nCW: F1..F8 saadavad CW-tekste jaama sisseehitatud manipulaatoriga (nupp «Makro…»).\nMuutujad: {MYCALL} {CALL} {NR} {RST}. Ctrl+Alt+F1..F8 töötavad ka teistest programmidest. Esc katkestab.
+keyer della radio via CAT	jaama manipulaator CAT-i kaudu
+l'altro PC chiede di tornare a TCP	teine arvuti palub naasta TCP-le
+L'altro PC ha una versione più vecchia	Teisel arvutil on vanem versioon
+l'altro PC riceve su UDP	teine arvuti võtab vastu UDP-l
+l'operatore si è scollegato: il primo che si ricollega trasmette	operaator katkestas: esimesena uuesti ühenduja saadab
+l'UPnP l'ha dato un altro apparecchio della rete (	UPnP tuli muult seadmelt võrgus (
+la cartella del programma (	programmi kaust (
+La chiave del server «	Serveri võti «
+la frequenza del VFO B	VFO B sagedus
+la porta CW coincide con quella del CAT (aperta da rigctld): il CW viene inviato via CAT; scegli la seconda porta seriale della radio o un adattatore	CW-port on sama mis CAT-port (avatud rigctld poolt): CW saadetakse CAT-i kaudu; vali jaama teine jadaport või adapter
+la radio accetta il collegamento, accesso in corso…	jaam aktsepteerib ühendust, logib sisse…
+la radio concede CI-V e audio, apertura dei flussi…	jaam annab CI-V ja heli, avan vood…
+la radio ha chiuso i flussi di CI-V e audio	jaam sulges CI-V ja helivood
+la radio ha chiuso il collegamento	jaam sulges ühenduse
+la radio ha chiuso la sessione: mi ricollego	jaam sulges seansi: ühendun uuesti
+la radio ha rifiutato il rinnovo dell'accesso: mi ricollego	jaam keeldus taassisselogimisest: ühendun uuesti
+la radio ha tolto CI-V e audio (un altro programma?): mi ricollego	jaam võttis CI-V ja heli tagasi (teine programm?): ühendun uuesti
+La radio non accetta testo CW via CAT (send_morse)	Jaam ei aktsepteeri CW-teksti CAT-i kaudu (send_morse)
+La radio non risponde su nessuna porta: controlla cavo, alimentazione e impostazioni CI-V/CAT.	Jaam ei vasta ühelgi pordil: kontrolli kaablit, toidet ja CI-V/CAT seadeid.
+la radio rifiuta il collegamento: un altro programma (ARCP-890, wfview…) è già collegato, o KNS è spento nel menu	jaam keeldub ühendusest: teine programm (ARCP-890, wfview…) on juba ühendatud või KNS on menüüs välja lülitatud
+la radio risponde ma non dà l'identificativo	jaam vastab, kuid ei teata ID-d
+la radio risponde, accesso in corso…	jaam vastab, logib sisse…
+la radio risponde, identificativo 	jaam vastab, ID 
+La radio è collegata in rete (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705…; Kenwood TS-890S): niente cavi USB al PC	Jaam on ühendatud võrku (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705…; Kenwood TS-890S): USB-kaableid arvutisse pole
+la radio è in uso da 	jaama kasutab 
+La rete di Windows è impostata come «Pubblica»: Windows blocca le risposte del router. Impostazioni › Rete e Internet › proprietà della rete › scegli «Privata», poi riavvia il programma.	Windowsi võrk on seatud «Avalikuks»: Windows blokeerib ruuteri vastused. Seaded › Võrk ja internet › võrgu atribuudid › vali «Privaatne», seejärel taaskäivita programm.
+LAN Icom	Icom LAN
+Larghezza	Laius
+Lascia bloccata	Jäta blokeerituks
+Latenza	Viivitus
+Le impostazioni valgono sul server (è lui che misura il ROS e blocca la trasmissione): vengono mandate al server al salvataggio.	Seaded kehtivad serveris (see mõõdab SWR-i ja blokeerib saatmise): need saadetakse salvestamisel serverile.
+Le impostazioni valgono sul server. Per cambiarle da qui collega il client a un server 0.2.4 o successivo con la radio in funzione.	Seaded kehtivad serveris. Nende siit muutmiseks ühenda klient serveriga 0.2.4 või uuem, jaam sisse lülitatud.
+Le memorie del server le cambia solo un client che può trasmettere (	Serveri mälusid saab muuta ainult klient, kes tohib saata (
+Le parti nuove si possono nascondere per tenere la finestra più piccola.	Uued osad saab peita, et aken oleks väiksem.
+Leggi dalla radio	Loe jaamast
+Leggo l'elenco delle radio da Hamlib…	Loen Hamlibist jaamade loendit…
+libX11 non disponibile: 	libX11 pole saadaval: 
+Linux / Raspberry: il programma crea da solo due cavi (IP-TRX-CTRL RX e TX) con pactl.	Linux / Raspberry: programm loob ise kaks kaablit (IP-TRX-CTRL RX ja TX) pactl-iga.
+Livello	Tase
+Livello audio ricevuto dal client	Kliendilt saadud helitase
+Livello audio ricevuto dal server	Serverilt saadud helitase
+Livello audio ricevuto dalla radio	Jaamast saadud helitase
+Livello Hamlib per il guadagno TX (es. MICGAIN)	TX-võimenduse Hamlibi tase (nt MICGAIN)
+lo split	split
+Locatore	Lokaator
+Macro CW (F1 – F8)	CW makrod (F1 – F8)
+Manda ogni QSO ai programmi di log con il protocollo UDP di WSJT-X (GridTracker, JTAlert, Log4OM, N1MM…)	Saada iga QSO logiprogrammidele WSJT-X UDP-protokolliga (GridTracker, JTAlert, Log4OM, N1MM…)
+manipolatore CW	CW võti
+Manipolatore iambico, modo A	Jaambiline võti, režiim A
+Manipolatore iambico, modo B	Jaambiline võti, režiim B
+Memorie	Mälud
+Memorie (di questo PC e del server)	Mälud (selle arvuti ja serveri omad)
+Memorie WAV (F1 – F8)	WAV-mälud (F1 – F8)
+messaggio di controllo 	juhtsõnum 
+metodo non permesso	meetod pole lubatud
+Metodo PTT e CW	PTT ja CW meetod
+Metti mute	Vaigista
+Mi scollego da «	Katkestan ühenduse «
+Microfono (verso la radio)	Mikrofon (jaamale)
+Microfono non disponibile (permesso negato?)	Mikrofon pole saadaval (juurdepääs keelatud?)
+MIDI non disponibile sul Mac: usa il modo tastiera. 	MIDI pole Macis saadaval: kasuta klaviatuurirežiimi. 
+minuti	minutit
+Mio IP	Minu IP
+Mio IP (client)	Minu IP (klient)
+Mio nominativo	Minu kutsung
+Modello (Hamlib)	Mudel (Hamlib)
+modello e indirizzo dell'IC-7300	IC-7300 mudel ja aadress
+modo	režiim
+MODO CW\nCascata 0-2000 Hz e decodificatore sul pitch (200-1000 Hz, letto dalla radio). Clic su un segnale nella fascia\ndel pitch per spostare il pitch; clic fuori dalla fascia per aprire una finestra di decodifica in più.\nDecodifica (dalla 0.3.9): «DeepCW (rete neurale)» o «Classico». DeepCW è la rete di deepcw-engine (e04, MIT)\nriscritta in C#: ascolta 25 Hz attorno al segnale e legge anche segnali sotto il rumore; il testo esce con 2-3\nsecondi di ritardo, quando è sicuro. La «Larghezza» diventa il campo in cui la sintonia fine automatica\ncerca il segnale (±25-100 Hz). Il Classico usa soglia e velocità RX come prima.	CW-REŽIIM\nKosk 0-2000 Hz ja dekooder toonil (200-1000 Hz, loetakse jaamast). Klõpsa signaalil tooni\nribas, et tooni nihutada; klõpsa ribast väljas, et avada lisadekodeerimise aken.\nDekodeerimine (alates 0.3.9): «DeepCW (närvivõrk)» või «Klassikaline». DeepCW on deepcw-engine'i võrk (e04, MIT)\nümber kirjutatud C#-is: see kuulab signaali ümber 25 Hz ja loeb ka müra all olevaid signaale; tekst saabub 2-3\nsekundit hiljem, kui see on kindel. «Laius» saab alaks, kus automaatne peenhäälestus\nsignaali otsib (±25-100 Hz). Klassikaline kasutab läve ja RX-kiirust nagu varem.
+MODO CW: FILTRO E CASCATA\nEntrando in CW il programma chiede alla radio il filtro largo (3000 Hz di serie, scelta 1200-3600 Hz) così la\ncascata mostra tutta la banda 0-2000 Hz; togli «Filtro largo» per tornare al filtro stretto. Il cursore\n«Intensità» abbassa il colore del rumore e fa risaltare i segnali; dalla 0.3.9, come in SkyRoof di VE3NEA, ci\nsono anche «Contrasto» e «Colori» (le tavolozze di SkyRoof, valide anche per il panadapter), ogni riga è riferita\nal suo rumore e i segnali stretti non spariscono quando la cascata è bassa. Dalla 0.2.5 la cascata scorre 3 volte più\nveloce (una colonna ogni 21 ms circa, circa 14 secondi visibili). A destra lo scostamento dal pitch (000 sul\npitch), a sinistra la QRG reale dei segnali; col mouse sulla cascata si legge la QRG precisa del punto.	CW-REŽIIM: FILTER JA KOSK\nCW-le lülitumisel palub programm jaamalt laia filtrit (vaikimisi 3000 Hz, valik 1200-3600 Hz), et\nkosk näitaks kogu riba 0-2000 Hz; eemalda märge «Lai filter», et naasta kitsale filtrile. Liugur\n«Intensiivsus» alandab müra värvi ja toob signaalid esile; alates 0.3.9 on, nagu VE3NEA SkyRoofis,\nka «Kontrast» ja «Värvid» (SkyRoofi paletid, kehtivad ka panadapterile), iga rida nähtub suhtes\noma müraga ja kitsad signaalid ei kao, kui kosk on madal. Alates 0.2.5 kerib kosk 3 korda\nkiiremini (veerg umbes iga 21 ms järel, umbes 14 sekundit nähtaval). Paremal kõrvalekalle toonist (000\ntoonil), vasakul signaalide tegelik sagedus; hiirega koskil näed punkti täpset sagedust.
+Mute / inibizione: 	Vaigistus / blokeering: 
+Mute / inibizione: —	Vaigistus / blokeering: —
+Mute dell'ingresso audio del server tolto in automatico.	Serveri helisisendi vaigistus eemaldati automaatselt.
+Mute dell'uscita audio del server tolto in automatico.	Serveri heliväljundi vaigistus eemaldati automaatselt.
+Nel menu della radio: Set › Network › Network Control ON, e un utente in Network User1 (nome e password, al massimo 16 caratteri; IC-705: anche Wi-Fi o rete LAN attiva e collegata). Il programma parla con la radio come RS-BA1, wfview e Hamlib: tre porte UDP (controllo 50001, poi CI-V e audio sulle porte che la radio assegna), audio LPCM 16 bit a 48 kHz ricampionato a 8 kHz. Radio previste: IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705, IC-905. Lascia il modello su «Automatico»: il programma riconosce da solo la radio (dal nome con cui si presenta in rete e dall'identificativo che dà al comando CI-V 19 00) e trova l'indirizzo CI-V che risponde, anche se cambiato nel menu. Kenwood TS-890S: menu KNS acceso con un utente (fino a 32 caratteri), porta 60000; il programma accede con KNS (CAT su TCP 60000, audio VoIP RTP a 16 kHz su UDP 60001) e nel menu della radio l'ingresso audio di trasmissione va messo su LAN. Da fuori casa: VPN (Tailscale, WireGuard) verso la rete della radio, oppure le porte aperte sul router (Icom UDP 50001-50003, Kenwood TCP 60000 e UDP 60001).	Jaama menüüs: Set › Network › Network Control ON ja kasutaja väljal Network User1 (nimi ja parool, kuni 16 märki; IC-705: ka Wi-Fi või LAN aktiivne ja ühendatud). Programm suhtleb jaamaga nagu RS-BA1, wfview ja Hamlib: kolm UDP-porti (juhtimine 50001, seejärel CI-V ja heli jaama määratud portidel), LPCM-heli 16 bitti 48 kHz ümberdiskreeditud 8 kHz-le. Toetatud jaamad: IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705, IC-905. Jäta mudeliks «Automaatne»: programm tuvastab jaama ise (nime järgi, mida see võrgus näitab, ja ID järgi, mille see annab CI-V käsule 19 00) ning leiab vastava CI-V aadressi, ka kui seda menüüs muudeti. Kenwood TS-890S: KNS menüü sisse lülitatud kasutajaga (kuni 32 märki), port 60000; programm logib sisse KNS-iga (CAT TCP 60000, VoIP-heli RTP 16 kHz UDP 60001) ja jaama menüüs peab saate helisisend olema seatud LAN-ile. Väljaspool kodu: VPN (Tailscale, WireGuard) jaama võrku või pordid ruuteris avatud (Icom UDP 50001-50003, Kenwood TCP 60000 ja UDP 60001).
+Nel programma digitale scegli la radio «TCI Client» (JTDX: Impostazioni › Radio › TCI) con indirizzo 127.0.0.1 e questa porta (di serie 40001): frequenza, modo, split e PTT passano alla radio, l'audio ricevuto arriva al programma e quello che trasmette va alla radio, come per una radio SDR con TCI. Il server ascolta solo su questo PC. Stato: 	Digiprogrammis vali jaam «TCI Client» (JTDX: Settings › Radio › TCI) aadressiga 127.0.0.1 ja selle pordiga (vaikimisi 40001): sagedus, režiim, split ja PTT lähevad jaamale, vastuvõetud heli tuleb programmi ja programmi saadetu läheb jaamale, nagu TCI-ga SDR-jaama puhul. Server kuulab ainult selles arvutis. Olek: 
+Nero	Must
+nero	must
+nessun abbinamento	sidumist pole
+nessun altro router UPnP: non uso l'apparecchio 	teist UPnP ruuterit pole: ma ei kasuta seadet 
+nessun broker	vahendajat pole
+Nessun cavo trovato: installa BlackHole 2ch (brew install blackhole-2ch) e riavvia il programma.	Kaablit ei leitud: paigalda BlackHole 2ch (brew install blackhole-2ch) ja taaskäivita programm.
+Nessun cavo trovato: installa VB-CABLE (lo propone l'installatore) e riavvia il PC.	Kaablit ei leitud: paigalda VB-CABLE (paigaldaja pakub seda) ja taaskäivita arvuti.
+Nessun client abbinato.	Seotud kliente pole.
+Nessun dispositivo MIDI trovato. 	MIDI-seadet ei leitud. 
+Nessun filtro	Filtrit pole
+nessun filtro: escono anche le porte alte	filtrit pole: väljuvad ka kõrged pordid
+nessun indirizzo del server sul broker	vahendajal pole serveri aadressi
+nessun indirizzo IPv6 pubblico su questo PC	selles arvutis pole avalikku IPv6 aadressi
+nessun pacchetto UDP da 4 s	4 s jooksul pole UDP-paketti
+nessun server abbinato	seotud serverit pole
+Nessun server abbinato.	Seotud serverit pole.
+Nessun server ha risposto a questo codice fisso (cifre sbagliate, codice fisso disattivato o cambiato, server spento).	Ükski server ei vastanud sellele püsikoodile (valed numbrid, püsikood välja lülitatud või muudetud, server väljas).
+Nessun server ha risposto a questo numero (cifre sbagliate, numero scaduto o broker MQTT irraggiungibili).	Ükski server ei vastanud sellele numbrile (valed numbrid, number aegunud või MQTT vahendajad kättesaamatud).
+nessuna memoria	mälusid pole
+Nessuna porta aperta sul router: aspetto le porte del client	Ruuteris pole avatud porti: ootan kliendi porte
+Nessuna porta apribile	Ühtegi porti ei saa avada
+nessuna porta per il CW: il CW viene inviato via CAT	CW jaoks pole porti: CW saadetakse CAT-i kaudu
+Nessuna porta è apribile: io mi spengo perché non riesco a funzionare.	Ühtegi porti ei saa avada: lülitun välja, sest ei saa töötada.
+nessuna porta è risultata raggiungibile da internet su nessuno dei due lati	ükski port ei osutunud kummalgi poolel internetist kättesaadavaks
+nessuna risorsa libera	vabu ressursse pole
+nessuna risposta	vastust pole
+nessuna risposta (i pacchetti vengono scartati: firewall, router senza inoltro o CGNAT)	vastust pole (paketid visatakse ära: tulemüür, edasisuunamiseta ruuter või CGNAT)
+Niente cambi di frequenza, modo, filtro e split durante la trasmissione	Saatmise ajal sageduse, režiimi, filtri ja spliti muudatusi pole
+Nome	Nimi
+nome del client	kliendi nimi
+nome del server	serveri nimi
+Nome sul tasto	Nupu nimi
+nome utente (da 1 a 32 caratteri) e password (al massimo 32) dell'utente KNS della radio	jaama KNS-kasutaja kasutajanimi (1 kuni 32 märki) ja parool (kuni 32)
+Nome utente e password della radio: al massimo 	Jaama kasutajanimi ja parool: kuni 
+nome utente e password della radio: al massimo 16 caratteri (come nel menu Network User della radio)	jaama kasutajanimi ja parool: kuni 16 märki (nagu jaama menüüs Network User)
+nome utente o password della radio sbagliati	vale jaama kasutajanimi või parool
+nome utente o password KNS sbagliati (provati amministratore e utente): controlla il menu KNS della radio	vale KNS-i kasutajanimi või parool (administraator ja kasutaja proovitud): kontrolli jaama KNS-menüüd
+Nominativo	Kutsung
+nominativo	kutsung
+non autorizzato (PCP disattivato o vietato per questo PC nel router)	pole lubatud (PCP ruuteris välja lülitatud või selle arvuti jaoks keelatud)
+non avviata: 	ei käivitunud: 
+Non c'è ancora un abbinamento da esportare.	Eksportimiseks pole veel sidumist.
+Non collegato al server	Pole serveriga ühendatud
+non configurata	seadistamata
+non disponibile su Windows 32 bit	pole 32-bitises Windowsis saadaval
+Non disponibile su Windows 32 bit.	Pole 32-bitises Windowsis saadaval.
+non disponibile: 	pole saadaval: 
+Non disponibili nella versione per Windows 32 bit.	Pole saadaval 32-bitise Windowsi versioonis.
+non il router che porta a internet: le porte aperte lì non arrivano da fuori.\nAttiva l'UPnP sul router principale (di solito 192.168.1.1 o 192.168.0.1) e, se puoi, spegnilo sull'altro apparecchio. Oppure scegli due porte in Impostazioni › PORTE APERTE SUL ROUTER e inoltrale a mano verso questo PC.	mitte internetipoolne ruuter: sealt avatud pordid ei lase väljast sisse.\nLülita pearuuteris sisse UPnP (tavaliselt 192.168.1.1 või 192.168.0.1) ja võimalusel lülita see teises seadmes välja. Või vali kaks porti menüüs Seaded › RUUTERIS AVATUD PORDID ja suuna need käsitsi sellele arvutile.
+NON raggiungibile	EI ole kättesaadav
+Non riesco a preparare l'abbinamento: il motivo è nell'ultima riga del registro qui sotto. Poi premi Riprova.	Ma ei saa sidumist ette valmistada: põhjus on allpool logi viimasel real. Seejärel vajuta Proovi uuesti.
+Non riesco a salvare: 	Ei saa salvestada: 
+Non riesco a salvarla: 	Ei saa seda salvestada: 
+Non riesco a salvarlo: 	Ei saa seda salvestada: 
+Non riesco a scrivere il registro: 	Ei saa logiraamatusse kirjutada: 
+non risponde	ei vasta
+non sono compatibili. Aggiorna tutti e due i PC alla stessa versione.	ei ühildu. Uuenda mõlemad arvutid samale versioonile.
+non verificabile	pole kontrollitav
+non verificabile (portquiz.net non risponde)	pole kontrollitav (portquiz.net ei vasta)
+non verificabile (servizi esterni non disponibili): la considero buona	pole kontrollitav (välisteenused pole saadaval): pean seda heaks
+Notch automatico (ANF)	Automaatne notch (ANF)
+Notch automatico (Hamlib ANF)	Automaatne notch (Hamlib ANF)
+Note	Märkmed
+Note (	Märkmed (
+Notte	Öö
+notte	öö
+NOVITÀ DELLA 0.3.9\n- Decodifica CW con la rete neurale DeepCW (scheda CW › «Decodifica»), cascata in stile SkyRoof con «Contrasto»\n  e «Colori»: vedi MODO CW più sotto.\n- Meno RAM: l'eseguibile non è più compresso (26-40 MB in meno mentre il programma è aperto).\n- Ricerca del router (UPnP): il programma chiede prima al router se risponde e solo dopo usa Open.NAT; prima\n  la ricerca poteva occupare fino a tre core per 30 secondi ogni minuto e mezzo.\n- Linux: niente giri a vuoto se la scheda audio USB si stacca.	UUT VERSIOONIS 0.3.9\n- CW dekodeerimine närvivõrguga DeepCW (vahekaart CW › «Dekodeerimine»), SkyRoofi stiilis kosk koos «Kontrasti»\n  ja «Värvidega»: vaata allpool CW-REŽIIM.\n- Vähem RAM-i: programmifail pole enam tihendatud (26-40 MB vähem, kui programm on avatud).\n- Ruuteri otsing (UPnP): programm küsib kõigepealt, kas ruuter vastab, ja kasutab alles siis Open.NAT-i; varem\n  võis otsing koormata kuni kolme tuuma 30 sekundit iga poolteise minuti järel.\n- Linux: tühje tsükleid pole, kui USB-helikaart eemaldatakse.
+NOVITÀ DELLA 0.4.0\n- .NET 10: .NET 8 non riceve più correzioni di sicurezza dal 10 novembre 2026 (Windows 7 resta su .NET 6).\n- Aggiornamenti firmati: l'aggiornamento automatico installa solo versioni firmate dall'autore (SHA256SUMS\n  firmato); un file sostituito su GitHub o una versione senza firma non si installano da soli.\n- Flatpak per Linux (x86_64 e ARM64) con Hamlib e i cavi audio virtuali; Homebrew sui Mac; winget su Windows.\n- Audio Opus con meno memoria temporanea (Concentus 2.2).	UUT VERSIOONIS 0.4.0\n- .NET 10: .NET 8 ei saa alates 10. novembrist 2026 turvaparandusi (Windows 7 jääb .NET 6-le).\n- Allkirjastatud uuendused: automaatne uuendus paigaldab ainult autori allkirjastatud versioone (allkirjastatud\n  SHA256SUMS); GitHubis vahetatud faili või allkirjata versiooni ise ei paigaldata.\n- Flatpak Linuxile (x86_64 ja ARM64) koos Hamlibi ja virtuaalsete helikaablitega; Homebrew Macis; winget Windowsis.\n- Opus-heli väiksema ajutise mäluga (Concentus 2.2).
+NR neurale	Närvivõrgu NR
+NR neurale spento: 	Närvivõrgu NR väljas: 
+Numero	Number
+Numero di abbinamento (10 cifre) mostrato dal server, o codice fisso del server (12 cifre)	Serveri näidatud sidumisnumber (10 numbrit) või serveri püsikood (12 numbrit)
+Numero di abbinamento da dettare al client (10 minuti, una sola volta)	Kliendile ettelugemiseks sidumisnumber (10 minutit, ainult üks kord)
+Numero non valido: servono 	Vigane number: vaja on 
+numero temporaneo	ajutine number
+nuova	uus
+Nuova QRG (Hz)	Uus sagedus (Hz)
+Ogni QSO va anche a 	Iga QSO läheb ka 
+Operatore alla radio (	Operaator jaama juures (
+pacat/parec non disponibili: 	pacat/parec pole saadaval: 
+Pacchetti persi	Kadunud paketid
+PACCHETTO	PAKETT
+pactl non disponibile (installa pulseaudio-utils o pipewire-pulse)	pactl pole saadaval (paigalda pulseaudio-utils või pipewire-pulse)
+pagina non trovata	lehte ei leitud
+pagina web	veebileht
+pagina web da 	veebileht kohast 
+Panadapter dallo scopio della radio (comandi CI-V 27 10 e 27 11 sul flusso di rete)	Panadapter jaama ekraanilt (CI-V käsud 27 10 ja 27 11 võrguvoo kaudu)
+PANADAPTER DELLA RADIO	JAAMA PANADAPTER
+PANADAPTER DELLA RADIO (dalla 0.3.0)\nLo spettro della radio, a scelta: sul server Impostazioni › Panadapter (spento all'installazione), su ogni PC\nImpostazioni › Finestra principale. SDR con CAT via TCI: flusso IQ, niente altro da impostare. Icom con scopio:\nuna porta CI-V che Hamlib non usa (per esempio la seconda porta USB impostata come CI-V), velocità e indirizzo\nCI-V della radio. Clic sullo spettro = sintonia lì, rotella = un passo. Funzione nuova: se resta in attesa dei\ndati, la riga di stato e sessioni.log (righe PANADAPTER) dicono cosa manca.\nFonti: Icom CI-V Reference Guide IC-9700 e IC-7300MK2 (comandi 27 00, 27 10, 27 11)\n  https://www.icomfrance.com/uploads/files/produit/not-IC-9700_ENG_CI-V_1-en.pdf\n  https://icomuk.co.uk/files/icom/PDF/productAdditionalFile/IC-7300MK2_ENG_CI-V_0.pdf\n  Libreria TCI github.com/ftl/tci (iq_start, iq_samplerate, dds, rx_nr_enable, rx_nb_enable, rx_anf_enable, sql_enable)\n  https://pkg.go.dev/github.com/ftl/tci/client\n  Manuale di rigctl (funzioni NR, NB, ANF, COMP; livelli ATT, PREAMP, AGC, SQL, ALC)\n  https://hamlib.sourceforge.net/html/rigctl.1.html	JAAMA PANADAPTER (alates 0.3.0)\nJaama spekter, valikuline: serveris Seaded › Panadapter (paigaldamisel väljas), igas arvutis\nSeaded › Peaaken. SDR CAT-iga TCI kaudu: IQ-voog, muud seadistada pole vaja. Icom ekraaniga:\nCI-V port, mida Hamlib ei kasuta (näiteks teine USB-port seatud CI-V-ks), jaama kiirus ja CI-V\naadress. Klõps spektril = häälesta sinna, ratas = üks samm. Uus: kui see jääb andmeid\nootama, ütlevad olekurida ja sessioni.log (read PANADAPTER), mis puudub.\nAllikad: Icom CI-V Reference Guide IC-9700 ja IC-7300MK2 (käsud 27 00, 27 10, 27 11)\n  https://www.icomfrance.com/uploads/files/produit/not-IC-9700_ENG_CI-V_1-en.pdf\n  https://icomuk.co.uk/files/icom/PDF/productAdditionalFile/IC-7300MK2_ENG_CI-V_0.pdf\n  TCI teek github.com/ftl/tci (iq_start, iq_samplerate, dds, rx_nr_enable, rx_nb_enable, rx_anf_enable, sql_enable)\n  https://pkg.go.dev/github.com/ftl/tci/client\n  rigctl käsiraamat (funktsioonid NR, NB, ANF, COMP; tasemed ATT, PREAMP, AGC, SQL, ALC)\n  https://hamlib.sourceforge.net/html/rigctl.1.html
+Panadapter della radio (se il server lo fornisce)	Jaama panadapter (kui server seda pakub)
+PANADAPTER DELLA RADIO (SERVER)	JAAMA PANADAPTER (SERVER)
+Panadapter della radio per i client e per questa finestra	Jaama panadapter klientidele ja sellele aknale
+Passo di sintonia	Häälestussamm
+PEDALE PTT E TASTO CW (CLIENT)	PTT PEDAAL JA CW VÕTI (KLIENT)
+PEDALE PTT E TASTO CW (client)\nImpostazioni › «Pedale PTT e tasto CW». Collega un pedale tra RTS e CTS e un tasto verticale tra DTR e DSR di una\nporta seriale (anche adattatore USB): il programma alza RTS e DTR e legge CTS/DSR/DCD ogni millisecondo.\nIl tasto viene ripetuto sul server con un ritardo fisso (250 ms di serie) che assorbe i ritardi di internet.\nVa bene anche la porta virtuale di un altro programma: su Windows una coppia com0com (RTS→CTS, DTR→DSR).	PTT PEDAAL JA CW VÕTI (klient)\nSeaded › «PTT pedaal ja CW võti». Ühenda pedaal RTS-i ja CTS-i vahele ning sirgvõti DTR-i ja DSR-i vahele\njadapordil (ka USB-adapter): programm seab RTS-i ja DTR-i ning loeb CTS/DSR/DCD iga millisekundi järel.\nManipuleerimist korratakse serveris fikseeritud viivitusega (vaikimisi 250 ms), mis neelab interneti viivitused.\nTöötab ka teise programmi virtuaalport: Windowsis com0com paar (RTS→CTS, DTR→DSR).
+Per 20 giri il server e il client si sono scambiati sul broker MQTT le porte aperte con UPnP e hanno provato a collegarsi in tutti e due i versi, senza riuscirci.	20 vooru jooksul vahetasid server ja klient MQTT vahendaja kaudu UPnP-ga avatud porte ja proovisid ühenduda mõlemas suunas ilma eduta.
+Per invertire i ruoli i due programmi devono essere collegati.	Rollide vahetamiseks peavad kaks programmi olema ühendatud.
+Per mandare una nota il client dev'essere collegato al server.	Märkme saatmiseks peab klient olema serveriga ühendatud.
+per questo sistema non c'è un pacchetto che si aggiorna da solo	selle süsteemi jaoks pole ise uuenevat paketti
+Per usare il programma serve la dichiarazione d'uso radioamatoriale.	Programmi kasutamiseks on vaja raadioamatööride kasutuse deklaratsiooni.
+Percorso del programma non disponibile.	Programmi tee pole saadaval.
+Percorso di rigctld	rigctld tee
+Percorso di rigctld (vuoto = automatico)	rigctld tee (tühi = automaatne)
+perforazione non riuscita dopo 	aukude löömine ebaõnnestus pärast 
+perforazione non riuscita: l'audio resta su TCP	aukude löömine ebaõnnestus: heli jääb TCP-le
+perforazione riuscita in 	aukude löömine õnnestus pordil 
+perforazione riuscita verso 	aukude löömine õnnestus aadressile 
+PIÙ ASCOLTATORI (server, dalla 0.3.6)\nImpostazioni › Sicurezza in trasmissione (server) › «Altri client e pagine web possono collegarsi in solo ascolto»\n(attiva di serie). Mentre un operatore usa la radio, fino a 8 altri client abbinati o pagine web si collegano lo\nstesso: sentono l'audio della radio e vedono frequenza e strumenti, ma non trasmettono né cambiano nulla. In alto\ncompare «tu sei in solo ascolto: trasmette X»; sul server il riquadro dell'altro PC mostra gli ascoltatori.\nQuando l'operatore si scollega gli ascoltatori vengono scollegati e il primo che si ricollega diventa operatore.	MITU KUULAJAT (server, alates 0.3.6)\nSeaded › Saateturvalisus (server) › «Teised kliendid ja veebilehed saavad ühenduda ainult kuulamiseks»\n(vaikimisi sees). Kui operaator kasutab jaama, saavad kuni 8 teist seotud klienti või veebilehte siiski\nühenduda: nad kuulevad jaama heli ja näevad sagedust ning mõõdikuid, kuid ei saada ega muuda midagi. Üleval\nilmub «sa ainult kuulad: X saadab»; serveris näitab teise arvuti väli kuulajaid.\nKui operaator katkestab, katkestatakse kuulajad ja esimesena uuesti ühenduja saab operaatoriks.
+Play: ascolto sull'uscita audio locale, senza PTT.	Esita: kuula kohalikust heliväljundist, ilma PTT-ta.
+Porta	Port
+porta 	port 
+Porta al pitch (QSY)	Toonile (QSY)
+Porta CI-V	CI-V port
+porta CI-V non scelta	CI-V port valimata
+Porta CW 	CW port 
+porta del PC occupata	arvuti port hõivatud
+Porta di controllo della radio non valida (di solito 50001).	Vigane jaama juhtport (tavaliselt 50001).
+Porta HTTPS	HTTPS-port
+porta nuova del server	uus port serverile
+porta nuova in rete locale	uus port kohtvõrgus
+Porta PTT 	PTT port 
+Porta seriale	Jadaport
+Porta seriale 	Jadaport 
+Porta seriale del client letta come ingresso: un pedale tra RTS e CTS, un tasto verticale tra DTR e DSR. Va bene anche la porta virtuale di un altro programma (su Windows una coppia com0com).	Kliendi jadaport loetakse sisendina: pedaal RTS-i ja CTS-i vahel, sirgvõti DTR-i ja DSR-i vahel. Töötab ka teise programmi virtuaalport (Windowsis com0com paar).
+Porta seriale per il CW	Jadaport CW jaoks
+Porta seriale per RTS/DTR	Jadaport RTS/DTR jaoks
+Porta seriale – DTR	Jadaport – DTR
+Porta seriale – RTS	Jadaport – RTS
+Porta TCI	TCI port
+Porta UDP	UDP-port
+porta UDP 	UDP-port 
+PORTE 	PORDID 
+Porte 8883 e 8886: collegamento cifrato (TLS) con il certificato verificato; se non riesce il programma usa la 1883 da solo. I messaggi sono comunque cifrati con la chiave dell'abbinamento. Di serie: 	Pordid 8883 ja 8886: krüptitud ühendus (TLS) kontrollitud sertifikaadiga; kui see ei õnnestu, kasutab programm ise 1883. Sõnumid on igal juhul sidumisvõtmega krüptitud. Vaikimisi: 
+PORTE APERTE SUL ROUTER	RUUTERIS AVATUD PORDID
+Porte automatiche	Automaatsed pordid
+Porte automatiche in uso adesso (cambiano a ogni avvio)	Praegu kasutusel automaatsed pordid (muutuvad igal käivitusel)
+PORTE con le porte del client non sono riuscito ad aprirne due: torno alle porte casuali	PORDID kliendi portidega ei õnnestunud kahte avada: naasen juhuslikele portidele
+porte del server non pronte	serveri pordid pole valmis
+PORTE E COLLEGAMENTO\nIl server apre due porte con UPnP (controllo TCP, audio TCP+UDP) e chiede a un server esterno se sono davvero\nraggiungibili da internet; le prime due porte utili vanno sul broker MQTT. Il client le prova; se non riesce apre\nle sue porte, le verifica e le manda al server sul broker MQTT: il server si collega al client (collegamento\ninverso) oppure cambia le sue porte. Il ciclo si ripete per 20 giri; dopo il ventesimo compare «Nessuna porta è\napribile» e il client si chiude con «Exit». Attiva UPnP su almeno uno dei due router.\nRouter senza UPnP: il server usa comunque due porte locali (vanno bene con DMZ o inoltro manuale, e sempre dalla\nstessa rete locale). Se i due PC sono nella stessa casa il client prova anche l'indirizzo locale del server.\nSe le porte del server non sono raggiungibili da internet compare un avviso con le porte da inoltrare.\nA collegamento fatto l'audio prova anche UDP (STUN e perforazione del NAT); se UDP non passa resta su TCP.\nIl percorso in uso compare nella riga della rete dell'altro PC («audio UDP» o «audio TCP»).\nRETI FILTRATE (dalla 0.2.4): all'avvio il client prova quali porte escono dalla sua rete (443, 80, 8443, 8080…).\nSe la rete le filtra (aziende, alberghi, Wi-Fi pubblici) manda l'elenco al server sul broker MQTT e il server\nchiede al router proprio quelle come porte esterne, inoltrate verso porte libere del PC.\nABBINAMENTO CON IL CICLO DELLE PORTE (dalla 0.2.7): il server dice al client se le sue porte sono raggiungibili da\ninternet (e se è dietro CGNAT). Se i due PC escono con lo stesso IP pubblico il client prova prima la rete locale.\nSe il collegamento diretto non riesce partono fino a 20 giri: in ognuno il client apre una porta NUOVA (a giri\nalterni una comune come 443, 80, 8080 o una a caso), la verifica e la propone al server sul broker; il server\nprova a collegarsi a lei (collegamento inverso), poi apre anche lui una porta nuova, la verifica e la comunica;\nil client la prova subito. Nessuna porta viene provata due volte. Una porta del server raggiungibile da internet\ndiventa la sua porta di controllo. Tutto lo scambio compare riga per riga nella finestra di abbinamento.\nROUTER (dalla 0.2.8): il router si cerca prima con UPnP e solo se non risponde con NAT-PMP. Se rifiuta le porte\nil programma prova l'altro protocollo; se le rifiuta comunque usa una porta del PC (rete locale, DMZ, inoltro\nmanuale) e l'abbinamento continua con il ciclo delle porte e il collegamento inverso.\nPORTE APERTE SUL ROUTER (dalla 0.3.4): in Impostazioni si scrivono due porte, controllo (TCP) e audio\n(TCP e UDP), da inoltrare a mano sul router principale verso il PC con lo stesso numero dentro e fuori. Il server\nle usa al posto di quelle casuali; il client le propone per il collegamento inverso. Sotto c'è l'elenco delle due\nporte da aprire, con «Copia l'elenco». Se all'UPnP risponde un altro apparecchio della rete (ripetitore, nodo\nmesh, router in cascata: il suo IP esterno è nella stessa rete del PC) il programma non lo usa e lo scrive nel\nregistro; con doppio NAT o CGNAT prova una sola porta invece di 6.\nFIREWALL DI WINDOWS: l'installatore consente il programma su tutte le reti; con le versioni portatili usa\nImpostazioni › Rete e audio › «Consenti nel firewall di Windows» (serve soprattutto sul server).	PORDID JA ÜHENDUS\nServer avab UPnP-ga kaks porti (juhtimine TCP, heli TCP+UDP) ja küsib välisserverilt, kas need on internetist\ntõesti kättesaadavad; kaks esimest kasutatavat porti pannakse MQTT vahendajale. Klient proovib neid; kui ei õnnestu, avab ta\noma pordid, kontrollib neid ja saadab need MQTT vahendaja kaudu serverile: server ühendub kliendiga (pöörd-\nühendus) või vahetab oma porte. Tsükkel kordub 20 vooru; pärast kahekümnendat ilmub «Ühtegi porti ei saa\navada» ja klient suletakse nupuga «Exit». Lülita UPnP sisse vähemalt ühes kahest ruuterist.\nRuuter ilma UPnP-ta: server kasutab siiski kahte kohalikku porti (töötavad DMZ-iga või käsitsi edasisuunamisega ja alati\nsamast kohtvõrgust). Kui kaks arvutit on samas majas, proovib klient ka serveri kohalikku aadressi.\nKui serveri pordid pole internetist kättesaadavad, ilmub sõnum edasi suunatavate portidega.\nKui ühendus on loodud, proovib heli ka UDP-d (STUN ja NAT-i aukude löömine); kui UDP läbi ei pääse, jääb see TCP-le.\nKasutatav tee on näha teise arvuti võrgureal («heli UDP» või «heli TCP»).\nFILTREERITUD VÕRGUD (alates 0.2.4): käivitusel proovib klient, millised pordid tema võrgust väljuvad (443, 80, 8443, 8080…).\nKui võrk neid filtreerib (ettevõtted, hotellid, avalik Wi-Fi), saadab ta loendi MQTT vahendaja kaudu serverile ja server\npalub ruuterilt just neid porte välisportidena, suunatuna arvuti vabadele portidele.\nSIDUMINE PORDITSÜKLIGA (alates 0.2.7): server ütleb kliendile, kas tema pordid on internetist\nkättesaadavad (ja kas ta on CGNAT-i taga). Kui mõlemad arvutid väljuvad sama avaliku IP-ga, proovib klient kõigepealt kohtvõrku.\nKui otseühendus ebaõnnestub, algab kuni 20 vooru: igas voorus avab klient UUE pordi (igas teises\nvoorus levinud, nagu 443, 80, 8080, või juhusliku), kontrollib seda ja pakub vahendaja kaudu serverile; server\nproovib sellega ühenduda (pöördühendus), seejärel avab ise uue pordi, kontrollib ja teatab selle;\nklient proovib seda kohe. Ühtegi porti ei proovita kaks korda. Internetist kättesaadav serveri port\nsaab tema juhtpordiks. Kogu vahetus kuvatakse sidumisaknas rida-realt.\nRUUTER (alates 0.2.8): ruuterit otsitakse kõigepealt UPnP-ga ja ainult siis, kui see ei vasta, NAT-PMP-ga. Kui see porte keeldub,\nproovib programm teist protokolli; kui keeldub ikka, kasutab see arvuti porti (kohtvõrk, DMZ, käsitsi\nedasisuunamine) ja sidumine jätkub porditsükli ja pöördühendusega.\nRUUTERIS AVATUD PORDID (alates 0.3.4): seadetes sisestatakse kaks porti, juhtimine (TCP) ja heli\n(TCP ja UDP), mis suunatakse pearuuteris käsitsi arvutile sama numbriga sees ja väljas. Server\nkasutab neid juhuslike asemel; klient pakub neid pöördühenduseks. Allpool on kahe avatava\npordi loend nupuga «Kopeeri loend». Kui muu seade võrgus vastab UPnP-le (repiiter, mesh-\nsõlm, järjestikune ruuter: selle väline IP on arvutiga samas võrgus), programm seda ei kasuta ja kirjutab\nlogisse; topelt-NAT-i või CGNAT-iga proovib see 6 asemel ainult üht porti.\nWINDOWSI TULEMÜÜR: paigaldaja lubab programmi kõigis võrkudes; kaasaskantavate versioonidega kasuta\nSeaded › Võrk ja heli › «Luba Windowsi tulemüüris» (vaja eriti serveris).
+PORTE ifconfig.co ha provato 	PORDID ifconfig.co proovis 
+PORTE ifconfig.co non disponibile: 	PORDID ifconfig.co pole saadaval: 
+PORTE ifconfig.co: risposta 	PORDID ifconfig.co: vastus 
+PORTE il client esce solo da alcune porte (	PORDID klient väljub ainult mõnest pordist (
+PORTE la porta 	PORDID port 
+PORTE porta esterna 	PORDID välisport 
+PORTE porta scelta 	PORDID valitud port 
+PORTE portchecker.io ha provato la porta 	PORDID portchecker.io proovis porti 
+PORTE portchecker.io non disponibile: 	PORDID portchecker.io pole saadaval: 
+PORTE portchecker.io: risposta 	PORDID portchecker.io: vastus 
+PORTE porte scelte dall'utente tolte: si torna alle porte automatiche	PORDID kasutaja valitud pordid eemaldatud: tagasi automaatsetele portidele
+PORTE porte scelte per il client: controllo 	PORDID kliendile valitud pordid: juhtimine 
+PORTE prime due porte utili del server: controllo TCP 	PORDID serveri kaks esimest kasutatavat porti: juhtimine TCP 
+Porte scelte da aprire sul router	Ruuteris avatavad valitud pordid
+PORTE uscita del client: 	PORDID kliendi väljund: 
+PORTE uso le porte scelte: controllo TCP 	PORDID kasutan valitud porte: juhtimine TCP 
+PORTE verifica esterna TCP 	PORDID väline TCP-kontroll 
+Porte, chiavi e riconnessione sono gestite in automatico.	Porte, võtmeid ja taasühendust hallatakse automaatselt.
+Potenza	Võimsus
+POTENZA\nCursore da 1 a 100 W se la radio converte in watt, altrimenti da 1 a 100 %.	VÕIMSUS\nLiugur 1 kuni 100 W, kui jaam teisendab vattideks, muidu 1 kuni 100 %.
+Preamplificatore: ogni clic passa al valore successivo, poi spento	Eelvõimendi: iga klõps läheb järgmisele väärtusele, seejärel välja
+Precedenza a chi è alla radio: dopo una trasmissione locale il client non trasmette per	Eelisõigus jaama juures olijale: pärast kohalikku saadet klient ei saada
+predefinito	vaikimisi
+Preparo il numero…	Valmistan numbrit ette…
+previsione porta: provo 32 porte da 	pordi ennustamine: proovin 32 porti alates 
+Prima di sbloccare controlla antenna, cavo e connettori, l'accordatore e che la frequenza sia nella banda dell'antenna.	Enne lukust vabastamist kontrolli antenni, kaablit ja pistikuid, antennitüünerit ning et sagedus on antenni ribas.
+PROBE ricevuto da 	PROBE saadud kohast 
+PROGRAMMI DIGITALI (CLIENT)	DIGIPROGRAMMID (KLIENT)
+PROGRAMMI DIGITALI (client, non su Windows 32 bit)\nImpostazioni › «Programmi digitali». Nel programma (WSJT-X, JTDX, JS8Call, fldigi…) scegli la radio Hamlib\n«NET rigctl», indirizzo 127.0.0.1:4532, PTT «CAT». Audio:\n- Windows 64 bit: VB-CABLE (lo propone l'installatore). Con un cavo il programma usa «CABLE Output» come ingresso\n  e «CABLE Input» come uscita; IP-TRX-CTRL fa il contrario e lavora in semi-duplex. Con due cavi uno per direzione.\n- macOS: BlackHole 2ch (brew install blackhole-2ch).\n- Linux / Raspberry: il programma crea da solo i cavi IPTRX_RX e IPTRX_TX con pactl. Nel programma digitale:\n  ingresso «Monitor of IP-TRX-CTRL_RX», uscita «IP-TRX-CTRL_TX».\nQuando il programma chiede il PTT, IP-TRX-CTRL trasmette con l'audio del programma invece del microfono.	DIGIPROGRAMMID (klient, mitte 32-bitises Windowsis)\nSeaded › «Digiprogrammid». Programmis (WSJT-X, JTDX, JS8Call, fldigi…) vali Hamlibi jaam\n«NET rigctl», aadress 127.0.0.1:4532, PTT «CAT». Heli:\n- 64-bitine Windows: VB-CABLE (paigaldaja pakub seda). Ühe kaabliga kasutab programm sisendiks «CABLE Output»\n  ja väljundiks «CABLE Input»; IP-TRX-CTRL teeb vastupidi ja töötab pooldupleksis. Kahe kaabliga, üks kummagi suuna jaoks.\n- macOS: BlackHole 2ch (brew install blackhole-2ch).\n- Linux / Raspberry: programm loob ise kaablid IPTRX_RX ja IPTRX_TX pactl-iga. Digiprogrammis:\n  sisend «Monitor of IP-TRX-CTRL_RX», väljund «IP-TRX-CTRL_TX».\nKui programm küsib PTT-d, saadab IP-TRX-CTRL mikrofoni asemel programmi heli.
+Programmi digitali: 	Digiprogrammid: 
+Programmi digitali: audio non avviato (	Digiprogrammid: heli käivitamata (
+Pronto	Valmis
+Pronto · F1..F8 (Ctrl+Alt+F1..F8 da altri programmi), Esc interrompe · il microfono è escluso mentre parte un messaggio	Valmis · F1..F8 (Ctrl+Alt+F1..F8 teistest programmidest), Esc katkestab · mikrofon on sõnumi esitamise ajal vaigistatud
+Pronto · F1..F8 mandano il testo della macro al server, che lo trasmette in CW (	Valmis · F1..F8 saadavad makroteksti serverile, mis saadab selle CW-s (
+PROTEZIONE ROS\nIl server legge il ROS (SWR) della radio mentre trasmette. Con ROS da 1.9 in su la barra del ROS lampeggia in\nrosso (avviso). Con ROS da 2.5 in su per due letture di fila (circa un secondo) il server toglie il PTT, ferma\nmessaggi WAV, CW e audio verso la radio e blocca la trasmissione; sul client (e sul server) compare una finestra.\nLa trasmissione resta bloccata finché non premi «Sblocca la trasmissione»: se hai chiuso la finestra, clic sulla\nbarra del ROS per riaprirla. Controlla antenna, cavi, accordatore e banda prima di sbloccare.\nLa protezione è attiva dall'installazione; si disattiva o si cambiano le soglie in Impostazioni › Radio (server),\nanche dal client quando è collegato. Funziona se la radio fornisce il ROS a Hamlib (livello SWR).	SWR-KAITSE\nServer loeb saatmise ajal jaama SWR-i. SWR 1,9 või rohkem korral vilgub SWR-riba\npunaselt (hoiatus). SWR 2,5 või rohkem kahel järjestikusel lugemisel (umbes sekund) vabastab server PTT, peatab\nWAV-sõnumid, CW ja heli jaamale ning blokeerib saatmise; kliendis (ja serveris) ilmub aken.\nSaatmine jääb blokeerituks, kuni vajutad «Vabasta saatmine»: kui sulgesid akna, klõpsa\nSWR-ribal, et see uuesti avada. Enne lukust vabastamist kontrolli antenni, kaableid, tüünerit ja riba.\nKaitse on paigaldamisest sees; see lülitatakse välja või lävesid muudetakse menüüs Seaded › Jaam (server),\nka kliendist, kui see on ühendatud. Töötab, kui jaam annab Hamlibile SWR-i (tase SWR).
+Protezione ROS (consigliata, attiva dall'installazione)	SWR-kaitse (soovitatav, paigaldamisest sees)
+Prova	Proovi
+Provo 	Proovi 
+PTT\nPulsante «premi e tieni» o barra spaziatrice. Il server manda in trasmissione la radio con il metodo scelto:\nCAT, RTS, DTR, VOX o TCI. Per sicurezza il PTT si rilascia se il collegamento cade o la finestra perde il fuoco.\nLa spia RX/TX lampeggia di rosso quando la radio trasmette. Sotto il PTT una riga dice da quanto dura la\ntrasmissione e il tempo massimo, oppure perché la trasmissione non è permessa.	PTT\nNupp «vajuta ja hoia» või tühik. Server lülitab jaama saatele valitud meetodiga:\nCAT, RTS, DTR, VOX või TCI. Turvalisuse huvides vabaneb PTT, kui ühendus katkeb või aken kaotab fookuse.\nRX/TX tuli vilgub punaselt, kui jaam saadab. PTT ajal näitab rida, kui kaua\nsaade on kestnud ja maksimaalset aega või miks saatmine pole lubatud.
+PTT (PREMI E TIENI)	PTT (VAJUTA JA HOIA)
+PTT attivo, attendo 	PTT sees, ootan 
+PTT del programma sul server	Programmi PTT serveris
+PTT NON PERMESSO	PTT POLE LUBATUD
+PTT non riuscito: 	PTT ebaõnnestus: 
+PTT verso la radio	PTT jaamale
+Pulisci	Puhasta
+Pulsanti delle bande e passo di sintonia	Ribanupud ja häälestussamm
+PUNCH da indirizzo nuovo 	PUNCH uuelt aadressilt 
+PUNCH ricevuto	PUNCH saadud
+PUNCH_ACK ricevuto	PUNCH_ACK saadud
+Punto d'incontro MQTT	MQTT kohtumispaik
+può trasmettere	tohib saata
+Può trasmettere (altrimenti solo ascolto)	Tohib saata (muidu ainult kuulamine)
+Quanto filtrare: con i segnali deboli un valore più basso lascia passare più segnale	Kui palju filtreeritakse: nõrkade signaalidega laseb väiksem väärtus rohkem signaali läbi
+questo PC	see arvuti
+Questo PC: IP-TRX-CTRL 	See arvuti: IP-TRX-CTRL 
+RADIO (SOLO SERVER)	JAAM (AINULT SERVER)
+RADIO ICOM IN RETE (SERVER)	ICOMI JAAM VÕRGUS (SERVER)
+RADIO ICOM IN RETE (server, dalla 0.3.6)\nPer IC-7610, IC-9700, IC-705, IC-7300MK2, IC-905 e altre Icom con la rete: il server parla con la radio come\nRS-BA1 e wfview, senza cavi USB e senza un PC accanto alla radio. Sulla radio: Set › Network › Network Control ON\ne un utente in Network User1. Impostazioni › Radio Icom in rete (server): indirizzo della radio, porta 50001,\nutente e password (cifrata su questo PC). Poi: modello Hamlib della radio, PTT «CAT», scheda audio del server\n«Icom LAN · audio della radio» (ricezione e trasmissione a 8 kHz). Il CAT passa da rigctld collegato a un ponte\ninterno verso il flusso CI-V della radio. Protocollo dalle fonti di wfview (GPL 3) e kappanhang.\n  https://gitlab.com/eliggett/wfview   https://github.com/nonoo/kappanhang	ICOMI JAAM VÕRGUS (server, alates 0.3.6)\nIC-7610, IC-9700, IC-705, IC-7300MK2, IC-905 ja teiste võrguga Icomide jaoks: server suhtleb jaamaga nagu\nRS-BA1 ja wfview, ilma USB-kaabliteta ja ilma arvutita jaama kõrval. Jaamas: Set › Network › Network Control ON\nja kasutaja väljal Network User1. Seaded › Icomi jaam võrgus (server): jaama aadress, port 50001,\nkasutaja ja parool (selles arvutis krüptitud). Seejärel: jaama Hamlibi mudel, PTT «CAT», serveri helikaart\n«Icom LAN · jaama heli» (vastuvõtt ja saade 8 kHz). CAT käib rigctld kaudu, mis on ühendatud sisemise\nsillaga jaama CI-V voo poole. Protokoll wfview (GPL 3) ja kappanhangi allikatest.\n  https://gitlab.com/eliggett/wfview   https://github.com/nonoo/kappanhang
+Radio Icom in rete: indirizzo non impostato (Impostazioni › Radio Icom in rete)	Icomi jaam võrgus: aadress määramata (Seaded › Icomi jaam võrgus)
+Radio Icom: serve una porta CI-V che Hamlib non usa, per esempio la seconda porta USB delle radio che la offrono come CI-V, impostata nel menu della radio. Indirizzo CI-V della radio in esadecimale (IC-7300 94, IC-705 A4, IC-9700 A2, IC-7610 98: controlla nel menu della radio). Il programma accende lo scopio e l'uscita dei dati della cascata (comandi CI-V 27 10 e 27 11). Con altre marche, per ora, il panadapter c'è solo via TCI.	Icomi jaam: vaja on CI-V porti, mida Hamlib ei kasuta, näiteks teist USB-porti jaamadel, mis pakuvad seda CI-V-na, seatud jaama menüüs. Jaama CI-V aadress kuueteistkümnendsüsteemis (IC-7300 94, IC-705 A4, IC-9700 A2, IC-7610 98: kontrolli jaama menüüs). Programm lülitab sisse ekraani ja koseandmete edastuse (CI-V käsud 27 10 ja 27 11). Teiste tootjatega on panadapter praegu ainult TCI kaudu.
+RADIO IN RETE (CLIENT DIRETTO)	JAAM VÕRGUS (OTSEKLIENT)
+RADIO IN RETE (COLLEGAMENTO DIRETTO)	JAAM VÕRGUS (OTSEÜHENDUS)
+RADIO IN RETE · 	JAAM VÕRGUS · 
+Radio in rete: 	Jaam võrgus: 
+Radio in rete: nome utente e password al massimo 	Jaam võrgus: kasutajanimi ja parool kuni 
+Radio non configurata	Jaam seadistamata
+Radio non configurata (Impostazioni)	Jaam seadistamata (Seaded)
+RADIO REMOTA	KAUGJAAM
+RADIO · IN LOCALE · 	JAAM · KOHALIK · 
+Radio: frequenza non ancora nota (la prende dal CAT)	Jaam: sagedus veel teadmata (tuleb CAT-i kaudu)
+Radio: — (pitch non letto)	Jaam: — (toon lugemata)
+RAGGIUNGIBILE	KÄTTESAADAV
+raggiungibile	kättesaadav
+Rapporto per segnalare un problema	Aruanne probleemist teatamiseks
+RAPPORTO PER UN PROBLEMA E VERSIONE NUOVA (dalla 0.3.0)\nImpostazioni › Abbinamento e registri › «Rapporto per un problema…»: salva un file con versione, sistema,\nimpostazioni principali e gli ultimi registri, con gli indirizzi IP pubblici sostituiti da [IP-1], [IP-2]…; poi\n«Apri la pagina delle segnalazioni» apre le Issue su GitHub, dove si allega il file.\nAll'avvio e ogni 6 ore il programma chiede a GitHub l'ultima release (api.github.com, senza account).	VEAARUANNE JA UUS VERSIOON (alates 0.3.0)\nSeaded › Sidumine ja logid › «Veaaruanne…»: salvestab faili versiooni, süsteemi,\npeamiste seadete ja viimaste logidega, avalikud IP-aadressid asendatud [IP-1], [IP-2]…; seejärel\navab «Ava vigade teatamise leht» GitHubi Issues, kuhu fail lisatakse.\nKäivitusel ja iga 6 tunni järel küsib programm GitHubilt uusimat versiooni (api.github.com, ilma kontota).
+Rapporto per un problema…	Veaaruanne…
+Registra	Logi
+Registra l'audio di ogni QSO aperto nel «Registro» (dal nominativo scritto fino a «Registra»)	Salvesta iga «Logiraamatus» avatud QSO heli (sisestatud kutsungist kuni «Logi»)
+Registrazione non avviata: 	Salvestus ei alanud: 
+registrazioni WAV nella cartella «registrazioni»	WAV-salvestused kaustas «registrazioni»
+Registro	Logiraamat
+REGISTRO DEI QSO	QSO LOGI
+Registro dei QSO (ADIF e invio a GridTracker, JTAlert, Log4OM)	QSO logi (ADIF ja saatmine GridTrackerile, JTAlertile, Log4OM-ile)
+REGISTRO DEI QSO (dalla 0.3.6)\nPulsante «Registro» in alto: nominativo, RST, locatore, nome, QTH e note; frequenza, banda, modo e orari arrivano\ndalla radio. «Registra» salva in registro.adi nella cartella delle impostazioni e, se attivo, manda il QSO ai\nprogrammi di log con il protocollo UDP di WSJT-X (messaggi «QSO Logged» e «Logged ADIF», porta 2237 di serie):\nGridTracker, JTAlert, Log4OM, N1MM, HRD e altri lo registrano come un QSO di WSJT-X. «Esporta ADIF…» salva un file\nper LoTW (TQSL), QRZ e Club Log. Impostazioni › Registro dei QSO: indirizzo, porta, il mio locatore.	QSO LOGI (alates 0.3.6)\nNupp «Logiraamat» üleval: kutsung, RST, lokaator, nimi, QTH ja märkmed; sagedus, riba, režiim ja ajad tulevad\njaamast. «Logi» salvestab seadete kausta faili registro.adi ja, kui sisse lülitatud, saadab QSO\nlogiprogrammidele WSJT-X UDP-protokolliga (sõnumid «QSO Logged» ja «Logged ADIF», vaikimisi port 2237):\nGridTracker, JTAlert, Log4OM, N1MM, HRD ja teised logivad selle nagu WSJT-X QSO. «Ekspordi ADIF…» salvestab faili\nLoTW (TQSL), QRZ ja Club Logi jaoks. Seaded › QSO logi: aadress, port, minu lokaator.
+Registro esportato: 	Logiraamat eksporditud: 
+Registro QSO	QSO logi
+registro verboso acceso	üksikasjalik logi sees
+Registro verboso per il debug (debug.log nella cartella dei dati: pacchetti delle radio in rete, CAT, TCI, statistiche dell'audio)	Üksikasjalik logi diagnostikaks (debug.log andmekaustas: võrgujaamade paketid, CAT, TCI, helistatistika)
+registro verboso spento	üksikasjalik logi väljas
+registro… 	logi… 
+Rete client	Kliendi võrk
+RETE E AUDIO	VÕRK JA HELI
+Rete filtrata: chiedo al server porte 	Filtreeritud võrk: küsin serverilt porte 
+rete locale	kohtvõrk
+rete locale 	kohtvõrk 
+rete locale —	kohtvõrk —
+Rete server	Serveri võrk
+Reti dei due PC	Kahe arvuti võrk
+ricerca del router: prima UPnP (2 tentativi da 8 s), poi NAT-PMP…	ruuteri otsing: kõigepealt UPnP (2 katset à 8 s), seejärel NAT-PMP…
+richiesta non valida	vigane päring
+Riduzione del rumore (Hamlib NR)	Mürasummutus (Hamlib NR)
+Riduzione del rumore (NR)	Mürasummutus (NR)
+Riduzione del rumore con la rete neurale HamNoise, addestrata su segnali HF: modello per la fonia in SSB/AM/FM e per il CW. Non agisce nei modi dati. Aggiunge circa 60 ms di ritardo.	Mürasummutus närvivõrguga HamNoise, treenitud HF-signaalidel: üks mudel kõnele SSB/AM/FM-is ja üks CW-le. Digirežiimides ei tee midagi. Lisab umbes 60 ms viivitust.
+RIGCTL programma digitale collegato (#	RIGCTL digiprogramm ühendatud (#
+RIGCTL programma digitale scollegato (#	RIGCTL digiprogramm lahti ühendatud (#
+rigctld esterno: indirizzo e porta	väline rigctld: aadress ja port
+Rileva	Tuvasta
+Rinomina	Nimeta ümber
+Riprova	Proovi uuesti
+risorse esaurite sul router	ruuteri ressursid otsas
+ritardo 	viivitus 
+Ritardo fisso del tasto sul server (ms): assorbe i ritardi di internet	Fikseeritud manipuleerimise viivitus serveris (ms): neelab interneti viivitused
+Ritardo PTT (ms)	PTT viivitus (ms)
+ROS	SWR
+Rotella del mouse su una cifra: cambia quella cifra	Hiireratas numbril: muudab seda numbrit
+router con IP 	ruuter IP-ga 
+router trovato (	ruuter leitud (
+router trovato anche con 	ruuter leitud ka koos 
+router trovato con 	ruuter leitud koos 
+router UPnP non trovato: 	UPnP ruuterit ei leitud: 
+RST dato	Antud RST
+RST ricevuto	Saadud RST
+RUOLI\nServer = il PC collegato alla radio (audio, CAT con Hamlib o TCI, PTT).\nClient = il PC dell'operatore. «Inverti ruoli» scambia i ruoli tra i due PC collegati.	ROLLID\nServer = jaamaga ühendatud arvuti (heli, CAT Hamlibi või TCI-ga, PTT).\nKlient = operaatori arvuti. «Vaheta rollid» vahetab kahe ühendatud arvuti rollid.
+Ruoli invertiti: questo PC ora è il CLIENT.	Rollid vahetatud: see arvuti on nüüd KLIENT.
+Ruoli invertiti: questo PC ora è il SERVER.	Rollid vahetatud: see arvuti on nüüd SERVER.
+Ruolo di questo PC	Selle arvuti roll
+RX · audio ricevuto	RX · vastuvõetud heli
+Salva	Salvesta
+Salva copia i file scelti nella cartella WAV del programma.	Salvesta kopeerib valitud failid programmi WAV-kausta.
+Salva il rapporto	Salvesta aruanne
+Salva il rapporto…	Salvesta aruanne…
+Salva la frequenza e il modo attuali (in questo PC o sul server, comuni a tutti i client)	Salvesta praegune sagedus ja režiim (selles arvutis või serveris, kõigile klientidele ühine)
+Salva la pagina «Trova il server»	Salvesta leht «Leia server»
+Salva la pagina «Trova il server»…	Salvesta leht «Leia server»…
+Salva memoria	Salvesta mälu
+Salvata. Copiala sul telefono o sul PC e aprila con il browser: chiede il codice fisso del server e trova l'indirizzo.	Salvestatud. Kopeeri see telefoni või arvutisse ja ava brauseriga: see küsib serveri püsikoodi ja leiab aadressi.
+Salvato. Apri una segnalazione (Issue) su GitHub e allega il file.	Salvestatud. Ava GitHubis veateade (Issue) ja lisa fail.
+Salva…	Salvesta…
+Sblocca la trasmissione	Vabasta saatmine
+scaduto	aegunud
+Scambia punto e linea	Vaheta punkt ja kriips
+scambio dei ruoli	rollivahetus
+Scarico IP-TRX-CTRL 	Laadin IP-TRX-CTRL-i alla 
+Scegli i cavi in automatico	Vali kaablid automaatselt
+scegli i due cavi nelle impostazioni	vali seadetes kaks kaablit
+Scegli il file WAV per F	Vali WAV-fail klahvile F
+Scegli il ruolo di questo PC. I ruoli si possono invertire in seguito con «Inverti ruoli». Client diretto: questo PC comanda da solo una radio con la presa di rete (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705; Kenwood TS-890S), senza un server in mezzo.	Vali selle arvuti roll. Rolle saab hiljem vahetada nupuga «Vaheta rollid». Otseklient: see arvuti juhib üksi võrgupistikuga jaama (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705; Kenwood TS-890S), ilma vaheserverita.
+Scegli prima il modello di radio.	Vali kõigepealt jaama mudel.
+Scheda d'ingresso del server (audio della radio)	Serveri sisendhelikaart (jaama heli)
+Scheda d'uscita del server (audio verso la radio)	Serveri väljundhelikaart (heli jaamale)
+Schede audio del server	Serveri helikaardid
+SCHEDE AUDIO DEL SERVER\nIl client vede se le schede del server sono silenziate dal sistema operativo e può togliere il mute.\nDal riquadro «Schede audio del server» il client sceglie anche quali schede usa il server (ingresso = audio della\nradio, uscita = audio verso la radio): il server riavvia l'audio sulle schede nuove e, se non si aprono, torna a\nquelle di prima e lo segnala. La scelta resta salvata sul server.	SERVERI HELIKAARDID\nKlient näeb, kas operatsioonisüsteem on serveri kaardid vaigistanud, ja saab vaigistuse eemaldada.\nVäljalt «Serveri helikaardid» valib klient ka, milliseid kaarte server kasutab (sisend = jaama\nheli, väljund = heli jaamale): server taaskäivitab heli uutel kaartidel ja, kui need ei avane, naaseb\neelmistele ja teatab sellest. Valik jääb serverisse salvestatuks.
+Schede audio del server non apribili (	Serveri helikaarte ei saa avada (
+sconosciuto (un solo server STUN)	teadmata (ainult üks STUN-server)
+Scrivi due porte diverse tra 1024 e 65535: la prima per il controllo (TCP), la seconda per l'audio (TCP e UDP).	Sisesta kaks erinevat porti vahemikus 1024 kuni 65535: esimene juhtimiseks (TCP), teine heli jaoks (TCP ja UDP).
+Scrivi il nome utente impostato nella radio (Network User1).	Sisesta jaamas seatud kasutajanimi (Network User1).
+Scrivi il nominativo del corrispondente.	Sisesta vastaskorrespondendi kutsung.
+Scrivi il numero di 10 cifre che compare sul server (vale 10 minuti) oppure il codice fisso del server (12 cifre). Ogni server abbinato resta nell'elenco del client: dopo si sceglie da lì, senza numero.	Sisesta serveris näidatud 10-kohaline number (kehtib 10 minutit) või serveri püsikood (12 numbrit). Iga seotud server jääb kliendi loendisse: hiljem valid selle sealt, ilma numbrita.
+Scrivi l'indirizzo della radio (quello che mostra il menu Network della radio).	Sisesta jaama aadress (see, mida jaama Network-menüü näitab).
+Scrivi la frequenza in Hz, per esempio 14025000.	Sisesta sagedus hertsides, näiteks 14025000.
+Scrivi una nota e premi Invio	Kirjuta märge ja vajuta Enter
+Se non è questo, UPnP è spento sul router: entra nella pagina del router (di solito 192.168.1.1 o 192.168.0.1), cerca la voce «UPnP» (spesso in Rete, NAT, Avanzate o Servizi) e attivala. Sul FRITZ!Box va abilitata anche per il singolo PC (Internet › Abilitazioni, «abilitazione porte automatica»).	Kui see pole see, on UPnP ruuteris välja lülitatud: ava ruuteri leht (tavaliselt 192.168.1.1 või 192.168.0.1), leia punkt «UPnP» (sageli jaotises Võrk, NAT, Täpsem või Teenused) ja lülita see sisse. FRITZ!Boxil tuleb see lubada ka konkreetsele arvutile (Internet › Permit Access, «automaatne pordi avamine»).
+Se è la 0.2.0 mancano la scelta delle schede audio del server (0.2.1) e il collegamento sulla rete locale (0.2.2). Conviene aggiornarlo.	Kui see on 0.2.0, puuduvad serveri helikaartide valik (0.2.1) ja ühendus kohtvõrgus (0.2.2). Parem on uuendada.
+secondi	sekundit
+Sei in solo ascolto: trasmette 	Sa ainult kuulad · saadab: 
+sei in solo ascolto: trasmette 	sa ainult kuulad · saadab: 
+SERVER\nla radio è collegata a questo PC	SERVER\njaam on selle arvutiga ühendatud
+Server (la radio è collegata qui)	Server (jaam on siia ühendatud)
+SERVER (STAZIONE RADIO)	SERVER (RAADIOJAAM)
+Server abbinati (il client si collega a uno per volta: si sceglie nella finestra principale)	Seotud serverid (klient ühendub ühega korraga: valitakse peaaknas)
+Server abbinati: scegliendone un altro, il collegamento in corso si chiude	Seotud serverid: teise valimine sulgeb käimasoleva ühenduse
+Server non raggiungibile	Server pole kättesaadav
+Server non raggiungibile · giro 	Server pole kättesaadav · voor 
+Server non raggiungibile, riprovo…	Server pole kättesaadav, proovin uuesti…
+Server TCI	TCI server
+SERVER TCI PER JTDX (CLIENT)	TCI SERVER JTDX-ILE (KLIENT)
+Server TCI per JTDX, WSJT-X improved, MSHV e gli altri programmi TCI (CAT e audio senza cavi virtuali)	TCI server JTDX-ile, WSJT-X improvedile, MSHV-le ja teistele TCI-programmidele (CAT ja heli ilma virtuaalkaabliteta)
+Servono quando il router non apre le porte da solo (UPnP spento, doppio NAT, ripetitore o nodo mesh che risponde al posto del router): inoltra sul router principale queste due porte verso questo PC, stesso numero dentro e fuori, poi premi «Usa queste porte». 	Neid on vaja, kui ruuter ise porte ei ava (UPnP välja lülitatud, topelt-NAT, repiiter või mesh-sõlm, mis vastab ruuteri asemel): suuna need kaks porti pearuuteris sellele arvutile, sama number sees ja väljas, seejärel vajuta «Kasuta neid porte». 
+Sessione con la radio interrotta, riapro…	Seanss jaamaga katkes, avan uuesti…
+Si attiva sul server. Da qui puoi salvare la pagina «Trova il server» da tenere sul telefono o su un altro PC.	Lülitatakse sisse serveris. Siit saad salvestada lehe «Leia server», et see oleks telefonis või teises arvutis.
+SICUREZZA DELLA 0.3.8\n- Broker cifrati: il collegamento ai broker usa TLS (broker.hivemq.com:8883, test.mosquitto.org:8886,\n  broker.emqx.io:8883) con il certificato verificato dalle autorità del sistema; se una rete o un PC vecchio non ci\n  riescono si torna da soli alla 1883. I programmi in chiaro e quelli cifrati si trovano lo stesso.\n- Segretezza futura: tra due programmi 0.3.8 ogni sessione ha chiavi effimere (ECDH P-256) oltre alla chiave\n  dell'abbinamento; chi la rubasse un giorno non potrebbe decifrare il traffico registrato prima. Con le versioni\n  precedenti resta l'handshake di prima.\n- Codici: oltre al blocco per indirizzo, dopo 30 codici sbagliati in 10 minuti da qualunque indirizzo abbinamenti\n  e accessi dal browser si sospendono per 15 minuti; i client già abbinati si collegano normalmente.	TURVALISUS VERSIOONIS 0.3.8\n- Krüptitud vahendajad: ühendus vahendajatega kasutab TLS-i (broker.hivemq.com:8883, test.mosquitto.org:8886,\n  broker.emqx.io:8883) süsteemi väljaandjate kontrollitud sertifikaadiga; kui võrk või vana arvuti\n  sellega hakkama ei saa, naaseb see ise 1883-le. Krüptimata ja krüptitud programmid leiavad teineteist ikkagi.\n- Edasisalastus: kahe programmi 0.3.8 vahel on igal seansil lühiajalised võtmed (ECDH P-256) lisaks\n  sidumisvõtmele; kes selle ühel päeval varastab, ei saa varem salvestatud liiklust dekrüptida. Vanemate\n  versioonidega jääb eelmine kätlus.\n- Koodid: lisaks aadressipõhisele blokeeringule blokeeritakse sidumine ja brauseri kaudu juurdepääs 15 minutiks pärast 30 vale koodi\n  10 minuti jooksul mis tahes aadressilt; juba seotud kliendid ühenduvad tavapäraselt.
+SICUREZZA IN TRASMISSIONE	SAATETURVALISUS
+SICUREZZA IN TRASMISSIONE (SERVER)	SAATETURVALISUS (SERVER)
+SICUREZZA IN TRASMISSIONE (server, dalla 0.3.0)\nImpostazioni › Sicurezza in trasmissione (server), valgono per tutti i client:\n- Tempo massimo di una trasmissione (attivo, 180 s; da 30 a 600): allo scadere il PTT si toglie e resta tolto\n  finché non lo rilasci. 15 secondi prima la riga sotto il PTT diventa rossa.\n- Niente cambi di frequenza, modo, filtro, VFO B e split mentre la radio trasmette (attivo).\n- Precedenza a chi è alla radio (attiva, 3 minuti; da 1 a 30): se la radio trasmette senza che il programma l'abbia\n  comandata, o se si preme il PTT del programma sul server, il client non trasmette per quei minuti. Sul server un\n  clic sulla riga sotto il PTT toglie il blocco. Serve una radio che dica via CAT quando trasmette.\n- Solo ascolto: in Impostazioni › Abbinamento il server sceglie per ogni client «Può trasmettere» o no. Chi si\n  abbina con il codice fisso parte in solo ascolto (opzione attiva di serie).	SAATETURVALISUS (server, alates 0.3.0)\nSeaded › Saateturvalisus (server), kehtib kõigile klientidele:\n- Saate maksimaalne aeg (sees, 180 s; 30 kuni 600): kui see lõpeb, vabaneb PTT ja jääb vabastatuks,\n  kuni sa vabastad. 15 sekundit enne muutub PTT all olev rida punaseks.\n- Sageduse, režiimi, filtri, VFO B ja spliti muudatusi jaama saatmise ajal pole (sees).\n- Eelisõigus jaama juures olijale (sees, 3 minutit; 1 kuni 30): kui jaam saadab ilma, et programm oleks selle\n  sisse lülitanud, või kui serveris vajutatakse programmi PTT-d, ei saada klient need minutid. Serveris eemaldab\n  klõps PTT all oleval real blokeeringu. Vajab jaama, mis teatab CAT-i kaudu, kui saadab.\n- Ainult kuulamine: menüüs Seaded › Sidumine valib server igale kliendile «Tohib saata» või mitte. Kes\n  seob püsikoodiga, alustab ainult kuulamisega (valik vaikimisi sees).
+simmetrico (porte 	sümmeetriline (pordid 
+SINTONIA CON LA ROTELLA\nMouse su una cifra della QRG (VFO A o VFO B) e rotella: quella cifra sale o scende di uno, con riporto sulle\ncifre a sinistra (sulle centinaia di Hz un passo = 100 Hz, sui kHz = 1 kHz…). La radio riceve la frequenza\nmentre giri; il numero mostrato è quello scelto finché la radio non conferma.	HÄÄLESTAMINE RATTAGA\nHiir sageduse numbril (VFO A või VFO B) ja ratas: see number läheb ühe võrra üles või alla, ülekandega\nvasakpoolsetele numbritele (sadadel Hz üks samm = 100 Hz, kHz-del = 1 kHz…). Jaam saab sageduse\nkeeramise ajal; näidatud number on valitud, kuni jaam kinnitab.
+SkyRoof chiara	SkyRoof hele
+SkyRoof classica	SkyRoof klassikaline
+SkyRoof fuoco	SkyRoof tuli
+SkyRoof spettro	SkyRoof spekter
+SkyRoof verde	SkyRoof roheline
+SkyRoof viola	SkyRoof violetne
+Soglia	Lävi
+Soglie e attivazione: Impostazioni › Radio (server) › Protezione ROS. Ogni blocco è scritto in sessioni.log.	Läved ja aktiveerimine: Seaded › Jaam (server) › SWR-kaitse. Iga blokeering kirjutatakse faili sessioni.log.
+solo ascolto	ainult kuulamine
+Sopra la soglia di avviso la barra del ROS lampeggia; sopra la soglia di blocco, per due letture di fila, il PTT si toglie, i messaggi e il CW si fermano e la trasmissione resta bloccata finché l'operatore non la sblocca dalla finestra che compare sul client (e qui).	Üle hoiatusläve vilgub SWR-riba; üle blokeerimisläve vabaneb PTT kahel järjestikusel lugemisel, sõnumid ja CW peatuvad ning saatmine jääb blokeerituks, kuni operaator selle kliendis (ja siin) ilmuvas aknas lukust vabastab.
+spento	väljas
+spento (Impostazioni › Panadapter)	väljas (Seaded › Panadapter)
+spento nelle Impostazioni	seadetes välja lülitatud
+SPLIT\nVFO B = VFO A + offset, da −50 a +50 kHz; passo 1 kHz in fonia, 0,1 kHz in CW.	SPLIT\nVFO B = VFO A + nihe, −50 kuni +50 kHz; samm 1 kHz kõnes, 0,1 kHz CW-s.
+SPLIT attivo · RX su VFO A, TX su VFO B	SPLIT sees · RX VFO A-l, TX VFO B-l
+Squelch vocale	Kõne müravaigisti
+Squelch vocale in SSB, AM e FM: apre solo con la voce, non con portanti o scariche	Kõne müravaigisti SSB-s, AM-is ja FM-is: avaneb ainult kõne peale, mitte kandesageduse või müra peale
+statistiche audio: pacchetti ricevuti 	helistatistika: saadud paketid 
+Stato	Olek
+stato sconosciuto	tundmatu olek
+STAZIONE	JAAM
+stessa porta per PTT e CW: CW su 	sama port PTT ja CW jaoks: CW pordil 
+Sto cercando il router: attendi qualche secondo.	Otsin ruuterit: oota mõni sekund.
+STRUMENTI	MÕÕDIKUD
+Strumento ALC	ALC mõõdik
+Su di un passo	Üks samm üles
+Su Windows serve una coppia di porte virtuali com0com (per esempio COM10 e COM11): qui scegli una delle due, nel programma di log l'altra come porta del WinKeyer.	Windowsis on vaja com0com virtuaalportide paari (näiteks COM10 ja COM11): vali üks siin ja teine logiprogrammis WinKeyeri pordiks.
+Sul server (comune a tutti i client)	Serveris (kõigile klientidele ühine)
+Tasti globali non disponibili senza X11 (Wayland)	Globaalsed kiirklahvid pole ilma X11-ta (Wayland) saadaval
+Tasti globali non disponibili: 	Globaalsed kiirklahvid pole saadaval: 
+tasto CW manuale	käsitsi CW võti
+Tasto CW manuale: sul server imposta l'invio CW su una linea DTR o RTS	Käsitsi CW võti: seadista CW saatmine serveris DTR- või RTS-liinile
+TASTO CW USB E MIDI	USB JA MIDI CW VÕTI
+TASTO CW USB E MIDI (client, dalla 0.3.6)\nImpostazioni › Tasto CW USB e MIDI. Modo tastiera (VBand, Vail e simili): Ctrl sinistro = punto, Ctrl destro =\nlinea. Manipolatore iambico modo A o B, oppure tasto verticale; velocità 5-60 WPM, scambio punto/linea, tono di\nascolto sul PC al pitch CW. MIDI (Vail in modo MIDI, TinyMIDI): Do = verticale, Do# = punto, Re = linea; Windows\ne Linux (gruppo «audio»), non sul Mac. Il manipolatore è sul client e manda i tempi del tasto al server, che li\nripete con il ritardo fisso del tasto CW. Nella pagina web: Impostazioni › Tasto CW (tastiera; MIDI con Chrome/Edge).	USB JA MIDI CW VÕTI (klient, alates 0.3.6)\nSeaded › USB ja MIDI CW võti. Klaviatuurirežiim (VBand, Vail ja sarnased): vasak Ctrl = punkt, parem Ctrl =\nkriips. Jaambiline võti režiim A või B või sirgvõti; kiirus 5-60 WPM, punkti/kriipsu vahetus, kuulamis-\ntoon arvutis CW-tooni kõrgusel. MIDI (Vail MIDI-režiimis, TinyMIDI): C = sirge, C# = punkt, D = kriips; Windows\nja Linux (grupp «audio»), mitte Macis. Võti on kliendis ja saadab manipuleerimise ajad serverile, mis\nkordab neid CW võtme fikseeritud viivitusega. Veebilehel: Seaded › CW võti (klaviatuur; MIDI Chrome'i/Edge'iga).
+Tasto MIDI (Vail in modo MIDI, TinyMIDI): nota Do = verticale, Do# = punto, Re = linea	MIDI võti (Vail MIDI-režiimis, TinyMIDI): noot C = sirge, C# = punkt, D = kriips
+Tasto MIDI non disponibile: 	MIDI võti pole saadaval: 
+Tasto su linea DTR	Võti DTR-liinil
+Tasto su linea RTS	Võti RTS-liinil
+tasto su porta seriale	võti jadapordil
+Tasto USB in modo tastiera (VBand, Vail): Ctrl sinistro = punto, Ctrl destro = linea	USB võti klaviatuurirežiimis (VBand, Vail): vasak Ctrl = punkt, parem Ctrl = kriips
+Tasto verticale	Sirgvõti
+Tavolozze di SkyRoof (VE3NEA) o quella originale; valgono anche per il panadapter.	SkyRoofi (VE3NEA) paletid või originaal; need kehtivad ka panadapterile.
+TCI (ExpertSDR, Thetis e altri SDR)	TCI (ExpertSDR, Thetis ja muud SDR-id)
+TCI non collegato	TCI pole ühendatud
+TCI · audio della radio	TCI · jaama heli
+TCI · flusso IQ	TCI · IQ-voog
+TCI: collegamento in corso	TCI: ühendun
+Tempo massimo (da 30 a 600 s): conta le trasmissioni comandate dal programma (PTT, messaggi, tasto CW su linea seriale, programmi digitali); allo scadere il PTT si toglie e resta tolto finché l'operatore non lo rilascia. Precedenza: se la radio trasmette senza che il programma l'abbia comandata (microfono o PTT della radio), o se si preme il PTT di questo programma sul server, la trasmissione del client si blocca per i minuti scelti (da 1 a 30); funziona con le radio che dicono via CAT quando sono in trasmissione. Il blocco si toglie prima con un clic sulla riga sotto il PTT.	Maksimaalne aeg (30 kuni 600 s): loeb programmi sisse lülitatud saateid (PTT, sõnumid, CW võti jadaliinil, digiprogrammid); kui see lõpeb, vabaneb PTT ja jääb vabastatuks, kuni operaator vabastab. Eelisõigus: kui jaam saadab ilma, et programm oleks selle sisse lülitanud (jaama mikrofon või PTT), või kui serveris vajutatakse selle programmi PTT-d, blokeeritakse kliendi saade valitud minutiteks (1 kuni 30); töötab jaamadega, mis teatavad CAT-i kaudu, kui saadavad. Blokeering eemaldatakse varem klõpsuga PTT all oleval real.
+Tempo massimo di trasmissione (	Maksimaalne saateaeg (
+Tempo massimo di trasmissione raggiunto: rilascia il PTT per trasmettere di nuovo.	Maksimaalne saateaeg saavutatud: vabasta PTT, et uuesti saata.
+Tempo massimo di trasmissione, blocco dei cambi di frequenza in trasmissione, precedenza a chi è alla radio e solo ascolto si impostano sul server: valgono per tutti i client.	Maksimaalne saateaeg, sagedusmuutuste blokeering saatmise ajal, eelisõigus jaama juures olijale ja ainult kuulamine seadistatakse serveris: need kehtivad kõigile klientidele.
+Tempo massimo di una trasmissione	Saate maksimaalne aeg
+tentativo 	katset 
+tenuta dello squelch	müravaigisti hoideaeg
+Testo da trasmettere	Saadetav tekst
+Togli accesso	Eemalda juurdepääs
+Togli dall'elenco	Eemalda loendist
+Togli il mute da solo	Eemalda vaigistus ise
+Togli mute	Eemalda vaigistus
+Toglie i blocchi del firewall di Windows per questo programma (anche quelli creati premendo «Annulla» alla prima richiesta di Windows) e consente le connessioni in arrivo su tutte le reti. Chiede la conferma di amministratore.	Eemaldab selle programmi Windowsi tulemüüri blokeeringud (ka need, mis tekkisid Windowsi esimesele küsimusele «Tühista» vajutades) ja lubab sissetulevaid ühendusi kõigis võrkudes. Küsib administraatori kinnitust.
+Tolgo il blocco della trasmissione remota? Il client potrà trasmettere subito.	Eemaldada kaugsaatmise blokeering? Klient saab kohe saata.
+Tolgo l'accesso a «	Eemaldan juurdepääsu «
+Tolgo «	Eemaldan «
+Tono di ascolto qui (al pitch CW del programma)	Kuulamistoon siin (programmi CW-tooni kõrgusel)
+Trasmissione bloccata per ROS alto: testo CW non inviato	Saatmine blokeeritud kõrge SWR-i tõttu: CW-tekst saatmata
+Trasmissione bloccata: ROS 	Saatmine blokeeritud: SWR 
+trasmissione dalla radio	saade jaamast
+Trasmissione del client bloccata per 	Kliendi saade blokeeritud 
+Trasmissione non permessa: 	Saatmine pole lubatud: 
+Trasmissione sbloccata.	Saatmine lukust vabastatud.
+Trasmissione sbloccata: controlla antenna e cavi prima di trasmettere	Saatmine lukust vabastatud: kontrolli enne saatmist antenni ja kaableid
+Troppi codici sbagliati (	Liiga palju valesid koode (
+Troppi tentativi sbagliati: riprova tra qualche minuto.	Liiga palju valesid katseid: proovi mõne minuti pärast uuesti.
+Trovata su 	Leitud pordil 
+Trovati 	Leitud 
+trovato il router giusto con UPnP · IP esterno dichiarato: 	leidsin õige ruuteri UPnP-ga · teatatud väline IP: 
+Trovato un cavo virtuale: funziona in semi-duplex (ricezione e trasmissione si alternano sullo stesso cavo).	Leidsin ühe virtuaalkaabli: see töötab pooldupleksis (vastuvõtt ja saade vahelduvad samal kaablil).
+TX e RX su VFO A	TX ja RX VFO A-l
+TX · audio inviato	TX · saadetud heli
+TX · MESSAGGIO	TX · SÕNUM
+UDP bloccato o STUN non raggiungibile	UDP blokeeritud või STUN kättesaamatu
+ULTIMI QSO	VIIMASED QSO-D
+Un client in solo ascolto non può cambiare la protezione ROS.	Ainult kuulav klient ei saa SWR-kaitset muuta.
+Un client in solo ascolto non può chiedere lo scambio dei ruoli.	Ainult kuulav klient ei saa rollivahetust küsida.
+Un client in solo ascolto non può sbloccare la trasmissione.	Ainult kuulav klient ei saa saatmist lukust vabastada.
+UPnP attivo (	UPnP sees (
+UPnP attivo sul router (	UPnP ruuteris sees (
+UPnP da un apparecchio della rete (	UPnP võrgu seadmelt (
+UPNP E LED\nAll'avvio (server e client) una finestra dice se il router ha UPnP attivo e, se manca, la causa probabile e cosa\nfare. Il LED «UPnP» in alto è verde lampeggiante finché il router risponde (controllo ogni 60 s), rosso se manca,\ngrigio durante la ricerca. Clic sul LED per riaprire la finestra.	UPNP JA TULI\nKäivitusel (server ja klient) näitab aken, kas ruuteril on UPnP sees, ja kui puudub, tõenäolise põhjuse ja mida\nteha. Tuli «UPnP» üleval vilgub roheliselt, kuni ruuter vastab (kontroll iga 60 s), punaselt, kui puudub,\nhallilt otsingu ajal. Klõpsa tulel, et aken uuesti avada.
+UPnP era attivo ma il router ha smesso di rispondere.\n\n	UPnP oli sees, kuid ruuter lakkas vastamast.\n\n
+UPnP non disponibile · 	UPnP pole saadaval · 
+UPnP non disponibile: 	UPnP pole saadaval: 
+UPnP non risponde: provo NAT-PMP	UPnP ei vasta: proovin NAT-PMP-d
+UPnP non trovato sul router (	UPnP-d ruuteris ei leitud (
+UPnP non trovato sul router: clic per i dettagli	UPnP-d ruuteris ei leitud: klõpsa üksikasjade nägemiseks
+UPnP solo su un altro apparecchio della rete (	UPnP ainult muus võrgu seadmes (
+UPnP sul router: ricerca in corso	UPnP ruuteris: otsin
+UPnP: ricerca in corso	UPnP: otsin
+UPnP: tentativo 	UPnP: katse 
+Usa programmi digitali (WSJT-X, JTDX, JS8Call, fldigi…) con questo client	Kasuta selle kliendiga digiprogramme (WSJT-X, JTDX, JS8Call, fldigi…)
+Usa queste porte	Kasuta neid porte
+Usa un rigctld esterno già avviato	Kasuta juba töötavat välist rigctld-d
+Uscita: verso l'ingresso TX della radio	Väljund: jaama TX-sisendisse
+Utente	Kasutaja
+utente	kasutaja
+Vai	Mine
+Variabili: {MYCALL} mio nominativo · {CALL} corrispondente · {NR} numero progressivo · {RST} rapporto. Prova = ascolto in sidetone locale, senza trasmettere. In trasmissione il testo è inviato con il keyer interno della radio (send_morse).	Muutujad: {MYCALL} minu kutsung · {CALL} vastaskorrespondent · {NR} järjekorranumber · {RST} raport. Proovi = kuula kohaliku kuulamistooniga, ilma saatmata. Saatmisel saadetakse tekst jaama sisseehitatud manipulaatoriga (send_morse).
+Velocità	Kiirus
+velocità	kiirus
+Velocità RX	RX kiirus
+Velocità TX	TX kiirus
+Verde	Roheline
+verde	roheline
+verifico IPv4 / IPv6…	kontrollin IPv4 / IPv6…
+versione non supportata	versioon pole toetatud
+VERSIONI COMPATIBILI\nServer e client devono avere versioni dello stesso «protocollo». La versione di questo PC è nella finestra «Informazioni e licenze».\n  Versioni          Protocollo   Compatibili con\n  0.1.0 – 0.1.3     1            solo 0.1.x\n  0.2.0 – 0.2.8     2            tutte le 0.2.x\n  0.3.0 - 0.6.0     3            solo 0.3.x (numero a 10 cifre, codice fisso, più client, sicurezza TX, panadapter; 0.3.1 browser;\n                                 0.3.2 aggiornamenti automatici)\nDentro la serie 0.2 alcune funzioni servono su tutti e due i PC:\n  scelta delle schede audio del server dal client ......... 0.2.1 o successiva\n  server senza UPnP e collegamento sulla rete locale ...... 0.2.2 o successiva\n  scambio della versione e controllo automatico ........... 0.2.3 o successiva\n  porte in uscita del client comunicate al server ......... 0.2.4 o successiva\n  protezione ROS (avviso e blocco della trasmissione) ..... 0.2.4 o successiva\n  CAT e audio del server via TCI ......................... 0.2.5 sul server\n  ciclo delle porte anche nell'abbinamento ............... 0.2.7 su entrambi i PC\n  numero a 10 cifre ed elenco dei server sul client ....... 0.3.0 su entrambi i PC\n  più client sul server e codice fisso del server ......... 0.3.0 su entrambi i PC\n  sicurezza in trasmissione, comandi radio, panadapter .... 0.3.0 su entrambi i PC\n  accesso dal browser (pagina web HTTPS) .................. 0.3.1 sul server\n  aggiornamenti automatici ............................... 0.3.2 su ciascun PC (ognuno si aggiorna per sé)\nDalla 0.2.3 i due PC si scambiano la versione (sul broker MQTT durante l'abbinamento e all'inizio di ogni\ncollegamento). Se il protocollo è diverso l'abbinamento si ferma e compare una finestra; se l'altro PC è\npiù vecchio compare un avviso. La versione dell'altro PC si vede nella riga della sua rete.	ÜHILDUVAD VERSIOONID\nServeril ja kliendil peavad olema sama «protokolli» versioonid. Selle arvuti versioon on aknas «Teave ja litsentsid».\n  Versioonid        Protokoll    Ühildub\n  0.1.0 – 0.1.3     1            ainult 0.1.x\n  0.2.0 – 0.2.8     2            kõik 0.2.x\n  0.3.0 - 0.6.0     3            ainult 0.3.x (10-kohaline number, püsikood, mitu klienti, saateturvalisus, panadapter; 0.3.1 brauser;\n                                 0.3.2 automaatsed uuendused)\n0.2 seerias peavad mõned funktsioonid olema mõlemas arvutis:\n  serveri helikaartide valik kliendist .................. 0.2.1 või uuem\n  server ilma UPnP-ta ja ühendus kohtvõrgus ............. 0.2.2 või uuem\n  versioonivahetus ja automaatne kontroll ............... 0.2.3 või uuem\n  kliendi väljuvad pordid teatatud serverile ............ 0.2.4 või uuem\n  SWR-kaitse (hoiatus ja saateblokeering) ............... 0.2.4 või uuem\n  serveri CAT ja heli TCI kaudu ......................... 0.2.5 serveris\n  porditsükkel ka sidumisel ............................. 0.2.7 mõlemas arvutis\n  10-kohaline number ja serverite loend kliendis ........ 0.3.0 mõlemas arvutis\n  mitu klienti serveris ja püsikood ..................... 0.3.0 mõlemas arvutis\n  saateturvalisus, jaama käsud, panadapter .............. 0.3.0 mõlemas arvutis\n  juurdepääs brauseri kaudu (HTTPS-veebileht) ........... 0.3.1 serveris\n  automaatsed uuendused ................................. 0.3.2 igas arvutis (igaüks uuendab ennast)\nAlates 0.2.3 vahetavad kaks arvutit oma versioone (MQTT vahendaja kaudu sidumisel ja iga\nühenduse alguses). Kui protokoll erineb, sidumine peatub ja ilmub aken; kui teine arvuti on\nvanem, ilmub hoiatus. Teise arvuti versioon on näha tema võrgureal.
+Versioni non compatibili	Versioonid ei ühildu
+verso il programma: 	programmile: 
+Viola	Violetne
+viola	violetne
+virtuale	virtuaalne
+VOICE KEYER · 8 messaggi WAV	KÕNEMANIPULAATOR · 8 WAV-sõnumit
+Vol. ingr.	Hel. sisse
+Vol. usc.	Hel. välja
+VOX (nessun comando)	VOX (käsku pole)
+VOX (si accende solo con il pulsante «VOX» accanto al PTT del client, ed è spento a ogni avvio): soglia in dBFS sul microfono (più bassa = più sensibile, di solito tra -40 e -25) e tenuta in millisecondi dopo l'ultima parola. Serve la cuffia: con l'altoparlante il VOX si accenderebbe con l'audio della radio (il programma prova a riconoscerlo e lo ignora). Opus: banda dell'audio compresso in ciascun verso; 16 kbit/s va bene quasi sempre, 8 kbit/s per il telefono in giro, 24-32 per la musica dei net.	VOX (lülitub sisse ainult nupuga «VOX» kliendi PTT kõrval ja on igal käivitusel väljas): mikrofoni lävi dBFS-is (madalam = tundlikum, tavaliselt -40 kuni -25) ja hoideaeg millisekundites pärast viimast sõna. Vaja on kõrvaklappe: kõlariga lülituks VOX jaama heli peale (programm püüab seda tuvastada ja eirata). Opus: tihendatud heli ribalaius kummaski suunas; 16 kbit/s piisab peaaegu alati, 8 kbit/s telefonile liikvel, 24-32 muusikale ringides.
+VOX, SQUELCH VOCALE E REGISTRAZIONE	VOX, KÕNE MÜRAVAIGISTI JA SALVESTUS
+VOX: soglia	VOX: lävi
+Vuoi chiedere al peer di invertire i ruoli? Il server diventerà client e viceversa.	Kas paluda vastaspoolel rollid vahetada? Server saab kliendiks ja vastupidi.
+WEB porta 	WEB port 
+Windows nega l'accesso al microfono: sbloccalo in Impostazioni › Privacy › Microfono sul server.	Windows keelab juurdepääsu mikrofonile: luba see serveris menüüs Seaded › Privaatsus › Mikrofon.
+WinKeyer non avviato: 	WinKeyer ei käivitunud: 
+WINKEYER PER I PROGRAMMI DI LOG (CLIENT)	WINKEYER LOGIPROGRAMMIDELE (KLIENT)
+WinKeyer per i programmi di log (N1MM, DXLog, TR4W, Win-Test, QLog…): il CW che mandano parte dalla radio	WinKeyer logiprogrammidele (N1MM, DXLog, TR4W, Win-Test, QLog…): nende saadetav CW läheb välja jaamast
+«Aggiorna adesso» la installa e riavvia il programma.	«Uuenda kohe» paigaldab selle ja taaskäivitab programmi.
+«Porta al pitch» sposta il VFO A perché questo segnale cada sul pitch del decodificatore principale.	«Toonile» nihutab VFO A nii, et see signaal satub peadekoodri toonile.
+«virtuale» crea una porta seriale finta: nel programma di log indica come porta del WinKeyer il percorso «winkeyer» nella cartella delle impostazioni (	«virtuaalne» loob simuleeritud jadapordi: logiprogrammis määra WinKeyeri pordiks seadete kaustas olev tee «winkeyer» (
+»  · Esc interrompe	»  · Esc katkestab
+» dall'elenco e cancello la sua chiave? Per usarlo di nuovo servirà un nuovo numero di abbinamento.	» loendist ja kustutada tema võti? Uuesti kasutamiseks on vaja uut sidumisnumbrit.
+» e come PTT «CAT». Non serve la porta seriale. La password resta cifrata su questo PC.	» ja PTT-ks «CAT». Jadaporti pole vaja. Parool jääb selles arvutis krüptituks.
+» e mi collego a «	» ja ühendub «
+» non si legge: abbinalo di nuovo.	» on loetamatu: seo see uuesti.
+», uscita «	», väljund «
+»? Cancello la sua chiave: non potrà più collegarsi	»? Kustutan tema võtme: ta ei saa enam ühenduda
+È disponibile IP-TRX-CTRL 	Saadaval: IP-TRX-CTRL 
+■ Ferma	■ Peata
+▶ inviato · ◀ ricevuto	▶ saadetud · ◀ vastu võetud
+● Registra	● Salvesta
+Lingua dell'interfaccia. Le scritte non ancora tradotte si vedono in inglese (in italiano per l'inglese). Cambia al riavvio del programma.	Liidese keel. Veel tõlkimata tekstid kuvatakse inglise keeles. Muudatus jõustub programmi taaskäivitamisel.
+Ingr.	Sisse
+Porta 	Port 
+Motivo: 	Põhjus: 
+Stato: 	Olek: 
+Nominativo: 	Kutsung: 
+Memoria: 	Mälu: 

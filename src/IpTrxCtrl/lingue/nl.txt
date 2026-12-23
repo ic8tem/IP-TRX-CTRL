@@ -1,0 +1,1133 @@
+# IP-TRX-CTRL - Nederlands (nl) translation of the user interface. UTF-8. Same method as YA-NEC.
+# One entry per line: <Italian key><TAB><translation>. Keys are listed in chiavi.txt (same folder).
+# In both columns the two characters \n mean a line break. Keep the placeholders {MYCALL}, {CALL}, {NR}, {RST}.
+# Keys that start or end with a space or punctuation are pieces of longer sentences: keep those spaces.
+# Lines starting with # are comments. Missing entries are shown in English.
+\n\nIn alternativa: attivare UPnP sul router principale, mettere in DMZ il PC 	\n\nAlternatief: UPnP inschakelen op de hoofdrouter, deze pc in de DMZ zetten 
+\n\nPorte da aprire sul router principale verso questo PC (	\n\nPoorten om op de hoofdrouter naar deze pc door te sturen (
+\n\nQueste porte cambiano a ogni avvio: per inoltrarle a mano scegline due fisse in Impostazioni › PORTE APERTE SUL ROUTER.	\n\nDeze poorten veranderen bij elke start: om ze met de hand door te sturen, kies twee vaste in Instellingen › POORTEN GEOPEND OP DE ROUTER.
+\n\nSono le porte che hai scelto: controlla che l'inoltro sul router punti a questo PC.	\n\nDit zijn de poorten die je hebt gekozen: controleer of het doorsturen op de router naar deze pc wijst.
+\nIP pubblico 	\nPubliek IP 
+\nRete di questo PC: 	\nNetwerk van deze pc: 
+  (si gestisce nelle Impostazioni)	  (beheerd in de Instellingen)
+  HELLO cifrato	  versleutelde HELLO
+  · in coda: 	  · in de wachtrij: 
+ (aperte anche con UPnP)	 (ook geopend met UPnP)
+ (atteso: il server ha verificato che da internet non si entra)	 (verwacht: de server heeft gecontroleerd dat er vanaf internet niemand binnenkomt)
+ (funziona con DMZ, inoltro manuale sul router o sulla stessa rete locale)	 (werkt met DMZ, handmatig doorsturen op de router of op hetzelfde lokale netwerk)
+ (inoltro manuale sul router)	 (handmatig doorsturen op de router)
+ (molti router non permettono di rientrare dal proprio IP pubblico)	 (veel routers laten niet toe via het eigen publieke IP terug binnen te komen)
+ (normale se questo PC non è sulla rete di casa del server)	 (normaal als deze pc niet op het thuisnetwerk van de server zit)
+ (pedale / tasto) non apribile: 	 (pedaal / sleutel) kan niet worden geopend: 
+ (porta del PC 	 (poort van de pc 
+ (prima 	 (eerder 
+ (protocollo 	 (protocol 
+ (questa è la 	 (dit is de 
+ (serve DMZ o inoltro manuale)	 (DMZ of handmatig doorsturen nodig)
+ (soglia di blocco 	 (blokkeerdrempel 
+ (sorgente 	 (bron 
+ (spesso è l'IP condiviso dell'operatore, CGNAT).	 (vaak het gedeelde IP van de provider, CGNAT).
+ (tentativo 	 (poging 
+ (una porta nuova per lato a ogni giro)…	 (elke ronde een nieuwe poort aan elke kant)…
+ (vale in rete locale, con DMZ o inoltro manuale)	 (geldt op het lokale netwerk, met DMZ of handmatig doorsturen)
+ (vale in rete locale, con DMZ o inoltro manuale; da fuori serve il collegamento inverso)	 (geldt op het lokale netwerk, met DMZ of handmatig doorsturen; van buitenaf is de omgekeerde verbinding nodig)
+ aperta sul router	 open op de router
+ aperta sul router con 	 open op de router met 
+ aperta sul router verso la porta 	 open op de router naar poort 
+ broker ok	 broker OK
+ broker. Impronta del certificato: 	 broker. Vingerafdruk van het certificaat: 
+ caratteri, come nel menu della radio (Icom Network User 16, Kenwood KNS 32).	 tekens, zoals in het menu van de radio (Icom Network User 16, Kenwood KNS 32).
+ CAT tramite rigctld con il modello Hamlib scelto sopra (vuoto: quello della radio riconosciuta). Salva, riapri le Impostazioni e come scheda audio del server scegli «	 CAT via rigctld met het hierboven gekozen Hamlib-model (leeg: dat van de herkende radio). Sla op, open de Instellingen opnieuw en kies als geluidskaart van de server «
+ cavi virtuali: usa un cavo per direzione.	 virtuele kabels: gebruik één kabel per richting.
+ chiede di invertire i ruoli. Accetti?	 vraagt om de rollen te wisselen. Akkoord?
+ chiusa sul router	 dicht op de router
+ cifre, o 	 cijfers, of 
+ client abbinati	 gekoppelde clients
+ collegato	 verbonden
+ collegato con TLS (certificato verificato)	 verbonden met TLS (certificaat gecontroleerd)
+ collegato, attendo lo stato della radio	 verbonden, wacht op de status van de radio
+ con 	 met 
+ con il protocollo UDP di WSJT-X (GridTracker, JTAlert, Log4OM, N1MM…). Si cambia in Impostazioni › REGISTRO DEI QSO.	 met het UDP-protocol van WSJT-X (GridTracker, JTAlert, Log4OM, N1MM…). Wijzigen in Instellingen › QSO-LOGBOEK.
+ con passo 	 met stap 
+ dal server (sparisce per tutti i client)?	 van de server (verdwijnt voor alle clients)?
+ del client	 van de client
+ del PC	 van de pc
+ del server precedente, salto	 van de vorige server, overgeslagen
+ diverso da quello visto da internet: CGNAT o doppio NAT	 anders dan het IP dat vanaf internet wordt gezien: CGNAT of dubbele NAT
+ e altri 	 en andere 
+ e fermato messaggi WAV e CW: la radio non trasmette finché non sblocchi.\n\n	 en WAV-berichten en CW gestopt: de radio zendt niet tot je ontgrendelt.\n\n
+ e viene scollegato subito	 en wordt meteen losgekoppeld
+ giri né il server né il client hanno aperto una porta raggiungibile	 rondes heeft noch de server noch de client een bereikbare poort geopend
+ Hz, ricampionato a 	 Hz, herbemonsterd naar 
+ Il CAT passa da rigctld con il modello Hamlib della radio (scelto qui o riconosciuto dall'indirizzo CI-V), l'audio della radio arriva al microfono e all'altoparlante di questo PC, PTT e CW via CAT, panadapter dallo scopio della radio. La password resta cifrata su questo PC.	 CAT loopt via rigctld met het Hamlib-model van de radio (hier gekozen of herkend aan het CI-V-adres), het geluid van de radio komt naar de microfoon en luidspreker van deze pc, PTT en CW via CAT, panadapter uit de scope van de radio. Het wachtwoord blijft versleuteld op deze pc.
+ in 10 minuti, ultimo: 	 in 10 minuten, laatste: 
+ in rete (	 in het netwerk (
+ in uso	 in gebruik
+ kHz (torna all'ultima frequenza usata sulla banda)	 kHz (gaat terug naar de laatst gebruikte frequentie op de band)
+ NON aperta sul router	 NIET open op de router
+ non apribile o chiusa: 	 kan niet worden geopend of is dicht: 
+ non apribile: 	 kan niet worden geopend: 
+ non raggiungibile da internet: provo la successiva	 niet bereikbaar vanaf internet: ik probeer de volgende
+ non raggiungibile: 	 niet bereikbaar: 
+ non riuscita: 	 mislukt: 
+ non riuscito: 	 mislukt: 
+ non è raggiungibile da internet; la tengo per la rete locale	 is niet bereikbaar vanaf internet; ik houd hem voor het lokale netwerk
+ occupata (	 bezet (
+ per il codice fisso del server.	 voor de vaste code van de server.
+ perso dopo 12 tentativi	 verloren na 12 pogingen
+ programma/i collegato/i	 programma('s) verbonden
+ pronta	 klaar
+ QSO. Il file ADIF va bene per LoTW (TQSL), QRZ, Club Log e gli altri programmi di log.	 QSO's. Het ADIF-bestand is geschikt voor LoTW (TQSL), QRZ, Club Log en de andere logprogramma's.
+ Ricorda di aggiornare anche l'altro PC.	 Vergeet niet ook de andere pc bij te werken.
+ rifiutata dal router (	 geweigerd door de router (
+ s): ho tolto il PTT. Rilascialo e premilo di nuovo per trasmettere ancora.	 s): ik heb de PTT losgelaten. Laat hem los en druk opnieuw om weer te zenden.
+ sulla porta del CAT: lo comanda rigctld	 op de CAT-poort: rigctld bestuurt hem
+ tasti già usati da altri programmi	 toetsen al gebruikt door andere programma's
+ tasti non registrati	 toetsen niet geregistreerd
+ TCP (controllo)	 TCP (besturing)
+ TCP (controllo)\n• 	 TCP (besturing)\n• 
+ TCP e UDP (audio)	 TCP en UDP (audio)
+ tentativi	 pogingen
+ usa la 	 gebruikt de 
+ usa la versione 	 gebruikt versie 
+ usa una versione precedente alla 0.2.3: funziona, ma non dice la sua versione. 	 gebruikt een versie ouder dan 0.2.3: werkt, maar meldt zijn versie niet. 
+ · abbinato il 	 · gekoppeld op 
+ · aperte con PCP	 · geopend met PCP
+ · ascoltano 	 · luisteren mee: 
+ · audio cifrato AES-256	 · AES-256 versleuteld geluid
+ · audio LPCM 16 bit a 	 · LPCM-geluid 16 bit op 
+ · client del server di 	 · client van de server van 
+ · client diretto alla radio 	 · directe client naar de radio 
+ · Codice di accesso: 	 · Toegangscode: 
+ · coincide	 · komt overeen
+ · COLLEGAMENTO DIRETTO	 · DIRECTE VERBINDING
+ · collegamento diretto	 · directe verbinding
+ · collegamento inverso sulla porta 	 · omgekeerde verbinding op poort 
+ · collegamento inverso sulle porte del client 	 · omgekeerde verbinding op de poorten van de client 
+ · COLLEGATO ORA	 · NU VERBONDEN
+ · compatibili	 · compatibel
+ · controllato ogni 60 s	 · elke 60 s gecontroleerd
+ · da internet NON raggiungibili: controlla l'inoltro sul router verso 	 · NIET bereikbaar vanaf internet: controleer het doorsturen op de router naar 
+ · dal programma: 	 · vanuit het programma: 
+ · dalla sua rete escono solo le porte 	 · uit zijn netwerk gaan alleen deze poorten naar buiten: 
+ · Esc interrompe	 · Esc onderbreekt
+ · frequenze RX 	 · RX-frequenties 
+ · in ascolto: 	 · luistert op: 
+ · IN USO	 · IN GEBRUIK
+ · indirizzo 	 · adres 
+ · IP esterno 	 · extern IP 
+ · IP esterno dichiarato dal router: 	 · door de router gemeld extern IP: 
+ · la sua rete fa uscire solo le porte 	 · zijn netwerk laat alleen deze poorten naar buiten: 
+ · le comunico al broker MQTT	 · ik meld ze aan de MQTT-broker
+ · massimo 	 · maximaal 
+ · modello non riconosciuto	 · model niet herkend
+ · NON coincide con quello del router: probabile CGNAT o doppio NAT	 · komt NIET overeen met dat van de router: waarschijnlijk CGNAT of dubbele NAT
+ · offset: passo 	 · verschuiving: stap 
+ · PCP non riuscito: firewall IPv6 da aprire a mano	 · PCP mislukt: IPv6-firewall met de hand openen
+ · porte 	 · poorten 
+ · porte NON raggiungibili da internet	 · poorten NIET bereikbaar vanaf internet
+ · profilo 	 · profiel 
+ · QSO iniziato alle 	 · QSO begonnen om 
+ · raggiungibili da internet	 · bereikbaar vanaf internet
+ · rete locale 	 · lokaal netwerk 
+ · server: la radio è collegata qui · audio cifrato AES-256	 · server: de radio is hier aangesloten · AES-256 versleuteld geluid
+ · SOLO ASCOLTO	 · ALLEEN LUISTEREN
+ · tu sei in solo ascolto	 · je luistert alleen
+ · uguale a quello del server: siete sulla stessa rete, provo prima la rete locale	 · gelijk aan dat van de server: jullie zitten op hetzelfde netwerk, ik probeer eerst het lokale netwerk
+ · ultimo uso 	 · laatst gebruikt 
+ · verifica da internet: 	 · controle vanaf internet: 
+ · versione 	 · versie 
+ è aperta sul router ma non è raggiungibile da internet: la chiudo e ne provo un'altra (	 staat open op de router maar is niet bereikbaar vanaf internet: ik sluit hem en probeer een andere (
+ è chiusa)	 is dicht)
+ è pronta: si installa da sola e il programma si riavvia appena finisce la sessione.	 is klaar: wordt vanzelf geïnstalleerd en het programma start opnieuw zodra de sessie eindigt.
+ è raggiungibile da internet	 is bereikbaar vanaf internet
+ è raggiungibile: ora è la porta di controllo del server (la 	 is bereikbaar: is nu de besturingspoort van de server (de 
+ → il PC server scarta le connessioni: quasi certamente il firewall di Windows sul server (Impostazioni › Rete › «Consenti nel firewall»)	 → de server-pc weigert de verbindingen: vrijwel zeker de Windows-firewall op de server (Instellingen › Netwerk › «Toestaan in de firewall»)
+(file assente)\n	(bestand ontbreekt)\n
+(nessuna radio)	(geen radio)
+(nessuna)	(geen)
+(non leggibile: 	(onleesbaar: 
+(protezione disattivata 	(bescherming uit 
+(stessa porta del CAT)	(zelfde poort als CAT)
+(stessa porta del PTT)	(zelfde poort als PTT)
+(… solo l'ultima parte: 	(… alleen het laatste deel: 
+) al tentativo 	) bij poging 
+) non è scrivibile con il tuo utente: installa la versione nuova a mano	) is niet schrijfbaar voor je gebruiker: installeer de nieuwe versie met de hand
+) · Ctrl+Alt+F1..F8 da altri programmi · Esc interrompe	) · Ctrl+Alt+F1..F8 vanuit andere programma's · Esc onderbreekt
+) · IP esterno 	) · extern IP 
+) · le comunico al broker MQTT	) · ik meld ze aan de MQTT-broker
+) · senza server	) · zonder server
+), non dal router principale: non lo considero	), niet van de hoofdrouter: ik negeer hem
+), non il router che porta a internet: le porte aperte lì non arrivano da fuori. Cerco un altro router UPnP…	), niet de router naar internet: daar geopende poorten komen van buiten niet aan. Ik zoek een andere UPnP-router…
+), non sul router principale	), niet op de hoofdrouter
+), questo PC la 	), deze pc de 
+): abbinamenti e accessi dal browser sospesi per 15 minuti. I client già abbinati si collegano normalmente.	): koppelen en toegang via de browser 15 minuten geschorst. Al gekoppelde clients verbinden normaal.
+): chiudi ARCP-890 o un altro programma KNS; il CAT funziona, l'audio no	): sluit ARCP-890 of een ander KNS-programma; CAT werkt, audio niet
+): chiudi l'altro programma TCI o cambia porta	): sluit het andere TCI-programma of wijzig de poort
+): chiudi l'altro rigctld o cambia porta	): sluit de andere rigctld of wijzig de poort
+): la trasmissione remota è bloccata per 	): zenden op afstand is geblokkeerd voor 
+): le chiedo al router come porte esterne	): ik vraag ze aan de router als externe poorten
+): nessuna risposta	): geen antwoord
+): restano quelle di prima.	): de vorige blijven.
+): se è una VPN, spegnila e riavvia il programma.	): als het een VPN is, zet hem uit en start het programma opnieuw.
+): visto come 	): gezien als 
+, audio TCP e UDP 	, audio TCP en UDP 
+, audio TCP/UDP 	, audio TCP/UDP 
+, audio UDP 	, audio UDP 
+, da −50 a +50 kHz, rotella del mouse = un passo	, van −50 tot +50 kHz, muiswiel = één stap
+, di altre sessioni 	, van andere sessies 
+, doppioni 	, dubbele 
+, identificativo 	, identificatie 
+, in ritardo 	, te laat 
+, internet non raggiungibile)	, internet niet bereikbaar)
+, inviati 	, verzonden 
+, oppure attivare UPnP sul router del client (allora apre le porte il client).\n\nDalla stessa rete locale il collegamento funziona comunque.	, of UPnP inschakelen op de router van de client (dan opent de client de poorten).\n\nVanaf hetzelfde lokale netwerk werkt de verbinding toch.
+, pronto 	, klaar 
+, PTT spostato su 	, PTT verplaatst naar 
+, verso questo PC 	, naar deze pc 
+. Attiva l'UPnP sul router principale (di solito 192.168.1.1 o 192.168.0.1), oppure scegli due porte in Impostazioni › PORTE APERTE SUL ROUTER e inoltrale a mano	. Schakel UPnP in op de hoofdrouter (meestal 192.168.1.1 of 192.168.0.1), of kies twee poorten in Instellingen › POORTEN GEOPEND OP DE ROUTER en stuur ze met de hand door
+. Clic sulla barra del ROS per sbloccare.	. Klik op de SWR-balk om te ontgrendelen.
+. Indirizzi: 	. Adressen: 
+. Per farlo rientrare servirà un nuovo abbinamento.	. Om hem weer binnen te laten is een nieuwe koppeling nodig.
+. Pubblicati su 	. Gepubliceerd op 
+. Quando si scollega, il primo che si ricollega prende la radio.	. Wanneer hij de verbinding verbreekt, neemt de eerste die opnieuw verbindt de radio over.
+. Riprovo da solo tra 30 secondi.	. Ik probeer het over 30 seconden zelf opnieuw.
+. Riprovo più tardi, oppure scaricalo dalla pagina.	. Ik probeer het later opnieuw, of download hem van de pagina.
+. Scaricala dalla pagina delle release.	. Download hem van de releasepagina.
+. Tabella delle versioni compatibili: Aiuto › Versioni compatibili.	. Tabel van compatibele versies: Help › Compatibele versies.
+/2 senza risposta, riprovo	/2 zonder antwoord, nieuwe poging
+/3: router non trovato (	/3: router niet gevonden (
+0,1 kHz in CW	0,1 kHz in CW
+0.2.2 o precedente	0.2.2 of ouder
+1 kHz in fonia	1 kHz in fonie
+: aggiunto ai candidati	: aan de kandidaten toegevoegd
+: avvio…	: starten…
+: c'è un operatore alla radio. Clic qui per togliere il blocco.	: er is een operator bij de radio. Klik hier om de blokkering op te heffen.
+: chiusura non riuscita (	: sluiten mislukt (
+: doppio NAT (davanti c'è un altro router)	: dubbele NAT (er staat nog een router voor)
+: funziona, ma mancano alcune funzioni nuove. Conviene aggiornarlo alla 	: werkt, maar een paar nieuwe functies ontbreken. Beter bijwerken naar 
+: già usata da un altro programma di questo PC, torno alle porte automatiche	: al gebruikt door een ander programma op deze pc, terug naar automatische poorten
+: il programma può aprire da solo le porte. IP esterno dichiarato dal router: 	: het programma kan de poorten zelf openen. Door de router gemeld extern IP: 
+: il router non apre porte, uso la porta del PC 	: de router opent geen poorten, ik gebruik de poort van de pc 
+: il router non risponde	: de router antwoordt niet
+: il router rifiuta tutte le porte	: de router weigert alle poorten
+: IP condiviso dell'operatore (CGNAT)	: gedeeld IP van de provider (CGNAT)
+: la porta 	: poort 
+: macro vuota (usa il pulsante Macro…)	: lege macro (gebruik de knop Macro…)
+: nessun dato della cascata (controlla porta, velocità, indirizzo e che la porta sia impostata come CI-V)	: geen watervalgegevens (controleer poort, snelheid, adres en of de poort als CI-V is ingesteld)
+: nessun dato della cascata, la riaccendo	: geen watervalgegevens, ik zet hem weer aan
+: nessun file assegnato (usa il pulsante File WAV…)	: geen bestand toegewezen (gebruik de knop WAV-bestanden…)
+: nessun router UPnP, porta non aperta	: geen UPnP-router, poort niet geopend
+: nessuna in questo momento. Scegli due porte qui sopra (per esempio 47001 e 47002) e inoltrale sul router verso 	: op dit moment geen. Kies hierboven twee poorten (bijvoorbeeld 47001 en 47002) en stuur ze op de router door naar 
+: nessuna porta aperta dopo 	: geen poort geopend na 
+: nome non risolto	: naam niet opgelost
+: non disponibile con questa radio (o non ancora letto)	: niet beschikbaar met deze radio (of nog niet gelezen)
+: panadapter in rete non ancora disponibile	: netwerk-panadapter nog niet beschikbaar
+: porta 	: poort 
+: porta esterna 	: externe poort 
+: porta TCP 	: TCP-poort 
+: porta UDP 	: UDP-poort 
+: propongo le mie porte	: ik stel mijn poorten voor
+: provo con 	: ik probeer 
+: provo una sola porta (le altre sarebbero bloccate allo stesso modo)	: ik probeer één poort (de andere zouden op dezelfde manier geblokkeerd zijn)
+: riconosciuta come 	: herkend als 
+: rilascia il PTT e riprova.	: laat de PTT los en probeer opnieuw.
+: ripetitore o nodo mesh in modo router, decoder, router in cascata), 	: repeater of mesh-knooppunt in routermodus, decoder, routers in cascade), 
+: ripetitore, nodo mesh, decoder o router in cascata), quindi le porte non sono state aperte sul router giusto.	: repeater, mesh-knooppunt, decoder of router in cascade), dus de poorten zijn niet op de juiste router geopend.
+: riprovo le porte	: ik probeer de poorten opnieuw
+: router senza UPnP, provo la porta locale 	: router zonder UPnP, ik probeer de lokale poort 
+: router senza UPnP, uso la porta del PC 	: router zonder UPnP, ik gebruik de poort van de pc 
+: se il client non entra, si passa al ciclo delle porte con il collegamento inverso	: komt de client niet binnen, dan volgt de poortcyclus met de omgekeerde verbinding
+: serve UPnP, DMZ o un inoltro manuale sul router di questo PC, oppure i due PC sulla stessa rete	: UPnP, DMZ of handmatig doorsturen op de router van deze pc is nodig, of beide pc's op hetzelfde netwerk
+: stesso indirizzo 	: zelfde adres 
+; le porte IPv6 vanno aperte a mano nel router (firewall IPv6)	; IPv6-poorten moeten met de hand in de router worden geopend (IPv6-firewall)
+a cono (mappatura stabile)	cone (stabiele toewijzing)
+Abbina	Koppelen
+Abbina un altro server	Nog een server koppelen
+Abbina un altro server; quelli già abbinati restano nell'elenco	Nog een server koppelen; de al gekoppelde blijven in de lijst
+Abbina un nuovo client	Een nieuwe client koppelen
+Abbinamento	Koppeling
+ABBINAMENTO (una sola volta per server)\nIl server mostra un NUMERO DI 10 CIFRE (es. 482 913 0571), valido 10 minuti e una sola volta: il client lo scrive\ne preme «Abbina». Il numero non contiene l'indirizzo del server: il client lo riceve cifrato (AES-256-GCM) dal\nbroker MQTT, quindi per abbinare serve almeno un broker raggiungibile. Il calcolo della chiave dal numero è\nvolutamente lento (qualche secondo sul client) e cambia ogni 10 minuti: provare tutti i numeri non serve.\nLa finestra mostra il dialogo con i broker MQTT e con il server: ▶ inviato, ◀ ricevuto, ✗ errore, ✓ completato.\n«Copia registro» mette il testo negli appunti.\nSERVER ABBINATI (client): ogni server abbinato resta in un elenco con la sua chiave. Nel riquadro del server della\nfinestra principale si sceglie a quale collegarsi (uno solo per volta: scegliendone un altro il collegamento in\ncorso si chiude); «Abbina nuovo…» aggiunge un server. In Impostazioni › Abbinamento si rinomina o si toglie un\nserver.\nCLIENT ABBINATI (server): anche il server tiene un elenco di client, ognuno con la sua chiave; un abbinamento nuovo\nnon toglie gli altri. Si collega un client per volta: un secondo client trova «server occupato» con il nominativo\ndi chi opera e riprova da solo ogni 30 secondi. In Impostazioni › Abbinamento si rinomina un client o gli si\ntoglie l'accesso (chiave cancellata, scollegato subito se è collegato).\nCODICE FISSO DEL SERVER: opzione delle Impostazioni (disattivata all'installazione). Un codice di 12 cifre che vale\nfinché non lo cambi: chi lo riceve si abbina quando vuole, scrivendolo al posto del numero. Comodo ma meno sicuro\ndel numero temporaneo: dallo solo a persone fidate e cambialo se è circolato troppo. Cambiarlo non toglie\nl'accesso ai client già abbinati.\nINDIRIZZI CIFRATI: l'indirizzo IP del server passa solo cifrato sui broker MQTT (abbinamento e riconnessioni) e\nnei codici di riserva; i nomi dei canali MQTT sono impronte che non rivelano nulla.	KOPPELING (één keer per server)\nDe server toont een GETAL VAN 10 CIJFERS (bv. 482 913 0571), 10 minuten en één keer geldig: de client typt het\nen drukt op «Koppelen». Het getal bevat het adres van de server niet: de client ontvangt dat versleuteld (AES-256-GCM) van de\nMQTT-broker, dus voor het koppelen is minstens één bereikbare broker nodig. Het berekenen van de sleutel uit het getal is\nexpres traag (een paar seconden op de client) en verandert elke 10 minuten: alle getallen proberen heeft geen zin.\nHet venster toont de dialoog met de MQTT-brokers en met de server: ▶ verzonden, ◀ ontvangen, ✗ fout, ✓ klaar.\n«Log kopiëren» zet de tekst op het klembord.\nGEKOPPELDE SERVERS (client): elke gekoppelde server blijft met zijn eigen sleutel in een lijst. In het servervak van het\nhoofdvenster kies je met welke je verbindt (één tegelijk: kies je een andere, dan wordt de\nlopende verbinding gesloten); «Nieuwe koppelen…» voegt een server toe. In Instellingen › Koppeling hernoem of verwijder je een\nserver.\nGEKOPPELDE CLIENTS (server): ook de server houdt een lijst van clients bij, elk met zijn eigen sleutel; een nieuwe koppeling\nverwijdert de andere niet. Er verbindt één client tegelijk: een tweede client vindt «server bezet» met de roepnaam\nvan wie bedient en probeert het elke 30 seconden zelf opnieuw. In Instellingen › Koppeling hernoem je een client of\nneem je hem de toegang af (sleutel gewist, meteen losgekoppeld als hij verbonden is).\nVASTE CODE VAN DE SERVER: optie in de Instellingen (uit bij installatie). Een code van 12 cijfers die geldt\ntot je hem wijzigt: wie hem krijgt koppelt wanneer hij wil, door hem in plaats van het getal te typen. Handig maar minder veilig\ndan het tijdelijke getal: geef hem alleen aan mensen die je vertrouwt en wijzig hem als hij te veel is rondgegaan. Wijzigen neemt\nde al gekoppelde clients de toegang niet af.\nVERSLEUTELDE ADRESSEN: het IP-adres van de server gaat alleen versleuteld over de MQTT-brokers (koppeling en herverbindingen) en\nin de reservecodes; de namen van de MQTT-kanalen zijn vingerafdrukken die niets prijsgeven.
+Abbinamento completato. Da ora il collegamento è automatico.	Koppeling voltooid. Vanaf nu gaat het verbinden automatisch.
+Abbinamento completato: il client è stato aggiunto all'elenco. Da ora il collegamento è automatico.	Koppeling voltooid: de client is aan de lijst toegevoegd. Vanaf nu gaat het verbinden automatisch.
+Abbinamento con l'altro PC	Koppeling met de andere pc
+abbinamento da 	koppeling vanaf 
+ABBINAMENTO E REGISTRI	KOPPELING EN LOGBESTANDEN
+Abbinamento in corso…	Koppelen bezig…
+Abbinamento non riuscito dopo il ciclo delle porte (vedi il registro).	Koppeling mislukt na de poortcyclus (zie het logbestand).
+abbinamento precedente	vorige koppeling
+Abbina…	Koppelen…
+ACCESSO DAL BROWSER	TOEGANG VIA DE BROWSER
+ACCESSO DAL BROWSER (SERVER)	TOEGANG VIA DE BROWSER (SERVER)
+ACCESSO DAL BROWSER (server, dalla 0.3.1)\nImpostazioni › Accesso dal browser: il server serve una pagina HTTPS (porta 8443) per telefono, tablet e PC, senza\ninstallare niente. Si entra con il codice fisso del server: il codice non passa in rete (sfida e risposta).\nLa pagina «Trova il server» (Impostazioni › «Salva la pagina…», da tenere come file sul telefono o sul PC) chiede\nl'indirizzo ai broker MQTT con il codice fisso: arriva cifrato insieme all'impronta del certificato. Prova prima\nla VPN, poi la rete di casa, poi l'IP pubblico. Da fuori casa serve una VPN (Tailscale, WireGuard…) o la porta\naperta sul router; dietro CGNAT solo la VPN. La prima volta il browser avvisa del certificato fatto dal server:\nsi confronta l'impronta e si accetta (iPhone: si installa il certificato come profilo). Il browser compare\nnell'elenco dei client come «Browser»: lì si sceglie se può trasmettere. Un operatore per volta, come sempre.	TOEGANG VIA DE BROWSER (server, sinds 0.3.1)\nInstellingen › Toegang via de browser: de server biedt een HTTPS-pagina (poort 8443) voor telefoon, tablet en pc, zonder\niets te installeren. Je logt in met de vaste code van de server: de code gaat niet over het netwerk (challenge-response).\nDe pagina «Server zoeken» (Instellingen › «Pagina opslaan…», als bestand op telefoon of pc te bewaren) vraagt\nde MQTT-brokers met de vaste code om het adres: het komt versleuteld samen met de vingerafdruk van het certificaat. Ze probeert eerst\nde VPN, dan het thuisnetwerk, dan het publieke IP. Buitenshuis is een VPN nodig (Tailscale, WireGuard…) of de poort\nopen op de router; achter CGNAT alleen de VPN. De eerste keer waarschuwt de browser voor het door de server gemaakte certificaat:\nvergelijk de vingerafdruk en accepteer (iPhone: installeer het certificaat als profiel). De browser verschijnt\nin de lijst van clients als «Browser»: daar kies je of hij mag zenden. Eén operator tegelijk, zoals altijd.
+Accesso dal browser: pagina web HTTPS della stazione (si entra con il codice fisso)	Toegang via de browser: HTTPS-webpagina van het station (inloggen met de vaste code)
+accesso rifiutato (nome utente o password): riprovo	toegang geweigerd (gebruikersnaam of wachtwoord): nieuwe poging
+accesso rifiutato dalla radio (sessione precedente ancora aperta?): mi ricollego	toegang geweigerd door de radio (vorige sessie nog open?): ik verbind opnieuw
+accesso rifiutato, riprovo come 	toegang geweigerd, nieuwe poging als 
+accesso riuscito	toegang verleend
+Accetta nuovi client con il codice fisso del server	Nieuwe clients accepteren met de vaste code van de server
+AGC: veloce, medio, lento	AGC: snel, gemiddeld, langzaam
+Aggiorna adesso	Nu bijwerken
+AGGIORNAMENTI AUTOMATICI (dalla 0.3.2)\nSe la release è più nuova, il programma scarica il pacchetto adatto a questo PC, ne controlla dimensione e impronta\nSHA-256 e si riavvia nella versione nuova, solo quando non c'è una sessione in corso e non si trasmette: con la\nsessione aperta la versione nuova resta pronta e si installa appena finisce. Il server riparte da solo con le stesse\nimpostazioni; impostazioni, chiavi, abbinamenti e registri non si toccano.\nSi aggiornano da soli: Setup e zip di Windows, tar.gz portatili (Linux, Raspberry Pi, Alpine), AppImage,\nIP-TRX-CTRL.app sul Mac (in Applicazioni o in un'altra cartella scrivibile).\nNON si aggiornano da soli i pacchetti di sistema .deb, .rpm, Arch e Slackware (installati da root in /opt): compare\nsolo la riga della versione nuova; si installa il pacchetto nuovo con lo stesso comando della prima volta.\nCon gli aggiornamenti automatici spenti (Impostazioni › Finestra principale) resta la riga in alto con «Aggiorna\nadesso». La 0.3.0 e la 0.3.1 non si aggiornano da sole: la 0.3.2 si installa a mano una volta.	AUTOMATISCHE UPDATES (sinds 0.3.2)\nAls de release nieuwer is, downloadt het programma het pakket dat bij deze pc past, controleert grootte en SHA-256-\nvingerafdruk en start opnieuw in de nieuwe versie, alleen als er geen sessie loopt en niet wordt gezonden: met een\nopen sessie blijft de nieuwe versie klaarstaan en wordt geïnstalleerd zodra die eindigt. De server start vanzelf opnieuw met dezelfde\ninstellingen; instellingen, sleutels, koppelingen en logbestanden blijven onaangeroerd.\nVanzelf bijgewerkt worden: Windows-Setup en -zip, draagbare tar.gz (Linux, Raspberry Pi, Alpine), AppImage,\nIP-TRX-CTRL.app op de Mac (in Programma's of een andere beschrijfbare map).\nNIET vanzelf bijgewerkt worden de systeempakketten .deb, .rpm, Arch en Slackware (door root in /opt geïnstalleerd): alleen\nde regel van de nieuwe versie verschijnt; installeer het nieuwe pakket met hetzelfde commando als de eerste keer.\nMet automatische updates uit (Instellingen › Hoofdvenster) blijft bovenaan de regel met «Nu\nbijwerken». 0.3.0 en 0.3.1 werken zichzelf niet bij: 0.3.2 installeer je één keer met de hand.
+Aggiornamenti automatici non disponibili su questo PC: 	Automatische updates niet beschikbaar op deze pc: 
+Aggiornamenti automatici: scarica e installa da solo la versione nuova e riavvia il programma, solo quando non c'è una sessione in corso e non si trasmette	Automatische updates: downloadt en installeert de nieuwe versie zelf en start het programma opnieuw, alleen als er geen sessie loopt en niet wordt gezonden
+aggiornamento	update
+Aggiornamento a 	Update naar 
+alcune porte risultavano raggiungibili ma la connessione non è riuscita: controlla il firewall di Windows su entrambi i PC	sommige poorten waren bereikbaar maar de verbinding mislukte: controleer de Windows-firewall op beide pc's
+All'UPnP non risponde il router che porta a internet ma un altro apparecchio della rete (	Op UPnP antwoordt niet de router naar internet, maar een ander apparaat in het netwerk (
+All'UPnP risponde un altro apparecchio della rete (	Een ander apparaat in het netwerk antwoordt op UPnP (
+ALSA non disponibile: 	ALSA niet beschikbaar: 
+ALSA: formato 8 kHz non accettato da 	ALSA: 8-kHz-formaat niet geaccepteerd door 
+ALSA: impossibile aprire 	ALSA: kan niet openen 
+Altoparlante (dalla radio)	Luidspreker (van de radio)
+Altri client e pagine web possono collegarsi in solo ascolto mentre un operatore usa la radio (fino a 8)	Andere clients en webpagina's kunnen alleen luisterend verbinden terwijl een operator de radio gebruikt (tot 8)
+amministratore	beheerder
+Anche con la barra spaziatrice	Ook met de spatiebalk
+Annulla	Annuleren
+Apertura porte sul router…	Poorten op de router openen…
+Apri cartella dati	Gegevensmap openen
+Apri il filtro della radio in CW	Filter van de radio openen in CW
+Apri la pagina	Pagina openen
+Apri la pagina delle segnalazioni	Pagina voor meldingen openen
+Apri la porta anche sul router (UPnP): accesso da internet senza VPN	Poort ook op de router openen (UPnP): toegang vanaf internet zonder VPN
+Ascolto F	Luisteren F
+Attenuatore: ogni clic passa al valore successivo che la radio accetta, poi spento	Verzwakker: elke klik gaat naar de volgende waarde die de radio accepteert, dan uit
+Attiva il TCI nel programma della radio (ExpertSDR: Opzioni › TCI, porta 40001 di serie; Thetis: Setup › Network › TCI). Dal TCI arrivano frequenze, modo, split, potenza, S-meter, potenza in uscita e ROS; il PTT «CAT» diventa il PTT TCI. Con l'audio TCI l'audio di ricezione e trasmissione passa dal WebSocket, senza schede né cavi.	Schakel TCI in in het programma van de radio (ExpertSDR: Opties › TCI, standaard poort 40001; Thetis: Setup › Network › TCI). Via TCI komen frequentie, mode, split, vermogen, S-meter, uitgangsvermogen en SWR; de PTT «CAT» wordt de TCI-PTT. Met TCI-audio gaan ontvangst- en zendgeluid via de WebSocket, zonder geluidskaarten of kabels.
+Attiva il VOX: il PTT parte da solo quando parli e si rilascia dopo la tenuta. Resta attivo finché non lo spegni; alla riapertura del programma è spento. Usa la cuffia. Soglia e tenuta in Impostazioni.	Schakel de VOX in: de PTT gaat vanzelf aan als je spreekt en valt af na de houdtijd. Hij blijft aan tot je hem uitzet; bij het opnieuw openen van het programma is hij uit. Gebruik een koptelefoon. Drempel en houdtijd in de Instellingen.
+Attiva UPnP almeno su uno dei due router (meglio su tutti e due), controlla che il server sia acceso, poi riavvia il programma. Ogni giro è scritto nel registro sessioni.log (Impostazioni › Apri cartella dati). Guida: Aiuto › Porte e collegamento.	Schakel UPnP in op minstens één van de twee routers (liefst op beide), controleer of de server aan staat en start dan het programma opnieuw. Elke ronde staat in het logbestand sessioni.log (Instellingen › Gegevensmap openen). Handleiding: Help › Poorten en verbinding.
+attivo	actief
+Attivo sulla porta 	Actief op poort 
+AUDIO\nSempre 8 kHz, 16 bit mono, cifrato AES-256-GCM.	AUDIO\nAltijd 8 kHz, 16 bit mono, versleuteld met AES-256-GCM.
+Audio (TCP e UDP)	Audio (TCP en UDP)
+Audio dal client · verso la radio	Audio van de client · naar de radio
+Audio dal programma (il programma lo usa come USCITA)	Audio van het programma (het programma gebruikt het als UITGANG)
+Audio della radio via TCI (niente schede audio né cavi virtuali sul server)	Geluid van de radio via TCI (geen geluidskaarten of virtuele kabels op de server)
+Audio della radio · verso il client	Geluid van de radio · naar de client
+AUDIO OPUS (dalla 0.3.6)\nTra due programmi 0.3.6 o successivi l'audio viaggia compresso con Opus (16 kbit/s, voce a 8 kHz) invece che PCM:\nmeno banda, correzione degli errori (FEC) e riempimento dei buchi quando un pacchetto si perde. Con versioni\nprecedenti e con la pagina web resta PCM a 8 kHz; non c'è niente da impostare.	OPUS-AUDIO (sinds 0.3.6)\nTussen twee programma's 0.3.6 of nieuwer gaat het geluid gecomprimeerd met Opus (16 kbit/s, spraak op 8 kHz) in plaats van PCM:\nminder bandbreedte, foutcorrectie (FEC) en opvullen van gaten als een pakket verloren gaat. Met oudere\nversies en met de webpagina blijft het PCM op 8 kHz; er is niets in te stellen.
+Audio verso il programma (il programma lo usa come INGRESSO)	Audio naar het programma (het programma gebruikt het als INGANG)
+AUDIO · 8 kHz, 16 bit mono · modalità condivisa	AUDIO · 8 kHz, 16 bit mono · gedeelde modus
+automatico	automatisch
+Avvio…	Starten…
+Avviso da ROS	SWR-waarschuwing
+BANDE, PASSO E MEMORIE (dalla 0.3.0)\nBande da 160 m a 70 cm: un clic porta all'ultima frequenza usata su quella banda. Passo di sintonia da 1 Hz a\n25 kHz con ◀ ▶ (anche la rotella sopra i pulsanti). Memorie: «Salva…» le mette in questo PC oppure sul server,\ncomuni a tutti i client; «Vai» (o doppio clic) le richiama.	BANDEN, STAP EN GEHEUGENS (sinds 0.3.0)\nBanden van 160 m tot 70 cm: één klik brengt je naar de laatst gebruikte frequentie op die band. Afstemstap van 1 Hz tot\n25 kHz met ◀ ▶ (ook het muiswiel boven de knoppen). Geheugens: «Opslaan…» bewaart ze op deze pc of op de server,\ngedeeld door alle clients; «Ga» (of dubbelklik) roept ze op.
+Benvenuto in IP-TRX-CTRL	Welkom bij IP-TRX-CTRL
+Blocco da ROS	SWR-blokkering
+Blu	Blauw
+blu	blauw
+Boost oltre soglia %	Versterking boven de drempel %
+Brevi note tra chi opera e chi ascolta (anche dalla pagina web): «sono sui 40 m in FT8 fino alle 16:30», «dopo il net posso prenderla io?». Restano sul server per un'ora.	Korte notities tussen wie bedient en wie luistert (ook vanaf de webpagina): «ik zit tot 16:30 op 40 m in FT8», «mag ik hem na de ronde?». Ze blijven een uur op de server.
+Broker MQTT (uno per riga, host:porta)	MQTT-brokers (één per regel, host:poort)
+c'è un operatore alla radio (trasmissione remota bloccata ancora 	er is een operator bij de radio (zenden op afstand nog geblokkeerd voor 
+C'è una sessione in corso: aggiornando, il programma si riavvia e il collegamento si interrompe per qualche secondo. Aggiorno adesso?	Er loopt een sessie: bij bijwerken start het programma opnieuw en valt de verbinding een paar seconden weg. Nu bijwerken?
+Cambia codice	Code wijzigen
+cambio scheda…	geluidskaart wisselen…
+Cartella	Map
+CAT (keyer della radio, send_morse)	CAT (keyer van de radio, send_morse)
+CAT del server non disponibile	CAT van de server niet beschikbaar
+CAT non risponde: 	CAT antwoordt niet: 
+CAT ok · rigctld	CAT OK · rigctld
+CAT ok · TCI	CAT OK · TCI
+CAT VIA TCI (ExpertSDR, Thetis e altri SDR)\nImpostazioni › Radio (server) › Collegamento CAT: «TCI», con indirizzo e porta del programma della radio (di serie\n127.0.0.1 e 40001). Frequenze, modo, split, potenza, S-meter, potenza in uscita e ROS arrivano dal TCI; il PTT\n«CAT» diventa il PTT TCI e il testo CW parte con il keyer del programma della radio. Con «Audio della radio via\nTCI» anche l'audio di ricezione e trasmissione passa dal TCI: niente schede audio né cavi virtuali sul server.\nI programmi digitali del client funzionano come con Hamlib. Il pitch CW non arriva dal TCI: va regolato uguale\nnel programma e nella radio.\nFonti usate per il protocollo (confrontate tra loro; dove non concordano il programma legge i dati di ogni blocco):\n- Hamlib TCI Audio Sidechannel Protocol: intestazione audio di 64 byte, formati, TX_CHRONO\n  https://raw.githubusercontent.com/jfrancis42/hamlib-tci-sidecar/HEAD/PROTOCOL.md\n- JTDX, interfaccia TCI: tipi di flusso e comandi vfo, modulation, trx, split_enable, drive\n  https://deepwiki.com/jtdx-project/jtdx/4.1-tci-transceiver-interface\n- PE5JW, panoramica del protocollo TCI: comandi audio, sensori (rx_smeter, tx_sensors) e differenze tra programmi\n  https://github.com/pe5jw/tci-protocol-overview	CAT VIA TCI (ExpertSDR, Thetis en andere SDR's)\nInstellingen › Radio (server) › CAT-verbinding: «TCI», met adres en poort van het programma van de radio (standaard\n127.0.0.1 en 40001). Frequentie, mode, split, vermogen, S-meter, uitgangsvermogen en SWR komen via TCI; de PTT\n«CAT» wordt de TCI-PTT en CW-tekst gaat naar buiten met de keyer van het programma van de radio. Met «Geluid van de radio via\nTCI» gaat ook het ontvangst- en zendgeluid via TCI: geen geluidskaarten of virtuele kabels op de server.\nDe digitale programma's van de client werken zoals met Hamlib. De CW-pitch komt niet via TCI: stel hem gelijk in\nin het programma en in de radio.\nBronnen voor het protocol (met elkaar vergeleken; waar ze afwijken leest het programma de gegevens van elk blok):\n- Hamlib TCI Audio Sidechannel Protocol: audiokop van 64 bytes, formaten, TX_CHRONO\n  https://raw.githubusercontent.com/jfrancis42/hamlib-tci-sidecar/HEAD/PROTOCOL.md\n- JTDX, TCI-interface: stroomtypen en de commando's vfo, modulation, trx, split_enable, drive\n  https://deepwiki.com/jtdx-project/jtdx/4.1-tci-transceiver-interface\n- PE5JW, overzicht van het TCI-protocol: audiocommando's, sensoren (rx_smeter, tx_sensors) en verschillen tussen programma's\n  https://github.com/pe5jw/tci-protocol-overview
+CAVI creato il cavo virtuale 	KABELS virtuele kabel aangemaakt 
+cavi IP-TRX-CTRL RX (il programma ascolta da «Monitor of IP-TRX-CTRL RX») e TX (il programma trasmette su «IP-TRX-CTRL TX»)	kabels IP-TRX-CTRL RX (het programma luistert via «Monitor of IP-TRX-CTRL RX») en TX (het programma zendt op «IP-TRX-CTRL TX»)
+CAVI pactl non disponibile: 	KABELS pactl niet beschikbaar: 
+Cerco il server…	Server zoeken…
+CGNAT o doppio NAT	CGNAT of dubbele NAT
+Chi ascolta sente anche l'operatore che trasmette (utile per i net; non nei modi dati e in CW)	Luisteraars horen ook de zendende operator (handig voor rondes; niet in digitale modes en CW)
+Chiaro	Licht
+chiaro	licht
+Chiedi al router di aprire le porte IPv6 con PCP (RFC 6887)	De router vragen de IPv6-poorten te openen met PCP (RFC 6887)
+Chiudi	Sluiten
+Chiudi le Impostazioni: si apre la finestra con il numero di abbinamento per il nuovo client. I client già abbinati restano.	Sluit de Instellingen: het venster met het koppelgetal voor de nieuwe client gaat open. Al gekoppelde clients blijven.
+Chiudi le Impostazioni: si apre la finestra per il numero del nuovo server.	Sluit de Instellingen: het venster voor het getal van de nieuwe server gaat open.
+Ci sono altre schede di rete attive (	Er zijn andere actieve netwerkadapters (
+Ciclo delle porte: giro 	Poortcyclus: ronde 
+Classico	Klassiek
+Clic = sintonia sul punto · rotella = un passo di sintonia · linea rossa = frequenza di ricezione, fascia chiara = filtro	Klik = daar afstemmen · muiswiel = één afstemstap · rode lijn = ontvangstfrequentie, lichte band = filter
+Clic su un segnale nel campo del pitch = pitch su quel segnale · fuori dal pitch = finestra di decodifica in più · F1..F8 mandano le macro CW anche da questa scheda	Klik op een signaal in het pitchgebied = pitch op dat signaal · buiten de pitch = extra decodeervenster · F1..F8 sturen de CW-macro's ook vanaf dit tabblad
+CLIENT\ncomando la radio da remoto	CLIENT\nik bedien de radio op afstand
+CLIENT (OPERATORE REMOTO)	CLIENT (OPERATOR OP AFSTAND)
+Client (operatore remoto)	Client (operator op afstand)
+Client abbinati (ognuno con la sua chiave; si collega uno per volta, gli altri trovano il server occupato)	Gekoppelde clients (elk met zijn eigen sleutel; er verbindt er één tegelijk, de andere vinden de server bezet)
+CLIENT DIRETTO\nradio in rete (Icom, Kenwood), senza server	DIRECTE CLIENT\nradio in het netwerk (Icom, Kenwood), zonder server
+Client diretto (radio Icom o Kenwood in rete, senza server)	Directe client (Icom- of Kenwood-radio in het netwerk, zonder server)
+Client diretto: dopo il riavvio apri le Impostazioni e scrivi indirizzo, utente e password della radio Icom nel riquadro «Radio Icom in rete».	Directe client: open na de herstart de Instellingen en vul adres, gebruiker en wachtwoord van de Icom-radio in in het vak «Icom-radio in het netwerk».
+codice 	code 
+Codice accettato, mi collego…	Code geaccepteerd, verbinden…
+Codice di abbinamento errato.	Verkeerde koppelcode.
+Codice di riserva: il punto d'incontro non risponde, dettalo al client	Reservecode: het ontmoetingspunt antwoordt niet, dicteer hem aan de client
+codice fisso	vaste code
+Codice fisso del server, sempre valido: 	Vaste code van de server, altijd geldig: 
+Codice non valido: controlla di averlo scritto bene.	Ongeldige code: controleer of je hem goed hebt getypt.
+Codice sbagliato.	Verkeerde code.
+Collegamento	Verbinding
+collegamento a 	verbinding met 
+Collegamento CAT	CAT-verbinding
+collegamento chiuso durante lo scambio	verbinding gesloten tijdens de uitwisseling
+collegamento diretto	directe verbinding
+Collegamento diretto IPv6 quando entrambi i PC hanno IPv6 (passa anche il CGNAT)	Directe IPv6-verbinding als beide pc's IPv6 hebben (komt ook door CGNAT)
+Collegamento interrotto, riconnessione…	Verbinding verbroken, opnieuw verbinden…
+Collegato	Verbonden
+collegato a 	verbonden met 
+collegato al TS-890S 	verbonden met de TS-890S 
+Collegato alla radio (diretto)	Verbonden met de radio (direct)
+Collegato da	Verbonden vanaf
+Colori	Kleuren
+COMANDI DELLA RADIO (dalla 0.3.0)\nNR, NB, NOTCH (notch automatico ANF), COMP (compressore della radio): acceso/spento. ATT e PRE: ogni clic passa al\nvalore successivo che la radio accetta, poi spento. AGC: veloce, medio, lento. SQL: squelch 0-100 %. Strumenti\nALC e Po accanto al ROS. Sono comandi standard di Hamlib: un pulsante grigio = la radio non lo fornisce.\nCon il CAT via TCI funzionano NR, NB, NOTCH e SQL.	RADIOBEDIENING (sinds 0.3.0)\nNR, NB, NOTCH (automatische notch ANF), COMP (compressor van de radio): aan/uit. ATT en PRE: elke klik gaat naar de\nvolgende waarde die de radio accepteert, dan uit. AGC: snel, gemiddeld, langzaam. SQL: squelch 0-100 %. Meters\nALC en Po naast de SWR. Het zijn standaardcommando's van Hamlib: een grijze knop = de radio biedt het niet.\nMet CAT via TCI werken NR, NB, NOTCH en SQL.
+Comandi della radio (NR, NB, Notch, ATT, preamplificatore, AGC, compressore, squelch)	Radiobediening (NR, NB, Notch, ATT, voorversterker, AGC, compressor, squelch)
+Comando non riuscito: 	Commando mislukt: 
+Compressore 	Compressor 
+Compressore del microfono della radio (COMP)	Microfooncompressor van de radio (COMP)
+Compressore del microfono della radio (Hamlib COMP)	Microfooncompressor van de radio (Hamlib COMP)
+Compressore off	Compressor uit
+Con IPv6 non c'è NAT: il server ascolta anche sul suo indirizzo IPv6 con le stesse porte e il client prova prima quello. Se il router non ha PCP, le due porte vanno permesse nel firewall IPv6 del router per questo PC; altrimenti si resta su IPv4 senza perdere tempo.	Met IPv6 is er geen NAT: de server luistert ook op zijn IPv6-adres met dezelfde poorten en de client probeert dat eerst. Heeft de router geen PCP, dan moeten de twee poorten in de IPv6-firewall van de router voor deze pc worden toegestaan; anders blijft het zonder tijdverlies bij IPv4.
+Conferma di amministratore annullata: la regola del firewall non è stata aggiunta.	Bevestiging door beheerder geannuleerd: de firewallregel is niet toegevoegd.
+connessione rifiutata (nessun programma in ascolto su quella porta)	verbinding geweigerd (geen programma luistert op die poort)
+Connetti	Verbinden
+Consenti nel firewall di Windows	Toestaan in de Windows-firewall
+Continua	Doorgaan
+Contrasto	Contrast
+Controlla se su GitHub c'è una versione nuova (all'avvio e ogni 6 ore)	Op GitHub controleren of er een nieuwe versie is (bij het starten en elke 6 uur)
+Controllo (TCP)	Besturing (TCP)
+Copia codice	Code kopiëren
+Copia l'elenco	Lijst kopiëren
+Copia nominativo	Roepnaam kopiëren
+Copia numero	Getal kopiëren
+Copia registro	Log kopiëren
+Corrispondente	Tegenstation
+Cosa è successo, quando, cosa ti aspettavi (facoltativo)	Wat is er gebeurd, wanneer, wat verwachtte je (optioneel)
+CTS (contatto con RTS)	CTS (contact met RTS)
+CW KEYER · 8 macro di testo	CW-KEYER · 8 tekstmacro's
+CW non trasmesso: 	CW niet verzonden: 
+CW · cascata e decodifica	CW · waterval en decodering
+Da fuori casa questo server non è raggiungibile	Van buitenshuis is deze server niet bereikbaar
+Dal browser di telefono, tablet o PC, senza installare niente. La pagina «Trova il server» (si salva qui sotto e si tiene come file) chiede l'indirizzo ai broker MQTT con il codice fisso: arriva cifrato. Da fuori casa il browser raggiunge il server con una VPN (Tailscale, WireGuard…) o con la porta aperta sul router; dietro CGNAT solo con la VPN. La prima volta il browser avvisa del certificato: si confronta l'impronta e si accetta. Sulla rete di casa la pagina si scarica anche da https://<indirizzo del server>:<porta>/trova-server.html.	Vanuit de browser van telefoon, tablet of pc, zonder iets te installeren. De pagina «Server zoeken» (hieronder op te slaan en als bestand te bewaren) vraagt de MQTT-brokers met de vaste code om het adres: het komt versleuteld. Buitenshuis bereikt de browser de server via een VPN (Tailscale, WireGuard…) of met de poort open op de router; achter CGNAT alleen met de VPN. De eerste keer waarschuwt de browser voor het certificaat: vergelijk de vingerafdruk en accepteer. Op het thuisnetwerk kun je de pagina ook downloaden van https://<adres van de server>:<poort>/trova-server.html.
+dal client	van de client
+dal server	van de server
+Dalla pagina web non si scambiano i ruoli.	Vanaf de webpagina kun je de rollen niet wisselen.
+dBFS · tenuta	dBFS · houdtijd
+DCD (contatto con DTR)	DCD (contact met DTR)
+Decodifica	Decoderen
+Decodifica · 	Decoderen · 
+DeepCW (rete neurale)	DeepCW (neuraal netwerk)
+DeepCW non disponibile: 	DeepCW niet beschikbaar: 
+DeepCW: rete neurale (modello di deepcw-engine, basato su DeepCW di VE3NEA), legge il CW anche sotto il rumore; la larghezza diventa il campo della sintonia fine automatica. Classico: il decodificatore a soglia delle versioni precedenti (usa velocità e soglia).	DeepCW: neuraal netwerk (model van deepcw-engine, gebaseerd op DeepCW van VE3NEA), leest CW ook onder de ruis; de breedte wordt het bereik van de automatische fijnafstemming. Klassiek: de drempeldecoder van eerdere versies (gebruikt snelheid en drempel).
+del server	van de server
+Destinazione: radio remota, tramite il server (come in locale)	Bestemming: radio op afstand, via de server (alsof lokaal)
+Detta questo numero a chi usa il client. Vale 10 minuti e una sola volta; non contiene l'indirizzo del server, che il client riceve cifrato. Dopo l'abbinamento chiavi, porte e riconnessioni sono automatiche.	Dicteer dit getal aan wie de client gebruikt. Het geldt 10 minuten en één keer; het bevat niet het adres van de server, dat de client versleuteld ontvangt. Na het koppelen gaan sleutels, poorten en herverbindingen automatisch.
+DIALOGO CON IL SERVER MQTT	DIALOOG MET DE MQTT-SERVER
+Dichiaro che userò il programma per attività radioamatoriale, nel rispetto della mia licenza.	Ik verklaar dat ik het programma gebruik voor zendamateuractiviteit, met respect voor mijn vergunning.
+DIGITALE 	DIGITAAL 
+DIGITALE audio avviato con pacat/parec	DIGITAAL geluid gestart met pacat/parec
+DIGITALE audio avviato: 	DIGITAAL geluid gestart: 
+DIRETTO	DIRECT
+disattivato	uit
+Disattivi la protezione ROS? Con il ROS alto la radio continuerà a trasmettere e lo stadio finale potrebbe danneggiarsi.	SWR-bescherming uitschakelen? Bij hoge SWR blijft de radio zenden en kan de eindtrap beschadigd raken.
+Display X11 non raggiungibile	X11-scherm niet bereikbaar
+Dispositivo MIDI	MIDI-apparaat
+dopo 	na 
+dove	waar
+DSR (contatto con DTR)	DSR (contact met DTR)
+Elimina	Verwijderen
+Elimino la memoria «	Ik verwijder het geheugen «
+errore di rete 	netwerkfout 
+Errore di rete: 	Netwerkfout: 
+ERRORI E REGISTRI\nImpostazioni › «Apri cartella dati»: errori.log (errori imprevisti) e sessioni.log (collegamenti e abbinamento).\nWindows: %APPDATA%\IP-TRX-CTRL · Linux, Raspberry Pi e macOS: ~/.config/IP-TRX-CTRL	FOUTEN EN LOGBESTANDEN\nInstellingen › «Gegevensmap openen»: errori.log (onverwachte fouten) en sessioni.log (verbindingen en koppeling).\nWindows: %APPDATA%\IP-TRX-CTRL · Linux, Raspberry Pi en macOS: ~/.config/IP-TRX-CTRL
+es. 482 913 0571  oppure  4829 1305 7712	bv. 482 913 0571  of  4829 1305 7712
+Esporta ADIF…	ADIF exporteren…
+Esporta chiavi e registro per le autorità	Sleutels en logbestand exporteren voor de autoriteiten
+Esporta chiavi per le autorità	Sleutels exporteren voor de autoriteiten
+Esporta il registro (ADIF)	Logboek exporteren (ADIF)
+Fatto: il firewall di Windows ora consente le connessioni in arrivo a IP-TRX-CTRL su tutte le reti.	Klaar: de Windows-firewall staat nu inkomende verbindingen naar IP-TRX-CTRL toe op alle netwerken.
+File esportato. Conservalo in un luogo sicuro: chi lo possiede può decifrare il traffico.	Bestand geëxporteerd. Bewaar het veilig: wie het heeft kan het verkeer ontsleutelen.
+File WAV	WAV-bestanden
+File WAV…	WAV-bestanden…
+filtrata: escono solo le porte 	gefilterd: alleen deze poorten gaan naar buiten: 
+filtrata: non esce nessuna delle porte provate	gefilterd: geen van de geprobeerde poorten gaat naar buiten
+filtro	filter
+Filtro radio: 	Filter van de radio: 
+Filtro radio: —	Filter van de radio: —
+FINESTRA PRINCIPALE	HOOFDVENSTER
+FINESTRA PRINCIPALE (dalla 0.3.0)\nPiù piccola: tre colonne in alto (radio · strumenti e PTT · l'altro PC), panadapter se attivo, schede in basso\n(Keyer, CW in modo CW, Audio, Collegamento). Reti, metodo PTT e schede audio del server sono riquadri richiudibili.\nBande, passo, comandi della radio, memorie, ALC, panadapter e controllo della versione nuova si nascondono da\nImpostazioni › Finestra principale.	HOOFDVENSTER (sinds 0.3.0)\nKleiner: drie kolommen bovenaan (radio · meters en PTT · de andere pc), panadapter indien aan, tabbladen onderaan\n(Keyer, CW in CW-mode, Audio, Verbinding). Netwerken, PTT-methode en geluidskaarten van de server zijn inklapbare vakken.\nBanden, stap, radiobediening, geheugens, ALC, panadapter en controle op nieuwe versie zijn te verbergen via\nInstellingen › Hoofdvenster.
+FIREWALL regola non aggiunta (codice 	FIREWALL-regel niet toegevoegd (code 
+frequenza	frequentie
+Frequenza della radio non disponibile: la memoria si salva con la radio collegata.	Frequentie van de radio niet beschikbaar: het geheugen wordt opgeslagen met de radio verbonden.
+Frequenza fuori dal campo dello scopio della radio	Frequentie buiten het bereik van de scope van de radio
+FUNZIONI DELLA 0.3.7 (prese da remoteAudio, PiRO, rustyrig, rigcontrol e CAESAR)\n- VOX (client): pulsante «VOX» accanto al PTT. Il PTT parte da solo quando parli e si rilascia dopo la tenuta.\n  Si accende solo con il pulsante ed è spento a ogni avvio. Soglia e tenuta in Impostazioni › VOX, squelch\n  vocale e registrazione. Serve la cuffia.\n- NR neurale (client): scheda Audio › «NR neurale». Rete neurale HamNoise (di e04, la stessa di PiRO) addestrata\n  su segnali HF, con un modello per la fonia (SSB, AM, FM) e uno per il CW; nei modi dati non agisce. Il valore\n  25-100 % dice quanto filtrare: con segnali deboli un valore più basso lascia passare più segnale. ~60 ms di ritardo.\n- Squelch vocale (client): scheda Audio › «Squelch vocale». In SSB, AM e FM toglie il fruscio tra un intervento e\n  l'altro: apre quando riconosce una voce, non con portanti, toni CW o scariche. Nessuna soglia da regolare.\n- Registrazione: scheda Audio › «● Registra» salva un WAV (8 kHz) con ricezione e trasmissione nella cartella\n  «registrazioni»; con l'opzione «Registra l'audio di ogni QSO» parte da sola quando scrivi un nominativo nel\n  Registro e si chiude con «Registra», con il nominativo nel nome del file.\n- Note: scheda «Note». Brevi messaggi tra chi opera e chi ascolta, anche dalla pagina web; restano un'ora.\n- Ascolto della trasmissione: chi è in solo ascolto sente anche l'operatore quando trasmette (net); si toglie in\n  Impostazioni › Sicurezza in trasmissione (server). Non nei modi dati e in CW.\n- Bitrate Opus: da 8 a 32 kbit/s in Impostazioni (16 di serie).\n- IPv6 diretto: se server e client hanno IPv6 pubblico il client prova prima IPv6 (niente NAT, passa il CGNAT).\n  Il server chiede al router con PCP di lasciar passare le sue porte; senza PCP vanno permesse a mano nel firewall\n  IPv6 del router. Se IPv6 non risponde si resta su IPv4.\n- Server senza finestra: «IP-TRX-CTRL --senza-finestra» avvia il server con le impostazioni salvate (Raspberry Pi\n  senza schermo). Con il pacchetto .deb: sudo systemctl enable --now ip-trx-ctrl-server@NOMEUTENTE\n- WinKeyer per i programmi di log (client): Impostazioni › WinKeyer. N1MM, DXLog, TR4W, Win-Test, QLog vedono un\n  WinKeyer e il loro CW parte dalla radio. Windows: coppia di porte com0com; Linux e Mac: porta «virtuale».	FUNCTIES VAN 0.3.7 (overgenomen van remoteAudio, PiRO, rustyrig, rigcontrol en CAESAR)\n- VOX (client): knop «VOX» naast de PTT. De PTT gaat vanzelf aan als je spreekt en valt af na de houdtijd.\n  Hij gaat alleen aan met de knop en is bij elke start uit. Drempel en houdtijd in Instellingen › VOX, spraak-\n  squelch en opname. Een koptelefoon is nodig.\n- Neurale NR (client): tabblad Audio › «Neurale NR». Neuraal netwerk HamNoise (van e04, hetzelfde als PiRO) getraind\n  op HF-signalen, met een model voor fonie (SSB, AM, FM) en een voor CW; in digitale modes doet het niets. De waarde\n  25-100 % zegt hoeveel er gefilterd wordt: bij zwakke signalen laat een lagere waarde meer signaal door. ~60 ms vertraging.\n- Spraaksquelch (client): tabblad Audio › «Spraaksquelch». In SSB, AM en FM haalt hij de ruis weg tussen twee overgangen:\n  hij opent als hij een stem herkent, niet bij draaggolven, CW-tonen of storingen. Geen drempel in te stellen.\n- Opname: tabblad Audio › «● Opnemen» slaat een WAV (8 kHz) op met ontvangst en zenden in de map\n  «registrazioni»; met de optie «Het geluid van elk QSO opnemen» start hij vanzelf als je een roepnaam in het\n  Logboek typt en stopt bij «Loggen», met de roepnaam in de bestandsnaam.\n- Notities: tabblad «Notities». Korte berichten tussen wie bedient en wie luistert, ook vanaf de webpagina; ze blijven een uur.\n- Meeluisteren met het zenden: wie alleen luistert hoort ook de operator als hij zendt (rondes); uit te zetten in\n  Instellingen › Zendveiligheid (server). Niet in digitale modes en CW.\n- Opus-bitrate: van 8 tot 32 kbit/s in de Instellingen (standaard 16).\n- Direct IPv6: hebben server en client publiek IPv6, dan probeert de client eerst IPv6 (geen NAT, komt door CGNAT).\n  De server vraagt de router met PCP zijn poorten door te laten; zonder PCP moeten ze met de hand in de IPv6-firewall van de router\n  worden toegestaan. Antwoordt IPv6 niet, dan blijft het bij IPv4.\n- Server zonder venster: «IP-TRX-CTRL --senza-finestra» start de server met de opgeslagen instellingen (Raspberry Pi zonder scherm).\n  Met het .deb-pakket: sudo systemctl enable --now ip-trx-ctrl-server@GEBRUIKERSNAAM\n- WinKeyer voor logprogramma's (client): Instellingen › WinKeyer. N1MM, DXLog, TR4W, Win-Test, QLog zien een\n  WinKeyer en hun CW gaat via de radio naar buiten. Windows: com0com-poortpaar; Linux en Mac: «virtuele» poort.
+Genero un codice fisso nuovo? Quello attuale smette subito di valere; i client già abbinati restano.	Een nieuwe vaste code maken? De huidige geldt meteen niet meer; al gekoppelde clients blijven.
+Giù di un passo (anche la rotella sul pulsante)	Eén stap omlaag (ook het muiswiel op de knop)
+Guadagno TX della radio	TX-versterking van de radio
+Hamlib (porta seriale o rete)	Hamlib (seriële poort of netwerk)
+Hamlib non incluso: imposta il percorso di rigctld.exe nelle Impostazioni.	Hamlib niet meegeleverd: stel het pad naar rigctld.exe in in de Instellingen.
+Hamlib non trovato: installalo con «brew install hamlib» oppure imposta il percorso di rigctld.	Hamlib niet gevonden: installeer het met «brew install hamlib» of stel het pad naar rigctld in.
+Ho capito	Begrepen
+I client che si abbinano con il codice fisso partono in solo ascolto	Clients die koppelen met de vaste code starten in alleen luisteren
+i VFO	de VFO's
+Icom in rete · 	Icom in het netwerk · 
+Icom in rete: attendo il collegamento alla radio	Icom in het netwerk: wacht op de verbinding met de radio
+ICOM LAN la radio risponde all'indirizzo CI-V 	ICOM LAN de radio antwoordt op CI-V-adres 
+Icom LAN · audio della radio	Icom LAN · geluid van de radio
+Il browser parte in solo ascolto (poi si abilita nell'elenco dei client)	De browser start in alleen luisteren (daarna vrijgeven in de lijst van clients)
+Il CAT passa dal TCI: il panadapter usa il flusso IQ del programma della radio (ExpertSDR, Thetis…), senza altre impostazioni.	CAT loopt via TCI: de panadapter gebruikt de IQ-stroom van het programma van de radio (ExpertSDR, Thetis…), zonder verdere instellingen.
+il client	de client
+Il client funziona lo stesso se il server ha le porte aperte; senza UPnP però non può proporre le sue porte quando quelle del server non bastano.\n\n	De client werkt toch als de server open poorten heeft; zonder UPnP kan hij echter geen eigen poorten voorstellen als die van de server niet volstaan.\n\n
+Il client ha cambiato le schede audio: ingresso «	De client heeft de geluidskaarten gewijzigd: ingang «
+Il client le propone al server per il collegamento inverso (il server si collega a questo PC).	De client stelt ze aan de server voor voor de omgekeerde verbinding (de server verbindt met deze pc).
+il codice di abbinamento non corrisponde	de koppelcode komt niet overeen
+Il codice fisso (12 cifre) vale finché non lo cambi o non disattivi l'opzione: chi lo riceve si abbina quando vuole, anche dopo giorni, e poi entra nell'elenco dei client. È comodo ma meno sicuro del numero temporaneo: chi lo scopre può abbinarsi. Dallo solo a persone fidate, cambialo se è circolato troppo e togli dall'elenco i client che non devono più entrare. Cambiare il codice non toglie l'accesso ai client già abbinati.	De vaste code (12 cijfers) geldt tot je hem wijzigt of de optie uitzet: wie hem krijgt koppelt wanneer hij wil, ook dagen later, en komt dan in de lijst van clients. Handig maar minder veilig dan het tijdelijke getal: wie hem ontdekt kan koppelen. Geef hem alleen aan mensen die je vertrouwt, wijzig hem als hij te veel is rondgegaan en verwijder uit de lijst de clients die niet meer binnen mogen. Wijzigen van de code neemt al gekoppelde clients de toegang niet af.
+Il comando non è partito.	Het commando is niet gestart.
+Il controllo legge la pagina pubblica delle release (api.github.com) e scarica il pacchetto da GitHub, senza account: GitHub vede l'indirizzo IP di chi chiede, come per qualunque pagina web. Nient'altro viene mandato. Impostazioni, chiavi e abbinamenti non si toccano.	De controle leest de openbare releasepagina (api.github.com) en downloadt het pakket van GitHub, zonder account: GitHub ziet het IP-adres van wie vraagt, zoals bij elke webpagina. Verder wordt niets verzonden. Instellingen, sleutels en koppelingen blijven onaangeroerd.
+Il dettaglio è nel registro sessioni.log (Impostazioni › Apri cartella dati). Guida: Aiuto › Porte e collegamento.	De details staan in het logbestand sessioni.log (Instellingen › Gegevensmap openen). Handleiding: Help › Poorten en verbinding.
+Il firewall non ha accettato la regola: prova da Sicurezza di Windows › Firewall e protezione rete › Consenti app attraverso il firewall.	De firewall heeft de regel niet geaccepteerd: probeer via Windows-beveiliging › Firewall- en netwerkbeveiliging › Een app toegang geven via de firewall.
+Il LED verde «UPnP» in alto lampeggia finché il router continua a rispondere (controllo ogni 60 secondi).	De groene led «UPnP» bovenaan knippert zolang de router blijft antwoorden (controle elke 60 seconden).
+Il manipolatore è su questo PC e manda al server i tempi del tasto, come il tasto verticale sulla seriale: il server li ripete con il ritardo fisso impostato qui sopra. Con il tasto in modo tastiera i tasti Ctrl non servono ad altro in questa finestra. Anche nella pagina web funzionano il modo tastiera e il MIDI (Chrome, Edge).	De paddle zit aan deze pc en stuurt de seintijden naar de server, zoals de handsleutel op de seriële poort: de server herhaalt ze met de hierboven ingestelde vaste vertraging. Met de sleutel in toetsenbordmodus doen de Ctrl-toetsen in dit venster niets anders. Ook op de webpagina werken toetsenbordmodus en MIDI (Chrome, Edge).
+Il mio locatore	Mijn locator
+Il numero è scaduto (vale 10 minuti): premi Riprova per averne uno nuovo.	Het getal is verlopen (het geldt 10 minuten): druk op Opnieuw proberen voor een nieuw.
+Il peer ha rifiutato lo scambio dei ruoli.	De andere kant heeft het wisselen van rollen geweigerd.
+Il programma continua a riprovare da solo. Intanto puoi chiedere a chi sta al server il codice di riserva.	Het programma blijft het zelf proberen. Intussen kun je aan wie bij de server zit de reservecode vragen.
+Il programma ha tolto il PTT	Het programma heeft de PTT losgelaten
+Il programma si riavvia con il nuovo ruolo.	Het programma start opnieuw met de nieuwe rol.
+Il rapporto raccoglie versione, sistema, impostazioni principali (senza chiavi né codici) e gli ultimi registri errori.log e sessioni.log. Gli indirizzi IP pubblici diventano [IP-1], [IP-2]…; restano solo gli indirizzi di rete locale. Prima di allegarlo puoi aprirlo e leggerlo.	Het rapport bevat versie, systeem, belangrijkste instellingen (zonder sleutels of codes) en de laatste logbestanden errori.log en sessioni.log. Publieke IP-adressen worden [IP-1], [IP-2]…; alleen adressen van het lokale netwerk blijven. Voor je het bijvoegt kun je het openen en lezen.
+Il registro si apre con il pulsante «Registro» in alto. Frequenza, banda, modo e orari si prendono dalla radio; il file ADIF esportato va bene per LoTW, QRZ e Club Log. Porta 2237 = quella di WSJT-X: se WSJT-X è aperto sullo stesso PC, nel programma di log aggiungi una seconda porta o usa l'inoltro (multicast 224.0.0.1).	Het logboek opent met de knop «Logboek» bovenaan. Frequentie, band, mode en tijden komen van de radio; het geëxporteerde ADIF-bestand is geschikt voor LoTW, QRZ en Club Log. Poort 2237 = die van WSJT-X: is WSJT-X open op dezelfde pc, voeg dan in het logprogramma een tweede poort toe of gebruik het doorsturen (multicast 224.0.0.1).
+Il registro viene salvato anche nel log delle sessioni.	Het logboek wordt ook in het sessielogbestand opgeslagen.
+Il registro è il file registro.adi nella cartella dei dati del programma.	Het logboek is het bestand registro.adi in de gegevensmap van het programma.
+Il ROS ha raggiunto 	SWR bereikt 
+il router del server non accetta altre porte	de router van de server accepteert geen andere poorten
+Il router di questo PC non risponde con UPnP, quindi le porte non sono state aperte.	De router van deze pc antwoordt niet op UPnP, dus de poorten zijn niet geopend.
+il router di questo PC non risponde con UPnP: uso porte del PC, che funzionano solo con DMZ o inoltro manuale. Per inoltrarle a mano scegli due porte fisse in Impostazioni › PORTE APERTE SUL ROUTER	de router van deze pc antwoordt niet op UPnP: ik gebruik pc-poorten, die alleen werken met DMZ of handmatig doorsturen. Om ze met de hand door te sturen kies je twee vaste poorten in Instellingen › POORTEN GEOPEND OP DE ROUTER
+Il router ha accettato le porte con UPnP, ma da internet non si entra	De router heeft de poorten met UPnP geaccepteerd, maar vanaf internet kom je niet binnen
+il router non ha aperto la nuova porta audio (	de router heeft de nieuwe audiopoort niet geopend (
+il router non ha aperto porte raggiungibili da internet (	de router heeft geen vanaf internet bereikbare poorten geopend (
+il router non può aprire la porta (in uso o politica)	de router kan de poort niet openen (in gebruik of beleid)
+il router non risponde a PCP	de router antwoordt niet op PCP
+il router non risponde con UPnP (	de router antwoordt niet op UPnP (
+il router non risponde più a UPnP: ricomincio la ricerca	de router antwoordt niet meer op UPnP: ik begin opnieuw met zoeken
+il router rifiuta le porte con 	de router weigert de poorten met 
+Il router risponde con 	De router antwoordt met 
+il server	de server
+Il server ha tolto il PTT	De server heeft de PTT losgelaten
+Il server le usa al posto delle porte automatiche, che cambiano a ogni avvio.	De server gebruikt ze in plaats van de automatische poorten, die bij elke start veranderen.
+Il server sta preparando l'accesso: riprova tra qualche secondo.	De server bereidt de toegang voor: probeer het over een paar seconden opnieuw.
+il server ti ha impostato in solo ascolto	de server heeft je op alleen luisteren gezet
+Il server userà porte locali: vanno bene dalla stessa rete locale, oppure da fuori con una DMZ o un inoltro manuale sul router.\n\n	De server gebruikt lokale poorten: die werken vanaf hetzelfde lokale netwerk, of van buiten met een DMZ of handmatig doorsturen op de router.\n\n
+il server è dietro CGNAT o un firewall e il router di questo PC non apre porte con UPnP	de server zit achter CGNAT of een firewall en de router van deze pc opent geen poorten met UPnP
+il server è dietro CGNAT o un firewall e nemmeno le porte di questo PC sono raggiungibili da internet (anche qui CGNAT o firewall)	de server zit achter CGNAT of een firewall en ook de poorten van deze pc zijn niet bereikbaar vanaf internet (ook hier CGNAT of firewall)
+Il server è occupato: è collegato 	De server is bezet, operator verbonden: 
+Il tuo operatore sembra usare il CGNAT: il server potrebbe non essere raggiungibile da internet.	Je provider lijkt CGNAT te gebruiken: de server is mogelijk niet bereikbaar vanaf internet.
+Impossibile aprire l'ingresso audio	Kan de audio-ingang niet openen
+Impossibile aprire l'uscita audio	Kan de audio-uitgang niet openen
+Imposta	Instellen
+Impostazioni	Instellingen
+Impronta dell'abbinamento	Vingerafdruk van de koppeling
+in ascolto su HTTPS porta 	luistert op HTTPS-poort 
+in ascolto su ws://127.0.0.1:	luistert op ws://127.0.0.1:
+In attesa dei dati del panadapter…	Wachten op panadaptergegevens…
+In attesa del client	Wachten op de client
+In attesa del client…	Wachten op de client…
+In attesa dell'abbinamento	Wachten op de koppeling
+In avvio…	Starten…
+In questo PC	Op deze pc
+In SSB gli stessi tasti tornano messaggi WAV	In SSB worden dezelfde toetsen weer WAV-berichten
+In SSB, AM e FM toglie il fruscio tra un intervento e l'altro: apre solo quando sente una voce, non con portanti o scariche.	In SSB, AM en FM haalt hij de ruis weg tussen twee overgangen: hij opent alleen als hij een stem hoort, niet bij draaggolven of storingen.
+IN TRASMISSIONE	ZENDEN
+In trasmissione da 	Zendt sinds 
+In trasmissione non cambio 	Tijdens het zenden wijzig ik niet 
+Indirizzo	Adres
+indirizzo annunciato dalla radio	door de radio gemeld adres
+Indirizzo del programma della radio (TCI)	Adres van het programma van de radio (TCI)
+indirizzo dell'IC-7300	adres van de IC-7300
+indirizzo dell'IC-7300MK2	adres van de IC-7300MK2
+Indirizzo della radio	Adres van de radio
+indirizzo di fabbrica	fabrieksadres
+indirizzo pubblico	publiek adres
+Informazioni e licenze	Info en licenties
+Ingresso del PTT	PTT-ingang
+Ingresso del tasto CW	Ingang van de CW-sleutel
+ingresso seriale	seriële ingang
+Ingresso: audio RX della radio (va al client)	Ingang: RX-geluid van de radio (gaat naar de client)
+Inserisci il nominativo.	Vul de roepnaam in.
+installato come Flatpak: per aggiornarlo scarica il file .flatpak nuovo dalla pagina delle versioni e installalo con «flatpak install --user ./IP-TRX-CTRL-…flatpak» (o aprilo con un doppio clic)	geïnstalleerd als Flatpak: download om bij te werken het nieuwe .flatpak-bestand van de releasepagina en installeer het met «flatpak install --user ./IP-TRX-CTRL-…flatpak» (of open het met een dubbelklik)
+installato con il gestore dei pacchetti del sistema: per aggiornarlo installa il pacchetto nuovo allo stesso modo	geïnstalleerd met het pakketbeheer van het systeem: installeer om bij te werken het nieuwe pakket op dezelfde manier
+installato con il pacchetto di Slackware: per aggiornarlo scarica il .txz nuovo e installalo da root con «upgradepkg ip-trx-ctrl-…txz»	geïnstalleerd met het Slackware-pakket: download om bij te werken de nieuwe .txz en installeer hem als root met «upgradepkg ip-trx-ctrl-…txz»
+Installazione di IP-TRX-CTRL 	Installatie van IP-TRX-CTRL 
+Intensità	Intensiteit
+Intensità cascata	Intensiteit van de waterval
+Interrotto	Onderbroken
+Inverti ruoli	Rollen wisselen
+Invia	Verzenden
+Invio ai programmi di log spento: si accende in Impostazioni › REGISTRO DEI QSO.	Verzenden naar logprogramma's staat uit: aanzetten in Instellingen › QSO-LOGBOEK.
+Invio CW (testo delle macro dal client)	CW verzenden (macrotekst vanaf de client)
+IP pubblico non verificabile dai servizi esterni	Publiek IP niet controleerbaar door externe diensten
+IP pubblico visto da internet: 	Publiek IP niet controleerbaar door externe diensten 
+IP server	Publiek IP gezien vanaf internet:
+IP-TRX-CTRL abbinamento	IP-TRX-CTRL koppeling
+IP-TRX-CTRL abbinamento client	IP-TRX-CTRL koppeling van de client
+IP-TRX-CTRL azzurra	IP-TRX-CTRL lichtblauw
+IP-TRX-CTRL pagina web	IP-TRX-CTRL webpagina
+IP-TRX-CTRL · prima configurazione	IP-TRX-CTRL · eerste instelling
+IP-TRX-CTRL · protezione ROS	IP-TRX-CTRL · SWR-bescherming
+IP-TRX-CTRL · versioni	IP-TRX-CTRL · versies
+IP-TRX-CTRL – GUIDA RAPIDA	IP-TRX-CTRL – SNELGIDS
+IP-TRX-CTRL.app è in una cartella in cui non puoi scrivere (o è ancora dentro il .dmg): spostalo in Applicazioni	IP-TRX-CTRL.app staat in een map waarin je niet kunt schrijven (of nog in de .dmg): verplaats hem naar Programma's
+IPv4 sì (	IPv4 ja (
+IPv6 solo locale (	IPv6 alleen lokaal (
+IPv6 sì (	IPv6 ja (
+Jitter buffer (pre-riempimento): 	Jitterbuffer (voorvulling): 
+KEYER (solo client)\nSSB: F1..F8 trasmettono messaggi WAV (pulsante «File WAV…»). Filtro, compressore e volume come in WavPTT.\nCW: F1..F8 trasmettono testi in CW con il keyer interno della radio (pulsante «Macro…»).\nVariabili: {MYCALL} {CALL} {NR} {RST}. Ctrl+Alt+F1..F8 funzionano anche da altri programmi. Esc interrompe.	KEYER (alleen client)\nSSB: F1..F8 zenden WAV-berichten (knop «WAV-bestanden…»). Filter, compressor en volume zoals in WavPTT.\nCW: F1..F8 zenden CW-teksten met de interne keyer van de radio (knop «Macro…»).\nVariabelen: {MYCALL} {CALL} {NR} {RST}. Ctrl+Alt+F1..F8 werken ook vanuit andere programma's. Esc onderbreekt.
+keyer della radio via CAT	keyer van de radio via CAT
+l'altro PC chiede di tornare a TCP	de andere pc vraagt terug te gaan naar TCP
+L'altro PC ha una versione più vecchia	De andere pc heeft een oudere versie
+l'altro PC riceve su UDP	de andere pc ontvangt op UDP
+l'operatore si è scollegato: il primo che si ricollega trasmette	de operator heeft de verbinding verbroken: wie als eerste opnieuw verbindt, zendt
+l'UPnP l'ha dato un altro apparecchio della rete (	UPnP kwam van een ander apparaat in het netwerk (
+la cartella del programma (	de programmamap (
+La chiave del server «	De sleutel van de server «
+la frequenza del VFO B	de frequentie van VFO B
+la porta CW coincide con quella del CAT (aperta da rigctld): il CW viene inviato via CAT; scegli la seconda porta seriale della radio o un adattatore	de CW-poort is dezelfde als die van CAT (geopend door rigctld): CW wordt via CAT verzonden; kies de tweede seriële poort van de radio of een adapter
+la radio accetta il collegamento, accesso in corso…	de radio accepteert de verbinding, inloggen…
+la radio concede CI-V e audio, apertura dei flussi…	de radio staat CI-V en audio toe, stromen openen…
+la radio ha chiuso i flussi di CI-V e audio	de radio heeft de CI-V- en audiostromen gesloten
+la radio ha chiuso il collegamento	de radio heeft de verbinding gesloten
+la radio ha chiuso la sessione: mi ricollego	de radio heeft de sessie gesloten: ik verbind opnieuw
+la radio ha rifiutato il rinnovo dell'accesso: mi ricollego	de radio weigerde het vernieuwen van de toegang: ik verbind opnieuw
+la radio ha tolto CI-V e audio (un altro programma?): mi ricollego	de radio heeft CI-V en audio ingetrokken (een ander programma?): ik verbind opnieuw
+La radio non accetta testo CW via CAT (send_morse)	De radio accepteert geen CW-tekst via CAT (send_morse)
+La radio non risponde su nessuna porta: controlla cavo, alimentazione e impostazioni CI-V/CAT.	De radio antwoordt op geen enkele poort: controleer kabel, voeding en CI-V/CAT-instellingen.
+la radio rifiuta il collegamento: un altro programma (ARCP-890, wfview…) è già collegato, o KNS è spento nel menu	de radio weigert de verbinding: een ander programma (ARCP-890, wfview…) is al verbonden, of KNS staat uit in het menu
+la radio risponde ma non dà l'identificativo	de radio antwoordt maar geeft geen identificatie
+la radio risponde, accesso in corso…	de radio antwoordt, inloggen…
+la radio risponde, identificativo 	de radio antwoordt, identificatie 
+La radio è collegata in rete (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705…; Kenwood TS-890S): niente cavi USB al PC	De radio zit aan het netwerk (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705…; Kenwood TS-890S): geen USB-kabels naar de pc
+la radio è in uso da 	de radio wordt gebruikt door 
+La rete di Windows è impostata come «Pubblica»: Windows blocca le risposte del router. Impostazioni › Rete e Internet › proprietà della rete › scegli «Privata», poi riavvia il programma.	Het Windows-netwerk staat op «Openbaar»: Windows blokkeert de antwoorden van de router. Instellingen › Netwerk en internet › eigenschappen van het netwerk › kies «Privé» en start dan het programma opnieuw.
+LAN Icom	Icom LAN
+Larghezza	Breedte
+Lascia bloccata	Geblokkeerd laten
+Latenza	Latentie
+Le impostazioni valgono sul server (è lui che misura il ROS e blocca la trasmissione): vengono mandate al server al salvataggio.	De instellingen gelden op de server (die meet de SWR en blokkeert het zenden): ze worden bij het opslaan naar de server gestuurd.
+Le impostazioni valgono sul server. Per cambiarle da qui collega il client a un server 0.2.4 o successivo con la radio in funzione.	De instellingen gelden op de server. Om ze van hier te wijzigen, verbind de client met een server 0.2.4 of nieuwer met de radio aan.
+Le memorie del server le cambia solo un client che può trasmettere (	De geheugens van de server kan alleen een client wijzigen die mag zenden (
+Le parti nuove si possono nascondere per tenere la finestra più piccola.	De nieuwe onderdelen zijn te verbergen om het venster kleiner te houden.
+Leggi dalla radio	Van de radio lezen
+Leggo l'elenco delle radio da Hamlib…	Lijst van radio's uit Hamlib lezen…
+libX11 non disponibile: 	libX11 niet beschikbaar: 
+Linux / Raspberry: il programma crea da solo due cavi (IP-TRX-CTRL RX e TX) con pactl.	Linux / Raspberry: het programma maakt zelf twee kabels (IP-TRX-CTRL RX en TX) met pactl.
+Livello	Niveau
+Livello audio ricevuto dal client	Van de client ontvangen audioniveau
+Livello audio ricevuto dal server	Van de server ontvangen audioniveau
+Livello audio ricevuto dalla radio	Van de radio ontvangen audioniveau
+Livello Hamlib per il guadagno TX (es. MICGAIN)	Hamlib-niveau voor de TX-versterking (bv. MICGAIN)
+lo split	split
+Locatore	Locator
+Macro CW (F1 – F8)	CW-macro's (F1 – F8)
+Manda ogni QSO ai programmi di log con il protocollo UDP di WSJT-X (GridTracker, JTAlert, Log4OM, N1MM…)	Elk QSO naar logprogramma's sturen met het UDP-protocol van WSJT-X (GridTracker, JTAlert, Log4OM, N1MM…)
+manipolatore CW	CW-paddle
+Manipolatore iambico, modo A	Iambic-paddle, modus A
+Manipolatore iambico, modo B	Iambic-paddle, modus B
+Memorie	Geheugens
+Memorie (di questo PC e del server)	Geheugens (van deze pc en van de server)
+Memorie WAV (F1 – F8)	WAV-geheugens (F1 – F8)
+messaggio di controllo 	besturingsbericht 
+metodo non permesso	methode niet toegestaan
+Metodo PTT e CW	PTT- en CW-methode
+Metti mute	Dempen
+Mi scollego da «	Ik verbreek de verbinding met «
+Microfono (verso la radio)	Microfoon (naar de radio)
+Microfono non disponibile (permesso negato?)	Microfoon niet beschikbaar (toegang geweigerd?)
+MIDI non disponibile sul Mac: usa il modo tastiera. 	MIDI niet beschikbaar op de Mac: gebruik de toetsenbordmodus. 
+minuti	minuten
+Mio IP	Mijn IP
+Mio IP (client)	Mijn IP (client)
+Mio nominativo	Mijn roepnaam
+Modello (Hamlib)	Model (Hamlib)
+modello e indirizzo dell'IC-7300	model en adres van de IC-7300
+modo	mode
+MODO CW\nCascata 0-2000 Hz e decodificatore sul pitch (200-1000 Hz, letto dalla radio). Clic su un segnale nella fascia\ndel pitch per spostare il pitch; clic fuori dalla fascia per aprire una finestra di decodifica in più.\nDecodifica (dalla 0.3.9): «DeepCW (rete neurale)» o «Classico». DeepCW è la rete di deepcw-engine (e04, MIT)\nriscritta in C#: ascolta 25 Hz attorno al segnale e legge anche segnali sotto il rumore; il testo esce con 2-3\nsecondi di ritardo, quando è sicuro. La «Larghezza» diventa il campo in cui la sintonia fine automatica\ncerca il segnale (±25-100 Hz). Il Classico usa soglia e velocità RX come prima.	CW-MODE\nWaterval 0-2000 Hz en decoder op de pitch (200-1000 Hz, van de radio gelezen). Klik op een signaal in de pitchband\nom de pitch te verplaatsen; klik buiten de band om een extra decodeervenster te openen.\nDecodering (sinds 0.3.9): «DeepCW (neuraal netwerk)» of «Klassiek». DeepCW is het netwerk van deepcw-engine (e04, MIT),\nherschreven in C#: het luistert 25 Hz rond het signaal en leest ook signalen onder de ruis; de tekst verschijnt 2-3\nseconden later, als hij zeker is. De «Breedte» wordt het bereik waarin de automatische fijnafstemming\nhet signaal zoekt (±25-100 Hz). Klassiek gebruikt drempel en RX-snelheid zoals vroeger.
+MODO CW: FILTRO E CASCATA\nEntrando in CW il programma chiede alla radio il filtro largo (3000 Hz di serie, scelta 1200-3600 Hz) così la\ncascata mostra tutta la banda 0-2000 Hz; togli «Filtro largo» per tornare al filtro stretto. Il cursore\n«Intensità» abbassa il colore del rumore e fa risaltare i segnali; dalla 0.3.9, come in SkyRoof di VE3NEA, ci\nsono anche «Contrasto» e «Colori» (le tavolozze di SkyRoof, valide anche per il panadapter), ogni riga è riferita\nal suo rumore e i segnali stretti non spariscono quando la cascata è bassa. Dalla 0.2.5 la cascata scorre 3 volte più\nveloce (una colonna ogni 21 ms circa, circa 14 secondi visibili). A destra lo scostamento dal pitch (000 sul\npitch), a sinistra la QRG reale dei segnali; col mouse sulla cascata si legge la QRG precisa del punto.	CW-MODE: FILTER EN WATERVAL\nBij het overgaan naar CW vraagt het programma de radio om het brede filter (standaard 3000 Hz, keuze 1200-3600 Hz) zodat de\nwaterval de hele band 0-2000 Hz toont; vink «Breed filter» uit om terug te gaan naar het smalle filter. De schuifregelaar\n«Intensiteit» verlaagt de kleur van de ruis en laat de signalen opvallen; sinds 0.3.9 zijn er, zoals in SkyRoof van VE3NEA,\nook «Contrast» en «Kleuren» (de paletten van SkyRoof, ook voor de panadapter), elke regel wordt afgezet\ntegen zijn eigen ruis en smalle signalen verdwijnen niet als de waterval laag is. Sinds 0.2.5 loopt de waterval 3 keer\nsneller (ongeveer elke 21 ms een kolom, ongeveer 14 seconden zichtbaar). Rechts de afwijking van de pitch (000 op de\npitch), links de echte frequentie van de signalen; met de muis op de waterval lees je de exacte frequentie van dat punt.
+Mute / inibizione: 	Demping / blokkering: 
+Mute / inibizione: —	Demping / blokkering: —
+Mute dell'ingresso audio del server tolto in automatico.	Demping van de audio-ingang van de server automatisch opgeheven.
+Mute dell'uscita audio del server tolto in automatico.	Demping van de audio-uitgang van de server automatisch opgeheven.
+Nel menu della radio: Set › Network › Network Control ON, e un utente in Network User1 (nome e password, al massimo 16 caratteri; IC-705: anche Wi-Fi o rete LAN attiva e collegata). Il programma parla con la radio come RS-BA1, wfview e Hamlib: tre porte UDP (controllo 50001, poi CI-V e audio sulle porte che la radio assegna), audio LPCM 16 bit a 48 kHz ricampionato a 8 kHz. Radio previste: IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705, IC-905. Lascia il modello su «Automatico»: il programma riconosce da solo la radio (dal nome con cui si presenta in rete e dall'identificativo che dà al comando CI-V 19 00) e trova l'indirizzo CI-V che risponde, anche se cambiato nel menu. Kenwood TS-890S: menu KNS acceso con un utente (fino a 32 caratteri), porta 60000; il programma accede con KNS (CAT su TCP 60000, audio VoIP RTP a 16 kHz su UDP 60001) e nel menu della radio l'ingresso audio di trasmissione va messo su LAN. Da fuori casa: VPN (Tailscale, WireGuard) verso la rete della radio, oppure le porte aperte sul router (Icom UDP 50001-50003, Kenwood TCP 60000 e UDP 60001).	In het menu van de radio: Set › Network › Network Control ON en een gebruiker in Network User1 (naam en wachtwoord, maximaal 16 tekens; IC-705: ook wifi of LAN aan en verbonden). Het programma praat met de radio zoals RS-BA1, wfview en Hamlib: drie UDP-poorten (besturing 50001, dan CI-V en audio op de poorten die de radio toewijst), LPCM-geluid 16 bit op 48 kHz, herbemonsterd naar 8 kHz. Ondersteunde radio's: IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705, IC-905. Laat het model op «Automatisch»: het programma herkent de radio zelf (aan de naam waarmee hij zich op het netwerk meldt en aan de identificatie die hij geeft op het CI-V-commando 19 00) en vindt het CI-V-adres dat antwoordt, ook als het in het menu is gewijzigd. Kenwood TS-890S: KNS-menu aan met een gebruiker (tot 32 tekens), poort 60000; het programma logt in met KNS (CAT via TCP 60000, VoIP-geluid RTP op 16 kHz via UDP 60001) en in het menu van de radio moet de audio-ingang voor het zenden op LAN staan. Buitenshuis: VPN (Tailscale, WireGuard) naar het netwerk van de radio, of de poorten open op de router (Icom UDP 50001-50003, Kenwood TCP 60000 en UDP 60001).
+Nel programma digitale scegli la radio «TCI Client» (JTDX: Impostazioni › Radio › TCI) con indirizzo 127.0.0.1 e questa porta (di serie 40001): frequenza, modo, split e PTT passano alla radio, l'audio ricevuto arriva al programma e quello che trasmette va alla radio, come per una radio SDR con TCI. Il server ascolta solo su questo PC. Stato: 	Kies in het digitale programma de radio «TCI Client» (JTDX: Instellingen › Radio › TCI) met adres 127.0.0.1 en deze poort (standaard 40001): frequentie, mode, split en PTT gaan naar de radio, het ontvangen geluid komt in het programma en wat het zendt gaat naar de radio, zoals bij een SDR-radio met TCI. De server luistert alleen op deze pc. Status: 
+Nero	Zwart
+nero	zwart
+nessun abbinamento	geen koppeling
+nessun altro router UPnP: non uso l'apparecchio 	geen andere UPnP-router: ik gebruik het apparaat niet 
+nessun broker	geen broker
+Nessun cavo trovato: installa BlackHole 2ch (brew install blackhole-2ch) e riavvia il programma.	Geen kabel gevonden: installeer BlackHole 2ch (brew install blackhole-2ch) en start het programma opnieuw.
+Nessun cavo trovato: installa VB-CABLE (lo propone l'installatore) e riavvia il PC.	Geen kabel gevonden: installeer VB-CABLE (het installatieprogramma biedt het aan) en start de pc opnieuw.
+Nessun client abbinato.	Geen gekoppelde client.
+Nessun dispositivo MIDI trovato. 	Geen MIDI-apparaat gevonden. 
+Nessun filtro	Geen filter
+nessun filtro: escono anche le porte alte	geen filter: ook hoge poorten gaan naar buiten
+nessun indirizzo del server sul broker	geen serveradres op de broker
+nessun indirizzo IPv6 pubblico su questo PC	geen publiek IPv6-adres op deze pc
+nessun pacchetto UDP da 4 s	geen UDP-pakket sinds 4 s
+nessun server abbinato	geen gekoppelde server
+Nessun server abbinato.	Geen gekoppelde server.
+Nessun server ha risposto a questo codice fisso (cifre sbagliate, codice fisso disattivato o cambiato, server spento).	Geen server heeft geantwoord op deze vaste code (verkeerde cijfers, vaste code uit of gewijzigd, server uit).
+Nessun server ha risposto a questo numero (cifre sbagliate, numero scaduto o broker MQTT irraggiungibili).	Geen server heeft geantwoord op dit getal (verkeerde cijfers, getal verlopen of MQTT-brokers onbereikbaar).
+nessuna memoria	geen geheugens
+Nessuna porta aperta sul router: aspetto le porte del client	Geen poort open op de router: ik wacht op de poorten van de client
+Nessuna porta apribile	Geen poort kan worden geopend
+nessuna porta per il CW: il CW viene inviato via CAT	geen poort voor CW: CW wordt via CAT verzonden
+Nessuna porta è apribile: io mi spengo perché non riesco a funzionare.	Geen poort kan worden geopend: ik stop omdat ik niet kan werken.
+nessuna porta è risultata raggiungibile da internet su nessuno dei due lati	aan geen van beide kanten bleek een poort vanaf internet bereikbaar
+nessuna risorsa libera	geen vrije middelen
+nessuna risposta	geen antwoord
+nessuna risposta (i pacchetti vengono scartati: firewall, router senza inoltro o CGNAT)	geen antwoord (de pakketten worden weggegooid: firewall, router zonder doorsturen of CGNAT)
+Niente cambi di frequenza, modo, filtro e split durante la trasmissione	Geen wijzigingen van frequentie, mode, filter en split tijdens het zenden
+Nome	Naam
+nome del client	naam van de client
+nome del server	naam van de server
+Nome sul tasto	Naam op de toets
+nome utente (da 1 a 32 caratteri) e password (al massimo 32) dell'utente KNS della radio	gebruikersnaam (1 tot 32 tekens) en wachtwoord (maximaal 32) van de KNS-gebruiker van de radio
+Nome utente e password della radio: al massimo 	Gebruikersnaam en wachtwoord van de radio: maximaal 
+nome utente e password della radio: al massimo 16 caratteri (come nel menu Network User della radio)	gebruikersnaam en wachtwoord van de radio: maximaal 16 tekens (zoals in het menu Network User van de radio)
+nome utente o password della radio sbagliati	gebruikersnaam of wachtwoord van de radio verkeerd
+nome utente o password KNS sbagliati (provati amministratore e utente): controlla il menu KNS della radio	KNS-gebruikersnaam of -wachtwoord verkeerd (beheerder en gebruiker geprobeerd): controleer het KNS-menu van de radio
+Nominativo	Roepnaam
+nominativo	roepnaam
+non autorizzato (PCP disattivato o vietato per questo PC nel router)	niet toegestaan (PCP uit of voor deze pc verboden in de router)
+non avviata: 	niet gestart: 
+Non c'è ancora un abbinamento da esportare.	Er is nog geen koppeling om te exporteren.
+Non collegato al server	Niet verbonden met de server
+non configurata	niet ingesteld
+non disponibile su Windows 32 bit	niet beschikbaar op Windows 32 bit
+Non disponibile su Windows 32 bit.	Niet beschikbaar op Windows 32 bit.
+non disponibile: 	niet beschikbaar: 
+Non disponibili nella versione per Windows 32 bit.	Niet beschikbaar in de versie voor Windows 32 bit.
+non il router che porta a internet: le porte aperte lì non arrivano da fuori.\nAttiva l'UPnP sul router principale (di solito 192.168.1.1 o 192.168.0.1) e, se puoi, spegnilo sull'altro apparecchio. Oppure scegli due porte in Impostazioni › PORTE APERTE SUL ROUTER e inoltrale a mano verso questo PC.	niet de router naar internet: daar geopende poorten komen van buiten niet aan.\nSchakel UPnP in op de hoofdrouter (meestal 192.168.1.1 of 192.168.0.1) en zet het, als dat kan, uit op het andere apparaat. Of kies twee poorten in Instellingen › POORTEN GEOPEND OP DE ROUTER en stuur ze met de hand door naar deze pc.
+NON raggiungibile	NIET bereikbaar
+Non riesco a preparare l'abbinamento: il motivo è nell'ultima riga del registro qui sotto. Poi premi Riprova.	Ik kan de koppeling niet voorbereiden: de reden staat in de laatste regel van het logbestand hieronder. Druk dan op Opnieuw proberen.
+Non riesco a salvare: 	Kan niet opslaan: 
+Non riesco a salvarla: 	Kan haar niet opslaan: 
+Non riesco a salvarlo: 	Kan hem niet opslaan: 
+Non riesco a scrivere il registro: 	Kan het logboek niet schrijven: 
+non risponde	antwoordt niet
+non sono compatibili. Aggiorna tutti e due i PC alla stessa versione.	zijn niet compatibel. Werk beide pc's bij naar dezelfde versie.
+non verificabile	niet controleerbaar
+non verificabile (portquiz.net non risponde)	niet controleerbaar (portquiz.net antwoordt niet)
+non verificabile (servizi esterni non disponibili): la considero buona	niet controleerbaar (externe diensten niet beschikbaar): ik beschouw het als goed
+Notch automatico (ANF)	Automatische notch (ANF)
+Notch automatico (Hamlib ANF)	Automatische notch (Hamlib ANF)
+Note	Notities
+Note (	Notities (
+Notte	Nacht
+notte	nacht
+NOVITÀ DELLA 0.3.9\n- Decodifica CW con la rete neurale DeepCW (scheda CW › «Decodifica»), cascata in stile SkyRoof con «Contrasto»\n  e «Colori»: vedi MODO CW più sotto.\n- Meno RAM: l'eseguibile non è più compresso (26-40 MB in meno mentre il programma è aperto).\n- Ricerca del router (UPnP): il programma chiede prima al router se risponde e solo dopo usa Open.NAT; prima\n  la ricerca poteva occupare fino a tre core per 30 secondi ogni minuto e mezzo.\n- Linux: niente giri a vuoto se la scheda audio USB si stacca.	NIEUW IN 0.3.9\n- CW-decodering met het neurale netwerk DeepCW (tabblad CW › «Decoderen»), waterval in SkyRoof-stijl met «Contrast»\n  en «Kleuren»: zie CW-MODE hieronder.\n- Minder RAM: het programmabestand is niet meer gecomprimeerd (26-40 MB minder zolang het programma open is).\n- Router zoeken (UPnP): het programma vraagt eerst of de router antwoordt en gebruikt pas daarna Open.NAT; vroeger\n  kon het zoeken tot drie kernen 30 seconden lang elke anderhalve minuut bezetten.\n- Linux: geen lege lussen meer als de USB-geluidskaart wordt losgekoppeld.
+NOVITÀ DELLA 0.4.0\n- .NET 10: .NET 8 non riceve più correzioni di sicurezza dal 10 novembre 2026 (Windows 7 resta su .NET 6).\n- Aggiornamenti firmati: l'aggiornamento automatico installa solo versioni firmate dall'autore (SHA256SUMS\n  firmato); un file sostituito su GitHub o una versione senza firma non si installano da soli.\n- Flatpak per Linux (x86_64 e ARM64) con Hamlib e i cavi audio virtuali; Homebrew sui Mac; winget su Windows.\n- Audio Opus con meno memoria temporanea (Concentus 2.2).	NIEUW IN 0.4.0\n- .NET 10: .NET 8 krijgt sinds 10 november 2026 geen beveiligingsupdates meer (Windows 7 blijft op .NET 6).\n- Ondertekende updates: de automatische update installeert alleen versies die door de auteur zijn ondertekend (ondertekende\n  SHA256SUMS); een op GitHub vervangen bestand of een versie zonder handtekening wordt niet vanzelf geïnstalleerd.\n- Flatpak voor Linux (x86_64 en ARM64) met Hamlib en de virtuele audiokabels; Homebrew op de Mac; winget op Windows.\n- Opus-audio met minder tijdelijk geheugen (Concentus 2.2).
+NR neurale	Neurale NR
+NR neurale spento: 	Neurale NR uit: 
+Numero	Getal
+Numero di abbinamento (10 cifre) mostrato dal server, o codice fisso del server (12 cifre)	Koppelgetal (10 cijfers) van de server, of de vaste code van de server (12 cijfers)
+Numero di abbinamento da dettare al client (10 minuti, una sola volta)	Koppelgetal om aan de client te dicteren (10 minuten, één keer)
+Numero non valido: servono 	Ongeldig getal: er zijn nodig 
+numero temporaneo	tijdelijk getal
+nuova	nieuw
+Nuova QRG (Hz)	Nieuwe frequentie (Hz)
+Ogni QSO va anche a 	Elk QSO gaat ook naar 
+Operatore alla radio (	Operator bij de radio (
+pacat/parec non disponibili: 	pacat/parec niet beschikbaar: 
+Pacchetti persi	Verloren pakketten
+PACCHETTO	PAKKET
+pactl non disponibile (installa pulseaudio-utils o pipewire-pulse)	pactl niet beschikbaar (installeer pulseaudio-utils of pipewire-pulse)
+pagina non trovata	pagina niet gevonden
+pagina web	webpagina
+pagina web da 	webpagina van 
+Panadapter dallo scopio della radio (comandi CI-V 27 10 e 27 11 sul flusso di rete)	Panadapter uit de scope van de radio (CI-V-commando's 27 10 en 27 11 via de netwerkstroom)
+PANADAPTER DELLA RADIO	PANADAPTER VAN DE RADIO
+PANADAPTER DELLA RADIO (dalla 0.3.0)\nLo spettro della radio, a scelta: sul server Impostazioni › Panadapter (spento all'installazione), su ogni PC\nImpostazioni › Finestra principale. SDR con CAT via TCI: flusso IQ, niente altro da impostare. Icom con scopio:\nuna porta CI-V che Hamlib non usa (per esempio la seconda porta USB impostata come CI-V), velocità e indirizzo\nCI-V della radio. Clic sullo spettro = sintonia lì, rotella = un passo. Funzione nuova: se resta in attesa dei\ndati, la riga di stato e sessioni.log (righe PANADAPTER) dicono cosa manca.\nFonti: Icom CI-V Reference Guide IC-9700 e IC-7300MK2 (comandi 27 00, 27 10, 27 11)\n  https://www.icomfrance.com/uploads/files/produit/not-IC-9700_ENG_CI-V_1-en.pdf\n  https://icomuk.co.uk/files/icom/PDF/productAdditionalFile/IC-7300MK2_ENG_CI-V_0.pdf\n  Libreria TCI github.com/ftl/tci (iq_start, iq_samplerate, dds, rx_nr_enable, rx_nb_enable, rx_anf_enable, sql_enable)\n  https://pkg.go.dev/github.com/ftl/tci/client\n  Manuale di rigctl (funzioni NR, NB, ANF, COMP; livelli ATT, PREAMP, AGC, SQL, ALC)\n  https://hamlib.sourceforge.net/html/rigctl.1.html	PANADAPTER VAN DE RADIO (sinds 0.3.0)\nHet spectrum van de radio, naar keuze: op de server Instellingen › Panadapter (uit bij installatie), op elke pc\nInstellingen › Hoofdvenster. SDR met CAT via TCI: IQ-stroom, verder niets in te stellen. Icom met scope:\neen CI-V-poort die Hamlib niet gebruikt (bijvoorbeeld de tweede USB-poort als CI-V ingesteld), snelheid en CI-V-\nadres van de radio. Klik op het spectrum = daar afstemmen, muiswiel = één stap. Nieuwe functie: blijft hij wachten op\ngegevens, dan zeggen de statusregel en sessioni.log (regels PANADAPTER) wat ontbreekt.\nBronnen: Icom CI-V Reference Guide IC-9700 en IC-7300MK2 (commando's 27 00, 27 10, 27 11)\n  https://www.icomfrance.com/uploads/files/produit/not-IC-9700_ENG_CI-V_1-en.pdf\n  https://icomuk.co.uk/files/icom/PDF/productAdditionalFile/IC-7300MK2_ENG_CI-V_0.pdf\n  TCI-bibliotheek github.com/ftl/tci (iq_start, iq_samplerate, dds, rx_nr_enable, rx_nb_enable, rx_anf_enable, sql_enable)\n  https://pkg.go.dev/github.com/ftl/tci/client\n  Handleiding van rigctl (functies NR, NB, ANF, COMP; niveaus ATT, PREAMP, AGC, SQL, ALC)\n  https://hamlib.sourceforge.net/html/rigctl.1.html
+Panadapter della radio (se il server lo fornisce)	Panadapter van de radio (als de server hem levert)
+PANADAPTER DELLA RADIO (SERVER)	PANADAPTER VAN DE RADIO (SERVER)
+Panadapter della radio per i client e per questa finestra	Panadapter van de radio voor de clients en voor dit venster
+Passo di sintonia	Afstemstap
+PEDALE PTT E TASTO CW (CLIENT)	PTT-PEDAAL EN CW-SLEUTEL (CLIENT)
+PEDALE PTT E TASTO CW (client)\nImpostazioni › «Pedale PTT e tasto CW». Collega un pedale tra RTS e CTS e un tasto verticale tra DTR e DSR di una\nporta seriale (anche adattatore USB): il programma alza RTS e DTR e legge CTS/DSR/DCD ogni millisecondo.\nIl tasto viene ripetuto sul server con un ritardo fisso (250 ms di serie) che assorbe i ritardi di internet.\nVa bene anche la porta virtuale di un altro programma: su Windows una coppia com0com (RTS→CTS, DTR→DSR).	PTT-PEDAAL EN CW-SLEUTEL (client)\nInstellingen › «PTT-pedaal en CW-sleutel». Sluit een pedaal aan tussen RTS en CTS en een handsleutel tussen DTR en DSR van een\nseriële poort (ook USB-adapter): het programma zet RTS en DTR hoog en leest CTS/DSR/DCD elke milliseconde.\nDe sleutel wordt op de server herhaald met een vaste vertraging (standaard 250 ms) die de vertragingen van internet opvangt.\nOok de virtuele poort van een ander programma werkt: op Windows een com0com-paar (RTS→CTS, DTR→DSR).
+Per 20 giri il server e il client si sono scambiati sul broker MQTT le porte aperte con UPnP e hanno provato a collegarsi in tutti e due i versi, senza riuscirci.	20 rondes lang hebben server en client via de MQTT-broker de met UPnP geopende poorten uitgewisseld en geprobeerd in beide richtingen te verbinden, zonder succes.
+Per invertire i ruoli i due programmi devono essere collegati.	Om de rollen te wisselen moeten de twee programma's verbonden zijn.
+Per mandare una nota il client dev'essere collegato al server.	Om een notitie te sturen moet de client met de server verbonden zijn.
+per questo sistema non c'è un pacchetto che si aggiorna da solo	voor dit systeem is er geen pakket dat zichzelf bijwerkt
+Per usare il programma serve la dichiarazione d'uso radioamatoriale.	Om het programma te gebruiken is de verklaring van zendamateurgebruik nodig.
+Percorso del programma non disponibile.	Pad van het programma niet beschikbaar.
+Percorso di rigctld	Pad naar rigctld
+Percorso di rigctld (vuoto = automatico)	Pad naar rigctld (leeg = automatisch)
+perforazione non riuscita dopo 	hole punching mislukt na 
+perforazione non riuscita: l'audio resta su TCP	hole punching mislukt: het geluid blijft op TCP
+perforazione riuscita in 	hole punching gelukt in 
+perforazione riuscita verso 	hole punching gelukt naar 
+PIÙ ASCOLTATORI (server, dalla 0.3.6)\nImpostazioni › Sicurezza in trasmissione (server) › «Altri client e pagine web possono collegarsi in solo ascolto»\n(attiva di serie). Mentre un operatore usa la radio, fino a 8 altri client abbinati o pagine web si collegano lo\nstesso: sentono l'audio della radio e vedono frequenza e strumenti, ma non trasmettono né cambiano nulla. In alto\ncompare «tu sei in solo ascolto: trasmette X»; sul server il riquadro dell'altro PC mostra gli ascoltatori.\nQuando l'operatore si scollega gli ascoltatori vengono scollegati e il primo che si ricollega diventa operatore.	MEER LUISTERAARS (server, sinds 0.3.6)\nInstellingen › Zendveiligheid (server) › «Andere clients en webpagina's kunnen alleen luisterend verbinden»\n(standaard aan). Terwijl een operator de radio gebruikt, kunnen tot 8 andere gekoppelde clients of webpagina's toch\nverbinden: ze horen het geluid van de radio en zien frequentie en meters, maar zenden niet en wijzigen niets. Bovenaan\nverschijnt «je luistert alleen: X zendt»; op de server toont het vak van de andere pc de luisteraars.\nAls de operator de verbinding verbreekt, worden de luisteraars losgekoppeld en wie als eerste opnieuw verbindt wordt operator.
+Play: ascolto sull'uscita audio locale, senza PTT.	Play: afspelen op de lokale audio-uitgang, zonder PTT.
+Porta	Poort
+porta 	poort 
+Porta al pitch (QSY)	Naar de pitch (QSY)
+Porta CI-V	CI-V-poort
+porta CI-V non scelta	CI-V-poort niet gekozen
+Porta CW 	CW-poort 
+porta del PC occupata	pc-poort bezet
+Porta di controllo della radio non valida (di solito 50001).	Ongeldige besturingspoort van de radio (meestal 50001).
+Porta HTTPS	HTTPS-poort
+porta nuova del server	nieuwe poort van de server
+porta nuova in rete locale	nieuwe poort op het lokale netwerk
+Porta PTT 	PTT-poort 
+Porta seriale	Seriële poort
+Porta seriale 	Seriële poort 
+Porta seriale del client letta come ingresso: un pedale tra RTS e CTS, un tasto verticale tra DTR e DSR. Va bene anche la porta virtuale di un altro programma (su Windows una coppia com0com).	Seriële poort van de client als ingang gelezen: een pedaal tussen RTS en CTS, een handsleutel tussen DTR en DSR. Ook de virtuele poort van een ander programma werkt (op Windows een com0com-paar).
+Porta seriale per il CW	Seriële poort voor CW
+Porta seriale per RTS/DTR	Seriële poort voor RTS/DTR
+Porta seriale – DTR	Seriële poort – DTR
+Porta seriale – RTS	Seriële poort – RTS
+Porta TCI	TCI-poort
+Porta UDP	UDP-poort
+porta UDP 	UDP-poort 
+PORTE 	POORTEN 
+Porte 8883 e 8886: collegamento cifrato (TLS) con il certificato verificato; se non riesce il programma usa la 1883 da solo. I messaggi sono comunque cifrati con la chiave dell'abbinamento. Di serie: 	Poorten 8883 en 8886: versleutelde verbinding (TLS) met gecontroleerd certificaat; lukt dat niet, dan gebruikt het programma zelf 1883. De berichten zijn hoe dan ook versleuteld met de koppelsleutel. Standaard: 
+PORTE APERTE SUL ROUTER	POORTEN GEOPEND OP DE ROUTER
+Porte automatiche	Automatische poorten
+Porte automatiche in uso adesso (cambiano a ogni avvio)	Nu gebruikte automatische poorten (veranderen bij elke start)
+PORTE con le porte del client non sono riuscito ad aprirne due: torno alle porte casuali	POORTEN met de poorten van de client kon ik er geen twee openen: terug naar willekeurige poorten
+porte del server non pronte	poorten van de server niet klaar
+PORTE E COLLEGAMENTO\nIl server apre due porte con UPnP (controllo TCP, audio TCP+UDP) e chiede a un server esterno se sono davvero\nraggiungibili da internet; le prime due porte utili vanno sul broker MQTT. Il client le prova; se non riesce apre\nle sue porte, le verifica e le manda al server sul broker MQTT: il server si collega al client (collegamento\ninverso) oppure cambia le sue porte. Il ciclo si ripete per 20 giri; dopo il ventesimo compare «Nessuna porta è\napribile» e il client si chiude con «Exit». Attiva UPnP su almeno uno dei due router.\nRouter senza UPnP: il server usa comunque due porte locali (vanno bene con DMZ o inoltro manuale, e sempre dalla\nstessa rete locale). Se i due PC sono nella stessa casa il client prova anche l'indirizzo locale del server.\nSe le porte del server non sono raggiungibili da internet compare un avviso con le porte da inoltrare.\nA collegamento fatto l'audio prova anche UDP (STUN e perforazione del NAT); se UDP non passa resta su TCP.\nIl percorso in uso compare nella riga della rete dell'altro PC («audio UDP» o «audio TCP»).\nRETI FILTRATE (dalla 0.2.4): all'avvio il client prova quali porte escono dalla sua rete (443, 80, 8443, 8080…).\nSe la rete le filtra (aziende, alberghi, Wi-Fi pubblici) manda l'elenco al server sul broker MQTT e il server\nchiede al router proprio quelle come porte esterne, inoltrate verso porte libere del PC.\nABBINAMENTO CON IL CICLO DELLE PORTE (dalla 0.2.7): il server dice al client se le sue porte sono raggiungibili da\ninternet (e se è dietro CGNAT). Se i due PC escono con lo stesso IP pubblico il client prova prima la rete locale.\nSe il collegamento diretto non riesce partono fino a 20 giri: in ognuno il client apre una porta NUOVA (a giri\nalterni una comune come 443, 80, 8080 o una a caso), la verifica e la propone al server sul broker; il server\nprova a collegarsi a lei (collegamento inverso), poi apre anche lui una porta nuova, la verifica e la comunica;\nil client la prova subito. Nessuna porta viene provata due volte. Una porta del server raggiungibile da internet\ndiventa la sua porta di controllo. Tutto lo scambio compare riga per riga nella finestra di abbinamento.\nROUTER (dalla 0.2.8): il router si cerca prima con UPnP e solo se non risponde con NAT-PMP. Se rifiuta le porte\nil programma prova l'altro protocollo; se le rifiuta comunque usa una porta del PC (rete locale, DMZ, inoltro\nmanuale) e l'abbinamento continua con il ciclo delle porte e il collegamento inverso.\nPORTE APERTE SUL ROUTER (dalla 0.3.4): in Impostazioni si scrivono due porte, controllo (TCP) e audio\n(TCP e UDP), da inoltrare a mano sul router principale verso il PC con lo stesso numero dentro e fuori. Il server\nle usa al posto di quelle casuali; il client le propone per il collegamento inverso. Sotto c'è l'elenco delle due\nporte da aprire, con «Copia l'elenco». Se all'UPnP risponde un altro apparecchio della rete (ripetitore, nodo\nmesh, router in cascata: il suo IP esterno è nella stessa rete del PC) il programma non lo usa e lo scrive nel\nregistro; con doppio NAT o CGNAT prova una sola porta invece di 6.\nFIREWALL DI WINDOWS: l'installatore consente il programma su tutte le reti; con le versioni portatili usa\nImpostazioni › Rete e audio › «Consenti nel firewall di Windows» (serve soprattutto sul server).	POORTEN EN VERBINDING\nDe server opent twee poorten met UPnP (besturing TCP, audio TCP+UDP) en vraagt een externe server of ze echt\nbereikbaar zijn vanaf internet; de eerste twee bruikbare poorten gaan naar de MQTT-broker. De client probeert ze; lukt dat niet, dan opent hij\nzijn eigen poorten, controleert ze en stuurt ze via de MQTT-broker naar de server: de server verbindt met de client (omgekeerde\nverbinding) of wisselt zijn poorten. De cyclus herhaalt zich 20 rondes; na de twintigste verschijnt «Geen poort kan worden\ngeopend» en sluit de client met «Exit». Schakel UPnP in op minstens één van de twee routers.\nRouter zonder UPnP: de server gebruikt toch twee lokale poorten (goed met DMZ of handmatig doorsturen, en altijd vanaf\nhetzelfde lokale netwerk). Zijn de twee pc's in hetzelfde huis, dan probeert de client ook het lokale adres van de server.\nZijn de poorten van de server niet bereikbaar vanaf internet, dan verschijnt een melding met de door te sturen poorten.\nNa het verbinden probeert het geluid ook UDP (STUN en NAT-hole-punching); komt UDP er niet door, dan blijft het op TCP.\nDe gebruikte weg staat in de netwerkregel van de andere pc («audio UDP» of «audio TCP»).\nGEFILTERDE NETWERKEN (sinds 0.2.4): bij het starten probeert de client welke poorten uit zijn netwerk naar buiten gaan (443, 80, 8443, 8080…).\nFiltert het netwerk ze (bedrijven, hotels, openbare wifi), dan stuurt hij de lijst via de MQTT-broker naar de server en de server\nvraagt de router precies die als externe poorten, doorgestuurd naar vrije poorten van de pc.\nKOPPELEN MET DE POORTCYCLUS (sinds 0.2.7): de server vertelt de client of zijn poorten bereikbaar zijn vanaf\ninternet (en of hij achter CGNAT zit). Gaan beide pc's met hetzelfde publieke IP naar buiten, dan probeert de client eerst het lokale netwerk.\nLukt de directe verbinding niet, dan starten tot 20 rondes: in elke ronde opent de client een NIEUWE poort (om de andere\nronde een gangbare zoals 443, 80, 8080 of een willekeurige), controleert hem en stelt hem via de broker aan de server voor; de server\nprobeert ermee te verbinden (omgekeerde verbinding), opent dan zelf een nieuwe poort, controleert hem en meldt hem;\nde client probeert hem meteen. Geen poort wordt twee keer geprobeerd. Een vanaf internet bereikbare poort van de server\nwordt zijn besturingspoort. De hele uitwisseling verschijnt regel voor regel in het koppelvenster.\nROUTER (sinds 0.2.8): de router wordt eerst met UPnP gezocht en alleen als die niet antwoordt met NAT-PMP. Weigert hij de poorten,\ndan probeert het programma het andere protocol; weigert hij ze toch, dan gebruikt het een pc-poort (lokaal netwerk, DMZ, handmatig\ndoorsturen) en gaat het koppelen verder met de poortcyclus en de omgekeerde verbinding.\nPOORTEN GEOPEND OP DE ROUTER (sinds 0.3.4): in de Instellingen vul je twee poorten in, besturing (TCP) en audio\n(TCP en UDP), die je op de hoofdrouter met de hand doorstuurt naar de pc, met hetzelfde nummer binnen en buiten. De server\ngebruikt ze in plaats van de willekeurige; de client stelt ze voor voor de omgekeerde verbinding. Eronder staat de lijst van de twee\nte openen poorten, met «Lijst kopiëren». Antwoordt een ander apparaat in het netwerk op UPnP (repeater, mesh-\nknooppunt, router in cascade: zijn externe IP ligt in hetzelfde netwerk als de pc), dan gebruikt het programma het niet en schrijft het in het\nlogbestand; bij dubbele NAT of CGNAT probeert het één poort in plaats van 6.\nWINDOWS-FIREWALL: het installatieprogramma staat het programma toe op alle netwerken; gebruik bij de draagbare versies\nInstellingen › Netwerk en audio › «Toestaan in de Windows-firewall» (vooral nodig op de server).
+PORTE ifconfig.co ha provato 	POORTEN ifconfig.co heeft geprobeerd 
+PORTE ifconfig.co non disponibile: 	POORTEN ifconfig.co niet beschikbaar: 
+PORTE ifconfig.co: risposta 	POORTEN ifconfig.co: antwoord 
+PORTE il client esce solo da alcune porte (	POORTEN de client gaat alleen via sommige poorten naar buiten (
+PORTE la porta 	POORTEN poort 
+PORTE porta esterna 	POORTEN externe poort 
+PORTE porta scelta 	POORTEN gekozen poort 
+PORTE portchecker.io ha provato la porta 	POORTEN portchecker.io heeft poort geprobeerd 
+PORTE portchecker.io non disponibile: 	POORTEN portchecker.io niet beschikbaar: 
+PORTE portchecker.io: risposta 	POORTEN portchecker.io: antwoord 
+PORTE porte scelte dall'utente tolte: si torna alle porte automatiche	POORTEN door de gebruiker gekozen poorten verwijderd: terug naar automatische poorten
+PORTE porte scelte per il client: controllo 	POORTEN voor de client gekozen poorten: besturing 
+PORTE prime due porte utili del server: controllo TCP 	POORTEN eerste twee bruikbare poorten van de server: besturing TCP 
+Porte scelte da aprire sul router	Gekozen poorten om op de router te openen
+PORTE uscita del client: 	POORTEN uitgang van de client: 
+PORTE uso le porte scelte: controllo TCP 	POORTEN ik gebruik de gekozen poorten: besturing TCP 
+PORTE verifica esterna TCP 	POORTEN externe TCP-controle 
+Porte, chiavi e riconnessione sono gestite in automatico.	Poorten, sleutels en herverbinding worden automatisch beheerd.
+Potenza	Vermogen
+POTENZA\nCursore da 1 a 100 W se la radio converte in watt, altrimenti da 1 a 100 %.	VERMOGEN\nSchuifregelaar van 1 tot 100 W als de radio naar watt omrekent, anders van 1 tot 100 %.
+Preamplificatore: ogni clic passa al valore successivo, poi spento	Voorversterker: elke klik gaat naar de volgende waarde, dan uit
+Precedenza a chi è alla radio: dopo una trasmissione locale il client non trasmette per	Voorrang voor wie bij de radio zit: na een lokale uitzending zendt de client niet gedurende
+predefinito	standaard
+Preparo il numero…	Getal voorbereiden…
+previsione porta: provo 32 porte da 	poortvoorspelling: ik probeer 32 poorten vanaf 
+Prima di sbloccare controlla antenna, cavo e connettori, l'accordatore e che la frequenza sia nella banda dell'antenna.	Controleer vóór het ontgrendelen antenne, kabel en connectoren, de tuner en of de frequentie binnen de band van de antenne valt.
+PROBE ricevuto da 	PROBE ontvangen van 
+PROGRAMMI DIGITALI (CLIENT)	DIGITALE PROGRAMMA'S (CLIENT)
+PROGRAMMI DIGITALI (client, non su Windows 32 bit)\nImpostazioni › «Programmi digitali». Nel programma (WSJT-X, JTDX, JS8Call, fldigi…) scegli la radio Hamlib\n«NET rigctl», indirizzo 127.0.0.1:4532, PTT «CAT». Audio:\n- Windows 64 bit: VB-CABLE (lo propone l'installatore). Con un cavo il programma usa «CABLE Output» come ingresso\n  e «CABLE Input» come uscita; IP-TRX-CTRL fa il contrario e lavora in semi-duplex. Con due cavi uno per direzione.\n- macOS: BlackHole 2ch (brew install blackhole-2ch).\n- Linux / Raspberry: il programma crea da solo i cavi IPTRX_RX e IPTRX_TX con pactl. Nel programma digitale:\n  ingresso «Monitor of IP-TRX-CTRL_RX», uscita «IP-TRX-CTRL_TX».\nQuando il programma chiede il PTT, IP-TRX-CTRL trasmette con l'audio del programma invece del microfono.	DIGITALE PROGRAMMA'S (client, niet op Windows 32 bit)\nInstellingen › «Digitale programma's». Kies in het programma (WSJT-X, JTDX, JS8Call, fldigi…) de Hamlib-radio\n«NET rigctl», adres 127.0.0.1:4532, PTT «CAT». Audio:\n- Windows 64 bit: VB-CABLE (het installatieprogramma biedt het aan). Met één kabel gebruikt het programma «CABLE Output» als ingang\n  en «CABLE Input» als uitgang; IP-TRX-CTRL doet het omgekeerde en werkt halfduplex. Met twee kabels één per richting.\n- macOS: BlackHole 2ch (brew install blackhole-2ch).\n- Linux / Raspberry: het programma maakt zelf de kabels IPTRX_RX en IPTRX_TX met pactl. In het digitale programma:\n  ingang «Monitor of IP-TRX-CTRL_RX», uitgang «IP-TRX-CTRL_TX».\nAls het programma om PTT vraagt, zendt IP-TRX-CTRL met het geluid van het programma in plaats van de microfoon.
+Programmi digitali: 	Digitale programma's: 
+Programmi digitali: audio non avviato (	Digitale programma's: audio niet gestart (
+Pronto	Klaar
+Pronto · F1..F8 (Ctrl+Alt+F1..F8 da altri programmi), Esc interrompe · il microfono è escluso mentre parte un messaggio	Klaar · F1..F8 (Ctrl+Alt+F1..F8 vanuit andere programma's), Esc onderbreekt · de microfoon is gedempt terwijl een bericht loopt
+Pronto · F1..F8 mandano il testo della macro al server, che lo trasmette in CW (	Klaar · F1..F8 sturen de macrotekst naar de server, die hem in CW zendt (
+PROTEZIONE ROS\nIl server legge il ROS (SWR) della radio mentre trasmette. Con ROS da 1.9 in su la barra del ROS lampeggia in\nrosso (avviso). Con ROS da 2.5 in su per due letture di fila (circa un secondo) il server toglie il PTT, ferma\nmessaggi WAV, CW e audio verso la radio e blocca la trasmissione; sul client (e sul server) compare una finestra.\nLa trasmissione resta bloccata finché non premi «Sblocca la trasmissione»: se hai chiuso la finestra, clic sulla\nbarra del ROS per riaprirla. Controlla antenna, cavi, accordatore e banda prima di sbloccare.\nLa protezione è attiva dall'installazione; si disattiva o si cambiano le soglie in Impostazioni › Radio (server),\nanche dal client quando è collegato. Funziona se la radio fornisce il ROS a Hamlib (livello SWR).	SWR-BESCHERMING\nDe server leest tijdens het zenden de SWR van de radio. Vanaf SWR 1,9 knippert de SWR-balk\nrood (waarschuwing). Vanaf SWR 2,5 bij twee metingen achter elkaar (ongeveer een seconde) laat de server de PTT los, stopt\nWAV-berichten, CW en geluid naar de radio en blokkeert het zenden; op de client (en op de server) verschijnt een venster.\nHet zenden blijft geblokkeerd tot je op «Zenden ontgrendelen» drukt: heb je het venster gesloten, klik dan op de\nSWR-balk om het weer te openen. Controleer vóór het ontgrendelen antenne, kabels, tuner en band.\nDe bescherming staat aan vanaf de installatie; uitzetten of drempels wijzigen in Instellingen › Radio (server),\nook vanaf de client als die verbonden is. Ze werkt als de radio de SWR aan Hamlib levert (niveau SWR).
+Protezione ROS (consigliata, attiva dall'installazione)	SWR-bescherming (aanbevolen, aan vanaf de installatie)
+Prova	Test
+Provo 	Ik probeer 
+PTT\nPulsante «premi e tieni» o barra spaziatrice. Il server manda in trasmissione la radio con il metodo scelto:\nCAT, RTS, DTR, VOX o TCI. Per sicurezza il PTT si rilascia se il collegamento cade o la finestra perde il fuoco.\nLa spia RX/TX lampeggia di rosso quando la radio trasmette. Sotto il PTT una riga dice da quanto dura la\ntrasmissione e il tempo massimo, oppure perché la trasmissione non è permessa.	PTT\nKnop «indrukken en vasthouden» of spatiebalk. De server zet de radio in zenden met de gekozen methode:\nCAT, RTS, DTR, VOX of TCI. Voor de veiligheid valt de PTT af als de verbinding wegvalt of het venster de focus verliest.\nHet lampje RX/TX knippert rood als de radio zendt. Onder de PTT staat een regel met hoe lang de\nuitzending al duurt en de maximale tijd, of waarom zenden niet is toegestaan.
+PTT (PREMI E TIENI)	PTT (INDRUKKEN EN VASTHOUDEN)
+PTT attivo, attendo 	PTT aan, wacht 
+PTT del programma sul server	PTT van het programma op de server
+PTT NON PERMESSO	PTT NIET TOEGESTAAN
+PTT non riuscito: 	PTT mislukt: 
+PTT verso la radio	PTT naar de radio
+Pulisci	Wissen
+Pulsanti delle bande e passo di sintonia	Bandknoppen en afstemstap
+PUNCH da indirizzo nuovo 	PUNCH van nieuw adres 
+PUNCH ricevuto	PUNCH ontvangen
+PUNCH_ACK ricevuto	PUNCH_ACK ontvangen
+Punto d'incontro MQTT	MQTT-ontmoetingspunt
+può trasmettere	mag zenden
+Può trasmettere (altrimenti solo ascolto)	Mag zenden (anders alleen luisteren)
+Quanto filtrare: con i segnali deboli un valore più basso lascia passare più segnale	Hoeveel er gefilterd wordt: bij zwakke signalen laat een lagere waarde meer signaal door
+questo PC	deze pc
+Questo PC: IP-TRX-CTRL 	Deze pc: IP-TRX-CTRL 
+RADIO (SOLO SERVER)	RADIO (ALLEEN SERVER)
+RADIO ICOM IN RETE (SERVER)	ICOM-RADIO IN HET NETWERK (SERVER)
+RADIO ICOM IN RETE (server, dalla 0.3.6)\nPer IC-7610, IC-9700, IC-705, IC-7300MK2, IC-905 e altre Icom con la rete: il server parla con la radio come\nRS-BA1 e wfview, senza cavi USB e senza un PC accanto alla radio. Sulla radio: Set › Network › Network Control ON\ne un utente in Network User1. Impostazioni › Radio Icom in rete (server): indirizzo della radio, porta 50001,\nutente e password (cifrata su questo PC). Poi: modello Hamlib della radio, PTT «CAT», scheda audio del server\n«Icom LAN · audio della radio» (ricezione e trasmissione a 8 kHz). Il CAT passa da rigctld collegato a un ponte\ninterno verso il flusso CI-V della radio. Protocollo dalle fonti di wfview (GPL 3) e kappanhang.\n  https://gitlab.com/eliggett/wfview   https://github.com/nonoo/kappanhang	ICOM-RADIO IN HET NETWERK (server, sinds 0.3.6)\nVoor IC-7610, IC-9700, IC-705, IC-7300MK2, IC-905 en andere Icom's met netwerk: de server praat met de radio zoals\nRS-BA1 en wfview, zonder USB-kabels en zonder pc naast de radio. Op de radio: Set › Network › Network Control ON\nen een gebruiker in Network User1. Instellingen › Icom-radio in het netwerk (server): adres van de radio, poort 50001,\ngebruiker en wachtwoord (versleuteld op deze pc). Daarna: Hamlib-model van de radio, PTT «CAT», geluidskaart van de server\n«Icom LAN · geluid van de radio» (ontvangst en zenden op 8 kHz). CAT loopt via rigctld, verbonden met een interne\nbrug naar de CI-V-stroom van de radio. Protocol uit de bronnen van wfview (GPL 3) en kappanhang.\n  https://gitlab.com/eliggett/wfview   https://github.com/nonoo/kappanhang
+Radio Icom in rete: indirizzo non impostato (Impostazioni › Radio Icom in rete)	Icom-radio in het netwerk: adres niet ingesteld (Instellingen › Icom-radio in het netwerk)
+Radio Icom: serve una porta CI-V che Hamlib non usa, per esempio la seconda porta USB delle radio che la offrono come CI-V, impostata nel menu della radio. Indirizzo CI-V della radio in esadecimale (IC-7300 94, IC-705 A4, IC-9700 A2, IC-7610 98: controlla nel menu della radio). Il programma accende lo scopio e l'uscita dei dati della cascata (comandi CI-V 27 10 e 27 11). Con altre marche, per ora, il panadapter c'è solo via TCI.	Icom-radio: er is een CI-V-poort nodig die Hamlib niet gebruikt, bijvoorbeeld de tweede USB-poort van de radio's die hem als CI-V aanbieden, ingesteld in het menu van de radio. CI-V-adres van de radio hexadecimaal (IC-7300 94, IC-705 A4, IC-9700 A2, IC-7610 98: controleer in het menu van de radio). Het programma zet de scope en de uitvoer van de watervalgegevens aan (CI-V-commando's 27 10 en 27 11). Bij andere merken is de panadapter voorlopig alleen via TCI beschikbaar.
+RADIO IN RETE (CLIENT DIRETTO)	RADIO IN HET NETWERK (DIRECTE CLIENT)
+RADIO IN RETE (COLLEGAMENTO DIRETTO)	RADIO IN HET NETWERK (DIRECTE VERBINDING)
+RADIO IN RETE · 	RADIO IN HET NETWERK · 
+Radio in rete: 	Radio in het netwerk: 
+Radio in rete: nome utente e password al massimo 	Radio in het netwerk: gebruikersnaam en wachtwoord maximaal 
+Radio non configurata	Radio niet ingesteld
+Radio non configurata (Impostazioni)	Radio niet ingesteld (Instellingen)
+RADIO REMOTA	RADIO OP AFSTAND
+RADIO · IN LOCALE · 	RADIO · LOKAAL · 
+Radio: frequenza non ancora nota (la prende dal CAT)	Radio: frequentie nog onbekend (komt via CAT)
+Radio: — (pitch non letto)	Radio: — (pitch niet gelezen)
+RAGGIUNGIBILE	BEREIKBAAR
+raggiungibile	bereikbaar
+Rapporto per segnalare un problema	Rapport om een probleem te melden
+RAPPORTO PER UN PROBLEMA E VERSIONE NUOVA (dalla 0.3.0)\nImpostazioni › Abbinamento e registri › «Rapporto per un problema…»: salva un file con versione, sistema,\nimpostazioni principali e gli ultimi registri, con gli indirizzi IP pubblici sostituiti da [IP-1], [IP-2]…; poi\n«Apri la pagina delle segnalazioni» apre le Issue su GitHub, dove si allega il file.\nAll'avvio e ogni 6 ore il programma chiede a GitHub l'ultima release (api.github.com, senza account).	PROBLEEMRAPPORT EN NIEUWE VERSIE (sinds 0.3.0)\nInstellingen › Koppeling en logbestanden › «Probleemrapport…»: slaat een bestand op met versie, systeem,\nbelangrijkste instellingen en de laatste logbestanden, met publieke IP-adressen vervangen door [IP-1], [IP-2]…; daarna\nopent «Pagina voor meldingen openen» de Issues op GitHub, waar je het bestand bijvoegt.\nBij het starten en elke 6 uur vraagt het programma GitHub naar de nieuwste release (api.github.com, zonder account).
+Rapporto per un problema…	Probleemrapport…
+Registra	Loggen
+Registra l'audio di ogni QSO aperto nel «Registro» (dal nominativo scritto fino a «Registra»)	Het geluid opnemen van elk QSO dat in het «Logboek» is geopend (van de getypte roepnaam tot «Loggen»)
+Registrazione non avviata: 	Opname niet gestart: 
+registrazioni WAV nella cartella «registrazioni»	WAV-opnamen in de map «registrazioni»
+Registro	Logboek
+REGISTRO DEI QSO	QSO-LOGBOEK
+Registro dei QSO (ADIF e invio a GridTracker, JTAlert, Log4OM)	QSO-logboek (ADIF en verzenden naar GridTracker, JTAlert, Log4OM)
+REGISTRO DEI QSO (dalla 0.3.6)\nPulsante «Registro» in alto: nominativo, RST, locatore, nome, QTH e note; frequenza, banda, modo e orari arrivano\ndalla radio. «Registra» salva in registro.adi nella cartella delle impostazioni e, se attivo, manda il QSO ai\nprogrammi di log con il protocollo UDP di WSJT-X (messaggi «QSO Logged» e «Logged ADIF», porta 2237 di serie):\nGridTracker, JTAlert, Log4OM, N1MM, HRD e altri lo registrano come un QSO di WSJT-X. «Esporta ADIF…» salva un file\nper LoTW (TQSL), QRZ e Club Log. Impostazioni › Registro dei QSO: indirizzo, porta, il mio locatore.	QSO-LOGBOEK (sinds 0.3.6)\nKnop «Logboek» bovenaan: roepnaam, RST, locator, naam, QTH en notities; frequentie, band, mode en tijden komen\nvan de radio. «Loggen» slaat op in registro.adi in de instellingenmap en stuurt het QSO, als dat aan staat, naar\nlogprogramma's met het UDP-protocol van WSJT-X (berichten «QSO Logged» en «Logged ADIF», standaard poort 2237):\nGridTracker, JTAlert, Log4OM, N1MM, HRD en andere loggen het als een QSO van WSJT-X. «ADIF exporteren…» slaat een bestand op\nvoor LoTW (TQSL), QRZ en Club Log. Instellingen › QSO-logboek: adres, poort, mijn locator.
+Registro esportato: 	Logboek geëxporteerd: 
+Registro QSO	QSO-logboek
+registro verboso acceso	uitgebreid logbestand aan
+Registro verboso per il debug (debug.log nella cartella dei dati: pacchetti delle radio in rete, CAT, TCI, statistiche dell'audio)	Uitgebreid logbestand voor foutopsporing (debug.log in de gegevensmap: pakketten van de netwerkradio's, CAT, TCI, audiostatistieken)
+registro verboso spento	uitgebreid logbestand uit
+registro… 	logbestand… 
+Rete client	Netwerk client
+RETE E AUDIO	NETWERK EN AUDIO
+Rete filtrata: chiedo al server porte 	Gefilterd netwerk: ik vraag de server om poorten 
+rete locale	lokaal netwerk
+rete locale 	lokaal netwerk 
+rete locale —	lokaal netwerk —
+Rete server	Netwerk server
+Reti dei due PC	Netwerken van de twee pc's
+ricerca del router: prima UPnP (2 tentativi da 8 s), poi NAT-PMP…	router zoeken: eerst UPnP (2 pogingen van 8 s), dan NAT-PMP…
+richiesta non valida	ongeldig verzoek
+Riduzione del rumore (Hamlib NR)	Ruisonderdrukking (Hamlib NR)
+Riduzione del rumore (NR)	Ruisonderdrukking (NR)
+Riduzione del rumore con la rete neurale HamNoise, addestrata su segnali HF: modello per la fonia in SSB/AM/FM e per il CW. Non agisce nei modi dati. Aggiunge circa 60 ms di ritardo.	Ruisonderdrukking met het neurale netwerk HamNoise, getraind op HF-signalen: een model voor fonie in SSB/AM/FM en een voor CW. In digitale modes doet het niets. Het voegt ongeveer 60 ms vertraging toe.
+RIGCTL programma digitale collegato (#	RIGCTL digitaal programma verbonden (#
+RIGCTL programma digitale scollegato (#	RIGCTL digitaal programma losgekoppeld (#
+rigctld esterno: indirizzo e porta	externe rigctld: adres en poort
+Rileva	Detecteren
+Rinomina	Hernoemen
+Riprova	Opnieuw proberen
+risorse esaurite sul router	middelen op de router uitgeput
+ritardo 	vertraging 
+Ritardo fisso del tasto sul server (ms): assorbe i ritardi di internet	Vaste sleutelvertraging op de server (ms): vangt de vertragingen van internet op
+Ritardo PTT (ms)	PTT-vertraging (ms)
+ROS	SWR
+Rotella del mouse su una cifra: cambia quella cifra	Muiswiel op een cijfer: wijzigt dat cijfer
+router con IP 	router met IP 
+router trovato (	router gevonden (
+router trovato anche con 	router ook gevonden met 
+router trovato con 	router gevonden met 
+router UPnP non trovato: 	UPnP-router niet gevonden: 
+RST dato	RST gegeven
+RST ricevuto	RST ontvangen
+RUOLI\nServer = il PC collegato alla radio (audio, CAT con Hamlib o TCI, PTT).\nClient = il PC dell'operatore. «Inverti ruoli» scambia i ruoli tra i due PC collegati.	ROLLEN\nServer = de pc bij de radio (audio, CAT met Hamlib of TCI, PTT).\nClient = de pc van de operator. «Rollen wisselen» wisselt de rollen van de twee verbonden pc's.
+Ruoli invertiti: questo PC ora è il CLIENT.	Rollen gewisseld: deze pc is nu de CLIENT.
+Ruoli invertiti: questo PC ora è il SERVER.	Rollen gewisseld: deze pc is nu de SERVER.
+Ruolo di questo PC	Rol van deze pc
+RX · audio ricevuto	RX · ontvangen geluid
+Salva	Opslaan
+Salva copia i file scelti nella cartella WAV del programma.	Opslaan kopieert de gekozen bestanden naar de WAV-map van het programma.
+Salva il rapporto	Rapport opslaan
+Salva il rapporto…	Rapport opslaan…
+Salva la frequenza e il modo attuali (in questo PC o sul server, comuni a tutti i client)	Huidige frequentie en mode opslaan (op deze pc of op de server, gedeeld door alle clients)
+Salva la pagina «Trova il server»	Pagina «Server zoeken» opslaan
+Salva la pagina «Trova il server»…	Pagina «Server zoeken» opslaan…
+Salva memoria	Geheugen opslaan
+Salvata. Copiala sul telefono o sul PC e aprila con il browser: chiede il codice fisso del server e trova l'indirizzo.	Opgeslagen. Kopieer haar naar telefoon of pc en open haar met de browser: ze vraagt om de vaste code van de server en vindt het adres.
+Salvato. Apri una segnalazione (Issue) su GitHub e allega il file.	Opgeslagen. Open een melding (Issue) op GitHub en voeg het bestand bij.
+Salva…	Opslaan…
+Sblocca la trasmissione	Zenden ontgrendelen
+scaduto	verlopen
+Scambia punto e linea	Punt en streep wisselen
+scambio dei ruoli	rollen wisselen
+Scarico IP-TRX-CTRL 	IP-TRX-CTRL downloaden 
+Scegli i cavi in automatico	Kabels automatisch kiezen
+scegli i due cavi nelle impostazioni	kies de twee kabels in de Instellingen
+Scegli il file WAV per F	Kies het WAV-bestand voor F
+Scegli il ruolo di questo PC. I ruoli si possono invertire in seguito con «Inverti ruoli». Client diretto: questo PC comanda da solo una radio con la presa di rete (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705; Kenwood TS-890S), senza un server in mezzo.	Kies de rol van deze pc. De rollen zijn later te wisselen met «Rollen wisselen». Directe client: deze pc bedient zelf een radio met netwerkaansluiting (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705; Kenwood TS-890S), zonder server ertussen.
+Scegli prima il modello di radio.	Kies eerst het model van de radio.
+Scheda d'ingresso del server (audio della radio)	Ingangsgeluidskaart van de server (geluid van de radio)
+Scheda d'uscita del server (audio verso la radio)	Uitgangsgeluidskaart van de server (geluid naar de radio)
+Schede audio del server	Geluidskaarten van de server
+SCHEDE AUDIO DEL SERVER\nIl client vede se le schede del server sono silenziate dal sistema operativo e può togliere il mute.\nDal riquadro «Schede audio del server» il client sceglie anche quali schede usa il server (ingresso = audio della\nradio, uscita = audio verso la radio): il server riavvia l'audio sulle schede nuove e, se non si aprono, torna a\nquelle di prima e lo segnala. La scelta resta salvata sul server.	GELUIDSKAARTEN VAN DE SERVER\nDe client ziet of de kaarten van de server door het besturingssysteem gedempt zijn en kan de demping opheffen.\nIn het vak «Geluidskaarten van de server» kiest de client ook welke kaarten de server gebruikt (ingang = geluid van de\nradio, uitgang = geluid naar de radio): de server start het geluid opnieuw op de nieuwe kaarten en gaat, als die niet openen, terug naar\nde vorige en meldt dat. De keuze blijft op de server opgeslagen.
+Schede audio del server non apribili (	Geluidskaarten van de server kunnen niet worden geopend (
+sconosciuto (un solo server STUN)	onbekend (maar één STUN-server)
+Scrivi due porte diverse tra 1024 e 65535: la prima per il controllo (TCP), la seconda per l'audio (TCP e UDP).	Vul twee verschillende poorten in tussen 1024 en 65535: de eerste voor de besturing (TCP), de tweede voor audio (TCP en UDP).
+Scrivi il nome utente impostato nella radio (Network User1).	Vul de gebruikersnaam in die in de radio is ingesteld (Network User1).
+Scrivi il nominativo del corrispondente.	Vul de roepnaam van het tegenstation in.
+Scrivi il numero di 10 cifre che compare sul server (vale 10 minuti) oppure il codice fisso del server (12 cifre). Ogni server abbinato resta nell'elenco del client: dopo si sceglie da lì, senza numero.	Vul het getal van 10 cijfers in dat op de server verschijnt (10 minuten geldig) of de vaste code van de server (12 cijfers). Elke gekoppelde server blijft in de lijst van de client: daarna kies je hem daar, zonder getal.
+Scrivi l'indirizzo della radio (quello che mostra il menu Network della radio).	Vul het adres van de radio in (dat het menu Network van de radio toont).
+Scrivi la frequenza in Hz, per esempio 14025000.	Vul de frequentie in Hz in, bijvoorbeeld 14025000.
+Scrivi una nota e premi Invio	Typ een notitie en druk op Enter
+Se non è questo, UPnP è spento sul router: entra nella pagina del router (di solito 192.168.1.1 o 192.168.0.1), cerca la voce «UPnP» (spesso in Rete, NAT, Avanzate o Servizi) e attivala. Sul FRITZ!Box va abilitata anche per il singolo PC (Internet › Abilitazioni, «abilitazione porte automatica»).	Is het deze niet, dan staat UPnP uit op de router: open de pagina van de router (meestal 192.168.1.1 of 192.168.0.1), zoek de optie «UPnP» (vaak onder Netwerk, NAT, Geavanceerd of Diensten) en schakel hem in. Op de FRITZ!Box moet hij ook voor de betreffende pc worden vrijgegeven (Internet › Vrijgaven, «automatische poortvrijgave»).
+Se è la 0.2.0 mancano la scelta delle schede audio del server (0.2.1) e il collegamento sulla rete locale (0.2.2). Conviene aggiornarlo.	Is het 0.2.0, dan ontbreken de keuze van de geluidskaarten van de server (0.2.1) en de verbinding op het lokale netwerk (0.2.2). Beter bijwerken.
+secondi	seconden
+Sei in solo ascolto: trasmette 	Je luistert alleen · zendt: 
+sei in solo ascolto: trasmette 	je luistert alleen · zendt: 
+SERVER\nla radio è collegata a questo PC	SERVER\nde radio is aangesloten op deze pc
+Server (la radio è collegata qui)	Server (de radio is hier aangesloten)
+SERVER (STAZIONE RADIO)	SERVER (RADIOSTATION)
+Server abbinati (il client si collega a uno per volta: si sceglie nella finestra principale)	Gekoppelde servers (de client verbindt met één tegelijk: te kiezen in het hoofdvenster)
+Server abbinati: scegliendone un altro, il collegamento in corso si chiude	Gekoppelde servers: kies je een andere, dan wordt de lopende verbinding gesloten
+Server non raggiungibile	Server niet bereikbaar
+Server non raggiungibile · giro 	Server niet bereikbaar · ronde 
+Server non raggiungibile, riprovo…	Server niet bereikbaar, nieuwe poging…
+Server TCI	TCI-server
+SERVER TCI PER JTDX (CLIENT)	TCI-SERVER VOOR JTDX (CLIENT)
+Server TCI per JTDX, WSJT-X improved, MSHV e gli altri programmi TCI (CAT e audio senza cavi virtuali)	TCI-server voor JTDX, WSJT-X improved, MSHV en de andere TCI-programma's (CAT en audio zonder virtuele kabels)
+Servono quando il router non apre le porte da solo (UPnP spento, doppio NAT, ripetitore o nodo mesh che risponde al posto del router): inoltra sul router principale queste due porte verso questo PC, stesso numero dentro e fuori, poi premi «Usa queste porte». 	Ze zijn nodig als de router de poorten niet zelf opent (UPnP uit, dubbele NAT, repeater of mesh-knooppunt dat in plaats van de router antwoordt): stuur op de hoofdrouter deze twee poorten door naar deze pc, zelfde nummer binnen en buiten, en druk dan op «Deze poorten gebruiken». 
+Sessione con la radio interrotta, riapro…	Sessie met de radio onderbroken, opnieuw openen…
+Si attiva sul server. Da qui puoi salvare la pagina «Trova il server» da tenere sul telefono o su un altro PC.	Wordt op de server ingeschakeld. Van hier kun je de pagina «Server zoeken» opslaan om op de telefoon of een andere pc te bewaren.
+SICUREZZA DELLA 0.3.8\n- Broker cifrati: il collegamento ai broker usa TLS (broker.hivemq.com:8883, test.mosquitto.org:8886,\n  broker.emqx.io:8883) con il certificato verificato dalle autorità del sistema; se una rete o un PC vecchio non ci\n  riescono si torna da soli alla 1883. I programmi in chiaro e quelli cifrati si trovano lo stesso.\n- Segretezza futura: tra due programmi 0.3.8 ogni sessione ha chiavi effimere (ECDH P-256) oltre alla chiave\n  dell'abbinamento; chi la rubasse un giorno non potrebbe decifrare il traffico registrato prima. Con le versioni\n  precedenti resta l'handshake di prima.\n- Codici: oltre al blocco per indirizzo, dopo 30 codici sbagliati in 10 minuti da qualunque indirizzo abbinamenti\n  e accessi dal browser si sospendono per 15 minuti; i client già abbinati si collegano normalmente.	BEVEILIGING IN 0.3.8\n- Versleutelde brokers: de verbinding met de brokers gebruikt TLS (broker.hivemq.com:8883, test.mosquitto.org:8886,\n  broker.emqx.io:8883) met door het systeem gecontroleerd certificaat; lukt dat een netwerk of een oude pc niet,\n  dan gaat het vanzelf terug naar 1883. Onversleutelde en versleutelde programma's vinden elkaar toch.\n- Voorwaartse geheimhouding: tussen twee programma's 0.3.8 heeft elke sessie kortstondige sleutels (ECDH P-256) naast de\n  koppelsleutel; wie die ooit steelt, kan eerder opgenomen verkeer niet ontsleutelen. Met oudere\n  versies blijft de vorige handshake.\n- Codes: naast de blokkering per adres worden na 30 verkeerde codes in 10 minuten vanaf willekeurige adressen koppelingen\n  en toegang via de browser 15 minuten geschorst; al gekoppelde clients verbinden normaal.
+SICUREZZA IN TRASMISSIONE	ZENDVEILIGHEID
+SICUREZZA IN TRASMISSIONE (SERVER)	ZENDVEILIGHEID (SERVER)
+SICUREZZA IN TRASMISSIONE (server, dalla 0.3.0)\nImpostazioni › Sicurezza in trasmissione (server), valgono per tutti i client:\n- Tempo massimo di una trasmissione (attivo, 180 s; da 30 a 600): allo scadere il PTT si toglie e resta tolto\n  finché non lo rilasci. 15 secondi prima la riga sotto il PTT diventa rossa.\n- Niente cambi di frequenza, modo, filtro, VFO B e split mentre la radio trasmette (attivo).\n- Precedenza a chi è alla radio (attiva, 3 minuti; da 1 a 30): se la radio trasmette senza che il programma l'abbia\n  comandata, o se si preme il PTT del programma sul server, il client non trasmette per quei minuti. Sul server un\n  clic sulla riga sotto il PTT toglie il blocco. Serve una radio che dica via CAT quando trasmette.\n- Solo ascolto: in Impostazioni › Abbinamento il server sceglie per ogni client «Può trasmettere» o no. Chi si\n  abbina con il codice fisso parte in solo ascolto (opzione attiva di serie).	ZENDVEILIGHEID (server, sinds 0.3.0)\nInstellingen › Zendveiligheid (server), geldt voor alle clients:\n- Maximale tijd van een uitzending (aan, 180 s; van 30 tot 600): bij het verlopen valt de PTT af en blijft af\n  tot je hem loslaat. 15 seconden ervoor wordt de regel onder de PTT rood.\n- Geen wijzigingen van frequentie, mode, filter, VFO B en split terwijl de radio zendt (aan).\n- Voorrang voor wie bij de radio zit (aan, 3 minuten; van 1 tot 30): zendt de radio zonder dat het programma hem\n  heeft ingeschakeld, of drukt men op de PTT van het programma op de server, dan zendt de client die minuten niet. Op de server heft een\n  klik op de regel onder de PTT de blokkering op. Er is een radio nodig die via CAT meldt wanneer hij zendt.\n- Alleen luisteren: in Instellingen › Koppeling kiest de server per client «Mag zenden» of niet. Wie\n  koppelt met de vaste code start in alleen luisteren (optie standaard aan).
+simmetrico (porte 	symmetrisch (poorten 
+SINTONIA CON LA ROTELLA\nMouse su una cifra della QRG (VFO A o VFO B) e rotella: quella cifra sale o scende di uno, con riporto sulle\ncifre a sinistra (sulle centinaia di Hz un passo = 100 Hz, sui kHz = 1 kHz…). La radio riceve la frequenza\nmentre giri; il numero mostrato è quello scelto finché la radio non conferma.	AFSTEMMEN MET HET MUISWIEL\nMuis op een cijfer van de frequentie (VFO A of VFO B) en muiswiel: dat cijfer gaat één omhoog of omlaag, met overdracht naar de\ncijfers links (op de honderdtallen Hz één stap = 100 Hz, op de kHz = 1 kHz…). De radio krijgt de frequentie\nterwijl je draait; het getoonde getal is het gekozen getal tot de radio bevestigt.
+SkyRoof chiara	SkyRoof licht
+SkyRoof classica	SkyRoof klassiek
+SkyRoof fuoco	SkyRoof vuur
+SkyRoof spettro	SkyRoof spectrum
+SkyRoof verde	SkyRoof groen
+SkyRoof viola	SkyRoof violet
+Soglia	Drempel
+Soglie e attivazione: Impostazioni › Radio (server) › Protezione ROS. Ogni blocco è scritto in sessioni.log.	Drempels en inschakeling: Instellingen › Radio (server) › SWR-bescherming. Elke blokkering staat in sessioni.log.
+solo ascolto	alleen luisteren
+Sopra la soglia di avviso la barra del ROS lampeggia; sopra la soglia di blocco, per due letture di fila, il PTT si toglie, i messaggi e il CW si fermano e la trasmissione resta bloccata finché l'operatore non la sblocca dalla finestra che compare sul client (e qui).	Boven de waarschuwingsdrempel knippert de SWR-balk; boven de blokkeerdrempel valt bij twee metingen achter elkaar de PTT af, stoppen berichten en CW en blijft het zenden geblokkeerd tot de operator het ontgrendelt in het venster dat op de client (en hier) verschijnt.
+spento	uit
+spento (Impostazioni › Panadapter)	uit (Instellingen › Panadapter)
+spento nelle Impostazioni	uit in de Instellingen
+SPLIT\nVFO B = VFO A + offset, da −50 a +50 kHz; passo 1 kHz in fonia, 0,1 kHz in CW.	SPLIT\nVFO B = VFO A + verschuiving, van −50 tot +50 kHz; stap 1 kHz in fonie, 0,1 kHz in CW.
+SPLIT attivo · RX su VFO A, TX su VFO B	SPLIT aan · RX op VFO A, TX op VFO B
+Squelch vocale	Spraaksquelch
+Squelch vocale in SSB, AM e FM: apre solo con la voce, non con portanti o scariche	Spraaksquelch in SSB, AM en FM: opent alleen bij spraak, niet bij draaggolven of storingen
+statistiche audio: pacchetti ricevuti 	audiostatistieken: pakketten ontvangen 
+Stato	Status
+stato sconosciuto	onbekende status
+STAZIONE	STATION
+stessa porta per PTT e CW: CW su 	zelfde poort voor PTT en CW: CW op 
+Sto cercando il router: attendi qualche secondo.	Router zoeken: wacht een paar seconden.
+STRUMENTI	METERS
+Strumento ALC	ALC-meter
+Su di un passo	Eén stap omhoog
+Su Windows serve una coppia di porte virtuali com0com (per esempio COM10 e COM11): qui scegli una delle due, nel programma di log l'altra come porta del WinKeyer.	Op Windows is een paar virtuele com0com-poorten nodig (bijvoorbeeld COM10 en COM11): kies hier een van de twee, in het logprogramma de andere als WinKeyer-poort.
+Sul server (comune a tutti i client)	Op de server (gedeeld door alle clients)
+Tasti globali non disponibili senza X11 (Wayland)	Globale sneltoetsen niet beschikbaar zonder X11 (Wayland)
+Tasti globali non disponibili: 	Globale sneltoetsen niet beschikbaar: 
+tasto CW manuale	handsleutel
+Tasto CW manuale: sul server imposta l'invio CW su una linea DTR o RTS	Handsleutel: stel op de server het CW-zenden in op een DTR- of RTS-lijn
+TASTO CW USB E MIDI	USB- EN MIDI-CW-SLEUTEL
+TASTO CW USB E MIDI (client, dalla 0.3.6)\nImpostazioni › Tasto CW USB e MIDI. Modo tastiera (VBand, Vail e simili): Ctrl sinistro = punto, Ctrl destro =\nlinea. Manipolatore iambico modo A o B, oppure tasto verticale; velocità 5-60 WPM, scambio punto/linea, tono di\nascolto sul PC al pitch CW. MIDI (Vail in modo MIDI, TinyMIDI): Do = verticale, Do# = punto, Re = linea; Windows\ne Linux (gruppo «audio»), non sul Mac. Il manipolatore è sul client e manda i tempi del tasto al server, che li\nripete con il ritardo fisso del tasto CW. Nella pagina web: Impostazioni › Tasto CW (tastiera; MIDI con Chrome/Edge).	USB- EN MIDI-CW-SLEUTEL (client, sinds 0.3.6)\nInstellingen › USB- en MIDI-CW-sleutel. Toetsenbordmodus (VBand, Vail en dergelijke): linker Ctrl = punt, rechter Ctrl =\nstreep. Iambic-paddle modus A of B, of handsleutel; snelheid 5-60 WPM, punt/streep wisselen, meeluistertoon\nop de pc op de CW-pitch. MIDI (Vail in MIDI-modus, TinyMIDI): C = handsleutel, C# = punt, D = streep; Windows\nen Linux (groep «audio»), niet op de Mac. De keyer zit aan de client en stuurt de seintijden naar de server, die ze\nherhaalt met de vaste vertraging van de CW-sleutel. Op de webpagina: Instellingen › CW-sleutel (toetsenbord; MIDI met Chrome/Edge).
+Tasto MIDI (Vail in modo MIDI, TinyMIDI): nota Do = verticale, Do# = punto, Re = linea	MIDI-sleutel (Vail in MIDI-modus, TinyMIDI): noot C = handsleutel, C# = punt, D = streep
+Tasto MIDI non disponibile: 	MIDI-sleutel niet beschikbaar: 
+Tasto su linea DTR	Sleutel op DTR-lijn
+Tasto su linea RTS	Sleutel op RTS-lijn
+tasto su porta seriale	sleutel op seriële poort
+Tasto USB in modo tastiera (VBand, Vail): Ctrl sinistro = punto, Ctrl destro = linea	USB-sleutel in toetsenbordmodus (VBand, Vail): linker Ctrl = punt, rechter Ctrl = streep
+Tasto verticale	Handsleutel
+Tavolozze di SkyRoof (VE3NEA) o quella originale; valgono anche per il panadapter.	Paletten van SkyRoof (VE3NEA) of het oorspronkelijke; ze gelden ook voor de panadapter.
+TCI (ExpertSDR, Thetis e altri SDR)	TCI (ExpertSDR, Thetis en andere SDR's)
+TCI non collegato	TCI niet verbonden
+TCI · audio della radio	TCI · geluid van de radio
+TCI · flusso IQ	TCI · IQ-stroom
+TCI: collegamento in corso	TCI: verbinden
+Tempo massimo (da 30 a 600 s): conta le trasmissioni comandate dal programma (PTT, messaggi, tasto CW su linea seriale, programmi digitali); allo scadere il PTT si toglie e resta tolto finché l'operatore non lo rilascia. Precedenza: se la radio trasmette senza che il programma l'abbia comandata (microfono o PTT della radio), o se si preme il PTT di questo programma sul server, la trasmissione del client si blocca per i minuti scelti (da 1 a 30); funziona con le radio che dicono via CAT quando sono in trasmissione. Il blocco si toglie prima con un clic sulla riga sotto il PTT.	Maximale tijd (van 30 tot 600 s): telt de door het programma ingeschakelde uitzendingen (PTT, berichten, CW-sleutel op seriële lijn, digitale programma's); bij het verlopen valt de PTT af en blijft af tot de operator hem loslaat. Voorrang: zendt de radio zonder dat het programma hem heeft ingeschakeld (microfoon of PTT van de radio), of drukt men op de PTT van dit programma op de server, dan wordt het zenden van de client geblokkeerd voor de gekozen minuten (van 1 tot 30); dat werkt met radio's die via CAT melden wanneer ze zenden. De blokkering hef je eerder op met een klik op de regel onder de PTT.
+Tempo massimo di trasmissione (	Maximale zendtijd (
+Tempo massimo di trasmissione raggiunto: rilascia il PTT per trasmettere di nuovo.	Maximale zendtijd bereikt: laat de PTT los om weer te zenden.
+Tempo massimo di trasmissione, blocco dei cambi di frequenza in trasmissione, precedenza a chi è alla radio e solo ascolto si impostano sul server: valgono per tutti i client.	Maximale zendtijd, blokkering van frequentiewijzigingen tijdens het zenden, voorrang voor wie bij de radio zit en alleen luisteren stel je in op de server: ze gelden voor alle clients.
+Tempo massimo di una trasmissione	Maximale tijd van een uitzending
+tentativo 	poging 
+tenuta dello squelch	houdtijd van de squelch
+Testo da trasmettere	Te zenden tekst
+Togli accesso	Toegang intrekken
+Togli dall'elenco	Uit de lijst verwijderen
+Togli il mute da solo	Demping zelf opheffen
+Togli mute	Demping opheffen
+Toglie i blocchi del firewall di Windows per questo programma (anche quelli creati premendo «Annulla» alla prima richiesta di Windows) e consente le connessioni in arrivo su tutte le reti. Chiede la conferma di amministratore.	Verwijdert de blokkeringen van de Windows-firewall voor dit programma (ook die ontstaan door op «Annuleren» te drukken bij de eerste vraag van Windows) en staat inkomende verbindingen toe op alle netwerken. Vraagt om bevestiging door de beheerder.
+Tolgo il blocco della trasmissione remota? Il client potrà trasmettere subito.	De blokkering van zenden op afstand opheffen? De client kan meteen zenden.
+Tolgo l'accesso a «	Ik trek de toegang in van «
+Tolgo «	Ik verwijder «
+Tono di ascolto qui (al pitch CW del programma)	Meeluistertoon hier (op de CW-pitch van het programma)
+Trasmissione bloccata per ROS alto: testo CW non inviato	Zenden geblokkeerd door hoge SWR: CW-tekst niet verzonden
+Trasmissione bloccata: ROS 	Zenden geblokkeerd: SWR 
+trasmissione dalla radio	uitzending vanaf de radio
+Trasmissione del client bloccata per 	Zenden van de client geblokkeerd voor 
+Trasmissione non permessa: 	Zenden niet toegestaan: 
+Trasmissione sbloccata.	Zenden ontgrendeld.
+Trasmissione sbloccata: controlla antenna e cavi prima di trasmettere	Zenden ontgrendeld: controleer antenne en kabels voor je zendt
+Troppi codici sbagliati (	Te veel verkeerde codes (
+Troppi tentativi sbagliati: riprova tra qualche minuto.	Te veel verkeerde pogingen: probeer het over een paar minuten opnieuw.
+Trovata su 	Gevonden op 
+Trovati 	Gevonden 
+trovato il router giusto con UPnP · IP esterno dichiarato: 	juiste router gevonden met UPnP · gemeld extern IP: 
+Trovato un cavo virtuale: funziona in semi-duplex (ricezione e trasmissione si alternano sullo stesso cavo).	Eén virtuele kabel gevonden: hij werkt halfduplex (ontvangst en zenden wisselen elkaar af op dezelfde kabel).
+TX e RX su VFO A	TX en RX op VFO A
+TX · audio inviato	TX · verzonden geluid
+TX · MESSAGGIO	TX · BERICHT
+UDP bloccato o STUN non raggiungibile	UDP geblokkeerd of STUN niet bereikbaar
+ULTIMI QSO	LAATSTE QSO'S
+Un client in solo ascolto non può cambiare la protezione ROS.	Een client in alleen luisteren kan de SWR-bescherming niet wijzigen.
+Un client in solo ascolto non può chiedere lo scambio dei ruoli.	Een client in alleen luisteren kan niet vragen de rollen te wisselen.
+Un client in solo ascolto non può sbloccare la trasmissione.	Een client in alleen luisteren kan het zenden niet ontgrendelen.
+UPnP attivo (	UPnP aan (
+UPnP attivo sul router (	UPnP aan op de router (
+UPnP da un apparecchio della rete (	UPnP van een apparaat in het netwerk (
+UPNP E LED\nAll'avvio (server e client) una finestra dice se il router ha UPnP attivo e, se manca, la causa probabile e cosa\nfare. Il LED «UPnP» in alto è verde lampeggiante finché il router risponde (controllo ogni 60 s), rosso se manca,\ngrigio durante la ricerca. Clic sul LED per riaprire la finestra.	UPNP EN LED\nBij het starten (server en client) zegt een venster of de router UPnP aan heeft en, zo niet, de waarschijnlijke oorzaak en wat\nte doen. De led «UPnP» bovenaan knippert groen zolang de router antwoordt (controle elke 60 s), rood als het ontbreekt,\ngrijs tijdens het zoeken. Klik op de led om het venster weer te openen.
+UPnP era attivo ma il router ha smesso di rispondere.\n\n	UPnP stond aan, maar de router antwoordt niet meer.\n\n
+UPnP non disponibile · 	UPnP niet beschikbaar · 
+UPnP non disponibile: 	UPnP niet beschikbaar: 
+UPnP non risponde: provo NAT-PMP	UPnP antwoordt niet: ik probeer NAT-PMP
+UPnP non trovato sul router (	UPnP niet gevonden op de router (
+UPnP non trovato sul router: clic per i dettagli	UPnP niet gevonden op de router: klik voor details
+UPnP solo su un altro apparecchio della rete (	UPnP alleen op een ander apparaat in het netwerk (
+UPnP sul router: ricerca in corso	UPnP op de router: zoeken bezig
+UPnP: ricerca in corso	UPnP: zoeken bezig
+UPnP: tentativo 	UPnP: poging 
+Usa programmi digitali (WSJT-X, JTDX, JS8Call, fldigi…) con questo client	Digitale programma's (WSJT-X, JTDX, JS8Call, fldigi…) gebruiken met deze client
+Usa queste porte	Deze poorten gebruiken
+Usa un rigctld esterno già avviato	Een al draaiende externe rigctld gebruiken
+Uscita: verso l'ingresso TX della radio	Uitgang: naar de TX-ingang van de radio
+Utente	Gebruiker
+utente	gebruiker
+Vai	Ga
+Variabili: {MYCALL} mio nominativo · {CALL} corrispondente · {NR} numero progressivo · {RST} rapporto. Prova = ascolto in sidetone locale, senza trasmettere. In trasmissione il testo è inviato con il keyer interno della radio (send_morse).	Variabelen: {MYCALL} mijn roepnaam · {CALL} tegenstation · {NR} volgnummer · {RST} rapport. Test = beluisteren met de lokale meeluistertoon, zonder te zenden. Bij het zenden gaat de tekst naar buiten met de interne keyer van de radio (send_morse).
+Velocità	Snelheid
+velocità	snelheid
+Velocità RX	RX-snelheid
+Velocità TX	TX-snelheid
+Verde	Groen
+verde	groen
+verifico IPv4 / IPv6…	IPv4 / IPv6 controleren…
+versione non supportata	niet ondersteunde versie
+VERSIONI COMPATIBILI\nServer e client devono avere versioni dello stesso «protocollo». La versione di questo PC è nella finestra «Informazioni e licenze».\n  Versioni          Protocollo   Compatibili con\n  0.1.0 – 0.1.3     1            solo 0.1.x\n  0.2.0 – 0.2.8     2            tutte le 0.2.x\n  0.3.0 - 0.6.0     3            solo 0.3.x (numero a 10 cifre, codice fisso, più client, sicurezza TX, panadapter; 0.3.1 browser;\n                                 0.3.2 aggiornamenti automatici)\nDentro la serie 0.2 alcune funzioni servono su tutti e due i PC:\n  scelta delle schede audio del server dal client ......... 0.2.1 o successiva\n  server senza UPnP e collegamento sulla rete locale ...... 0.2.2 o successiva\n  scambio della versione e controllo automatico ........... 0.2.3 o successiva\n  porte in uscita del client comunicate al server ......... 0.2.4 o successiva\n  protezione ROS (avviso e blocco della trasmissione) ..... 0.2.4 o successiva\n  CAT e audio del server via TCI ......................... 0.2.5 sul server\n  ciclo delle porte anche nell'abbinamento ............... 0.2.7 su entrambi i PC\n  numero a 10 cifre ed elenco dei server sul client ....... 0.3.0 su entrambi i PC\n  più client sul server e codice fisso del server ......... 0.3.0 su entrambi i PC\n  sicurezza in trasmissione, comandi radio, panadapter .... 0.3.0 su entrambi i PC\n  accesso dal browser (pagina web HTTPS) .................. 0.3.1 sul server\n  aggiornamenti automatici ............................... 0.3.2 su ciascun PC (ognuno si aggiorna per sé)\nDalla 0.2.3 i due PC si scambiano la versione (sul broker MQTT durante l'abbinamento e all'inizio di ogni\ncollegamento). Se il protocollo è diverso l'abbinamento si ferma e compare una finestra; se l'altro PC è\npiù vecchio compare un avviso. La versione dell'altro PC si vede nella riga della sua rete.	COMPATIBELE VERSIES\nServer en client moeten versies van hetzelfde «protocol» hebben. De versie van deze pc staat in het venster «Info en licenties».\n  Versies           Protocol     Compatibel met\n  0.1.0 – 0.1.3     1            alleen 0.1.x\n  0.2.0 – 0.2.8     2            alle 0.2.x\n  0.3.0 - 0.6.0     3            alleen 0.3.x (getal van 10 cijfers, vaste code, meer clients, zendveiligheid, panadapter; 0.3.1 browser;\n                                 0.3.2 automatische updates)\nBinnen de reeks 0.2 zijn sommige functies op beide pc's nodig:\n  keuze van de geluidskaarten van de server vanaf de client 0.2.1 of nieuwer\n  server zonder UPnP en verbinding op het lokale netwerk .. 0.2.2 of nieuwer\n  uitwisseling van de versie en automatische controle .... 0.2.3 of nieuwer\n  uitgaande poorten van de client aan de server gemeld .... 0.2.4 of nieuwer\n  SWR-bescherming (waarschuwing en zendblokkering) ........ 0.2.4 of nieuwer\n  CAT en audio van de server via TCI ...................... 0.2.5 op de server\n  poortcyclus ook bij het koppelen ........................ 0.2.7 op beide pc's\n  getal van 10 cijfers en serverlijst op de client ........ 0.3.0 op beide pc's\n  meer clients op de server en vaste code ................. 0.3.0 op beide pc's\n  zendveiligheid, radiobediening, panadapter .............. 0.3.0 op beide pc's\n  toegang via de browser (HTTPS-webpagina) ................ 0.3.1 op de server\n  automatische updates .................................... 0.3.2 op elke pc (elke pc werkt zichzelf bij)\nSinds 0.2.3 wisselen de twee pc's hun versie uit (via de MQTT-broker bij het koppelen en aan het begin van elke\nverbinding). Is het protocol verschillend, dan stopt het koppelen en verschijnt een venster; is de andere pc\nouder, dan verschijnt een melding. De versie van de andere pc staat in zijn netwerkregel.
+Versioni non compatibili	Niet compatibele versies
+verso il programma: 	naar het programma: 
+Viola	Violet
+viola	violet
+virtuale	virtueel
+VOICE KEYER · 8 messaggi WAV	VOICE KEYER · 8 WAV-berichten
+Vol. ingr.	Vol. in
+Vol. usc.	Vol. uit
+VOX (nessun comando)	VOX (geen commando)
+VOX (si accende solo con il pulsante «VOX» accanto al PTT del client, ed è spento a ogni avvio): soglia in dBFS sul microfono (più bassa = più sensibile, di solito tra -40 e -25) e tenuta in millisecondi dopo l'ultima parola. Serve la cuffia: con l'altoparlante il VOX si accenderebbe con l'audio della radio (il programma prova a riconoscerlo e lo ignora). Opus: banda dell'audio compresso in ciascun verso; 16 kbit/s va bene quasi sempre, 8 kbit/s per il telefono in giro, 24-32 per la musica dei net.	VOX (gaat alleen aan met de knop «VOX» naast de PTT van de client en is bij elke start uit): drempel in dBFS op de microfoon (lager = gevoeliger, meestal tussen -40 en -25) en houdtijd in milliseconden na het laatste woord. Een koptelefoon is nodig: met de luidspreker zou de VOX aanslaan op het geluid van de radio (het programma probeert dat te herkennen en negeert het). Opus: bandbreedte van het gecomprimeerde geluid in elke richting; 16 kbit/s is bijna altijd goed, 8 kbit/s voor de telefoon onderweg, 24-32 voor muziek in rondes.
+VOX, SQUELCH VOCALE E REGISTRAZIONE	VOX, SPRAAKSQUELCH EN OPNAME
+VOX: soglia	VOX: drempel
+Vuoi chiedere al peer di invertire i ruoli? Il server diventerà client e viceversa.	De andere kant vragen de rollen te wisselen? De server wordt client en omgekeerd.
+WEB porta 	WEB poort 
+Windows nega l'accesso al microfono: sbloccalo in Impostazioni › Privacy › Microfono sul server.	Windows weigert toegang tot de microfoon: geef hem vrij op de server in Instellingen › Privacy › Microfoon.
+WinKeyer non avviato: 	WinKeyer niet gestart: 
+WINKEYER PER I PROGRAMMI DI LOG (CLIENT)	WINKEYER VOOR LOGPROGRAMMA'S (CLIENT)
+WinKeyer per i programmi di log (N1MM, DXLog, TR4W, Win-Test, QLog…): il CW che mandano parte dalla radio	WinKeyer voor logprogramma's (N1MM, DXLog, TR4W, Win-Test, QLog…): het CW dat ze sturen gaat via de radio naar buiten
+«Aggiorna adesso» la installa e riavvia il programma.	«Nu bijwerken» installeert hem en start het programma opnieuw.
+«Porta al pitch» sposta il VFO A perché questo segnale cada sul pitch del decodificatore principale.	«Naar de pitch» verschuift VFO A zodat dit signaal op de pitch van de hoofddecoder valt.
+«virtuale» crea una porta seriale finta: nel programma di log indica come porta del WinKeyer il percorso «winkeyer» nella cartella delle impostazioni (	«virtueel» maakt een nagebootste seriële poort: geef in het logprogramma als WinKeyer-poort het pad «winkeyer» in de instellingenmap op (
+»  · Esc interrompe	»  · Esc onderbreekt
+» dall'elenco e cancello la sua chiave? Per usarlo di nuovo servirà un nuovo numero di abbinamento.	» uit de lijst en zijn sleutel wissen? Om hem weer te gebruiken is een nieuw koppelgetal nodig.
+» e come PTT «CAT». Non serve la porta seriale. La password resta cifrata su questo PC.	» en als PTT «CAT». De seriële poort is niet nodig. Het wachtwoord blijft versleuteld op deze pc.
+» e mi collego a «	» en verbind met «
+» non si legge: abbinalo di nuovo.	» is onleesbaar: koppel hem opnieuw.
+», uscita «	», uitgang «
+»? Cancello la sua chiave: non potrà più collegarsi	»? Ik wis zijn sleutel: hij kan niet meer verbinden
+È disponibile IP-TRX-CTRL 	Beschikbaar: IP-TRX-CTRL 
+■ Ferma	■ Stop
+▶ inviato · ◀ ricevuto	▶ verzonden · ◀ ontvangen
+● Registra	● Opnemen
+Lingua dell'interfaccia. Le scritte non ancora tradotte si vedono in inglese (in italiano per l'inglese). Cambia al riavvio del programma.	Taal van de interface. Nog niet vertaalde teksten verschijnen in het Engels. De wijziging geldt na het herstarten van het programma.
+Ingr.	In
+Porta 	Poort 
+Motivo: 	Reden: 
+Stato: 	Status: 
+Nominativo: 	Roepnaam: 
+Memoria: 	Geheugen: 

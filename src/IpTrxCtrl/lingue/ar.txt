@@ -1,0 +1,1133 @@
+# IP-TRX-CTRL - العربية (ar) translation of the user interface. UTF-8. Same method as YA-NEC.
+# One entry per line: <Italian key><TAB><translation>. Keys are listed in chiavi.txt (same folder).
+# In both columns the two characters \n mean a line break. Keep the placeholders {MYCALL}, {CALL}, {NR}, {RST}.
+# Keys that start or end with a space or punctuation are pieces of longer sentences: keep those spaces.
+# Lines starting with # are comments. Missing entries are shown in English.
+\n\nIn alternativa: attivare UPnP sul router principale, mettere in DMZ il PC 	\n\nأو: فعّل UPnP في الراوتر الرئيسي، ضع هذا الحاسوب في DMZ 
+\n\nPorte da aprire sul router principale verso questo PC (	\n\nالمنافذ التي يجب توجيهها في الراوتر الرئيسي إلى هذا الحاسوب (
+\n\nQueste porte cambiano a ogni avvio: per inoltrarle a mano scegline due fisse in Impostazioni › PORTE APERTE SUL ROUTER.	\n\nتتغير هذه المنافذ عند كل تشغيل: لتوجيهها يدويًا اختر منفذين ثابتين في الإعدادات › منافذ مفتوحة في الراوتر.
+\n\nSono le porte che hai scelto: controlla che l'inoltro sul router punti a questo PC.	\n\nهذه هي المنافذ التي اخترتها: تحقق من أن التوجيه في الراوتر يشير إلى هذا الحاسوب.
+\nIP pubblico 	\nIP العام 
+\nRete di questo PC: 	\nشبكة هذا الحاسوب: 
+  (si gestisce nelle Impostazioni)	  (تُدار من الإعدادات)
+  HELLO cifrato	  HELLO مشفّر
+  · in coda: 	  · في الطابور: 
+ (aperte anche con UPnP)	 (مفتوح أيضًا عبر UPnP)
+ (atteso: il server ha verificato che da internet non si entra)	 (متوقع: تحقق الخادم من أن لا أحد يدخل من الإنترنت)
+ (funziona con DMZ, inoltro manuale sul router o sulla stessa rete locale)	 (يعمل مع DMZ أو توجيه يدوي في الراوتر أو من الشبكة المحلية نفسها)
+ (inoltro manuale sul router)	 (توجيه يدوي في الراوتر)
+ (molti router non permettono di rientrare dal proprio IP pubblico)	 (كثير من الراوترات لا تسمح بالعودة عبر IP العام الخاص بها)
+ (normale se questo PC non è sulla rete di casa del server)	 (طبيعي إذا لم يكن هذا الحاسوب على شبكة الخادم المنزلية)
+ (pedale / tasto) non apribile: 	 (الدواسة / المفتاح) لا يمكن فتحه: 
+ (porta del PC 	 (منفذ الحاسوب 
+ (prima 	 (قبل 
+ (protocollo 	 (البروتوكول 
+ (questa è la 	 (هو 
+ (serve DMZ o inoltro manuale)	 (يلزم DMZ أو توجيه يدوي)
+ (soglia di blocco 	 (عتبة الحظر 
+ (sorgente 	 (المصدر 
+ (spesso è l'IP condiviso dell'operatore, CGNAT).	 (غالبًا IP مشترك لدى المزوّد، CGNAT).
+ (tentativo 	 (محاولة 
+ (una porta nuova per lato a ogni giro)…	 (منفذ جديد من الجانبين في كل جولة)…
+ (vale in rete locale, con DMZ o inoltro manuale)	 (صالح على الشبكة المحلية، مع DMZ أو توجيه يدوي)
+ (vale in rete locale, con DMZ o inoltro manuale; da fuori serve il collegamento inverso)	 (صالح على الشبكة المحلية، مع DMZ أو توجيه يدوي؛ من الخارج يلزم الاتصال العكسي)
+ aperta sul router	 مفتوح في الراوتر
+ aperta sul router con 	 مفتوح في الراوتر عبر 
+ aperta sul router verso la porta 	 مفتوح في الراوتر نحو المنفذ 
+ broker ok	 broker سليم
+ broker. Impronta del certificato: 	 broker. بصمة الشهادة: 
+ caratteri, come nel menu della radio (Icom Network User 16, Kenwood KNS 32).	 حرفًا، كما في قائمة الجهاز (Icom Network User 16، Kenwood KNS 32).
+ CAT tramite rigctld con il modello Hamlib scelto sopra (vuoto: quello della radio riconosciuta). Salva, riapri le Impostazioni e come scheda audio del server scegli «	 CAT عبر rigctld بطراز Hamlib المختار أعلاه (فارغ: طراز الجهاز المتعرَّف عليه). احفظ، أعد فتح الإعدادات واختر بطاقة صوت الخادم «
+ cavi virtuali: usa un cavo per direzione.	 كابلات افتراضية: استخدم كابلًا لكل اتجاه.
+ chiede di invertire i ruoli. Accetti?	 يطلب تبديل الأدوار. هل توافق؟
+ chiusa sul router	 مغلق في الراوتر
+ cifre, o 	 أرقام، أو 
+ client abbinati	 عملاء مقترنون
+ collegato	 متصل
+ collegato con TLS (certificato verificato)	 متصل عبر TLS (الشهادة متحقَّق منها)
+ collegato, attendo lo stato della radio	 متصل، بانتظار حالة الجهاز
+ con 	 عبر 
+ con il protocollo UDP di WSJT-X (GridTracker, JTAlert, Log4OM, N1MM…). Si cambia in Impostazioni › REGISTRO DEI QSO.	 عبر بروتوكول WSJT-X UDP (GridTracker، JTAlert، Log4OM، N1MM…). للتغيير: الإعدادات › سجل QSO.
+ con passo 	 بخطوة 
+ dal server (sparisce per tutti i client)?	 من الخادم (يختفي لدى كل العملاء)؟
+ del client	 العميل
+ del PC	 الحاسوب
+ del server precedente, salto	 من الخادم السابق، أتجاهله
+ diverso da quello visto da internet: CGNAT o doppio NAT	 مختلف عمّا يُرى من الإنترنت: CGNAT أو NAT مزدوج
+ e altri 	 وغيرها 
+ e fermato messaggi WAV e CW: la radio non trasmette finché non sblocchi.\n\n	 وأوقف رسائل WAV وCW: لن يرسل الجهاز حتى تفتح الحظر.\n\n
+ e viene scollegato subito	 وقطع الاتصال فورًا
+ giri né il server né il client hanno aperto una porta raggiungibile	 جولات لم يفتح فيها الخادم ولا العميل منفذًا قابلًا للوصول
+ Hz, ricampionato a 	 Hz، معاد التعيين إلى 
+ Il CAT passa da rigctld con il modello Hamlib della radio (scelto qui o riconosciuto dall'indirizzo CI-V), l'audio della radio arriva al microfono e all'altoparlante di questo PC, PTT e CW via CAT, panadapter dallo scopio della radio. La password resta cifrata su questo PC.	 يمر CAT عبر rigctld بطراز Hamlib للجهاز (المختار هنا أو المتعرَّف عليه من عنوان CI-V)، ويخرج صوت الجهاز من ميكروفون وسماعة هذا الحاسوب، وPTT وCW عبر CAT، وpanadapter من شاشة الجهاز. تبقى كلمة المرور مشفّرة على هذا الحاسوب.
+ in 10 minuti, ultimo: 	 خلال 10 دقائق، الأخير: 
+ in rete (	 على الشبكة (
+ in uso	 قيد الاستخدام
+ kHz (torna all'ultima frequenza usata sulla banda)	 kHz (يعود إلى آخر تردد استُخدم على النطاق)
+ NON aperta sul router	 غير مفتوح في الراوتر
+ non apribile o chiusa: 	 لا يمكن فتحه أو مغلق: 
+ non apribile: 	 لا يمكن فتحه: 
+ non raggiungibile da internet: provo la successiva	 غير قابل للوصول من الإنترنت: أجرّب التالي
+ non raggiungibile: 	 غير قابل للوصول: 
+ non riuscita: 	 فشل: 
+ non riuscito: 	 فشل: 
+ non è raggiungibile da internet; la tengo per la rete locale	 غير قابل للوصول من الإنترنت؛ أبقيه للشبكة المحلية
+ occupata (	 مشغول (
+ per il codice fisso del server.	 إلى رمز الخادم الثابت.
+ perso dopo 12 tentativi	 فُقد بعد 12 محاولة
+ programma/i collegato/i	 برنامج(برامج) متصل
+ pronta	 جاهز
+ QSO. Il file ADIF va bene per LoTW (TQSL), QRZ, Club Log e gli altri programmi di log.	 QSO. ملف ADIF مناسب لـ LoTW (TQSL) وQRZ وClub Log وبرامج السجل الأخرى.
+ Ricorda di aggiornare anche l'altro PC.	 تذكّر تحديث الحاسوب الآخر أيضًا.
+ rifiutata dal router (	 رفضه الراوتر (
+ s): ho tolto il PTT. Rilascialo e premilo di nuovo per trasmettere ancora.	 ث): حرّرت PTT. حرّره واضغط من جديد لتعاود الإرسال.
+ sulla porta del CAT: lo comanda rigctld	 على منفذ CAT: يديره rigctld
+ tasti già usati da altri programmi	 مفاتيح تستخدمها برامج أخرى
+ tasti non registrati	 مفاتيح غير مسجّلة
+ TCP (controllo)	 TCP (التحكم)
+ TCP (controllo)\n• 	 TCP (التحكم)\n• 
+ TCP e UDP (audio)	 TCP وUDP (الصوت)
+ tentativi	 محاولات
+ usa la 	 يستخدم 
+ usa la versione 	 يستخدم الإصدار 
+ usa una versione precedente alla 0.2.3: funziona, ma non dice la sua versione. 	 يستخدم إصدارًا أقدم من 0.2.3: يعمل، لكنه لا يعلن إصداره. 
+ · abbinato il 	 · أقرنه 
+ · aperte con PCP	 · فُتح عبر PCP
+ · ascoltano 	 · مستمع: 
+ · audio cifrato AES-256	 · صوت مشفّر AES-256
+ · audio LPCM 16 bit a 	 · صوت LPCM ‏16 بت بمعدل 
+ · client del server di 	 · عميل الخادم على 
+ · client diretto alla radio 	 · عميل مباشر للجهاز 
+ · Codice di accesso: 	 · كلمة المرور: 
+ · coincide	 · مطابق
+ · COLLEGAMENTO DIRETTO	 · اتصال مباشر
+ · collegamento diretto	 · اتصال مباشر
+ · collegamento inverso sulla porta 	 · اتصال عكسي على المنفذ 
+ · collegamento inverso sulle porte del client 	 · اتصال عكسي على منافذ العميل 
+ · COLLEGATO ORA	 · متصل الآن
+ · compatibili	 · متوافق
+ · controllato ogni 60 s	 · يُفحص كل 60 ث
+ · da internet NON raggiungibili: controlla l'inoltro sul router verso 	 · غير قابل للوصول من الإنترنت: تحقق من التوجيه في الراوتر نحو 
+ · dal programma: 	 · البرنامج: 
+ · dalla sua rete escono solo le porte 	 · من شبكته تخرج هذه المنافذ فقط: 
+ · Esc interrompe	 · Esc يقاطع
+ · frequenze RX 	 · ترددات RX 
+ · in ascolto: 	 · يستمع على: 
+ · IN USO	 · قيد الاستخدام
+ · indirizzo 	 · العنوان 
+ · IP esterno 	 · IP خارجي 
+ · IP esterno dichiarato dal router: 	 · IP خارجي أعلنه الراوتر: 
+ · la sua rete fa uscire solo le porte 	 · شبكته تُخرج هذه المنافذ فقط: 
+ · le comunico al broker MQTT	 · أعلنها على MQTT broker
+ · massimo 	 · بحد أقصى 
+ · modello non riconosciuto	 · طراز غير معروف
+ · NON coincide con quello del router: probabile CGNAT o doppio NAT	 · لا يطابق ما لدى الراوتر: غالبًا CGNAT أو NAT مزدوج
+ · offset: passo 	 · الإزاحة: خطوة 
+ · PCP non riuscito: firewall IPv6 da aprire a mano	 · فشل PCP: يجب فتح جدار حماية IPv6 يدويًا
+ · porte 	 · المنافذ 
+ · porte NON raggiungibili da internet	 · المنافذ غير قابلة للوصول من الإنترنت
+ · profilo 	 · الملف الشخصي 
+ · QSO iniziato alle 	 · بدأ QSO في 
+ · raggiungibili da internet	 · قابل للوصول من الإنترنت
+ · rete locale 	 · شبكة محلية 
+ · server: la radio è collegata qui · audio cifrato AES-256	 · الخادم: الجهاز متصل هنا · صوت مشفّر AES-256
+ · SOLO ASCOLTO	 · استماع فقط
+ · tu sei in solo ascolto	 · أنت تستمع فقط
+ · uguale a quello del server: siete sulla stessa rete, provo prima la rete locale	 · مطابق لما لدى الخادم: أنتما على الشبكة نفسها، أجرّب الشبكة المحلية أولًا
+ · ultimo uso 	 · آخر استخدام 
+ · verifica da internet: 	 · فحص من الإنترنت: 
+ · versione 	 · الإصدار 
+ è aperta sul router ma non è raggiungibile da internet: la chiudo e ne provo un'altra (	 مفتوح في الراوتر لكنه غير قابل للوصول من الإنترنت: أغلقه وأجرّب غيره (
+ è chiusa)	 مغلق)
+ è pronta: si installa da sola e il programma si riavvia appena finisce la sessione.	 جاهز: يُثبَّت تلقائيًا ويعاد تشغيل البرنامج بمجرد انتهاء الجلسة.
+ è raggiungibile da internet	 قابل للوصول من الإنترنت
+ è raggiungibile: ora è la porta di controllo del server (la 	 قابل للوصول: أصبح الآن منفذ التحكم للخادم (هو 
+ → il PC server scarta le connessioni: quasi certamente il firewall di Windows sul server (Impostazioni › Rete › «Consenti nel firewall»)	 → حاسوب الخادم يرفض الاتصالات: غالبًا جدار حماية Windows على الخادم (الإعدادات › الشبكة › «السماح في جدار الحماية»)
+(file assente)\n	(الملف مفقود)\n
+(nessuna radio)	(لا جهاز)
+(nessuna)	(لا شيء)
+(non leggibile: 	(غير مقروء: 
+(protezione disattivata 	(الحماية معطّلة 
+(stessa porta del CAT)	(نفس منفذ CAT)
+(stessa porta del PTT)	(نفس منفذ PTT)
+(… solo l'ultima parte: 	(… الجزء الأخير فقط: 
+) al tentativo 	) في المحاولة 
+) non è scrivibile con il tuo utente: installa la versione nuova a mano	) غير قابل للكتابة لمستخدمك: ثبّت الإصدار الجديد يدويًا
+) · Ctrl+Alt+F1..F8 da altri programmi · Esc interrompe	) · Ctrl+Alt+F1..F8 من برامج أخرى · Esc يقاطع
+) · IP esterno 	) · IP خارجي 
+) · le comunico al broker MQTT	) · أعلنها على MQTT broker
+) · senza server	) · بلا خادم
+), non dal router principale: non lo considero	)، ليس من الراوتر الرئيسي: أتجاهله
+), non il router che porta a internet: le porte aperte lì non arrivano da fuori. Cerco un altro router UPnP…	)، وليس الراوتر المتصل بالإنترنت: المنافذ المفتوحة هناك لا تسمح بالدخول من الخارج. أبحث عن راوتر UPnP آخر…
+), non sul router principale	)، ليس في الراوتر الرئيسي
+), questo PC la 	)، هذا الحاسوب 
+): abbinamenti e accessi dal browser sospesi per 15 minuti. I client già abbinati si collegano normalmente.	): الاقتران والوصول من المتصفح محظوران لمدة 15 دقيقة. العملاء المقترنون مسبقًا يتصلون كالمعتاد.
+): chiudi ARCP-890 o un altro programma KNS; il CAT funziona, l'audio no	): أغلق ARCP-890 أو برنامج KNS آخر؛ CAT يعمل، والصوت لا
+): chiudi l'altro programma TCI o cambia porta	): أغلق برنامج TCI الآخر أو غيّر المنفذ
+): chiudi l'altro rigctld o cambia porta	): أغلق rigctld الآخر أو غيّر المنفذ
+): la trasmissione remota è bloccata per 	): الإرسال عن بُعد محظور لمدة 
+): le chiedo al router come porte esterne	): أطلبها من الراوتر كمنافذ خارجية
+): nessuna risposta	): لا رد
+): restano quelle di prima.	): يبقى السابق.
+): se è una VPN, spegnila e riavvia il programma.	): إن كان VPN فعطّله وأعد تشغيل البرنامج.
+): visto come 	): يُرى كـ 
+, audio TCP e UDP 	، صوت TCP وUDP 
+, audio TCP/UDP 	، صوت TCP/UDP 
+, audio UDP 	، صوت UDP 
+, da −50 a +50 kHz, rotella del mouse = un passo	، من −50 إلى +50 kHz، عجلة الفأرة = خطوة واحدة
+, di altre sessioni 	، من جلسات أخرى 
+, doppioni 	، مكررات 
+, identificativo 	، ID 
+, in ritardo 	، دع 
+, internet non raggiungibile)	، الإنترنت غير قابل للوصول)
+, inviati 	، أُرسل 
+, oppure attivare UPnP sul router del client (allora apre le porte il client).\n\nDalla stessa rete locale il collegamento funziona comunque.	، أو فعّل UPnP في راوتر العميل (فيفتح العميل المنافذ).\n\nمن الشبكة المحلية نفسها يعمل الاتصال في كل الأحوال.
+, pronto 	، جاهز 
+, PTT spostato su 	، نُقل PTT إلى 
+, verso questo PC 	، نحو هذا الحاسوب 
+. Attiva l'UPnP sul router principale (di solito 192.168.1.1 o 192.168.0.1), oppure scegli due porte in Impostazioni › PORTE APERTE SUL ROUTER e inoltrale a mano	. فعّل UPnP في الراوتر الرئيسي (عادةً 192.168.1.1 أو 192.168.0.1)، أو اختر منفذين في الإعدادات › منافذ مفتوحة في الراوتر ووجّههما يدويًا
+. Clic sulla barra del ROS per sbloccare.	. انقر شريط SWR لفك الحظر.
+. Indirizzi: 	. العناوين: 
+. Per farlo rientrare servirà un nuovo abbinamento.	. للسماح له بالدخول مجددًا يلزم اقتران جديد.
+. Pubblicati su 	. نُشر في 
+. Quando si scollega, il primo che si ricollega prende la radio.	. عند انقطاعه، أول من يعاود الاتصال يتولى الجهاز.
+. Riprovo da solo tra 30 secondi.	. سأعيد المحاولة تلقائيًا بعد 30 ثانية.
+. Riprovo più tardi, oppure scaricalo dalla pagina.	. سأعيد المحاولة لاحقًا، أو نزّله من الصفحة.
+. Scaricala dalla pagina delle release.	. نزّله من صفحة الإصدارات.
+. Tabella delle versioni compatibili: Aiuto › Versioni compatibili.	. جدول الإصدارات المتوافقة: المساعدة › الإصدارات المتوافقة.
+/2 senza risposta, riprovo	/2 بلا رد، أعيد المحاولة
+/3: router non trovato (	/3: لم يُعثر على الراوتر (
+0,1 kHz in CW	0.1 kHz في CW
+0.2.2 o precedente	0.2.2 أو أقدم
+1 kHz in fonia	1 kHz في الصوت
+: aggiunto ai candidati	: أُضيف إلى المرشحين
+: avvio…	: بدء…
+: c'è un operatore alla radio. Clic qui per togliere il blocco.	: يوجد مشغّل عند الجهاز. انقر هنا لرفع الحظر.
+: chiusura non riuscita (	: فشل الإغلاق (
+: doppio NAT (davanti c'è un altro router)	: NAT مزدوج (يوجد راوتر آخر قبله)
+: funziona, ma mancano alcune funzioni nuove. Conviene aggiornarlo alla 	: يعمل، لكن بعض الميزات الجديدة غائبة. يُفضّل التحديث إلى 
+: già usata da un altro programma di questo PC, torno alle porte automatiche	: يستخدمه برنامج آخر على هذا الحاسوب، أعود إلى المنافذ التلقائية
+: il programma può aprire da solo le porte. IP esterno dichiarato dal router: 	: يستطيع البرنامج فتح المنافذ بنفسه. IP خارجي أعلنه الراوتر: 
+: il router non apre porte, uso la porta del PC 	: الراوتر لا يفتح المنافذ، أستخدم منفذ الحاسوب 
+: il router non risponde	: الراوتر لا يرد
+: il router rifiuta tutte le porte	: الراوتر يرفض كل المنافذ
+: IP condiviso dell'operatore (CGNAT)	: IP مشترك لدى المزوّد (CGNAT)
+: la porta 	: المنفذ 
+: macro vuota (usa il pulsante Macro…)	: ماكرو فارغ (استخدم زر الماكرو…)
+: nessun dato della cascata (controlla porta, velocità, indirizzo e che la porta sia impostata come CI-V)	: لا بيانات للشلال (تحقق من المنفذ والسرعة والعنوان وأن المنفذ مضبوط كـ CI-V)
+: nessun dato della cascata, la riaccendo	: لا بيانات للشلال، أعيد تفعيله
+: nessun file assegnato (usa il pulsante File WAV…)	: لم يُعيَّن ملف (استخدم زر ملفات WAV…)
+: nessun router UPnP, porta non aperta	: لا راوتر UPnP، المنفذ غير مفتوح
+: nessuna in questo momento. Scegli due porte qui sopra (per esempio 47001 e 47002) e inoltrale sul router verso 	: لا شيء حاليًا. اختر أعلاه منفذين (مثلًا 47001 و47002) ووجّههما في الراوتر نحو 
+: nessuna porta aperta dopo 	: لم يُفتح منفذ بعد 
+: nome non risolto	: لا يمكن حل الاسم
+: non disponibile con questa radio (o non ancora letto)	: غير متاح مع هذا الجهاز (أو لم يُقرأ بعد)
+: panadapter in rete non ancora disponibile	: panadapter الشبكي غير متاح بعد
+: porta 	: المنفذ 
+: porta esterna 	: المنفذ الخارجي 
+: porta TCP 	: منفذ TCP 
+: porta UDP 	: منفذ UDP 
+: propongo le mie porte	: أقترح منافذي
+: provo con 	: أجرّب 
+: provo una sola porta (le altre sarebbero bloccate allo stesso modo)	: أجرّب منفذًا واحدًا فقط (الآخر سيُحظر بالطريقة نفسها)
+: riconosciuta come 	: تم التعرف عليه كـ 
+: rilascia il PTT e riprova.	: حرّر PTT وأعد المحاولة.
+: ripetitore o nodo mesh in modo router, decoder, router in cascata), 	: مكرر أو عقدة mesh في وضع الراوتر، أو مفكك، أو راوترات متتالية)، 
+: ripetitore, nodo mesh, decoder o router in cascata), quindi le porte non sono state aperte sul router giusto.	: مكرر أو عقدة mesh أو مفكك أو راوتر متتالٍ)، لذا لم تُفتح المنافذ في الراوتر الصحيح.
+: riprovo le porte	: أعيد محاولة المنافذ
+: router senza UPnP, provo la porta locale 	: راوتر بلا UPnP، أجرّب المنفذ المحلي 
+: router senza UPnP, uso la porta del PC 	: راوتر بلا UPnP، أستخدم منفذ الحاسوب 
+: se il client non entra, si passa al ciclo delle porte con il collegamento inverso	: إن لم يدخل العميل، ننتقل إلى دورة المنافذ مع الاتصال العكسي
+: serve UPnP, DMZ o un inoltro manuale sul router di questo PC, oppure i due PC sulla stessa rete	: يلزم UPnP أو DMZ أو توجيه يدوي في راوتر هذا الحاسوب، أو أن يكون الحاسوبان على الشبكة نفسها
+: stesso indirizzo 	: العنوان نفسه 
+; le porte IPv6 vanno aperte a mano nel router (firewall IPv6)	؛ منافذ IPv6 يجب فتحها يدويًا في الراوتر (جدار حماية IPv6)
+a cono (mappatura stabile)	مخروط (تعيين ثابت)
+Abbina	اقتران
+Abbina un altro server	اقتران خادم آخر
+Abbina un altro server; quelli già abbinati restano nell'elenco	اقتران خادم آخر؛ المقترنة مسبقًا تبقى في القائمة
+Abbina un nuovo client	اقتران عميل جديد
+Abbinamento	الاقتران
+ABBINAMENTO (una sola volta per server)\nIl server mostra un NUMERO DI 10 CIFRE (es. 482 913 0571), valido 10 minuti e una sola volta: il client lo scrive\ne preme «Abbina». Il numero non contiene l'indirizzo del server: il client lo riceve cifrato (AES-256-GCM) dal\nbroker MQTT, quindi per abbinare serve almeno un broker raggiungibile. Il calcolo della chiave dal numero è\nvolutamente lento (qualche secondo sul client) e cambia ogni 10 minuti: provare tutti i numeri non serve.\nLa finestra mostra il dialogo con i broker MQTT e con il server: ▶ inviato, ◀ ricevuto, ✗ errore, ✓ completato.\n«Copia registro» mette il testo negli appunti.\nSERVER ABBINATI (client): ogni server abbinato resta in un elenco con la sua chiave. Nel riquadro del server della\nfinestra principale si sceglie a quale collegarsi (uno solo per volta: scegliendone un altro il collegamento in\ncorso si chiude); «Abbina nuovo…» aggiunge un server. In Impostazioni › Abbinamento si rinomina o si toglie un\nserver.\nCLIENT ABBINATI (server): anche il server tiene un elenco di client, ognuno con la sua chiave; un abbinamento nuovo\nnon toglie gli altri. Si collega un client per volta: un secondo client trova «server occupato» con il nominativo\ndi chi opera e riprova da solo ogni 30 secondi. In Impostazioni › Abbinamento si rinomina un client o gli si\ntoglie l'accesso (chiave cancellata, scollegato subito se è collegato).\nCODICE FISSO DEL SERVER: opzione delle Impostazioni (disattivata all'installazione). Un codice di 12 cifre che vale\nfinché non lo cambi: chi lo riceve si abbina quando vuole, scrivendolo al posto del numero. Comodo ma meno sicuro\ndel numero temporaneo: dallo solo a persone fidate e cambialo se è circolato troppo. Cambiarlo non toglie\nl'accesso ai client già abbinati.\nINDIRIZZI CIFRATI: l'indirizzo IP del server passa solo cifrato sui broker MQTT (abbinamento e riconnessioni) e\nnei codici di riserva; i nomi dei canali MQTT sono impronte che non rivelano nulla.	الاقتران (مرة واحدة لكل خادم)\nيعرض الخادم رقمًا من 10 خانات (مثلًا 482 913 0571)، صالحًا لمدة 10 دقائق ولمرة واحدة: يكتبه العميل\nويضغط «اقتران». الرقم لا يحتوي عنوان الخادم: يتلقاه العميل مشفّرًا (AES-256-GCM) من\nMQTT broker، لذا يلزم broker واحد على الأقل قابل للوصول للاقتران. حساب المفتاح من الرقم\nبطيء عمدًا (بضع ثوانٍ على العميل) ويتغير كل 10 دقائق: تجربة كل الأرقام لا تفيد.\nتعرض النافذة الحوار مع MQTT brokers والخادم: ▶ أُرسل، ◀ استُقبل، ✗ خطأ، ✓ تم.\n«نسخ السجل» يضع النص في الحافظة.\nالخوادم المقترنة (العميل): كل خادم مقترن يبقى في قائمة بمفتاحه الخاص. في حقل الخادم في\nالنافذة الرئيسية تختار بأيها تتصل (واحد في كل مرة: اختيار آخر يغلق\nالاتصال الحالي)؛ «اقتران جديد…» يضيف خادمًا. في الإعدادات › الاقتران تعيد تسمية خادم أو تزيله.\nالعملاء المقترنون (الخادم): للخادم أيضًا قائمة عملاء، لكلٍّ مفتاحه؛ الاقتران الجديد\nلا يزيل الآخرين. يتصل عميل واحد في كل مرة: يتلقى عميل آخر «الخادم مشغول» مع نداء\nمن يستخدمه، ويعيد المحاولة تلقائيًا كل 30 ثانية. في الإعدادات › الاقتران تعيد تسمية عميل أو\nتسحب وصوله (يُحذف المفتاح، ويُقطع فورًا إن كان متصلًا).\nرمز الخادم الثابت: خيار في الإعدادات (معطّل عند التثبيت). رمز من 12 خانة صالح\nحتى تغيّره: من يملكه يقترن متى شاء بكتابته بدل الرقم. مريح، لكنه أقل أمانًا\nمن الرقم المؤقت: أعطه فقط لمن تثق بهم وغيّره إن انتشر كثيرًا. تغييره لا يسحب\nوصول العملاء المقترنين مسبقًا.\nعناوين مشفّرة: عنوان IP للخادم يمر مشفّرًا فقط عبر MQTT brokers (الاقتران وإعادة الاتصال) و\nفي رموز الاحتياط؛ أسماء قنوات MQTT بصمات لا تكشف شيئًا.
+Abbinamento completato. Da ora il collegamento è automatico.	اكتمل الاقتران. من الآن يتم الاتصال تلقائيًا.
+Abbinamento completato: il client è stato aggiunto all'elenco. Da ora il collegamento è automatico.	اكتمل الاقتران: أُضيف العميل إلى القائمة. من الآن يتم الاتصال تلقائيًا.
+Abbinamento con l'altro PC	الاقتران مع الحاسوب الآخر
+abbinamento da 	اقتران من 
+ABBINAMENTO E REGISTRI	الاقتران والسجلات
+Abbinamento in corso…	الاقتران جارٍ…
+Abbinamento non riuscito dopo il ciclo delle porte (vedi il registro).	فشل الاقتران بعد دورة المنافذ (انظر السجل).
+abbinamento precedente	الاقتران السابق
+Abbina…	اقتران…
+ACCESSO DAL BROWSER	الوصول من المتصفح
+ACCESSO DAL BROWSER (SERVER)	الوصول من المتصفح (الخادم)
+ACCESSO DAL BROWSER (server, dalla 0.3.1)\nImpostazioni › Accesso dal browser: il server serve una pagina HTTPS (porta 8443) per telefono, tablet e PC, senza\ninstallare niente. Si entra con il codice fisso del server: il codice non passa in rete (sfida e risposta).\nLa pagina «Trova il server» (Impostazioni › «Salva la pagina…», da tenere come file sul telefono o sul PC) chiede\nl'indirizzo ai broker MQTT con il codice fisso: arriva cifrato insieme all'impronta del certificato. Prova prima\nla VPN, poi la rete di casa, poi l'IP pubblico. Da fuori casa serve una VPN (Tailscale, WireGuard…) o la porta\naperta sul router; dietro CGNAT solo la VPN. La prima volta il browser avvisa del certificato fatto dal server:\nsi confronta l'impronta e si accetta (iPhone: si installa il certificato come profilo). Il browser compare\nnell'elenco dei client come «Browser»: lì si sceglie se può trasmettere. Un operatore per volta, come sempre.	الوصول من المتصفح (الخادم، منذ 0.3.1)\nالإعدادات › الوصول من المتصفح: يقدم الخادم صفحة HTTPS (المنفذ 8443) للهاتف واللوحي والحاسوب، دون\nتثبيت أي شيء. تدخل برمز الخادم الثابت: لا يمر الرمز عبر الشبكة (تحدٍّ واستجابة).\nصفحة «العثور على الخادم» (الإعدادات › «حفظ الصفحة…»، تُحفظ كملف على الهاتف أو الحاسوب) تطلب من\nMQTT brokers العنوان بالرمز الثابت: يصل مشفّرًا مع بصمة الشهادة. تجرّب أولًا\nVPN، ثم الشبكة المنزلية، ثم IP العام. خارج المنزل يلزم VPN (Tailscale، WireGuard…) أو المنفذ\nمفتوحًا في الراوتر؛ خلف CGNAT فقط VPN. في المرة الأولى يحذّر المتصفح من الشهادة التي أنشأها الخادم:\nقارن البصمة واقبل (iPhone: ثبّت الشهادة كملف تعريف). يظهر المتصفح\nفي قائمة العملاء باسم «متصفح»: هناك تختار إن كان يمكنه الإرسال. مشغّل واحد في كل مرة، كالعادة.
+Accesso dal browser: pagina web HTTPS della stazione (si entra con il codice fisso)	الوصول من المتصفح: صفحة الويب HTTPS للمحطة (الدخول بالرمز الثابت)
+accesso rifiutato (nome utente o password): riprovo	الوصول مرفوض (اسم المستخدم أو كلمة المرور): أعيد المحاولة
+accesso rifiutato dalla radio (sessione precedente ancora aperta?): mi ricollego	رفض الجهاز الوصول (جلسة سابقة ما زالت مفتوحة؟): أعيد الاتصال
+accesso rifiutato, riprovo come 	الوصول مرفوض، أعيد المحاولة كـ 
+accesso riuscito	مُنح الوصول
+Accetta nuovi client con il codice fisso del server	قبول عملاء جدد برمز الخادم الثابت
+AGC: veloce, medio, lento	AGC: سريع، متوسط، بطيء
+Aggiorna adesso	حدّث الآن
+AGGIORNAMENTI AUTOMATICI (dalla 0.3.2)\nSe la release è più nuova, il programma scarica il pacchetto adatto a questo PC, ne controlla dimensione e impronta\nSHA-256 e si riavvia nella versione nuova, solo quando non c'è una sessione in corso e non si trasmette: con la\nsessione aperta la versione nuova resta pronta e si installa appena finisce. Il server riparte da solo con le stesse\nimpostazioni; impostazioni, chiavi, abbinamenti e registri non si toccano.\nSi aggiornano da soli: Setup e zip di Windows, tar.gz portatili (Linux, Raspberry Pi, Alpine), AppImage,\nIP-TRX-CTRL.app sul Mac (in Applicazioni o in un'altra cartella scrivibile).\nNON si aggiornano da soli i pacchetti di sistema .deb, .rpm, Arch e Slackware (installati da root in /opt): compare\nsolo la riga della versione nuova; si installa il pacchetto nuovo con lo stesso comando della prima volta.\nCon gli aggiornamenti automatici spenti (Impostazioni › Finestra principale) resta la riga in alto con «Aggiorna\nadesso». La 0.3.0 e la 0.3.1 non si aggiornano da sole: la 0.3.2 si installa a mano una volta.	التحديثات التلقائية (منذ 0.3.2)\nإن كان الإصدار أحدث، ينزّل البرنامج الحزمة المناسبة لهذا الحاسوب، ويتحقق من الحجم وبصمة SHA-256\nويعيد التشغيل بالإصدار الجديد فقط حين لا تكون هناك جلسة جارية ولا إرسال: مع\nجلسة مفتوحة ينتظر الإصدار الجديد جاهزًا ويُثبَّت بمجرد انتهائها. يعيد الخادم التشغيل تلقائيًا بنفس\nالإعدادات؛ الإعدادات والمفاتيح والاقترانات والسجلات تبقى كما هي.\nتتحدث تلقائيًا: Windows Setup وzip، وtar.gz المحمولة (Linux، Raspberry Pi، Alpine)، وAppImage،\nوIP-TRX-CTRL.app على Mac (في التطبيقات أو مجلد آخر قابل للكتابة).\nلا تتحدث تلقائيًا: حزم النظام .deb و.rpm وArch وSlackware (مثبّتة بواسطة root في /opt): يظهر\nفقط سطر الإصدار الجديد؛ تُثبَّت الحزمة الجديدة بنفس أمر المرة الأولى.\nمع تعطيل التحديثات التلقائية (الإعدادات › النافذة الرئيسية) يبقى السطر في الأعلى مع «حدّث\nالآن». الإصداران 0.3.0 و0.3.1 لا يتحدثان تلقائيًا: يُثبَّت 0.3.2 يدويًا مرة واحدة.
+Aggiornamenti automatici non disponibili su questo PC: 	التحديثات التلقائية غير متاحة على هذا الحاسوب: 
+Aggiornamenti automatici: scarica e installa da solo la versione nuova e riavvia il programma, solo quando non c'è una sessione in corso e non si trasmette	التحديثات التلقائية: ينزّل الإصدار الجديد ويثبّته بنفسه ويعيد تشغيل البرنامج فقط حين لا تكون هناك جلسة جارية ولا إرسال
+aggiornamento	التحديث
+Aggiornamento a 	التحديث إلى 
+alcune porte risultavano raggiungibili ma la connessione non è riuscita: controlla il firewall di Windows su entrambi i PC	بعض المنافذ كانت قابلة للوصول لكن الاتصال فشل: تحقق من جدار حماية Windows على الحاسوبين
+All'UPnP non risponde il router che porta a internet ma un altro apparecchio della rete (	على UPnP لا يرد الراوتر المتصل بالإنترنت، بل جهاز آخر على الشبكة (
+All'UPnP risponde un altro apparecchio della rete (	جهاز آخر على الشبكة يرد على UPnP (
+ALSA non disponibile: 	ALSA غير متاح: 
+ALSA: formato 8 kHz non accettato da 	ALSA: صيغة 8 kHz غير مقبولة من 
+ALSA: impossibile aprire 	ALSA: لا يمكن فتح 
+Altoparlante (dalla radio)	السماعة (من الجهاز)
+Altri client e pagine web possono collegarsi in solo ascolto mentre un operatore usa la radio (fino a 8)	يمكن لعملاء وصفحات ويب أخرى الاتصال للاستماع فقط أثناء استخدام مشغّل للجهاز (حتى 8)
+amministratore	المسؤول
+Anche con la barra spaziatrice	أيضًا بمفتاح المسافة
+Annulla	إلغاء
+Apertura porte sul router…	فتح المنافذ في الراوتر…
+Apri cartella dati	فتح مجلد البيانات
+Apri il filtro della radio in CW	فتح مرشّح الجهاز في CW
+Apri la pagina	فتح الصفحة
+Apri la pagina delle segnalazioni	فتح صفحة البلاغات
+Apri la porta anche sul router (UPnP): accesso da internet senza VPN	افتح المنفذ في الراوتر أيضًا (UPnP): وصول من الإنترنت بلا VPN
+Ascolto F	استماع F
+Attenuatore: ogni clic passa al valore successivo che la radio accetta, poi spento	المخمّد: كل نقرة تنتقل إلى القيمة التالية التي يقبلها الجهاز، ثم إيقاف
+Attiva il TCI nel programma della radio (ExpertSDR: Opzioni › TCI, porta 40001 di serie; Thetis: Setup › Network › TCI). Dal TCI arrivano frequenze, modo, split, potenza, S-meter, potenza in uscita e ROS; il PTT «CAT» diventa il PTT TCI. Con l'audio TCI l'audio di ricezione e trasmissione passa dal WebSocket, senza schede né cavi.	فعّل TCI في برنامج الجهاز (ExpertSDR: Options › TCI، المنفذ 40001 افتراضيًا؛ Thetis: Setup › Network › TCI). عبر TCI تصل التردد والنمط وsplit والقدرة وS-meter وقدرة الخرج وSWR؛ يصبح PTT «CAT» هو TCI PTT. مع صوت TCI يمر صوت الاستقبال والإرسال عبر WebSocket، بلا بطاقات صوت أو كابلات.
+Attiva il VOX: il PTT parte da solo quando parli e si rilascia dopo la tenuta. Resta attivo finché non lo spegni; alla riapertura del programma è spento. Usa la cuffia. Soglia e tenuta in Impostazioni.	فعّل VOX: يعمل PTT تلقائيًا حين تتكلم ويتحرر بعد زمن الإمساك. يبقى مفعّلًا حتى تعطّله؛ عند إعادة فتح البرنامج يكون معطّلًا. استخدم سماعات الرأس. العتبة والإمساك في الإعدادات.
+Attiva UPnP almeno su uno dei due router (meglio su tutti e due), controlla che il server sia acceso, poi riavvia il programma. Ogni giro è scritto nel registro sessioni.log (Impostazioni › Apri cartella dati). Guida: Aiuto › Porte e collegamento.	فعّل UPnP في واحد على الأقل من الراوترين (ويفضّل كلاهما)، تحقق من أن الخادم يعمل، ثم أعد تشغيل البرنامج. كل جولة تُكتب في السجل sessioni.log (الإعدادات › فتح مجلد البيانات). الدليل: المساعدة › المنافذ والاتصال.
+attivo	مفعّل
+Attivo sulla porta 	مفعّل على المنفذ 
+AUDIO\nSempre 8 kHz, 16 bit mono, cifrato AES-256-GCM.	الصوت\nدائمًا 8 kHz، ‏16 بت أحادي، مشفّر بـ AES-256-GCM.
+Audio (TCP e UDP)	الصوت (TCP وUDP)
+Audio dal client · verso la radio	صوت من العميل · نحو الجهاز
+Audio dal programma (il programma lo usa come USCITA)	صوت من البرنامج (يستخدمه البرنامج كخرج)
+Audio della radio via TCI (niente schede audio né cavi virtuali sul server)	صوت الجهاز عبر TCI (بلا بطاقات صوت أو كابلات افتراضية على الخادم)
+Audio della radio · verso il client	صوت الجهاز · نحو العميل
+AUDIO OPUS (dalla 0.3.6)\nTra due programmi 0.3.6 o successivi l'audio viaggia compresso con Opus (16 kbit/s, voce a 8 kHz) invece che PCM:\nmeno banda, correzione degli errori (FEC) e riempimento dei buchi quando un pacchetto si perde. Con versioni\nprecedenti e con la pagina web resta PCM a 8 kHz; non c'è niente da impostare.	صوت OPUS (منذ 0.3.6)\nبين برنامجين بإصدار 0.3.6 أو أحدث يمر الصوت مضغوطًا بـ Opus (16 kbit/s، صوت بشري بمعدل 8 kHz) بدل PCM:\nعرض نطاق أقل، وتصحيح أخطاء (FEC) وملء الفجوات عند فقد حزمة. مع الإصدارات\nالأقدم ومع صفحة الويب يبقى PCM بمعدل 8 kHz؛ لا شيء لضبطه.
+Audio verso il programma (il programma lo usa come INGRESSO)	صوت نحو البرنامج (يستخدمه البرنامج كدخل)
+AUDIO · 8 kHz, 16 bit mono · modalità condivisa	الصوت · 8 kHz، ‏16 بت أحادي · وضع مشترك
+automatico	تلقائي
+Avvio…	بدء…
+Avviso da ROS	تحذير SWR
+BANDE, PASSO E MEMORIE (dalla 0.3.0)\nBande da 160 m a 70 cm: un clic porta all'ultima frequenza usata su quella banda. Passo di sintonia da 1 Hz a\n25 kHz con ◀ ▶ (anche la rotella sopra i pulsanti). Memorie: «Salva…» le mette in questo PC oppure sul server,\ncomuni a tutti i client; «Vai» (o doppio clic) le richiama.	النطاقات والخطوات والذاكرات (منذ 0.3.0)\nنطاقات من 160 m إلى 70 cm: نقرة تأخذك إلى آخر تردد استُخدم على النطاق. خطوة الضبط من 1 Hz إلى\n25 kHz بـ ◀ ▶ (وأيضًا عجلة الفأرة فوق الأزرار). الذاكرات: «حفظ…» يضعها على هذا الحاسوب أو على الخادم،\nمشتركة بين كل العملاء؛ «اذهب» (أو نقر مزدوج) يستدعيها.
+Benvenuto in IP-TRX-CTRL	مرحبًا بك في IP-TRX-CTRL
+Blocco da ROS	حظر SWR
+Blu	أزرق
+blu	أزرق
+Boost oltre soglia %	الكسب فوق العتبة %
+Brevi note tra chi opera e chi ascolta (anche dalla pagina web): «sono sui 40 m in FT8 fino alle 16:30», «dopo il net posso prenderla io?». Restano sul server per un'ora.	ملاحظات قصيرة بين من يعمل ومن يستمع (أيضًا من صفحة الويب): «أنا على 40 m FT8 حتى 16:30»، «هل أتولى بعد الجولة؟». تبقى على الخادم ساعة واحدة.
+Broker MQTT (uno per riga, host:porta)	MQTT brokers (واحد في كل سطر، host:port)
+c'è un operatore alla radio (trasmissione remota bloccata ancora 	يوجد مشغّل عند الجهاز (الإرسال عن بُعد ما زال محظورًا لمدة 
+C'è una sessione in corso: aggiornando, il programma si riavvia e il collegamento si interrompe per qualche secondo. Aggiorno adesso?	جلسة جارية: مع التحديث يعاد تشغيل البرنامج وينقطع الاتصال بضع ثوانٍ. هل أحدّث الآن؟
+Cambia codice	تغيير الرمز
+cambio scheda…	تغيير بطاقات الصوت…
+Cartella	الدليل
+CAT (keyer della radio, send_morse)	CAT (مفتاح الجهاز الإلكتروني، send_morse)
+CAT del server non disponibile	CAT الخادم غير متاح
+CAT non risponde: 	CAT لا يرد: 
+CAT ok · rigctld	CAT سليم · rigctld
+CAT ok · TCI	CAT سليم · TCI
+CAT VIA TCI (ExpertSDR, Thetis e altri SDR)\nImpostazioni › Radio (server) › Collegamento CAT: «TCI», con indirizzo e porta del programma della radio (di serie\n127.0.0.1 e 40001). Frequenze, modo, split, potenza, S-meter, potenza in uscita e ROS arrivano dal TCI; il PTT\n«CAT» diventa il PTT TCI e il testo CW parte con il keyer del programma della radio. Con «Audio della radio via\nTCI» anche l'audio di ricezione e trasmissione passa dal TCI: niente schede audio né cavi virtuali sul server.\nI programmi digitali del client funzionano come con Hamlib. Il pitch CW non arriva dal TCI: va regolato uguale\nnel programma e nella radio.\nFonti usate per il protocollo (confrontate tra loro; dove non concordano il programma legge i dati di ogni blocco):\n- Hamlib TCI Audio Sidechannel Protocol: intestazione audio di 64 byte, formati, TX_CHRONO\n  https://raw.githubusercontent.com/jfrancis42/hamlib-tci-sidecar/HEAD/PROTOCOL.md\n- JTDX, interfaccia TCI: tipi di flusso e comandi vfo, modulation, trx, split_enable, drive\n  https://deepwiki.com/jtdx-project/jtdx/4.1-tci-transceiver-interface\n- PE5JW, panoramica del protocollo TCI: comandi audio, sensori (rx_smeter, tx_sensors) e differenze tra programmi\n  https://github.com/pe5jw/tci-protocol-overview	CAT عبر TCI (ExpertSDR وThetis وأجهزة SDR أخرى)\nالإعدادات › الجهاز (الخادم) › اتصال CAT: «TCI»، بعنوان ومنفذ برنامج الجهاز (افتراضيًا\n127.0.0.1 و40001). تصل عبر TCI التردد والنمط وsplit والقدرة وS-meter وقدرة الخرج وSWR؛ يصبح PTT\n«CAT» هو TCI PTT ويخرج نص CW بمفتاح برنامج الجهاز الإلكتروني. مع «صوت الجهاز عبر\nTCI» يمر صوت الاستقبال والإرسال أيضًا عبر TCI: بلا بطاقات صوت أو كابلات افتراضية على الخادم.\nتعمل البرامج الرقمية لدى العميل كما مع Hamlib. نغمة CW لا تصل عبر TCI: اضبطها متطابقة\nفي البرنامج وفي الجهاز.\nمصادر البروتوكول (مقارنة فيما بينها؛ حيث تختلف يقرأ البرنامج البيانات في كل كتلة):\n- Hamlib TCI Audio Sidechannel Protocol: ترويسة صوت 64 بايت، الصيغ، TX_CHRONO\n  https://raw.githubusercontent.com/jfrancis42/hamlib-tci-sidecar/HEAD/PROTOCOL.md\n- JTDX، واجهة TCI: أنواع التدفقات والأوامر vfo وmodulation وtrx وsplit_enable وdrive\n  https://deepwiki.com/jtdx-project/jtdx/4.1-tci-transceiver-interface\n- PE5JW، نظرة عامة على بروتوكول TCI: أوامر الصوت، الحساسات (rx_smeter، tx_sensors) والفروق بين البرامج\n  https://github.com/pe5jw/tci-protocol-overview
+CAVI creato il cavo virtuale 	كابلات: أُنشئ الكابل الافتراضي 
+cavi IP-TRX-CTRL RX (il programma ascolta da «Monitor of IP-TRX-CTRL RX») e TX (il programma trasmette su «IP-TRX-CTRL TX»)	كابلات IP-TRX-CTRL RX (يستمع البرنامج من «Monitor of IP-TRX-CTRL RX») وTX (يرسل البرنامج على «IP-TRX-CTRL TX»)
+CAVI pactl non disponibile: 	كابلات: pactl غير متاح: 
+Cerco il server…	البحث عن الخادم…
+CGNAT o doppio NAT	CGNAT أو NAT مزدوج
+Chi ascolta sente anche l'operatore che trasmette (utile per i net; non nei modi dati e in CW)	من يستمع يسمع أيضًا المشغّل الذي يرسل (مفيد في الجولات؛ ليس في الأنماط الرقمية وCW)
+Chiaro	فاتح
+chiaro	فاتح
+Chiedi al router di aprire le porte IPv6 con PCP (RFC 6887)	اطلب من الراوتر فتح منافذ IPv6 عبر PCP (RFC 6887)
+Chiudi	إغلاق
+Chiudi le Impostazioni: si apre la finestra con il numero di abbinamento per il nuovo client. I client già abbinati restano.	أغلق الإعدادات: تُفتح نافذة رقم الاقتران للعميل الجديد. العملاء المقترنون مسبقًا يبقون.
+Chiudi le Impostazioni: si apre la finestra per il numero del nuovo server.	أغلق الإعدادات: تُفتح نافذة رقم الخادم الجديد.
+Ci sono altre schede di rete attive (	توجد بطاقات شبكة أخرى مفعّلة (
+Ciclo delle porte: giro 	دورة المنافذ: الجولة 
+Classico	كلاسيكي
+Clic = sintonia sul punto · rotella = un passo di sintonia · linea rossa = frequenza di ricezione, fascia chiara = filtro	نقرة = ضبط هناك · العجلة = خطوة ضبط · الخط الأحمر = تردد الاستقبال، الشريط الفاتح = المرشّح
+Clic su un segnale nel campo del pitch = pitch su quel segnale · fuori dal pitch = finestra di decodifica in più · F1..F8 mandano le macro CW anche da questa scheda	نقرة على إشارة في منطقة النغمة = النغمة على تلك الإشارة · خارج النغمة = نافذة فك إضافية · F1..F8 ترسل ماكرو CW من هذا التبويب أيضًا
+CLIENT\ncomando la radio da remoto	العميل\nأتحكم بالجهاز عن بُعد
+CLIENT (OPERATORE REMOTO)	العميل (المشغّل البعيد)
+Client (operatore remoto)	العميل (المشغّل البعيد)
+Client abbinati (ognuno con la sua chiave; si collega uno per volta, gli altri trovano il server occupato)	العملاء المقترنون (لكلٍّ مفتاحه؛ يتصل واحد في كل مرة، ويجد الآخرون الخادم مشغولًا)
+CLIENT DIRETTO\nradio in rete (Icom, Kenwood), senza server	عميل مباشر\nجهاز على الشبكة (Icom، Kenwood)، بلا خادم
+Client diretto (radio Icom o Kenwood in rete, senza server)	عميل مباشر (جهاز Icom أو Kenwood على الشبكة، بلا خادم)
+Client diretto: dopo il riavvio apri le Impostazioni e scrivi indirizzo, utente e password della radio Icom nel riquadro «Radio Icom in rete».	عميل مباشر: بعد إعادة التشغيل افتح الإعدادات واكتب عنوان جهاز Icom واسم المستخدم وكلمة المرور في حقل «جهاز Icom على الشبكة».
+codice 	الرمز 
+Codice accettato, mi collego…	قُبل الرمز، جارٍ الاتصال…
+Codice di abbinamento errato.	رمز الاقتران خاطئ.
+Codice di riserva: il punto d'incontro non risponde, dettalo al client	رمز احتياطي: نقطة الالتقاء لا ترد، اقرأه للعميل
+codice fisso	الرمز الثابت
+Codice fisso del server, sempre valido: 	رمز الخادم الثابت، صالح دائمًا: 
+Codice non valido: controlla di averlo scritto bene.	رمز غير صالح: تحقق من أنك كتبته صحيحًا.
+Codice sbagliato.	رمز خاطئ.
+Collegamento	الاتصال
+collegamento a 	الاتصال بـ 
+Collegamento CAT	اتصال CAT
+collegamento chiuso durante lo scambio	أُغلق الاتصال أثناء التبادل
+collegamento diretto	اتصال مباشر
+Collegamento diretto IPv6 quando entrambi i PC hanno IPv6 (passa anche il CGNAT)	اتصال IPv6 مباشر حين يملك الحاسوبان IPv6 (يمر أيضًا عبر CGNAT)
+Collegamento interrotto, riconnessione…	فُقد الاتصال، جارٍ إعادة الاتصال…
+Collegato	متصل
+collegato a 	متصل بـ 
+collegato al TS-890S 	متصل بـ TS-890S 
+Collegato alla radio (diretto)	متصل بالجهاز (مباشر)
+Collegato da	متصل من
+Colori	الألوان
+COMANDI DELLA RADIO (dalla 0.3.0)\nNR, NB, NOTCH (notch automatico ANF), COMP (compressore della radio): acceso/spento. ATT e PRE: ogni clic passa al\nvalore successivo che la radio accetta, poi spento. AGC: veloce, medio, lento. SQL: squelch 0-100 %. Strumenti\nALC e Po accanto al ROS. Sono comandi standard di Hamlib: un pulsante grigio = la radio non lo fornisce.\nCon il CAT via TCI funzionano NR, NB, NOTCH e SQL.	أوامر الجهاز (منذ 0.3.0)\nNR وNB وNOTCH (notch تلقائي ANF) وCOMP (ضاغط الجهاز): تشغيل/إيقاف. ATT وPRE: كل نقرة تنتقل إلى\nالقيمة التالية التي يقبلها الجهاز، ثم إيقاف. AGC: سريع، متوسط، بطيء. SQL: squelch ‏0-100 %. مقاييس\nALC وPo بجانب SWR. إنها أوامر Hamlib قياسية: زر رمادي = الجهاز لا يوفرها.\nمع CAT عبر TCI تعمل NR وNB وNOTCH وSQL.
+Comandi della radio (NR, NB, Notch, ATT, preamplificatore, AGC, compressore, squelch)	أوامر الجهاز (NR، NB، Notch، ATT، مضخّم أولي، AGC، ضاغط، squelch)
+Comando non riuscito: 	فشل الأمر: 
+Compressore 	ضاغط 
+Compressore del microfono della radio (COMP)	ضاغط ميكروفون الجهاز (COMP)
+Compressore del microfono della radio (Hamlib COMP)	ضاغط ميكروفون الجهاز (Hamlib COMP)
+Compressore off	الضاغط معطّل
+Con IPv6 non c'è NAT: il server ascolta anche sul suo indirizzo IPv6 con le stesse porte e il client prova prima quello. Se il router non ha PCP, le due porte vanno permesse nel firewall IPv6 del router per questo PC; altrimenti si resta su IPv4 senza perdere tempo.	مع IPv6 لا يوجد NAT: يستمع الخادم أيضًا على عنوان IPv6 الخاص به بنفس المنافذ ويجربه العميل أولًا. إن لم يكن لدى الراوتر PCP، يجب السماح بالمنفذين لهذا الحاسوب في جدار حماية IPv6 في الراوتر؛ وإلا يبقى IPv4، دون إضاعة وقت.
+Conferma di amministratore annullata: la regola del firewall non è stata aggiunta.	أُلغي تأكيد المسؤول: لم تُضف قاعدة جدار الحماية.
+connessione rifiutata (nessun programma in ascolto su quella porta)	الاتصال مرفوض (لا برنامج يستمع على ذلك المنفذ)
+Connetti	اتصال
+Consenti nel firewall di Windows	السماح في جدار حماية Windows
+Continua	متابعة
+Contrasto	التباين
+Controlla se su GitHub c'è una versione nuova (all'avvio e ogni 6 ore)	تحقق على GitHub من وجود إصدار جديد (عند البدء وكل 6 ساعات)
+Controllo (TCP)	التحكم (TCP)
+Copia codice	نسخ الرمز
+Copia l'elenco	نسخ القائمة
+Copia nominativo	نسخ النداء
+Copia numero	نسخ الرقم
+Copia registro	نسخ السجل
+Corrispondente	المراسل
+Cosa è successo, quando, cosa ti aspettavi (facoltativo)	ماذا حدث، متى، ماذا كنت تتوقع (اختياري)
+CTS (contatto con RTS)	CTS (تلامس مع RTS)
+CW KEYER · 8 macro di testo	مفتاح CW · 8 ماكرو نصية
+CW non trasmesso: 	لم يُرسل CW: 
+CW · cascata e decodifica	CW · الشلال وفك الترميز
+Da fuori casa questo server non è raggiungibile	هذا الخادم غير قابل للوصول من خارج المنزل
+Dal browser di telefono, tablet o PC, senza installare niente. La pagina «Trova il server» (si salva qui sotto e si tiene come file) chiede l'indirizzo ai broker MQTT con il codice fisso: arriva cifrato. Da fuori casa il browser raggiunge il server con una VPN (Tailscale, WireGuard…) o con la porta aperta sul router; dietro CGNAT solo con la VPN. La prima volta il browser avvisa del certificato: si confronta l'impronta e si accetta. Sulla rete di casa la pagina si scarica anche da https://<indirizzo del server>:<porta>/trova-server.html.	من المتصفح على الهاتف أو اللوحي أو الحاسوب، دون تثبيت أي شيء. صفحة «العثور على الخادم» (تُحفظ أدناه وتُبقى كملف) تطلب من MQTT brokers العنوان بالرمز الثابت: يصل مشفّرًا. خارج المنزل يصل المتصفح إلى الخادم عبر VPN (Tailscale، WireGuard…) أو بالمنفذ مفتوحًا في الراوتر؛ خلف CGNAT فقط عبر VPN. في المرة الأولى يحذّر المتصفح من الشهادة: قارن البصمة واقبل. على الشبكة المنزلية يمكن أيضًا تنزيل الصفحة من https://<عنوان الخادم>:<المنفذ>/trova-server.html.
+dal client	من العميل
+dal server	من الخادم
+Dalla pagina web non si scambiano i ruoli.	لا يمكن تبديل الأدوار من صفحة الويب.
+dBFS · tenuta	dBFS · إمساك
+DCD (contatto con DTR)	DCD (تلامس مع DTR)
+Decodifica	فك الترميز
+Decodifica · 	فك الترميز · 
+DeepCW (rete neurale)	DeepCW (شبكة عصبية)
+DeepCW non disponibile: 	DeepCW غير متاح: 
+DeepCW: rete neurale (modello di deepcw-engine, basato su DeepCW di VE3NEA), legge il CW anche sotto il rumore; la larghezza diventa il campo della sintonia fine automatica. Classico: il decodificatore a soglia delle versioni precedenti (usa velocità e soglia).	DeepCW: شبكة عصبية (نموذج من deepcw-engine، مبني على DeepCW من VE3NEA)، تقرأ CW حتى تحت الضوضاء؛ يصبح العرض نطاق الضبط الدقيق التلقائي. كلاسيكي: مفكك العتبة من الإصدارات السابقة (يستخدم السرعة والعتبة).
+del server	الخادم
+Destinazione: radio remota, tramite il server (come in locale)	الوجهة: الجهاز البعيد، عبر الخادم (كما محليًا)
+Detta questo numero a chi usa il client. Vale 10 minuti e una sola volta; non contiene l'indirizzo del server, che il client riceve cifrato. Dopo l'abbinamento chiavi, porte e riconnessioni sono automatiche.	اقرأ هذا الرقم لمن يستخدم العميل. صالح لمدة 10 دقائق ولمرة واحدة؛ لا يحتوي عنوان الخادم، الذي يتلقاه العميل مشفّرًا. بعد الاقتران تتم المفاتيح والمنافذ وإعادة الاتصال تلقائيًا.
+DIALOGO CON IL SERVER MQTT	الحوار مع خادم MQTT
+Dichiaro che userò il programma per attività radioamatoriale, nel rispetto della mia licenza.	أُقرّ بأنني أستخدم البرنامج لنشاط راديو الهواة وفقًا لرخصتي.
+DIGITALE 	رقمي 
+DIGITALE audio avviato con pacat/parec	بدء الصوت الرقمي عبر pacat/parec
+DIGITALE audio avviato: 	بدء الصوت الرقمي: 
+DIRETTO	مباشر
+disattivato	معطّل
+Disattivi la protezione ROS? Con il ROS alto la radio continuerà a trasmettere e lo stadio finale potrebbe danneggiarsi.	تعطيل حماية SWR؟ مع SWR مرتفع يستمر الجهاز في الإرسال وقد يتلف مرحلة الخرج.
+Display X11 non raggiungibile	شاشة X11 غير قابلة للوصول
+Dispositivo MIDI	جهاز MIDI
+dopo 	بعد 
+dove	حيث
+DSR (contatto con DTR)	DSR (تلامس مع DTR)
+Elimina	حذف
+Elimino la memoria «	أحذف الذاكرة «
+errore di rete 	خطأ في الشبكة 
+Errore di rete: 	خطأ في الشبكة: 
+ERRORI E REGISTRI\nImpostazioni › «Apri cartella dati»: errori.log (errori imprevisti) e sessioni.log (collegamenti e abbinamento).\nWindows: %APPDATA%\IP-TRX-CTRL · Linux, Raspberry Pi e macOS: ~/.config/IP-TRX-CTRL	الأخطاء والسجلات\nالإعدادات › «فتح مجلد البيانات»: errori.log (أخطاء غير متوقعة) وsessioni.log (الاتصالات والاقتران).\nWindows: %APPDATA%\IP-TRX-CTRL · Linux وRaspberry Pi وmacOS: ~/.config/IP-TRX-CTRL
+es. 482 913 0571  oppure  4829 1305 7712	مثال 482 913 0571  أو  4829 1305 7712
+Esporta ADIF…	تصدير ADIF…
+Esporta chiavi e registro per le autorità	تصدير المفاتيح والسجل للسلطات
+Esporta chiavi per le autorità	تصدير المفاتيح للسلطات
+Esporta il registro (ADIF)	تصدير سجل المحطة (ADIF)
+Fatto: il firewall di Windows ora consente le connessioni in arrivo a IP-TRX-CTRL su tutte le reti.	تم: جدار حماية Windows يسمح الآن بالاتصالات الواردة إلى IP-TRX-CTRL على كل الشبكات.
+File esportato. Conservalo in un luogo sicuro: chi lo possiede può decifrare il traffico.	صُدِّر الملف. احفظه بأمان: من يملكه يستطيع فك تشفير الحركة.
+File WAV	ملفات WAV
+File WAV…	ملفات WAV…
+filtrata: escono solo le porte 	مُرشَّح: تخرج هذه المنافذ فقط: 
+filtrata: non esce nessuna delle porte provate	مُرشَّح: لا يخرج أي من المنافذ المجرَّبة
+filtro	المرشّح
+Filtro radio: 	مرشّح الجهاز: 
+Filtro radio: —	مرشّح الجهاز: —
+FINESTRA PRINCIPALE	النافذة الرئيسية
+FINESTRA PRINCIPALE (dalla 0.3.0)\nPiù piccola: tre colonne in alto (radio · strumenti e PTT · l'altro PC), panadapter se attivo, schede in basso\n(Keyer, CW in modo CW, Audio, Collegamento). Reti, metodo PTT e schede audio del server sono riquadri richiudibili.\nBande, passo, comandi della radio, memorie, ALC, panadapter e controllo della versione nuova si nascondono da\nImpostazioni › Finestra principale.	النافذة الرئيسية (منذ 0.3.0)\nأصغر: ثلاثة أعمدة في الأعلى (الجهاز · المقاييس وPTT · الحاسوب الآخر)، panadapter إن كان مفعّلًا، تبويبات في الأسفل\n(المفتاح، CW في نمط CW، الصوت، الاتصال). الشبكة وطريقة PTT وبطاقات صوت الخادم حقول قابلة للطي.\nيمكن إخفاء النطاقات والخطوات وأوامر الجهاز والذاكرات وALC وpanadapter وفحص الإصدار الجديد في\nالإعدادات › النافذة الرئيسية.
+FIREWALL regola non aggiunta (codice 	لم تُضف قاعدة جدار الحماية (الرمز 
+frequenza	التردد
+Frequenza della radio non disponibile: la memoria si salva con la radio collegata.	تردد الجهاز غير متاح: تُحفظ الذاكرة والجهاز متصل.
+Frequenza fuori dal campo dello scopio della radio	التردد خارج نطاق شاشة الجهاز
+FUNZIONI DELLA 0.3.7 (prese da remoteAudio, PiRO, rustyrig, rigcontrol e CAESAR)\n- VOX (client): pulsante «VOX» accanto al PTT. Il PTT parte da solo quando parli e si rilascia dopo la tenuta.\n  Si accende solo con il pulsante ed è spento a ogni avvio. Soglia e tenuta in Impostazioni › VOX, squelch\n  vocale e registrazione. Serve la cuffia.\n- NR neurale (client): scheda Audio › «NR neurale». Rete neurale HamNoise (di e04, la stessa di PiRO) addestrata\n  su segnali HF, con un modello per la fonia (SSB, AM, FM) e uno per il CW; nei modi dati non agisce. Il valore\n  25-100 % dice quanto filtrare: con segnali deboli un valore più basso lascia passare più segnale. ~60 ms di ritardo.\n- Squelch vocale (client): scheda Audio › «Squelch vocale». In SSB, AM e FM toglie il fruscio tra un intervento e\n  l'altro: apre quando riconosce una voce, non con portanti, toni CW o scariche. Nessuna soglia da regolare.\n- Registrazione: scheda Audio › «● Registra» salva un WAV (8 kHz) con ricezione e trasmissione nella cartella\n  «registrazioni»; con l'opzione «Registra l'audio di ogni QSO» parte da sola quando scrivi un nominativo nel\n  Registro e si chiude con «Registra», con il nominativo nel nome del file.\n- Note: scheda «Note». Brevi messaggi tra chi opera e chi ascolta, anche dalla pagina web; restano un'ora.\n- Ascolto della trasmissione: chi è in solo ascolto sente anche l'operatore quando trasmette (net); si toglie in\n  Impostazioni › Sicurezza in trasmissione (server). Non nei modi dati e in CW.\n- Bitrate Opus: da 8 a 32 kbit/s in Impostazioni (16 di serie).\n- IPv6 diretto: se server e client hanno IPv6 pubblico il client prova prima IPv6 (niente NAT, passa il CGNAT).\n  Il server chiede al router con PCP di lasciar passare le sue porte; senza PCP vanno permesse a mano nel firewall\n  IPv6 del router. Se IPv6 non risponde si resta su IPv4.\n- Server senza finestra: «IP-TRX-CTRL --senza-finestra» avvia il server con le impostazioni salvate (Raspberry Pi\n  senza schermo). Con il pacchetto .deb: sudo systemctl enable --now ip-trx-ctrl-server@NOMEUTENTE\n- WinKeyer per i programmi di log (client): Impostazioni › WinKeyer. N1MM, DXLog, TR4W, Win-Test, QLog vedono un\n  WinKeyer e il loro CW parte dalla radio. Windows: coppia di porte com0com; Linux e Mac: porta «virtuale».	ميزات 0.3.7 (من remoteAudio وPiRO وrustyrig وrigcontrol وCAESAR)\n- VOX (العميل): زر «VOX» بجانب PTT. يعمل PTT تلقائيًا حين تتكلم ويتحرر بعد زمن الإمساك.\n  يُفعَّل فقط بالزر ويكون معطّلًا عند كل تشغيل. العتبة والإمساك في الإعدادات › VOX، squelch\n  الصوت والتسجيل. تلزم سماعات الرأس.\n- NR العصبي (العميل): تبويب الصوت › «NR العصبي». شبكة عصبية HamNoise (من e04، نفسها في PiRO) مدرّبة\n  على إشارات HF، بنموذج للصوت (SSB، AM، FM) وآخر لـ CW؛ في الأنماط الرقمية لا تفعل شيئًا. القيمة\n  25-100 % تحدد مقدار الترشيح: مع الإشارات الضعيفة تمرر القيمة الأقل إشارة أكثر. تأخير ~60 ms.\n- squelch الصوت (العميل): تبويب الصوت › «squelch الصوت». في SSB وAM وFM يزيل الضجيج بين إرسالين:\n  يفتح حين يتعرف على صوت، لا على الحوامل أو نغمات CW أو الضوضاء. لا عتبة لضبطها.\n- التسجيل: تبويب الصوت › «● تسجيل» يحفظ WAV ‏(8 kHz) بالاستقبال والإرسال في المجلد\n  «registrazioni»؛ مع خيار «تسجيل صوت كل QSO» يبدأ تلقائيًا حين تكتب نداءً في\n  دفتر السجل ويتوقف عند «سجّله»، مع النداء في اسم الملف.\n- الملاحظات: تبويب «الملاحظات». رسائل قصيرة بين من يعمل ومن يستمع، أيضًا من صفحة الويب؛ تبقى ساعة.\n- مراقبة الإرسال: من يستمع فقط يسمع أيضًا المشغّل حين يرسل (الجولات)؛ يُعطّل في\n  الإعدادات › أمان الإرسال (الخادم). ليس في الأنماط الرقمية وCW.\n- معدل بت Opus: من 8 إلى 32 kbit/s في الإعدادات (16 افتراضيًا).\n- IPv6 مباشر: إن كان لدى الخادم والعميل IPv6 عام، يجرّب العميل IPv6 أولًا (بلا NAT، يمر عبر CGNAT).\n  يطلب الخادم من الراوتر عبر PCP تمرير منافذه؛ بلا PCP يجب السماح بها يدويًا في\n  جدار حماية IPv6 في الراوتر. إن لم يرد IPv6 يبقى IPv4.\n- خادم بلا نافذة: «IP-TRX-CTRL --senza-finestra» يشغّل الخادم بالإعدادات المحفوظة (Raspberry Pi بلا شاشة).\n  مع حزمة .deb: sudo systemctl enable --now ip-trx-ctrl-server@اسم_المستخدم\n- WinKeyer لبرامج السجل (العميل): الإعدادات › WinKeyer. ترى N1MM وDXLog وTR4W وWin-Test وQLog\n  WinKeyer ويخرج CW الخاص بها من الجهاز. Windows: زوج منافذ com0com؛ Linux وMac: منفذ «افتراضي».
+Genero un codice fisso nuovo? Quello attuale smette subito di valere; i client già abbinati restano.	إنشاء رمز ثابت جديد؟ يتوقف الحالي عن الصلاحية فورًا؛ العملاء المقترنون مسبقًا يبقون.
+Giù di un passo (anche la rotella sul pulsante)	خطوة للأسفل (أيضًا عجلة الفأرة على الزر)
+Guadagno TX della radio	كسب TX للجهاز
+Hamlib (porta seriale o rete)	Hamlib (منفذ تسلسلي أو شبكة)
+Hamlib non incluso: imposta il percorso di rigctld.exe nelle Impostazioni.	Hamlib غير مضمّن: حدّد مسار rigctld.exe في الإعدادات.
+Hamlib non trovato: installalo con «brew install hamlib» oppure imposta il percorso di rigctld.	لم يُعثر على Hamlib: ثبّته بـ «brew install hamlib»، أو حدّد مسار rigctld.
+Ho capito	فهمت
+I client che si abbinano con il codice fisso partono in solo ascolto	العملاء الذين يقترنون بالرمز الثابت يبدأون في وضع الاستماع فقط
+i VFO	الـ VFO
+Icom in rete · 	Icom على الشبكة · 
+Icom in rete: attendo il collegamento alla radio	Icom على الشبكة: بانتظار الاتصال بالجهاز
+ICOM LAN la radio risponde all'indirizzo CI-V 	ICOM LAN الجهاز يرد على عنوان CI-V 
+Icom LAN · audio della radio	Icom LAN · صوت الجهاز
+Il browser parte in solo ascolto (poi si abilita nell'elenco dei client)	يبدأ المتصفح في وضع الاستماع فقط (يُفعَّل بعدها في قائمة العملاء)
+Il CAT passa dal TCI: il panadapter usa il flusso IQ del programma della radio (ExpertSDR, Thetis…), senza altre impostazioni.	يمر CAT عبر TCI: يستخدم panadapter تدفق IQ من برنامج الجهاز (ExpertSDR، Thetis…)، بلا إعدادات أخرى.
+il client	العميل
+Il client funziona lo stesso se il server ha le porte aperte; senza UPnP però non può proporre le sue porte quando quelle del server non bastano.\n\n	يعمل العميل في كل الأحوال إن كان لدى الخادم منافذ مفتوحة؛ لكن بلا UPnP لا يستطيع اقتراح منافذه حين لا تعمل منافذ الخادم.\n\n
+Il client ha cambiato le schede audio: ingresso «	غيّر العميل بطاقات الصوت: الدخل «
+Il client le propone al server per il collegamento inverso (il server si collega a questo PC).	يقترحها العميل على الخادم للاتصال العكسي (يتصل الخادم بهذا الحاسوب).
+il codice di abbinamento non corrisponde	رمز الاقتران غير مطابق
+Il codice fisso (12 cifre) vale finché non lo cambi o non disattivi l'opzione: chi lo riceve si abbina quando vuole, anche dopo giorni, e poi entra nell'elenco dei client. È comodo ma meno sicuro del numero temporaneo: chi lo scopre può abbinarsi. Dallo solo a persone fidate, cambialo se è circolato troppo e togli dall'elenco i client che non devono più entrare. Cambiare il codice non toglie l'accesso ai client già abbinati.	الرمز الثابت (12 خانة) صالح حتى تغيّره أو تعطّل الخيار: من يملكه يقترن متى شاء، حتى بعد أيام، ثم يدخل قائمة العملاء. مريح، لكنه أقل أمانًا من الرقم المؤقت: من يعثر عليه يستطيع الاقتران. أعطه فقط لمن تثق بهم، وغيّره إن انتشر كثيرًا، وأزل من القائمة العملاء الذين لا يجب أن يدخلوا بعد الآن. تغيير الرمز لا يسحب وصول العملاء المقترنين مسبقًا.
+Il comando non è partito.	لم يبدأ الأمر.
+Il controllo legge la pagina pubblica delle release (api.github.com) e scarica il pacchetto da GitHub, senza account: GitHub vede l'indirizzo IP di chi chiede, come per qualunque pagina web. Nient'altro viene mandato. Impostazioni, chiavi e abbinamenti non si toccano.	يقرأ الفحص صفحة الإصدارات العامة (api.github.com) وينزّل الحزمة من GitHub، دون حساب: يرى GitHub عنوان IP لمن يطلب، كما مع أي صفحة ويب. لا يُرسَل شيء آخر. الإعدادات والمفاتيح والاقترانات تبقى كما هي.
+Il dettaglio è nel registro sessioni.log (Impostazioni › Apri cartella dati). Guida: Aiuto › Porte e collegamento.	التفاصيل في السجل sessioni.log (الإعدادات › فتح مجلد البيانات). الدليل: المساعدة › المنافذ والاتصال.
+Il firewall non ha accettato la regola: prova da Sicurezza di Windows › Firewall e protezione rete › Consenti app attraverso il firewall.	لم يقبل جدار الحماية القاعدة: جرّب من أمان Windows › جدار الحماية وحماية الشبكة › السماح لتطبيق عبر جدار الحماية.
+Il LED verde «UPnP» in alto lampeggia finché il router continua a rispondere (controllo ogni 60 secondi).	يومض مؤشر «UPnP» الأخضر في الأعلى طالما يرد الراوتر (فحص كل 60 ثانية).
+Il manipolatore è su questo PC e manda al server i tempi del tasto, come il tasto verticale sulla seriale: il server li ripete con il ritardo fisso impostato qui sopra. Con il tasto in modo tastiera i tasti Ctrl non servono ad altro in questa finestra. Anche nella pagina web funzionano il modo tastiera e il MIDI (Chrome, Edge).	المفتاح على هذا الحاسوب ويرسل أزمنة الضغط إلى الخادم، كمفتاح مستقيم على المنفذ التسلسلي: يكررها الخادم بالتأخير الثابت المضبوط أعلاه. مع المفتاح في وضع لوحة المفاتيح لا تفعل مفاتيح Ctrl شيئًا آخر في هذه النافذة. يعمل وضع لوحة المفاتيح وMIDI أيضًا في صفحة الويب (Chrome، Edge).
+Il mio locatore	محدّد موقعي
+Il numero è scaduto (vale 10 minuti): premi Riprova per averne uno nuovo.	انتهت صلاحية الرقم (صالح 10 دقائق): اضغط إعادة المحاولة للحصول على رقم جديد.
+Il peer ha rifiutato lo scambio dei ruoli.	رفض المراسل تبديل الأدوار.
+Il programma continua a riprovare da solo. Intanto puoi chiedere a chi sta al server il codice di riserva.	يواصل البرنامج المحاولة تلقائيًا. في الأثناء يمكنك طلب الرمز الاحتياطي ممن هو عند الخادم.
+Il programma ha tolto il PTT	حرّر البرنامج PTT
+Il programma si riavvia con il nuovo ruolo.	يعاد تشغيل البرنامج بالدور الجديد.
+Il rapporto raccoglie versione, sistema, impostazioni principali (senza chiavi né codici) e gli ultimi registri errori.log e sessioni.log. Gli indirizzi IP pubblici diventano [IP-1], [IP-2]…; restano solo gli indirizzi di rete locale. Prima di allegarlo puoi aprirlo e leggerlo.	يجمع البلاغ الإصدار والنظام والإعدادات الرئيسية (بلا مفاتيح أو رموز) وأحدث السجلات errori.log وsessioni.log. عناوين IP العامة تصبح [IP-1]، [IP-2]…؛ تبقى فقط عناوين الشبكة المحلية. قبل إرفاقه يمكنك فتحه وقراءته.
+Il registro si apre con il pulsante «Registro» in alto. Frequenza, banda, modo e orari si prendono dalla radio; il file ADIF esportato va bene per LoTW, QRZ e Club Log. Porta 2237 = quella di WSJT-X: se WSJT-X è aperto sullo stesso PC, nel programma di log aggiungi una seconda porta o usa l'inoltro (multicast 224.0.0.1).	يُفتح دفتر السجل بزر «دفتر السجل» في الأعلى. يُؤخذ التردد والنطاق والنمط والأوقات من الجهاز؛ ملف ADIF المصدَّر مناسب لـ LoTW وQRZ وClub Log. المنفذ 2237 = منفذ WSJT-X: إن كان WSJT-X مفتوحًا على الحاسوب نفسه، أضف منفذًا آخر في برنامج السجل أو استخدم التوجيه (multicast 224.0.0.1).
+Il registro viene salvato anche nel log delle sessioni.	يُحفظ دفتر السجل أيضًا في سجل الجلسة.
+Il registro è il file registro.adi nella cartella dei dati del programma.	دفتر السجل هو الملف registro.adi في مجلد بيانات البرنامج.
+Il ROS ha raggiunto 	بلغ SWR 
+il router del server non accetta altre porte	راوتر الخادم لم يعد يقبل منافذ
+Il router di questo PC non risponde con UPnP, quindi le porte non sono state aperte.	راوتر هذا الحاسوب لا يرد على UPnP، لذا لم تُفتح المنافذ.
+il router di questo PC non risponde con UPnP: uso porte del PC, che funzionano solo con DMZ o inoltro manuale. Per inoltrarle a mano scegli due porte fisse in Impostazioni › PORTE APERTE SUL ROUTER	راوتر هذا الحاسوب لا يرد على UPnP: أستخدم منافذ الحاسوب، التي تعمل فقط مع DMZ أو توجيه يدوي. لتوجيهها يدويًا اختر منفذين ثابتين في الإعدادات › منافذ مفتوحة في الراوتر
+Il router ha accettato le porte con UPnP, ma da internet non si entra	قبل الراوتر المنافذ عبر UPnP، لكن لا يمكن الدخول من الإنترنت
+il router non ha aperto la nuova porta audio (	لم يفتح الراوتر منفذ الصوت الجديد (
+il router non ha aperto porte raggiungibili da internet (	لم يفتح الراوتر أي منافذ قابلة للوصول من الإنترنت (
+il router non può aprire la porta (in uso o politica)	لا يستطيع الراوتر فتح المنفذ (قيد الاستخدام أو سياسة)
+il router non risponde a PCP	الراوتر لا يرد على PCP
+il router non risponde con UPnP (	الراوتر لا يرد على UPnP (
+il router non risponde più a UPnP: ricomincio la ricerca	الراوتر لم يعد يرد على UPnP: أعيد البحث من البداية
+il router rifiuta le porte con 	الراوتر يرفض المنافذ عبر 
+Il router risponde con 	الراوتر يرد بـ 
+il server	الخادم
+Il server ha tolto il PTT	حرّر الخادم PTT
+Il server le usa al posto delle porte automatiche, che cambiano a ogni avvio.	يستخدمها الخادم بدل المنافذ التلقائية، التي تتغير عند كل تشغيل.
+Il server sta preparando l'accesso: riprova tra qualche secondo.	الخادم يحضّر الوصول: أعد المحاولة بعد بضع ثوانٍ.
+il server ti ha impostato in solo ascolto	وضعك الخادم في وضع الاستماع فقط
+Il server userà porte locali: vanno bene dalla stessa rete locale, oppure da fuori con una DMZ o un inoltro manuale sul router.\n\n	سيستخدم الخادم منافذ محلية: تعمل من الشبكة المحلية نفسها أو من الخارج مع DMZ أو توجيه يدوي في الراوتر.\n\n
+il server è dietro CGNAT o un firewall e il router di questo PC non apre porte con UPnP	الخادم خلف CGNAT أو جدار حماية وراوتر هذا الحاسوب لا يفتح منافذ عبر UPnP
+il server è dietro CGNAT o un firewall e nemmeno le porte di questo PC sono raggiungibili da internet (anche qui CGNAT o firewall)	الخادم خلف CGNAT أو جدار حماية ومنافذ هذا الحاسوب أيضًا غير قابلة للوصول من الإنترنت (هنا أيضًا CGNAT أو جدار حماية)
+Il server è occupato: è collegato 	الخادم مشغول، مشغّل متصل: 
+Il tuo operatore sembra usare il CGNAT: il server potrebbe non essere raggiungibile da internet.	يبدو أن مزوّدك يستخدم CGNAT: قد لا يكون الخادم قابلًا للوصول من الإنترنت.
+Impossibile aprire l'ingresso audio	لا يمكن فتح دخل الصوت
+Impossibile aprire l'uscita audio	لا يمكن فتح خرج الصوت
+Imposta	ضبط
+Impostazioni	الإعدادات
+Impronta dell'abbinamento	بصمة الاقتران
+in ascolto su HTTPS porta 	يستمع على منفذ HTTPS 
+in ascolto su ws://127.0.0.1:	يستمع على ws://127.0.0.1:
+In attesa dei dati del panadapter…	بانتظار بيانات panadapter…
+In attesa del client	بانتظار العميل
+In attesa del client…	بانتظار العميل…
+In attesa dell'abbinamento	بانتظار الاقتران
+In avvio…	بدء…
+In questo PC	على هذا الحاسوب
+In SSB gli stessi tasti tornano messaggi WAV	في SSB تعود المفاتيح نفسها رسائل WAV
+In SSB, AM e FM toglie il fruscio tra un intervento e l'altro: apre solo quando sente una voce, non con portanti o scariche.	في SSB وAM وFM يزيل الضجيج بين إرسالين: يفتح فقط حين يسمع صوتًا، لا على الحوامل أو الضوضاء.
+IN TRASMISSIONE	إرسال
+In trasmissione da 	يرسل منذ 
+In trasmissione non cambio 	أثناء الإرسال لا أغيّر 
+Indirizzo	العنوان
+indirizzo annunciato dalla radio	العنوان الذي أعلنه الجهاز
+Indirizzo del programma della radio (TCI)	عنوان برنامج الجهاز (TCI)
+indirizzo dell'IC-7300	عنوان IC-7300
+indirizzo dell'IC-7300MK2	عنوان IC-7300MK2
+Indirizzo della radio	عنوان الجهاز
+indirizzo di fabbrica	عنوان المصنع
+indirizzo pubblico	العنوان العام
+Informazioni e licenze	حول والتراخيص
+Ingresso del PTT	دخل PTT
+Ingresso del tasto CW	دخل مفتاح CW
+ingresso seriale	الدخل التسلسلي
+Ingresso: audio RX della radio (va al client)	الدخل: صوت RX من الجهاز (يذهب إلى العميل)
+Inserisci il nominativo.	أدخل النداء.
+installato come Flatpak: per aggiornarlo scarica il file .flatpak nuovo dalla pagina delle versioni e installalo con «flatpak install --user ./IP-TRX-CTRL-…flatpak» (o aprilo con un doppio clic)	مثبّت كـ Flatpak: للتحديث نزّل ملف .flatpak الجديد من صفحة الإصدارات وثبّته بـ «flatpak install --user ./IP-TRX-CTRL-…flatpak» (أو افتحه بنقر مزدوج)
+installato con il gestore dei pacchetti del sistema: per aggiornarlo installa il pacchetto nuovo allo stesso modo	مثبّت بمدير حزم النظام: للتحديث ثبّت الحزمة الجديدة بالطريقة نفسها
+installato con il pacchetto di Slackware: per aggiornarlo scarica il .txz nuovo e installalo da root con «upgradepkg ip-trx-ctrl-…txz»	مثبّت بحزمة Slackware: للتحديث نزّل ‎.txz الجديد وثبّته كـ root بـ «upgradepkg ip-trx-ctrl-…txz»
+Installazione di IP-TRX-CTRL 	تثبيت IP-TRX-CTRL 
+Intensità	الشدة
+Intensità cascata	شدة الشلال
+Interrotto	مقاطعة
+Inverti ruoli	تبديل الأدوار
+Invia	إرسال
+Invio ai programmi di log spento: si accende in Impostazioni › REGISTRO DEI QSO.	الإرسال إلى برامج السجل معطّل: فعّله في الإعدادات › سجل QSO.
+Invio CW (testo delle macro dal client)	إرسال CW (نص ماكرو من العميل)
+IP pubblico non verificabile dai servizi esterni	IP العام غير قابل للتحقق عبر خدمات خارجية
+IP pubblico visto da internet: 	IP العام غير قابل للتحقق عبر خدمات خارجية 
+IP server	IP العام كما يُرى من الإنترنت:
+IP-TRX-CTRL abbinamento	اقتران IP-TRX-CTRL
+IP-TRX-CTRL abbinamento client	اقتران عميل IP-TRX-CTRL
+IP-TRX-CTRL azzurra	IP-TRX-CTRL أزرق فاتح
+IP-TRX-CTRL pagina web	صفحة ويب IP-TRX-CTRL
+IP-TRX-CTRL · prima configurazione	IP-TRX-CTRL · الإعداد الأول
+IP-TRX-CTRL · protezione ROS	IP-TRX-CTRL · حماية SWR
+IP-TRX-CTRL · versioni	IP-TRX-CTRL · الإصدارات
+IP-TRX-CTRL – GUIDA RAPIDA	IP-TRX-CTRL – دليل مختصر
+IP-TRX-CTRL.app è in una cartella in cui non puoi scrivere (o è ancora dentro il .dmg): spostalo in Applicazioni	IP-TRX-CTRL.app في مجلد لا يمكنك الكتابة فيه (أو ما زال داخل ملف ‎.dmg): انقله إلى التطبيقات
+IPv4 sì (	IPv4 نعم (
+IPv6 solo locale (	IPv6 محلي فقط (
+IPv6 sì (	IPv6 نعم (
+Jitter buffer (pre-riempimento): 	مخزن jitter (تعبئة مسبقة): 
+KEYER (solo client)\nSSB: F1..F8 trasmettono messaggi WAV (pulsante «File WAV…»). Filtro, compressore e volume come in WavPTT.\nCW: F1..F8 trasmettono testi in CW con il keyer interno della radio (pulsante «Macro…»).\nVariabili: {MYCALL} {CALL} {NR} {RST}. Ctrl+Alt+F1..F8 funzionano anche da altri programmi. Esc interrompe.	المفتاح (العميل فقط)\nSSB: ‏F1..F8 ترسل رسائل WAV (زر «ملفات WAV…»). المرشّح والضاغط ومستوى الصوت كما في WavPTT.\nCW: ‏F1..F8 ترسل نصوص CW بمفتاح الجهاز الإلكتروني المدمج (زر «ماكرو…»).\nالمتغيرات: {MYCALL} {CALL} {NR} {RST}. ‏Ctrl+Alt+F1..F8 تعمل أيضًا من برامج أخرى. Esc يقاطع.
+keyer della radio via CAT	مفتاح الجهاز الإلكتروني عبر CAT
+l'altro PC chiede di tornare a TCP	الحاسوب الآخر يطلب العودة إلى TCP
+L'altro PC ha una versione più vecchia	لدى الحاسوب الآخر إصدار أقدم
+l'altro PC riceve su UDP	الحاسوب الآخر يستقبل على UDP
+l'operatore si è scollegato: il primo che si ricollega trasmette	قطع المشغّل الاتصال: أول من يعاود الاتصال يرسل
+l'UPnP l'ha dato un altro apparecchio della rete (	جاء UPnP من جهاز آخر على الشبكة (
+la cartella del programma (	مجلد البرنامج (
+La chiave del server «	مفتاح الخادم «
+la frequenza del VFO B	تردد VFO B
+la porta CW coincide con quella del CAT (aperta da rigctld): il CW viene inviato via CAT; scegli la seconda porta seriale della radio o un adattatore	منفذ CW هو نفسه منفذ CAT (يفتحه rigctld): يُرسَل CW عبر CAT؛ اختر منفذ الجهاز التسلسلي الآخر أو محوّلًا
+la radio accetta il collegamento, accesso in corso…	الجهاز يقبل الاتصال، جارٍ تسجيل الدخول…
+la radio concede CI-V e audio, apertura dei flussi…	الجهاز يمنح CI-V والصوت، جارٍ فتح التدفقات…
+la radio ha chiuso i flussi di CI-V e audio	أغلق الجهاز تدفقات CI-V والصوت
+la radio ha chiuso il collegamento	أغلق الجهاز الاتصال
+la radio ha chiuso la sessione: mi ricollego	أغلق الجهاز الجلسة: أعيد الاتصال
+la radio ha rifiutato il rinnovo dell'accesso: mi ricollego	رفض الجهاز إعادة تسجيل الدخول: أعيد الاتصال
+la radio ha tolto CI-V e audio (un altro programma?): mi ricollego	سحب الجهاز CI-V والصوت (برنامج آخر؟): أعيد الاتصال
+La radio non accetta testo CW via CAT (send_morse)	الجهاز لا يقبل نص CW عبر CAT (send_morse)
+La radio non risponde su nessuna porta: controlla cavo, alimentazione e impostazioni CI-V/CAT.	الجهاز لا يرد على أي منفذ: تحقق من الكابل والتغذية وإعدادات CI-V/CAT.
+la radio rifiuta il collegamento: un altro programma (ARCP-890, wfview…) è già collegato, o KNS è spento nel menu	الجهاز يرفض الاتصال: برنامج آخر (ARCP-890، wfview…) متصل مسبقًا، أو KNS معطّل في القائمة
+la radio risponde ma non dà l'identificativo	الجهاز يرد لكنه لا يعلن ID
+la radio risponde, accesso in corso…	الجهاز يرد، جارٍ تسجيل الدخول…
+la radio risponde, identificativo 	الجهاز يرد، ID 
+La radio è collegata in rete (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705…; Kenwood TS-890S): niente cavi USB al PC	الجهاز متصل بالشبكة (Icom IC-9700، IC-7610، IC-7760، IC-7300MK2، IC-705…؛ Kenwood TS-890S): بلا كابلات USB إلى الحاسوب
+la radio è in uso da 	الجهاز يستخدمه 
+La rete di Windows è impostata come «Pubblica»: Windows blocca le risposte del router. Impostazioni › Rete e Internet › proprietà della rete › scegli «Privata», poi riavvia il programma.	شبكة Windows مضبوطة كـ «عامة»: يحظر Windows ردود الراوتر. الإعدادات › الشبكة والإنترنت › خصائص الشبكة › اختر «خاصة»، ثم أعد تشغيل البرنامج.
+LAN Icom	Icom LAN
+Larghezza	العرض
+Lascia bloccata	السماح بالمحظورين
+Latenza	التأخير
+Le impostazioni valgono sul server (è lui che misura il ROS e blocca la trasmissione): vengono mandate al server al salvataggio.	تسري الإعدادات على الخادم (يقيس SWR ويحظر الإرسال): تُرسَل إلى الخادم عند الحفظ.
+Le impostazioni valgono sul server. Per cambiarle da qui collega il client a un server 0.2.4 o successivo con la radio in funzione.	تسري الإعدادات على الخادم. لتغييرها من هنا، صِل العميل بخادم 0.2.4 أو أحدث والجهاز يعمل.
+Le memorie del server le cambia solo un client che può trasmettere (	لا يمكن تغيير ذاكرات الخادم إلا من عميل مسموح له بالإرسال (
+Le parti nuove si possono nascondere per tenere la finestra più piccola.	يمكن إخفاء الأجزاء الجديدة لإبقاء النافذة أصغر.
+Leggi dalla radio	اقرأ من الجهاز
+Leggo l'elenco delle radio da Hamlib…	اقرأ قائمة الأجهزة من Hamlib…
+libX11 non disponibile: 	libX11 غير متاح: 
+Linux / Raspberry: il programma crea da solo due cavi (IP-TRX-CTRL RX e TX) con pactl.	Linux / Raspberry: ينشئ البرنامج كابلين (IP-TRX-CTRL RX وTX) بنفسه عبر pactl.
+Livello	المستوى
+Livello audio ricevuto dal client	مستوى الصوت المستقبَل من العميل
+Livello audio ricevuto dal server	مستوى الصوت المستقبَل من الخادم
+Livello audio ricevuto dalla radio	مستوى الصوت المستقبَل من الجهاز
+Livello Hamlib per il guadagno TX (es. MICGAIN)	مستوى Hamlib لكسب TX (مثل MICGAIN)
+lo split	split
+Locatore	المحدّد
+Macro CW (F1 – F8)	ماكرو CW ‏(F1 – F8)
+Manda ogni QSO ai programmi di log con il protocollo UDP di WSJT-X (GridTracker, JTAlert, Log4OM, N1MM…)	أرسل كل QSO إلى برامج السجل عبر بروتوكول WSJT-X UDP (GridTracker، JTAlert، Log4OM، N1MM…)
+manipolatore CW	مفتاح CW
+Manipolatore iambico, modo A	مفتاح iambic، النمط A
+Manipolatore iambico, modo B	مفتاح iambic، النمط B
+Memorie	الذاكرات
+Memorie (di questo PC e del server)	الذاكرات (من هذا الحاسوب ومن الخادم)
+Memorie WAV (F1 – F8)	ذاكرات WAV ‏(F1 – F8)
+messaggio di controllo 	رسالة تحكم 
+metodo non permesso	طريقة غير مسموحة
+Metodo PTT e CW	طريقة PTT وCW
+Metti mute	كتم
+Mi scollego da «	أقطع الاتصال بـ «
+Microfono (verso la radio)	الميكروفون (نحو الجهاز)
+Microfono non disponibile (permesso negato?)	الميكروفون غير متاح (الوصول مرفوض؟)
+MIDI non disponibile sul Mac: usa il modo tastiera. 	MIDI غير متاح على Mac: استخدم وضع لوحة المفاتيح. 
+minuti	دقائق
+Mio IP	IP الخاص بي
+Mio IP (client)	IP الخاص بي (العميل)
+Mio nominativo	ندائي
+Modello (Hamlib)	الطراز (Hamlib)
+modello e indirizzo dell'IC-7300	طراز وعنوان IC-7300
+modo	النمط
+MODO CW\nCascata 0-2000 Hz e decodificatore sul pitch (200-1000 Hz, letto dalla radio). Clic su un segnale nella fascia\ndel pitch per spostare il pitch; clic fuori dalla fascia per aprire una finestra di decodifica in più.\nDecodifica (dalla 0.3.9): «DeepCW (rete neurale)» o «Classico». DeepCW è la rete di deepcw-engine (e04, MIT)\nriscritta in C#: ascolta 25 Hz attorno al segnale e legge anche segnali sotto il rumore; il testo esce con 2-3\nsecondi di ritardo, quando è sicuro. La «Larghezza» diventa il campo in cui la sintonia fine automatica\ncerca il segnale (±25-100 Hz). Il Classico usa soglia e velocità RX come prima.	نمط CW\nشلال 0-2000 Hz ومفكك على النغمة (200-1000 Hz، تُقرأ من الجهاز). انقر إشارة داخل شريط\nالنغمة لنقل النغمة؛ انقر خارج الشريط لفتح نافذة فك إضافية.\nفك الترميز (منذ 0.3.9): «DeepCW (شبكة عصبية)» أو «كلاسيكي». DeepCW هي شبكة deepcw-engine ‏(e04، MIT)\nمعاد كتابتها بـ C#: تستمع 25 Hz حول الإشارة وتقرأ أيضًا الإشارات تحت الضوضاء؛ يصل النص بعد 2-3\nثوانٍ، حين تتيقن. يصبح «العرض» المنطقة التي يبحث فيها الضبط الدقيق التلقائي\nعن الإشارة (±25-100 Hz). الكلاسيكي يستخدم العتبة وسرعة RX كالسابق.
+MODO CW: FILTRO E CASCATA\nEntrando in CW il programma chiede alla radio il filtro largo (3000 Hz di serie, scelta 1200-3600 Hz) così la\ncascata mostra tutta la banda 0-2000 Hz; togli «Filtro largo» per tornare al filtro stretto. Il cursore\n«Intensità» abbassa il colore del rumore e fa risaltare i segnali; dalla 0.3.9, come in SkyRoof di VE3NEA, ci\nsono anche «Contrasto» e «Colori» (le tavolozze di SkyRoof, valide anche per il panadapter), ogni riga è riferita\nal suo rumore e i segnali stretti non spariscono quando la cascata è bassa. Dalla 0.2.5 la cascata scorre 3 volte più\nveloce (una colonna ogni 21 ms circa, circa 14 secondi visibili). A destra lo scostamento dal pitch (000 sul\npitch), a sinistra la QRG reale dei segnali; col mouse sulla cascata si legge la QRG precisa del punto.	نمط CW: المرشّح والشلال\nعند الانتقال إلى CW يطلب البرنامج من الجهاز المرشّح العريض (3000 Hz افتراضيًا، اختيار 1200-3600 Hz)، ليُظهر\nالشلال النطاق 0-2000 Hz كاملًا؛ أزل علامة «مرشّح عريض» للعودة إلى المرشّح الضيق. المنزلق\n«الشدة» يخفض لون الضوضاء ويبرز الإشارات؛ منذ 0.3.9، كما في SkyRoof من VE3NEA، يوجد\nأيضًا «التباين» و«الألوان» (لوحات SkyRoof، تسري أيضًا على panadapter)، يُعرض كل سطر نسبةً إلى\nضوضائه ولا تختفي الإشارات الضيقة حين يكون الشلال منخفضًا. منذ 0.2.5 يتدفق الشلال أسرع\nبثلاث مرات (عمود كل 21 ms تقريبًا، نحو 14 ثانية مرئية). على اليمين الانحراف عن النغمة (000 على\nالنغمة)، وعلى اليسار التردد الفعلي للإشارات؛ بالفأرة على الشلال تقرأ التردد الدقيق للنقطة.
+Mute / inibizione: 	الكتم / الحظر: 
+Mute / inibizione: —	الكتم / الحظر: —
+Mute dell'ingresso audio del server tolto in automatico.	أُلغي كتم دخل صوت الخادم تلقائيًا.
+Mute dell'uscita audio del server tolto in automatico.	أُلغي كتم خرج صوت الخادم تلقائيًا.
+Nel menu della radio: Set › Network › Network Control ON, e un utente in Network User1 (nome e password, al massimo 16 caratteri; IC-705: anche Wi-Fi o rete LAN attiva e collegata). Il programma parla con la radio come RS-BA1, wfview e Hamlib: tre porte UDP (controllo 50001, poi CI-V e audio sulle porte che la radio assegna), audio LPCM 16 bit a 48 kHz ricampionato a 8 kHz. Radio previste: IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705, IC-905. Lascia il modello su «Automatico»: il programma riconosce da solo la radio (dal nome con cui si presenta in rete e dall'identificativo che dà al comando CI-V 19 00) e trova l'indirizzo CI-V che risponde, anche se cambiato nel menu. Kenwood TS-890S: menu KNS acceso con un utente (fino a 32 caratteri), porta 60000; il programma accede con KNS (CAT su TCP 60000, audio VoIP RTP a 16 kHz su UDP 60001) e nel menu della radio l'ingresso audio di trasmissione va messo su LAN. Da fuori casa: VPN (Tailscale, WireGuard) verso la rete della radio, oppure le porte aperte sul router (Icom UDP 50001-50003, Kenwood TCP 60000 e UDP 60001).	في قائمة الجهاز: Set › Network › Network Control ON ومستخدم في Network User1 (اسم وكلمة مرور، 16 حرفًا كحد أقصى؛ IC-705: أيضًا Wi-Fi أو LAN مفعّل ومتصل). يتحدث البرنامج مع الجهاز كما RS-BA1 وwfview وHamlib: ثلاثة منافذ UDP (التحكم 50001، ثم CI-V والصوت على المنافذ التي يعيّنها الجهاز)، صوت LPCM ‏16 بت بمعدل 48 kHz معاد التعيين إلى 8 kHz. الأجهزة المدعومة: IC-9700 وIC-7610 وIC-7760 وIC-7300MK2 وIC-705 وIC-905. اترك الطراز على «تلقائي»: يتعرف البرنامج على الجهاز بنفسه (من الاسم الذي يعرضه على الشبكة والـ ID الذي يعطيه لأمر CI-V ‏19 00) ويجد عنوان CI-V الذي يرد، حتى لو غُيّر في القائمة. Kenwood TS-890S: قائمة KNS مفعّلة مع مستخدم (حتى 32 حرفًا)، المنفذ 60000؛ يسجّل البرنامج الدخول بـ KNS ‏(CAT على TCP 60000، صوت VoIP ‏RTP بمعدل 16 kHz على UDP 60001)، وفي قائمة الجهاز يجب ضبط دخل صوت الإرسال على LAN. خارج المنزل: VPN ‏(Tailscale، WireGuard) نحو شبكة الجهاز أو المنافذ مفتوحة في الراوتر (Icom UDP 50001-50003، Kenwood TCP 60000 وUDP 60001).
+Nel programma digitale scegli la radio «TCI Client» (JTDX: Impostazioni › Radio › TCI) con indirizzo 127.0.0.1 e questa porta (di serie 40001): frequenza, modo, split e PTT passano alla radio, l'audio ricevuto arriva al programma e quello che trasmette va alla radio, come per una radio SDR con TCI. Il server ascolta solo su questo PC. Stato: 	في البرنامج الرقمي اختر الجهاز «TCI Client» ‏(JTDX: Settings › Radio › TCI) بالعنوان 127.0.0.1 وهذا المنفذ (40001 افتراضيًا): يذهب التردد والنمط وsplit وPTT إلى الجهاز، ويصل الصوت المستقبَل إلى البرنامج، وما يرسله البرنامج يذهب إلى الجهاز، كما لجهاز SDR مع TCI. يستمع الخادم فقط على هذا الحاسوب. الحالة: 
+Nero	أسود
+nero	أسود
+nessun abbinamento	لا اقتران
+nessun altro router UPnP: non uso l'apparecchio 	لا راوتر UPnP آخر: لا أستخدم الجهاز 
+nessun broker	لا broker
+Nessun cavo trovato: installa BlackHole 2ch (brew install blackhole-2ch) e riavvia il programma.	لم يُعثر على كابل: ثبّت BlackHole 2ch ‏(brew install blackhole-2ch) وأعد تشغيل البرنامج.
+Nessun cavo trovato: installa VB-CABLE (lo propone l'installatore) e riavvia il PC.	لم يُعثر على كابل: ثبّت VB-CABLE (يعرضه المثبّت) وأعد تشغيل الحاسوب.
+Nessun client abbinato.	لا عميل مقترن.
+Nessun dispositivo MIDI trovato. 	لم يُعثر على جهاز MIDI. 
+Nessun filtro	بلا مرشّح
+nessun filtro: escono anche le porte alte	بلا مرشّح: تخرج المنافذ العالية أيضًا
+nessun indirizzo del server sul broker	لا عنوان للخادم على broker
+nessun indirizzo IPv6 pubblico su questo PC	لا عنوان IPv6 عام على هذا الحاسوب
+nessun pacchetto UDP da 4 s	لا حزمة UDP خلال 4 ث
+nessun server abbinato	لا خادم مقترن
+Nessun server abbinato.	لا خادم مقترن.
+Nessun server ha risposto a questo codice fisso (cifre sbagliate, codice fisso disattivato o cambiato, server spento).	لم يرد أي خادم على هذا الرمز الثابت (أرقام خاطئة، الرمز الثابت معطّل أو تغيّر، الخادم مطفأ).
+Nessun server ha risposto a questo numero (cifre sbagliate, numero scaduto o broker MQTT irraggiungibili).	لم يرد أي خادم على هذا الرقم (أرقام خاطئة، الرقم منتهي الصلاحية أو MQTT brokers غير قابلة للوصول).
+nessuna memoria	لا ذاكرة
+Nessuna porta aperta sul router: aspetto le porte del client	لا منفذ مفتوح في الراوتر: بانتظار منافذ العميل
+Nessuna porta apribile	لا يمكن فتح أي منفذ
+nessuna porta per il CW: il CW viene inviato via CAT	لا منفذ لـ CW: يُرسَل CW عبر CAT
+Nessuna porta è apribile: io mi spengo perché non riesco a funzionare.	لا يمكن فتح أي منفذ: أُغلق لأنني لا أستطيع العمل.
+nessuna porta è risultata raggiungibile da internet su nessuno dei due lati	لم يثبت أي منفذ قابلًا للوصول من الإنترنت من أي جانب
+nessuna risorsa libera	لا موارد حرة
+nessuna risposta	لا رد
+nessuna risposta (i pacchetti vengono scartati: firewall, router senza inoltro o CGNAT)	لا رد (الحزم تُسقَط: جدار حماية، راوتر بلا توجيه أو CGNAT)
+Niente cambi di frequenza, modo, filtro e split durante la trasmissione	لا تغييرات في التردد والنمط والمرشّح وsplit أثناء الإرسال
+Nome	الاسم
+nome del client	اسم العميل
+nome del server	اسم الخادم
+Nome sul tasto	اسم الزر
+nome utente (da 1 a 32 caratteri) e password (al massimo 32) dell'utente KNS della radio	اسم المستخدم (1 إلى 32 حرفًا) وكلمة المرور (32 كحد أقصى) لمستخدم KNS في الجهاز
+Nome utente e password della radio: al massimo 	اسم المستخدم وكلمة مرور الجهاز: بحد أقصى 
+nome utente e password della radio: al massimo 16 caratteri (come nel menu Network User della radio)	اسم المستخدم وكلمة مرور الجهاز: 16 حرفًا كحد أقصى (كما في قائمة الجهاز Network User)
+nome utente o password della radio sbagliati	اسم المستخدم أو كلمة مرور الجهاز خاطئة
+nome utente o password KNS sbagliati (provati amministratore e utente): controlla il menu KNS della radio	اسم مستخدم أو كلمة مرور KNS خاطئة (جُرّب المسؤول والمستخدم): تحقق من قائمة KNS في الجهاز
+Nominativo	النداء
+nominativo	النداء
+non autorizzato (PCP disattivato o vietato per questo PC nel router)	غير مصرّح (PCP معطّل أو ممنوع لهذا الحاسوب في الراوتر)
+non avviata: 	لم يبدأ: 
+Non c'è ancora un abbinamento da esportare.	لا يوجد اقتران لتصديره بعد.
+Non collegato al server	غير متصل بالخادم
+non configurata	غير مضبوط
+non disponibile su Windows 32 bit	غير متاح على Windows ‏32 بت
+Non disponibile su Windows 32 bit.	غير متاح على Windows ‏32 بت.
+non disponibile: 	غير متاح: 
+Non disponibili nella versione per Windows 32 bit.	غير متاح في إصدار Windows ‏32 بت.
+non il router che porta a internet: le porte aperte lì non arrivano da fuori.\nAttiva l'UPnP sul router principale (di solito 192.168.1.1 o 192.168.0.1) e, se puoi, spegnilo sull'altro apparecchio. Oppure scegli due porte in Impostazioni › PORTE APERTE SUL ROUTER e inoltrale a mano verso questo PC.	وليس الراوتر المتصل بالإنترنت: المنافذ المفتوحة هناك لا تسمح بالدخول من الخارج.\nفعّل UPnP في الراوتر الرئيسي (عادةً 192.168.1.1 أو 192.168.0.1) وإن أمكن عطّله على الجهاز الآخر. أو اختر منفذين في الإعدادات › منافذ مفتوحة في الراوتر ووجّههما يدويًا نحو هذا الحاسوب.
+NON raggiungibile	غير قابل للوصول
+Non riesco a preparare l'abbinamento: il motivo è nell'ultima riga del registro qui sotto. Poi premi Riprova.	لا أستطيع تحضير الاقتران: السبب في آخر سطر من السجل أدناه. ثم اضغط إعادة المحاولة.
+Non riesco a salvare: 	لا يمكن الحفظ: 
+Non riesco a salvarla: 	لا يمكن حفظه: 
+Non riesco a salvarlo: 	لا يمكن حفظه: 
+Non riesco a scrivere il registro: 	لا يمكن كتابة دفتر السجل: 
+non risponde	لا يرد
+non sono compatibili. Aggiorna tutti e due i PC alla stessa versione.	غير متوافق. حدّث الحاسوبين إلى الإصدار نفسه.
+non verificabile	غير قابل للتحقق
+non verificabile (portquiz.net non risponde)	غير قابل للتحقق (portquiz.net لا يرد)
+non verificabile (servizi esterni non disponibili): la considero buona	غير قابل للتحقق (الخدمات الخارجية غير متاحة): أعتبره سليمًا
+Notch automatico (ANF)	notch تلقائي (ANF)
+Notch automatico (Hamlib ANF)	notch تلقائي (Hamlib ANF)
+Note	الملاحظات
+Note (	الملاحظات (
+Notte	ليلي
+notte	ليلي
+NOVITÀ DELLA 0.3.9\n- Decodifica CW con la rete neurale DeepCW (scheda CW › «Decodifica»), cascata in stile SkyRoof con «Contrasto»\n  e «Colori»: vedi MODO CW più sotto.\n- Meno RAM: l'eseguibile non è più compresso (26-40 MB in meno mentre il programma è aperto).\n- Ricerca del router (UPnP): il programma chiede prima al router se risponde e solo dopo usa Open.NAT; prima\n  la ricerca poteva occupare fino a tre core per 30 secondi ogni minuto e mezzo.\n- Linux: niente giri a vuoto se la scheda audio USB si stacca.	جديد في 0.3.9\n- فك ترميز CW بالشبكة العصبية DeepCW (تبويب CW › «فك الترميز»)، شلال بأسلوب SkyRoof مع «التباين»\n  و«الألوان»: انظر نمط CW أدناه.\n- ذاكرة أقل: ملف البرنامج لم يعد مضغوطًا (26-40 MB أقل أثناء فتح البرنامج).\n- البحث عن الراوتر (UPnP): يسأل البرنامج أولًا إن كان الراوتر يرد ولا يستخدم Open.NAT إلا بعدها؛ سابقًا\n  كان البحث قد يشغل حتى ثلاث أنوية لمدة 30 ثانية كل دقيقة ونصف.\n- Linux: لا دورات فارغة إن فُصلت بطاقة الصوت USB.
+NOVITÀ DELLA 0.4.0\n- .NET 10: .NET 8 non riceve più correzioni di sicurezza dal 10 novembre 2026 (Windows 7 resta su .NET 6).\n- Aggiornamenti firmati: l'aggiornamento automatico installa solo versioni firmate dall'autore (SHA256SUMS\n  firmato); un file sostituito su GitHub o una versione senza firma non si installano da soli.\n- Flatpak per Linux (x86_64 e ARM64) con Hamlib e i cavi audio virtuali; Homebrew sui Mac; winget su Windows.\n- Audio Opus con meno memoria temporanea (Concentus 2.2).	جديد في 0.4.0\n- ‏.NET 10: لا يتلقى .NET 8 إصلاحات أمنية منذ 10 نوفمبر 2026 (يبقى Windows 7 على .NET 6).\n- تحديثات موقّعة: لا يثبّت التحديث التلقائي إلا إصدارات وقّعها المؤلف (SHA256SUMS\n  موقّع)؛ ملف استُبدل على GitHub أو إصدار بلا توقيع لا يُثبَّت تلقائيًا.\n- Flatpak لـ Linux ‏(x86_64 وARM64) مع Hamlib وكابلات الصوت الافتراضية؛ Homebrew على Mac؛ winget على Windows.\n- صوت Opus بذاكرة مؤقتة أقل (Concentus 2.2).
+NR neurale	NR العصبي
+NR neurale spento: 	NR العصبي معطّل: 
+Numero	الرقم
+Numero di abbinamento (10 cifre) mostrato dal server, o codice fisso del server (12 cifre)	رقم الاقتران (10 خانات) الذي يعرضه الخادم، أو رمز الخادم الثابت (12 خانة)
+Numero di abbinamento da dettare al client (10 minuti, una sola volta)	رقم الاقتران لقراءته للعميل (10 دقائق، لمرة واحدة)
+Numero non valido: servono 	رقم غير صالح: المطلوب 
+numero temporaneo	رقم مؤقت
+nuova	جديد
+Nuova QRG (Hz)	التردد الجديد (Hz)
+Ogni QSO va anche a 	يذهب كل QSO أيضًا إلى 
+Operatore alla radio (	مشغّل عند الجهاز (
+pacat/parec non disponibili: 	pacat/parec غير متاح: 
+Pacchetti persi	حزم مفقودة
+PACCHETTO	حزمة
+pactl non disponibile (installa pulseaudio-utils o pipewire-pulse)	pactl غير متاح (ثبّت pulseaudio-utils أو pipewire-pulse)
+pagina non trovata	الصفحة غير موجودة
+pagina web	صفحة الويب
+pagina web da 	صفحة الويب من 
+Panadapter dallo scopio della radio (comandi CI-V 27 10 e 27 11 sul flusso di rete)	panadapter من شاشة الجهاز (أوامر CI-V ‏27 10 و27 11 عبر تدفق الشبكة)
+PANADAPTER DELLA RADIO	PANADAPTER الجهاز
+PANADAPTER DELLA RADIO (dalla 0.3.0)\nLo spettro della radio, a scelta: sul server Impostazioni › Panadapter (spento all'installazione), su ogni PC\nImpostazioni › Finestra principale. SDR con CAT via TCI: flusso IQ, niente altro da impostare. Icom con scopio:\nuna porta CI-V che Hamlib non usa (per esempio la seconda porta USB impostata come CI-V), velocità e indirizzo\nCI-V della radio. Clic sullo spettro = sintonia lì, rotella = un passo. Funzione nuova: se resta in attesa dei\ndati, la riga di stato e sessioni.log (righe PANADAPTER) dicono cosa manca.\nFonti: Icom CI-V Reference Guide IC-9700 e IC-7300MK2 (comandi 27 00, 27 10, 27 11)\n  https://www.icomfrance.com/uploads/files/produit/not-IC-9700_ENG_CI-V_1-en.pdf\n  https://icomuk.co.uk/files/icom/PDF/productAdditionalFile/IC-7300MK2_ENG_CI-V_0.pdf\n  Libreria TCI github.com/ftl/tci (iq_start, iq_samplerate, dds, rx_nr_enable, rx_nb_enable, rx_anf_enable, sql_enable)\n  https://pkg.go.dev/github.com/ftl/tci/client\n  Manuale di rigctl (funzioni NR, NB, ANF, COMP; livelli ATT, PREAMP, AGC, SQL, ALC)\n  https://hamlib.sourceforge.net/html/rigctl.1.html	PANADAPTER الجهاز (منذ 0.3.0)\nطيف الجهاز، اختياري: على الخادم الإعدادات › Panadapter (معطّل عند التثبيت)، على كل حاسوب\nالإعدادات › النافذة الرئيسية. SDR مع CAT عبر TCI: تدفق IQ، لا شيء آخر لضبطه. Icom بشاشة:\nمنفذ CI-V لا يستخدمه Hamlib (مثلًا منفذ USB الثاني مضبوطًا كـ CI-V)، سرعة الجهاز وعنوان CI-V\nالخاص به. نقرة على الطيف = ضبط هناك، العجلة = خطوة. جديد: إن ظل ينتظر\nالبيانات، يقول سطر الحالة وsessioni.log (أسطر PANADAPTER) ما الذي ينقص.\nالمصادر: Icom CI-V Reference Guide IC-9700 وIC-7300MK2 (الأوامر 27 00، 27 10، 27 11)\n  https://www.icomfrance.com/uploads/files/produit/not-IC-9700_ENG_CI-V_1-en.pdf\n  https://icomuk.co.uk/files/icom/PDF/productAdditionalFile/IC-7300MK2_ENG_CI-V_0.pdf\n  مكتبة TCI ‏github.com/ftl/tci (iq_start، iq_samplerate، dds، rx_nr_enable، rx_nb_enable، rx_anf_enable، sql_enable)\n  https://pkg.go.dev/github.com/ftl/tci/client\n  دليل rigctl (الوظائف NR، NB، ANF، COMP؛ المستويات ATT، PREAMP، AGC، SQL، ALC)\n  https://hamlib.sourceforge.net/html/rigctl.1.html
+Panadapter della radio (se il server lo fornisce)	panadapter الجهاز (إن وفّره الخادم)
+PANADAPTER DELLA RADIO (SERVER)	PANADAPTER الجهاز (الخادم)
+Panadapter della radio per i client e per questa finestra	panadapter الجهاز للعملاء ولهذه النافذة
+Passo di sintonia	خطوة الضبط
+PEDALE PTT E TASTO CW (CLIENT)	دواسة PTT ومفتاح CW (العميل)
+PEDALE PTT E TASTO CW (client)\nImpostazioni › «Pedale PTT e tasto CW». Collega un pedale tra RTS e CTS e un tasto verticale tra DTR e DSR di una\nporta seriale (anche adattatore USB): il programma alza RTS e DTR e legge CTS/DSR/DCD ogni millisecondo.\nIl tasto viene ripetuto sul server con un ritardo fisso (250 ms di serie) che assorbe i ritardi di internet.\nVa bene anche la porta virtuale di un altro programma: su Windows una coppia com0com (RTS→CTS, DTR→DSR).	دواسة PTT ومفتاح CW (العميل)\nالإعدادات › «دواسة PTT ومفتاح CW». صِل دواسة بين RTS وCTS ومفتاحًا مستقيمًا بين DTR وDSR على\nمنفذ تسلسلي (أو محوّل USB): يضبط البرنامج RTS وDTR ويقرأ CTS/DSR/DCD كل ميلي ثانية.\nيتكرر الضغط على الخادم بتأخير ثابت (250 ms افتراضيًا) يمتص تأخيرات الإنترنت.\nيعمل أيضًا المنفذ الافتراضي لبرنامج آخر: على Windows زوج com0com ‏(RTS→CTS، DTR→DSR).
+Per 20 giri il server e il client si sono scambiati sul broker MQTT le porte aperte con UPnP e hanno provato a collegarsi in tutti e due i versi, senza riuscirci.	لمدة 20 جولة تبادل الخادم والعميل عبر MQTT broker منافذ فُتحت بـ UPnP وحاولا الاتصال في الاتجاهين دون نجاح.
+Per invertire i ruoli i due programmi devono essere collegati.	لتبديل الأدوار يجب أن يكون البرنامجان متصلين.
+Per mandare una nota il client dev'essere collegato al server.	لإرسال ملاحظة يجب أن يكون العميل متصلًا بالخادم.
+per questo sistema non c'è un pacchetto che si aggiorna da solo	لهذا النظام لا توجد حزمة تتحدث تلقائيًا
+Per usare il programma serve la dichiarazione d'uso radioamatoriale.	لاستخدام البرنامج يلزم الإقرار باستخدام راديو الهواة.
+Percorso del programma non disponibile.	مسار البرنامج غير متاح.
+Percorso di rigctld	مسار rigctld
+Percorso di rigctld (vuoto = automatico)	مسار rigctld (فارغ = تلقائي)
+perforazione non riuscita dopo 	فشل hole punching بعد 
+perforazione non riuscita: l'audio resta su TCP	فشل hole punching: يبقى الصوت على TCP
+perforazione riuscita in 	نجح hole punching على 
+perforazione riuscita verso 	نجح hole punching نحو 
+PIÙ ASCOLTATORI (server, dalla 0.3.6)\nImpostazioni › Sicurezza in trasmissione (server) › «Altri client e pagine web possono collegarsi in solo ascolto»\n(attiva di serie). Mentre un operatore usa la radio, fino a 8 altri client abbinati o pagine web si collegano lo\nstesso: sentono l'audio della radio e vedono frequenza e strumenti, ma non trasmettono né cambiano nulla. In alto\ncompare «tu sei in solo ascolto: trasmette X»; sul server il riquadro dell'altro PC mostra gli ascoltatori.\nQuando l'operatore si scollega gli ascoltatori vengono scollegati e il primo che si ricollega diventa operatore.	مستمعون متعددون (الخادم، منذ 0.3.6)\nالإعدادات › أمان الإرسال (الخادم) › «يمكن لعملاء وصفحات ويب أخرى الاتصال للاستماع فقط»\n(مفعّل افتراضيًا). أثناء استخدام مشغّل للجهاز، يمكن لما يصل إلى 8 عملاء مقترنين آخرين أو صفحات ويب الاتصال\nفي كل الأحوال: يسمعون صوت الجهاز ويرون التردد والمقاييس، لكنهم لا يرسلون ولا يغيّرون شيئًا. في الأعلى\nيظهر «أنت تستمع فقط: X يرسل»؛ على الخادم يعرض حقل الحاسوب الآخر المستمعين.\nحين يقطع المشغّل الاتصال، يُقطع المستمعون وأول من يعاود الاتصال يصبح المشغّل.
+Play: ascolto sull'uscita audio locale, senza PTT.	تشغيل: استمع على خرج الصوت المحلي، بلا PTT.
+Porta	المنفذ
+porta 	المنفذ 
+Porta al pitch (QSY)	إلى النغمة (QSY)
+Porta CI-V	منفذ CI-V
+porta CI-V non scelta	منفذ CI-V غير مختار
+Porta CW 	منفذ CW 
+porta del PC occupata	منفذ الحاسوب مشغول
+Porta di controllo della radio non valida (di solito 50001).	منفذ تحكم الجهاز غير صالح (عادةً 50001).
+Porta HTTPS	منفذ HTTPS
+porta nuova del server	منفذ جديد للخادم
+porta nuova in rete locale	منفذ جديد على الشبكة المحلية
+Porta PTT 	منفذ PTT 
+Porta seriale	المنفذ التسلسلي
+Porta seriale 	المنفذ التسلسلي 
+Porta seriale del client letta come ingresso: un pedale tra RTS e CTS, un tasto verticale tra DTR e DSR. Va bene anche la porta virtuale di un altro programma (su Windows una coppia com0com).	يُقرأ منفذ العميل التسلسلي كدخل: دواسة بين RTS وCTS، مفتاح مستقيم بين DTR وDSR. يعمل أيضًا المنفذ الافتراضي لبرنامج آخر (على Windows زوج com0com).
+Porta seriale per il CW	منفذ تسلسلي لـ CW
+Porta seriale per RTS/DTR	منفذ تسلسلي لـ RTS/DTR
+Porta seriale – DTR	منفذ تسلسلي – DTR
+Porta seriale – RTS	منفذ تسلسلي – RTS
+Porta TCI	منفذ TCI
+Porta UDP	منفذ UDP
+porta UDP 	منفذ UDP 
+PORTE 	المنافذ 
+Porte 8883 e 8886: collegamento cifrato (TLS) con il certificato verificato; se non riesce il programma usa la 1883 da solo. I messaggi sono comunque cifrati con la chiave dell'abbinamento. Di serie: 	المنفذان 8883 و8886: اتصال مشفّر (TLS) بشهادة متحقَّق منها؛ إن لم ينجح يستخدم البرنامج 1883 تلقائيًا. الرسائل مشفّرة على أي حال بمفتاح الاقتران. الافتراضي: 
+PORTE APERTE SUL ROUTER	منافذ مفتوحة في الراوتر
+Porte automatiche	منافذ تلقائية
+Porte automatiche in uso adesso (cambiano a ogni avvio)	المنافذ التلقائية المستخدمة الآن (تتغير عند كل تشغيل)
+PORTE con le porte del client non sono riuscito ad aprirne due: torno alle porte casuali	المنافذ: مع منافذ العميل لم أستطع فتح اثنين: أعود إلى منافذ عشوائية
+porte del server non pronte	منافذ الخادم غير جاهزة
+PORTE E COLLEGAMENTO\nIl server apre due porte con UPnP (controllo TCP, audio TCP+UDP) e chiede a un server esterno se sono davvero\nraggiungibili da internet; le prime due porte utili vanno sul broker MQTT. Il client le prova; se non riesce apre\nle sue porte, le verifica e le manda al server sul broker MQTT: il server si collega al client (collegamento\ninverso) oppure cambia le sue porte. Il ciclo si ripete per 20 giri; dopo il ventesimo compare «Nessuna porta è\napribile» e il client si chiude con «Exit». Attiva UPnP su almeno uno dei due router.\nRouter senza UPnP: il server usa comunque due porte locali (vanno bene con DMZ o inoltro manuale, e sempre dalla\nstessa rete locale). Se i due PC sono nella stessa casa il client prova anche l'indirizzo locale del server.\nSe le porte del server non sono raggiungibili da internet compare un avviso con le porte da inoltrare.\nA collegamento fatto l'audio prova anche UDP (STUN e perforazione del NAT); se UDP non passa resta su TCP.\nIl percorso in uso compare nella riga della rete dell'altro PC («audio UDP» o «audio TCP»).\nRETI FILTRATE (dalla 0.2.4): all'avvio il client prova quali porte escono dalla sua rete (443, 80, 8443, 8080…).\nSe la rete le filtra (aziende, alberghi, Wi-Fi pubblici) manda l'elenco al server sul broker MQTT e il server\nchiede al router proprio quelle come porte esterne, inoltrate verso porte libere del PC.\nABBINAMENTO CON IL CICLO DELLE PORTE (dalla 0.2.7): il server dice al client se le sue porte sono raggiungibili da\ninternet (e se è dietro CGNAT). Se i due PC escono con lo stesso IP pubblico il client prova prima la rete locale.\nSe il collegamento diretto non riesce partono fino a 20 giri: in ognuno il client apre una porta NUOVA (a giri\nalterni una comune come 443, 80, 8080 o una a caso), la verifica e la propone al server sul broker; il server\nprova a collegarsi a lei (collegamento inverso), poi apre anche lui una porta nuova, la verifica e la comunica;\nil client la prova subito. Nessuna porta viene provata due volte. Una porta del server raggiungibile da internet\ndiventa la sua porta di controllo. Tutto lo scambio compare riga per riga nella finestra di abbinamento.\nROUTER (dalla 0.2.8): il router si cerca prima con UPnP e solo se non risponde con NAT-PMP. Se rifiuta le porte\nil programma prova l'altro protocollo; se le rifiuta comunque usa una porta del PC (rete locale, DMZ, inoltro\nmanuale) e l'abbinamento continua con il ciclo delle porte e il collegamento inverso.\nPORTE APERTE SUL ROUTER (dalla 0.3.4): in Impostazioni si scrivono due porte, controllo (TCP) e audio\n(TCP e UDP), da inoltrare a mano sul router principale verso il PC con lo stesso numero dentro e fuori. Il server\nle usa al posto di quelle casuali; il client le propone per il collegamento inverso. Sotto c'è l'elenco delle due\nporte da aprire, con «Copia l'elenco». Se all'UPnP risponde un altro apparecchio della rete (ripetitore, nodo\nmesh, router in cascata: il suo IP esterno è nella stessa rete del PC) il programma non lo usa e lo scrive nel\nregistro; con doppio NAT o CGNAT prova una sola porta invece di 6.\nFIREWALL DI WINDOWS: l'installatore consente il programma su tutte le reti; con le versioni portatili usa\nImpostazioni › Rete e audio › «Consenti nel firewall di Windows» (serve soprattutto sul server).	المنافذ والاتصال\nيفتح الخادم منفذين عبر UPnP (تحكم TCP، صوت TCP+UDP) ويسأل خادمًا خارجيًا إن كانا فعلًا\nقابلين للوصول من الإنترنت؛ يضع أول منفذين صالحين على MQTT broker. يجربهما العميل؛ إن لم ينجح يفتح\nمنافذه، ويتحقق منها ويرسلها عبر MQTT broker إلى الخادم: يتصل الخادم بالعميل (اتصال\nعكسي) أو يغيّر منافذه. تتكرر الدورة 20 جولة؛ بعد العشرين يظهر «لا يمكن فتح أي\nمنفذ» ويغلق العميل بـ «Exit». فعّل UPnP في واحد على الأقل من الراوترين.\nراوتر بلا UPnP: يستخدم الخادم في كل الأحوال منفذين محليين (يعملان مع DMZ أو توجيه يدوي ودائمًا من\nالشبكة المحلية نفسها). إن كان الحاسوبان في المنزل نفسه، يجرّب العميل أيضًا العنوان المحلي للخادم.\nإن لم تكن منافذ الخادم قابلة للوصول من الإنترنت، تظهر رسالة بالمنافذ الواجب توجيهها.\nبعد إنشاء الاتصال، يجرّب الصوت أيضًا UDP (STUN وNAT hole punching)؛ إن لم يمر UDP يبقى على TCP.\nالمسار المستخدم ظاهر في سطر الشبكة للحاسوب الآخر («صوت UDP» أو «صوت TCP»).\nشبكات مُرشَّحة (منذ 0.2.4): عند البدء يختبر العميل أي المنافذ تخرج من شبكته (443، 80، 8443، 8080…).\nإن رشّحتها الشبكة (شركات، فنادق، Wi-Fi عامة) يرسل القائمة عبر MQTT broker إلى الخادم، والخادم\nيطلب من الراوتر تلك المنافذ بالضبط كمنافذ خارجية، موجّهة إلى منافذ حرة على الحاسوب.\nالاقتران مع دورة المنافذ (منذ 0.2.7): يخبر الخادم العميل إن كانت منافذه قابلة للوصول من\nالإنترنت (وإن كان خلف CGNAT). إن خرج الحاسوبان بنفس IP العام، يجرّب العميل الشبكة المحلية أولًا.\nإن فشل الاتصال المباشر تبدأ حتى 20 جولة: في كل جولة يفتح العميل منفذًا جديدًا (كل جولة\nثانية منفذًا شائعًا مثل 443 أو 80 أو 8080، أو عشوائيًا)، يتحقق منه ويقترحه على الخادم عبر broker؛ يحاول الخادم\nالاتصال به (اتصال عكسي)، ثم يفتح بدوره منفذًا جديدًا، يتحقق منه ويعلنه؛\nيجربه العميل فورًا. لا يُجرَّب أي منفذ مرتين. منفذ خادم قابل للوصول من الإنترنت\nيصبح منفذ التحكم الخاص به. يُعرض التبادل كله سطرًا بسطر في نافذة الاقتران.\nالراوتر (منذ 0.2.8): يُبحث عن الراوتر أولًا بـ UPnP، وفقط إن لم يرد بـ NAT-PMP. إن رفض المنافذ\nيجرب البرنامج البروتوكول الآخر؛ إن رفضها أيضًا يستخدم منفذًا على الحاسوب (شبكة محلية، DMZ، توجيه\nيدوي)، ويستمر الاقتران بدورة المنافذ والاتصال العكسي.\nمنافذ مفتوحة في الراوتر (منذ 0.3.4): في الإعدادات تكتب منفذين، التحكم (TCP) والصوت\n(TCP وUDP)، موجّهين يدويًا في الراوتر الرئيسي نحو الحاسوب بنفس الرقم داخليًا وخارجيًا. يستخدمهما\nالخادم بدل العشوائية؛ يقترحهما العميل للاتصال العكسي. أدناه قائمة المنفذين\nالواجب فتحهما، مع «نسخ القائمة». إن ردّ جهاز آخر على الشبكة على UPnP (مكرر، عقدة mesh،\nراوتر متتالٍ: IP الخارجي له على شبكة الحاسوب نفسها)، لا يستخدمه البرنامج ويكتبه في\nالسجل؛ مع NAT مزدوج أو CGNAT يجرّب منفذًا واحدًا بدل 6.\nجدار حماية WINDOWS: يسمح المثبّت للبرنامج على كل الشبكات؛ مع الإصدارات المحمولة استخدم\nالإعدادات › الشبكة والصوت › «السماح في جدار حماية Windows» (ضروري خاصة على الخادم).
+PORTE ifconfig.co ha provato 	المنافذ: جرّب ifconfig.co 
+PORTE ifconfig.co non disponibile: 	المنافذ: ifconfig.co غير متاح: 
+PORTE ifconfig.co: risposta 	المنافذ: ifconfig.co: رد 
+PORTE il client esce solo da alcune porte (	المنافذ: العميل يخرج فقط من بعض المنافذ (
+PORTE la porta 	المنافذ: المنفذ 
+PORTE porta esterna 	المنافذ: المنفذ الخارجي 
+PORTE porta scelta 	المنافذ: المنفذ المختار 
+PORTE portchecker.io ha provato la porta 	المنافذ: جرّب portchecker.io المنفذ 
+PORTE portchecker.io non disponibile: 	المنافذ: portchecker.io غير متاح: 
+PORTE portchecker.io: risposta 	المنافذ: portchecker.io: رد 
+PORTE porte scelte dall'utente tolte: si torna alle porte automatiche	المنافذ: أُزيلت المنافذ التي اختارها المستخدم: عودة إلى المنافذ التلقائية
+PORTE porte scelte per il client: controllo 	المنافذ: منافذ مختارة للعميل: التحكم 
+PORTE prime due porte utili del server: controllo TCP 	المنافذ: أول منفذين صالحين للخادم: تحكم TCP 
+Porte scelte da aprire sul router	المنافذ المختارة لفتحها في الراوتر
+PORTE uscita del client: 	المنافذ: خروج العميل: 
+PORTE uso le porte scelte: controllo TCP 	المنافذ: أستخدم المنافذ المختارة: تحكم TCP 
+PORTE verifica esterna TCP 	المنافذ: فحص TCP خارجي 
+Porte, chiavi e riconnessione sono gestite in automatico.	المنافذ والمفاتيح وإعادة الاتصال تُدار تلقائيًا.
+Potenza	القدرة
+POTENZA\nCursore da 1 a 100 W se la radio converte in watt, altrimenti da 1 a 100 %.	القدرة\nمنزلق من 1 إلى 100 W إن كان الجهاز يحوّل إلى واط، وإلا من 1 إلى 100 %.
+Preamplificatore: ogni clic passa al valore successivo, poi spento	المضخّم الأولي: كل نقرة تنتقل إلى القيمة التالية، ثم إيقاف
+Precedenza a chi è alla radio: dopo una trasmissione locale il client non trasmette per	الأولوية لمن عند الجهاز: بعد إرسال محلي لا يرسل العميل لمدة
+predefinito	الافتراضي
+Preparo il numero…	تحضير الرقم…
+previsione porta: provo 32 porte da 	توقع المنفذ: أجرّب 32 منفذًا بدءًا من 
+Prima di sbloccare controlla antenna, cavo e connettori, l'accordatore e che la frequenza sia nella banda dell'antenna.	قبل فك الحظر تحقق من الهوائي والكابل والوصلات ومولّف الهوائي وأن التردد ضمن نطاق الهوائي.
+PROBE ricevuto da 	PROBE استُقبل من 
+PROGRAMMI DIGITALI (CLIENT)	البرامج الرقمية (العميل)
+PROGRAMMI DIGITALI (client, non su Windows 32 bit)\nImpostazioni › «Programmi digitali». Nel programma (WSJT-X, JTDX, JS8Call, fldigi…) scegli la radio Hamlib\n«NET rigctl», indirizzo 127.0.0.1:4532, PTT «CAT». Audio:\n- Windows 64 bit: VB-CABLE (lo propone l'installatore). Con un cavo il programma usa «CABLE Output» come ingresso\n  e «CABLE Input» come uscita; IP-TRX-CTRL fa il contrario e lavora in semi-duplex. Con due cavi uno per direzione.\n- macOS: BlackHole 2ch (brew install blackhole-2ch).\n- Linux / Raspberry: il programma crea da solo i cavi IPTRX_RX e IPTRX_TX con pactl. Nel programma digitale:\n  ingresso «Monitor of IP-TRX-CTRL_RX», uscita «IP-TRX-CTRL_TX».\nQuando il programma chiede il PTT, IP-TRX-CTRL trasmette con l'audio del programma invece del microfono.	البرامج الرقمية (العميل، ليس على Windows ‏32 بت)\nالإعدادات › «البرامج الرقمية». في البرنامج (WSJT-X، JTDX، JS8Call، fldigi…) اختر جهاز Hamlib\n«NET rigctl»، العنوان 127.0.0.1:4532، ‏PTT «CAT». الصوت:\n- Windows ‏64 بت: VB-CABLE (يعرضه المثبّت). بكابل واحد يستخدم البرنامج «CABLE Output» كدخل\n  و«CABLE Input» كخرج؛ يفعل IP-TRX-CTRL العكس ويعمل بنصف ازدواج. بكابلين، واحد لكل اتجاه.\n- macOS: ‏BlackHole 2ch ‏(brew install blackhole-2ch).\n- Linux / Raspberry: ينشئ البرنامج الكابلين IPTRX_RX وIPTRX_TX بنفسه عبر pactl. في البرنامج الرقمي:\n  الدخل «Monitor of IP-TRX-CTRL_RX»، الخرج «IP-TRX-CTRL_TX».\nحين يطلب البرنامج PTT، يرسل IP-TRX-CTRL بصوت البرنامج بدل الميكروفون.
+Programmi digitali: 	البرامج الرقمية: 
+Programmi digitali: audio non avviato (	البرامج الرقمية: لم يبدأ الصوت (
+Pronto	جاهز
+Pronto · F1..F8 (Ctrl+Alt+F1..F8 da altri programmi), Esc interrompe · il microfono è escluso mentre parte un messaggio	جاهز · F1..F8 ‏(Ctrl+Alt+F1..F8 من برامج أخرى)، Esc يقاطع · الميكروفون مكتوم أثناء تشغيل رسالة
+Pronto · F1..F8 mandano il testo della macro al server, che lo trasmette in CW (	جاهز · F1..F8 ترسل نص الماكرو إلى الخادم، الذي يرسله بـ CW (
+PROTEZIONE ROS\nIl server legge il ROS (SWR) della radio mentre trasmette. Con ROS da 1.9 in su la barra del ROS lampeggia in\nrosso (avviso). Con ROS da 2.5 in su per due letture di fila (circa un secondo) il server toglie il PTT, ferma\nmessaggi WAV, CW e audio verso la radio e blocca la trasmissione; sul client (e sul server) compare una finestra.\nLa trasmissione resta bloccata finché non premi «Sblocca la trasmissione»: se hai chiuso la finestra, clic sulla\nbarra del ROS per riaprirla. Controlla antenna, cavi, accordatore e banda prima di sbloccare.\nLa protezione è attiva dall'installazione; si disattiva o si cambiano le soglie in Impostazioni › Radio (server),\nanche dal client quando è collegato. Funziona se la radio fornisce il ROS a Hamlib (livello SWR).	حماية SWR\nيقرأ الخادم SWR الجهاز أثناء الإرسال. عند SWR ‏1.9 أو أكثر يومض شريط SWR\nبالأحمر (تحذير). عند SWR ‏2.5 أو أكثر لقراءتين متتاليتين (نحو ثانية) يحرر الخادم PTT، ويوقف\nرسائل WAV وCW والصوت نحو الجهاز ويحظر الإرسال؛ تظهر نافذة على العميل (وعلى الخادم).\nيبقى الإرسال محظورًا حتى تضغط «فك حظر الإرسال»: إن أغلقت النافذة، انقر\nشريط SWR لإعادة فتحها. قبل فك الحظر تحقق من الهوائي والكابلات والمولّف والنطاق.\nالحماية مفعّلة منذ التثبيت؛ تُعطّل أو تُغيَّر العتبات في الإعدادات › الجهاز (الخادم)،\nأيضًا من العميل حين يكون متصلًا. تعمل إن كان الجهاز يعطي SWR لـ Hamlib (المستوى SWR).
+Protezione ROS (consigliata, attiva dall'installazione)	حماية SWR (موصى بها، مفعّلة منذ التثبيت)
+Prova	تجربة
+Provo 	تجربة 
+PTT\nPulsante «premi e tieni» o barra spaziatrice. Il server manda in trasmissione la radio con il metodo scelto:\nCAT, RTS, DTR, VOX o TCI. Per sicurezza il PTT si rilascia se il collegamento cade o la finestra perde il fuoco.\nLa spia RX/TX lampeggia di rosso quando la radio trasmette. Sotto il PTT una riga dice da quanto dura la\ntrasmissione e il tempo massimo, oppure perché la trasmissione non è permessa.	PTT\nزر «اضغط واستمر» أو مفتاح المسافة. يضع الخادم الجهاز في الإرسال بالطريقة المختارة:\nCAT أو RTS أو DTR أو VOX أو TCI. للأمان يتحرر PTT إن سقط الاتصال أو فقدت النافذة التركيز.\nيومض مؤشر RX/TX بالأحمر حين يرسل الجهاز. أثناء PTT يعرض سطر منذ متى\nيستمر الإرسال والزمن الأقصى، أو لماذا لا يُسمح بالإرسال.
+PTT (PREMI E TIENI)	PTT (اضغط واستمر)
+PTT attivo, attendo 	PTT مفعّل، انتظر 
+PTT del programma sul server	PTT البرنامج على الخادم
+PTT NON PERMESSO	PTT غير مسموح
+PTT non riuscito: 	فشل PTT: 
+PTT verso la radio	PTT نحو الجهاز
+Pulisci	مسح
+Pulsanti delle bande e passo di sintonia	أزرار النطاقات وخطوة الضبط
+PUNCH da indirizzo nuovo 	PUNCH من عنوان جديد 
+PUNCH ricevuto	استُقبل PUNCH
+PUNCH_ACK ricevuto	استُقبل PUNCH_ACK
+Punto d'incontro MQTT	نقطة التقاء MQTT
+può trasmettere	يمكنه الإرسال
+Può trasmettere (altrimenti solo ascolto)	يمكنه الإرسال (وإلا استماع فقط)
+Quanto filtrare: con i segnali deboli un valore più basso lascia passare più segnale	مقدار الترشيح: مع الإشارات الضعيفة تمرر القيمة الأقل إشارة أكثر
+questo PC	هذا الحاسوب
+Questo PC: IP-TRX-CTRL 	هذا الحاسوب: IP-TRX-CTRL 
+RADIO (SOLO SERVER)	الجهاز (الخادم فقط)
+RADIO ICOM IN RETE (SERVER)	جهاز ICOM على الشبكة (الخادم)
+RADIO ICOM IN RETE (server, dalla 0.3.6)\nPer IC-7610, IC-9700, IC-705, IC-7300MK2, IC-905 e altre Icom con la rete: il server parla con la radio come\nRS-BA1 e wfview, senza cavi USB e senza un PC accanto alla radio. Sulla radio: Set › Network › Network Control ON\ne un utente in Network User1. Impostazioni › Radio Icom in rete (server): indirizzo della radio, porta 50001,\nutente e password (cifrata su questo PC). Poi: modello Hamlib della radio, PTT «CAT», scheda audio del server\n«Icom LAN · audio della radio» (ricezione e trasmissione a 8 kHz). Il CAT passa da rigctld collegato a un ponte\ninterno verso il flusso CI-V della radio. Protocollo dalle fonti di wfview (GPL 3) e kappanhang.\n  https://gitlab.com/eliggett/wfview   https://github.com/nonoo/kappanhang	جهاز ICOM على الشبكة (الخادم، منذ 0.3.6)\nلـ IC-7610 وIC-9700 وIC-705 وIC-7300MK2 وIC-905 وأجهزة Icom أخرى بشبكة: يتحدث الخادم مع الجهاز كما\nRS-BA1 وwfview، بلا كابلات USB وبلا حاسوب بجانب الجهاز. على الجهاز: Set › Network › Network Control ON\nومستخدم في Network User1. الإعدادات › جهاز Icom على الشبكة (الخادم): عنوان الجهاز، المنفذ 50001،\nالمستخدم وكلمة المرور (مشفّرة على هذا الحاسوب). ثم: طراز Hamlib للجهاز، ‏PTT «CAT»، بطاقة صوت الخادم\n«Icom LAN · صوت الجهاز» (استقبال وإرسال بمعدل 8 kHz). يمر CAT عبر rigctld متصل بجسر\nداخلي نحو تدفق CI-V للجهاز. البروتوكول من مصادر wfview ‏(GPL 3) وkappanhang.\n  https://gitlab.com/eliggett/wfview   https://github.com/nonoo/kappanhang
+Radio Icom in rete: indirizzo non impostato (Impostazioni › Radio Icom in rete)	جهاز Icom على الشبكة: لم يُحدَّد العنوان (الإعدادات › جهاز Icom على الشبكة)
+Radio Icom: serve una porta CI-V che Hamlib non usa, per esempio la seconda porta USB delle radio che la offrono come CI-V, impostata nel menu della radio. Indirizzo CI-V della radio in esadecimale (IC-7300 94, IC-705 A4, IC-9700 A2, IC-7610 98: controlla nel menu della radio). Il programma accende lo scopio e l'uscita dei dati della cascata (comandi CI-V 27 10 e 27 11). Con altre marche, per ora, il panadapter c'è solo via TCI.	جهاز Icom: يلزم منفذ CI-V لا يستخدمه Hamlib، مثلًا منفذ USB الثاني في الأجهزة التي توفره كـ CI-V، مضبوطًا في قائمة الجهاز. عنوان CI-V للجهاز بالست عشري (IC-7300 ‏94، IC-705 ‏A4، IC-9700 ‏A2، IC-7610 ‏98: تحقق في قائمة الجهاز). يفعّل البرنامج الشاشة وإرسال بيانات الشلال (أوامر CI-V ‏27 10 و27 11). مع العلامات الأخرى يكون panadapter حاليًا عبر TCI فقط.
+RADIO IN RETE (CLIENT DIRETTO)	جهاز على الشبكة (عميل مباشر)
+RADIO IN RETE (COLLEGAMENTO DIRETTO)	جهاز على الشبكة (اتصال مباشر)
+RADIO IN RETE · 	جهاز على الشبكة · 
+Radio in rete: 	جهاز على الشبكة: 
+Radio in rete: nome utente e password al massimo 	جهاز على الشبكة: اسم المستخدم وكلمة المرور بحد أقصى 
+Radio non configurata	الجهاز غير مضبوط
+Radio non configurata (Impostazioni)	الجهاز غير مضبوط (الإعدادات)
+RADIO REMOTA	الجهاز البعيد
+RADIO · IN LOCALE · 	الجهاز · محلي · 
+Radio: frequenza non ancora nota (la prende dal CAT)	الجهاز: التردد غير معروف بعد (يصل عبر CAT)
+Radio: — (pitch non letto)	الجهاز: — (النغمة لم تُقرأ)
+RAGGIUNGIBILE	قابل للوصول
+raggiungibile	قابل للوصول
+Rapporto per segnalare un problema	بلاغ لإبلاغ عن مشكلة
+RAPPORTO PER UN PROBLEMA E VERSIONE NUOVA (dalla 0.3.0)\nImpostazioni › Abbinamento e registri › «Rapporto per un problema…»: salva un file con versione, sistema,\nimpostazioni principali e gli ultimi registri, con gli indirizzi IP pubblici sostituiti da [IP-1], [IP-2]…; poi\n«Apri la pagina delle segnalazioni» apre le Issue su GitHub, dove si allega il file.\nAll'avvio e ogni 6 ore il programma chiede a GitHub l'ultima release (api.github.com, senza account).	بلاغ الأخطاء والإصدار الجديد (منذ 0.3.0)\nالإعدادات › الاقتران والسجلات › «بلاغ خطأ…»: يحفظ ملفًا بالإصدار والنظام\nوالإعدادات الرئيسية وأحدث السجلات، مع استبدال عناوين IP العامة بـ [IP-1]، [IP-2]…؛ ثم\n«فتح صفحة البلاغات» يفتح Issues على GitHub، حيث ترفق الملف.\nعند البدء وكل 6 ساعات يسأل البرنامج GitHub عن أحدث إصدار (api.github.com، دون حساب).
+Rapporto per un problema…	بلاغ خطأ…
+Registra	سجّله
+Registra l'audio di ogni QSO aperto nel «Registro» (dal nominativo scritto fino a «Registra»)	سجّل صوت كل QSO يُفتح في «دفتر السجل» (من النداء المكتوب حتى «سجّله»)
+Registrazione non avviata: 	لم يبدأ التسجيل: 
+registrazioni WAV nella cartella «registrazioni»	تسجيلات WAV في المجلد «registrazioni»
+Registro	دفتر السجل
+REGISTRO DEI QSO	سجل QSO
+Registro dei QSO (ADIF e invio a GridTracker, JTAlert, Log4OM)	سجل QSO ‏(ADIF والإرسال إلى GridTracker وJTAlert وLog4OM)
+REGISTRO DEI QSO (dalla 0.3.6)\nPulsante «Registro» in alto: nominativo, RST, locatore, nome, QTH e note; frequenza, banda, modo e orari arrivano\ndalla radio. «Registra» salva in registro.adi nella cartella delle impostazioni e, se attivo, manda il QSO ai\nprogrammi di log con il protocollo UDP di WSJT-X (messaggi «QSO Logged» e «Logged ADIF», porta 2237 di serie):\nGridTracker, JTAlert, Log4OM, N1MM, HRD e altri lo registrano come un QSO di WSJT-X. «Esporta ADIF…» salva un file\nper LoTW (TQSL), QRZ e Club Log. Impostazioni › Registro dei QSO: indirizzo, porta, il mio locatore.	سجل QSO (منذ 0.3.6)\nزر «دفتر السجل» في الأعلى: النداء وRST والمحدّد والاسم وQTH والملاحظات؛ يأتي التردد والنطاق والنمط والأوقات\nمن الجهاز. «سجّله» يحفظ في registro.adi في مجلد الإعدادات، وإن كان مفعّلًا يرسل QSO إلى\nبرامج السجل عبر بروتوكول WSJT-X UDP (رسائل «QSO Logged» و«Logged ADIF»، المنفذ 2237 افتراضيًا):\nGridTracker وJTAlert وLog4OM وN1MM وHRD وغيرها تسجله كـ QSO من WSJT-X. «تصدير ADIF…» يحفظ ملفًا\nلـ LoTW ‏(TQSL) وQRZ وClub Log. الإعدادات › سجل QSO: العنوان، المنفذ، محدّد موقعي.
+Registro esportato: 	صُدِّر دفتر السجل: 
+Registro QSO	سجل QSO
+registro verboso acceso	السجل المفصّل مفعّل
+Registro verboso per il debug (debug.log nella cartella dei dati: pacchetti delle radio in rete, CAT, TCI, statistiche dell'audio)	سجل مفصّل للتشخيص (debug.log في مجلد البيانات: حزم أجهزة الشبكة، CAT، TCI، إحصاءات الصوت)
+registro verboso spento	السجل المفصّل معطّل
+registro… 	السجل… 
+Rete client	شبكة العميل
+RETE E AUDIO	الشبكة والصوت
+Rete filtrata: chiedo al server porte 	شبكة مُرشَّحة: أطلب منافذ من الخادم 
+rete locale	شبكة محلية
+rete locale 	شبكة محلية 
+rete locale —	شبكة محلية —
+Rete server	شبكة الخادم
+Reti dei due PC	شبكة الحاسوبين
+ricerca del router: prima UPnP (2 tentativi da 8 s), poi NAT-PMP…	البحث عن الراوتر: أولًا UPnP (محاولتان من 8 ث)، ثم NAT-PMP…
+richiesta non valida	طلب غير صالح
+Riduzione del rumore (Hamlib NR)	تقليل الضوضاء (Hamlib NR)
+Riduzione del rumore (NR)	تقليل الضوضاء (NR)
+Riduzione del rumore con la rete neurale HamNoise, addestrata su segnali HF: modello per la fonia in SSB/AM/FM e per il CW. Non agisce nei modi dati. Aggiunge circa 60 ms di ritardo.	تقليل الضوضاء بالشبكة العصبية HamNoise، مدرّبة على إشارات HF: نموذج للصوت في SSB/AM/FM وآخر لـ CW. لا تفعل شيئًا في الأنماط الرقمية. تضيف نحو 60 ms من التأخير.
+RIGCTL programma digitale collegato (#	RIGCTL برنامج رقمي متصل (#
+RIGCTL programma digitale scollegato (#	RIGCTL برنامج رقمي انقطع (#
+rigctld esterno: indirizzo e porta	rigctld خارجي: العنوان والمنفذ
+Rileva	التعرّف
+Rinomina	إعادة التسمية
+Riprova	إعادة المحاولة
+risorse esaurite sul router	موارد الراوتر مستنفدة
+ritardo 	التأخير 
+Ritardo fisso del tasto sul server (ms): assorbe i ritardi di internet	تأخير الضغط الثابت على الخادم (ms): يمتص تأخيرات الإنترنت
+Ritardo PTT (ms)	تأخير PTT ‏(ms)
+ROS	SWR
+Rotella del mouse su una cifra: cambia quella cifra	عجلة الفأرة على خانة: تغيّر تلك الخانة
+router con IP 	راوتر بـ IP 
+router trovato (	عُثر على الراوتر (
+router trovato anche con 	عُثر على الراوتر أيضًا بـ 
+router trovato con 	عُثر على الراوتر بـ 
+router UPnP non trovato: 	لم يُعثر على راوتر UPnP: 
+RST dato	RST المُعطى
+RST ricevuto	RST المستقبَل
+RUOLI\nServer = il PC collegato alla radio (audio, CAT con Hamlib o TCI, PTT).\nClient = il PC dell'operatore. «Inverti ruoli» scambia i ruoli tra i due PC collegati.	الأدوار\nالخادم = الحاسوب المتصل بالجهاز (الصوت، CAT بـ Hamlib أو TCI، ‏PTT).\nالعميل = حاسوب المشغّل. «تبديل الأدوار» يبدّل الأدوار بين الحاسوبين المتصلين.
+Ruoli invertiti: questo PC ora è il CLIENT.	بُدّلت الأدوار: هذا الحاسوب الآن هو العميل.
+Ruoli invertiti: questo PC ora è il SERVER.	بُدّلت الأدوار: هذا الحاسوب الآن هو الخادم.
+Ruolo di questo PC	دور هذا الحاسوب
+RX · audio ricevuto	RX · الصوت المستقبَل
+Salva	حفظ
+Salva copia i file scelti nella cartella WAV del programma.	الحفظ ينسخ الملفات المختارة إلى مجلد WAV الخاص بالبرنامج.
+Salva il rapporto	حفظ البلاغ
+Salva il rapporto…	حفظ البلاغ…
+Salva la frequenza e il modo attuali (in questo PC o sul server, comuni a tutti i client)	احفظ التردد والنمط الحاليين (على هذا الحاسوب أو على الخادم، مشتركة بين كل العملاء)
+Salva la pagina «Trova il server»	حفظ صفحة «العثور على الخادم»
+Salva la pagina «Trova il server»…	حفظ صفحة «العثور على الخادم»…
+Salva memoria	حفظ الذاكرة
+Salvata. Copiala sul telefono o sul PC e aprila con il browser: chiede il codice fisso del server e trova l'indirizzo.	حُفظت. انسخها إلى الهاتف أو الحاسوب وافتحها بالمتصفح: ستطلب رمز الخادم الثابت وتجد العنوان.
+Salvato. Apri una segnalazione (Issue) su GitHub e allega il file.	حُفظ. افتح بلاغًا (Issue) على GitHub وأرفق الملف.
+Salva…	حفظ…
+Sblocca la trasmissione	فك حظر الإرسال
+scaduto	منتهي الصلاحية
+Scambia punto e linea	اعكس النقطة والشرطة
+scambio dei ruoli	تبديل الأدوار
+Scarico IP-TRX-CTRL 	تنزيل IP-TRX-CTRL 
+Scegli i cavi in automatico	اختر الكابلات تلقائيًا
+scegli i due cavi nelle impostazioni	اختر الكابلين في الإعدادات
+Scegli il file WAV per F	اختر ملف WAV لـ F
+Scegli il ruolo di questo PC. I ruoli si possono invertire in seguito con «Inverti ruoli». Client diretto: questo PC comanda da solo una radio con la presa di rete (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705; Kenwood TS-890S), senza un server in mezzo.	اختر دور هذا الحاسوب. يمكن تبديل الأدوار لاحقًا بـ «تبديل الأدوار». العميل المباشر: يتحكم هذا الحاسوب وحده بجهاز ذي منفذ شبكة (Icom IC-9700، IC-7610، IC-7760، IC-7300MK2، IC-705؛ Kenwood TS-890S)، دون خادم بينهما.
+Scegli prima il modello di radio.	اختر أولًا طراز الجهاز.
+Scheda d'ingresso del server (audio della radio)	بطاقة صوت الدخل للخادم (صوت الجهاز)
+Scheda d'uscita del server (audio verso la radio)	بطاقة صوت الخرج للخادم (صوت نحو الجهاز)
+Schede audio del server	بطاقات صوت الخادم
+SCHEDE AUDIO DEL SERVER\nIl client vede se le schede del server sono silenziate dal sistema operativo e può togliere il mute.\nDal riquadro «Schede audio del server» il client sceglie anche quali schede usa il server (ingresso = audio della\nradio, uscita = audio verso la radio): il server riavvia l'audio sulle schede nuove e, se non si aprono, torna a\nquelle di prima e lo segnala. La scelta resta salvata sul server.	بطاقات صوت الخادم\nيرى العميل إن كانت بطاقات الخادم مكتومة من نظام التشغيل ويمكنه إلغاء الكتم.\nمن حقل «بطاقات صوت الخادم» يختار العميل أيضًا أي البطاقات يستخدم الخادم (الدخل = صوت\nالجهاز، الخرج = صوت نحو الجهاز): يعيد الخادم تشغيل الصوت على البطاقات الجديدة، وإن لم تُفتح يعود إلى\nالسابقة ويبلّغ. يبقى الاختيار محفوظًا على الخادم.
+Schede audio del server non apribili (	لا يمكن فتح بطاقات صوت الخادم (
+sconosciuto (un solo server STUN)	غير معروف (خادم STUN واحد فقط)
+Scrivi due porte diverse tra 1024 e 65535: la prima per il controllo (TCP), la seconda per l'audio (TCP e UDP).	اكتب منفذين مختلفين بين 1024 و65535: الأول للتحكم (TCP)، والثاني للصوت (TCP وUDP).
+Scrivi il nome utente impostato nella radio (Network User1).	اكتب اسم المستخدم المضبوط في الجهاز (Network User1).
+Scrivi il nominativo del corrispondente.	اكتب نداء المراسل.
+Scrivi il numero di 10 cifre che compare sul server (vale 10 minuti) oppure il codice fisso del server (12 cifre). Ogni server abbinato resta nell'elenco del client: dopo si sceglie da lì, senza numero.	اكتب الرقم المكوّن من 10 خانات المعروض على الخادم (صالح لمدة 10 دقائق)، أو رمز الخادم الثابت (12 خانة). يبقى كل خادم مقترن في قائمة العميل: بعدها تختاره هناك، دون رقم.
+Scrivi l'indirizzo della radio (quello che mostra il menu Network della radio).	اكتب عنوان الجهاز (الذي تعرضه قائمة Network في الجهاز).
+Scrivi la frequenza in Hz, per esempio 14025000.	اكتب التردد بـ Hz، مثلًا 14025000.
+Scrivi una nota e premi Invio	اكتب ملاحظة واضغط Enter
+Se non è questo, UPnP è spento sul router: entra nella pagina del router (di solito 192.168.1.1 o 192.168.0.1), cerca la voce «UPnP» (spesso in Rete, NAT, Avanzate o Servizi) e attivala. Sul FRITZ!Box va abilitata anche per il singolo PC (Internet › Abilitazioni, «abilitazione porte automatica»).	إن لم يكن هذا، فـ UPnP معطّل في الراوتر: افتح صفحة الراوتر (عادةً 192.168.1.1 أو 192.168.0.1)، ابحث عن بند «UPnP» (غالبًا تحت الشبكة أو NAT أو متقدم أو الخدمات) وفعّله. على FRITZ!Box يجب أيضًا السماح به للحاسوب المعني (Internet › Permit Access، «تحرير المنافذ التلقائي»).
+Se è la 0.2.0 mancano la scelta delle schede audio del server (0.2.1) e il collegamento sulla rete locale (0.2.2). Conviene aggiornarlo.	إن كان 0.2.0 فينقصه اختيار بطاقات صوت الخادم (0.2.1) والاتصال على الشبكة المحلية (0.2.2). يُفضّل التحديث.
+secondi	ثوانٍ
+Sei in solo ascolto: trasmette 	أنت تستمع فقط · يرسل: 
+sei in solo ascolto: trasmette 	أنت تستمع فقط · يرسل: 
+SERVER\nla radio è collegata a questo PC	الخادم\nالجهاز متصل بهذا الحاسوب
+Server (la radio è collegata qui)	الخادم (الجهاز متصل هنا)
+SERVER (STAZIONE RADIO)	الخادم (محطة الراديو)
+Server abbinati (il client si collega a uno per volta: si sceglie nella finestra principale)	الخوادم المقترنة (يتصل العميل بواحد في كل مرة: يُختار في النافذة الرئيسية)
+Server abbinati: scegliendone un altro, il collegamento in corso si chiude	الخوادم المقترنة: اختيار آخر يغلق الاتصال الحالي
+Server non raggiungibile	الخادم غير قابل للوصول
+Server non raggiungibile · giro 	الخادم غير قابل للوصول · الجولة 
+Server non raggiungibile, riprovo…	الخادم غير قابل للوصول، أعيد المحاولة…
+Server TCI	خادم TCI
+SERVER TCI PER JTDX (CLIENT)	خادم TCI لـ JTDX (العميل)
+Server TCI per JTDX, WSJT-X improved, MSHV e gli altri programmi TCI (CAT e audio senza cavi virtuali)	خادم TCI لـ JTDX وWSJT-X improved وMSHV وبرامج TCI أخرى (CAT وصوت بلا كابلات افتراضية)
+Servono quando il router non apre le porte da solo (UPnP spento, doppio NAT, ripetitore o nodo mesh che risponde al posto del router): inoltra sul router principale queste due porte verso questo PC, stesso numero dentro e fuori, poi premi «Usa queste porte». 	تلزم حين لا يفتح الراوتر المنافذ بنفسه (UPnP معطّل، NAT مزدوج، مكرر أو عقدة mesh يرد بدل الراوتر): وجّه هذين المنفذين في الراوتر الرئيسي نحو هذا الحاسوب، بالرقم نفسه داخليًا وخارجيًا، ثم اضغط «استخدم هذه المنافذ». 
+Sessione con la radio interrotta, riapro…	انقطعت الجلسة مع الجهاز، جارٍ إعادة الفتح…
+Si attiva sul server. Da qui puoi salvare la pagina «Trova il server» da tenere sul telefono o su un altro PC.	يُفعَّل على الخادم. من هنا يمكنك حفظ صفحة «العثور على الخادم» لتكون على الهاتف أو حاسوب آخر.
+SICUREZZA DELLA 0.3.8\n- Broker cifrati: il collegamento ai broker usa TLS (broker.hivemq.com:8883, test.mosquitto.org:8886,\n  broker.emqx.io:8883) con il certificato verificato dalle autorità del sistema; se una rete o un PC vecchio non ci\n  riescono si torna da soli alla 1883. I programmi in chiaro e quelli cifrati si trovano lo stesso.\n- Segretezza futura: tra due programmi 0.3.8 ogni sessione ha chiavi effimere (ECDH P-256) oltre alla chiave\n  dell'abbinamento; chi la rubasse un giorno non potrebbe decifrare il traffico registrato prima. Con le versioni\n  precedenti resta l'handshake di prima.\n- Codici: oltre al blocco per indirizzo, dopo 30 codici sbagliati in 10 minuti da qualunque indirizzo abbinamenti\n  e accessi dal browser si sospendono per 15 minuti; i client già abbinati si collegano normalmente.	الأمان في 0.3.8\n- brokers مشفّرة: يستخدم الاتصال بـ brokers بروتوكول TLS ‏(broker.hivemq.com:8883، test.mosquitto.org:8886،\n  broker.emqx.io:8883) مع شهادة يتحقق منها مُصدرو النظام؛ إن لم تدعمه شبكة أو حاسوب قديم\n  يعود تلقائيًا إلى 1883. البرامج المشفّرة وغير المشفّرة تجد بعضها في كل الأحوال.\n- السرية الأمامية: بين برنامجين 0.3.8 لكل جلسة مفاتيح مؤقتة (ECDH P-256) إضافة إلى\n  مفتاح الاقتران؛ من يسرقه يومًا لا يستطيع فك تشفير حركة سُجّلت سابقًا. مع الإصدارات\n  الأقدم تبقى المصافحة السابقة.\n- الرموز: إضافة إلى الحظر حسب العنوان، يُحظر الاقتران والوصول من المتصفح لمدة 15 دقيقة بعد 30 رمزًا خاطئًا\n  خلال 10 دقائق من أي عنوان؛ العملاء المقترنون مسبقًا يتصلون كالمعتاد.
+SICUREZZA IN TRASMISSIONE	أمان الإرسال
+SICUREZZA IN TRASMISSIONE (SERVER)	أمان الإرسال (الخادم)
+SICUREZZA IN TRASMISSIONE (server, dalla 0.3.0)\nImpostazioni › Sicurezza in trasmissione (server), valgono per tutti i client:\n- Tempo massimo di una trasmissione (attivo, 180 s; da 30 a 600): allo scadere il PTT si toglie e resta tolto\n  finché non lo rilasci. 15 secondi prima la riga sotto il PTT diventa rossa.\n- Niente cambi di frequenza, modo, filtro, VFO B e split mentre la radio trasmette (attivo).\n- Precedenza a chi è alla radio (attiva, 3 minuti; da 1 a 30): se la radio trasmette senza che il programma l'abbia\n  comandata, o se si preme il PTT del programma sul server, il client non trasmette per quei minuti. Sul server un\n  clic sulla riga sotto il PTT toglie il blocco. Serve una radio che dica via CAT quando trasmette.\n- Solo ascolto: in Impostazioni › Abbinamento il server sceglie per ogni client «Può trasmettere» o no. Chi si\n  abbina con il codice fisso parte in solo ascolto (opzione attiva di serie).	أمان الإرسال (الخادم، منذ 0.3.0)\nالإعدادات › أمان الإرسال (الخادم)، يسري على كل العملاء:\n- الزمن الأقصى للإرسال (مفعّل، 180 ث؛ من 30 إلى 600): عند انتهائه يتحرر PTT ويبقى محررًا\n  حتى تحرره أنت. قبل 15 ثانية يصبح السطر تحت PTT أحمر.\n- لا تغييرات في التردد والنمط والمرشّح وVFO B وsplit أثناء إرسال الجهاز (مفعّل).\n- الأولوية لمن عند الجهاز (مفعّل، 3 دقائق؛ من 1 إلى 30): إن أرسل الجهاز دون أن يفعّله\n  البرنامج، أو ضُغط PTT البرنامج على الخادم، لا يرسل العميل تلك الدقائق. على الخادم\n  نقرة على السطر تحت PTT ترفع الحظر. يتطلب جهازًا يبلّغ عبر CAT حين يرسل.\n- استماع فقط: في الإعدادات › الاقتران يختار الخادم لكل عميل «يمكنه الإرسال» أو لا. من\n  يقترن بالرمز الثابت يبدأ في الاستماع فقط (خيار مفعّل افتراضيًا).
+simmetrico (porte 	متماثل (المنافذ 
+SINTONIA CON LA ROTELLA\nMouse su una cifra della QRG (VFO A o VFO B) e rotella: quella cifra sale o scende di uno, con riporto sulle\ncifre a sinistra (sulle centinaia di Hz un passo = 100 Hz, sui kHz = 1 kHz…). La radio riceve la frequenza\nmentre giri; il numero mostrato è quello scelto finché la radio non conferma.	الضبط بالعجلة\nالفأرة على خانة من التردد (VFO A أو VFO B) والعجلة: تزيد تلك الخانة أو تنقص واحدًا، مع الحمل إلى\nالخانات على اليسار (على مئات Hz خطوة = 100 Hz، على kHz = ‏1 kHz…). يتلقى الجهاز التردد\nأثناء الدوران؛ الرقم المعروض هو المختار حتى يؤكده الجهاز.
+SkyRoof chiara	SkyRoof فاتح
+SkyRoof classica	SkyRoof كلاسيكي
+SkyRoof fuoco	SkyRoof نار
+SkyRoof spettro	SkyRoof طيف
+SkyRoof verde	SkyRoof أخضر
+SkyRoof viola	SkyRoof بنفسجي
+Soglia	العتبة
+Soglie e attivazione: Impostazioni › Radio (server) › Protezione ROS. Ogni blocco è scritto in sessioni.log.	العتبات والتفعيل: الإعدادات › الجهاز (الخادم) › حماية SWR. كل حظر يُكتب في sessioni.log.
+solo ascolto	استماع فقط
+Sopra la soglia di avviso la barra del ROS lampeggia; sopra la soglia di blocco, per due letture di fila, il PTT si toglie, i messaggi e il CW si fermano e la trasmissione resta bloccata finché l'operatore non la sblocca dalla finestra che compare sul client (e qui).	فوق عتبة التحذير يومض شريط SWR؛ فوق عتبة الحظر يتحرر PTT لقراءتين متتاليتين، وتتوقف الرسائل وCW، ويبقى الإرسال محظورًا حتى يفك المشغّل الحظر في النافذة التي تظهر على العميل (وهنا).
+spento	معطّل
+spento (Impostazioni › Panadapter)	معطّل (الإعدادات › Panadapter)
+spento nelle Impostazioni	معطّل في الإعدادات
+SPLIT\nVFO B = VFO A + offset, da −50 a +50 kHz; passo 1 kHz in fonia, 0,1 kHz in CW.	SPLIT\nVFO B = VFO A + الإزاحة، من −50 إلى +50 kHz؛ خطوة 1 kHz في الصوت، 0.1 kHz في CW.
+SPLIT attivo · RX su VFO A, TX su VFO B	SPLIT مفعّل · RX على VFO A، ‏TX على VFO B
+Squelch vocale	squelch الصوت
+Squelch vocale in SSB, AM e FM: apre solo con la voce, non con portanti o scariche	squelch الصوت في SSB وAM وFM: يفتح فقط على الكلام، لا على الحوامل أو الضوضاء
+statistiche audio: pacchetti ricevuti 	إحصاءات الصوت: حزم مستقبَلة 
+Stato	الحالة
+stato sconosciuto	حالة غير معروفة
+STAZIONE	المحطة
+stessa porta per PTT e CW: CW su 	نفس المنفذ لـ PTT وCW: ‏CW على 
+Sto cercando il router: attendi qualche secondo.	البحث عن الراوتر: انتظر بضع ثوانٍ.
+STRUMENTI	المقاييس
+Strumento ALC	مقياس ALC
+Su di un passo	خطوة للأعلى
+Su Windows serve una coppia di porte virtuali com0com (per esempio COM10 e COM11): qui scegli una delle due, nel programma di log l'altra come porta del WinKeyer.	على Windows يلزم زوج منافذ com0com افتراضية (مثلًا COM10 وCOM11): اختر أحدهما هنا والآخر في برنامج السجل كمنفذ WinKeyer.
+Sul server (comune a tutti i client)	على الخادم (مشتركة بين كل العملاء)
+Tasti globali non disponibili senza X11 (Wayland)	الاختصارات العامة غير متاحة بلا X11 ‏(Wayland)
+Tasti globali non disponibili: 	الاختصارات العامة غير متاحة: 
+tasto CW manuale	مفتاح CW يدوي
+Tasto CW manuale: sul server imposta l'invio CW su una linea DTR o RTS	مفتاح CW يدوي: اضبط إرسال CW على الخادم على خط DTR أو RTS
+TASTO CW USB E MIDI	مفتاح CW عبر USB وMIDI
+TASTO CW USB E MIDI (client, dalla 0.3.6)\nImpostazioni › Tasto CW USB e MIDI. Modo tastiera (VBand, Vail e simili): Ctrl sinistro = punto, Ctrl destro =\nlinea. Manipolatore iambico modo A o B, oppure tasto verticale; velocità 5-60 WPM, scambio punto/linea, tono di\nascolto sul PC al pitch CW. MIDI (Vail in modo MIDI, TinyMIDI): Do = verticale, Do# = punto, Re = linea; Windows\ne Linux (gruppo «audio»), non sul Mac. Il manipolatore è sul client e manda i tempi del tasto al server, che li\nripete con il ritardo fisso del tasto CW. Nella pagina web: Impostazioni › Tasto CW (tastiera; MIDI con Chrome/Edge).	مفتاح CW عبر USB وMIDI (العميل، منذ 0.3.6)\nالإعدادات › مفتاح CW عبر USB وMIDI. وضع لوحة المفاتيح (VBand، Vail وما شابه): Ctrl الأيسر = نقطة، Ctrl الأيمن =\nشرطة. مفتاح iambic النمط A أو B، أو مفتاح مستقيم؛ السرعة 5-60 WPM، عكس النقطة/الشرطة، نغمة\nمراقبة على الحاسوب بنغمة CW. ‏MIDI (Vail في وضع MIDI، TinyMIDI): C = مستقيم، C# = نقطة، D = شرطة؛ Windows\nوLinux (المجموعة «audio»)، ليس على Mac. المفتاح على العميل ويرسل أزمنة الضغط إلى الخادم، الذي\nيكررها بالتأخير الثابت لمفتاح CW. في صفحة الويب: الإعدادات › مفتاح CW (لوحة المفاتيح؛ MIDI مع Chrome/Edge).
+Tasto MIDI (Vail in modo MIDI, TinyMIDI): nota Do = verticale, Do# = punto, Re = linea	مفتاح MIDI ‏(Vail في وضع MIDI، TinyMIDI): النوتة C = مستقيم، C# = نقطة، D = شرطة
+Tasto MIDI non disponibile: 	مفتاح MIDI غير متاح: 
+Tasto su linea DTR	الضغط على خط DTR
+Tasto su linea RTS	الضغط على خط RTS
+tasto su porta seriale	الضغط على المنفذ التسلسلي
+Tasto USB in modo tastiera (VBand, Vail): Ctrl sinistro = punto, Ctrl destro = linea	مفتاح USB في وضع لوحة المفاتيح (VBand، Vail): Ctrl الأيسر = نقطة، Ctrl الأيمن = شرطة
+Tasto verticale	مفتاح مستقيم
+Tavolozze di SkyRoof (VE3NEA) o quella originale; valgono anche per il panadapter.	لوحات SkyRoof ‏(VE3NEA) أو الأصلية؛ تسري أيضًا على panadapter.
+TCI (ExpertSDR, Thetis e altri SDR)	TCI ‏(ExpertSDR وThetis وأجهزة SDR أخرى)
+TCI non collegato	TCI غير متصل
+TCI · audio della radio	TCI · صوت الجهاز
+TCI · flusso IQ	TCI · تدفق IQ
+TCI: collegamento in corso	TCI: الاتصال
+Tempo massimo (da 30 a 600 s): conta le trasmissioni comandate dal programma (PTT, messaggi, tasto CW su linea seriale, programmi digitali); allo scadere il PTT si toglie e resta tolto finché l'operatore non lo rilascia. Precedenza: se la radio trasmette senza che il programma l'abbia comandata (microfono o PTT della radio), o se si preme il PTT di questo programma sul server, la trasmissione del client si blocca per i minuti scelti (da 1 a 30); funziona con le radio che dicono via CAT quando sono in trasmissione. Il blocco si toglie prima con un clic sulla riga sotto il PTT.	الزمن الأقصى (من 30 إلى 600 ث): يحسب الإرسالات التي فعّلها البرنامج (PTT، الرسائل، مفتاح CW على خط تسلسلي، البرامج الرقمية)؛ عند انتهائه يتحرر PTT ويبقى محررًا حتى يحرره المشغّل. الأولوية: إن أرسل الجهاز دون أن يفعّله البرنامج (ميكروفون الجهاز أو PTT الخاص به)، أو ضُغط PTT هذا البرنامج على الخادم، يُحظر إرسال العميل للدقائق المختارة (من 1 إلى 30)؛ يعمل مع الأجهزة التي تبلّغ عبر CAT حين ترسل. يُرفع الحظر مبكرًا بنقرة على السطر تحت PTT.
+Tempo massimo di trasmissione (	الزمن الأقصى للإرسال (
+Tempo massimo di trasmissione raggiunto: rilascia il PTT per trasmettere di nuovo.	بلغ الزمن الأقصى للإرسال: حرّر PTT لتعاود الإرسال.
+Tempo massimo di trasmissione, blocco dei cambi di frequenza in trasmissione, precedenza a chi è alla radio e solo ascolto si impostano sul server: valgono per tutti i client.	الزمن الأقصى للإرسال، وحظر تغيير التردد أثناء الإرسال، والأولوية لمن عند الجهاز، والاستماع فقط تُضبط على الخادم: تسري على كل العملاء.
+Tempo massimo di una trasmissione	الزمن الأقصى للإرسال
+tentativo 	محاولات 
+tenuta dello squelch	زمن إمساك squelch
+Testo da trasmettere	النص المُراد إرساله
+Togli accesso	سحب الوصول
+Togli dall'elenco	إزالة من القائمة
+Togli il mute da solo	إلغاء الكتم تلقائيًا
+Togli mute	إلغاء الكتم
+Toglie i blocchi del firewall di Windows per questo programma (anche quelli creati premendo «Annulla» alla prima richiesta di Windows) e consente le connessioni in arrivo su tutte le reti. Chiede la conferma di amministratore.	يزيل حظر جدار حماية Windows لهذا البرنامج (بما فيها الناتجة عن الضغط على «إلغاء» عند سؤال Windows الأول) ويسمح بالاتصالات الواردة على كل الشبكات. يطلب تأكيد المسؤول.
+Tolgo il blocco della trasmissione remota? Il client potrà trasmettere subito.	رفع حظر الإرسال عن بُعد؟ سيتمكن العميل من الإرسال فورًا.
+Tolgo l'accesso a «	أسحب الوصول من «
+Tolgo «	أزيل «
+Tono di ascolto qui (al pitch CW del programma)	نغمة المراقبة هنا (بنغمة CW للبرنامج)
+Trasmissione bloccata per ROS alto: testo CW non inviato	الإرسال محظور بسبب SWR مرتفع: لم يُرسل نص CW
+Trasmissione bloccata: ROS 	الإرسال محظور: SWR 
+trasmissione dalla radio	إرسال من الجهاز
+Trasmissione del client bloccata per 	إرسال العميل محظور لمدة 
+Trasmissione non permessa: 	الإرسال غير مسموح: 
+Trasmissione sbloccata.	فُك حظر الإرسال.
+Trasmissione sbloccata: controlla antenna e cavi prima di trasmettere	فُك حظر الإرسال: تحقق من الهوائي والكابلات قبل الإرسال
+Troppi codici sbagliati (	رموز خاطئة كثيرة جدًا (
+Troppi tentativi sbagliati: riprova tra qualche minuto.	محاولات خاطئة كثيرة جدًا: أعد المحاولة بعد بضع دقائق.
+Trovata su 	عُثر عليه على 
+Trovati 	عُثر عليه 
+trovato il router giusto con UPnP · IP esterno dichiarato: 	عُثر على الراوتر الصحيح بـ UPnP · IP خارجي معلن: 
+Trovato un cavo virtuale: funziona in semi-duplex (ricezione e trasmissione si alternano sullo stesso cavo).	عُثر على كابل افتراضي واحد: يعمل بنصف ازدواج (الاستقبال والإرسال يتناوبان على الكابل نفسه).
+TX e RX su VFO A	TX وRX على VFO A
+TX · audio inviato	TX · الصوت المرسَل
+TX · MESSAGGIO	TX · رسالة
+UDP bloccato o STUN non raggiungibile	UDP محظور أو STUN غير قابل للوصول
+ULTIMI QSO	آخر QSO
+Un client in solo ascolto non può cambiare la protezione ROS.	عميل الاستماع فقط لا يستطيع تغيير حماية SWR.
+Un client in solo ascolto non può chiedere lo scambio dei ruoli.	عميل الاستماع فقط لا يستطيع طلب تبديل الأدوار.
+Un client in solo ascolto non può sbloccare la trasmissione.	عميل الاستماع فقط لا يستطيع فك حظر الإرسال.
+UPnP attivo (	UPnP مفعّل (
+UPnP attivo sul router (	UPnP مفعّل في الراوتر (
+UPnP da un apparecchio della rete (	UPnP من جهاز على الشبكة (
+UPNP E LED\nAll'avvio (server e client) una finestra dice se il router ha UPnP attivo e, se manca, la causa probabile e cosa\nfare. Il LED «UPnP» in alto è verde lampeggiante finché il router risponde (controllo ogni 60 s), rosso se manca,\ngrigio durante la ricerca. Clic sul LED per riaprire la finestra.	UPNP والمؤشر\nعند البدء (الخادم والعميل) تعرض نافذة إن كان UPnP مفعّلًا في الراوتر، وإن غاب، السبب المحتمل وما\nيجب فعله. يومض مؤشر «UPnP» في الأعلى بالأخضر طالما يرد الراوتر (فحص كل 60 ث)، وبالأحمر إن غاب،\nوبالرمادي أثناء البحث. انقر المؤشر لإعادة فتح النافذة.
+UPnP era attivo ma il router ha smesso di rispondere.\n\n	كان UPnP مفعّلًا لكن الراوتر توقف عن الرد.\n\n
+UPnP non disponibile · 	UPnP غير متاح · 
+UPnP non disponibile: 	UPnP غير متاح: 
+UPnP non risponde: provo NAT-PMP	UPnP لا يرد: أجرّب NAT-PMP
+UPnP non trovato sul router (	لم يُعثر على UPnP في الراوتر (
+UPnP non trovato sul router: clic per i dettagli	لم يُعثر على UPnP في الراوتر: انقر للتفاصيل
+UPnP solo su un altro apparecchio della rete (	UPnP فقط في جهاز آخر على الشبكة (
+UPnP sul router: ricerca in corso	UPnP في الراوتر: جارٍ البحث
+UPnP: ricerca in corso	UPnP: جارٍ البحث
+UPnP: tentativo 	UPnP: محاولة 
+Usa programmi digitali (WSJT-X, JTDX, JS8Call, fldigi…) con questo client	استخدم البرامج الرقمية (WSJT-X، JTDX، JS8Call، fldigi…) مع هذا العميل
+Usa queste porte	استخدم هذه المنافذ
+Usa un rigctld esterno già avviato	استخدم rigctld خارجيًا يعمل مسبقًا
+Uscita: verso l'ingresso TX della radio	الخرج: نحو دخل TX للجهاز
+Utente	المستخدم
+utente	المستخدم
+Vai	اذهب
+Variabili: {MYCALL} mio nominativo · {CALL} corrispondente · {NR} numero progressivo · {RST} rapporto. Prova = ascolto in sidetone locale, senza trasmettere. In trasmissione il testo è inviato con il keyer interno della radio (send_morse).	المتغيرات: {MYCALL} ندائي · {CALL} المراسل · {NR} الرقم التسلسلي · {RST} التقرير. تجربة = استمع بنغمة مراقبة محلية، دون إرسال. عند الإرسال يُرسَل النص بمفتاح الجهاز الإلكتروني المدمج (send_morse).
+Velocità	السرعة
+velocità	السرعة
+Velocità RX	سرعة RX
+Velocità TX	سرعة TX
+Verde	أخضر
+verde	أخضر
+verifico IPv4 / IPv6…	التحقق من IPv4 / IPv6…
+versione non supportata	إصدار غير مدعوم
+VERSIONI COMPATIBILI\nServer e client devono avere versioni dello stesso «protocollo». La versione di questo PC è nella finestra «Informazioni e licenze».\n  Versioni          Protocollo   Compatibili con\n  0.1.0 – 0.1.3     1            solo 0.1.x\n  0.2.0 – 0.2.8     2            tutte le 0.2.x\n  0.3.0 - 0.6.0     3            solo 0.3.x (numero a 10 cifre, codice fisso, più client, sicurezza TX, panadapter; 0.3.1 browser;\n                                 0.3.2 aggiornamenti automatici)\nDentro la serie 0.2 alcune funzioni servono su tutti e due i PC:\n  scelta delle schede audio del server dal client ......... 0.2.1 o successiva\n  server senza UPnP e collegamento sulla rete locale ...... 0.2.2 o successiva\n  scambio della versione e controllo automatico ........... 0.2.3 o successiva\n  porte in uscita del client comunicate al server ......... 0.2.4 o successiva\n  protezione ROS (avviso e blocco della trasmissione) ..... 0.2.4 o successiva\n  CAT e audio del server via TCI ......................... 0.2.5 sul server\n  ciclo delle porte anche nell'abbinamento ............... 0.2.7 su entrambi i PC\n  numero a 10 cifre ed elenco dei server sul client ....... 0.3.0 su entrambi i PC\n  più client sul server e codice fisso del server ......... 0.3.0 su entrambi i PC\n  sicurezza in trasmissione, comandi radio, panadapter .... 0.3.0 su entrambi i PC\n  accesso dal browser (pagina web HTTPS) .................. 0.3.1 sul server\n  aggiornamenti automatici ............................... 0.3.2 su ciascun PC (ognuno si aggiorna per sé)\nDalla 0.2.3 i due PC si scambiano la versione (sul broker MQTT durante l'abbinamento e all'inizio di ogni\ncollegamento). Se il protocollo è diverso l'abbinamento si ferma e compare una finestra; se l'altro PC è\npiù vecchio compare un avviso. La versione dell'altro PC si vede nella riga della sua rete.	الإصدارات المتوافقة\nيجب أن يكون للخادم والعميل إصدارات من «البروتوكول» نفسه. إصدار هذا الحاسوب في نافذة «حول والتراخيص».\n  الإصدارات         البروتوكول   متوافق مع\n  0.1.0 – 0.1.3     1            0.1.x فقط\n  0.2.0 – 0.2.8     2            كل 0.2.x\n  0.3.0 - 0.6.0     3            0.3.x فقط (رقم من 10 خانات، رمز ثابت، عملاء متعددون، أمان الإرسال، panadapter؛ 0.3.1 المتصفح؛\n                                 0.3.2 التحديثات التلقائية)\nضمن سلسلة 0.2 تلزم بعض الميزات على الحاسوبين:\n  اختيار بطاقات صوت الخادم من العميل ..... 0.2.1 أو أحدث\n  خادم بلا UPnP واتصال على الشبكة المحلية  0.2.2 أو أحدث\n  تبادل الإصدارات والفحص التلقائي ........ 0.2.3 أو أحدث\n  منافذ العميل الصادرة معلنة للخادم ...... 0.2.4 أو أحدث\n  حماية SWR (تحذير وحظر الإرسال) ......... 0.2.4 أو أحدث\n  CAT وصوت الخادم عبر TCI ................ 0.2.5 على الخادم\n  دورة المنافذ أيضًا عند الاقتران ......... 0.2.7 على الحاسوبين\n  رقم من 10 خانات وقائمة خوادم لدى العميل  0.3.0 على الحاسوبين\n  عملاء متعددون على الخادم ورمز ثابت ..... 0.3.0 على الحاسوبين\n  أمان الإرسال، أوامر الجهاز، panadapter .. 0.3.0 على الحاسوبين\n  الوصول من المتصفح (صفحة ويب HTTPS) ...... 0.3.1 على الخادم\n  التحديثات التلقائية .................... 0.3.2 على كل حاسوب (كلٌّ يحدّث نفسه)\nمنذ 0.2.3 يتبادل الحاسوبان إصداريهما (عبر MQTT broker عند الاقتران وفي بداية كل\nاتصال). إن اختلف البروتوكول يتوقف الاقتران وتظهر نافذة؛ إن كان الحاسوب الآخر\nأقدم يظهر تحذير. إصدار الحاسوب الآخر ظاهر في سطر الشبكة الخاص به.
+Versioni non compatibili	الإصدارات غير متوافقة
+verso il programma: 	نحو البرنامج: 
+Viola	بنفسجي
+viola	بنفسجي
+virtuale	افتراضي
+VOICE KEYER · 8 messaggi WAV	مفتاح الصوت · 8 رسائل WAV
+Vol. ingr.	مستوى الدخل
+Vol. usc.	مستوى الخرج
+VOX (nessun comando)	VOX (بلا أمر)
+VOX (si accende solo con il pulsante «VOX» accanto al PTT del client, ed è spento a ogni avvio): soglia in dBFS sul microfono (più bassa = più sensibile, di solito tra -40 e -25) e tenuta in millisecondi dopo l'ultima parola. Serve la cuffia: con l'altoparlante il VOX si accenderebbe con l'audio della radio (il programma prova a riconoscerlo e lo ignora). Opus: banda dell'audio compresso in ciascun verso; 16 kbit/s va bene quasi sempre, 8 kbit/s per il telefono in giro, 24-32 per la musica dei net.	VOX (يُفعَّل فقط بزر «VOX» بجانب PTT العميل ويكون معطّلًا عند كل تشغيل): العتبة بـ dBFS على الميكروفون (الأقل = أكثر حساسية، عادةً بين -40 و-25) وزمن الإمساك بالميلي ثانية بعد آخر كلمة. تلزم سماعات الرأس: مع السماعة سيعمل VOX على صوت الجهاز (يحاول البرنامج التعرف عليه وتجاهله). Opus: عرض نطاق الصوت المضغوط في كل اتجاه؛ 16 kbit/s تكفي في الغالب، 8 kbit/s للهاتف أثناء التنقل، 24-32 للموسيقى في الجولات.
+VOX, SQUELCH VOCALE E REGISTRAZIONE	VOX وSQUELCH الصوت والتسجيل
+VOX: soglia	VOX: العتبة
+Vuoi chiedere al peer di invertire i ruoli? Il server diventerà client e viceversa.	طلب تبديل الأدوار من المراسل؟ يصبح الخادم عميلًا والعكس.
+WEB porta 	منفذ الويب 
+Windows nega l'accesso al microfono: sbloccalo in Impostazioni › Privacy › Microfono sul server.	يرفض Windows الوصول إلى الميكروفون: اسمح به على الخادم في الإعدادات › الخصوصية › الميكروفون.
+WinKeyer non avviato: 	لم يبدأ WinKeyer: 
+WINKEYER PER I PROGRAMMI DI LOG (CLIENT)	WINKEYER لبرامج السجل (العميل)
+WinKeyer per i programmi di log (N1MM, DXLog, TR4W, Win-Test, QLog…): il CW che mandano parte dalla radio	WinKeyer لبرامج السجل (N1MM، DXLog، TR4W، Win-Test، QLog…): يخرج CW الذي ترسله من الجهاز
+«Aggiorna adesso» la installa e riavvia il programma.	«حدّث الآن» يثبّته ويعيد تشغيل البرنامج.
+«Porta al pitch» sposta il VFO A perché questo segnale cada sul pitch del decodificatore principale.	«إلى النغمة» ينقل VFO A لتقع هذه الإشارة على نغمة المفكك الرئيسي.
+«virtuale» crea una porta seriale finta: nel programma di log indica come porta del WinKeyer il percorso «winkeyer» nella cartella delle impostazioni (	«افتراضي» ينشئ منفذًا تسلسليًا محاكى: في برنامج السجل حدّد كمنفذ WinKeyer المسار «winkeyer» في مجلد الإعدادات (
+»  · Esc interrompe	»  · Esc يقاطع
+» dall'elenco e cancello la sua chiave? Per usarlo di nuovo servirà un nuovo numero di abbinamento.	» من القائمة وحذف مفتاحه؟ لاستخدامه مجددًا يلزم رقم اقتران جديد.
+» e come PTT «CAT». Non serve la porta seriale. La password resta cifrata su questo PC.	» وكـ PTT «CAT». المنفذ التسلسلي غير لازم. تبقى كلمة المرور مشفّرة على هذا الحاسوب.
+» e mi collego a «	» والاتصال بـ «
+» non si legge: abbinalo di nuovo.	» غير مقروء: أعد الاقتران.
+», uscita «	»، الخرج «
+»? Cancello la sua chiave: non potrà più collegarsi	»؟ أحذف مفتاحه: لن يتمكن من الاتصال بعد الآن
+È disponibile IP-TRX-CTRL 	متاح: IP-TRX-CTRL 
+■ Ferma	■ إيقاف
+▶ inviato · ◀ ricevuto	▶ أُرسل · ◀ استُقبل
+● Registra	● تسجيل
+Lingua dell'interfaccia. Le scritte non ancora tradotte si vedono in inglese (in italiano per l'inglese). Cambia al riavvio del programma.	لغة الواجهة. النصوص غير المترجمة بعد تُعرض بالإنجليزية. يسري التغيير عند إعادة تشغيل البرنامج.
+Ingr.	الدخل
+Porta 	المنفذ 
+Motivo: 	السبب: 
+Stato: 	الحالة: 
+Nominativo: 	النداء: 
+Memoria: 	الذاكرة: 

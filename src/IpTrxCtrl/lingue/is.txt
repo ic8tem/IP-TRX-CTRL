@@ -1,0 +1,1133 @@
+# IP-TRX-CTRL - Íslenska (is) translation of the user interface. UTF-8. Same method as YA-NEC.
+# One entry per line: <Italian key><TAB><translation>. Keys are listed in chiavi.txt (same folder).
+# In both columns the two characters \n mean a line break. Keep the placeholders {MYCALL}, {CALL}, {NR}, {RST}.
+# Keys that start or end with a space or punctuation are pieces of longer sentences: keep those spaces.
+# Lines starting with # are comments. Missing entries are shown in English.
+\n\nIn alternativa: attivare UPnP sul router principale, mettere in DMZ il PC 	\n\nAð öðrum kosti: kveiktu á UPnP í aðalbeininum, settu þessa tölvu í DMZ 
+\n\nPorte da aprire sul router principale verso questo PC (	\n\nGáttir sem á að áframsenda í aðalbeininum til þessarar tölvu (
+\n\nQueste porte cambiano a ogni avvio: per inoltrarle a mano scegline due fisse in Impostazioni › PORTE APERTE SUL ROUTER.	\n\nÞessar gáttir breytast við hverja ræsingu: til að áframsenda þær handvirkt skaltu velja tvær fastar í Stillingum › GÁTTIR OPNAÐAR Í BEININUM.
+\n\nSono le porte che hai scelto: controlla che l'inoltro sul router punti a questo PC.	\n\nÞetta eru gáttirnar sem þú valdir: athugaðu að áframsendingin í beininum vísi á þessa tölvu.
+\nIP pubblico 	\nOpinber IP 
+\nRete di questo PC: 	\nNet þessarar tölvu: 
+  (si gestisce nelle Impostazioni)	  (stjórnað í Stillingum)
+  HELLO cifrato	  dulkóðað HELLO
+  · in coda: 	  · í biðröð: 
+ (aperte anche con UPnP)	 (einnig opnuð með UPnP)
+ (atteso: il server ha verificato che da internet non si entra)	 (búist við: þjónninn athugaði að enginn kemst inn af netinu)
+ (funziona con DMZ, inoltro manuale sul router o sulla stessa rete locale)	 (virkar með DMZ, handvirkri áframsendingu í beininum eða á sama staðarneti)
+ (inoltro manuale sul router)	 (handvirk áframsending í beininum)
+ (molti router non permettono di rientrare dal proprio IP pubblico)	 (margir beinar leyfa ekki að koma aftur inn um eigin opinbera IP)
+ (normale se questo PC non è sulla rete di casa del server)	 (eðlilegt ef þessi tölva er ekki á heimaneti þjónsins)
+ (pedale / tasto) non apribile: 	 (pedali / lykill) er ekki hægt að opna: 
+ (porta del PC 	 (gátt tölvunnar 
+ (prima 	 (fyrir 
+ (protocollo 	 (samskiptaregla 
+ (questa è la 	 (það er 
+ (serve DMZ o inoltro manuale)	 (þarf DMZ eða handvirka áframsendingu)
+ (soglia di blocco 	 (lokunarmörk 
+ (sorgente 	 (uppruni 
+ (spesso è l'IP condiviso dell'operatore, CGNAT).	 (oft sameiginleg IP þjónustuaðila, CGNAT).
+ (tentativo 	 (tilraun 
+ (una porta nuova per lato a ogni giro)…	 (ný gátt hvoru megin í hverri umferð)…
+ (vale in rete locale, con DMZ o inoltro manuale)	 (gildir á staðarneti, með DMZ eða handvirkri áframsendingu)
+ (vale in rete locale, con DMZ o inoltro manuale; da fuori serve il collegamento inverso)	 (gildir á staðarneti, með DMZ eða handvirkri áframsendingu; utan frá þarf öfuga tengingu)
+ aperta sul router	 opin í beininum
+ aperta sul router con 	 opin í beininum með 
+ aperta sul router verso la porta 	 opin í beininum að gátt 
+ broker ok	 miðlari í lagi
+ broker. Impronta del certificato: 	 miðlari. Fingrafar skírteinis: 
+ caratteri, come nel menu della radio (Icom Network User 16, Kenwood KNS 32).	 stafir, eins og í valmynd stöðvarinnar (Icom Network User 16, Kenwood KNS 32).
+ CAT tramite rigctld con il modello Hamlib scelto sopra (vuoto: quello della radio riconosciuta). Salva, riapri le Impostazioni e come scheda audio del server scegli «	 CAT um rigctld með Hamlib-gerðinni sem valin er hér að ofan (autt: sú sem greindist). Vistaðu, opnaðu Stillingar aftur og veldu sem hljóðkort þjónsins «
+ cavi virtuali: usa un cavo per direzione.	 sýndarkaplar: notaðu einn kapal í hvora átt.
+ chiede di invertire i ruoli. Accetti?	 biður um að skipta um hlutverk. Samþykkirðu?
+ chiusa sul router	 lokuð í beininum
+ cifre, o 	 tölustafir, eða 
+ client abbinati	 paraðir biðlarar
+ collegato	 tengt
+ collegato con TLS (certificato verificato)	 tengt með TLS (skírteini staðfest)
+ collegato, attendo lo stato della radio	 tengt, bíð eftir stöðu stöðvarinnar
+ con 	 með 
+ con il protocollo UDP di WSJT-X (GridTracker, JTAlert, Log4OM, N1MM…). Si cambia in Impostazioni › REGISTRO DEI QSO.	 með UDP-samskiptareglu WSJT-X (GridTracker, JTAlert, Log4OM, N1MM…). Breytt í Stillingum › QSO-DAGBÓK.
+ con passo 	 með skrefi 
+ dal server (sparisce per tutti i client)?	 frá þjóninum (hverfur fyrir alla biðlara)?
+ del client	 biðlarans
+ del PC	 tölvunnar
+ del server precedente, salto	 fyrri þjónsins, sleppi
+ diverso da quello visto da internet: CGNAT o doppio NAT	 önnur en sú sem sést af netinu: CGNAT eða tvöfalt NAT
+ e altri 	 og aðrir 
+ e fermato messaggi WAV e CW: la radio non trasmette finché non sblocchi.\n\n	 og stöðvaði WAV-skilaboð og CW: stöðin sendir ekki fyrr en þú aflæsir.\n\n
+ e viene scollegato subito	 og aftengist strax
+ giri né il server né il client hanno aperto una porta raggiungibile	 umferðum hefur hvorki þjónninn né biðlarinn opnað gátt sem næst í
+ Hz, ricampionato a 	 Hz, endursýnt í 
+ Il CAT passa da rigctld con il modello Hamlib della radio (scelto qui o riconosciuto dall'indirizzo CI-V), l'audio della radio arriva al microfono e all'altoparlante di questo PC, PTT e CW via CAT, panadapter dallo scopio della radio. La password resta cifrata su questo PC.	 CAT fer um rigctld með Hamlib-gerð stöðvarinnar (valin hér eða greind út frá CI-V-vistfanginu), hljóð stöðvarinnar kemur í hljóðnema og hátalara þessarar tölvu, PTT og CW um CAT, panadapter frá skjá stöðvarinnar. Lykilorðið helst dulkóðað á þessari tölvu.
+ in 10 minuti, ultimo: 	 á 10 mínútum, síðast: 
+ in rete (	 á netinu (
+ in uso	 í notkun
+ kHz (torna all'ultima frequenza usata sulla banda)	 kHz (fer aftur á síðustu tíðni sem notuð var á bandinu)
+ NON aperta sul router	 EKKI opin í beininum
+ non apribile o chiusa: 	 er ekki hægt að opna eða er lokuð: 
+ non apribile: 	 er ekki hægt að opna: 
+ non raggiungibile da internet: provo la successiva	 næst ekki af netinu: ég reyni þá næstu
+ non raggiungibile: 	 næst ekki: 
+ non riuscita: 	 mistókst: 
+ non riuscito: 	 mistókst: 
+ non è raggiungibile da internet; la tengo per la rete locale	 næst ekki af netinu; ég held henni fyrir staðarnetið
+ occupata (	 upptekin (
+ per il codice fisso del server.	 í fastan kóða þjónsins.
+ perso dopo 12 tentativi	 tapaðist eftir 12 tilraunir
+ programma/i collegato/i	 forrit tengd
+ pronta	 tilbúið
+ QSO. Il file ADIF va bene per LoTW (TQSL), QRZ, Club Log e gli altri programmi di log.	 QSO. ADIF-skráin hentar fyrir LoTW (TQSL), QRZ, Club Log og önnur dagbókarforrit.
+ Ricorda di aggiornare anche l'altro PC.	 Mundu líka að uppfæra hina tölvuna.
+ rifiutata dal router (	 hafnað af beininum (
+ s): ho tolto il PTT. Rilascialo e premilo di nuovo per trasmettere ancora.	 s): ég sleppti PTT. Slepptu og ýttu aftur til að senda aftur.
+ sulla porta del CAT: lo comanda rigctld	 á CAT-gáttinni: rigctld stjórnar henni
+ tasti già usati da altri programmi	 lyklar þegar í notkun hjá öðrum forritum
+ tasti non registrati	 lyklar ekki skráðir
+ TCP (controllo)	 TCP (stjórnun)
+ TCP (controllo)\n• 	 TCP (stjórnun)\n• 
+ TCP e UDP (audio)	 TCP og UDP (hljóð)
+ tentativi	 tilraunir
+ usa la 	 notar 
+ usa la versione 	 notar útgáfu 
+ usa una versione precedente alla 0.2.3: funziona, ma non dice la sua versione. 	 notar útgáfu eldri en 0.2.3: hún virkar en gefur ekki upp útgáfu sína. 
+ · abbinato il 	 · paraði hana 
+ · aperte con PCP	 · opnuð með PCP
+ · ascoltano 	 · hlustandi: 
+ · audio cifrato AES-256	 · AES-256 dulkóðað hljóð
+ · audio LPCM 16 bit a 	 · LPCM-hljóð 16 bita á 
+ · client del server di 	 · biðlari að þjóninum hjá 
+ · client diretto alla radio 	 · beinn biðlari að stöðinni 
+ · Codice di accesso: 	 · Lykilorð: 
+ · coincide	 · passa
+ · COLLEGAMENTO DIRETTO	 · BEIN TENGING
+ · collegamento diretto	 · bein tenging
+ · collegamento inverso sulla porta 	 · öfug tenging á gátt 
+ · collegamento inverso sulle porte del client 	 · öfug tenging á gáttum biðlarans 
+ · COLLEGATO ORA	 · TENGT NÚNA
+ · compatibili	 · samhæfar
+ · controllato ogni 60 s	 · athugað á 60 s fresti
+ · da internet NON raggiungibili: controlla l'inoltro sul router verso 	 · næst EKKI af netinu: athugaðu áframsendinguna í beininum til 
+ · dal programma: 	 · frá forritinu: 
+ · dalla sua rete escono solo le porte 	 · af neti þess fara aðeins þessar gáttir út: 
+ · Esc interrompe	 · Esc stöðvar
+ · frequenze RX 	 · RX-tíðnir 
+ · in ascolto: 	 · hlustar á: 
+ · IN USO	 · Í NOTKUN
+ · indirizzo 	 · vistfang 
+ · IP esterno 	 · ytri IP 
+ · IP esterno dichiarato dal router: 	 · ytri IP gefin upp af beininum: 
+ · la sua rete fa uscire solo le porte 	 · net þess hleypir aðeins þessum gáttum út: 
+ · le comunico al broker MQTT	 · ég tilkynni þær MQTT-miðlaranum
+ · massimo 	 · mest 
+ · modello non riconosciuto	 · gerð ekki greind
+ · NON coincide con quello del router: probabile CGNAT o doppio NAT	 · passar EKKI við beininn: líklega CGNAT eða tvöfalt NAT
+ · offset: passo 	 · hliðrun: skref 
+ · PCP non riuscito: firewall IPv6 da aprire a mano	 · PCP mistókst: opna þarf IPv6-eldvegginn handvirkt
+ · porte 	 · gáttir 
+ · porte NON raggiungibili da internet	 · gáttir sem nást EKKI af netinu
+ · profilo 	 · snið 
+ · QSO iniziato alle 	 · QSO hafið kl. 
+ · raggiungibili da internet	 · næst af netinu
+ · rete locale 	 · staðarnet 
+ · server: la radio è collegata qui · audio cifrato AES-256	 · þjónn: stöðin er tengd hér · AES-256 dulkóðað hljóð
+ · SOLO ASCOLTO	 · AÐEINS HLUSTUN
+ · tu sei in solo ascolto	 · þú hlustar aðeins
+ · uguale a quello del server: siete sulla stessa rete, provo prima la rete locale	 · sama og þjónsins: þið eruð á sama neti, ég reyni staðarnetið fyrst
+ · ultimo uso 	 · síðast notað 
+ · verifica da internet: 	 · prófun af netinu: 
+ · versione 	 · útgáfa 
+ è aperta sul router ma non è raggiungibile da internet: la chiudo e ne provo un'altra (	 er opin í beininum en næst ekki af netinu: ég loka henni og reyni aðra (
+ è chiusa)	 er lokuð)
+ è pronta: si installa da sola e il programma si riavvia appena finisce la sessione.	 er tilbúin: hún setur sig upp sjálf og forritið endurræsist um leið og lotunni lýkur.
+ è raggiungibile da internet	 næst af netinu
+ è raggiungibile: ora è la porta di controllo del server (la 	 næst: hún er nú stjórnunargátt þjónsins (hún 
+ → il PC server scarta le connessioni: quasi certamente il firewall di Windows sul server (Impostazioni › Rete › «Consenti nel firewall»)	 → tölva þjónsins hafnar tengingum: nær örugglega Windows-eldveggurinn á þjóninum (Stillingar › Net › «Leyfa í eldveggnum»)
+(file assente)\n	(skrá vantar)\n
+(nessuna radio)	(engin stöð)
+(nessuna)	(ekkert)
+(non leggibile: 	(ólesanlegt: 
+(protezione disattivata 	(vörn óvirk 
+(stessa porta del CAT)	(sama gátt og CAT)
+(stessa porta del PTT)	(sama gátt og PTT)
+(… solo l'ultima parte: 	(… aðeins síðasti hluti: 
+) al tentativo 	) í tilraun 
+) non è scrivibile con il tuo utente: installa la versione nuova a mano	) er ekki skrifanleg fyrir notandann þinn: settu nýju útgáfuna upp handvirkt
+) · Ctrl+Alt+F1..F8 da altri programmi · Esc interrompe	) · Ctrl+Alt+F1..F8 úr öðrum forritum · Esc stöðvar
+) · IP esterno 	) · ytri IP 
+) · le comunico al broker MQTT	) · ég tilkynni þær MQTT-miðlaranum
+) · senza server	) · án þjóns
+), non dal router principale: non lo considero	), ekki frá aðalbeininum: ég hunsa hana
+), non il router che porta a internet: le porte aperte lì non arrivano da fuori. Cerco un altro router UPnP…	), ekki beinirinn að netinu: gáttir opnaðar þar komast ekki inn utan frá. Ég leita að öðrum UPnP-beini…
+), non sul router principale	), ekki í aðalbeininum
+), questo PC la 	), þessi tölva 
+): abbinamenti e accessi dal browser sospesi per 15 minuti. I client già abbinati si collegano normalmente.	): pörun og aðgangur um vafra lokaður í 15 mínútur. Þegar paraðir biðlarar tengjast eins og venjulega.
+): chiudi ARCP-890 o un altro programma KNS; il CAT funziona, l'audio no	): lokaðu ARCP-890 eða öðru KNS-forriti; CAT virkar, hljóðið ekki
+): chiudi l'altro programma TCI o cambia porta	): lokaðu hinu TCI-forritinu eða skiptu um gátt
+): chiudi l'altro rigctld o cambia porta	): lokaðu hinu rigctld eða skiptu um gátt
+): la trasmissione remota è bloccata per 	): fjarsending er lokuð í 
+): le chiedo al router come porte esterne	): ég bið beininn um þær sem ytri gáttir
+): nessuna risposta	): ekkert svar
+): restano quelle di prima.	): fyrri haldast.
+): se è una VPN, spegnila e riavvia il programma.	): ef þetta er VPN, slökktu á því og endurræstu forritið.
+): visto come 	): séð sem 
+, audio TCP e UDP 	, hljóð TCP og UDP 
+, audio TCP/UDP 	, hljóð TCP/UDP 
+, audio UDP 	, hljóð UDP 
+, da −50 a +50 kHz, rotella del mouse = un passo	, frá −50 til +50 kHz, músarhjól = eitt skref
+, di altre sessioni 	, úr öðrum lotum 
+, doppioni 	, tvítekningar 
+, identificativo 	, auðkenni 
+, in ritardo 	, seinkaðir 
+, internet non raggiungibile)	, netið næst ekki)
+, inviati 	, sent 
+, oppure attivare UPnP sul router del client (allora apre le porte il client).\n\nDalla stessa rete locale il collegamento funziona comunque.	, eða kveiktu á UPnP í beini biðlarans (þá opnar biðlarinn gáttirnar).\n\nAf sama staðarneti virkar tengingin samt.
+, pronto 	, tilbúið 
+, PTT spostato su 	, PTT flutt á 
+, verso questo PC 	, til þessarar tölvu 
+. Attiva l'UPnP sul router principale (di solito 192.168.1.1 o 192.168.0.1), oppure scegli due porte in Impostazioni › PORTE APERTE SUL ROUTER e inoltrale a mano	. Kveiktu á UPnP í aðalbeininum (venjulega 192.168.1.1 eða 192.168.0.1), eða veldu tvær gáttir í Stillingum › GÁTTIR OPNAÐAR Í BEININUM og áframsendu þær handvirkt
+. Clic sulla barra del ROS per sbloccare.	. Smelltu á SWR-stikuna til að aflæsa.
+. Indirizzi: 	. Vistföng: 
+. Per farlo rientrare servirà un nuovo abbinamento.	. Til að hleypa honum aftur inn þarf nýja pörun.
+. Pubblicati su 	. Gefin út 
+. Quando si scollega, il primo che si ricollega prende la radio.	. Þegar hann aftengist tekur sá fyrsti sem tengist aftur við stöðinni.
+. Riprovo da solo tra 30 secondi.	. Ég reyni sjálfur aftur eftir 30 sekúndur.
+. Riprovo più tardi, oppure scaricalo dalla pagina.	. Ég reyni aftur síðar, eða sæktu hana af síðunni.
+. Scaricala dalla pagina delle release.	. Sæktu hana af útgáfusíðunni.
+. Tabella delle versioni compatibili: Aiuto › Versioni compatibili.	. Tafla yfir samhæfar útgáfur: Hjálp › Samhæfar útgáfur.
+/2 senza risposta, riprovo	/2 án svars, reyni aftur
+/3: router non trovato (	/3: beinirinn fannst ekki (
+0,1 kHz in CW	0,1 kHz í CW
+0.2.2 o precedente	0.2.2 eða eldri
+1 kHz in fonia	1 kHz í tali
+: aggiunto ai candidati	: bætt við umsækjendur
+: avvio…	: ræsir…
+: c'è un operatore alla radio. Clic qui per togliere il blocco.	: það er stjórnandi við stöðina. Smelltu hér til að aflétta lokuninni.
+: chiusura non riuscita (	: lokun mistókst (
+: doppio NAT (davanti c'è un altro router)	: tvöfalt NAT (annar beinir er fyrir framan)
+: funziona, ma mancano alcune funzioni nuove. Conviene aggiornarlo alla 	: virkar en sumar nýjar aðgerðir vantar. Best er að uppfæra í 
+: già usata da un altro programma di questo PC, torno alle porte automatiche	: þegar í notkun hjá öðru forriti á þessari tölvu, fer aftur í sjálfvirkar gáttir
+: il programma può aprire da solo le porte. IP esterno dichiarato dal router: 	: forritið getur sjálft opnað gáttirnar. Ytri IP gefin upp af beininum: 
+: il router non apre porte, uso la porta del PC 	: beinirinn opnar ekki gáttir, ég nota gátt tölvunnar 
+: il router non risponde	: beinirinn svarar ekki
+: il router rifiuta tutte le porte	: beinirinn hafnar öllum gáttum
+: IP condiviso dell'operatore (CGNAT)	: sameiginleg IP þjónustuaðila (CGNAT)
+: la porta 	: gátt 
+: macro vuota (usa il pulsante Macro…)	: tómt fjölvi (notaðu hnappinn Fjölvi…)
+: nessun dato della cascata (controlla porta, velocità, indirizzo e che la porta sia impostata come CI-V)	: engin fossgögn (athugaðu gátt, hraða, vistfang og að gáttin sé stillt sem CI-V)
+: nessun dato della cascata, la riaccendo	: engin fossgögn, ég kveiki aftur
+: nessun file assegnato (usa il pulsante File WAV…)	: engin skrá úthlutuð (notaðu hnappinn WAV-skrár…)
+: nessun router UPnP, porta non aperta	: enginn UPnP-beinir, gáttin ekki opnuð
+: nessuna in questo momento. Scegli due porte qui sopra (per esempio 47001 e 47002) e inoltrale sul router verso 	: engin í augnablikinu. Veldu tvær gáttir hér að ofan (til dæmis 47001 og 47002) og áframsendu þær í beininum til 
+: nessuna porta aperta dopo 	: engin gátt opnuð eftir 
+: nome non risolto	: nafnið fannst ekki
+: non disponibile con questa radio (o non ancora letto)	: ekki í boði með þessari stöð (eða ekki lesið enn)
+: panadapter in rete non ancora disponibile	: net-panadapter ekki í boði enn
+: porta 	: gátt 
+: porta esterna 	: ytri gátt 
+: porta TCP 	: TCP-gátt 
+: porta UDP 	: UDP-gátt 
+: propongo le mie porte	: ég legg til mínar gáttir
+: provo con 	: ég reyni 
+: provo una sola porta (le altre sarebbero bloccate allo stesso modo)	: ég reyni aðeins eina gátt (hinar yrðu lokaðar á sama hátt)
+: riconosciuta come 	: greind sem 
+: rilascia il PTT e riprova.	: slepptu PTT og reyndu aftur.
+: ripetitore o nodo mesh in modo router, decoder, router in cascata), 	: endurvarpi eða mesh-hnútur í beinisham, afkóðari, beinar í röð), 
+: ripetitore, nodo mesh, decoder o router in cascata), quindi le porte non sono state aperte sul router giusto.	: endurvarpi, mesh-hnútur, afkóðari eða beinir í röð), svo gáttirnar voru ekki opnaðar í rétta beininum.
+: riprovo le porte	: ég reyni gáttirnar aftur
+: router senza UPnP, provo la porta locale 	: beinir án UPnP, ég reyni staðbundnu gáttina 
+: router senza UPnP, uso la porta del PC 	: beinir án UPnP, ég nota gátt tölvunnar 
+: se il client non entra, si passa al ciclo delle porte con il collegamento inverso	: ef biðlarinn kemst ekki inn er haldið áfram með gáttahringinn með öfugri tengingu
+: serve UPnP, DMZ o un inoltro manuale sul router di questo PC, oppure i due PC sulla stessa rete	: þarf UPnP, DMZ eða handvirka áframsendingu í beini þessarar tölvu, eða báðar tölvurnar á sama neti
+: stesso indirizzo 	: sama vistfang 
+; le porte IPv6 vanno aperte a mano nel router (firewall IPv6)	; IPv6-gáttir þarf að opna handvirkt í beininum (IPv6-eldveggur)
+a cono (mappatura stabile)	keila (stöðug úthlutun)
+Abbina	Para
+Abbina un altro server	Para annan þjón
+Abbina un altro server; quelli già abbinati restano nell'elenco	Para annan þjón; þeir sem þegar eru paraðir haldast á listanum
+Abbina un nuovo client	Para nýjan biðlara
+Abbinamento	Pörun
+ABBINAMENTO (una sola volta per server)\nIl server mostra un NUMERO DI 10 CIFRE (es. 482 913 0571), valido 10 minuti e una sola volta: il client lo scrive\ne preme «Abbina». Il numero non contiene l'indirizzo del server: il client lo riceve cifrato (AES-256-GCM) dal\nbroker MQTT, quindi per abbinare serve almeno un broker raggiungibile. Il calcolo della chiave dal numero è\nvolutamente lento (qualche secondo sul client) e cambia ogni 10 minuti: provare tutti i numeri non serve.\nLa finestra mostra il dialogo con i broker MQTT e con il server: ▶ inviato, ◀ ricevuto, ✗ errore, ✓ completato.\n«Copia registro» mette il testo negli appunti.\nSERVER ABBINATI (client): ogni server abbinato resta in un elenco con la sua chiave. Nel riquadro del server della\nfinestra principale si sceglie a quale collegarsi (uno solo per volta: scegliendone un altro il collegamento in\ncorso si chiude); «Abbina nuovo…» aggiunge un server. In Impostazioni › Abbinamento si rinomina o si toglie un\nserver.\nCLIENT ABBINATI (server): anche il server tiene un elenco di client, ognuno con la sua chiave; un abbinamento nuovo\nnon toglie gli altri. Si collega un client per volta: un secondo client trova «server occupato» con il nominativo\ndi chi opera e riprova da solo ogni 30 secondi. In Impostazioni › Abbinamento si rinomina un client o gli si\ntoglie l'accesso (chiave cancellata, scollegato subito se è collegato).\nCODICE FISSO DEL SERVER: opzione delle Impostazioni (disattivata all'installazione). Un codice di 12 cifre che vale\nfinché non lo cambi: chi lo riceve si abbina quando vuole, scrivendolo al posto del numero. Comodo ma meno sicuro\ndel numero temporaneo: dallo solo a persone fidate e cambialo se è circolato troppo. Cambiarlo non toglie\nl'accesso ai client già abbinati.\nINDIRIZZI CIFRATI: l'indirizzo IP del server passa solo cifrato sui broker MQTT (abbinamento e riconnessioni) e\nnei codici di riserva; i nomi dei canali MQTT sono impronte che non rivelano nulla.	PÖRUN (aðeins einu sinni á hvern þjón)\nÞjónninn sýnir 10 STAFA NÚMER (t.d. 482 913 0571), gilt í 10 mínútur og aðeins einu sinni: biðlarinn slær það inn\nog ýtir á «Para». Númerið inniheldur ekki vistfang þjónsins: biðlarinn fær það dulkóðað (AES-256-GCM) frá\nMQTT-miðlaranum, svo til að para þarf að minnsta kosti einn miðlara sem næst. Útreikningur lykilsins út frá númerinu er\nviljandi hægur (nokkrar sekúndur á biðlaranum) og breytist á 10 mínútna fresti: það þýðir ekkert að prófa öll númer.\nGlugginn sýnir samtalið við MQTT-miðlarana og þjóninn: ▶ sent, ◀ móttekið, ✗ villa, ✓ lokið.\n«Afrita dagbók» setur textann á klippiborðið.\nPARAÐIR ÞJÓNAR (biðlari): hver paraður þjónn helst á lista með eigin lykli. Í þjónsreitnum í\naðalglugganum velurðu hvern á að tengjast (einn í einu: ef annar er valinn lokast\nnúverandi tenging); «Para nýjan…» bætir við þjóni. Í Stillingum › Pörun endurnefnirðu eða fjarlægir\nþjón.\nPARAÐIR BIÐLARAR (þjónn): þjónninn hefur líka lista yfir biðlara, hvern með eigin lykli; ný pörun\nfjarlægir ekki hina. Einn biðlari tengist í einu: annar biðlari fær «þjónninn er upptekinn» með kallmerki\nþess sem er að nota hann og reynir sjálfur aftur á 30 sekúndna fresti. Í Stillingum › Pörun endurnefnirðu biðlara eða\nfjarlægir aðgang hans (lykli eytt, aftengdur strax ef hann er tengdur).\nFASTUR KÓÐI ÞJÓNSINS: valkostur í Stillingum (óvirkur við uppsetningu). 12 stafa kóði sem gildir\nþar til þú breytir honum: sá sem fær hann parar þegar hann vill með því að slá hann inn í stað númersins. Þægilegt en síður öruggt\nen tímabundna númerið: gefðu hann aðeins fólki sem þú treystir og breyttu honum ef hann hefur dreifst of mikið. Að breyta honum fjarlægir ekki\naðgang biðlara sem þegar eru paraðir.\nDULKÓÐUÐ VISTFÖNG: IP-vistfang þjónsins fer aðeins dulkóðað um MQTT-miðlarana (pörun og endurtengingar) og\ní varakóðunum; nöfn MQTT-rásanna eru fingraför sem segja ekkert.
+Abbinamento completato. Da ora il collegamento è automatico.	Pörun lokið. Héðan í frá gerist tengingin sjálfkrafa.
+Abbinamento completato: il client è stato aggiunto all'elenco. Da ora il collegamento è automatico.	Pörun lokið: biðlaranum var bætt á listann. Héðan í frá gerist tengingin sjálfkrafa.
+Abbinamento con l'altro PC	Pörun við hina tölvuna
+abbinamento da 	pörun frá 
+ABBINAMENTO E REGISTRI	PÖRUN OG DAGBÆKUR
+Abbinamento in corso…	Pörun í gangi…
+Abbinamento non riuscito dopo il ciclo delle porte (vedi il registro).	Pörun mistókst eftir gáttahringinn (sjá dagbók).
+abbinamento precedente	fyrri pörun
+Abbina…	Para…
+ACCESSO DAL BROWSER	AÐGANGUR UM VAFRA
+ACCESSO DAL BROWSER (SERVER)	AÐGANGUR UM VAFRA (ÞJÓNN)
+ACCESSO DAL BROWSER (server, dalla 0.3.1)\nImpostazioni › Accesso dal browser: il server serve una pagina HTTPS (porta 8443) per telefono, tablet e PC, senza\ninstallare niente. Si entra con il codice fisso del server: il codice non passa in rete (sfida e risposta).\nLa pagina «Trova il server» (Impostazioni › «Salva la pagina…», da tenere come file sul telefono o sul PC) chiede\nl'indirizzo ai broker MQTT con il codice fisso: arriva cifrato insieme all'impronta del certificato. Prova prima\nla VPN, poi la rete di casa, poi l'IP pubblico. Da fuori casa serve una VPN (Tailscale, WireGuard…) o la porta\naperta sul router; dietro CGNAT solo la VPN. La prima volta il browser avvisa del certificato fatto dal server:\nsi confronta l'impronta e si accetta (iPhone: si installa il certificato come profilo). Il browser compare\nnell'elenco dei client come «Browser»: lì si sceglie se può trasmettere. Un operatore per volta, come sempre.	AÐGANGUR UM VAFRA (þjónn, frá 0.3.1)\nStillingar › Aðgangur um vafra: þjónninn býður HTTPS-síðu (gátt 8443) fyrir síma, spjaldtölvu og tölvu, án\nþess að setja neitt upp. Þú skráir þig inn með föstum kóða þjónsins: kóðinn fer ekki um netið (áskorun og svar).\nSíðan «Finna þjóninn» (Stillingar › «Vista síðuna…», sem er geymd sem skrá í símanum eða tölvunni) spyr\nMQTT-miðlarana um vistfangið með fasta kóðanum: það kemur dulkóðað ásamt fingrafari skírteinisins. Hún reynir fyrst\nVPN, síðan heimanetið, síðan opinberu IP-töluna. Utan heimilis þarf VPN (Tailscale, WireGuard…) eða gáttina\nopna í beininum; bak við CGNAT aðeins VPN. Í fyrsta skipti varar vafrinn við skírteininu sem þjónninn bjó til:\nþú berð saman fingrafarið og samþykkir (iPhone: settu skírteinið upp sem snið). Vafrinn birtist\ní biðlaralistanum sem «Vafri»: þar velurðu hvort hann megi senda. Einn stjórnandi í einu, eins og alltaf.
+Accesso dal browser: pagina web HTTPS della stazione (si entra con il codice fisso)	Aðgangur um vafra: HTTPS-vefsíða stöðvarinnar (innskráning með fasta kóðanum)
+accesso rifiutato (nome utente o password): riprovo	aðgangi hafnað (notandanafn eða lykilorð): reyni aftur
+accesso rifiutato dalla radio (sessione precedente ancora aperta?): mi ricollego	aðgangi hafnað af stöðinni (fyrri lota enn opin?): tengist aftur
+accesso rifiutato, riprovo come 	aðgangi hafnað, reyni aftur sem 
+accesso riuscito	aðgangur veittur
+Accetta nuovi client con il codice fisso del server	Taka við nýjum biðlurum með föstum kóða þjónsins
+AGC: veloce, medio, lento	AGC: hratt, miðlungs, hægt
+Aggiorna adesso	Uppfæra núna
+AGGIORNAMENTI AUTOMATICI (dalla 0.3.2)\nSe la release è più nuova, il programma scarica il pacchetto adatto a questo PC, ne controlla dimensione e impronta\nSHA-256 e si riavvia nella versione nuova, solo quando non c'è una sessione in corso e non si trasmette: con la\nsessione aperta la versione nuova resta pronta e si installa appena finisce. Il server riparte da solo con le stesse\nimpostazioni; impostazioni, chiavi, abbinamenti e registri non si toccano.\nSi aggiornano da soli: Setup e zip di Windows, tar.gz portatili (Linux, Raspberry Pi, Alpine), AppImage,\nIP-TRX-CTRL.app sul Mac (in Applicazioni o in un'altra cartella scrivibile).\nNON si aggiornano da soli i pacchetti di sistema .deb, .rpm, Arch e Slackware (installati da root in /opt): compare\nsolo la riga della versione nuova; si installa il pacchetto nuovo con lo stesso comando della prima volta.\nCon gli aggiornamenti automatici spenti (Impostazioni › Finestra principale) resta la riga in alto con «Aggiorna\nadesso». La 0.3.0 e la 0.3.1 non si aggiornano da sole: la 0.3.2 si installa a mano una volta.	SJÁLFVIRKAR UPPFÆRSLUR (frá 0.3.2)\nEf útgáfan er nýrri sækir forritið pakkann sem hentar þessari tölvu, athugar stærð og SHA-256-\nfingrafar og endurræsist í nýju útgáfunni, aðeins þegar engin lota er í gangi og ekki er verið að senda: með\nopna lotu bíður nýja útgáfan tilbúin og er sett upp um leið og lotunni lýkur. Þjónninn endurræsist sjálfur með sömu\nstillingum; stillingar, lyklar, paranir og dagbækur haldast óbreytt.\nUppfærast sjálf: Windows Setup og zip, færanlegar tar.gz (Linux, Raspberry Pi, Alpine), AppImage,\nIP-TRX-CTRL.app á Mac (í Forritum eða annarri skrifanlegri möppu).\nUppfærast EKKI sjálf: kerfispakkarnir .deb, .rpm, Arch og Slackware (settir upp af root í /opt): aðeins\nlínan um nýju útgáfuna birtist; nýi pakkinn er settur upp með sömu skipun og í fyrsta skipti.\nMeð sjálfvirkar uppfærslur óvirkar (Stillingar › Aðalgluggi) helst línan efst með «Uppfæra\nnúna». 0.3.0 og 0.3.1 uppfærast ekki sjálfar: 0.3.2 er sett upp handvirkt einu sinni.
+Aggiornamenti automatici non disponibili su questo PC: 	Sjálfvirkar uppfærslur ekki í boði á þessari tölvu: 
+Aggiornamenti automatici: scarica e installa da solo la versione nuova e riavvia il programma, solo quando non c'è una sessione in corso e non si trasmette	Sjálfvirkar uppfærslur: sækir og setur upp nýju útgáfuna sjálft og endurræsir forritið, aðeins þegar engin lota er í gangi og ekki er verið að senda
+aggiornamento	uppfærsla
+Aggiornamento a 	Uppfærsla í 
+alcune porte risultavano raggiungibili ma la connessione non è riuscita: controlla il firewall di Windows su entrambi i PC	sumar gáttir náðust en tengingin mistókst: athugaðu Windows-eldvegginn á báðum tölvum
+All'UPnP non risponde il router che porta a internet ma un altro apparecchio della rete (	Á UPnP svarar ekki beinirinn að netinu heldur annað tæki á netinu (
+All'UPnP risponde un altro apparecchio della rete (	Annað tæki á netinu svarar á UPnP (
+ALSA non disponibile: 	ALSA ekki í boði: 
+ALSA: formato 8 kHz non accettato da 	ALSA: 8 kHz-snið ekki samþykkt af 
+ALSA: impossibile aprire 	ALSA: get ekki opnað 
+Altoparlante (dalla radio)	Hátalari (frá stöðinni)
+Altri client e pagine web possono collegarsi in solo ascolto mentre un operatore usa la radio (fino a 8)	Aðrir biðlarar og vefsíður geta tengst í aðeins hlustun meðan stjórnandi notar stöðina (allt að 8)
+amministratore	stjórnandi
+Anche con la barra spaziatrice	Einnig með bilslánni
+Annulla	Hætta við
+Apertura porte sul router…	Opna gáttir í beininum…
+Apri cartella dati	Opna gagnamöppuna
+Apri il filtro della radio in CW	Opna síu stöðvarinnar í CW
+Apri la pagina	Opna síðuna
+Apri la pagina delle segnalazioni	Opna síðuna fyrir villutilkynningar
+Apri la porta anche sul router (UPnP): accesso da internet senza VPN	Opna líka gáttina í beininum (UPnP): aðgangur af netinu án VPN
+Ascolto F	Hlusta F
+Attenuatore: ogni clic passa al valore successivo che la radio accetta, poi spento	Deyfir: hver smellur fer í næsta gildi sem stöðin samþykkir, síðan af
+Attiva il TCI nel programma della radio (ExpertSDR: Opzioni › TCI, porta 40001 di serie; Thetis: Setup › Network › TCI). Dal TCI arrivano frequenze, modo, split, potenza, S-meter, potenza in uscita e ROS; il PTT «CAT» diventa il PTT TCI. Con l'audio TCI l'audio di ricezione e trasmissione passa dal WebSocket, senza schede né cavi.	Kveiktu á TCI í forriti stöðvarinnar (ExpertSDR: Options › TCI, gátt 40001 sjálfgefið; Thetis: Setup › Network › TCI). Um TCI koma tíðni, hamur, split, afl, S-mælir, útgangsafl og SWR; PTT «CAT» verður TCI-PTT. Með TCI-hljóði fer móttöku- og sendihljóð um WebSocket, án hljóðkorta eða kapla.
+Attiva il VOX: il PTT parte da solo quando parli e si rilascia dopo la tenuta. Resta attivo finché non lo spegni; alla riapertura del programma è spento. Usa la cuffia. Soglia e tenuta in Impostazioni.	Kveiktu á VOX: PTT virkjast sjálft þegar þú talar og sleppir eftir biðtímann. Það helst á þar til þú slekkur; þegar forritið er opnað aftur er slökkt. Notaðu heyrnartól. Þröskuldur og biðtími í Stillingum.
+Attiva UPnP almeno su uno dei due router (meglio su tutti e due), controlla che il server sia acceso, poi riavvia il programma. Ogni giro è scritto nel registro sessioni.log (Impostazioni › Apri cartella dati). Guida: Aiuto › Porte e collegamento.	Kveiktu á UPnP í að minnsta kosti öðrum beininum (helst báðum), athugaðu að þjónninn sé í gangi og endurræstu síðan forritið. Hver umferð er skráð í dagbókina sessioni.log (Stillingar › Opna gagnamöppuna). Leiðbeiningar: Hjálp › Gáttir og tenging.
+attivo	virkt
+Attivo sulla porta 	Virkt á gátt 
+AUDIO\nSempre 8 kHz, 16 bit mono, cifrato AES-256-GCM.	HLJÓÐ\nAlltaf 8 kHz, 16 bita einrása, dulkóðað með AES-256-GCM.
+Audio (TCP e UDP)	Hljóð (TCP og UDP)
+Audio dal client · verso la radio	Hljóð frá biðlaranum · til stöðvarinnar
+Audio dal programma (il programma lo usa come USCITA)	Hljóð frá forritinu (forritið notar það sem ÚTTAK)
+Audio della radio via TCI (niente schede audio né cavi virtuali sul server)	Hljóð stöðvarinnar um TCI (engin hljóðkort né sýndarkaplar á þjóninum)
+Audio della radio · verso il client	Hljóð stöðvarinnar · til biðlarans
+AUDIO OPUS (dalla 0.3.6)\nTra due programmi 0.3.6 o successivi l'audio viaggia compresso con Opus (16 kbit/s, voce a 8 kHz) invece che PCM:\nmeno banda, correzione degli errori (FEC) e riempimento dei buchi quando un pacchetto si perde. Con versioni\nprecedenti e con la pagina web resta PCM a 8 kHz; non c'è niente da impostare.	OPUS-HLJÓÐ (frá 0.3.6)\nMilli tveggja forrita 0.3.6 eða nýrri fer hljóðið þjappað með Opus (16 kbit/s, tal á 8 kHz) í stað PCM:\nminni bandbreidd, villuleiðrétting (FEC) og fylling í göt þegar pakki tapast. Með eldri\nútgáfum og vefsíðunni helst það PCM á 8 kHz; ekkert þarf að stilla.
+Audio verso il programma (il programma lo usa come INGRESSO)	Hljóð til forritsins (forritið notar það sem INNTAK)
+AUDIO · 8 kHz, 16 bit mono · modalità condivisa	HLJÓÐ · 8 kHz, 16 bita einrása · samnýtt
+automatico	sjálfvirkt
+Avvio…	Ræsir…
+Avviso da ROS	SWR-viðvörun
+BANDE, PASSO E MEMORIE (dalla 0.3.0)\nBande da 160 m a 70 cm: un clic porta all'ultima frequenza usata su quella banda. Passo di sintonia da 1 Hz a\n25 kHz con ◀ ▶ (anche la rotella sopra i pulsanti). Memorie: «Salva…» le mette in questo PC oppure sul server,\ncomuni a tutti i client; «Vai» (o doppio clic) le richiama.	BÖND, SKREF OG MINNI (frá 0.3.0)\nBönd frá 160 m til 70 cm: einn smellur fer á síðustu tíðni sem notuð var á bandinu. Stilliskref frá 1 Hz til\n25 kHz með ◀ ▶ (líka músarhjólið yfir hnöppunum). Minni: «Vista…» setur þau á þessa tölvu eða á þjóninn,\nsameiginleg öllum biðlurum; «Fara» (eða tvísmellur) kallar þau fram.
+Benvenuto in IP-TRX-CTRL	Velkomin í IP-TRX-CTRL
+Blocco da ROS	SWR-lokun
+Blu	Blátt
+blu	blátt
+Boost oltre soglia %	Mögnun yfir þröskuldi %
+Brevi note tra chi opera e chi ascolta (anche dalla pagina web): «sono sui 40 m in FT8 fino alle 16:30», «dopo il net posso prenderla io?». Restano sul server per un'ora.	Stuttar athugasemdir milli þess sem stjórnar og þeirra sem hlusta (líka af vefsíðunni): «ég er á 40 m FT8 til 16:30», «má ég taka við eftir umferðina?». Þær haldast á þjóninum í eina klukkustund.
+Broker MQTT (uno per riga, host:porta)	MQTT-miðlarar (einn á línu, hýsill:gátt)
+c'è un operatore alla radio (trasmissione remota bloccata ancora 	það er stjórnandi við stöðina (fjarsending enn lokuð í 
+C'è una sessione in corso: aggiornando, il programma si riavvia e il collegamento si interrompe per qualche secondo. Aggiorno adesso?	Lota er í gangi: við uppfærslu endurræsist forritið og tengingin rofnar í nokkrar sekúndur. Uppfæra núna?
+Cambia codice	Breyta kóða
+cambio scheda…	skipti um hljóðkort…
+Cartella	Mappa
+CAT (keyer della radio, send_morse)	CAT (lyklun stöðvarinnar, send_morse)
+CAT del server non disponibile	CAT þjónsins ekki í boði
+CAT non risponde: 	CAT svarar ekki: 
+CAT ok · rigctld	CAT í lagi · rigctld
+CAT ok · TCI	CAT í lagi · TCI
+CAT VIA TCI (ExpertSDR, Thetis e altri SDR)\nImpostazioni › Radio (server) › Collegamento CAT: «TCI», con indirizzo e porta del programma della radio (di serie\n127.0.0.1 e 40001). Frequenze, modo, split, potenza, S-meter, potenza in uscita e ROS arrivano dal TCI; il PTT\n«CAT» diventa il PTT TCI e il testo CW parte con il keyer del programma della radio. Con «Audio della radio via\nTCI» anche l'audio di ricezione e trasmissione passa dal TCI: niente schede audio né cavi virtuali sul server.\nI programmi digitali del client funzionano come con Hamlib. Il pitch CW non arriva dal TCI: va regolato uguale\nnel programma e nella radio.\nFonti usate per il protocollo (confrontate tra loro; dove non concordano il programma legge i dati di ogni blocco):\n- Hamlib TCI Audio Sidechannel Protocol: intestazione audio di 64 byte, formati, TX_CHRONO\n  https://raw.githubusercontent.com/jfrancis42/hamlib-tci-sidecar/HEAD/PROTOCOL.md\n- JTDX, interfaccia TCI: tipi di flusso e comandi vfo, modulation, trx, split_enable, drive\n  https://deepwiki.com/jtdx-project/jtdx/4.1-tci-transceiver-interface\n- PE5JW, panoramica del protocollo TCI: comandi audio, sensori (rx_smeter, tx_sensors) e differenze tra programmi\n  https://github.com/pe5jw/tci-protocol-overview	CAT UM TCI (ExpertSDR, Thetis og önnur SDR)\nStillingar › Stöð (þjónn) › CAT-tenging: «TCI», með vistfangi og gátt forrits stöðvarinnar (sjálfgefið\n127.0.0.1 og 40001). Tíðni, hamur, split, afl, S-mælir, útgangsafl og SWR koma um TCI; PTT\n«CAT» verður TCI-PTT og CW-texti fer út með lyklun forrits stöðvarinnar. Með «Hljóð stöðvarinnar um\nTCI» fer líka móttöku- og sendihljóð um TCI: engin hljóðkort né sýndarkaplar á þjóninum.\nStafræn forrit biðlarans virka eins og með Hamlib. CW-tónhæðin kemur ekki um TCI: stilltu hana eins\ní forritinu og í stöðinni.\nHeimildir um samskiptaregluna (bornar saman; þar sem þær eru ósammála les forritið gögnin í hverjum bálki):\n- Hamlib TCI Audio Sidechannel Protocol: 64 bæta hljóðhaus, snið, TX_CHRONO\n  https://raw.githubusercontent.com/jfrancis42/hamlib-tci-sidecar/HEAD/PROTOCOL.md\n- JTDX, TCI-viðmót: straumtegundir og skipanirnar vfo, modulation, trx, split_enable, drive\n  https://deepwiki.com/jtdx-project/jtdx/4.1-tci-transceiver-interface\n- PE5JW, yfirlit yfir TCI-samskiptaregluna: hljóðskipanir, nemar (rx_smeter, tx_sensors) og munur milli forrita\n  https://github.com/pe5jw/tci-protocol-overview
+CAVI creato il cavo virtuale 	KAPLAR bjó til sýndarkapalinn 
+cavi IP-TRX-CTRL RX (il programma ascolta da «Monitor of IP-TRX-CTRL RX») e TX (il programma trasmette su «IP-TRX-CTRL TX»)	kaplar IP-TRX-CTRL RX (forritið hlustar frá «Monitor of IP-TRX-CTRL RX») og TX (forritið sendir á «IP-TRX-CTRL TX»)
+CAVI pactl non disponibile: 	KAPLAR pactl ekki í boði: 
+Cerco il server…	Leita að þjóninum…
+CGNAT o doppio NAT	CGNAT eða tvöfalt NAT
+Chi ascolta sente anche l'operatore che trasmette (utile per i net; non nei modi dati e in CW)	Þeir sem hlusta heyra líka stjórnandann senda (gagnlegt í umferðum; ekki í stafrænum hömum og CW)
+Chiaro	Ljóst
+chiaro	ljóst
+Chiedi al router di aprire le porte IPv6 con PCP (RFC 6887)	Biðja beininn að opna IPv6-gáttirnar með PCP (RFC 6887)
+Chiudi	Loka
+Chiudi le Impostazioni: si apre la finestra con il numero di abbinamento per il nuovo client. I client già abbinati restano.	Lokaðu Stillingum: glugginn með pörunarnúmeri fyrir nýja biðlarann opnast. Biðlarar sem þegar eru paraðir haldast.
+Chiudi le Impostazioni: si apre la finestra per il numero del nuovo server.	Lokaðu Stillingum: glugginn fyrir númer nýja þjónsins opnast.
+Ci sono altre schede di rete attive (	Það eru önnur virk netkort (
+Ciclo delle porte: giro 	Gáttahringur: umferð 
+Classico	Klassískt
+Clic = sintonia sul punto · rotella = un passo di sintonia · linea rossa = frequenza di ricezione, fascia chiara = filtro	Smellur = stilla þangað · hjól = eitt stilliskref · rauð lína = móttökutíðni, ljóst band = sía
+Clic su un segnale nel campo del pitch = pitch su quel segnale · fuori dal pitch = finestra di decodifica in più · F1..F8 mandano le macro CW anche da questa scheda	Smellur á merki á tónhæðarsvæðinu = tónhæð á það merki · utan tónhæðar = auka afkóðunargluggi · F1..F8 sendir CW-fjölvin líka úr þessum flipa
+CLIENT\ncomando la radio da remoto	BIÐLARI\nég stjórna stöðinni úr fjarlægð
+CLIENT (OPERATORE REMOTO)	BIÐLARI (FJARSTJÓRNANDI)
+Client (operatore remoto)	Biðlari (fjarstjórnandi)
+Client abbinati (ognuno con la sua chiave; si collega uno per volta, gli altri trovano il server occupato)	Paraðir biðlarar (hver með sinn lykil; einn tengist í einu, hinir finna þjóninn upptekinn)
+CLIENT DIRETTO\nradio in rete (Icom, Kenwood), senza server	BEINN BIÐLARI\nstöð á netinu (Icom, Kenwood), án þjóns
+Client diretto (radio Icom o Kenwood in rete, senza server)	Beinn biðlari (Icom- eða Kenwood-stöð á netinu, án þjóns)
+Client diretto: dopo il riavvio apri le Impostazioni e scrivi indirizzo, utente e password della radio Icom nel riquadro «Radio Icom in rete».	Beinn biðlari: eftir endurræsingu skaltu opna Stillingar og slá inn vistfang, notanda og lykilorð Icom-stöðvarinnar í reitnum «Icom-stöð á netinu».
+codice 	kóði 
+Codice accettato, mi collego…	Kóði samþykktur, tengist…
+Codice di abbinamento errato.	Rangur pörunarkóði.
+Codice di riserva: il punto d'incontro non risponde, dettalo al client	Varakóði: fundarstaðurinn svarar ekki, lestu hann upp fyrir biðlarann
+codice fisso	fastur kóði
+Codice fisso del server, sempre valido: 	Fastur kóði þjónsins, alltaf gildur: 
+Codice non valido: controlla di averlo scritto bene.	Ógildur kóði: athugaðu að þú hafir slegið hann rétt inn.
+Codice sbagliato.	Rangur kóði.
+Collegamento	Tenging
+collegamento a 	tenging við 
+Collegamento CAT	CAT-tenging
+collegamento chiuso durante lo scambio	tengingu lokað í miðjum samskiptum
+collegamento diretto	bein tenging
+Collegamento diretto IPv6 quando entrambi i PC hanno IPv6 (passa anche il CGNAT)	Bein IPv6-tenging þegar báðar tölvur hafa IPv6 (kemst líka í gegnum CGNAT)
+Collegamento interrotto, riconnessione…	Tenging rofnaði, tengist aftur…
+Collegato	Tengt
+collegato a 	tengt við 
+collegato al TS-890S 	tengt við TS-890S 
+Collegato alla radio (diretto)	Tengt við stöðina (beint)
+Collegato da	Tengt frá
+Colori	Litir
+COMANDI DELLA RADIO (dalla 0.3.0)\nNR, NB, NOTCH (notch automatico ANF), COMP (compressore della radio): acceso/spento. ATT e PRE: ogni clic passa al\nvalore successivo che la radio accetta, poi spento. AGC: veloce, medio, lento. SQL: squelch 0-100 %. Strumenti\nALC e Po accanto al ROS. Sono comandi standard di Hamlib: un pulsante grigio = la radio non lo fornisce.\nCon il CAT via TCI funzionano NR, NB, NOTCH e SQL.	SKIPANIR STÖÐVARINNAR (frá 0.3.0)\nNR, NB, NOTCH (sjálfvirkt notch ANF), COMP (þjappa stöðvarinnar): kveikt/slökkt. ATT og PRE: hver smellur fer í\nnæsta gildi sem stöðin samþykkir, síðan af. AGC: hratt, miðlungs, hægt. SQL: squelch 0-100 %. Mælar\nALC og Po við hlið SWR. Þetta eru staðlaðar Hamlib-skipanir: grár hnappur = stöðin býður það ekki.\nMeð CAT um TCI virka NR, NB, NOTCH og SQL.
+Comandi della radio (NR, NB, Notch, ATT, preamplificatore, AGC, compressore, squelch)	Skipanir stöðvarinnar (NR, NB, Notch, ATT, formagnari, AGC, þjappa, squelch)
+Comando non riuscito: 	Skipun mistókst: 
+Compressore 	Þjappa 
+Compressore del microfono della radio (COMP)	Hljóðnemaþjappa stöðvarinnar (COMP)
+Compressore del microfono della radio (Hamlib COMP)	Hljóðnemaþjappa stöðvarinnar (Hamlib COMP)
+Compressore off	Þjappa af
+Con IPv6 non c'è NAT: il server ascolta anche sul suo indirizzo IPv6 con le stesse porte e il client prova prima quello. Se il router non ha PCP, le due porte vanno permesse nel firewall IPv6 del router per questo PC; altrimenti si resta su IPv4 senza perdere tempo.	Með IPv6 er ekkert NAT: þjónninn hlustar líka á IPv6-vistfangi sínu með sömu gáttum og biðlarinn reynir það fyrst. Ef beinirinn hefur ekki PCP þarf að leyfa gáttirnar tvær í IPv6-eldvegg beinisins fyrir þessa tölvu; annars verður það IPv4 án tímataps.
+Conferma di amministratore annullata: la regola del firewall non è stata aggiunta.	Staðfestingu stjórnanda var hætt: eldveggsreglunni var ekki bætt við.
+connessione rifiutata (nessun programma in ascolto su quella porta)	tengingu hafnað (ekkert forrit hlustar á þessari gátt)
+Connetti	Tengjast
+Consenti nel firewall di Windows	Leyfa í Windows-eldveggnum
+Continua	Halda áfram
+Contrasto	Birtuskil
+Controlla se su GitHub c'è una versione nuova (all'avvio e ogni 6 ore)	Athuga á GitHub hvort ný útgáfa sé til (við ræsingu og á 6 klst. fresti)
+Controllo (TCP)	Stjórnun (TCP)
+Copia codice	Afrita kóðann
+Copia l'elenco	Afrita listann
+Copia nominativo	Afrita kallmerkið
+Copia numero	Afrita númerið
+Copia registro	Afrita dagbók
+Corrispondente	Viðmælandi
+Cosa è successo, quando, cosa ti aspettavi (facoltativo)	Hvað gerðist, hvenær, hvers bjóstu við (valfrjálst)
+CTS (contatto con RTS)	CTS (snerting við RTS)
+CW KEYER · 8 macro di testo	CW-LYKLUN · 8 textafjölvi
+CW non trasmesso: 	CW ekki sent: 
+CW · cascata e decodifica	CW · foss og afkóðun
+Da fuori casa questo server non è raggiungibile	Ekki næst í þennan þjón utan heimilis
+Dal browser di telefono, tablet o PC, senza installare niente. La pagina «Trova il server» (si salva qui sotto e si tiene come file) chiede l'indirizzo ai broker MQTT con il codice fisso: arriva cifrato. Da fuori casa il browser raggiunge il server con una VPN (Tailscale, WireGuard…) o con la porta aperta sul router; dietro CGNAT solo con la VPN. La prima volta il browser avvisa del certificato: si confronta l'impronta e si accetta. Sulla rete di casa la pagina si scarica anche da https://<indirizzo del server>:<porta>/trova-server.html.	Úr vafra í síma, spjaldtölvu eða tölvu, án þess að setja neitt upp. Síðan «Finna þjóninn» (vistuð hér að neðan og geymd sem skrá) spyr MQTT-miðlarana um vistfangið með fasta kóðanum: það kemur dulkóðað. Utan heimilis nær vafrinn í þjóninn um VPN (Tailscale, WireGuard…) eða með gáttina opna í beininum; bak við CGNAT aðeins með VPN. Í fyrsta skipti varar vafrinn við skírteininu: berðu saman fingrafarið og samþykktu. Á heimanetinu má líka sækja síðuna af https://<vistfang þjónsins>:<gátt>/trova-server.html.
+dal client	frá biðlaranum
+dal server	frá þjóninum
+Dalla pagina web non si scambiano i ruoli.	Af vefsíðunni er ekki hægt að skipta um hlutverk.
+dBFS · tenuta	dBFS · biðtími
+DCD (contatto con DTR)	DCD (snerting við DTR)
+Decodifica	Afkóðun
+Decodifica · 	Afkóðun · 
+DeepCW (rete neurale)	DeepCW (tauganet)
+DeepCW non disponibile: 	DeepCW ekki í boði: 
+DeepCW: rete neurale (modello di deepcw-engine, basato su DeepCW di VE3NEA), legge il CW anche sotto il rumore; la larghezza diventa il campo della sintonia fine automatica. Classico: il decodificatore a soglia delle versioni precedenti (usa velocità e soglia).	DeepCW: tauganet (líkan frá deepcw-engine, byggt á DeepCW eftir VE3NEA), les CW jafnvel undir suðinu; breiddin verður svið sjálfvirku fínstillingarinnar. Klassískt: þröskuldsafkóðarinn úr fyrri útgáfum (notar hraða og þröskuld).
+del server	þjónsins
+Destinazione: radio remota, tramite il server (come in locale)	Áfangastaður: fjarstöð, um þjóninn (eins og staðbundið)
+Detta questo numero a chi usa il client. Vale 10 minuti e una sola volta; non contiene l'indirizzo del server, che il client riceve cifrato. Dopo l'abbinamento chiavi, porte e riconnessioni sono automatiche.	Lestu þetta númer upp fyrir þann sem notar biðlarann. Það gildir í 10 mínútur og aðeins einu sinni; það inniheldur ekki vistfang þjónsins, sem biðlarinn fær dulkóðað. Eftir pörun gerast lyklar, gáttir og endurtengingar sjálfkrafa.
+DIALOGO CON IL SERVER MQTT	SAMTAL VIÐ MQTT-ÞJÓNINN
+Dichiaro che userò il programma per attività radioamatoriale, nel rispetto della mia licenza.	Ég lýsi því yfir að ég nota forritið til radíóamatörstarfsemi í samræmi við leyfi mitt.
+DIGITALE 	STAFRÆNT 
+DIGITALE audio avviato con pacat/parec	STAFRÆNT hljóð ræst með pacat/parec
+DIGITALE audio avviato: 	STAFRÆNT hljóð ræst: 
+DIRETTO	BEINT
+disattivato	óvirkt
+Disattivi la protezione ROS? Con il ROS alto la radio continuerà a trasmettere e lo stadio finale potrebbe danneggiarsi.	Slökkva á SWR-vörninni? Með hátt SWR heldur stöðin áfram að senda og lokastigið getur skemmst.
+Display X11 non raggiungibile	X11-skjár næst ekki
+Dispositivo MIDI	MIDI-tæki
+dopo 	eftir 
+dove	hvar
+DSR (contatto con DTR)	DSR (snerting við DTR)
+Elimina	Eyða
+Elimino la memoria «	Ég eyði minninu «
+errore di rete 	netvilla 
+Errore di rete: 	Netvilla: 
+ERRORI E REGISTRI\nImpostazioni › «Apri cartella dati»: errori.log (errori imprevisti) e sessioni.log (collegamenti e abbinamento).\nWindows: %APPDATA%\IP-TRX-CTRL · Linux, Raspberry Pi e macOS: ~/.config/IP-TRX-CTRL	VILLUR OG DAGBÆKUR\nStillingar › «Opna gagnamöppuna»: errori.log (óvæntar villur) og sessioni.log (tengingar og pörun).\nWindows: %APPDATA%\IP-TRX-CTRL · Linux, Raspberry Pi og macOS: ~/.config/IP-TRX-CTRL
+es. 482 913 0571  oppure  4829 1305 7712	t.d. 482 913 0571  eða  4829 1305 7712
+Esporta ADIF…	Flytja út ADIF…
+Esporta chiavi e registro per le autorità	Flytja út lykla og dagbók fyrir yfirvöld
+Esporta chiavi per le autorità	Flytja út lykla fyrir yfirvöld
+Esporta il registro (ADIF)	Flytja út dagbókina (ADIF)
+Fatto: il firewall di Windows ora consente le connessioni in arrivo a IP-TRX-CTRL su tutte le reti.	Lokið: Windows-eldveggurinn leyfir nú innkomnar tengingar við IP-TRX-CTRL á öllum netum.
+File esportato. Conservalo in un luogo sicuro: chi lo possiede può decifrare il traffico.	Skráin flutt út. Geymdu hana á öruggum stað: sá sem hefur hana getur afkóðað umferðina.
+File WAV	WAV-skrár
+File WAV…	WAV-skrár…
+filtrata: escono solo le porte 	síað: aðeins þessar gáttir fara út: 
+filtrata: non esce nessuna delle porte provate	síað: engin af prófuðu gáttunum fer út
+filtro	sía
+Filtro radio: 	Sía stöðvarinnar: 
+Filtro radio: —	Sía stöðvarinnar: —
+FINESTRA PRINCIPALE	AÐALGLUGGI
+FINESTRA PRINCIPALE (dalla 0.3.0)\nPiù piccola: tre colonne in alto (radio · strumenti e PTT · l'altro PC), panadapter se attivo, schede in basso\n(Keyer, CW in modo CW, Audio, Collegamento). Reti, metodo PTT e schede audio del server sono riquadri richiudibili.\nBande, passo, comandi della radio, memorie, ALC, panadapter e controllo della versione nuova si nascondono da\nImpostazioni › Finestra principale.	AÐALGLUGGI (frá 0.3.0)\nMinni: þrír dálkar efst (stöð · mælar og PTT · hin tölvan), panadapter ef kveikt, flipar neðst\n(Lyklun, CW í CW-ham, Hljóð, Tenging). Net, PTT-aðferð og hljóðkort þjónsins eru samfellanlegir reitir.\nBönd, skref, skipanir stöðvarinnar, minni, ALC, panadapter og athugun á nýrri útgáfu má fela í\nStillingum › Aðalgluggi.
+FIREWALL regola non aggiunta (codice 	Eldveggsregla ekki bætt við (kóði 
+frequenza	tíðni
+Frequenza della radio non disponibile: la memoria si salva con la radio collegata.	Tíðni stöðvarinnar ekki í boði: minnið er vistað með stöðina tengda.
+Frequenza fuori dal campo dello scopio della radio	Tíðnin er utan sviðs skjás stöðvarinnar
+FUNZIONI DELLA 0.3.7 (prese da remoteAudio, PiRO, rustyrig, rigcontrol e CAESAR)\n- VOX (client): pulsante «VOX» accanto al PTT. Il PTT parte da solo quando parli e si rilascia dopo la tenuta.\n  Si accende solo con il pulsante ed è spento a ogni avvio. Soglia e tenuta in Impostazioni › VOX, squelch\n  vocale e registrazione. Serve la cuffia.\n- NR neurale (client): scheda Audio › «NR neurale». Rete neurale HamNoise (di e04, la stessa di PiRO) addestrata\n  su segnali HF, con un modello per la fonia (SSB, AM, FM) e uno per il CW; nei modi dati non agisce. Il valore\n  25-100 % dice quanto filtrare: con segnali deboli un valore più basso lascia passare più segnale. ~60 ms di ritardo.\n- Squelch vocale (client): scheda Audio › «Squelch vocale». In SSB, AM e FM toglie il fruscio tra un intervento e\n  l'altro: apre quando riconosce una voce, non con portanti, toni CW o scariche. Nessuna soglia da regolare.\n- Registrazione: scheda Audio › «● Registra» salva un WAV (8 kHz) con ricezione e trasmissione nella cartella\n  «registrazioni»; con l'opzione «Registra l'audio di ogni QSO» parte da sola quando scrivi un nominativo nel\n  Registro e si chiude con «Registra», con il nominativo nel nome del file.\n- Note: scheda «Note». Brevi messaggi tra chi opera e chi ascolta, anche dalla pagina web; restano un'ora.\n- Ascolto della trasmissione: chi è in solo ascolto sente anche l'operatore quando trasmette (net); si toglie in\n  Impostazioni › Sicurezza in trasmissione (server). Non nei modi dati e in CW.\n- Bitrate Opus: da 8 a 32 kbit/s in Impostazioni (16 di serie).\n- IPv6 diretto: se server e client hanno IPv6 pubblico il client prova prima IPv6 (niente NAT, passa il CGNAT).\n  Il server chiede al router con PCP di lasciar passare le sue porte; senza PCP vanno permesse a mano nel firewall\n  IPv6 del router. Se IPv6 non risponde si resta su IPv4.\n- Server senza finestra: «IP-TRX-CTRL --senza-finestra» avvia il server con le impostazioni salvate (Raspberry Pi\n  senza schermo). Con il pacchetto .deb: sudo systemctl enable --now ip-trx-ctrl-server@NOMEUTENTE\n- WinKeyer per i programmi di log (client): Impostazioni › WinKeyer. N1MM, DXLog, TR4W, Win-Test, QLog vedono un\n  WinKeyer e il loro CW parte dalla radio. Windows: coppia di porte com0com; Linux e Mac: porta «virtuale».	AÐGERÐIR Í 0.3.7 (fengnar úr remoteAudio, PiRO, rustyrig, rigcontrol og CAESAR)\n- VOX (biðlari): hnappurinn «VOX» við hlið PTT. PTT virkjast sjálft þegar þú talar og sleppir eftir biðtímann.\n  Kveikt aðeins með hnappnum og slökkt við hverja ræsingu. Þröskuldur og biðtími í Stillingum › VOX, tal-\n  squelch og upptaka. Heyrnartól eru nauðsynleg.\n- Tauga-NR (biðlari): flipinn Hljóð › «Tauga-NR». Tauganetið HamNoise (frá e04, það sama og PiRO) þjálfað\n  á HF-merkjum, með einu líkani fyrir tal (SSB, AM, FM) og einu fyrir CW; í stafrænum hömum gerir það ekkert. Gildið\n  25-100 % segir hversu mikið er síað: með veik merki hleypir lægra gildi meira merki í gegn. ~60 ms seinkun.\n- Talsquelch (biðlari): flipinn Hljóð › «Talsquelch». Í SSB, AM og FM fjarlægir það suðið milli tveggja sendinga:\n  það opnast þegar það greinir rödd, ekki við burðarbylgjur, CW-tóna eða suð. Enginn þröskuldur að stilla.\n- Upptaka: flipinn Hljóð › «● Taka upp» vistar WAV (8 kHz) með móttöku og sendingu í möppunni\n  «registrazioni»; með valkostinum «Taka upp hljóð hvers QSO» hefst hún sjálf þegar þú slærð inn kallmerki í\n  Dagbókinni og stöðvast með «Skrá», með kallmerkið í skráarnafninu.\n- Athugasemdir: flipinn «Athugasemdir». Stutt skilaboð milli þess sem stjórnar og þeirra sem hlusta, líka af vefsíðunni; þau haldast í eina klst.\n- Hlustun á sendingu: þeir sem aðeins hlusta heyra líka stjórnandann þegar hann sendir (umferðir); slökkt í\n  Stillingum › Sendiöryggi (þjónn). Ekki í stafrænum hömum og CW.\n- Opus-bitahraði: frá 8 til 32 kbit/s í Stillingum (16 sjálfgefið).\n- Beint IPv6: ef þjónn og biðlari hafa opinbert IPv6 reynir biðlarinn IPv6 fyrst (ekkert NAT, kemst í gegnum CGNAT).\n  Þjónninn biður beininn með PCP að hleypa gáttum sínum í gegn; án PCP þarf að leyfa þær handvirkt í\n  IPv6-eldvegg beinisins. Ef IPv6 svarar ekki verður það IPv4.\n- Þjónn án glugga: «IP-TRX-CTRL --senza-finestra» ræsir þjóninn með vistuðum stillingum (Raspberry Pi án skjás).\n  Með .deb-pakkanum: sudo systemctl enable --now ip-trx-ctrl-server@NOTANDANAFN\n- WinKeyer fyrir dagbókarforrit (biðlari): Stillingar › WinKeyer. N1MM, DXLog, TR4W, Win-Test, QLog sjá\n  WinKeyer og CW þeirra fer út frá stöðinni. Windows: com0com-gáttapar; Linux og Mac: «sýndar» gátt.
+Genero un codice fisso nuovo? Quello attuale smette subito di valere; i client già abbinati restano.	Búa til nýjan fastan kóða? Núverandi hættir strax að gilda; biðlarar sem þegar eru paraðir haldast.
+Giù di un passo (anche la rotella sul pulsante)	Eitt skref niður (líka músarhjólið á hnappnum)
+Guadagno TX della radio	TX-mögnun stöðvarinnar
+Hamlib (porta seriale o rete)	Hamlib (raðtengi eða net)
+Hamlib non incluso: imposta il percorso di rigctld.exe nelle Impostazioni.	Hamlib ekki innifalið: tilgreindu slóð rigctld.exe í Stillingum.
+Hamlib non trovato: installalo con «brew install hamlib» oppure imposta il percorso di rigctld.	Hamlib fannst ekki: settu það upp með «brew install hamlib», eða tilgreindu slóð rigctld.
+Ho capito	Skilið
+I client che si abbinano con il codice fisso partono in solo ascolto	Biðlarar sem para með fasta kóðanum byrja í aðeins hlustun
+i VFO	VFO-arnir
+Icom in rete · 	Icom á netinu · 
+Icom in rete: attendo il collegamento alla radio	Icom á netinu: bíð eftir tengingu við stöðina
+ICOM LAN la radio risponde all'indirizzo CI-V 	ICOM LAN stöðin svarar á CI-V-vistfangi 
+Icom LAN · audio della radio	Icom LAN · hljóð stöðvarinnar
+Il browser parte in solo ascolto (poi si abilita nell'elenco dei client)	Vafrinn byrjar í aðeins hlustun (virkjaður síðan í biðlaralistanum)
+Il CAT passa dal TCI: il panadapter usa il flusso IQ del programma della radio (ExpertSDR, Thetis…), senza altre impostazioni.	CAT fer um TCI: panadapterinn notar IQ-strauminn úr forriti stöðvarinnar (ExpertSDR, Thetis…), án annarra stillinga.
+il client	biðlarinn
+Il client funziona lo stesso se il server ha le porte aperte; senza UPnP però non può proporre le sue porte quando quelle del server non bastano.\n\n	Biðlarinn virkar samt ef þjónninn hefur opnar gáttir; án UPnP getur hann þó ekki lagt til eigin gáttir þegar gáttir þjónsins duga ekki.\n\n
+Il client ha cambiato le schede audio: ingresso «	Biðlarinn skipti um hljóðkort: inntak «
+Il client le propone al server per il collegamento inverso (il server si collega a questo PC).	Biðlarinn leggur þær til við þjóninn fyrir öfuga tengingu (þjónninn tengist þessari tölvu).
+il codice di abbinamento non corrisponde	pörunarkóðinn passar ekki
+Il codice fisso (12 cifre) vale finché non lo cambi o non disattivi l'opzione: chi lo riceve si abbina quando vuole, anche dopo giorni, e poi entra nell'elenco dei client. È comodo ma meno sicuro del numero temporaneo: chi lo scopre può abbinarsi. Dallo solo a persone fidate, cambialo se è circolato troppo e togli dall'elenco i client che non devono più entrare. Cambiare il codice non toglie l'accesso ai client già abbinati.	Fasti kóðinn (12 stafir) gildir þar til þú breytir honum eða slekkur á valkostinum: sá sem fær hann parar þegar hann vill, líka dögum seinna, og fer þá á biðlaralistann. Þægilegt en síður öruggt en tímabundna númerið: sá sem finnur hann getur parað. Gefðu hann aðeins fólki sem þú treystir, breyttu honum ef hann hefur dreifst of mikið og fjarlægðu af listanum biðlara sem eiga ekki lengur að komast inn. Að breyta kóðanum fjarlægir ekki aðgang biðlara sem þegar eru paraðir.
+Il comando non è partito.	Skipunin fór ekki af stað.
+Il controllo legge la pagina pubblica delle release (api.github.com) e scarica il pacchetto da GitHub, senza account: GitHub vede l'indirizzo IP di chi chiede, come per qualunque pagina web. Nient'altro viene mandato. Impostazioni, chiavi e abbinamenti non si toccano.	Athugunin les opinberu útgáfusíðuna (api.github.com) og sækir pakkann frá GitHub, án aðgangs: GitHub sér IP-tölu þess sem spyr, eins og á hvaða vefsíðu sem er. Ekkert annað er sent. Stillingar, lyklar og paranir haldast óbreytt.
+Il dettaglio è nel registro sessioni.log (Impostazioni › Apri cartella dati). Guida: Aiuto › Porte e collegamento.	Nánar í dagbókinni sessioni.log (Stillingar › Opna gagnamöppuna). Leiðbeiningar: Hjálp › Gáttir og tenging.
+Il firewall non ha accettato la regola: prova da Sicurezza di Windows › Firewall e protezione rete › Consenti app attraverso il firewall.	Eldveggurinn samþykkti ekki regluna: reyndu um Windows Security › Firewall & network protection › Allow an app through firewall.
+Il LED verde «UPnP» in alto lampeggia finché il router continua a rispondere (controllo ogni 60 secondi).	Græna ljósið «UPnP» efst blikkar meðan beinirinn svarar (athugað á 60 sekúndna fresti).
+Il manipolatore è su questo PC e manda al server i tempi del tasto, come il tasto verticale sulla seriale: il server li ripete con il ritardo fisso impostato qui sopra. Con il tasto in modo tastiera i tasti Ctrl non servono ad altro in questa finestra. Anche nella pagina web funzionano il modo tastiera e il MIDI (Chrome, Edge).	Lykillinn er á þessari tölvu og sendir lyklunartímana til þjónsins, eins og beinn lykill á raðtengið: þjónninn endurtekur þá með fastri seinkun sem stillt er hér að ofan. Með lykilinn í lyklaborðsham gera Ctrl-lyklarnir ekkert annað í þessum glugga. Á vefsíðunni virka líka lyklaborðshamur og MIDI (Chrome, Edge).
+Il mio locatore	Minn reitur
+Il numero è scaduto (vale 10 minuti): premi Riprova per averne uno nuovo.	Númerið er útrunnið (það gildir í 10 mínútur): ýttu á Reyna aftur til að fá nýtt.
+Il peer ha rifiutato lo scambio dei ruoli.	Viðmælandinn hafnaði hlutverkaskiptunum.
+Il programma continua a riprovare da solo. Intanto puoi chiedere a chi sta al server il codice di riserva.	Forritið heldur áfram að reyna sjálft. Á meðan geturðu beðið þann sem er við þjóninn um varakóðann.
+Il programma ha tolto il PTT	Forritið sleppti PTT
+Il programma si riavvia con il nuovo ruolo.	Forritið endurræsist með nýja hlutverkinu.
+Il rapporto raccoglie versione, sistema, impostazioni principali (senza chiavi né codici) e gli ultimi registri errori.log e sessioni.log. Gli indirizzi IP pubblici diventano [IP-1], [IP-2]…; restano solo gli indirizzi di rete locale. Prima di allegarlo puoi aprirlo e leggerlo.	Skýrslan safnar útgáfu, kerfi, helstu stillingum (án lykla eða kóða) og nýjustu dagbókunum errori.log og sessioni.log. Opinber IP-vistföng verða [IP-1], [IP-2]…; aðeins vistföng staðarnets haldast. Áður en þú hengir hana við geturðu opnað hana og lesið.
+Il registro si apre con il pulsante «Registro» in alto. Frequenza, banda, modo e orari si prendono dalla radio; il file ADIF esportato va bene per LoTW, QRZ e Club Log. Porta 2237 = quella di WSJT-X: se WSJT-X è aperto sullo stesso PC, nel programma di log aggiungi una seconda porta o usa l'inoltro (multicast 224.0.0.1).	Dagbókin opnast með hnappnum «Dagbók» efst. Tíðni, band, hamur og tímar koma frá stöðinni; útflutta ADIF-skráin hentar fyrir LoTW, QRZ og Club Log. Gátt 2237 = sú sem WSJT-X notar: ef WSJT-X er opið á sömu tölvu skaltu bæta annarri gátt við dagbókarforritið eða nota áframsendingu (multicast 224.0.0.1).
+Il registro viene salvato anche nel log delle sessioni.	Dagbókin er líka vistuð í dagbók lotunnar.
+Il registro è il file registro.adi nella cartella dei dati del programma.	Dagbókin er skráin registro.adi í gagnamöppu forritsins.
+Il ROS ha raggiunto 	SWR náði 
+il router del server non accetta altre porte	beinir þjónsins tekur ekki við fleiri gáttum
+Il router di questo PC non risponde con UPnP, quindi le porte non sono state aperte.	Beinir þessarar tölvu svarar ekki á UPnP, svo gáttirnar voru ekki opnaðar.
+il router di questo PC non risponde con UPnP: uso porte del PC, che funzionano solo con DMZ o inoltro manuale. Per inoltrarle a mano scegli due porte fisse in Impostazioni › PORTE APERTE SUL ROUTER	beinir þessarar tölvu svarar ekki á UPnP: ég nota gáttir tölvunnar, sem virka aðeins með DMZ eða handvirkri áframsendingu. Til að áframsenda þær handvirkt skaltu velja tvær fastar gáttir í Stillingum › GÁTTIR OPNAÐAR Í BEININUM
+Il router ha accettato le porte con UPnP, ma da internet non si entra	Beinirinn samþykkti gáttirnar með UPnP en ekki er hægt að komast inn af netinu
+il router non ha aperto la nuova porta audio (	beinirinn opnaði ekki nýju hljóðgáttina (
+il router non ha aperto porte raggiungibili da internet (	beinirinn opnaði engar gáttir sem nást af netinu (
+il router non può aprire la porta (in uso o politica)	beinirinn getur ekki opnað gáttina (í notkun eða regla)
+il router non risponde a PCP	beinirinn svarar ekki á PCP
+il router non risponde con UPnP (	beinirinn svarar ekki á UPnP (
+il router non risponde più a UPnP: ricomincio la ricerca	beinirinn svarar ekki lengur á UPnP: ég byrja leitina upp á nýtt
+il router rifiuta le porte con 	beinirinn hafnar gáttunum með 
+Il router risponde con 	Beinirinn svarar með 
+il server	þjónninn
+Il server ha tolto il PTT	Þjónninn sleppti PTT
+Il server le usa al posto delle porte automatiche, che cambiano a ogni avvio.	Þjónninn notar þær í stað sjálfvirku gáttanna, sem breytast við hverja ræsingu.
+Il server sta preparando l'accesso: riprova tra qualche secondo.	Þjónninn er að undirbúa aðganginn: reyndu aftur eftir nokkrar sekúndur.
+il server ti ha impostato in solo ascolto	þjónninn setti þig í aðeins hlustun
+Il server userà porte locali: vanno bene dalla stessa rete locale, oppure da fuori con una DMZ o un inoltro manuale sul router.\n\n	Þjónninn mun nota staðbundnar gáttir: þær virka af sama staðarneti eða utan frá með DMZ eða handvirkri áframsendingu í beininum.\n\n
+il server è dietro CGNAT o un firewall e il router di questo PC non apre porte con UPnP	þjónninn er bak við CGNAT eða eldvegg og beinir þessarar tölvu opnar ekki gáttir með UPnP
+il server è dietro CGNAT o un firewall e nemmeno le porte di questo PC sono raggiungibili da internet (anche qui CGNAT o firewall)	þjónninn er bak við CGNAT eða eldvegg og gáttir þessarar tölvu nást heldur ekki af netinu (líka hér CGNAT eða eldveggur)
+Il server è occupato: è collegato 	Þjónninn er upptekinn, stjórnandi tengdur: 
+Il tuo operatore sembra usare il CGNAT: il server potrebbe non essere raggiungibile da internet.	Þjónustuaðilinn þinn virðist nota CGNAT: hugsanlega næst ekki í þjóninn af netinu.
+Impossibile aprire l'ingresso audio	Get ekki opnað hljóðinntakið
+Impossibile aprire l'uscita audio	Get ekki opnað hljóðúttakið
+Imposta	Stilla
+Impostazioni	Stillingar
+Impronta dell'abbinamento	Fingrafar pörunar
+in ascolto su HTTPS porta 	hlustar á HTTPS-gátt 
+in ascolto su ws://127.0.0.1:	hlustar á ws://127.0.0.1:
+In attesa dei dati del panadapter…	Bíð eftir panadapter-gögnum…
+In attesa del client	Bíð eftir biðlaranum
+In attesa del client…	Bíð eftir biðlaranum…
+In attesa dell'abbinamento	Bíð eftir pörun
+In avvio…	Ræsir…
+In questo PC	Á þessari tölvu
+In SSB gli stessi tasti tornano messaggi WAV	Í SSB verða sömu lyklar aftur WAV-skilaboð
+In SSB, AM e FM toglie il fruscio tra un intervento e l'altro: apre solo quando sente una voce, non con portanti o scariche.	Í SSB, AM og FM fjarlægir það suðið milli tveggja sendinga: það opnast aðeins þegar það heyrir rödd, ekki við burðarbylgjur eða suð.
+IN TRASMISSIONE	SENDIR
+In trasmissione da 	Sendir í 
+In trasmissione non cambio 	Meðan á sendingu stendur breyti ég ekki 
+Indirizzo	Vistfang
+indirizzo annunciato dalla radio	vistfang gefið upp af stöðinni
+Indirizzo del programma della radio (TCI)	Vistfang forrits stöðvarinnar (TCI)
+indirizzo dell'IC-7300	Vistfang IC-7300
+indirizzo dell'IC-7300MK2	Vistfang IC-7300MK2
+Indirizzo della radio	Vistfang stöðvarinnar
+indirizzo di fabbrica	verksmiðjuvistfang
+indirizzo pubblico	opinbert vistfang
+Informazioni e licenze	Um forritið og leyfi
+Ingresso del PTT	PTT-inntak
+Ingresso del tasto CW	Inntak CW-lykils
+ingresso seriale	raðinntak
+Ingresso: audio RX della radio (va al client)	Inntak: RX-hljóð stöðvarinnar (fer til biðlarans)
+Inserisci il nominativo.	Sláðu inn kallmerkið.
+installato come Flatpak: per aggiornarlo scarica il file .flatpak nuovo dalla pagina delle versioni e installalo con «flatpak install --user ./IP-TRX-CTRL-…flatpak» (o aprilo con un doppio clic)	sett upp sem Flatpak: til að uppfæra skaltu sækja nýju .flatpak-skrána af útgáfusíðunni og setja hana upp með «flatpak install --user ./IP-TRX-CTRL-…flatpak» (eða opna hana með tvísmelli)
+installato con il gestore dei pacchetti del sistema: per aggiornarlo installa il pacchetto nuovo allo stesso modo	sett upp með pakkastjóra kerfisins: til að uppfæra skaltu setja nýja pakkann upp á sama hátt
+installato con il pacchetto di Slackware: per aggiornarlo scarica il .txz nuovo e installalo da root con «upgradepkg ip-trx-ctrl-…txz»	sett upp með Slackware-pakkanum: til að uppfæra skaltu sækja nýja .txz og setja hann upp sem root með «upgradepkg ip-trx-ctrl-…txz»
+Installazione di IP-TRX-CTRL 	Uppsetning IP-TRX-CTRL 
+Intensità	Styrkur
+Intensità cascata	Styrkur fossins
+Interrotto	Rofið
+Inverti ruoli	Skipta um hlutverk
+Invia	Senda
+Invio ai programmi di log spento: si accende in Impostazioni › REGISTRO DEI QSO.	Sending til dagbókarforrita er óvirk: kveiktu á henni í Stillingum › QSO-DAGBÓK.
+Invio CW (testo delle macro dal client)	CW-sending (fjölvatexti frá biðlaranum)
+IP pubblico non verificabile dai servizi esterni	Opinber IP ekki prófanleg af ytri þjónustum
+IP pubblico visto da internet: 	Opinber IP ekki prófanleg af ytri þjónustum 
+IP server	Opinber IP séð af netinu:
+IP-TRX-CTRL abbinamento	IP-TRX-CTRL pörun
+IP-TRX-CTRL abbinamento client	IP-TRX-CTRL pörun biðlara
+IP-TRX-CTRL azzurra	IP-TRX-CTRL ljósblátt
+IP-TRX-CTRL pagina web	IP-TRX-CTRL vefsíða
+IP-TRX-CTRL · prima configurazione	IP-TRX-CTRL · fyrsta uppsetning
+IP-TRX-CTRL · protezione ROS	IP-TRX-CTRL · SWR-vörn
+IP-TRX-CTRL · versioni	IP-TRX-CTRL · útgáfur
+IP-TRX-CTRL – GUIDA RAPIDA	IP-TRX-CTRL – STUTTAR LEIÐBEININGAR
+IP-TRX-CTRL.app è in una cartella in cui non puoi scrivere (o è ancora dentro il .dmg): spostalo in Applicazioni	IP-TRX-CTRL.app er í möppu sem þú getur ekki skrifað í (eða enn í .dmg-skránni): færðu það í Forrit
+IPv4 sì (	IPv4 já (
+IPv6 solo locale (	IPv6 aðeins staðbundið (
+IPv6 sì (	IPv6 já (
+Jitter buffer (pre-riempimento): 	Jitter-biðminni (forfylling): 
+KEYER (solo client)\nSSB: F1..F8 trasmettono messaggi WAV (pulsante «File WAV…»). Filtro, compressore e volume come in WavPTT.\nCW: F1..F8 trasmettono testi in CW con il keyer interno della radio (pulsante «Macro…»).\nVariabili: {MYCALL} {CALL} {NR} {RST}. Ctrl+Alt+F1..F8 funzionano anche da altri programmi. Esc interrompe.	LYKLUN (aðeins biðlari)\nSSB: F1..F8 senda WAV-skilaboð (hnappurinn «WAV-skrár…»). Sía, þjappa og hljóðstyrkur eins og í WavPTT.\nCW: F1..F8 senda CW-texta með innbyggðri lyklun stöðvarinnar (hnappurinn «Fjölvi…»).\nBreytur: {MYCALL} {CALL} {NR} {RST}. Ctrl+Alt+F1..F8 virka líka úr öðrum forritum. Esc stöðvar.
+keyer della radio via CAT	lyklun stöðvarinnar um CAT
+l'altro PC chiede di tornare a TCP	hin tölvan biður um að fara aftur í TCP
+L'altro PC ha una versione più vecchia	Hin tölvan hefur eldri útgáfu
+l'altro PC riceve su UDP	hin tölvan tekur á móti á UDP
+l'operatore si è scollegato: il primo che si ricollega trasmette	stjórnandinn aftengdist: sá sem tengist fyrst aftur sendir
+l'UPnP l'ha dato un altro apparecchio della rete (	UPnP kom frá öðru tæki á netinu (
+la cartella del programma (	möppu forritsins (
+La chiave del server «	Lykill þjónsins «
+la frequenza del VFO B	Tíðni VFO B
+la porta CW coincide con quella del CAT (aperta da rigctld): il CW viene inviato via CAT; scegli la seconda porta seriale della radio o un adattatore	CW-gáttin er sú sama og CAT-gáttin (opnuð af rigctld): CW er sent um CAT; veldu hitt raðtengi stöðvarinnar eða millistykki
+la radio accetta il collegamento, accesso in corso…	stöðin samþykkir tenginguna, skrái inn…
+la radio concede CI-V e audio, apertura dei flussi…	stöðin veitir CI-V og hljóð, opna straumana…
+la radio ha chiuso i flussi di CI-V e audio	stöðin lokaði CI-V- og hljóðstraumunum
+la radio ha chiuso il collegamento	stöðin lokaði tengingunni
+la radio ha chiuso la sessione: mi ricollego	stöðin lokaði lotunni: tengist aftur
+la radio ha rifiutato il rinnovo dell'accesso: mi ricollego	stöðin hafnaði endurinnskráningu: tengist aftur
+la radio ha tolto CI-V e audio (un altro programma?): mi ricollego	stöðin dró CI-V og hljóð til baka (annað forrit?): tengist aftur
+La radio non accetta testo CW via CAT (send_morse)	Stöðin samþykkir ekki CW-texta um CAT (send_morse)
+La radio non risponde su nessuna porta: controlla cavo, alimentazione e impostazioni CI-V/CAT.	Stöðin svarar ekki á neinni gátt: athugaðu kapal, aflgjafa og CI-V/CAT-stillingar.
+la radio rifiuta il collegamento: un altro programma (ARCP-890, wfview…) è già collegato, o KNS è spento nel menu	stöðin hafnar tengingunni: annað forrit (ARCP-890, wfview…) er þegar tengt, eða KNS er óvirkt í valmyndinni
+la radio risponde ma non dà l'identificativo	stöðin svarar en gefur ekki upp auðkenni
+la radio risponde, accesso in corso…	stöðin svarar, skrái inn…
+la radio risponde, identificativo 	stöðin svarar, auðkenni 
+La radio è collegata in rete (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705…; Kenwood TS-890S): niente cavi USB al PC	Stöðin er tengd við netið (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705…; Kenwood TS-890S): engar USB-snúrur í tölvuna
+la radio è in uso da 	stöðin er í notkun hjá 
+La rete di Windows è impostata come «Pubblica»: Windows blocca le risposte del router. Impostazioni › Rete e Internet › proprietà della rete › scegli «Privata», poi riavvia il programma.	Windows-netið er stillt á «Opinbert»: Windows lokar á svör beinisins. Stillingar › Net og internet › eiginleikar netsins › veldu «Einkanet», endurræstu svo forritið.
+LAN Icom	Icom LAN
+Larghezza	Breidd
+Lascia bloccata	Láta vera lokað
+Latenza	Seinkun
+Le impostazioni valgono sul server (è lui che misura il ROS e blocca la trasmissione): vengono mandate al server al salvataggio.	Stillingarnar gilda á þjóninum (það er hann sem mælir SWR og lokar sendingu): þær eru sendar til þjónsins þegar þú vistar.
+Le impostazioni valgono sul server. Per cambiarle da qui collega il client a un server 0.2.4 o successivo con la radio in funzione.	Stillingarnar gilda á þjóninum. Til að breyta þeim héðan skaltu tengja biðlarann við þjón 0.2.4 eða nýrri með kveikt á stöðinni.
+Le memorie del server le cambia solo un client che può trasmettere (	Minni þjónsins getur aðeins biðlari sem má senda breytt (
+Le parti nuove si possono nascondere per tenere la finestra più piccola.	Nýju hlutana má fela til að halda glugganum minni.
+Leggi dalla radio	Lesa úr stöðinni
+Leggo l'elenco delle radio da Hamlib…	Les lista yfir stöðvar úr Hamlib…
+libX11 non disponibile: 	libX11 ekki í boði: 
+Linux / Raspberry: il programma crea da solo due cavi (IP-TRX-CTRL RX e TX) con pactl.	Linux / Raspberry: forritið býr sjálft til tvo kapla (IP-TRX-CTRL RX og TX) með pactl.
+Livello	Styrkur
+Livello audio ricevuto dal client	Hljóðstyrkur móttekinn frá biðlaranum
+Livello audio ricevuto dal server	Hljóðstyrkur móttekinn frá þjóninum
+Livello audio ricevuto dalla radio	Hljóðstyrkur móttekinn frá stöðinni
+Livello Hamlib per il guadagno TX (es. MICGAIN)	Hamlib-stig fyrir TX-mögnun (t.d. MICGAIN)
+lo split	split
+Locatore	Reitur
+Macro CW (F1 – F8)	CW-fjölvi (F1 – F8)
+Manda ogni QSO ai programmi di log con il protocollo UDP di WSJT-X (GridTracker, JTAlert, Log4OM, N1MM…)	Senda hvert QSO til dagbókarforrita með UDP-samskiptareglu WSJT-X (GridTracker, JTAlert, Log4OM, N1MM…)
+manipolatore CW	CW-lykill
+Manipolatore iambico, modo A	Jambískur lykill, hamur A
+Manipolatore iambico, modo B	Jambískur lykill, hamur B
+Memorie	Minni
+Memorie (di questo PC e del server)	Minni (þessarar tölvu og þjónsins)
+Memorie WAV (F1 – F8)	WAV-minni (F1 – F8)
+messaggio di controllo 	stjórnskilaboð 
+metodo non permesso	aðferð ekki leyfð
+Metodo PTT e CW	PTT- og CW-aðferð
+Metti mute	Þagga
+Mi scollego da «	Ég aftengist frá «
+Microfono (verso la radio)	Hljóðnemi (til stöðvarinnar)
+Microfono non disponibile (permesso negato?)	Hljóðnemi ekki í boði (aðgangi hafnað?)
+MIDI non disponibile sul Mac: usa il modo tastiera. 	MIDI ekki í boði á Mac: notaðu lyklaborðsham. 
+minuti	mínútur
+Mio IP	Mín IP
+Mio IP (client)	Mín IP (biðlari)
+Mio nominativo	Mitt kallmerki
+Modello (Hamlib)	Gerð (Hamlib)
+modello e indirizzo dell'IC-7300	Gerð og vistfang IC-7300
+modo	hamur
+MODO CW\nCascata 0-2000 Hz e decodificatore sul pitch (200-1000 Hz, letto dalla radio). Clic su un segnale nella fascia\ndel pitch per spostare il pitch; clic fuori dalla fascia per aprire una finestra di decodifica in più.\nDecodifica (dalla 0.3.9): «DeepCW (rete neurale)» o «Classico». DeepCW è la rete di deepcw-engine (e04, MIT)\nriscritta in C#: ascolta 25 Hz attorno al segnale e legge anche segnali sotto il rumore; il testo esce con 2-3\nsecondi di ritardo, quando è sicuro. La «Larghezza» diventa il campo in cui la sintonia fine automatica\ncerca il segnale (±25-100 Hz). Il Classico usa soglia e velocità RX come prima.	CW-HAMUR\nFoss 0-2000 Hz og afkóðari á tónhæðinni (200-1000 Hz, lesin úr stöðinni). Smelltu á merki á tónhæðar-\nbandinu til að færa tónhæðina; smelltu utan bandsins til að opna auka afkóðunarglugga.\nAfkóðun (frá 0.3.9): «DeepCW (tauganet)» eða «Klassískt». DeepCW er netið úr deepcw-engine (e04, MIT)\nendurskrifað í C#: það hlustar 25 Hz kringum merkið og les líka merki undir suðinu; textinn kemur 2-3\nsekúndum seinna, þegar hann er öruggur. «Breidd» verður svæðið þar sem sjálfvirka fínstillingin\nleitar að merkinu (±25-100 Hz). Klassískt notar þröskuld og RX-hraða eins og áður.
+MODO CW: FILTRO E CASCATA\nEntrando in CW il programma chiede alla radio il filtro largo (3000 Hz di serie, scelta 1200-3600 Hz) così la\ncascata mostra tutta la banda 0-2000 Hz; togli «Filtro largo» per tornare al filtro stretto. Il cursore\n«Intensità» abbassa il colore del rumore e fa risaltare i segnali; dalla 0.3.9, come in SkyRoof di VE3NEA, ci\nsono anche «Contrasto» e «Colori» (le tavolozze di SkyRoof, valide anche per il panadapter), ogni riga è riferita\nal suo rumore e i segnali stretti non spariscono quando la cascata è bassa. Dalla 0.2.5 la cascata scorre 3 volte più\nveloce (una colonna ogni 21 ms circa, circa 14 secondi visibili). A destra lo scostamento dal pitch (000 sul\npitch), a sinistra la QRG reale dei segnali; col mouse sulla cascata si legge la QRG precisa del punto.	CW-HAMUR: SÍA OG FOSS\nÞegar skipt er í CW biður forritið stöðina um breiðu síuna (3000 Hz sjálfgefið, val 1200-3600 Hz), svo\nfossinn sýnir allt bandið 0-2000 Hz; taktu hakið af «Breið sía» til að fara aftur í þröngu síuna. Sleðinn\n«Styrkur» lækkar lit suðsins og lætur merkin skera sig úr; frá 0.3.9 eru, eins og í SkyRoof eftir VE3NEA,\nlíka «Birtuskil» og «Litir» (litaspjöld SkyRoof, gilda líka fyrir panadapterinn), hver lína sést miðað\nvið eigið suð og þröng merki hverfa ekki þegar fossinn er lágur. Frá 0.2.5 rennur fossinn 3 sinnum\nhraðar (dálkur á um 21 ms fresti, um 14 sekúndur sýnilegar). Til hægri frávikið frá tónhæðinni (000 á\ntónhæðinni), til vinstri raunveruleg tíðni merkjanna; með músina á fossinum lestu nákvæma tíðni punktsins.
+Mute / inibizione: 	Þöggun / lokun: 
+Mute / inibizione: —	Þöggun / lokun: —
+Mute dell'ingresso audio del server tolto in automatico.	Þöggun á hljóðinntaki þjónsins fjarlægð sjálfkrafa.
+Mute dell'uscita audio del server tolto in automatico.	Þöggun á hljóðúttaki þjónsins fjarlægð sjálfkrafa.
+Nel menu della radio: Set › Network › Network Control ON, e un utente in Network User1 (nome e password, al massimo 16 caratteri; IC-705: anche Wi-Fi o rete LAN attiva e collegata). Il programma parla con la radio come RS-BA1, wfview e Hamlib: tre porte UDP (controllo 50001, poi CI-V e audio sulle porte che la radio assegna), audio LPCM 16 bit a 48 kHz ricampionato a 8 kHz. Radio previste: IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705, IC-905. Lascia il modello su «Automatico»: il programma riconosce da solo la radio (dal nome con cui si presenta in rete e dall'identificativo che dà al comando CI-V 19 00) e trova l'indirizzo CI-V che risponde, anche se cambiato nel menu. Kenwood TS-890S: menu KNS acceso con un utente (fino a 32 caratteri), porta 60000; il programma accede con KNS (CAT su TCP 60000, audio VoIP RTP a 16 kHz su UDP 60001) e nel menu della radio l'ingresso audio di trasmissione va messo su LAN. Da fuori casa: VPN (Tailscale, WireGuard) verso la rete della radio, oppure le porte aperte sul router (Icom UDP 50001-50003, Kenwood TCP 60000 e UDP 60001).	Í valmynd stöðvarinnar: Set › Network › Network Control ON og notandi í Network User1 (nafn og lykilorð, mest 16 stafir; IC-705: líka Wi-Fi eða LAN virkt og tengt). Forritið talar við stöðina eins og RS-BA1, wfview og Hamlib: þrjár UDP-gáttir (stjórnun 50001, síðan CI-V og hljóð á gáttunum sem stöðin úthlutar), LPCM-hljóð 16 bita á 48 kHz endursýnt í 8 kHz. Studdar stöðvar: IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705, IC-905. Láttu gerðina vera á «Sjálfvirkt»: forritið greinir stöðina sjálft (á nafninu sem hún sýnir á netinu og auðkenninu sem hún gefur á CI-V-skipunina 19 00) og finnur CI-V-vistfangið sem svarar, líka ef því hefur verið breytt í valmyndinni. Kenwood TS-890S: KNS-valmyndin virk með notanda (allt að 32 stafir), gátt 60000; forritið skráir sig inn með KNS (CAT á TCP 60000, VoIP-hljóð RTP á 16 kHz á UDP 60001) og í valmynd stöðvarinnar þarf hljóðinntak fyrir sendingu að vera stillt á LAN. Utan heimilis: VPN (Tailscale, WireGuard) á net stöðvarinnar eða gáttirnar opnar í beininum (Icom UDP 50001-50003, Kenwood TCP 60000 og UDP 60001).
+Nel programma digitale scegli la radio «TCI Client» (JTDX: Impostazioni › Radio › TCI) con indirizzo 127.0.0.1 e questa porta (di serie 40001): frequenza, modo, split e PTT passano alla radio, l'audio ricevuto arriva al programma e quello che trasmette va alla radio, come per una radio SDR con TCI. Il server ascolta solo su questo PC. Stato: 	Í stafræna forritinu skaltu velja stöðina «TCI Client» (JTDX: Settings › Radio › TCI) með vistfanginu 127.0.0.1 og þessari gátt (40001 sjálfgefið): tíðni, hamur, split og PTT fara til stöðvarinnar, móttekið hljóð kemur í forritið og það sem forritið sendir fer til stöðvarinnar, eins og fyrir SDR-stöð með TCI. Þjónninn hlustar aðeins á þessari tölvu. Staða: 
+Nero	Svart
+nero	svart
+nessun abbinamento	engin pörun
+nessun altro router UPnP: non uso l'apparecchio 	enginn annar UPnP-beinir: ég nota ekki tækið 
+nessun broker	enginn miðlari
+Nessun cavo trovato: installa BlackHole 2ch (brew install blackhole-2ch) e riavvia il programma.	Enginn kapall fannst: settu upp BlackHole 2ch (brew install blackhole-2ch) og endurræstu forritið.
+Nessun cavo trovato: installa VB-CABLE (lo propone l'installatore) e riavvia il PC.	Enginn kapall fannst: settu upp VB-CABLE (uppsetningarforritið býður það) og endurræstu tölvuna.
+Nessun client abbinato.	Enginn paraður biðlari.
+Nessun dispositivo MIDI trovato. 	Ekkert MIDI-tæki fannst. 
+Nessun filtro	Engin sía
+nessun filtro: escono anche le porte alte	engin sía: líka háar gáttir fara út
+nessun indirizzo del server sul broker	ekkert vistfang þjóns á miðlaranum
+nessun indirizzo IPv6 pubblico su questo PC	ekkert opinbert IPv6-vistfang á þessari tölvu
+nessun pacchetto UDP da 4 s	enginn UDP-pakki í 4 s
+nessun server abbinato	enginn paraður þjónn
+Nessun server abbinato.	Enginn paraður þjónn.
+Nessun server ha risposto a questo codice fisso (cifre sbagliate, codice fisso disattivato o cambiato, server spento).	Enginn þjónn svaraði þessum fasta kóða (rangir stafir, fastur kóði óvirkur eða breyttur, slökkt á þjóni).
+Nessun server ha risposto a questo numero (cifre sbagliate, numero scaduto o broker MQTT irraggiungibili).	Enginn þjónn svaraði þessu númeri (rangir stafir, númerið útrunnið eða MQTT-miðlararnir nást ekki).
+nessuna memoria	engin minni
+Nessuna porta aperta sul router: aspetto le porte del client	Engin gátt opin í beininum: bíð eftir gáttum biðlarans
+Nessuna porta apribile	Engin gátt hægt að opna
+nessuna porta per il CW: il CW viene inviato via CAT	engin gátt fyrir CW: CW er sent um CAT
+Nessuna porta è apribile: io mi spengo perché non riesco a funzionare.	Engin gátt hægt að opna: ég slekk á mér því ég get ekki starfað.
+nessuna porta è risultata raggiungibile da internet su nessuno dei due lati	engin gátt reyndist nást af netinu hvorugu megin
+nessuna risorsa libera	engin laus tilföng
+nessuna risposta	ekkert svar
+nessuna risposta (i pacchetti vengono scartati: firewall, router senza inoltro o CGNAT)	ekkert svar (pökkum er hent: eldveggur, beinir án áframsendingar eða CGNAT)
+Niente cambi di frequenza, modo, filtro e split durante la trasmissione	Engar breytingar á tíðni, ham, síu og split meðan á sendingu stendur
+Nome	Nafn
+nome del client	nafn biðlarans
+nome del server	nafn þjónsins
+Nome sul tasto	Nafn hnappsins
+nome utente (da 1 a 32 caratteri) e password (al massimo 32) dell'utente KNS della radio	notandanafn (1 til 32 stafir) og lykilorð (mest 32) KNS-notanda stöðvarinnar
+Nome utente e password della radio: al massimo 	Notandanafn og lykilorð stöðvarinnar: mest 
+nome utente e password della radio: al massimo 16 caratteri (come nel menu Network User della radio)	notandanafn og lykilorð stöðvarinnar: mest 16 stafir (eins og í valmynd stöðvarinnar Network User)
+nome utente o password della radio sbagliati	rangt notandanafn eða lykilorð stöðvarinnar
+nome utente o password KNS sbagliati (provati amministratore e utente): controlla il menu KNS della radio	rangt KNS-notandanafn eða -lykilorð (stjórnandi og notandi prófaðir): athugaðu KNS-valmynd stöðvarinnar
+Nominativo	Kallmerki
+nominativo	kallmerki
+non autorizzato (PCP disattivato o vietato per questo PC nel router)	ekki heimilað (PCP óvirkt eða bannað fyrir þessa tölvu í beininum)
+non avviata: 	ekki ræst: 
+Non c'è ancora un abbinamento da esportare.	Engin pörun til að flytja út enn.
+Non collegato al server	Ekki tengt við þjóninn
+non configurata	ekki stillt
+non disponibile su Windows 32 bit	ekki í boði á 32 bita Windows
+Non disponibile su Windows 32 bit.	Ekki í boði á 32 bita Windows.
+non disponibile: 	ekki í boði: 
+Non disponibili nella versione per Windows 32 bit.	Ekki í boði í útgáfunni fyrir 32 bita Windows.
+non il router che porta a internet: le porte aperte lì non arrivano da fuori.\nAttiva l'UPnP sul router principale (di solito 192.168.1.1 o 192.168.0.1) e, se puoi, spegnilo sull'altro apparecchio. Oppure scegli due porte in Impostazioni › PORTE APERTE SUL ROUTER e inoltrale a mano verso questo PC.	ekki beinirinn að netinu: gáttir opnaðar þar komast ekki inn utan frá.\nKveiktu á UPnP í aðalbeininum (venjulega 192.168.1.1 eða 192.168.0.1) og ef hægt er slökktu á því í hinu tækinu. Eða veldu tvær gáttir í Stillingum › GÁTTIR OPNAÐAR Í BEININUM og áframsendu þær handvirkt til þessarar tölvu.
+NON raggiungibile	næst EKKI
+Non riesco a preparare l'abbinamento: il motivo è nell'ultima riga del registro qui sotto. Poi premi Riprova.	Ég get ekki undirbúið pörunina: ástæðan er í síðustu línu dagbókarinnar hér að neðan. Ýttu síðan á Reyna aftur.
+Non riesco a salvare: 	Get ekki vistað: 
+Non riesco a salvarla: 	Get ekki vistað hana: 
+Non riesco a salvarlo: 	Get ekki vistað það: 
+Non riesco a scrivere il registro: 	Get ekki skrifað dagbókina: 
+non risponde	svarar ekki
+non sono compatibili. Aggiorna tutti e due i PC alla stessa versione.	eru ekki samhæfar. Uppfærðu báðar tölvur í sömu útgáfu.
+non verificabile	ekki prófanlegt
+non verificabile (portquiz.net non risponde)	ekki prófanlegt (portquiz.net svarar ekki)
+non verificabile (servizi esterni non disponibili): la considero buona	ekki prófanlegt (ytri þjónustur ekki í boði): ég tel hana góða
+Notch automatico (ANF)	Sjálfvirkt notch (ANF)
+Notch automatico (Hamlib ANF)	Sjálfvirkt notch (Hamlib ANF)
+Note	Athugasemdir
+Note (	Athugasemdir (
+Notte	Nótt
+notte	nótt
+NOVITÀ DELLA 0.3.9\n- Decodifica CW con la rete neurale DeepCW (scheda CW › «Decodifica»), cascata in stile SkyRoof con «Contrasto»\n  e «Colori»: vedi MODO CW più sotto.\n- Meno RAM: l'eseguibile non è più compresso (26-40 MB in meno mentre il programma è aperto).\n- Ricerca del router (UPnP): il programma chiede prima al router se risponde e solo dopo usa Open.NAT; prima\n  la ricerca poteva occupare fino a tre core per 30 secondi ogni minuto e mezzo.\n- Linux: niente giri a vuoto se la scheda audio USB si stacca.	NÝTT Í 0.3.9\n- CW-afkóðun með tauganetinu DeepCW (flipinn CW › «Afkóðun»), foss í SkyRoof-stíl með «Birtuskil»\n  og «Litir»: sjá CW-HAMUR neðar.\n- Minna vinnsluminni: forritsskráin er ekki lengur þjöppuð (26-40 MB minna meðan forritið er opið).\n- Leit að beini (UPnP): forritið spyr fyrst hvort beinirinn svari og notar Open.NAT aðeins eftir það; áður\n  gat leitin hlaðið allt að þrjá kjarna í 30 sekúndur á eins og hálfs mínútu fresti.\n- Linux: engar tómar lykkjur ef USB-hljóðkortið er tekið úr sambandi.
+NOVITÀ DELLA 0.4.0\n- .NET 10: .NET 8 non riceve più correzioni di sicurezza dal 10 novembre 2026 (Windows 7 resta su .NET 6).\n- Aggiornamenti firmati: l'aggiornamento automatico installa solo versioni firmate dall'autore (SHA256SUMS\n  firmato); un file sostituito su GitHub o una versione senza firma non si installano da soli.\n- Flatpak per Linux (x86_64 e ARM64) con Hamlib e i cavi audio virtuali; Homebrew sui Mac; winget su Windows.\n- Audio Opus con meno memoria temporanea (Concentus 2.2).	NÝTT Í 0.4.0\n- .NET 10: .NET 8 fær engar öryggisuppfærslur frá 10. nóvember 2026 (Windows 7 helst á .NET 6).\n- Undirritaðar uppfærslur: sjálfvirka uppfærslan setur aðeins upp útgáfur undirritaðar af höfundi (undirritað\n  SHA256SUMS); skrá sem skipt hefur verið út á GitHub eða útgáfa án undirskriftar er ekki sett upp sjálfkrafa.\n- Flatpak fyrir Linux (x86_64 og ARM64) með Hamlib og sýndarhljóðköplunum; Homebrew á Mac; winget á Windows.\n- Opus-hljóð með minna bráðabirgðaminni (Concentus 2.2).
+NR neurale	Tauga-NR
+NR neurale spento: 	Tauga-NR af: 
+Numero	Númer
+Numero di abbinamento (10 cifre) mostrato dal server, o codice fisso del server (12 cifre)	Pörunarnúmer (10 stafir) sýnt af þjóninum, eða fastur kóði þjónsins (12 stafir)
+Numero di abbinamento da dettare al client (10 minuti, una sola volta)	Pörunarnúmer sem lesa á upp fyrir biðlarann (10 mínútur, aðeins einu sinni)
+Numero non valido: servono 	Ógilt númer: þarf 
+numero temporaneo	tímabundið númer
+nuova	nýtt
+Nuova QRG (Hz)	Ný tíðni (Hz)
+Ogni QSO va anche a 	Hvert QSO fer líka til 
+Operatore alla radio (	Stjórnandi við stöðina (
+pacat/parec non disponibili: 	pacat/parec ekki í boði: 
+Pacchetti persi	Tapaðir pakkar
+PACCHETTO	PAKKI
+pactl non disponibile (installa pulseaudio-utils o pipewire-pulse)	pactl ekki í boði (settu upp pulseaudio-utils eða pipewire-pulse)
+pagina non trovata	síðan fannst ekki
+pagina web	vefsíða
+pagina web da 	vefsíða frá 
+Panadapter dallo scopio della radio (comandi CI-V 27 10 e 27 11 sul flusso di rete)	Panadapter frá skjá stöðvarinnar (CI-V-skipanir 27 10 og 27 11 um netstrauminn)
+PANADAPTER DELLA RADIO	PANADAPTER STÖÐVARINNAR
+PANADAPTER DELLA RADIO (dalla 0.3.0)\nLo spettro della radio, a scelta: sul server Impostazioni › Panadapter (spento all'installazione), su ogni PC\nImpostazioni › Finestra principale. SDR con CAT via TCI: flusso IQ, niente altro da impostare. Icom con scopio:\nuna porta CI-V che Hamlib non usa (per esempio la seconda porta USB impostata come CI-V), velocità e indirizzo\nCI-V della radio. Clic sullo spettro = sintonia lì, rotella = un passo. Funzione nuova: se resta in attesa dei\ndati, la riga di stato e sessioni.log (righe PANADAPTER) dicono cosa manca.\nFonti: Icom CI-V Reference Guide IC-9700 e IC-7300MK2 (comandi 27 00, 27 10, 27 11)\n  https://www.icomfrance.com/uploads/files/produit/not-IC-9700_ENG_CI-V_1-en.pdf\n  https://icomuk.co.uk/files/icom/PDF/productAdditionalFile/IC-7300MK2_ENG_CI-V_0.pdf\n  Libreria TCI github.com/ftl/tci (iq_start, iq_samplerate, dds, rx_nr_enable, rx_nb_enable, rx_anf_enable, sql_enable)\n  https://pkg.go.dev/github.com/ftl/tci/client\n  Manuale di rigctl (funzioni NR, NB, ANF, COMP; livelli ATT, PREAMP, AGC, SQL, ALC)\n  https://hamlib.sourceforge.net/html/rigctl.1.html	PANADAPTER STÖÐVARINNAR (frá 0.3.0)\nRóf stöðvarinnar, valfrjálst: á þjóninum Stillingar › Panadapter (óvirkt við uppsetningu), á hverri tölvu\nStillingar › Aðalgluggi. SDR með CAT um TCI: IQ-straumur, ekkert annað að stilla. Icom með skjá:\nCI-V-gátt sem Hamlib notar ekki (til dæmis hin USB-gáttin stillt sem CI-V), hraði stöðvarinnar og CI-V-\nvistfang. Smellur á rófið = stilla þangað, hjól = eitt skref. Nýtt: ef hann heldur áfram að bíða eftir\ngögnum segja stöðulínan og sessioni.log (línur PANADAPTER) hvað vantar.\nHeimildir: Icom CI-V Reference Guide IC-9700 og IC-7300MK2 (skipanir 27 00, 27 10, 27 11)\n  https://www.icomfrance.com/uploads/files/produit/not-IC-9700_ENG_CI-V_1-en.pdf\n  https://icomuk.co.uk/files/icom/PDF/productAdditionalFile/IC-7300MK2_ENG_CI-V_0.pdf\n  TCI-safn github.com/ftl/tci (iq_start, iq_samplerate, dds, rx_nr_enable, rx_nb_enable, rx_anf_enable, sql_enable)\n  https://pkg.go.dev/github.com/ftl/tci/client\n  rigctl-handbókin (aðgerðir NR, NB, ANF, COMP; stig ATT, PREAMP, AGC, SQL, ALC)\n  https://hamlib.sourceforge.net/html/rigctl.1.html
+Panadapter della radio (se il server lo fornisce)	Panadapter stöðvarinnar (ef þjónninn býður hann)
+PANADAPTER DELLA RADIO (SERVER)	PANADAPTER STÖÐVARINNAR (ÞJÓNN)
+Panadapter della radio per i client e per questa finestra	Panadapter stöðvarinnar fyrir biðlarana og þennan glugga
+Passo di sintonia	Stilliskref
+PEDALE PTT E TASTO CW (CLIENT)	PTT-PEDALI OG CW-LYKILL (BIÐLARI)
+PEDALE PTT E TASTO CW (client)\nImpostazioni › «Pedale PTT e tasto CW». Collega un pedale tra RTS e CTS e un tasto verticale tra DTR e DSR di una\nporta seriale (anche adattatore USB): il programma alza RTS e DTR e legge CTS/DSR/DCD ogni millisecondo.\nIl tasto viene ripetuto sul server con un ritardo fisso (250 ms di serie) che assorbe i ritardi di internet.\nVa bene anche la porta virtuale di un altro programma: su Windows una coppia com0com (RTS→CTS, DTR→DSR).	PTT-PEDALI OG CW-LYKILL (biðlari)\nStillingar › «PTT-pedali og CW-lykill». Tengdu pedala milli RTS og CTS og beinan lykil milli DTR og DSR á\nraðtengi (líka USB-millistykki): forritið setur RTS og DTR og les CTS/DSR/DCD á hverri millisekúndu.\nLyklunin er endurtekin á þjóninum með fastri seinkun (250 ms sjálfgefið) sem gleypir tafir netsins.\nLíka sýndargátt annars forrits virkar: á Windows com0com-par (RTS→CTS, DTR→DSR).
+Per 20 giri il server e il client si sono scambiati sul broker MQTT le porte aperte con UPnP e hanno provato a collegarsi in tutti e due i versi, senza riuscirci.	Í 20 umferðir skiptust þjónninn og biðlarinn á gáttum opnuðum með UPnP um MQTT-miðlarann og reyndu að tengjast í báðar áttir án árangurs.
+Per invertire i ruoli i due programmi devono essere collegati.	Til að skipta um hlutverk þurfa forritin tvö að vera tengd.
+Per mandare una nota il client dev'essere collegato al server.	Til að senda athugasemd þarf biðlarinn að vera tengdur við þjóninn.
+per questo sistema non c'è un pacchetto che si aggiorna da solo	fyrir þetta kerfi er enginn pakki sem uppfærir sig sjálfur
+Per usare il programma serve la dichiarazione d'uso radioamatoriale.	Til að nota forritið þarf yfirlýsingu um radíóamatörnotkun.
+Percorso del programma non disponibile.	Slóð forritsins ekki í boði.
+Percorso di rigctld	Slóð rigctld
+Percorso di rigctld (vuoto = automatico)	Slóð rigctld (autt = sjálfvirkt)
+perforazione non riuscita dopo 	gatagerð mistókst eftir 
+perforazione non riuscita: l'audio resta su TCP	gatagerð mistókst: hljóðið helst á TCP
+perforazione riuscita in 	gatagerð tókst á 
+perforazione riuscita verso 	gatagerð tókst að 
+PIÙ ASCOLTATORI (server, dalla 0.3.6)\nImpostazioni › Sicurezza in trasmissione (server) › «Altri client e pagine web possono collegarsi in solo ascolto»\n(attiva di serie). Mentre un operatore usa la radio, fino a 8 altri client abbinati o pagine web si collegano lo\nstesso: sentono l'audio della radio e vedono frequenza e strumenti, ma non trasmettono né cambiano nulla. In alto\ncompare «tu sei in solo ascolto: trasmette X»; sul server il riquadro dell'altro PC mostra gli ascoltatori.\nQuando l'operatore si scollega gli ascoltatori vengono scollegati e il primo che si ricollega diventa operatore.	FLEIRI HLUSTENDUR (þjónn, frá 0.3.6)\nStillingar › Sendiöryggi (þjónn) › «Aðrir biðlarar og vefsíður geta tengst í aðeins hlustun»\n(virkt sjálfgefið). Meðan stjórnandi notar stöðina geta allt að 8 aðrir paraðir biðlarar eða vefsíður tengst\nsamt: þeir heyra hljóð stöðvarinnar og sjá tíðni og mæla, en senda ekki og breyta engu. Efst\nbirtist «þú hlustar aðeins: X sendir»; á þjóninum sýnir reiturinn fyrir hina tölvuna hlustendurna.\nÞegar stjórnandinn aftengist aftengjast hlustendurnir og sá sem tengist fyrst aftur verður stjórnandi.
+Play: ascolto sull'uscita audio locale, senza PTT.	Spila: hlusta á staðbundna hljóðúttakinu, án PTT.
+Porta	Gátt
+porta 	gátt 
+Porta al pitch (QSY)	Á tónhæðina (QSY)
+Porta CI-V	CI-V-gátt
+porta CI-V non scelta	CI-V-gátt ekki valin
+Porta CW 	CW-gátt 
+porta del PC occupata	gátt tölvunnar upptekin
+Porta di controllo della radio non valida (di solito 50001).	Ógild stjórnunargátt stöðvarinnar (venjulega 50001).
+Porta HTTPS	HTTPS-gátt
+porta nuova del server	ný gátt fyrir þjóninn
+porta nuova in rete locale	ný gátt á staðarneti
+Porta PTT 	PTT-gátt 
+Porta seriale	Raðtengi
+Porta seriale 	Raðtengi 
+Porta seriale del client letta come ingresso: un pedale tra RTS e CTS, un tasto verticale tra DTR e DSR. Va bene anche la porta virtuale di un altro programma (su Windows una coppia com0com).	Raðtengi biðlarans lesið sem inntak: pedali milli RTS og CTS, beinn lykill milli DTR og DSR. Líka sýndargátt annars forrits virkar (á Windows com0com-par).
+Porta seriale per il CW	Raðtengi fyrir CW
+Porta seriale per RTS/DTR	Raðtengi fyrir RTS/DTR
+Porta seriale – DTR	Raðtengi – DTR
+Porta seriale – RTS	Raðtengi – RTS
+Porta TCI	TCI-gátt
+Porta UDP	UDP-gátt
+porta UDP 	UDP-gátt 
+PORTE 	GÁTTIR 
+Porte 8883 e 8886: collegamento cifrato (TLS) con il certificato verificato; se non riesce il programma usa la 1883 da solo. I messaggi sono comunque cifrati con la chiave dell'abbinamento. Di serie: 	Gátt 8883 og 8886: dulkóðuð tenging (TLS) með staðfestu skírteini; ef hún tekst ekki notar forritið sjálft 1883. Skilaboðin eru alltaf dulkóðuð með pörunarlyklinum. Sjálfgefið: 
+PORTE APERTE SUL ROUTER	GÁTTIR OPNAÐAR Í BEININUM
+Porte automatiche	Sjálfvirkar gáttir
+Porte automatiche in uso adesso (cambiano a ogni avvio)	Sjálfvirkar gáttir í notkun núna (breytast við hverja ræsingu)
+PORTE con le porte del client non sono riuscito ad aprirne due: torno alle porte casuali	GÁTTIR með gáttum biðlarans gat ég ekki opnað tvær: fer aftur í tilviljanakenndar gáttir
+porte del server non pronte	gáttir þjónsins ekki tilbúnar
+PORTE E COLLEGAMENTO\nIl server apre due porte con UPnP (controllo TCP, audio TCP+UDP) e chiede a un server esterno se sono davvero\nraggiungibili da internet; le prime due porte utili vanno sul broker MQTT. Il client le prova; se non riesce apre\nle sue porte, le verifica e le manda al server sul broker MQTT: il server si collega al client (collegamento\ninverso) oppure cambia le sue porte. Il ciclo si ripete per 20 giri; dopo il ventesimo compare «Nessuna porta è\napribile» e il client si chiude con «Exit». Attiva UPnP su almeno uno dei due router.\nRouter senza UPnP: il server usa comunque due porte locali (vanno bene con DMZ o inoltro manuale, e sempre dalla\nstessa rete locale). Se i due PC sono nella stessa casa il client prova anche l'indirizzo locale del server.\nSe le porte del server non sono raggiungibili da internet compare un avviso con le porte da inoltrare.\nA collegamento fatto l'audio prova anche UDP (STUN e perforazione del NAT); se UDP non passa resta su TCP.\nIl percorso in uso compare nella riga della rete dell'altro PC («audio UDP» o «audio TCP»).\nRETI FILTRATE (dalla 0.2.4): all'avvio il client prova quali porte escono dalla sua rete (443, 80, 8443, 8080…).\nSe la rete le filtra (aziende, alberghi, Wi-Fi pubblici) manda l'elenco al server sul broker MQTT e il server\nchiede al router proprio quelle come porte esterne, inoltrate verso porte libere del PC.\nABBINAMENTO CON IL CICLO DELLE PORTE (dalla 0.2.7): il server dice al client se le sue porte sono raggiungibili da\ninternet (e se è dietro CGNAT). Se i due PC escono con lo stesso IP pubblico il client prova prima la rete locale.\nSe il collegamento diretto non riesce partono fino a 20 giri: in ognuno il client apre una porta NUOVA (a giri\nalterni una comune come 443, 80, 8080 o una a caso), la verifica e la propone al server sul broker; il server\nprova a collegarsi a lei (collegamento inverso), poi apre anche lui una porta nuova, la verifica e la comunica;\nil client la prova subito. Nessuna porta viene provata due volte. Una porta del server raggiungibile da internet\ndiventa la sua porta di controllo. Tutto lo scambio compare riga per riga nella finestra di abbinamento.\nROUTER (dalla 0.2.8): il router si cerca prima con UPnP e solo se non risponde con NAT-PMP. Se rifiuta le porte\nil programma prova l'altro protocollo; se le rifiuta comunque usa una porta del PC (rete locale, DMZ, inoltro\nmanuale) e l'abbinamento continua con il ciclo delle porte e il collegamento inverso.\nPORTE APERTE SUL ROUTER (dalla 0.3.4): in Impostazioni si scrivono due porte, controllo (TCP) e audio\n(TCP e UDP), da inoltrare a mano sul router principale verso il PC con lo stesso numero dentro e fuori. Il server\nle usa al posto di quelle casuali; il client le propone per il collegamento inverso. Sotto c'è l'elenco delle due\nporte da aprire, con «Copia l'elenco». Se all'UPnP risponde un altro apparecchio della rete (ripetitore, nodo\nmesh, router in cascata: il suo IP esterno è nella stessa rete del PC) il programma non lo usa e lo scrive nel\nregistro; con doppio NAT o CGNAT prova una sola porta invece di 6.\nFIREWALL DI WINDOWS: l'installatore consente il programma su tutte le reti; con le versioni portatili usa\nImpostazioni › Rete e audio › «Consenti nel firewall di Windows» (serve soprattutto sul server).	GÁTTIR OG TENGING\nÞjónninn opnar tvær gáttir með UPnP (stjórnun TCP, hljóð TCP+UDP) og spyr ytri þjón hvort þær nái\nraunverulega af netinu; fyrstu tvær nothæfu gáttirnar eru settar á MQTT-miðlarann. Biðlarinn reynir þær; ef það tekst ekki opnar hann\neigin gáttir, prófar þær og sendir þær til þjónsins um MQTT-miðlarann: þjónninn tengist biðlaranum (öfug\ntenging) eða skiptir um gáttir. Hringurinn endurtekur sig í 20 umferðir; eftir þá tuttugustu birtist «Engin gátt hægt að\nopna» og biðlaranum er lokað með «Exit». Kveiktu á UPnP í að minnsta kosti öðrum beininum.\nBeinir án UPnP: þjónninn notar samt tvær staðbundnar gáttir (virka með DMZ eða handvirkri áframsendingu og alltaf af\nsama staðarneti). Ef tölvurnar eru í sama húsi reynir biðlarinn líka staðbundið vistfang þjónsins.\nEf gáttir þjónsins nást ekki af netinu birtast skilaboð með gáttunum sem á að áframsenda.\nÞegar tengingin er komin á reynir hljóðið líka UDP (STUN og NAT-gatagerð); ef UDP kemst ekki í gegn helst það á TCP.\nLeiðin sem notuð er sést á netlínu hinnar tölvunnar («hljóð UDP» eða «hljóð TCP»).\nSÍUÐ NET (frá 0.2.4): við ræsingu prófar biðlarinn hvaða gáttir fara út af neti hans (443, 80, 8443, 8080…).\nEf netið síar þær (fyrirtæki, hótel, opinbert Wi-Fi) sendir hann listann til þjónsins um MQTT-miðlarann og þjónninn\nbiður beininn um einmitt þær gáttir sem ytri gáttir, áframsendar á lausar gáttir á tölvunni.\nPÖRUN MEÐ GÁTTAHRINGNUM (frá 0.2.7): þjónninn segir biðlaranum hvort gáttir hans nái af\nnetinu (og hvort hann sé bak við CGNAT). Ef báðar tölvur fara út með sömu opinberu IP reynir biðlarinn staðarnetið fyrst.\nEf bein tenging mistekst hefjast allt að 20 umferðir: í hverri umferð opnar biðlarinn NÝJA gátt (aðra hverja\numferð algenga eins og 443, 80, 8080 eða tilviljanakennda), prófar hana og leggur hana til við þjóninn um miðlarann; þjónninn\nreynir að tengjast henni (öfug tenging), opnar síðan sjálfur nýja gátt, prófar hana og tilkynnir hana;\nbiðlarinn reynir hana strax. Engin gátt er reynd tvisvar. Gátt þjónsins sem næst af netinu\nverður stjórnunargátt hans. Öll samskiptin birtast línu fyrir línu í pörunarglugganum.\nBEINIR (frá 0.2.8): beinirinn er fyrst leitaður með UPnP og aðeins ef hann svarar ekki með NAT-PMP. Ef hann hafnar gáttunum\nreynir forritið hina samskiptaregluna; ef hann hafnar þeim samt notar það gátt á tölvunni (staðarnet, DMZ, handvirk\náframsending) og pörunin heldur áfram með gáttahringnum og öfugri tengingu.\nGÁTTIR OPNAÐAR Í BEININUM (frá 0.3.4): í Stillingum slærðu inn tvær gáttir, stjórnun (TCP) og hljóð\n(TCP og UDP), sem áframsendar eru handvirkt í aðalbeininum til tölvunnar með sama númeri innan og utan. Þjónninn\nnotar þær í stað tilviljanakenndra; biðlarinn leggur þær til fyrir öfuga tengingu. Hér að neðan er listinn yfir gáttirnar\ntvær sem opna á, með «Afrita listann». Ef annað tæki á netinu svarar á UPnP (endurvarpi, mesh-\nhnútur, beinir í röð: ytri IP þess er á sama neti og tölvan) notar forritið það ekki og skráir það í\ndagbókina; með tvöföldu NAT eða CGNAT reynir það aðeins eina gátt í stað 6.\nWINDOWS-ELDVEGGURINN: uppsetningarforritið leyfir forritið á öllum netum; með færanlegu útgáfunum skaltu nota\nStillingar › Net og hljóð › «Leyfa í Windows-eldveggnum» (þarf einkum á þjóninum).
+PORTE ifconfig.co ha provato 	GÁTTIR ifconfig.co prófaði 
+PORTE ifconfig.co non disponibile: 	GÁTTIR ifconfig.co ekki í boði: 
+PORTE ifconfig.co: risposta 	GÁTTIR ifconfig.co: svar 
+PORTE il client esce solo da alcune porte (	GÁTTIR biðlarinn fer aðeins út um sumar gáttir (
+PORTE la porta 	GÁTTIR gáttin 
+PORTE porta esterna 	GÁTTIR ytri gátt 
+PORTE porta scelta 	GÁTTIR valin gátt 
+PORTE portchecker.io ha provato la porta 	GÁTTIR portchecker.io prófaði gáttina 
+PORTE portchecker.io non disponibile: 	GÁTTIR portchecker.io ekki í boði: 
+PORTE portchecker.io: risposta 	GÁTTIR portchecker.io: svar 
+PORTE porte scelte dall'utente tolte: si torna alle porte automatiche	GÁTTIR gáttir valdar af notanda fjarlægðar: aftur í sjálfvirkar gáttir
+PORTE porte scelte per il client: controllo 	GÁTTIR gáttir valdar fyrir biðlarann: stjórnun 
+PORTE prime due porte utili del server: controllo TCP 	GÁTTIR fyrstu tvær nothæfu gáttir þjónsins: stjórnun TCP 
+Porte scelte da aprire sul router	Valdar gáttir sem opna á í beininum
+PORTE uscita del client: 	GÁTTIR útgangur biðlarans: 
+PORTE uso le porte scelte: controllo TCP 	GÁTTIR ég nota völdu gáttirnar: stjórnun TCP 
+PORTE verifica esterna TCP 	GÁTTIR ytri TCP-prófun 
+Porte, chiavi e riconnessione sono gestite in automatico.	Gáttum, lyklum og endurtengingu er stýrt sjálfkrafa.
+Potenza	Afl
+POTENZA\nCursore da 1 a 100 W se la radio converte in watt, altrimenti da 1 a 100 %.	AFL\nSleði frá 1 til 100 W ef stöðin breytir í vött, annars frá 1 til 100 %.
+Preamplificatore: ogni clic passa al valore successivo, poi spento	Formagnari: hver smellur fer í næsta gildi, síðan af
+Precedenza a chi è alla radio: dopo una trasmissione locale il client non trasmette per	Forgangur þess sem er við stöðina: eftir staðbundna sendingu sendir biðlarinn ekki í
+predefinito	sjálfgefið
+Preparo il numero…	Undirbý númerið…
+previsione porta: provo 32 porte da 	gáttaspá: ég reyni 32 gáttir frá 
+Prima di sbloccare controlla antenna, cavo e connettori, l'accordatore e che la frequenza sia nella banda dell'antenna.	Áður en þú aflæsir skaltu athuga loftnet, kapal og tengi, loftnetsaðlögunina og að tíðnin sé innan bands loftnetsins.
+PROBE ricevuto da 	PROBE móttekið frá 
+PROGRAMMI DIGITALI (CLIENT)	STAFRÆN FORRIT (BIÐLARI)
+PROGRAMMI DIGITALI (client, non su Windows 32 bit)\nImpostazioni › «Programmi digitali». Nel programma (WSJT-X, JTDX, JS8Call, fldigi…) scegli la radio Hamlib\n«NET rigctl», indirizzo 127.0.0.1:4532, PTT «CAT». Audio:\n- Windows 64 bit: VB-CABLE (lo propone l'installatore). Con un cavo il programma usa «CABLE Output» come ingresso\n  e «CABLE Input» come uscita; IP-TRX-CTRL fa il contrario e lavora in semi-duplex. Con due cavi uno per direzione.\n- macOS: BlackHole 2ch (brew install blackhole-2ch).\n- Linux / Raspberry: il programma crea da solo i cavi IPTRX_RX e IPTRX_TX con pactl. Nel programma digitale:\n  ingresso «Monitor of IP-TRX-CTRL_RX», uscita «IP-TRX-CTRL_TX».\nQuando il programma chiede il PTT, IP-TRX-CTRL trasmette con l'audio del programma invece del microfono.	STAFRÆN FORRIT (biðlari, ekki á 32 bita Windows)\nStillingar › «Stafræn forrit». Í forritinu (WSJT-X, JTDX, JS8Call, fldigi…) skaltu velja Hamlib-stöðina\n«NET rigctl», vistfang 127.0.0.1:4532, PTT «CAT». Hljóð:\n- 64 bita Windows: VB-CABLE (uppsetningarforritið býður það). Með einum kapli notar forritið «CABLE Output» sem inntak\n  og «CABLE Input» sem úttak; IP-TRX-CTRL gerir hið gagnstæða og vinnur í hálftvíátta ham. Með tveimur köplum, einn í hvora átt.\n- macOS: BlackHole 2ch (brew install blackhole-2ch).\n- Linux / Raspberry: forritið býr sjálft til kaplana IPTRX_RX og IPTRX_TX með pactl. Í stafræna forritinu:\n  inntak «Monitor of IP-TRX-CTRL_RX», úttak «IP-TRX-CTRL_TX».\nÞegar forritið biður um PTT sendir IP-TRX-CTRL hljóð forritsins í stað hljóðnemans.
+Programmi digitali: 	Stafræn forrit: 
+Programmi digitali: audio non avviato (	Stafræn forrit: hljóðið ekki ræst (
+Pronto	Tilbúið
+Pronto · F1..F8 (Ctrl+Alt+F1..F8 da altri programmi), Esc interrompe · il microfono è escluso mentre parte un messaggio	Tilbúið · F1..F8 (Ctrl+Alt+F1..F8 úr öðrum forritum), Esc stöðvar · hljóðneminn er þaggaður meðan skilaboð spilast
+Pronto · F1..F8 mandano il testo della macro al server, che lo trasmette in CW (	Tilbúið · F1..F8 senda fjölvatextann til þjónsins, sem sendir hann í CW (
+PROTEZIONE ROS\nIl server legge il ROS (SWR) della radio mentre trasmette. Con ROS da 1.9 in su la barra del ROS lampeggia in\nrosso (avviso). Con ROS da 2.5 in su per due letture di fila (circa un secondo) il server toglie il PTT, ferma\nmessaggi WAV, CW e audio verso la radio e blocca la trasmissione; sul client (e sul server) compare una finestra.\nLa trasmissione resta bloccata finché non premi «Sblocca la trasmissione»: se hai chiuso la finestra, clic sulla\nbarra del ROS per riaprirla. Controlla antenna, cavi, accordatore e banda prima di sbloccare.\nLa protezione è attiva dall'installazione; si disattiva o si cambiano le soglie in Impostazioni › Radio (server),\nanche dal client quando è collegato. Funziona se la radio fornisce il ROS a Hamlib (livello SWR).	SWR-VÖRN\nÞjónninn les SWR stöðvarinnar meðan á sendingu stendur. Við SWR 1,9 eða meira blikkar SWR-stikan\nrauð (viðvörun). Við SWR 2,5 eða meira tvær mælingar í röð (um eina sekúndu) sleppir þjónninn PTT, stöðvar\nWAV-skilaboð, CW og hljóð til stöðvarinnar og lokar sendingu; á biðlaranum (og þjóninum) birtist gluggi.\nSending helst lokuð þar til þú ýtir á «Aflæsa sendingu»: ef þú lokaðir glugganum skaltu smella á\nSWR-stikuna til að opna hann aftur. Athugaðu loftnet, kapla, loftnetsaðlögun og band áður en þú aflæsir.\nVörnin er virk frá uppsetningu; hún er gerð óvirk eða þröskuldum breytt í Stillingum › Stöð (þjónn),\nlíka af biðlaranum þegar hann er tengdur. Hún virkar ef stöðin gefur Hamlib SWR (stig SWR).
+Protezione ROS (consigliata, attiva dall'installazione)	SWR-vörn (mælt með, virk frá uppsetningu)
+Prova	Prófa
+Provo 	Prófa 
+PTT\nPulsante «premi e tieni» o barra spaziatrice. Il server manda in trasmissione la radio con il metodo scelto:\nCAT, RTS, DTR, VOX o TCI. Per sicurezza il PTT si rilascia se il collegamento cade o la finestra perde il fuoco.\nLa spia RX/TX lampeggia di rosso quando la radio trasmette. Sotto il PTT una riga dice da quanto dura la\ntrasmissione e il tempo massimo, oppure perché la trasmissione non è permessa.	PTT\nHnappurinn «ýta og halda» eða bilslá. Þjónninn setur stöðina á sendingu með valinni aðferð:\nCAT, RTS, DTR, VOX eða TCI. Af öryggisástæðum sleppir PTT ef tengingin rofnar eða glugginn missir fókus.\nRX/TX-ljósið blikkar rautt þegar stöðin sendir. Meðan PTT er inni sýnir lína hversu lengi\nsendingin hefur staðið og hámarkstímann, eða hvers vegna sending er ekki leyfð.
+PTT (PREMI E TIENI)	PTT (ÝTA OG HALDA)
+PTT attivo, attendo 	PTT virkt, bíð 
+PTT del programma sul server	PTT forritsins á þjóninum
+PTT NON PERMESSO	PTT EKKI LEYFT
+PTT non riuscito: 	PTT mistókst: 
+PTT verso la radio	PTT til stöðvarinnar
+Pulisci	Hreinsa
+Pulsanti delle bande e passo di sintonia	Bandhnappar og stilliskref
+PUNCH da indirizzo nuovo 	PUNCH frá nýju vistfangi 
+PUNCH ricevuto	PUNCH móttekið
+PUNCH_ACK ricevuto	PUNCH_ACK móttekið
+Punto d'incontro MQTT	MQTT-fundarstaður
+può trasmettere	má senda
+Può trasmettere (altrimenti solo ascolto)	Má senda (annars aðeins hlustun)
+Quanto filtrare: con i segnali deboli un valore più basso lascia passare più segnale	Hversu mikið er síað: með veik merki hleypir lægra gildi meira merki í gegn
+questo PC	þessi tölva
+Questo PC: IP-TRX-CTRL 	Þessi tölva: IP-TRX-CTRL 
+RADIO (SOLO SERVER)	STÖÐ (AÐEINS ÞJÓNN)
+RADIO ICOM IN RETE (SERVER)	ICOM-STÖÐ Á NETINU (ÞJÓNN)
+RADIO ICOM IN RETE (server, dalla 0.3.6)\nPer IC-7610, IC-9700, IC-705, IC-7300MK2, IC-905 e altre Icom con la rete: il server parla con la radio come\nRS-BA1 e wfview, senza cavi USB e senza un PC accanto alla radio. Sulla radio: Set › Network › Network Control ON\ne un utente in Network User1. Impostazioni › Radio Icom in rete (server): indirizzo della radio, porta 50001,\nutente e password (cifrata su questo PC). Poi: modello Hamlib della radio, PTT «CAT», scheda audio del server\n«Icom LAN · audio della radio» (ricezione e trasmissione a 8 kHz). Il CAT passa da rigctld collegato a un ponte\ninterno verso il flusso CI-V della radio. Protocollo dalle fonti di wfview (GPL 3) e kappanhang.\n  https://gitlab.com/eliggett/wfview   https://github.com/nonoo/kappanhang	ICOM-STÖÐ Á NETINU (þjónn, frá 0.3.6)\nFyrir IC-7610, IC-9700, IC-705, IC-7300MK2, IC-905 og aðrar Icom með neti: þjónninn talar við stöðina eins og\nRS-BA1 og wfview, án USB-snúra og án tölvu við hlið stöðvarinnar. Á stöðinni: Set › Network › Network Control ON\nog notandi í Network User1. Stillingar › Icom-stöð á netinu (þjónn): vistfang stöðvarinnar, gátt 50001,\nnotandi og lykilorð (dulkóðað á þessari tölvu). Síðan: Hamlib-gerð stöðvarinnar, PTT «CAT», hljóðkort þjónsins\n«Icom LAN · hljóð stöðvarinnar» (móttaka og sending á 8 kHz). CAT fer um rigctld tengt innri\nbrú að CI-V-straumi stöðvarinnar. Samskiptareglan úr heimildum wfview (GPL 3) og kappanhang.\n  https://gitlab.com/eliggett/wfview   https://github.com/nonoo/kappanhang
+Radio Icom in rete: indirizzo non impostato (Impostazioni › Radio Icom in rete)	Icom-stöð á netinu: vistfang ekki tilgreint (Stillingar › Icom-stöð á netinu)
+Radio Icom: serve una porta CI-V che Hamlib non usa, per esempio la seconda porta USB delle radio che la offrono come CI-V, impostata nel menu della radio. Indirizzo CI-V della radio in esadecimale (IC-7300 94, IC-705 A4, IC-9700 A2, IC-7610 98: controlla nel menu della radio). Il programma accende lo scopio e l'uscita dei dati della cascata (comandi CI-V 27 10 e 27 11). Con altre marche, per ora, il panadapter c'è solo via TCI.	Icom-stöð: þarf CI-V-gátt sem Hamlib notar ekki, til dæmis hina USB-gáttina á stöðvum sem bjóða hana sem CI-V, stillta í valmynd stöðvarinnar. CI-V-vistfang stöðvarinnar í sextánundakerfi (IC-7300 94, IC-705 A4, IC-9700 A2, IC-7610 98: athugaðu í valmynd stöðvarinnar). Forritið kveikir á skjánum og útsendingu fossgagna (CI-V-skipanir 27 10 og 27 11). Með öðrum framleiðendum er panadapterinn í bili aðeins um TCI.
+RADIO IN RETE (CLIENT DIRETTO)	STÖÐ Á NETINU (BEINN BIÐLARI)
+RADIO IN RETE (COLLEGAMENTO DIRETTO)	STÖÐ Á NETINU (BEIN TENGING)
+RADIO IN RETE · 	STÖÐ Á NETINU · 
+Radio in rete: 	Stöð á netinu: 
+Radio in rete: nome utente e password al massimo 	Stöð á netinu: notandanafn og lykilorð mest 
+Radio non configurata	Stöðin ekki stillt
+Radio non configurata (Impostazioni)	Stöðin ekki stillt (Stillingar)
+RADIO REMOTA	FJARSTÖÐ
+RADIO · IN LOCALE · 	STÖÐ · STAÐBUNDIN · 
+Radio: frequenza non ancora nota (la prende dal CAT)	Stöð: tíðnin ekki þekkt enn (kemur um CAT)
+Radio: — (pitch non letto)	Stöð: — (tónhæð ekki lesin)
+RAGGIUNGIBILE	NÆST
+raggiungibile	næst
+Rapporto per segnalare un problema	Skýrsla til að tilkynna vandamál
+RAPPORTO PER UN PROBLEMA E VERSIONE NUOVA (dalla 0.3.0)\nImpostazioni › Abbinamento e registri › «Rapporto per un problema…»: salva un file con versione, sistema,\nimpostazioni principali e gli ultimi registri, con gli indirizzi IP pubblici sostituiti da [IP-1], [IP-2]…; poi\n«Apri la pagina delle segnalazioni» apre le Issue su GitHub, dove si allega il file.\nAll'avvio e ogni 6 ore il programma chiede a GitHub l'ultima release (api.github.com, senza account).	VILLUSKÝRSLA OG NÝ ÚTGÁFA (frá 0.3.0)\nStillingar › Pörun og dagbækur › «Villuskýrsla…»: vistar skrá með útgáfu, kerfi,\nhelstu stillingum og nýjustu dagbókum, með opinberum IP-vistföngum skipt út fyrir [IP-1], [IP-2]…; síðan\nopnar «Opna síðuna fyrir villutilkynningar» Issues á GitHub, þar sem þú hengir skrána við.\nVið ræsingu og á 6 klst. fresti spyr forritið GitHub um nýjustu útgáfuna (api.github.com, án aðgangs).
+Rapporto per un problema…	Villuskýrsla…
+Registra	Skrá
+Registra l'audio di ogni QSO aperto nel «Registro» (dal nominativo scritto fino a «Registra»)	Taka upp hljóð hvers QSO sem opnað er í «Dagbók» (frá innslegnu kallmerki að «Skrá»)
+Registrazione non avviata: 	Upptaka ekki hafin: 
+registrazioni WAV nella cartella «registrazioni»	WAV-upptökur í möppunni «registrazioni»
+Registro	Dagbók
+REGISTRO DEI QSO	QSO-DAGBÓK
+Registro dei QSO (ADIF e invio a GridTracker, JTAlert, Log4OM)	QSO-dagbók (ADIF og sending til GridTracker, JTAlert, Log4OM)
+REGISTRO DEI QSO (dalla 0.3.6)\nPulsante «Registro» in alto: nominativo, RST, locatore, nome, QTH e note; frequenza, banda, modo e orari arrivano\ndalla radio. «Registra» salva in registro.adi nella cartella delle impostazioni e, se attivo, manda il QSO ai\nprogrammi di log con il protocollo UDP di WSJT-X (messaggi «QSO Logged» e «Logged ADIF», porta 2237 di serie):\nGridTracker, JTAlert, Log4OM, N1MM, HRD e altri lo registrano come un QSO di WSJT-X. «Esporta ADIF…» salva un file\nper LoTW (TQSL), QRZ e Club Log. Impostazioni › Registro dei QSO: indirizzo, porta, il mio locatore.	QSO-DAGBÓK (frá 0.3.6)\nHnappurinn «Dagbók» efst: kallmerki, RST, reitur, nafn, QTH og athugasemdir; tíðni, band, hamur og tímar koma\nfrá stöðinni. «Skrá» vistar í registro.adi í stillingamöppunni og sendir, ef virkt, QSO-ið til\ndagbókarforrita með UDP-samskiptareglu WSJT-X (skilaboðin «QSO Logged» og «Logged ADIF», gátt 2237 sjálfgefið):\nGridTracker, JTAlert, Log4OM, N1MM, HRD og önnur skrá það eins og QSO frá WSJT-X. «Flytja út ADIF…» vistar skrá\nfyrir LoTW (TQSL), QRZ og Club Log. Stillingar › QSO-dagbók: vistfang, gátt, minn reitur.
+Registro esportato: 	Dagbókin flutt út: 
+Registro QSO	QSO-dagbók
+registro verboso acceso	ítarleg dagbók virk
+Registro verboso per il debug (debug.log nella cartella dei dati: pacchetti delle radio in rete, CAT, TCI, statistiche dell'audio)	Ítarleg dagbók til greiningar (debug.log í gagnamöppunni: pakkar frá netstöðvum, CAT, TCI, hljóðtölfræði)
+registro verboso spento	ítarleg dagbók óvirk
+registro… 	dagbók… 
+Rete client	Net biðlarans
+RETE E AUDIO	NET OG HLJÓÐ
+Rete filtrata: chiedo al server porte 	Síað net: ég bið þjóninn um gáttir 
+rete locale	staðarnet
+rete locale 	staðarnet 
+rete locale —	staðarnet —
+Rete server	Net þjónsins
+Reti dei due PC	Net tölvanna tveggja
+ricerca del router: prima UPnP (2 tentativi da 8 s), poi NAT-PMP…	leit að beini: fyrst UPnP (2 tilraunir með 8 s), síðan NAT-PMP…
+richiesta non valida	ógild beiðni
+Riduzione del rumore (Hamlib NR)	Suðminnkun (Hamlib NR)
+Riduzione del rumore (NR)	Suðminnkun (NR)
+Riduzione del rumore con la rete neurale HamNoise, addestrata su segnali HF: modello per la fonia in SSB/AM/FM e per il CW. Non agisce nei modi dati. Aggiunge circa 60 ms di ritardo.	Suðminnkun með tauganetinu HamNoise, þjálfuðu á HF-merkjum: eitt líkan fyrir tal í SSB/AM/FM og eitt fyrir CW. Það gerir ekkert í stafrænum hömum. Það bætir við um 60 ms seinkun.
+RIGCTL programma digitale collegato (#	RIGCTL stafrænt forrit tengt (#
+RIGCTL programma digitale scollegato (#	RIGCTL stafrænt forrit aftengt (#
+rigctld esterno: indirizzo e porta	ytra rigctld: vistfang og gátt
+Rileva	Greina
+Rinomina	Endurnefna
+Riprova	Reyna aftur
+risorse esaurite sul router	tilföng beinisins uppurin
+ritardo 	seinkun 
+Ritardo fisso del tasto sul server (ms): assorbe i ritardi di internet	Föst lyklunarseinkun á þjóninum (ms): gleypir tafir netsins
+Ritardo PTT (ms)	PTT-seinkun (ms)
+ROS	SWR
+Rotella del mouse su una cifra: cambia quella cifra	Músarhjól á tölustaf: breytir þeim tölustaf
+router con IP 	beinir með IP 
+router trovato (	beinir fundinn (
+router trovato anche con 	beinir líka fundinn með 
+router trovato con 	beinir fundinn með 
+router UPnP non trovato: 	UPnP-beinir fannst ekki: 
+RST dato	RST gefið
+RST ricevuto	RST móttekið
+RUOLI\nServer = il PC collegato alla radio (audio, CAT con Hamlib o TCI, PTT).\nClient = il PC dell'operatore. «Inverti ruoli» scambia i ruoli tra i due PC collegati.	HLUTVERK\nÞjónn = tölvan sem er tengd við stöðina (hljóð, CAT með Hamlib eða TCI, PTT).\nBiðlari = tölva stjórnandans. «Skipta um hlutverk» skiptir hlutverkum milli tengdu tölvanna tveggja.
+Ruoli invertiti: questo PC ora è il CLIENT.	Hlutverkum skipt: þessi tölva er nú BIÐLARINN.
+Ruoli invertiti: questo PC ora è il SERVER.	Hlutverkum skipt: þessi tölva er nú ÞJÓNNINN.
+Ruolo di questo PC	Hlutverk þessarar tölvu
+RX · audio ricevuto	RX · móttekið hljóð
+Salva	Vista
+Salva copia i file scelti nella cartella WAV del programma.	Vista afritar völdu skrárnar í WAV-möppu forritsins.
+Salva il rapporto	Vista skýrsluna
+Salva il rapporto…	Vista skýrsluna…
+Salva la frequenza e il modo attuali (in questo PC o sul server, comuni a tutti i client)	Vista núverandi tíðni og ham (á þessari tölvu eða á þjóninum, sameiginlegt öllum biðlurum)
+Salva la pagina «Trova il server»	Vista síðuna «Finna þjóninn»
+Salva la pagina «Trova il server»…	Vista síðuna «Finna þjóninn»…
+Salva memoria	Vista minni
+Salvata. Copiala sul telefono o sul PC e aprila con il browser: chiede il codice fisso del server e trova l'indirizzo.	Vistað. Afritaðu það í símann eða tölvuna og opnaðu með vafranum: hann spyr um fastan kóða þjónsins og finnur vistfangið.
+Salvato. Apri una segnalazione (Issue) su GitHub e allega il file.	Vistað. Opnaðu villutilkynningu (Issue) á GitHub og hengdu skrána við.
+Salva…	Vista…
+Sblocca la trasmissione	Aflæsa sendingu
+scaduto	útrunnið
+Scambia punto e linea	Víxla punkti og striki
+scambio dei ruoli	hlutverkaskipti
+Scarico IP-TRX-CTRL 	Sæki IP-TRX-CTRL 
+Scegli i cavi in automatico	Velja kaplana sjálfkrafa
+scegli i due cavi nelle impostazioni	veldu kaplana tvo í Stillingum
+Scegli il file WAV per F	Veldu WAV-skrána fyrir F
+Scegli il ruolo di questo PC. I ruoli si possono invertire in seguito con «Inverti ruoli». Client diretto: questo PC comanda da solo una radio con la presa di rete (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705; Kenwood TS-890S), senza un server in mezzo.	Veldu hlutverk þessarar tölvu. Hlutverkum má síðar skipta með «Skipta um hlutverk». Beinn biðlari: þessi tölva stjórnar ein stöð með nettengi (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705; Kenwood TS-890S), án þjóns á milli.
+Scegli prima il modello di radio.	Veldu fyrst gerð stöðvarinnar.
+Scheda d'ingresso del server (audio della radio)	Inntakshljóðkort þjónsins (hljóð stöðvarinnar)
+Scheda d'uscita del server (audio verso la radio)	Úttakshljóðkort þjónsins (hljóð til stöðvarinnar)
+Schede audio del server	Hljóðkort þjónsins
+SCHEDE AUDIO DEL SERVER\nIl client vede se le schede del server sono silenziate dal sistema operativo e può togliere il mute.\nDal riquadro «Schede audio del server» il client sceglie anche quali schede usa il server (ingresso = audio della\nradio, uscita = audio verso la radio): il server riavvia l'audio sulle schede nuove e, se non si aprono, torna a\nquelle di prima e lo segnala. La scelta resta salvata sul server.	HLJÓÐKORT ÞJÓNSINS\nBiðlarinn sér hvort kort þjónsins eru þögguð af stýrikerfinu og getur aflétt þögguninni.\nÚr reitnum «Hljóðkort þjónsins» velur biðlarinn líka hvaða kort þjónninn notar (inntak = hljóð\nstöðvarinnar, úttak = hljóð til stöðvarinnar): þjónninn endurræsir hljóðið á nýju kortunum og ef þau opnast ekki fer hann aftur á\nþau fyrri og tilkynnir það. Valið helst vistað á þjóninum.
+Schede audio del server non apribili (	Ekki hægt að opna hljóðkort þjónsins (
+sconosciuto (un solo server STUN)	óþekkt (aðeins einn STUN-þjónn)
+Scrivi due porte diverse tra 1024 e 65535: la prima per il controllo (TCP), la seconda per l'audio (TCP e UDP).	Sláðu inn tvær ólíkar gáttir milli 1024 og 65535: þá fyrri fyrir stjórnun (TCP), þá seinni fyrir hljóð (TCP og UDP).
+Scrivi il nome utente impostato nella radio (Network User1).	Sláðu inn notandanafnið sem stillt er í stöðinni (Network User1).
+Scrivi il nominativo del corrispondente.	Sláðu inn kallmerki viðmælandans.
+Scrivi il numero di 10 cifre che compare sul server (vale 10 minuti) oppure il codice fisso del server (12 cifre). Ogni server abbinato resta nell'elenco del client: dopo si sceglie da lì, senza numero.	Sláðu inn 10 stafa númerið sem birtist á þjóninum (gildir í 10 mínútur), eða fastan kóða þjónsins (12 stafir). Hver paraður þjónn helst á lista biðlarans: síðan velurðu hann þar, án númers.
+Scrivi l'indirizzo della radio (quello che mostra il menu Network della radio).	Sláðu inn vistfang stöðvarinnar (það sem Network-valmynd stöðvarinnar sýnir).
+Scrivi la frequenza in Hz, per esempio 14025000.	Sláðu inn tíðnina í Hz, til dæmis 14025000.
+Scrivi una nota e premi Invio	Skrifaðu athugasemd og ýttu á Enter
+Se non è questo, UPnP è spento sul router: entra nella pagina del router (di solito 192.168.1.1 o 192.168.0.1), cerca la voce «UPnP» (spesso in Rete, NAT, Avanzate o Servizi) e attivala. Sul FRITZ!Box va abilitata anche per il singolo PC (Internet › Abilitazioni, «abilitazione porte automatica»).	Ef það er ekki þessi er slökkt á UPnP í beininum: opnaðu síðu beinisins (venjulega 192.168.1.1 eða 192.168.0.1), finndu liðinn «UPnP» (oft undir Net, NAT, Ítarlegt eða Þjónustur) og kveiktu á honum. Á FRITZ!Box þarf líka að leyfa það fyrir viðkomandi tölvu (Internet › Permit Access, «sjálfvirk gáttaopnun»).
+Se è la 0.2.0 mancano la scelta delle schede audio del server (0.2.1) e il collegamento sulla rete locale (0.2.2). Conviene aggiornarlo.	Ef hún er 0.2.0 vantar val á hljóðkorti þjónsins (0.2.1) og tengingu á staðarneti (0.2.2). Best er að uppfæra.
+secondi	sekúndur
+Sei in solo ascolto: trasmette 	Þú hlustar aðeins · sendir: 
+sei in solo ascolto: trasmette 	þú hlustar aðeins · sendir: 
+SERVER\nla radio è collegata a questo PC	ÞJÓNN\nstöðin er tengd við þessa tölvu
+Server (la radio è collegata qui)	Þjónn (stöðin er tengd hér)
+SERVER (STAZIONE RADIO)	ÞJÓNN (STÖÐIN)
+Server abbinati (il client si collega a uno per volta: si sceglie nella finestra principale)	Paraðir þjónar (biðlarinn tengist einum í einu: valið í aðalglugganum)
+Server abbinati: scegliendone un altro, il collegamento in corso si chiude	Paraðir þjónar: ef annar er valinn lokast núverandi tenging
+Server non raggiungibile	Þjónninn næst ekki
+Server non raggiungibile · giro 	Þjónninn næst ekki · umferð 
+Server non raggiungibile, riprovo…	Þjónninn næst ekki, reyni aftur…
+Server TCI	TCI-þjónn
+SERVER TCI PER JTDX (CLIENT)	TCI-ÞJÓNN FYRIR JTDX (BIÐLARI)
+Server TCI per JTDX, WSJT-X improved, MSHV e gli altri programmi TCI (CAT e audio senza cavi virtuali)	TCI-þjónn fyrir JTDX, WSJT-X improved, MSHV og önnur TCI-forrit (CAT og hljóð án sýndarkapla)
+Servono quando il router non apre le porte da solo (UPnP spento, doppio NAT, ripetitore o nodo mesh che risponde al posto del router): inoltra sul router principale queste due porte verso questo PC, stesso numero dentro e fuori, poi premi «Usa queste porte». 	Þær þarf þegar beinirinn opnar ekki gáttirnar sjálfur (UPnP óvirkt, tvöfalt NAT, endurvarpi eða mesh-hnútur sem svarar í stað beinisins): áframsendu þessar tvær gáttir í aðalbeininum til þessarar tölvu, sama númer innan og utan, og ýttu síðan á «Nota þessar gáttir». 
+Sessione con la radio interrotta, riapro…	Lotan við stöðina rofnaði, opna aftur…
+Si attiva sul server. Da qui puoi salvare la pagina «Trova il server» da tenere sul telefono o su un altro PC.	Virkjað á þjóninum. Héðan geturðu vistað síðuna «Finna þjóninn» til að hafa hana í símanum eða annarri tölvu.
+SICUREZZA DELLA 0.3.8\n- Broker cifrati: il collegamento ai broker usa TLS (broker.hivemq.com:8883, test.mosquitto.org:8886,\n  broker.emqx.io:8883) con il certificato verificato dalle autorità del sistema; se una rete o un PC vecchio non ci\n  riescono si torna da soli alla 1883. I programmi in chiaro e quelli cifrati si trovano lo stesso.\n- Segretezza futura: tra due programmi 0.3.8 ogni sessione ha chiavi effimere (ECDH P-256) oltre alla chiave\n  dell'abbinamento; chi la rubasse un giorno non potrebbe decifrare il traffico registrato prima. Con le versioni\n  precedenti resta l'handshake di prima.\n- Codici: oltre al blocco per indirizzo, dopo 30 codici sbagliati in 10 minuti da qualunque indirizzo abbinamenti\n  e accessi dal browser si sospendono per 15 minuti; i client già abbinati si collegano normalmente.	ÖRYGGI Í 0.3.8\n- Dulkóðaðir miðlarar: tengingin við miðlarana notar TLS (broker.hivemq.com:8883, test.mosquitto.org:8886,\n  broker.emqx.io:8883) með skírteinið staðfest af útgefendum kerfisins; ef net eða gömul tölva\n  ræður ekki við það fer það sjálft aftur í 1883. Ódulkóðuð og dulkóðuð forrit finna hvort annað samt.\n- Framvirk leynd: milli tveggja forrita 0.3.8 hefur hver lota skammlífa lykla (ECDH P-256) auk\n  pörunarlykilsins; sá sem einn daginn stelur honum getur ekki afkóðað umferð sem tekin var upp áður. Með eldri\n  útgáfum helst fyrra handabandið.\n- Kóðar: auk lokunar á hvert vistfang er pörun og aðgangur um vafra lokaður í 15 mínútur eftir 30 ranga kóða\n  á 10 mínútum frá hvaða vistfangi sem er; biðlarar sem þegar eru paraðir tengjast eins og venjulega.
+SICUREZZA IN TRASMISSIONE	SENDIÖRYGGI
+SICUREZZA IN TRASMISSIONE (SERVER)	SENDIÖRYGGI (ÞJÓNN)
+SICUREZZA IN TRASMISSIONE (server, dalla 0.3.0)\nImpostazioni › Sicurezza in trasmissione (server), valgono per tutti i client:\n- Tempo massimo di una trasmissione (attivo, 180 s; da 30 a 600): allo scadere il PTT si toglie e resta tolto\n  finché non lo rilasci. 15 secondi prima la riga sotto il PTT diventa rossa.\n- Niente cambi di frequenza, modo, filtro, VFO B e split mentre la radio trasmette (attivo).\n- Precedenza a chi è alla radio (attiva, 3 minuti; da 1 a 30): se la radio trasmette senza che il programma l'abbia\n  comandata, o se si preme il PTT del programma sul server, il client non trasmette per quei minuti. Sul server un\n  clic sulla riga sotto il PTT toglie il blocco. Serve una radio che dica via CAT quando trasmette.\n- Solo ascolto: in Impostazioni › Abbinamento il server sceglie per ogni client «Può trasmettere» o no. Chi si\n  abbina con il codice fisso parte in solo ascolto (opzione attiva di serie).	SENDIÖRYGGI (þjónn, frá 0.3.0)\nStillingar › Sendiöryggi (þjónn), gildir fyrir alla biðlara:\n- Hámarkstími sendingar (virkt, 180 s; frá 30 til 600): þegar hann rennur út sleppir PTT og helst sleppt\n  þar til þú sleppir. 15 sekúndum áður verður línan undir PTT rauð.\n- Engar breytingar á tíðni, ham, síu, VFO B og split meðan stöðin sendir (virkt).\n- Forgangur þess sem er við stöðina (virkt, 3 mínútur; frá 1 til 30): ef stöðin sendir án þess að forritið hafi\n  virkjað hana, eða ef PTT forritsins er ýtt á þjóninum, sendir biðlarinn ekki í þær mínútur. Á þjóninum afléttir\n  smellur á línuna undir PTT lokuninni. Þarf stöð sem tilkynnir um CAT þegar hún sendir.\n- Aðeins hlustun: í Stillingum › Pörun velur þjónninn fyrir hvern biðlara «Má senda» eða ekki. Sá sem\n  parar með fasta kóðanum byrjar í aðeins hlustun (valkostur virkur sjálfgefið).
+simmetrico (porte 	samhverft (gáttir 
+SINTONIA CON LA ROTELLA\nMouse su una cifra della QRG (VFO A o VFO B) e rotella: quella cifra sale o scende di uno, con riporto sulle\ncifre a sinistra (sulle centinaia di Hz un passo = 100 Hz, sui kHz = 1 kHz…). La radio riceve la frequenza\nmentre giri; il numero mostrato è quello scelto finché la radio non conferma.	STILLING MEÐ HJÓLINU\nMúsin á tölustaf tíðninnar (VFO A eða VFO B) og hjólið: sá tölustafur fer einn upp eða niður, með geymd yfir á\ntölustafina til vinstri (á hundruðum Hz eitt skref = 100 Hz, á kHz = 1 kHz…). Stöðin fær tíðnina\nmeðan þú snýrð; talan sem sýnd er er sú valda þar til stöðin staðfestir.
+SkyRoof chiara	SkyRoof ljóst
+SkyRoof classica	SkyRoof klassískt
+SkyRoof fuoco	SkyRoof eldur
+SkyRoof spettro	SkyRoof róf
+SkyRoof verde	SkyRoof grænt
+SkyRoof viola	SkyRoof fjólublátt
+Soglia	Þröskuldur
+Soglie e attivazione: Impostazioni › Radio (server) › Protezione ROS. Ogni blocco è scritto in sessioni.log.	Þröskuldar og virkjun: Stillingar › Stöð (þjónn) › SWR-vörn. Hver lokun er skráð í sessioni.log.
+solo ascolto	aðeins hlustun
+Sopra la soglia di avviso la barra del ROS lampeggia; sopra la soglia di blocco, per due letture di fila, il PTT si toglie, i messaggi e il CW si fermano e la trasmissione resta bloccata finché l'operatore non la sblocca dalla finestra che compare sul client (e qui).	Yfir viðvörunarþröskuldi blikkar SWR-stikan; yfir lokunarþröskuldi sleppir PTT við tvær mælingar í röð, skilaboð og CW stöðvast og sending helst lokuð þar til stjórnandinn aflæsir hana í glugganum sem birtist á biðlaranum (og hér).
+spento	af
+spento (Impostazioni › Panadapter)	af (Stillingar › Panadapter)
+spento nelle Impostazioni	óvirkt í Stillingum
+SPLIT\nVFO B = VFO A + offset, da −50 a +50 kHz; passo 1 kHz in fonia, 0,1 kHz in CW.	SPLIT\nVFO B = VFO A + hliðrun, frá −50 til +50 kHz; skref 1 kHz í tali, 0,1 kHz í CW.
+SPLIT attivo · RX su VFO A, TX su VFO B	SPLIT virkt · RX á VFO A, TX á VFO B
+Squelch vocale	Talsquelch
+Squelch vocale in SSB, AM e FM: apre solo con la voce, non con portanti o scariche	Talsquelch í SSB, AM og FM: opnast aðeins við tal, ekki við burðarbylgjur eða suð
+statistiche audio: pacchetti ricevuti 	hljóðtölfræði: mótteknir pakkar 
+Stato	Staða
+stato sconosciuto	óþekkt staða
+STAZIONE	STÖÐ
+stessa porta per PTT e CW: CW su 	sama gátt fyrir PTT og CW: CW á 
+Sto cercando il router: attendi qualche secondo.	Leita að beininum: bíddu í nokkrar sekúndur.
+STRUMENTI	MÆLAR
+Strumento ALC	ALC-mælir
+Su di un passo	Eitt skref upp
+Su Windows serve una coppia di porte virtuali com0com (per esempio COM10 e COM11): qui scegli una delle due, nel programma di log l'altra come porta del WinKeyer.	Á Windows þarf par af sýndargáttum com0com (til dæmis COM10 og COM11): veldu aðra hér og hina í dagbókarforritinu sem WinKeyer-gátt.
+Sul server (comune a tutti i client)	Á þjóninum (sameiginlegt öllum biðlurum)
+Tasti globali non disponibili senza X11 (Wayland)	Alhliða flýtilyklar ekki í boði án X11 (Wayland)
+Tasti globali non disponibili: 	Alhliða flýtilyklar ekki í boði: 
+tasto CW manuale	handvirkur CW-lykill
+Tasto CW manuale: sul server imposta l'invio CW su una linea DTR o RTS	Handvirkur CW-lykill: stilltu CW-sendingu á þjóninum á DTR- eða RTS-línu
+TASTO CW USB E MIDI	USB- OG MIDI-CW-LYKILL
+TASTO CW USB E MIDI (client, dalla 0.3.6)\nImpostazioni › Tasto CW USB e MIDI. Modo tastiera (VBand, Vail e simili): Ctrl sinistro = punto, Ctrl destro =\nlinea. Manipolatore iambico modo A o B, oppure tasto verticale; velocità 5-60 WPM, scambio punto/linea, tono di\nascolto sul PC al pitch CW. MIDI (Vail in modo MIDI, TinyMIDI): Do = verticale, Do# = punto, Re = linea; Windows\ne Linux (gruppo «audio»), non sul Mac. Il manipolatore è sul client e manda i tempi del tasto al server, che li\nripete con il ritardo fisso del tasto CW. Nella pagina web: Impostazioni › Tasto CW (tastiera; MIDI con Chrome/Edge).	USB- OG MIDI-CW-LYKILL (biðlari, frá 0.3.6)\nStillingar › USB- og MIDI-CW-lykill. Lyklaborðshamur (VBand, Vail og svipað): vinstri Ctrl = punktur, hægri Ctrl =\nstrik. Jambískur lykill hamur A eða B, eða beinn lykill; hraði 5-60 WPM, víxla punkti/striki, hlustunar-\ntónn á tölvunni með CW-tónhæðinni. MIDI (Vail í MIDI-ham, TinyMIDI): C = beinn, C# = punktur, D = strik; Windows\nog Linux (hópurinn «audio»), ekki á Mac. Lykillinn er á biðlaranum og sendir lyklunartímana til þjónsins, sem\nendurtekur þá með fastri seinkun CW-lykilsins. Á vefsíðunni: Stillingar › CW-lykill (lyklaborð; MIDI með Chrome/Edge).
+Tasto MIDI (Vail in modo MIDI, TinyMIDI): nota Do = verticale, Do# = punto, Re = linea	MIDI-lykill (Vail í MIDI-ham, TinyMIDI): nóta C = beinn, C# = punktur, D = strik
+Tasto MIDI non disponibile: 	MIDI-lykill ekki í boði: 
+Tasto su linea DTR	Lykill á DTR-línu
+Tasto su linea RTS	Lykill á RTS-línu
+tasto su porta seriale	lykill á raðtengi
+Tasto USB in modo tastiera (VBand, Vail): Ctrl sinistro = punto, Ctrl destro = linea	USB-lykill í lyklaborðsham (VBand, Vail): vinstri Ctrl = punktur, hægri Ctrl = strik
+Tasto verticale	Beinn lykill
+Tavolozze di SkyRoof (VE3NEA) o quella originale; valgono anche per il panadapter.	Litaspjöld SkyRoof (VE3NEA) eða upprunalega; þau gilda líka fyrir panadapterinn.
+TCI (ExpertSDR, Thetis e altri SDR)	TCI (ExpertSDR, Thetis og önnur SDR)
+TCI non collegato	TCI ekki tengt
+TCI · audio della radio	TCI · hljóð stöðvarinnar
+TCI · flusso IQ	TCI · IQ-straumur
+TCI: collegamento in corso	TCI: tengist
+Tempo massimo (da 30 a 600 s): conta le trasmissioni comandate dal programma (PTT, messaggi, tasto CW su linea seriale, programmi digitali); allo scadere il PTT si toglie e resta tolto finché l'operatore non lo rilascia. Precedenza: se la radio trasmette senza che il programma l'abbia comandata (microfono o PTT della radio), o se si preme il PTT di questo programma sul server, la trasmissione del client si blocca per i minuti scelti (da 1 a 30); funziona con le radio che dicono via CAT quando sono in trasmissione. Il blocco si toglie prima con un clic sulla riga sotto il PTT.	Hámarkstími (frá 30 til 600 s): telur sendingar sem forritið virkjaði (PTT, skilaboð, CW-lykill á raðlínu, stafræn forrit); þegar hann rennur út sleppir PTT og helst sleppt þar til stjórnandinn sleppir. Forgangur: ef stöðin sendir án þess að forritið hafi virkjað hana (hljóðnemi eða PTT stöðvarinnar), eða ef PTT þessa forrits er ýtt á þjóninum, er sending biðlarans lokuð í valdar mínútur (frá 1 til 30); virkar með stöðvum sem tilkynna um CAT þegar þær senda. Lokuninni er aflétt fyrr með smelli á línuna undir PTT.
+Tempo massimo di trasmissione (	Hámarks sendingartími (
+Tempo massimo di trasmissione raggiunto: rilascia il PTT per trasmettere di nuovo.	Hámarks sendingartíma náð: slepptu PTT til að senda aftur.
+Tempo massimo di trasmissione, blocco dei cambi di frequenza in trasmissione, precedenza a chi è alla radio e solo ascolto si impostano sul server: valgono per tutti i client.	Hámarks sendingartími, lokun tíðnibreytinga meðan á sendingu stendur, forgangur þess sem er við stöðina og aðeins hlustun eru stillt á þjóninum: þau gilda fyrir alla biðlara.
+Tempo massimo di una trasmissione	Hámarkstími sendingar
+tentativo 	tilraunir 
+tenuta dello squelch	biðtími squelch
+Testo da trasmettere	Texti til sendingar
+Togli accesso	Fjarlægja aðgang
+Togli dall'elenco	Fjarlægja af lista
+Togli il mute da solo	Aflétta þöggun sjálfkrafa
+Togli mute	Aflétta þöggun
+Toglie i blocchi del firewall di Windows per questo programma (anche quelli creati premendo «Annulla» alla prima richiesta di Windows) e consente le connessioni in arrivo su tutte le reti. Chiede la conferma di amministratore.	Fjarlægir lokanir Windows-eldveggsins fyrir þetta forrit (líka þær sem urðu til þegar ýtt var á «Hætta við» við fyrstu spurningu Windows) og leyfir innkomnar tengingar á öllum netum. Biður um staðfestingu stjórnanda.
+Tolgo il blocco della trasmissione remota? Il client potrà trasmettere subito.	Aflétta lokun fjarsendingar? Biðlarinn getur sent strax.
+Tolgo l'accesso a «	Ég fjarlægi aðgang «
+Tolgo «	Ég fjarlægi «
+Tono di ascolto qui (al pitch CW del programma)	Hlustunartónn hér (með CW-tónhæð forritsins)
+Trasmissione bloccata per ROS alto: testo CW non inviato	Sending lokuð vegna hás SWR: CW-texti ekki sendur
+Trasmissione bloccata: ROS 	Sending lokuð: SWR 
+trasmissione dalla radio	sending frá stöðinni
+Trasmissione del client bloccata per 	Sending biðlarans lokuð í 
+Trasmissione non permessa: 	Sending ekki leyfð: 
+Trasmissione sbloccata.	Sending aflæst.
+Trasmissione sbloccata: controlla antenna e cavi prima di trasmettere	Sending aflæst: athugaðu loftnet og kapla áður en þú sendir
+Troppi codici sbagliati (	Of margir rangir kóðar (
+Troppi tentativi sbagliati: riprova tra qualche minuto.	Of margar rangar tilraunir: reyndu aftur eftir nokkrar mínútur.
+Trovata su 	Fannst á 
+Trovati 	Fann 
+trovato il router giusto con UPnP · IP esterno dichiarato: 	fann rétta beininn með UPnP · gefin upp ytri IP: 
+Trovato un cavo virtuale: funziona in semi-duplex (ricezione e trasmissione si alternano sullo stesso cavo).	Fann einn sýndarkapal: hann virkar í hálftvíátta ham (móttaka og sending skiptast á sama kapli).
+TX e RX su VFO A	TX og RX á VFO A
+TX · audio inviato	TX · sent hljóð
+TX · MESSAGGIO	TX · SKILABOÐ
+UDP bloccato o STUN non raggiungibile	UDP lokað eða STUN næst ekki
+ULTIMI QSO	SÍÐUSTU QSO
+Un client in solo ascolto non può cambiare la protezione ROS.	Biðlari í aðeins hlustun getur ekki breytt SWR-vörninni.
+Un client in solo ascolto non può chiedere lo scambio dei ruoli.	Biðlari í aðeins hlustun getur ekki beðið um hlutverkaskipti.
+Un client in solo ascolto non può sbloccare la trasmissione.	Biðlari í aðeins hlustun getur ekki aflæst sendingu.
+UPnP attivo (	UPnP virkt (
+UPnP attivo sul router (	UPnP virkt í beininum (
+UPnP da un apparecchio della rete (	UPnP frá tæki á netinu (
+UPNP E LED\nAll'avvio (server e client) una finestra dice se il router ha UPnP attivo e, se manca, la causa probabile e cosa\nfare. Il LED «UPnP» in alto è verde lampeggiante finché il router risponde (controllo ogni 60 s), rosso se manca,\ngrigio durante la ricerca. Clic sul LED per riaprire la finestra.	UPNP OG LJÓS\nVið ræsingu (þjónn og biðlari) sýnir gluggi hvort beinirinn hafi UPnP virkt og ef það vantar líklega ástæðu og hvað\nskal gera. Ljósið «UPnP» efst blikkar grænt meðan beinirinn svarar (athugað á 60 s fresti), rautt ef það vantar,\ngrátt meðan leitað er. Smelltu á ljósið til að opna gluggann aftur.
+UPnP era attivo ma il router ha smesso di rispondere.\n\n	UPnP var virkt en beinirinn er hættur að svara.\n\n
+UPnP non disponibile · 	UPnP ekki í boði · 
+UPnP non disponibile: 	UPnP ekki í boði: 
+UPnP non risponde: provo NAT-PMP	UPnP svarar ekki: ég reyni NAT-PMP
+UPnP non trovato sul router (	UPnP fannst ekki í beininum (
+UPnP non trovato sul router: clic per i dettagli	UPnP fannst ekki í beininum: smelltu til að sjá nánar
+UPnP solo su un altro apparecchio della rete (	UPnP aðeins í öðru tæki á netinu (
+UPnP sul router: ricerca in corso	UPnP í beininum: leita
+UPnP: ricerca in corso	UPnP: leita
+UPnP: tentativo 	UPnP: tilraun 
+Usa programmi digitali (WSJT-X, JTDX, JS8Call, fldigi…) con questo client	Nota stafræn forrit (WSJT-X, JTDX, JS8Call, fldigi…) með þessum biðlara
+Usa queste porte	Nota þessar gáttir
+Usa un rigctld esterno già avviato	Nota ytra rigctld sem þegar er í gangi
+Uscita: verso l'ingresso TX della radio	Úttak: að TX-inntaki stöðvarinnar
+Utente	Notandi
+utente	notandi
+Vai	Fara
+Variabili: {MYCALL} mio nominativo · {CALL} corrispondente · {NR} numero progressivo · {RST} rapporto. Prova = ascolto in sidetone locale, senza trasmettere. In trasmissione il testo è inviato con il keyer interno della radio (send_morse).	Breytur: {MYCALL} mitt kallmerki · {CALL} viðmælandi · {NR} raðnúmer · {RST} skýrsla. Prófa = hlusta með staðbundnum hlustunartóni, án þess að senda. Við sendingu er textinn sendur með innbyggðri lyklun stöðvarinnar (send_morse).
+Velocità	Hraði
+velocità	hraði
+Velocità RX	RX-hraði
+Velocità TX	TX-hraði
+Verde	Grænt
+verde	grænt
+verifico IPv4 / IPv6…	athuga IPv4 / IPv6…
+versione non supportata	útgáfa ekki studd
+VERSIONI COMPATIBILI\nServer e client devono avere versioni dello stesso «protocollo». La versione di questo PC è nella finestra «Informazioni e licenze».\n  Versioni          Protocollo   Compatibili con\n  0.1.0 – 0.1.3     1            solo 0.1.x\n  0.2.0 – 0.2.8     2            tutte le 0.2.x\n  0.3.0 - 0.6.0     3            solo 0.3.x (numero a 10 cifre, codice fisso, più client, sicurezza TX, panadapter; 0.3.1 browser;\n                                 0.3.2 aggiornamenti automatici)\nDentro la serie 0.2 alcune funzioni servono su tutti e due i PC:\n  scelta delle schede audio del server dal client ......... 0.2.1 o successiva\n  server senza UPnP e collegamento sulla rete locale ...... 0.2.2 o successiva\n  scambio della versione e controllo automatico ........... 0.2.3 o successiva\n  porte in uscita del client comunicate al server ......... 0.2.4 o successiva\n  protezione ROS (avviso e blocco della trasmissione) ..... 0.2.4 o successiva\n  CAT e audio del server via TCI ......................... 0.2.5 sul server\n  ciclo delle porte anche nell'abbinamento ............... 0.2.7 su entrambi i PC\n  numero a 10 cifre ed elenco dei server sul client ....... 0.3.0 su entrambi i PC\n  più client sul server e codice fisso del server ......... 0.3.0 su entrambi i PC\n  sicurezza in trasmissione, comandi radio, panadapter .... 0.3.0 su entrambi i PC\n  accesso dal browser (pagina web HTTPS) .................. 0.3.1 sul server\n  aggiornamenti automatici ............................... 0.3.2 su ciascun PC (ognuno si aggiorna per sé)\nDalla 0.2.3 i due PC si scambiano la versione (sul broker MQTT durante l'abbinamento e all'inizio di ogni\ncollegamento). Se il protocollo è diverso l'abbinamento si ferma e compare una finestra; se l'altro PC è\npiù vecchio compare un avviso. La versione dell'altro PC si vede nella riga della sua rete.	SAMHÆFAR ÚTGÁFUR\nÞjónn og biðlari verða að hafa útgáfur af sömu «samskiptareglu». Útgáfa þessarar tölvu er í glugganum «Um forritið og leyfi».\n  Útgáfur          Samskiptaregla  Samhæfar við\n  0.1.0 – 0.1.3     1            aðeins 0.1.x\n  0.2.0 – 0.2.8     2            allar 0.2.x\n  0.3.0 - 0.6.0     3            aðeins 0.3.x (10 stafa númer, fastur kóði, fleiri biðlarar, sendiöryggi, panadapter; 0.3.1 vafri;\n                                 0.3.2 sjálfvirkar uppfærslur)\nInnan 0.2-raðarinnar þurfa sumar aðgerðir að vera á báðum tölvum:\n  val á hljóðkorti þjónsins frá biðlaranum ................ 0.2.1 eða nýrri\n  þjónn án UPnP og tenging á staðarneti ................... 0.2.2 eða nýrri\n  útgáfuskipti og sjálfvirk athugun ....................... 0.2.3 eða nýrri\n  útgangsgáttir biðlarans tilkynntar þjóninum ............. 0.2.4 eða nýrri\n  SWR-vörn (viðvörun og sendilokun) ....................... 0.2.4 eða nýrri\n  CAT og hljóð þjónsins um TCI ............................ 0.2.5 á þjóninum\n  gáttahringur líka við pörun ............................. 0.2.7 á báðum tölvum\n  10 stafa númer og þjónalisti á biðlaranum ............... 0.3.0 á báðum tölvum\n  fleiri biðlarar á þjóninum og fastur kóði ............... 0.3.0 á báðum tölvum\n  sendiöryggi, skipanir stöðvar, panadapter ............... 0.3.0 á báðum tölvum\n  aðgangur um vafra (HTTPS-vefsíða) ....................... 0.3.1 á þjóninum\n  sjálfvirkar uppfærslur .................................. 0.3.2 á hverri tölvu (hver uppfærir sig sjálf)\nFrá 0.2.3 skiptast tölvurnar tvær á útgáfum sínum (um MQTT-miðlarann við pörun og í upphafi hverrar\ntengingar). Ef samskiptareglan er ólík stöðvast pörunin og gluggi birtist; ef hin tölvan er\neldri birtist viðvörun. Útgáfa hinnar tölvunnar sést á netlínu hennar.
+Versioni non compatibili	Útgáfurnar eru ekki samhæfar
+verso il programma: 	til forritsins: 
+Viola	Fjólublátt
+viola	fjólublátt
+virtuale	sýndar
+VOICE KEYER · 8 messaggi WAV	TALLYKLUN · 8 WAV-skilaboð
+Vol. ingr.	Hljóðst. inn
+Vol. usc.	Hljóðst. út
+VOX (nessun comando)	VOX (engin skipun)
+VOX (si accende solo con il pulsante «VOX» accanto al PTT del client, ed è spento a ogni avvio): soglia in dBFS sul microfono (più bassa = più sensibile, di solito tra -40 e -25) e tenuta in millisecondi dopo l'ultima parola. Serve la cuffia: con l'altoparlante il VOX si accenderebbe con l'audio della radio (il programma prova a riconoscerlo e lo ignora). Opus: banda dell'audio compresso in ciascun verso; 16 kbit/s va bene quasi sempre, 8 kbit/s per il telefono in giro, 24-32 per la musica dei net.	VOX (kveikt aðeins með hnappnum «VOX» við hlið PTT biðlarans og slökkt við hverja ræsingu): þröskuldur í dBFS á hljóðnemanum (lægra = næmara, venjulega milli -40 og -25) og biðtími í millisekúndum eftir síðasta orð. Heyrnartól eru nauðsynleg: með hátalara myndi VOX virkjast á hljóði stöðvarinnar (forritið reynir að greina það og hunsa). Opus: bandbreidd þjappaða hljóðsins í hvora átt; 16 kbit/s dugar nánast alltaf, 8 kbit/s fyrir síma á ferðinni, 24-32 fyrir tónlist í umferðum.
+VOX, SQUELCH VOCALE E REGISTRAZIONE	VOX, TALSQUELCH OG UPPTAKA
+VOX: soglia	VOX: þröskuldur
+Vuoi chiedere al peer di invertire i ruoli? Il server diventerà client e viceversa.	Viltu biðja viðmælandann að skipta um hlutverk? Þjónninn verður biðlari og öfugt.
+WEB porta 	WEB gátt 
+Windows nega l'accesso al microfono: sbloccalo in Impostazioni › Privacy › Microfono sul server.	Windows hafnar aðgangi að hljóðnemanum: leyfðu hann á þjóninum í Stillingum › Persónuvernd › Hljóðnemi.
+WinKeyer non avviato: 	WinKeyer ekki ræst: 
+WINKEYER PER I PROGRAMMI DI LOG (CLIENT)	WINKEYER FYRIR DAGBÓKARFORRIT (BIÐLARI)
+WinKeyer per i programmi di log (N1MM, DXLog, TR4W, Win-Test, QLog…): il CW che mandano parte dalla radio	WinKeyer fyrir dagbókarforrit (N1MM, DXLog, TR4W, Win-Test, QLog…): CW sem þau senda fer út frá stöðinni
+«Aggiorna adesso» la installa e riavvia il programma.	«Uppfæra núna» setur hana upp og endurræsir forritið.
+«Porta al pitch» sposta il VFO A perché questo segnale cada sul pitch del decodificatore principale.	«Á tónhæðina» færir VFO A svo að þetta merki lendi á tónhæð aðalafkóðarans.
+«virtuale» crea una porta seriale finta: nel programma di log indica come porta del WinKeyer il percorso «winkeyer» nella cartella delle impostazioni (	«sýndar» býr til hermt raðtengi: í dagbókarforritinu tilgreinirðu sem WinKeyer-gátt slóðina «winkeyer» í stillingamöppunni (
+»  · Esc interrompe	»  · Esc stöðvar
+» dall'elenco e cancello la sua chiave? Per usarlo di nuovo servirà un nuovo numero di abbinamento.	» af listanum og eyða lykli hans? Til að nota hann aftur þarf nýtt pörunarnúmer.
+» e come PTT «CAT». Non serve la porta seriale. La password resta cifrata su questo PC.	» og sem PTT «CAT». Raðtengið þarf ekki. Lykilorðið helst dulkóðað á þessari tölvu.
+» e mi collego a «	» og tengist við «
+» non si legge: abbinalo di nuovo.	» er ólæsilegur: paraðu hann aftur.
+», uscita «	», úttak «
+»? Cancello la sua chiave: non potrà più collegarsi	»? Ég eyði lykli hans: hann mun ekki lengur geta tengst
+È disponibile IP-TRX-CTRL 	Í boði: IP-TRX-CTRL 
+■ Ferma	■ Stöðva
+▶ inviato · ◀ ricevuto	▶ sent · ◀ móttekið
+● Registra	● Taka upp
+Lingua dell'interfaccia. Le scritte non ancora tradotte si vedono in inglese (in italiano per l'inglese). Cambia al riavvio del programma.	Tungumál viðmótsins. Textar sem ekki hafa verið þýddir birtast á ensku. Breytingin tekur gildi þegar forritið er endurræst.
+Ingr.	Inn
+Porta 	Gátt 
+Motivo: 	Ástæða: 
+Stato: 	Staða: 
+Nominativo: 	Kallmerki: 
+Memoria: 	Minni: 

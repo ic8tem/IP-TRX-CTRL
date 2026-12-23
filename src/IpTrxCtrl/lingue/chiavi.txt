@@ -1,0 +1,1525 @@
+# IP-TRX-CTRL - testi italiani dell'interfaccia da tradurre (chiavi). Un testo per riga; \n = a capo.
+# Le traduzioni stanno in <codice>.txt nella stessa cartella: <chiave italiana><TAB><traduzione>. Metodo di YA-NEC.
+# Elenco ricavato dal codice (0.6.0): alcune voci sono pezzi di frasi composte (iniziano o finiscono con uno spazio o una virgola).
+\n\nIn alternativa: attivare UPnP sul router principale, mettere in DMZ il PC 
+\n\nPorte da aprire sul router principale verso questo PC (
+\n\nQueste porte cambiano a ogni avvio: per inoltrarle a mano scegline due fisse in Impostazioni › PORTE APERTE SUL ROUTER.
+\n\nSono le porte che hai scelto: controlla che l'inoltro sul router punti a questo PC.
+\nIP pubblico 
+\nMAN: "ssdp:discover"\nMX: 2\n\n
+\nRete di questo PC: 
+\nRPRT 0\n
+\nUser-Agent: IP-TRX-CTRL\nConnection: close\n\n
+\nX-Content-Type-Options: nosniff\nReferrer-Policy: no-referrer\n
+  (si gestisce nelle Impostazioni)
+  HELLO cifrato
+  QoS 1
+  · in coda: 
+ (aperte anche con UPnP)
+ (atteso: il server ha verificato che da internet non si entra)
+ (CAT TCP 
+ (CGNAT)
+ (funziona con DMZ, inoltro manuale sul router o sulla stessa rete locale)
+ (Hamlib 
+ (inoltro manuale sul router)
+ (KNS)…
+ (molti router non permettono di rientrare dal proprio IP pubblico)
+ (normale se questo PC non è sulla rete di casa del server)
+ (pedale / tasto) non apribile: 
+ (porta del PC 
+ (prima 
+ (protocollo 
+ (questa è la 
+ (serve DMZ o inoltro manuale)
+ (soglia di blocco 
+ (sorgente 
+ (spesso è l'IP condiviso dell'operatore, CGNAT).
+ (tentativo 
+ (una porta nuova per lato a ogni giro)…
+ (vale in rete locale, con DMZ o inoltro manuale)
+ (vale in rete locale, con DMZ o inoltro manuale; da fuori serve il collegamento inverso)
+ aperta sul router
+ aperta sul router con 
+ aperta sul router verso la porta 
+ broker ok
+ broker. Impronta del certificato: 
+ byte)
+ caratteri, come nel menu della radio (Icom Network User 16, Kenwood KNS 32).
+ CAT tramite rigctld con il modello Hamlib scelto sopra (vuoto: quello della radio riconosciuta). Salva, riapri le Impostazioni e come scheda audio del server scegli «
+ cavi virtuali: usa un cavo per direzione.
+ chiede di invertire i ruoli. Accetti?
+ chiusa sul router
+ cifre, o 
+ client abbinati
+ collegato
+ collegato con TLS (certificato verificato)
+ collegato, attendo lo stato della radio
+ con 
+ con il protocollo UDP di WSJT-X (GridTracker, JTAlert, Log4OM, N1MM…). Si cambia in Impostazioni › REGISTRO DEI QSO.
+ con passo 
+ dal server (sparisce per tutti i client)?
+ del client
+ del PC
+ del server precedente, salto
+ diverso da quello visto da internet: CGNAT o doppio NAT
+ e altri 
+ e fermato messaggi WAV e CW: la radio non trasmette finché non sblocchi.\n\n
+ e viene scollegato subito
+ get 
+ get PCM
+ giri né il server né il client hanno aperto una porta raggiungibile
+ Hz (CAT CWPITCH)
+ Hz, ricampionato a 
+ Il CAT passa da rigctld con il modello Hamlib della radio (scelto qui o riconosciuto dall'indirizzo CI-V), l'audio della radio arriva al microfono e all'altoparlante di questo PC, PTT e CW via CAT, panadapter dallo scopio della radio. La password resta cifrata su questo PC.
+ in 10 minuti, ultimo: 
+ in rete (
+ in uso
+ kHz
+ kHz (torna all'ultima frequenza usata sulla banda)
+ MHz 
+ NON aperta sul router
+ non apribile o chiusa: 
+ non apribile: 
+ non raggiungibile da internet: provo la successiva
+ non raggiungibile: 
+ non riuscita: 
+ non riuscito: 
+ non è raggiungibile da internet; la tengo per la rete locale
+ occupata (
+ per il codice fisso del server.
+ perso dopo 12 tentativi
+ programma/i collegato/i
+ pronta
+ QSO. Il file ADIF va bene per LoTW (TQSL), QRZ, Club Log e gli altri programmi di log.
+ radio
+ Ricorda di aggiornare anche l'altro PC.
+ rifiutata dal router (
+ s): ho tolto il PTT. Rilascialo e premilo di nuovo per trasmettere ancora.
+ set 
+ set Capture 
+ set Master 
+ set PCM 
+ sulla porta del CAT: lo comanda rigctld
+ tasti già usati da altri programmi
+ tasti non registrati
+ TCP (controllo)
+ TCP (controllo)\n• 
+ TCP e UDP (audio)
+ tentativi
+ usa la 
+ usa la versione 
+ usa una versione precedente alla 0.2.3: funziona, ma non dice la sua versione. 
+ UTC
+ WPM
+ · abbinato il 
+ · aperte con PCP
+ · ascoltano 
+ · audio 
+ · audio cifrato AES-256
+ · audio LPCM 16 bit a 
+ · audio: 
+ · client del server di 
+ · client diretto alla radio 
+ · Codice di accesso: 
+ · coincide
+ · COLLEGAMENTO DIRETTO
+ · collegamento diretto
+ · collegamento inverso sulla porta 
+ · collegamento inverso sulle porte del client 
+ · COLLEGATO ORA
+ · compatibili
+ · controllato ogni 60 s
+ · da internet NON raggiungibili: controlla l'inoltro sul router verso 
+ · dal programma: 
+ · dalla sua rete escono solo le porte 
+ · Esc interrompe
+ · frequenze RX 
+ · Hamlib 
+ · in ascolto: 
+ · IN USO
+ · indirizzo 
+ · IP esterno 
+ · IP esterno dichiarato dal router: 
+ · IPv6 
+ · KNS
+ · la sua rete fa uscire solo le porte 
+ · LAN 
+ · le comunico al broker MQTT
+ · massimo 
+ · modello non riconosciuto
+ · NON coincide con quello del router: probabile CGNAT o doppio NAT
+ · offset: passo 
+ · PCP non riuscito: firewall IPv6 da aprire a mano
+ · porte 
+ · porte NON raggiungibili da internet
+ · profilo 
+ · QSO iniziato alle 
+ · radio 
+ · raggiungibili da internet
+ · rete locale 
+ · server: la radio è collegata qui · audio cifrato AES-256
+ · SOLO ASCOLTO
+ · tu sei in solo ascolto
+ · uguale a quello del server: siete sulla stessa rete, provo prima la rete locale
+ · ultimo uso 
+ · verifica da internet: 
+ · versione 
+ · VPN 
+ è aperta sul router ma non è raggiungibile da internet: la chiudo e ne provo un'altra (
+ è chiusa)
+ è pronta: si installa da sola e il programma si riavvia appena finisce la sessione.
+ è raggiungibile da internet
+ è raggiungibile: ora è la porta di controllo del server (la 
+ → il PC server scarta le connessioni: quasi certamente il firewall di Windows sul server (Impostazioni › Rete › «Consenti nel firewall»)
+" >nul 2>&1 & 
+" enable=yes profile=any
+(file assente)\n
+(nessuna radio)
+(nessuna)
+(non leggibile: 
+(protezione disattivata 
+(stessa porta del CAT)
+(stessa porta del PTT)
+(… solo l'ultima parte: 
+) al tentativo 
+) non è scrivibile con il tuo utente: installa la versione nuova a mano
+) · Ctrl+Alt+F1..F8 da altri programmi · Esc interrompe
+) · IP esterno 
+) · le comunico al broker MQTT
+) · senza server
+), audio 
+), non dal router principale: non lo considero
+), non il router che porta a internet: le porte aperte lì non arrivano da fuori. Cerco un altro router UPnP…
+), non sul router principale
+), questo PC la 
+): abbinamenti e accessi dal browser sospesi per 15 minuti. I client già abbinati si collegano normalmente.
+): chiudi ARCP-890 o un altro programma KNS; il CAT funziona, l'audio no
+): chiudi l'altro programma TCI o cambia porta
+): chiudi l'altro rigctld o cambia porta
+): la trasmissione remota è bloccata per 
+): le chiedo al router come porte esterne
+): nessuna risposta
+): restano quelle di prima.
+): se è una VPN, spegnila e riavvia il programma.
+): visto come 
+*,10,*,10,110,10,Auto
+*,8,Auto
+*,8,Auto,8,Auto
+*,Auto
++0,0 kHz
+, audio 
+, audio TCP e UDP 
+, audio TCP/UDP 
+, audio UDP 
+, da −50 a +50 kHz, rotella del mouse = un passo
+, di altre sessioni 
+, doppioni 
+, identificativo 
+, in Hamlib 5 «Network» 
+, in ritardo 
+, internet non raggiungibile)
+, inviati 
+, oppure attivare UPnP sul router del client (allora apre le porte il client).\n\nDalla stessa rete locale il collegamento funziona comunque.
+, portchecker.io 
+, pronto 
+, PTT spostato su 
+, verso questo PC 
+. Attiva l'UPnP sul router principale (di solito 192.168.1.1 o 192.168.0.1), oppure scegli due porte in Impostazioni › PORTE APERTE SUL ROUTER e inoltrale a mano
+. Clic sulla barra del ROS per sbloccare.
+. Indirizzi: 
+. Per farlo rientrare servirà un nuovo abbinamento.
+. Pubblicati su 
+. Quando si scollega, il primo che si ricollega prende la radio.
+. Riprovo da solo tra 30 secondi.
+. Riprovo più tardi, oppure scaricalo dalla pagina.
+. Scaricala dalla pagina delle release.
+. Tabella delle versioni compatibili: Aiuto › Versioni compatibili.
+/2 senza risposta, riprovo
+/3: router non trovato (
+0\nVFOA\n
+0,1 kHz in CW
+0.2.2 o precedente
+1\nVFOB\n
+1 kHz in fonia
+144 MHz - 10 GHz
+144/430/1200 MHz
+32,*,Auto,Auto,Auto
+32,150,*,Auto
+5CDF2C82-841E-4546-9722-0CF74078229A
+886d8eeb-8cf2-4446-8d02-cdba1dbdcf99
+: aggiunto ai candidati
+: avvio…
+: c'è un operatore alla radio. Clic qui per togliere il blocco.
+: chiusura non riuscita (
+: doppio NAT (davanti c'è un altro router)
+: funziona, ma mancano alcune funzioni nuove. Conviene aggiornarlo alla 
+: già usata da un altro programma di questo PC, torno alle porte automatiche
+: il programma può aprire da solo le porte. IP esterno dichiarato dal router: 
+: il router non apre porte, uso la porta del PC 
+: il router non risponde
+: il router rifiuta tutte le porte
+: IP condiviso dell'operatore (CGNAT)
+: la porta 
+: macro vuota (usa il pulsante Macro…)
+: nessun dato della cascata (controlla porta, velocità, indirizzo e che la porta sia impostata come CI-V)
+: nessun dato della cascata, la riaccendo
+: nessun file assegnato (usa il pulsante File WAV…)
+: nessun router UPnP, porta non aperta
+: nessuna in questo momento. Scegli due porte qui sopra (per esempio 47001 e 47002) e inoltrale sul router verso 
+: nessuna porta aperta dopo 
+: nome non risolto
+: non disponibile con questa radio (o non ancora letto)
+: panadapter in rete non ancora disponibile
+: porta 
+: porta esterna 
+: porta TCP 
+: porta UDP 
+: propongo le mie porte
+: provo con 
+: provo una sola porta (le altre sarebbero bloccate allo stesso modo)
+: riconosciuta come 
+: rilascia il PTT e riprova.
+: ripetitore o nodo mesh in modo router, decoder, router in cascata), 
+: ripetitore, nodo mesh, decoder o router in cascata), quindi le porte non sono state aperte sul router giusto.
+: riprovo le porte
+: router senza UPnP, provo la porta locale 
+: router senza UPnP, uso la porta del PC 
+: se il client non entra, si passa al ciclo delle porte con il collegamento inverso
+: serve UPnP, DMZ o un inoltro manuale sul router di questo PC, oppure i due PC sulla stessa rete
+: stesso indirizzo 
+; le porte IPv6 vanno aperte a mano nel router (firewall IPv6)
+a cono (mappatura stabile)
+a45c254e-df1c-4efd-8020-67d146a850e0
+aal-fallback
+aal-fingerprint
+aal-master
+aal-pairid
+aal-rendezvous
+aal-session-
+aal-session2-
+aal-topic
+AAL1
+Abbina
+Abbina un altro server
+Abbina un altro server; quelli già abbinati restano nell'elenco
+Abbina un nuovo client
+Abbinamento
+ABBINAMENTO (una sola volta per server)\nIl server mostra un NUMERO DI 10 CIFRE (es. 482 913 0571), valido 10 minuti e una sola volta: il client lo scrive\ne preme «Abbina». Il numero non contiene l'indirizzo del server: il client lo riceve cifrato (AES-256-GCM) dal\nbroker MQTT, quindi per abbinare serve almeno un broker raggiungibile. Il calcolo della chiave dal numero è\nvolutamente lento (qualche secondo sul client) e cambia ogni 10 minuti: provare tutti i numeri non serve.\nLa finestra mostra il dialogo con i broker MQTT e con il server: ▶ inviato, ◀ ricevuto, ✗ errore, ✓ completato.\n«Copia registro» mette il testo negli appunti.\nSERVER ABBINATI (client): ogni server abbinato resta in un elenco con la sua chiave. Nel riquadro del server della\nfinestra principale si sceglie a quale collegarsi (uno solo per volta: scegliendone un altro il collegamento in\ncorso si chiude); «Abbina nuovo…» aggiunge un server. In Impostazioni › Abbinamento si rinomina o si toglie un\nserver.\nCLIENT ABBINATI (server): anche il server tiene un elenco di client, ognuno con la sua chiave; un abbinamento nuovo\nnon toglie gli altri. Si collega un client per volta: un secondo client trova «server occupato» con il nominativo\ndi chi opera e riprova da solo ogni 30 secondi. In Impostazioni › Abbinamento si rinomina un client o gli si\ntoglie l'accesso (chiave cancellata, scollegato subito se è collegato).\nCODICE FISSO DEL SERVER: opzione delle Impostazioni (disattivata all'installazione). Un codice di 12 cifre che vale\nfinché non lo cambi: chi lo riceve si abbina quando vuole, scrivendolo al posto del numero. Comodo ma meno sicuro\ndel numero temporaneo: dallo solo a persone fidate e cambialo se è circolato troppo. Cambiarlo non toglie\nl'accesso ai client già abbinati.\nINDIRIZZI CIFRATI: l'indirizzo IP del server passa solo cifrato sui broker MQTT (abbinamento e riconnessioni) e\nnei codici di riserva; i nomi dei canali MQTT sono impronte che non rivelano nulla.
+Abbinamento completato. Da ora il collegamento è automatico.
+Abbinamento completato: il client è stato aggiunto all'elenco. Da ora il collegamento è automatico.
+Abbinamento con l'altro PC
+abbinamento da 
+ABBINAMENTO E REGISTRI
+Abbinamento in corso…
+Abbinamento non riuscito dopo il ciclo delle porte (vedi il registro).
+abbinamento precedente
+Abbina…
+accent
+ACCESSO DAL BROWSER
+ACCESSO DAL BROWSER (SERVER)
+ACCESSO DAL BROWSER (server, dalla 0.3.1)\nImpostazioni › Accesso dal browser: il server serve una pagina HTTPS (porta 8443) per telefono, tablet e PC, senza\ninstallare niente. Si entra con il codice fisso del server: il codice non passa in rete (sfida e risposta).\nLa pagina «Trova il server» (Impostazioni › «Salva la pagina…», da tenere come file sul telefono o sul PC) chiede\nl'indirizzo ai broker MQTT con il codice fisso: arriva cifrato insieme all'impronta del certificato. Prova prima\nla VPN, poi la rete di casa, poi l'IP pubblico. Da fuori casa serve una VPN (Tailscale, WireGuard…) o la porta\naperta sul router; dietro CGNAT solo la VPN. La prima volta il browser avvisa del certificato fatto dal server:\nsi confronta l'impronta e si accetta (iPhone: si installa il certificato come profilo). Il browser compare\nnell'elenco dei client come «Browser»: lì si sceglie se può trasmettere. Un operatore per volta, come sempre.
+Accesso dal browser: pagina web HTTPS della stazione (si entra con il codice fisso)
+accesso rifiutato (nome utente o password): riprovo
+accesso rifiutato dalla radio (sessione precedente ancora aperta?): mi ricollego
+accesso rifiutato, riprovo come 
+accesso riuscito
+Accetta nuovi client con il codice fisso del server
+add-generic-password -U -s 
+AGC
+AGC 
+AGC —
+AGC: veloce, medio, lento
+Aggiorna adesso
+AGGIORNAMENTI AUTOMATICI (dalla 0.3.2)\nSe la release è più nuova, il programma scarica il pacchetto adatto a questo PC, ne controlla dimensione e impronta\nSHA-256 e si riavvia nella versione nuova, solo quando non c'è una sessione in corso e non si trasmette: con la\nsessione aperta la versione nuova resta pronta e si installa appena finisce. Il server riparte da solo con le stesse\nimpostazioni; impostazioni, chiavi, abbinamenti e registri non si toccano.\nSi aggiornano da soli: Setup e zip di Windows, tar.gz portatili (Linux, Raspberry Pi, Alpine), AppImage,\nIP-TRX-CTRL.app sul Mac (in Applicazioni o in un'altra cartella scrivibile).\nNON si aggiornano da soli i pacchetti di sistema .deb, .rpm, Arch e Slackware (installati da root in /opt): compare\nsolo la riga della versione nuova; si installa il pacchetto nuovo con lo stesso comando della prima volta.\nCon gli aggiornamenti automatici spenti (Impostazioni › Finestra principale) resta la riga in alto con «Aggiorna\nadesso». La 0.3.0 e la 0.3.1 non si aggiornano da sole: la 0.3.2 si installa a mano una volta.
+Aggiornamenti automatici non disponibili su questo PC: 
+Aggiornamenti automatici: scarica e installa da solo la versione nuova e riavvia il programma, solo quando non c'è una sessione in corso e non si trasmette
+aggiornamento
+Aggiornamento a 
+AGN?
+ALC
+alcune porte risultavano raggiungibili ma la connessione non è riuscita: controlla il firewall di Windows su entrambi i PC
+All'UPnP non risponde il router che porta a internet ma un altro apparecchio della rete (
+All'UPnP risponde un altro apparecchio della rete (
+ALSA in
+ALSA non disponibile: 
+ALSA out
+ALSA: formato 8 kHz non accettato da 
+ALSA: impossibile aprire 
+Altoparlante (dalla radio)
+Altri client e pagine web possono collegarsi in solo ascolto mentre un operatore usa la radio (fino a 8)
+amixer
+amministratore
+AMS
+Anche con la barra spaziatrice
+ANF
+Annulla
+Apertura porte sul router…
+Apri cartella dati
+Apri il filtro della radio in CW
+Apri la pagina
+Apri la pagina delle segnalazioni
+Apri la porta anche sul router (UPnP): accesso da internet senza VPN
+aqcd
+arch
+arm
+Ascolto F
+ATT
+ATT 
+ATT —
+Attenuatore: ogni clic passa al valore successivo che la radio accetta, poi spento
+Attiva il TCI nel programma della radio (ExpertSDR: Opzioni › TCI, porta 40001 di serie; Thetis: Setup › Network › TCI). Dal TCI arrivano frequenze, modo, split, potenza, S-meter, potenza in uscita e ROS; il PTT «CAT» diventa il PTT TCI. Con l'audio TCI l'audio di ricezione e trasmissione passa dal WebSocket, senza schede né cavi.
+Attiva il VOX: il PTT parte da solo quando parli e si rilascia dopo la tenuta. Resta attivo finché non lo spegni; alla riapertura del programma è spento. Usa la cuffia. Soglia e tenuta in Impostazioni.
+Attiva UPnP almeno su uno dei due router (meglio su tutti e due), controlla che il server sia acceso, poi riavvia il programma. Ogni giro è scritto nel registro sessioni.log (Impostazioni › Apri cartella dati). Guida: Aiuto › Porte e collegamento.
+attivo
+Attivo sulla porta 
+Audio
+AUDIO\nSempre 8 kHz, 16 bit mono, cifrato AES-256-GCM.
+Audio (TCP e UDP)
+Audio dal client · verso la radio
+Audio dal programma (il programma lo usa come USCITA)
+Audio della radio via TCI (niente schede audio né cavi virtuali sul server)
+Audio della radio · verso il client
+Audio Opus
+AUDIO OPUS (dalla 0.3.6)\nTra due programmi 0.3.6 o successivi l'audio viaggia compresso con Opus (16 kbit/s, voce a 8 kHz) invece che PCM:\nmeno banda, correzione degli errori (FEC) e riempimento dei buchi quando un pacchetto si perde. Con versioni\nprecedenti e con la pagina web resta PCM a 8 kHz; non c'è niente da impostare.
+Audio verso il programma (il programma lo usa come INGRESSO)
+AUDIO · 8 kHz, 16 bit mono · modalità condivisa
+AUTO
+auto
+Auto,Auto,*,Auto,Auto
+Auto,Auto,Auto,*,Auto
+automatico
+Avvio…
+Avviso da ROS
+band
+BANDE, PASSO E MEMORIE (dalla 0.3.0)\nBande da 160 m a 70 cm: un clic porta all'ultima frequenza usata su quella banda. Passo di sintonia da 1 Hz a\n25 kHz con ◀ ▶ (anche la rotella sopra i pulsanti). Memorie: «Salva…» le mette in questo PC oppure sul server,\ncomuni a tutti i client; «Vai» (o doppio clic) le richiama.
+BCDE0395-E52F-467C-8E3D-C4579291692E
+Benvenuto in IP-TRX-CTRL
+Blocco da ROS
+Blu
+blu
+Boost %
+Boost oltre soglia %
+Brevi note tra chi opera e chi ascolta (anche dalla pagina web): «sono sui 40 m in FT8 fino alle 16:30», «dopo il net posso prenderla io?». Restano sul server per un'ora.
+Broker MQTT (uno per riga, host:porta)
+Buffer
+c'è un operatore alla radio (trasmissione remota bloccata ancora 
+C'è una sessione in corso: aggiornando, il programma si riavvia e il collegamento si interrompe per qualche secondo. Aggiorno adesso?
+Cache-Control: no-store\nPermissions-Policy: microphone=(self)\n
+call
+Cambia codice
+cambio scheda…
+Capture
+Cartella
+CAT
+CAT (keyer della radio, send_morse)
+CAT (TCI)
+CAT del server non disponibile
+CAT non risponde: 
+CAT OK
+CAT ok · rigctld
+CAT ok · TCI
+CAT via rigctld
+CAT VIA TCI (ExpertSDR, Thetis e altri SDR)\nImpostazioni › Radio (server) › Collegamento CAT: «TCI», con indirizzo e porta del programma della radio (di serie\n127.0.0.1 e 40001). Frequenze, modo, split, potenza, S-meter, potenza in uscita e ROS arrivano dal TCI; il PTT\n«CAT» diventa il PTT TCI e il testo CW parte con il keyer del programma della radio. Con «Audio della radio via\nTCI» anche l'audio di ricezione e trasmissione passa dal TCI: niente schede audio né cavi virtuali sul server.\nI programmi digitali del client funzionano come con Hamlib. Il pitch CW non arriva dal TCI: va regolato uguale\nnel programma e nella radio.\nFonti usate per il protocollo (confrontate tra loro; dove non concordano il programma legge i dati di ogni blocco):\n- Hamlib TCI Audio Sidechannel Protocol: intestazione audio di 64 byte, formati, TX_CHRONO\n  https://raw.githubusercontent.com/jfrancis42/hamlib-tci-sidecar/HEAD/PROTOCOL.md\n- JTDX, interfaccia TCI: tipi di flusso e comandi vfo, modulation, trx, split_enable, drive\n  https://deepwiki.com/jtdx-project/jtdx/4.1-tci-transceiver-interface\n- PE5JW, panoramica del protocollo TCI: comandi audio, sensori (rx_smeter, tx_sensors) e differenze tra programmi\n  https://github.com/pe5jw/tci-protocol-overview
+CAVI creato il cavo virtuale 
+cavi IP-TRX-CTRL RX (il programma ascolta da «Monitor of IP-TRX-CTRL RX») e TX (il programma trasmette su «IP-TRX-CTRL TX»)
+CAVI pactl non disponibile: 
+Cerco il server…
+CGNAT o doppio NAT
+Chi ascolta sente anche l'operatore che trasmette (utile per i net; non nei modi dati e in CW)
+Chiaro
+chiaro
+Chiedi al router di aprire le porte IPv6 con PCP (RFC 6887)
+Chiudi
+Chiudi le Impostazioni: si apre la finestra con il numero di abbinamento per il nuovo client. I client già abbinati restano.
+Chiudi le Impostazioni: si apre la finestra per il numero del nuovo server.
+Ci sono altre schede di rete attive (
+Ciclo delle porte: giro 
+Classico
+Clic = sintonia sul punto · rotella = un passo di sintonia · linea rossa = frequenza di ricezione, fascia chiara = filtro
+Clic su un segnale nel campo del pitch = pitch su quel segnale · fuori dal pitch = finestra di decodifica in più · F1..F8 mandano le macro CW anche da questa scheda
+CLIENT
+client
+CLIENT\ncomando la radio da remoto
+client 
+CLIENT (OPERATORE REMOTO)
+Client (operatore remoto)
+Client 1
+Client abbinati (ognuno con la sua chiave; si collega uno per volta, gli altri trovano il server occupato)
+CLIENT DIRETTO\nradio in rete (Icom, Kenwood), senza server
+Client diretto (radio Icom o Kenwood in rete, senza server)
+Client diretto: dopo il riavvio apri le Impostazioni e scrivi indirizzo, utente e password della radio Icom nel riquadro «Radio Icom in rete».
+codice 
+Codice accettato, mi collego…
+Codice di abbinamento errato.
+Codice di riserva: il punto d'incontro non risponde, dettalo al client
+codice fisso
+Codice fisso del server, sempre valido: 
+Codice non valido: controlla di averlo scritto bene.
+Codice sbagliato.
+Collegamento
+collegamento a 
+Collegamento CAT
+collegamento chiuso durante lo scambio
+collegamento diretto
+Collegamento diretto IPv6 quando entrambi i PC hanno IPv6 (passa anche il CGNAT)
+Collegamento interrotto, riconnessione…
+Collegato
+collegato a 
+collegato al TS-890S 
+Collegato alla radio (diretto)
+Collegato da
+Colori
+COMANDI DELLA RADIO (dalla 0.3.0)\nNR, NB, NOTCH (notch automatico ANF), COMP (compressore della radio): acceso/spento. ATT e PRE: ogni clic passa al\nvalore successivo che la radio accetta, poi spento. AGC: veloce, medio, lento. SQL: squelch 0-100 %. Strumenti\nALC e Po accanto al ROS. Sono comandi standard di Hamlib: un pulsante grigio = la radio non lo fornisce.\nCon il CAT via TCI funzionano NR, NB, NOTCH e SQL.
+Comandi della radio (NR, NB, Notch, ATT, preamplificatore, AGC, compressore, squelch)
+Comando non riuscito: 
+comment
+COMP
+Compressore 
+Compressore del microfono della radio (COMP)
+Compressore del microfono della radio (Hamlib COMP)
+Compressore off
+Con IPv6 non c'è NAT: il server ascolta anche sul suo indirizzo IPv6 con le stesse porte e il client prova prima quello. Se il router non ha PCP, le due porte vanno permesse nel firewall IPv6 del router per questo PC; altrimenti si resta su IPv4 senza perdere tempo.
+Conferma di amministratore annullata: la regola del firewall non è stata aggiunta.
+connection
+Connection: close\n
+Connection: keep-alive\n
+connessione rifiutata (nessun programma in ascolto su quella porta)
+Connetti
+Consenti nel firewall di Windows
+Consolas, Menlo, DejaVu Sans Mono, Liberation Mono, monospace
+Consolas, Menlo, DejaVu Sans Mono, monospace
+Content-Disposition: attachment; filename="IP-TRX-CTRL.cer"\n
+Content-Disposition: attachment; filename="trova-server.html"\n
+Contents
+Continua
+Contrasto
+Controlla se su GitHub c'è una versione nuova (all'avvio e ogni 6 ore)
+Controllo (TCP)
+Copia codice
+Copia l'elenco
+Copia nominativo
+Copia numero
+Copia registro
+Corrispondente
+Cosa è successo, quando, cosa ti aspettavi (facoltativo)
+CPY
+CQ TEST {MYCALL} {MYCALL} TEST
+CTS (contatto con RTS)
+currVFO
+CW keyer
+CW KEYER · 8 macro di testo
+CW non trasmesso: 
+CW via CAT
+CW · cascata e decodifica
+cwl
+CWR
+cwu
+Da fuori casa questo server non è raggiungibile
+Dal browser di telefono, tablet o PC, senza installare niente. La pagina «Trova il server» (si salva qui sotto e si tiene come file) chiede l'indirizzo ai broker MQTT con il codice fisso: arriva cifrato. Da fuori casa il browser raggiunge il server con una VPN (Tailscale, WireGuard…) o con la porta aperta sul router; dietro CGNAT solo con la VPN. La prima volta il browser avvisa del certificato: si confronta l'impronta e si accetta. Sulla rete di casa la pagina si scarica anche da https://<indirizzo del server>:<porta>/trova-server.html.
+dal client
+dal server
+Dalla pagina web non si scambiano i ruoli.
+DATA
+data
+dBFS · tenuta
+DCD (contatto con DTR)
+DEBUG
+Decodifica
+Decodifica · 
+DeepCW (rete neurale)
+DeepCW non disponibile: 
+DeepCW: rete neurale (modello di deepcw-engine, basato su DeepCW di VE3NEA), legge il CW anche sotto il rumore; la larghezza diventa il campo della sintonia fine automatica. Classico: il decodificatore a soglia delle versioni precedenti (usa velocità e soglia).
+default
+default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; connect-src 'self' wss:; img-src 'self' data:; media-src 'self' blob:; worker-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'
+del server
+delete-generic-password -s 
+Destinazione: radio remota, tramite il server (come in locale)
+Detta questo numero a chi usa il client. Vale 10 minuti e una sola volta; non contiene l'indirizzo del server, che il client riceve cifrato. Dopo l'abbinamento chiavi, porte e riconnessioni sono automatiche.
+DIALOGO CON IL SERVER MQTT
+Dichiaro che userò il programma per attività radioamatoriale, nel rispetto della mia licenza.
+DIGITALE 
+DIGITALE audio avviato con pacat/parec
+DIGITALE audio avviato: 
+DIGL
+digl
+DIGU
+digu
+dIn 
+DIRETTO
+disattivato
+Disattivi la protezione ROS? Con il ROS alto la radio continuerà a trasmettere e lo stadio finale potrebbe danneggiarsi.
+Display X11 non raggiungibile
+Dispositivo MIDI
+dopo 
+dOut
+dove
+DRM
+drm
+DSB
+dsb
+DSR (contatto con DTR)
+DTR
+Elimina
+Elimino la memoria «
+Error
+errore di rete 
+Errore di rete: 
+ERRORI E REGISTRI\nImpostazioni › «Apri cartella dati»: errori.log (errori imprevisti) e sessioni.log (collegamenti e abbinamento).\nWindows: %APPDATA%\IP-TRX-CTRL · Linux, Raspberry Pi e macOS: ~/.config/IP-TRX-CTRL
+es. 482 913 0571  oppure  4829 1305 7712
+Esporta ADIF…
+Esporta chiavi e registro per le autorità
+Esporta chiavi per le autorità
+Esporta il registro (ADIF)
+Exit
+false
+FAST
+Fatto: il firewall di Windows ora consente le connessioni in arrivo a IP-TRX-CTRL su tutte le reti.
+File esportato. Conservalo in un luogo sicuro: chi lo possiede può decifrare il traffico.
+File WAV
+File WAV…
+filtrata: escono solo le porte 
+filtrata: non esce nessuna delle porte provate
+filtro
+Filtro radio: 
+Filtro radio: —
+find-generic-password -s 
+FINESTRA PRINCIPALE
+FINESTRA PRINCIPALE (dalla 0.3.0)\nPiù piccola: tre colonne in alto (radio · strumenti e PTT · l'altro PC), panadapter se attivo, schede in basso\n(Keyer, CW in modo CW, Audio, Collegamento). Reti, metodo PTT e schede audio del server sono riquadri richiudibili.\nBande, passo, comandi della radio, memorie, ALC, panadapter e controllo della versione nuova si nascondono da\nImpostazioni › Finestra principale.
+FIREWALL regola non aggiunta (codice 
+fixed-code
+flatpak
+fmt 
+freq
+frequenza
+Frequenza della radio non disponibile: la memoria si salva con la radio collegata.
+Frequenza fuori dal campo dello scopio della radio
+FUNZIONI DELLA 0.3.7 (prese da remoteAudio, PiRO, rustyrig, rigcontrol e CAESAR)\n- VOX (client): pulsante «VOX» accanto al PTT. Il PTT parte da solo quando parli e si rilascia dopo la tenuta.\n  Si accende solo con il pulsante ed è spento a ogni avvio. Soglia e tenuta in Impostazioni › VOX, squelch\n  vocale e registrazione. Serve la cuffia.\n- NR neurale (client): scheda Audio › «NR neurale». Rete neurale HamNoise (di e04, la stessa di PiRO) addestrata\n  su segnali HF, con un modello per la fonia (SSB, AM, FM) e uno per il CW; nei modi dati non agisce. Il valore\n  25-100 % dice quanto filtrare: con segnali deboli un valore più basso lascia passare più segnale. ~60 ms di ritardo.\n- Squelch vocale (client): scheda Audio › «Squelch vocale». In SSB, AM e FM toglie il fruscio tra un intervento e\n  l'altro: apre quando riconosce una voce, non con portanti, toni CW o scariche. Nessuna soglia da regolare.\n- Registrazione: scheda Audio › «● Registra» salva un WAV (8 kHz) con ricezione e trasmissione nella cartella\n  «registrazioni»; con l'opzione «Registra l'audio di ogni QSO» parte da sola quando scrivi un nominativo nel\n  Registro e si chiude con «Registra», con il nominativo nel nome del file.\n- Note: scheda «Note». Brevi messaggi tra chi opera e chi ascolta, anche dalla pagina web; restano un'ora.\n- Ascolto della trasmissione: chi è in solo ascolto sente anche l'operatore quando trasmette (net); si toglie in\n  Impostazioni › Sicurezza in trasmissione (server). Non nei modi dati e in CW.\n- Bitrate Opus: da 8 a 32 kbit/s in Impostazioni (16 di serie).\n- IPv6 diretto: se server e client hanno IPv6 pubblico il client prova prima IPv6 (niente NAT, passa il CGNAT).\n  Il server chiede al router con PCP di lasciar passare le sue porte; senza PCP vanno permesse a mano nel firewall\n  IPv6 del router. Se IPv6 non risponde si resta su IPv4.\n- Server senza finestra: «IP-TRX-CTRL --senza-finestra» avvia il server con le impostazioni salvate (Raspberry Pi\n  senza schermo). Con il pacchetto .deb: sudo systemctl enable --now ip-trx-ctrl-server@NOMEUTENTE\n- WinKeyer per i programmi di log (client): Impostazioni › WinKeyer. N1MM, DXLog, TR4W, Win-Test, QLog vedono un\n  WinKeyer e il loro CW parte dalla radio. Windows: coppia di porte com0com; Linux e Mac: porta «virtuale».
+Gain
+Genero un codice fisso nuovo? Quello attuale smette subito di valere; i client già abbinati restano.
+GET / HTTP/1.0\nHost: portquiz.net:
+get-
+Giù di un passo (anche la rotella sul pulsante)
+glob
+gridsquare
+Guadagno TX della radio
+h, Hamlib 
+Hamachi
+HAMLIB
+hamlib
+Hamlib 
+Hamlib (porta seriale o rete)
+Hamlib non incluso: imposta il percorso di rigctld.exe nelle Impostazioni.
+Hamlib non trovato: installalo con «brew install hamlib» oppure imposta il percorso di rigctld.
+Help
+HF+50 MHz
+HF+50/70 MHz
+HF/50/144/430 MHz
+HF/50/70 MHz
+HHmmss
+hkid
+Ho capito
+html
+HTTP/1.1 101 Switching Protocols\nUpgrade: websocket\nConnection: Upgrade\n
+HTTP/1.1 101 Switching Protocols\nUpgrade: websocket\nConnection: Upgrade\nSec-WebSocket-Accept: 
+Hyper-V
+I client che si abbinano con il codice fisso partono in solo ascolto
+i VFO
+Icom
+Icom CI-V 
+Icom in rete · 
+Icom in rete: attendo il collegamento alla radio
+ICOM LAN
+ICOM LAN la radio risponde all'indirizzo CI-V 
+Icom LAN · audio della radio
+Il browser parte in solo ascolto (poi si abilita nell'elenco dei client)
+Il CAT passa dal TCI: il panadapter usa il flusso IQ del programma della radio (ExpertSDR, Thetis…), senza altre impostazioni.
+il client
+Il client funziona lo stesso se il server ha le porte aperte; senza UPnP però non può proporre le sue porte quando quelle del server non bastano.\n\n
+Il client ha cambiato le schede audio: ingresso «
+Il client le propone al server per il collegamento inverso (il server si collega a questo PC).
+il codice di abbinamento non corrisponde
+Il codice fisso (12 cifre) vale finché non lo cambi o non disattivi l'opzione: chi lo riceve si abbina quando vuole, anche dopo giorni, e poi entra nell'elenco dei client. È comodo ma meno sicuro del numero temporaneo: chi lo scopre può abbinarsi. Dallo solo a persone fidate, cambialo se è circolato troppo e togli dall'elenco i client che non devono più entrare. Cambiare il codice non toglie l'accesso ai client già abbinati.
+Il comando non è partito.
+Il controllo legge la pagina pubblica delle release (api.github.com) e scarica il pacchetto da GitHub, senza account: GitHub vede l'indirizzo IP di chi chiede, come per qualunque pagina web. Nient'altro viene mandato. Impostazioni, chiavi e abbinamenti non si toccano.
+Il dettaglio è nel registro sessioni.log (Impostazioni › Apri cartella dati). Guida: Aiuto › Porte e collegamento.
+Il firewall non ha accettato la regola: prova da Sicurezza di Windows › Firewall e protezione rete › Consenti app attraverso il firewall.
+Il LED verde «UPnP» in alto lampeggia finché il router continua a rispondere (controllo ogni 60 secondi).
+Il manipolatore è su questo PC e manda al server i tempi del tasto, come il tasto verticale sulla seriale: il server li ripete con il ritardo fisso impostato qui sopra. Con il tasto in modo tastiera i tasti Ctrl non servono ad altro in questa finestra. Anche nella pagina web funzionano il modo tastiera e il MIDI (Chrome, Edge).
+Il mio locatore
+Il numero è scaduto (vale 10 minuti): premi Riprova per averne uno nuovo.
+Il peer ha rifiutato lo scambio dei ruoli.
+Il programma continua a riprovare da solo. Intanto puoi chiedere a chi sta al server il codice di riserva.
+Il programma ha tolto il PTT
+Il programma si riavvia con il nuovo ruolo.
+Il rapporto raccoglie versione, sistema, impostazioni principali (senza chiavi né codici) e gli ultimi registri errori.log e sessioni.log. Gli indirizzi IP pubblici diventano [IP-1], [IP-2]…; restano solo gli indirizzi di rete locale. Prima di allegarlo puoi aprirlo e leggerlo.
+Il registro si apre con il pulsante «Registro» in alto. Frequenza, banda, modo e orari si prendono dalla radio; il file ADIF esportato va bene per LoTW, QRZ e Club Log. Porta 2237 = quella di WSJT-X: se WSJT-X è aperto sullo stesso PC, nel programma di log aggiungi una seconda porta o usa l'inoltro (multicast 224.0.0.1).
+Il registro viene salvato anche nel log delle sessioni.
+Il registro è il file registro.adi nella cartella dei dati del programma.
+Il ROS ha raggiunto 
+il router del server non accetta altre porte
+Il router di questo PC non risponde con UPnP, quindi le porte non sono state aperte.
+il router di questo PC non risponde con UPnP: uso porte del PC, che funzionano solo con DMZ o inoltro manuale. Per inoltrarle a mano scegli due porte fisse in Impostazioni › PORTE APERTE SUL ROUTER
+Il router ha accettato le porte con UPnP, ma da internet non si entra
+il router non ha aperto la nuova porta audio (
+il router non ha aperto porte raggiungibili da internet (
+il router non può aprire la porta (in uso o politica)
+il router non risponde a PCP
+il router non risponde con UPnP (
+il router non risponde più a UPnP: ricomincio la ricerca
+il router rifiuta le porte con 
+Il router risponde con 
+il server
+Il server ha tolto il PTT
+Il server le usa al posto delle porte automatiche, che cambiano a ogni avvio.
+Il server sta preparando l'accesso: riprova tra qualche secondo.
+il server ti ha impostato in solo ascolto
+Il server userà porte locali: vanno bene dalla stessa rete locale, oppure da fuori con una DMZ o un inoltro manuale sul router.\n\n
+il server è dietro CGNAT o un firewall e il router di questo PC non apre porte con UPnP
+il server è dietro CGNAT o un firewall e nemmeno le porte di questo PC sono raggiungibili da internet (anche qui CGNAT o firewall)
+Il server è occupato: è collegato 
+Il tuo operatore sembra usare il CGNAT: il server potrebbe non essere raggiungibile da internet.
+Impossibile aprire l'ingresso audio
+Impossibile aprire l'uscita audio
+Imposta
+Impostazioni
+Impronta dell'abbinamento
+in ascolto su HTTPS porta 
+in ascolto su ws://127.0.0.1:
+In attesa dei dati del panadapter…
+In attesa del client
+In attesa del client…
+In attesa dell'abbinamento
+In avvio…
+In questo PC
+In SSB gli stessi tasti tornano messaggi WAV
+In SSB, AM e FM toglie il fruscio tra un intervento e l'altro: apre solo quando sente una voce, non con portanti o scariche.
+IN TRASMISSIONE
+In trasmissione da 
+In trasmissione non cambio 
+Indirizzo
+indirizzo annunciato dalla radio
+Indirizzo del programma della radio (TCI)
+indirizzo dell'IC-7300
+indirizzo dell'IC-7300MK2
+Indirizzo della radio
+indirizzo di fabbrica
+indirizzo pubblico
+Informazioni e licenze
+Ingresso del PTT
+Ingresso del tasto CW
+ingresso seriale
+Ingresso: audio RX della radio (va al client)
+inpt
+Input
+Inserisci il nominativo.
+inset
+installato come Flatpak: per aggiornarlo scarica il file .flatpak nuovo dalla pagina delle versioni e installalo con «flatpak install --user ./IP-TRX-CTRL-…flatpak» (o aprilo con un doppio clic)
+installato con il gestore dei pacchetti del sistema: per aggiornarlo installa il pacchetto nuovo allo stesso modo
+installato con il pacchetto di Slackware: per aggiornarlo scarica il .txz nuovo e installalo da root con «upgradepkg ip-trx-ctrl-…txz»
+Installazione di IP-TRX-CTRL 
+Intensità
+Intensità cascata
+Interrotto
+Inverti ruoli
+Invia
+Invio ai programmi di log spento: si accende in Impostazioni › REGISTRO DEI QSO.
+Invio CW (testo delle macro dal client)
+IOID
+IP client
+IP pubblico non verificabile dai servizi esterni
+IP pubblico visto da internet: 
+IP server
+IP-TRX-CTRL
+IP-TRX-CTRL 
+IP-TRX-CTRL abbinamento
+IP-TRX-CTRL abbinamento client
+IP-TRX-CTRL abbinamento v3 | finestra 
+IP-TRX-CTRL audio
+IP-TRX-CTRL audio (UDP)
+IP-TRX-CTRL azzurra
+IP-TRX-CTRL client audio
+IP-TRX-CTRL client audio (UDP)
+IP-TRX-CTRL client controllo
+IP-TRX-CTRL codice fisso del server v3
+IP-TRX-CTRL controllo
+IP-TRX-CTRL pagina web
+IP-TRX-CTRL registro QSO\n
+IP-TRX-CTRL web login|
+IP-TRX-CTRL · prima configurazione
+IP-TRX-CTRL · protezione ROS
+IP-TRX-CTRL · UPnP
+IP-TRX-CTRL · versioni
+IP-TRX-CTRL – GUIDA RAPIDA
+IP-TRX-CTRL-
+ip-trx-ctrl-local-key
+IP-TRX-CTRL-pairing-v1
+IP-TRX-CTRL.app è in una cartella in cui non puoi scrivere (o è ancora dentro il .dmg): spostalo in Applicazioni
+iptrx-
+iptrx-pair-key
+iptrx-pair-topic
+iptrx-server-id
+iptrx-udp
+iptrx-web-address
+iptrx-web-login
+iptrx-web-topic
+iptx
+IPv4 no
+IPv4 sì (
+IPv6
+IPv6 no
+IPV6 PCP: 
+IPv6 solo locale (
+IPv6 sì (
+JetBrains Mono,DejaVu Sans Mono,Consolas,monospace
+Jitter
+Jitter buffer (pre-riempimento): 
+KENWOOD KNS
+keyb
+Keyer
+KEYER (solo client)\nSSB: F1..F8 trasmettono messaggi WAV (pulsante «File WAV…»). Filtro, compressore e volume come in WavPTT.\nCW: F1..F8 trasmettono testi in CW con il keyer interno della radio (pulsante «Macro…»).\nVariabili: {MYCALL} {CALL} {NR} {RST}. Ctrl+Alt+F1..F8 funzionano anche da altri programmi. Esc interrompe.
+keyer della radio via CAT
+kHz
+KNS (RTP)
+l AGC
+L AGC 
+l ALC
+l ATT
+l CWPITCH
+L CWPITCH 
+l KEYSPD
+L KEYSPD 
+l PREAMP
+l RFPOWER
+L RFPOWER 
+l RFPOWER_METER
+l RFPOWER_METER_WATTS
+l SQL
+L SQL 
+l STRENGTH
+l SWR
+l'altro PC chiede di tornare a TCP
+L'altro PC ha una versione più vecchia
+l'altro PC riceve su UDP
+l'operatore si è scollegato: il primo che si ricollega trasmette
+l'UPnP l'ha dato un altro apparecchio della rete (
+la cartella del programma (
+La chiave del server «
+la frequenza del VFO B
+la porta CW coincide con quella del CAT (aperta da rigctld): il CW viene inviato via CAT; scegli la seconda porta seriale della radio o un adattatore
+la radio accetta il collegamento, accesso in corso…
+la radio concede CI-V e audio, apertura dei flussi…
+la radio ha chiuso i flussi di CI-V e audio
+la radio ha chiuso il collegamento
+la radio ha chiuso la sessione: mi ricollego
+la radio ha rifiutato il rinnovo dell'accesso: mi ricollego
+la radio ha tolto CI-V e audio (un altro programma?): mi ricollego
+La radio non accetta testo CW via CAT (send_morse)
+La radio non risponde su nessuna porta: controlla cavo, alimentazione e impostazioni CI-V/CAT.
+la radio rifiuta il collegamento: un altro programma (ARCP-890, wfview…) è già collegato, o KNS è spento nel menu
+la radio risponde ma non dà l'identificativo
+la radio risponde, accesso in corso…
+la radio risponde, identificativo 
+La radio è collegata in rete (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705…; Kenwood TS-890S): niente cavi USB al PC
+la radio è in uso da 
+La rete di Windows è impostata come «Pubblica»: Windows blocca le risposte del router. Impostazioni › Rete e Internet › proprietà della rete › scegli «Privata», poi riavvia il programma.
+LAN Icom
+Larghezza
+Lascia bloccata
+Latenza
+lbl
+Le impostazioni valgono sul server (è lui che misura il ROS e blocca la trasmissione): vengono mandate al server al salvataggio.
+Le impostazioni valgono sul server. Per cambiarle da qui collega il client a un server 0.2.4 o successivo con la radio in funzione.
+Le memorie del server le cambia solo un client che può trasmettere (
+Le parti nuove si possono nascondere per tenere la finestra più piccola.
+Leggi dalla radio
+Leggo l'elenco delle radio da Hamlib…
+libX11 non disponibile: 
+Linux / Raspberry: il programma crea da solo due cavi (IP-TRX-CTRL RX e TX) con pactl.
+linux-
+list short sinks
+Livello
+Livello audio ricevuto dal client
+Livello audio ricevuto dal server
+Livello audio ricevuto dalla radio
+Livello Hamlib per il guadagno TX (es. MICGAIN)
+lnam
+lo split
+load-module module-null-sink sink_name=
+localhost
+Locatore
+LONG
+lpcm
+LSB
+lsb
+M-SEARCH * HTTP/1.1\nHOST: 239.255.255.250:1900\nST: 
+MacOS
+Macro CW (F1 – F8)
+Macro…
+Main
+MainA
+MainB
+Manda ogni QSO ai programmi di log con il protocollo UDP di WSJT-X (GridTracker, JTAlert, Log4OM, N1MM…)
+manipolatore CW
+Manipolatore iambico, modo A
+Manipolatore iambico, modo B
+Master
+MEM
+Memorie
+Memorie (di questo PC e del server)
+Memorie WAV (F1 – F8)
+messaggio di controllo 
+Method Not Allowed
+metodo non permesso
+Metodo PTT e CW
+Metti mute
+MHz
+MHz · 
+MHz · —
+Mi scollego da «
+MICGAIN
+Microfono (verso la radio)
+Microfono non disponibile (permesso negato?)
+MID
+MIDI non disponibile sul Mac: usa il modo tastiera. 
+midiC*D*
+minuti
+Mio IP
+Mio IP (client)
+Mio nominativo
+MME in
+MME out
+mode
+Modello (Hamlib)
+modello e indirizzo dell'IC-7300
+modo
+MODO CW\nCascata 0-2000 Hz e decodificatore sul pitch (200-1000 Hz, letto dalla radio). Clic su un segnale nella fascia\ndel pitch per spostare il pitch; clic fuori dalla fascia per aprire una finestra di decodifica in più.\nDecodifica (dalla 0.3.9): «DeepCW (rete neurale)» o «Classico». DeepCW è la rete di deepcw-engine (e04, MIT)\nriscritta in C#: ascolta 25 Hz attorno al segnale e legge anche segnali sotto il rumore; il testo esce con 2-3\nsecondi di ritardo, quando è sicuro. La «Larghezza» diventa il campo in cui la sintonia fine automatica\ncerca il segnale (±25-100 Hz). Il Classico usa soglia e velocità RX come prima.
+MODO CW: FILTRO E CASCATA\nEntrando in CW il programma chiede alla radio il filtro largo (3000 Hz di serie, scelta 1200-3600 Hz) così la\ncascata mostra tutta la banda 0-2000 Hz; togli «Filtro largo» per tornare al filtro stretto. Il cursore\n«Intensità» abbassa il colore del rumore e fa risaltare i segnali; dalla 0.3.9, come in SkyRoof di VE3NEA, ci\nsono anche «Contrasto» e «Colori» (le tavolozze di SkyRoof, valide anche per il panadapter), ogni riga è riferita\nal suo rumore e i segnali stretti non spariscono quando la cascata è bassa. Dalla 0.2.5 la cascata scorre 3 volte più\nveloce (una colonna ogni 21 ms circa, circa 14 secondi visibili). A destra lo scostamento dal pitch (000 sul\npitch), a sinistra la QRG reale dei segnali; col mouse sulla cascata si legge la QRG precisa del punto.
+mono
+MQTT 
+MUTE
+mute
+Mute / inibizione: 
+Mute / inibizione: —
+Mute dell'ingresso audio del server tolto in automatico.
+Mute dell'uscita audio del server tolto in automatico.
+name
+NAT-PMP
+NB
+Nel menu della radio: Set › Network › Network Control ON, e un utente in Network User1 (nome e password, al massimo 16 caratteri; IC-705: anche Wi-Fi o rete LAN attiva e collegata). Il programma parla con la radio come RS-BA1, wfview e Hamlib: tre porte UDP (controllo 50001, poi CI-V e audio sulle porte che la radio assegna), audio LPCM 16 bit a 48 kHz ricampionato a 8 kHz. Radio previste: IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705, IC-905. Lascia il modello su «Automatico»: il programma riconosce da solo la radio (dal nome con cui si presenta in rete e dall'identificativo che dà al comando CI-V 19 00) e trova l'indirizzo CI-V che risponde, anche se cambiato nel menu. Kenwood TS-890S: menu KNS acceso con un utente (fino a 32 caratteri), porta 60000; il programma accede con KNS (CAT su TCP 60000, audio VoIP RTP a 16 kHz su UDP 60001) e nel menu della radio l'ingresso audio di trasmissione va messo su LAN. Da fuori casa: VPN (Tailscale, WireGuard) verso la rete della radio, oppure le porte aperte sul router (Icom UDP 50001-50003, Kenwood TCP 60000 e UDP 60001).
+Nel programma digitale scegli la radio «TCI Client» (JTDX: Impostazioni › Radio › TCI) con indirizzo 127.0.0.1 e questa porta (di serie 40001): frequenza, modo, split e PTT passano alla radio, l'audio ricevuto arriva al programma e quello che trasmette va alla radio, come per una radio SDR con TCI. Il server ascolta solo su questo PC. Stato: 
+Nero
+nero
+nessun abbinamento
+nessun altro router UPnP: non uso l'apparecchio 
+nessun broker
+Nessun cavo trovato: installa BlackHole 2ch (brew install blackhole-2ch) e riavvia il programma.
+Nessun cavo trovato: installa VB-CABLE (lo propone l'installatore) e riavvia il PC.
+Nessun client abbinato.
+Nessun dispositivo MIDI trovato. 
+Nessun filtro
+nessun filtro: escono anche le porte alte
+nessun indirizzo del server sul broker
+nessun indirizzo IPv6 pubblico su questo PC
+nessun pacchetto UDP da 4 s
+nessun server abbinato
+Nessun server abbinato.
+Nessun server ha risposto a questo codice fisso (cifre sbagliate, codice fisso disattivato o cambiato, server spento).
+Nessun server ha risposto a questo numero (cifre sbagliate, numero scaduto o broker MQTT irraggiungibili).
+nessuna memoria
+Nessuna porta aperta sul router: aspetto le porte del client
+Nessuna porta apribile
+nessuna porta per il CW: il CW viene inviato via CAT
+Nessuna porta è apribile: io mi spengo perché non riesco a funzionare.
+nessuna porta è risultata raggiungibile da internet su nessuno dei due lati
+nessuna risorsa libera
+nessuna risposta
+nessuna risposta (i pacchetti vengono scartati: firewall, router senza inoltro o CGNAT)
+NFM
+nfm
+Niente cambi di frequenza, modo, filtro e split durante la trasmissione
+Noise blanker (Hamlib NB)
+Noise blanker (NB)
+Nome
+nome del client
+nome del server
+Nome sul tasto
+nome utente (da 1 a 32 caratteri) e password (al massimo 32) dell'utente KNS della radio
+Nome utente e password della radio: al massimo 
+nome utente e password della radio: al massimo 16 caratteri (come nel menu Network User della radio)
+nome utente o password della radio sbagliati
+nome utente o password KNS sbagliati (provati amministratore e utente): controlla il menu KNS della radio
+Nominativo
+nominativo
+non autorizzato (PCP disattivato o vietato per questo PC nel router)
+non avviata: 
+Non c'è ancora un abbinamento da esportare.
+Non collegato al server
+non configurata
+non disponibile su Windows 32 bit
+Non disponibile su Windows 32 bit.
+non disponibile: 
+Non disponibili nella versione per Windows 32 bit.
+non il router che porta a internet: le porte aperte lì non arrivano da fuori.\nAttiva l'UPnP sul router principale (di solito 192.168.1.1 o 192.168.0.1) e, se puoi, spegnilo sull'altro apparecchio. Oppure scegli due porte in Impostazioni › PORTE APERTE SUL ROUTER e inoltrale a mano verso questo PC.
+NON raggiungibile
+Non riesco a preparare l'abbinamento: il motivo è nell'ultima riga del registro qui sotto. Poi premi Riprova.
+Non riesco a salvare: 
+Non riesco a salvarla: 
+Non riesco a salvarlo: 
+Non riesco a scrivere il registro: 
+non risponde
+non sono compatibili. Aggiorna tutti e due i PC alla stessa versione.
+non verificabile
+non verificabile (portquiz.net non risponde)
+non verificabile (servizi esterni non disponibili): la considero buona
+Not Found
+NOTCH
+Notch automatico (ANF)
+Notch automatico (Hamlib ANF)
+Note
+Note (
+Notte
+notte
+NOVITÀ DELLA 0.3.9\n- Decodifica CW con la rete neurale DeepCW (scheda CW › «Decodifica»), cascata in stile SkyRoof con «Contrasto»\n  e «Colori»: vedi MODO CW più sotto.\n- Meno RAM: l'eseguibile non è più compresso (26-40 MB in meno mentre il programma è aperto).\n- Ricerca del router (UPnP): il programma chiede prima al router se risponde e solo dopo usa Open.NAT; prima\n  la ricerca poteva occupare fino a tre core per 30 secondi ogni minuto e mezzo.\n- Linux: niente giri a vuoto se la scheda audio USB si stacca.
+NOVITÀ DELLA 0.4.0\n- .NET 10: .NET 8 non riceve più correzioni di sicurezza dal 10 novembre 2026 (Windows 7 resta su .NET 6).\n- Aggiornamenti firmati: l'aggiornamento automatico installa solo versioni firmate dall'autore (SHA256SUMS\n  firmato); un file sostituito su GitHub o una versione senza firma non si installano da soli.\n- Flatpak per Linux (x86_64 e ARM64) con Hamlib e i cavi audio virtuali; Homebrew sui Mac; winget su Windows.\n- Audio Opus con meno memoria temporanea (Concentus 2.2).
+NR
+NR neurale
+NR neurale spento: 
+Numero
+Numero di abbinamento (10 cifre) mostrato dal server, o codice fisso del server (12 cifre)
+Numero di abbinamento da dettare al client (10 minuti, una sola volta)
+Numero non valido: servono 
+numero temporaneo
+nuova
+Nuova QRG (Hz)
+OFF
+Ogni QSO va anche a 
+open
+operator
+Operatore alla radio (
+osx-
+outp
+Output
+pacat/parec non disponibili: 
+Pacchetti persi
+PACCHETTO
+pactl
+pactl non disponibile (installa pulseaudio-utils o pipewire-pulse)
+pagina non trovata
+pagina web
+pagina web da 
+pairing-
+Panadapter dallo scopio della radio (comandi CI-V 27 10 e 27 11 sul flusso di rete)
+PANADAPTER DELLA RADIO
+PANADAPTER DELLA RADIO (dalla 0.3.0)\nLo spettro della radio, a scelta: sul server Impostazioni › Panadapter (spento all'installazione), su ogni PC\nImpostazioni › Finestra principale. SDR con CAT via TCI: flusso IQ, niente altro da impostare. Icom con scopio:\nuna porta CI-V che Hamlib non usa (per esempio la seconda porta USB impostata come CI-V), velocità e indirizzo\nCI-V della radio. Clic sullo spettro = sintonia lì, rotella = un passo. Funzione nuova: se resta in attesa dei\ndati, la riga di stato e sessioni.log (righe PANADAPTER) dicono cosa manca.\nFonti: Icom CI-V Reference Guide IC-9700 e IC-7300MK2 (comandi 27 00, 27 10, 27 11)\n  https://www.icomfrance.com/uploads/files/produit/not-IC-9700_ENG_CI-V_1-en.pdf\n  https://icomuk.co.uk/files/icom/PDF/productAdditionalFile/IC-7300MK2_ENG_CI-V_0.pdf\n  Libreria TCI github.com/ftl/tci (iq_start, iq_samplerate, dds, rx_nr_enable, rx_nb_enable, rx_anf_enable, sql_enable)\n  https://pkg.go.dev/github.com/ftl/tci/client\n  Manuale di rigctl (funzioni NR, NB, ANF, COMP; livelli ATT, PREAMP, AGC, SQL, ALC)\n  https://hamlib.sourceforge.net/html/rigctl.1.html
+Panadapter della radio (se il server lo fornisce)
+PANADAPTER DELLA RADIO (SERVER)
+Panadapter della radio per i client e per questa finestra
+panel
+Passo di sintonia
+Password
+pcm
+PEDALE PTT E TASTO CW (CLIENT)
+PEDALE PTT E TASTO CW (client)\nImpostazioni › «Pedale PTT e tasto CW». Collega un pedale tra RTS e CTS e un tasto verticale tra DTR e DSR di una\nporta seriale (anche adattatore USB): il programma alza RTS e DTR e legge CTS/DSR/DCD ogni millisecondo.\nIl tasto viene ripetuto sul server con un ritardo fisso (250 ms di serie) che assorbe i ritardi di internet.\nVa bene anche la porta virtuale di un altro programma: su Windows una coppia com0com (RTS→CTS, DTR→DSR).
+Per 20 giri il server e il client si sono scambiati sul broker MQTT le porte aperte con UPnP e hanno provato a collegarsi in tutti e due i versi, senza riuscirci.
+Per invertire i ruoli i due programmi devono essere collegati.
+Per mandare una nota il client dev'essere collegato al server.
+per questo sistema non c'è un pacchetto che si aggiorna da solo
+Per usare il programma serve la dichiarazione d'uso radioamatoriale.
+Percorso del programma non disponibile.
+Percorso di rigctld
+Percorso di rigctld (vuoto = automatico)
+perforazione non riuscita dopo 
+perforazione non riuscita: l'audio resta su TCP
+perforazione riuscita in 
+perforazione riuscita verso 
+Pitch (Hz)
+PIÙ ASCOLTATORI (server, dalla 0.3.6)\nImpostazioni › Sicurezza in trasmissione (server) › «Altri client e pagine web possono collegarsi in solo ascolto»\n(attiva di serie). Mentre un operatore usa la radio, fino a 8 altri client abbinati o pagine web si collegano lo\nstesso: sentono l'audio della radio e vedono frequenza e strumenti, ma non trasmettono né cambiano nulla. In alto\ncompare «tu sei in solo ascolto: trasmette X»; sul server il riquadro dell'altro PC mostra gli ascoltatori.\nQuando l'operatore si scollega gli ascoltatori vengono scollegati e il primo che si ricollega diventa operatore.
+PKTFM
+PKTLSB
+PKTUSB
+Play
+Play: ascolto sull'uscita audio locale, senza PTT.
+Po
+Porta
+porta 
+Porta al pitch (QSY)
+Porta CI-V
+porta CI-V non scelta
+Porta CW 
+porta del PC occupata
+Porta di controllo della radio non valida (di solito 50001).
+Porta HTTPS
+porta nuova del server
+porta nuova in rete locale
+Porta PTT 
+Porta seriale
+Porta seriale 
+Porta seriale del client letta come ingresso: un pedale tra RTS e CTS, un tasto verticale tra DTR e DSR. Va bene anche la porta virtuale di un altro programma (su Windows una coppia com0com).
+Porta seriale per il CW
+Porta seriale per RTS/DTR
+Porta seriale – DTR
+Porta seriale – RTS
+Porta TCI
+Porta UDP
+porta UDP 
+PORTE 
+Porte 8883 e 8886: collegamento cifrato (TLS) con il certificato verificato; se non riesce il programma usa la 1883 da solo. I messaggi sono comunque cifrati con la chiave dell'abbinamento. Di serie: 
+PORTE APERTE SUL ROUTER
+Porte automatiche
+Porte automatiche in uso adesso (cambiano a ogni avvio)
+PORTE con le porte del client non sono riuscito ad aprirne due: torno alle porte casuali
+porte del server non pronte
+PORTE E COLLEGAMENTO\nIl server apre due porte con UPnP (controllo TCP, audio TCP+UDP) e chiede a un server esterno se sono davvero\nraggiungibili da internet; le prime due porte utili vanno sul broker MQTT. Il client le prova; se non riesce apre\nle sue porte, le verifica e le manda al server sul broker MQTT: il server si collega al client (collegamento\ninverso) oppure cambia le sue porte. Il ciclo si ripete per 20 giri; dopo il ventesimo compare «Nessuna porta è\napribile» e il client si chiude con «Exit». Attiva UPnP su almeno uno dei due router.\nRouter senza UPnP: il server usa comunque due porte locali (vanno bene con DMZ o inoltro manuale, e sempre dalla\nstessa rete locale). Se i due PC sono nella stessa casa il client prova anche l'indirizzo locale del server.\nSe le porte del server non sono raggiungibili da internet compare un avviso con le porte da inoltrare.\nA collegamento fatto l'audio prova anche UDP (STUN e perforazione del NAT); se UDP non passa resta su TCP.\nIl percorso in uso compare nella riga della rete dell'altro PC («audio UDP» o «audio TCP»).\nRETI FILTRATE (dalla 0.2.4): all'avvio il client prova quali porte escono dalla sua rete (443, 80, 8443, 8080…).\nSe la rete le filtra (aziende, alberghi, Wi-Fi pubblici) manda l'elenco al server sul broker MQTT e il server\nchiede al router proprio quelle come porte esterne, inoltrate verso porte libere del PC.\nABBINAMENTO CON IL CICLO DELLE PORTE (dalla 0.2.7): il server dice al client se le sue porte sono raggiungibili da\ninternet (e se è dietro CGNAT). Se i due PC escono con lo stesso IP pubblico il client prova prima la rete locale.\nSe il collegamento diretto non riesce partono fino a 20 giri: in ognuno il client apre una porta NUOVA (a giri\nalterni una comune come 443, 80, 8080 o una a caso), la verifica e la propone al server sul broker; il server\nprova a collegarsi a lei (collegamento inverso), poi apre anche lui una porta nuova, la verifica e la comunica;\nil client la prova subito. Nessuna porta viene provata due volte. Una porta del server raggiungibile da internet\ndiventa la sua porta di controllo. Tutto lo scambio compare riga per riga nella finestra di abbinamento.\nROUTER (dalla 0.2.8): il router si cerca prima con UPnP e solo se non risponde con NAT-PMP. Se rifiuta le porte\nil programma prova l'altro protocollo; se le rifiuta comunque usa una porta del PC (rete locale, DMZ, inoltro\nmanuale) e l'abbinamento continua con il ciclo delle porte e il collegamento inverso.\nPORTE APERTE SUL ROUTER (dalla 0.3.4): in Impostazioni si scrivono due porte, controllo (TCP) e audio\n(TCP e UDP), da inoltrare a mano sul router principale verso il PC con lo stesso numero dentro e fuori. Il server\nle usa al posto di quelle casuali; il client le propone per il collegamento inverso. Sotto c'è l'elenco delle due\nporte da aprire, con «Copia l'elenco». Se all'UPnP risponde un altro apparecchio della rete (ripetitore, nodo\nmesh, router in cascata: il suo IP esterno è nella stessa rete del PC) il programma non lo usa e lo scrive nel\nregistro; con doppio NAT o CGNAT prova una sola porta invece di 6.\nFIREWALL DI WINDOWS: l'installatore consente il programma su tutte le reti; con le versioni portatili usa\nImpostazioni › Rete e audio › «Consenti nel firewall di Windows» (serve soprattutto sul server).
+PORTE ifconfig.co ha provato 
+PORTE ifconfig.co non disponibile: 
+PORTE ifconfig.co: risposta 
+PORTE il client esce solo da alcune porte (
+PORTE la porta 
+PORTE porta esterna 
+PORTE porta scelta 
+PORTE portchecker.io ha provato la porta 
+PORTE portchecker.io non disponibile: 
+PORTE portchecker.io: risposta 
+PORTE porte scelte dall'utente tolte: si torna alle porte automatiche
+PORTE porte scelte per il client: controllo 
+PORTE prime due porte utili del server: controllo TCP 
+Porte scelte da aprire sul router
+PORTE uscita del client: 
+PORTE uso le porte scelte: controllo TCP 
+PORTE verifica esterna TCP 
+Porte, chiavi e riconnessione sono gestite in automatico.
+Potenza
+POTENZA\nCursore da 1 a 100 W se la radio converte in watt, altrimenti da 1 a 100 %.
+PRE 
+PRE —
+PREAMP
+Preamplificatore: ogni clic passa al valore successivo, poi spento
+Precedenza a chi è alla radio: dopo una trasmissione locale il client non trasmette per
+predefinito
+Preparo il numero…
+previsione porta: provo 32 porte da 
+Prima di sbloccare controlla antenna, cavo e connettori, l'accordatore e che la frequenza sia nella banda dell'antenna.
+PROBE ricevuto da 
+PROGRAMMI DIGITALI (CLIENT)
+PROGRAMMI DIGITALI (client, non su Windows 32 bit)\nImpostazioni › «Programmi digitali». Nel programma (WSJT-X, JTDX, JS8Call, fldigi…) scegli la radio Hamlib\n«NET rigctl», indirizzo 127.0.0.1:4532, PTT «CAT». Audio:\n- Windows 64 bit: VB-CABLE (lo propone l'installatore). Con un cavo il programma usa «CABLE Output» come ingresso\n  e «CABLE Input» come uscita; IP-TRX-CTRL fa il contrario e lavora in semi-duplex. Con due cavi uno per direzione.\n- macOS: BlackHole 2ch (brew install blackhole-2ch).\n- Linux / Raspberry: il programma crea da solo i cavi IPTRX_RX e IPTRX_TX con pactl. Nel programma digitale:\n  ingresso «Monitor of IP-TRX-CTRL_RX», uscita «IP-TRX-CTRL_TX».\nQuando il programma chiede il PTT, IP-TRX-CTRL trasmette con l'audio del programma invece del microfono.
+Programmi digitali: 
+Programmi digitali: audio non avviato (
+Pronto
+Pronto · F1..F8 (Ctrl+Alt+F1..F8 da altri programmi), Esc interrompe · il microfono è escluso mentre parte un messaggio
+Pronto · F1..F8 mandano il testo della macro al server, che lo trasmette in CW (
+PROTEZIONE ROS\nIl server legge il ROS (SWR) della radio mentre trasmette. Con ROS da 1.9 in su la barra del ROS lampeggia in\nrosso (avviso). Con ROS da 2.5 in su per due letture di fila (circa un secondo) il server toglie il PTT, ferma\nmessaggi WAV, CW e audio verso la radio e blocca la trasmissione; sul client (e sul server) compare una finestra.\nLa trasmissione resta bloccata finché non premi «Sblocca la trasmissione»: se hai chiuso la finestra, clic sulla\nbarra del ROS per riaprirla. Controlla antenna, cavi, accordatore e banda prima di sbloccare.\nLa protezione è attiva dall'installazione; si disattiva o si cambiano le soglie in Impostazioni › Radio (server),\nanche dal client quando è collegato. Funziona se la radio fornisce il ROS a Hamlib (livello SWR).
+Protezione ROS (consigliata, attiva dall'installazione)
+Prova
+Provo 
+PTT\nPulsante «premi e tieni» o barra spaziatrice. Il server manda in trasmissione la radio con il metodo scelto:\nCAT, RTS, DTR, VOX o TCI. Per sicurezza il PTT si rilascia se il collegamento cade o la finestra perde il fuoco.\nLa spia RX/TX lampeggia di rosso quando la radio trasmette. Sotto il PTT una riga dice da quanto dura la\ntrasmissione e il tempo massimo, oppure perché la trasmissione non è permessa.
+PTT 
+PTT (PREMI E TIENI)
+PTT attivo, attendo 
+PTT del programma sul server
+PTT NON PERMESSO
+PTT non riuscito: 
+PTT verso la radio
+Pulisci
+Pulsanti delle bande e passo di sintonia
+PUNCH da indirizzo nuovo 
+PUNCH ricevuto
+PUNCH_ACK ricevuto
+Punto d'incontro MQTT
+può trasmettere
+Può trasmettere (altrimenti solo ascolto)
+QRZ? {MYCALL}
+QTH
+qth
+Quanto filtrare: con i segnali deboli un valore più basso lascia passare più segnale
+questo PC
+Questo PC: IP-TRX-CTRL 
+Radio
+radio
+RADIO (KENWOOD KNS, TCP 60000 · UDP 60001)
+RADIO (LAN ICOM, UDP 50001)
+RADIO (SERVER)
+RADIO (SOLO SERVER)
+RADIO ICOM IN RETE (SERVER)
+RADIO ICOM IN RETE (server, dalla 0.3.6)\nPer IC-7610, IC-9700, IC-705, IC-7300MK2, IC-905 e altre Icom con la rete: il server parla con la radio come\nRS-BA1 e wfview, senza cavi USB e senza un PC accanto alla radio. Sulla radio: Set › Network › Network Control ON\ne un utente in Network User1. Impostazioni › Radio Icom in rete (server): indirizzo della radio, porta 50001,\nutente e password (cifrata su questo PC). Poi: modello Hamlib della radio, PTT «CAT», scheda audio del server\n«Icom LAN · audio della radio» (ricezione e trasmissione a 8 kHz). Il CAT passa da rigctld collegato a un ponte\ninterno verso il flusso CI-V della radio. Protocollo dalle fonti di wfview (GPL 3) e kappanhang.\n  https://gitlab.com/eliggett/wfview   https://github.com/nonoo/kappanhang
+Radio Icom in rete: indirizzo non impostato (Impostazioni › Radio Icom in rete)
+Radio Icom: serve una porta CI-V che Hamlib non usa, per esempio la seconda porta USB delle radio che la offrono come CI-V, impostata nel menu della radio. Indirizzo CI-V della radio in esadecimale (IC-7300 94, IC-705 A4, IC-9700 A2, IC-7610 98: controlla nel menu della radio). Il programma accende lo scopio e l'uscita dei dati della cascata (comandi CI-V 27 10 e 27 11). Con altre marche, per ora, il panadapter c'è solo via TCI.
+RADIO IN RETE (CLIENT DIRETTO)
+RADIO IN RETE (COLLEGAMENTO DIRETTO)
+RADIO IN RETE · 
+Radio in rete: 
+Radio in rete: nome utente e password al massimo 
+Radio non configurata
+Radio non configurata (Impostazioni)
+RADIO REMOTA
+RADIO · IN LOCALE · 
+Radio: frequenza non ancora nota (la prende dal CAT)
+Radio: —
+Radio: — (pitch non letto)
+RAGGIUNGIBILE
+raggiungibile
+Rapporto per segnalare un problema
+RAPPORTO PER UN PROBLEMA E VERSIONE NUOVA (dalla 0.3.0)\nImpostazioni › Abbinamento e registri › «Rapporto per un problema…»: salva un file con versione, sistema,\nimpostazioni principali e gli ultimi registri, con gli indirizzi IP pubblici sostituiti da [IP-1], [IP-2]…; poi\n«Apri la pagina delle segnalazioni» apre le Issue su GitHub, dove si allega il file.\nAll'avvio e ogni 6 ore il programma chiede a GitHub l'ultima release (api.github.com, senza account).
+Rapporto per un problema…
+ready
+Registra
+Registra l'audio di ogni QSO aperto nel «Registro» (dal nominativo scritto fino a «Registra»)
+Registrazione non avviata: 
+registrazioni
+registrazioni WAV nella cartella «registrazioni»
+Registro
+REGISTRO DEI QSO
+Registro dei QSO (ADIF e invio a GridTracker, JTAlert, Log4OM)
+REGISTRO DEI QSO (dalla 0.3.6)\nPulsante «Registro» in alto: nominativo, RST, locatore, nome, QTH e note; frequenza, banda, modo e orari arrivano\ndalla radio. «Registra» salva in registro.adi nella cartella delle impostazioni e, se attivo, manda il QSO ai\nprogrammi di log con il protocollo UDP di WSJT-X (messaggi «QSO Logged» e «Logged ADIF», porta 2237 di serie):\nGridTracker, JTAlert, Log4OM, N1MM, HRD e altri lo registrano come un QSO di WSJT-X. «Esporta ADIF…» salva un file\nper LoTW (TQSL), QRZ e Club Log. Impostazioni › Registro dei QSO: indirizzo, porta, il mio locatore.
+Registro esportato: 
+Registro QSO
+registro verboso acceso
+Registro verboso per il debug (debug.log nella cartella dei dati: pacchetti delle radio in rete, CAT, TCI, statistiche dell'audio)
+registro verboso spento
+registro… 
+Rete client
+RETE E AUDIO
+Rete filtrata: chiedo al server porte 
+rete locale
+rete locale 
+rete locale —
+Rete server
+Reti dei due PC
+ricerca del router: prima UPnP (2 tentativi da 8 s), poi NAT-PMP…
+richiesta non valida
+Riduzione del rumore (Hamlib NR)
+Riduzione del rumore (NR)
+Riduzione del rumore con la rete neurale HamNoise, addestrata su segnali HF: modello per la fonia in SSB/AM/FM e per il CW. Non agisce nei modi dati. Aggiunge circa 60 ms di ritardo.
+RIFF
+RIGCTL programma digitale collegato (#
+RIGCTL programma digitale scollegato (#
+rigctld
+rigctld 
+rigctld esterno: indirizzo e porta
+Rileva
+Rinomina
+Riprova
+risorse esaurite sul router
+ritardo 
+Ritardo fisso del tasto sul server (ms): assorbe i ritardi di internet
+Ritardo PTT (ms)
+ROS
+Rotella del mouse su una cifra: cambia quella cifra
+router con IP 
+router trovato (
+router trovato anche con 
+router trovato con 
+router UPnP non trovato: 
+rpm
+RPRT -1\n
+RPRT -11\n
+RPRT -5\n
+RPRT 0\n
+RST dato
+RST ricevuto
+RTS
+RTTY
+RUOLI\nServer = il PC collegato alla radio (audio, CAT con Hamlib o TCI, PTT).\nClient = il PC dell'operatore. «Inverti ruoli» scambia i ruoli tra i due PC collegati.
+Ruoli invertiti: questo PC ora è il CLIENT.
+Ruoli invertiti: questo PC ora è il SERVER.
+Ruolo di questo PC
+RX
+RX audio
+RX · audio ricevuto
+S 0 VFOA
+S 1 VFOB
+Salva
+Salva copia i file scelti nella cartella WAV del programma.
+Salva il rapporto
+Salva il rapporto…
+Salva la frequenza e il modo attuali (in questo PC o sul server, comuni a tutti i client)
+Salva la pagina «Trova il server»
+Salva la pagina «Trova il server»…
+Salva memoria
+Salvata. Copiala sul telefono o sul PC e aprila con il browser: chiede il codice fisso del server e trova l'indirizzo.
+Salvato. Apri una segnalazione (Issue) su GitHub e allega il file.
+Salva…
+sam
+Sblocca la trasmissione
+scaduto
+Scambia punto e linea
+scambio dei ruoli
+Scarico IP-TRX-CTRL 
+Scegli i cavi in automatico
+scegli i due cavi nelle impostazioni
+Scegli il file WAV per F
+Scegli il ruolo di questo PC. I ruoli si possono invertire in seguito con «Inverti ruoli». Client diretto: questo PC comanda da solo una radio con la presa di rete (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705; Kenwood TS-890S), senza un server in mezzo.
+Scegli prima il modello di radio.
+Scheda d'ingresso del server (audio della radio)
+Scheda d'uscita del server (audio verso la radio)
+Schede audio del server
+SCHEDE AUDIO DEL SERVER\nIl client vede se le schede del server sono silenziate dal sistema operativo e può togliere il mute.\nDal riquadro «Schede audio del server» il client sceglie anche quali schede usa il server (ingresso = audio della\nradio, uscita = audio verso la radio): il server riavvia l'audio sulle schede nuove e, se non si aprono, torna a\nquelle di prima e lo segnala. La scelta resta salvata sul server.
+Schede audio del server non apribili (
+sconosciuto (un solo server STUN)
+Scrivi due porte diverse tra 1024 e 65535: la prima per il controllo (TCP), la seconda per l'audio (TCP e UDP).
+Scrivi il nome utente impostato nella radio (Network User1).
+Scrivi il nominativo del corrispondente.
+Scrivi il numero di 10 cifre che compare sul server (vale 10 minuti) oppure il codice fisso del server (12 cifre). Ogni server abbinato resta nell'elenco del client: dopo si sceglie da lì, senza numero.
+Scrivi l'indirizzo della radio (quello che mostra il menu Network della radio).
+Scrivi la frequenza in Hz, per esempio 14025000.
+Scrivi una nota e premi Invio
+Se non è questo, UPnP è spento sul router: entra nella pagina del router (di solito 192.168.1.1 o 192.168.0.1), cerca la voce «UPnP» (spesso in Rete, NAT, Avanzate o Servizi) e attivala. Sul FRITZ!Box va abilitata anche per il singolo PC (Internet › Abilitazioni, «abilitazione porte automatica»).
+Se è la 0.2.0 mancano la scelta delle schede audio del server (0.2.1) e il collegamento sulla rete locale (0.2.2). Conviene aggiornarlo.
+sec-websocket-key
+secondi
+security
+Sei in solo ascolto: trasmette 
+sei in solo ascolto: trasmette 
+SERVER
+server
+SERVER\nla radio è collegata a questo PC
+Server (la radio è collegata qui)
+SERVER (STAZIONE RADIO)
+Server 1
+Server abbinati (il client si collega a uno per volta: si sceglie nella finestra principale)
+Server abbinati: scegliendone un altro, il collegamento in corso si chiude
+Server non raggiungibile
+Server non raggiungibile · giro 
+Server non raggiungibile, riprovo…
+Server TCI
+SERVER TCI PER JTDX (CLIENT)
+Server TCI per JTDX, WSJT-X improved, MSHV e gli altri programmi TCI (CAT e audio senza cavi virtuali)
+Servono quando il router non apre le porte da solo (UPnP spento, doppio NAT, ripetitore o nodo mesh che risponde al posto del router): inoltra sul router principale queste due porte verso questo PC, stesso numero dentro e fuori, poi premi «Usa queste porte». 
+Sessione con la radio interrotta, riapro…
+set-
+Si attiva sul server. Da qui puoi salvare la pagina «Trova il server» da tenere sul telefono o su un altro PC.
+SICUREZZA DELLA 0.3.8\n- Broker cifrati: il collegamento ai broker usa TLS (broker.hivemq.com:8883, test.mosquitto.org:8886,\n  broker.emqx.io:8883) con il certificato verificato dalle autorità del sistema; se una rete o un PC vecchio non ci\n  riescono si torna da soli alla 1883. I programmi in chiaro e quelli cifrati si trovano lo stesso.\n- Segretezza futura: tra due programmi 0.3.8 ogni sessione ha chiavi effimere (ECDH P-256) oltre alla chiave\n  dell'abbinamento; chi la rubasse un giorno non potrebbe decifrare il traffico registrato prima. Con le versioni\n  precedenti resta l'handshake di prima.\n- Codici: oltre al blocco per indirizzo, dopo 30 codici sbagliati in 10 minuti da qualunque indirizzo abbinamenti\n  e accessi dal browser si sospendono per 15 minuti; i client già abbinati si collegano normalmente.
+SICUREZZA IN TRASMISSIONE
+SICUREZZA IN TRASMISSIONE (SERVER)
+SICUREZZA IN TRASMISSIONE (server, dalla 0.3.0)\nImpostazioni › Sicurezza in trasmissione (server), valgono per tutti i client:\n- Tempo massimo di una trasmissione (attivo, 180 s; da 30 a 600): allo scadere il PTT si toglie e resta tolto\n  finché non lo rilasci. 15 secondi prima la riga sotto il PTT diventa rossa.\n- Niente cambi di frequenza, modo, filtro, VFO B e split mentre la radio trasmette (attivo).\n- Precedenza a chi è alla radio (attiva, 3 minuti; da 1 a 30): se la radio trasmette senza che il programma l'abbia\n  comandata, o se si preme il PTT del programma sul server, il client non trasmette per quei minuti. Sul server un\n  clic sulla riga sotto il PTT toglie il blocco. Serve una radio che dica via CAT quando trasmette.\n- Solo ascolto: in Impostazioni › Abbinamento il server sceglie per ogni client «Può trasmettere» o no. Chi si\n  abbina con il codice fisso parte in solo ascolto (opzione attiva di serie).
+simmetrico (porte 
+sink
+SINTONIA CON LA ROTELLA\nMouse su una cifra della QRG (VFO A o VFO B) e rotella: quella cifra sale o scende di uno, con riporto sulle\ncifre a sinistra (sulle centinaia di Hz un passo = 100 Hz, sui kHz = 1 kHz…). La radio riceve la frequenza\nmentre giri; il numero mostrato è quello scelto finché la radio non conferma.
+SkyRoof chiara
+SkyRoof classica
+SkyRoof fuoco
+SkyRoof spettro
+SkyRoof verde
+SkyRoof viola
+slackware
+SLOW
+Soglia
+Soglie e attivazione: Impostazioni › Radio (server) › Protezione ROS. Ogni blocco è scritto in sessioni.log.
+solo ascolto
+Sopra la soglia di avviso la barra del ROS lampeggia; sopra la soglia di blocco, per due letture di fila, il PTT si toglie, i messaggi e il CW si fermano e la trasmissione resta bloccata finché l'operatore non la sblocca dalla finestra che compare sul client (e qui).
+source
+spento
+spento (Impostazioni › Panadapter)
+spento nelle Impostazioni
+SPLIT
+SPLIT\nVFO B = VFO A + offset, da −50 a +50 kHz; passo 1 kHz in fonia, 0,1 kHz in CW.
+SPLIT attivo · RX su VFO A, TX su VFO B
+SQL
+Squelch vocale
+Squelch vocale in SSB, AM e FM: apre solo con la voce, non con portanti o scariche
+SSB
+start
+statistiche audio: pacchetti ricevuti 
+Stato
+stato sconosciuto
+STAZIONE
+stessa porta per PTT e CW: CW su 
+Sto cercando il router: attendi qualche secondo.
+Stop
+STRUMENTI
+Strumento ALC
+STUN 
+Su di un passo
+Su Windows serve una coppia di porte virtuali com0com (per esempio COM10 e COM11): qui scegli una delle due, nel programma di log l'altra come porta del WinKeyer.
+Sub
+sub
+SubA
+SubB
+submode
+Sul server (comune a tutti i client)
+tag
+Tailscale
+TAP
+Tasti globali non disponibili senza X11 (Wayland)
+Tasti globali non disponibili: 
+tasto CW manuale
+Tasto CW manuale: sul server imposta l'invio CW su una linea DTR o RTS
+TASTO CW USB E MIDI
+TASTO CW USB E MIDI (client, dalla 0.3.6)\nImpostazioni › Tasto CW USB e MIDI. Modo tastiera (VBand, Vail e simili): Ctrl sinistro = punto, Ctrl destro =\nlinea. Manipolatore iambico modo A o B, oppure tasto verticale; velocità 5-60 WPM, scambio punto/linea, tono di\nascolto sul PC al pitch CW. MIDI (Vail in modo MIDI, TinyMIDI): Do = verticale, Do# = punto, Re = linea; Windows\ne Linux (gruppo «audio»), non sul Mac. Il manipolatore è sul client e manda i tempi del tasto al server, che li\nripete con il ritardo fisso del tasto CW. Nella pagina web: Impostazioni › Tasto CW (tastiera; MIDI con Chrome/Edge).
+Tasto MIDI (Vail in modo MIDI, TinyMIDI): nota Do = verticale, Do# = punto, Re = linea
+Tasto MIDI non disponibile: 
+Tasto su linea DTR
+Tasto su linea RTS
+tasto su porta seriale
+Tasto USB in modo tastiera (VBand, Vail): Ctrl sinistro = punto, Ctrl destro = linea
+Tasto verticale
+Tavolozze di SkyRoof (VE3NEA) o quella originale; valgono anche per il panadapter.
+TCI 
+TCI (ExpertSDR, Thetis e altri SDR)
+TCI (WebSocket)
+TCI non collegato
+TCI · 
+TCI · audio della radio
+TCI · flusso IQ
+TCI: collegamento in corso
+TCP
+Tempo massimo (da 30 a 600 s): conta le trasmissioni comandate dal programma (PTT, messaggi, tasto CW su linea seriale, programmi digitali); allo scadere il PTT si toglie e resta tolto finché l'operatore non lo rilascia. Precedenza: se la radio trasmette senza che il programma l'abbia comandata (microfono o PTT della radio), o se si preme il PTT di questo programma sul server, la trasmissione del client si blocca per i minuti scelti (da 1 a 30); funziona con le radio che dicono via CAT quando sono in trasmissione. Il blocco si toglie prima con un clic sulla riga sotto il PTT.
+Tempo massimo di trasmissione (
+Tempo massimo di trasmissione raggiunto: rilascia il PTT per trasmettere di nuovo.
+Tempo massimo di trasmissione, blocco dei cambi di frequenza in trasmissione, precedenza a chi è alla radio e solo ascolto si impostano sul server: valgono per tutti i client.
+Tempo massimo di una trasmissione
+tentativo 
+tenuta dello squelch
+Testo da trasmettere
+text/css; charset=utf-8
+text/html; charset=utf-8
+text/javascript; charset=utf-8
+text/plain; charset=utf-8
+Togli accesso
+Togli dall'elenco
+Togli il mute da solo
+Togli mute
+Toglie i blocchi del firewall di Windows per questo programma (anche quelli creati premendo «Annulla» alla prima richiesta di Windows) e consente le connessioni in arrivo su tutte le reti. Chiede la conferma di amministratore.
+Tolgo il blocco della trasmissione remota? Il client potrà trasmettere subito.
+Tolgo l'accesso a «
+Tolgo «
+Tono di ascolto qui (al pitch CW del programma)
+Trasmissione bloccata per ROS alto: testo CW non inviato
+Trasmissione bloccata: ROS 
+trasmissione dalla radio
+Trasmissione del client bloccata per 
+Trasmissione non permessa: 
+Trasmissione sbloccata.
+Trasmissione sbloccata: controlla antenna e cavi prima di trasmettere
+Troppi codici sbagliati (
+Troppi tentativi sbagliati: riprova tra qualche minuto.
+Trovata su 
+Trovati 
+trovato il router giusto con UPnP · IP esterno dichiarato: 
+Trovato un cavo virtuale: funziona in semi-duplex (ricezione e trasmissione si alternano sullo stesso cavo).
+true
+ttyACM*
+TU {MYCALL} TEST
+TX e RX su VFO A
+TX · audio inviato
+TX · MESSAGGIO
+u ANF
+u COMP
+u MUTE
+UDP
+UDP 
+UDP bloccato o STUN non raggiungibile
+uid 
+ULTIMI QSO
+Un client in solo ascolto non può cambiare la protezione ROS.
+Un client in solo ascolto non può chiedere lo scambio dei ruoli.
+Un client in solo ascolto non può sbloccare la trasmissione.
+upgrade
+UPnP
+UPNP 
+UPnP attivo (
+UPnP attivo sul router (
+UPnP da un apparecchio della rete (
+UPNP E LED\nAll'avvio (server e client) una finestra dice se il router ha UPnP attivo e, se manca, la causa probabile e cosa\nfare. Il LED «UPnP» in alto è verde lampeggiante finché il router risponde (controllo ogni 60 s), rosso se manca,\ngrigio durante la ricerca. Clic sul LED per riaprire la finestra.
+UPnP era attivo ma il router ha smesso di rispondere.\n\n
+UPnP non disponibile · 
+UPnP non disponibile: 
+UPnP non risponde: provo NAT-PMP
+UPnP non trovato sul router (
+UPnP non trovato sul router: clic per i dettagli
+UPnP solo su un altro apparecchio della rete (
+UPnP sul router: ricerca in corso
+UPnP: ricerca in corso
+UPnP: tentativo 
+Usa programmi digitali (WSJT-X, JTDX, JS8Call, fldigi…) con questo client
+Usa queste porte
+Usa un rigctld esterno già avviato
+USB
+usb
+Uscita: verso l'ingresso TX della radio
+USER
+Utente
+utente
+Vai
+Value
+Variabili: {MYCALL} mio nominativo · {CALL} corrispondente · {NR} numero progressivo · {RST} rapporto. Prova = ascolto in sidetone locale, senza trasmettere. In trasmissione il testo è inviato con il keyer interno della radio (send_morse).
+Velocità
+velocità
+Velocità RX
+Velocità TX
+Verde
+verde
+verifico IPv4 / IPv6…
+versione non supportata
+VERSIONI COMPATIBILI\nServer e client devono avere versioni dello stesso «protocollo». La versione di questo PC è nella finestra «Informazioni e licenze».\n  Versioni          Protocollo   Compatibili con\n  0.1.0 – 0.1.3     1            solo 0.1.x\n  0.2.0 – 0.2.8     2            tutte le 0.2.x\n  0.3.0 - 0.6.0     3            solo 0.3.x (numero a 10 cifre, codice fisso, più client, sicurezza TX, panadapter; 0.3.1 browser;\n                                 0.3.2 aggiornamenti automatici)\nDentro la serie 0.2 alcune funzioni servono su tutti e due i PC:\n  scelta delle schede audio del server dal client ......... 0.2.1 o successiva\n  server senza UPnP e collegamento sulla rete locale ...... 0.2.2 o successiva\n  scambio della versione e controllo automatico ........... 0.2.3 o successiva\n  porte in uscita del client comunicate al server ......... 0.2.4 o successiva\n  protezione ROS (avviso e blocco della trasmissione) ..... 0.2.4 o successiva\n  CAT e audio del server via TCI ......................... 0.2.5 sul server\n  ciclo delle porte anche nell'abbinamento ............... 0.2.7 su entrambi i PC\n  numero a 10 cifre ed elenco dei server sul client ....... 0.3.0 su entrambi i PC\n  più client sul server e codice fisso del server ......... 0.3.0 su entrambi i PC\n  sicurezza in trasmissione, comandi radio, panadapter .... 0.3.0 su entrambi i PC\n  accesso dal browser (pagina web HTTPS) .................. 0.3.1 sul server\n  aggiornamenti automatici ............................... 0.3.2 su ciascun PC (ognuno si aggiorna per sé)\nDalla 0.2.3 i due PC si scambiano la versione (sul broker MQTT durante l'abbinamento e all'inizio di ogni\ncollegamento). Se il protocollo è diverso l'abbinamento si ferma e compare una finestra; se l'altro PC è\npiù vecchio compare un avviso. La versione dell'altro PC si vede nella riga della sua rete.
+Versioni non compatibili
+verso il programma: 
+VFO
+VFO A
+VFO A · RX
+VFO B
+VFO B · TX
+VFOA\n
+VFOB
+VFOC
+Viola
+viola
+Virtual
+virtuale
+VMware
+VOICE KEYER · 8 messaggi WAV
+Vol. ingr.
+Vol. usc.
+volm
+VOLUME
+Volume
+Volume 
+VOX
+VOX (nessun comando)
+VOX (si accende solo con il pulsante «VOX» accanto al PTT del client, ed è spento a ogni avvio): soglia in dBFS sul microfono (più bassa = più sensibile, di solito tra -40 e -25) e tenuta in millisecondi dopo l'ultima parola. Serve la cuffia: con l'altoparlante il VOX si accenderebbe con l'audio della radio (il programma prova a riconoscerlo e lo ignora). Opus: banda dell'audio compresso in ciascun verso; 16 kbit/s va bene quasi sempre, 8 kbit/s per il telefono in giro, 24-32 per la musica dei net.
+VOX ●
+VOX, SQUELCH VOCALE E REGISTRAZIONE
+VOX: soglia
+VPN 
+Vuoi chiedere al peer di invertire i ruoli? Il server diventerà client e viceversa.
+WAV
+WAVE
+web
+WEB porta 
+web-cert
+WFM
+wfm
+win-
+Windows nega l'accesso al microfono: sbloccalo in Impostazioni › Privacy › Microfono sul server.
+winkeyer
+WinKeyer non avviato: 
+WINKEYER PER I PROGRAMMI DI LOG (CLIENT)
+WinKeyer per i programmi di log (N1MM, DXLog, TR4W, Win-Test, QLog…): il CW che mandano parte dalla radio
+WPM
+XCHG
+yyyyMMdd
+yyyyMMddHHmmss
+{CALL} TU 73 {MYCALL} SK
+{CALL} {RST} {NR}
+«Aggiorna adesso» la installa e riavvia il programma.
+«Porta al pitch» sposta il VFO A perché questo segnale cada sul pitch del decodificatore principale.
+«virtuale» crea una porta seriale finta: nel programma di log indica come porta del WinKeyer il percorso «winkeyer» nella cartella delle impostazioni (
+»  · Esc interrompe
+» dall'elenco e cancello la sua chiave? Per usarlo di nuovo servirà un nuovo numero di abbinamento.
+» e come PTT «CAT». Non serve la porta seriale. La password resta cifrata su questo PC.
+» e mi collego a «
+» non si legge: abbinalo di nuovo.
+», uscita «
+»? Cancello la sua chiave: non potrà più collegarsi
+È disponibile IP-TRX-CTRL 
+— WPM
+— · LAN 
+■ Ferma
+▶ inviato · ◀ ricevuto
+● Registra
+Lingua dell'interfaccia. Le scritte non ancora tradotte si vedono in inglese (in italiano per l'inglese). Cambia al riavvio del programma.
+Ingr.
+Porta 
+Motivo: 
+Stato: 
+Nominativo: 
+Memoria: 

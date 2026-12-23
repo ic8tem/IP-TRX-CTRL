@@ -361,6 +361,10 @@ namespace IpTrxCtrl.UI
                 ItemsSource = new[] { "Server (la radio è collegata qui)", "Client (operatore remoto)", "Client diretto (radio Icom o Kenwood in rete, senza server)" },
                 SelectedIndex = s.Role == NodeRole.Server ? 0 : directRole ? 2 : 1
             };
+            // 0.6.0: lingua dell'interfaccia (37 lingue, metodo di YA-NEC; segnalazione #2 di KR4RLU). Il nome di ogni lingua è scritto
+            // nella lingua stessa e non si traduce.
+            var lang = new ComboBox { ItemsSource = Lang.Names, SelectedIndex = Math.Max(0, Lang.IndexOf(Lang.Code)), MaxDropDownHeight = 520, MinWidth = 220 };
+            ToolTip.SetTip(lang, "Lingua dell'interfaccia. Le scritte non ancora tradotte si vedono in inglese (in italiano per l'inglese). Cambia al riavvio del programma.");
             var radio = new RadioFields(s);
             var rigPath = new TextBox { Text = s.RigctldPath, Watermark = "automatico" };
             var browse = Ui.Btn("…");
@@ -639,6 +643,9 @@ namespace IpTrxCtrl.UI
             var optMem = new CheckBox { Content = "Memorie (di questo PC e del server)", IsChecked = s.ShowMemories };
             var optAlc = new CheckBox { Content = "Strumento ALC", IsChecked = s.ShowAlc };
             var optPan = new CheckBox { Content = "Panadapter della radio (se il server lo fornisce)", IsChecked = s.ShowPanadapter };
+            // 0.6.0 (Claude, richiesta di IC8TEM): la banda larga arriva solo se il collegamento la regge
+            var wbModes = new[] { "Banda larga: automatica (solo con collegamento stabile)", "Banda larga: sempre", "Banda larga: mai (solo comandi e audio in cuffia)" };
+            var wbMode = new ComboBox { ItemsSource = wbModes, SelectedIndex = Math.Clamp(s.WideBandMode, 0, 2), MinWidth = 220 };
             var optUpd = new CheckBox { Content = "Controlla se su GitHub c'è una versione nuova (all'avvio e ogni 6 ore)", IsChecked = s.CheckUpdates };
             bool selfUpd = Updater.CanSelfUpdate(out string selfWhy);
             var optAuto = new CheckBox
@@ -751,6 +758,13 @@ namespace IpTrxCtrl.UI
             var qHost = new TextBox { Text = s.QsoUdpHost, Width = 160 };
             var qPort = new TextBox { Text = s.QsoUdpPort.ToString(CultureInfo.InvariantCulture), Width = 80 };
             var qGrid = new TextBox { Text = s.MyGrid, Width = 100, Watermark = "es. JN70CN" };
+            // 0.6.0 (Claude, richiesta di IC8TEM): QSO direttamente nel database SQLite di QLog
+            var qlOn = new CheckBox { Content = "Scrivi ogni QSO direttamente nel database di QLog (qlog.db), con DXCC, paese e zone presi da QLog stesso", IsChecked = s.QLogDbEnabled };
+            var qlPath = new TextBox { Text = s.QLogDbPath, Watermark = IpTrxCtrl.Core.QLogDb.DefaultPath(), MinWidth = 420 };
+            var qlNote = Ui.Sub("Vuoto = percorso predefinito di QLog. QLog può restare aperto: il QSO compare quando aggiorna la lista. "
+                + "Se QLog riceve già i QSO via UDP (WSJT-X), lascia attivo uno solo dei due modi, altrimenti il QSO arriva due volte "
+                + "(i doppioni entro 30 minuti vengono comunque scartati).", 12);
+            qlNote.TextWrapping = TextWrapping.Wrap;
             var qNote = Ui.Sub("Il registro si apre con il pulsante «Registro» in alto. Frequenza, banda, modo e orari si prendono dalla radio; il file ADIF esportato va bene per LoTW, QRZ e Club Log. "
                 + "Porta 2237 = quella di WSJT-X: se WSJT-X è aperto sullo stesso PC, nel programma di log aggiungi una seconda porta o usa l'inoltro (multicast 224.0.0.1).", 12);
             qNote.TextWrapping = TextWrapping.Wrap;
@@ -784,6 +798,17 @@ namespace IpTrxCtrl.UI
                 ? "Su Windows serve una coppia di porte virtuali com0com (per esempio COM10 e COM11): qui scegli una delle due, nel programma di log l'altra come porta del WinKeyer."
                 : "«virtuale» crea una porta seriale finta: nel programma di log indica come porta del WinKeyer il percorso «winkeyer» nella cartella delle impostazioni (" + AppSettings.Folder + "/winkeyer).", 12);
             wkNote.TextWrapping = TextWrapping.Wrap;
+            // 0.6.0 (Claude, richiesta di S55OO): CAT Kenwood emulato per N1MM+ e gli altri programmi di log
+            var kcOn = new CheckBox { Content = "CAT per i programmi di log (N1MM+, DXLog, Win-Test, TR4W…): vedono una radio Kenwood e comandano la radio remota", IsChecked = s.KenwoodCatEnabled };
+            var kcPorts = new List<string>(wkPorts);
+            if (s.KenwoodCatPort.Length > 0 && !kcPorts.Contains(s.KenwoodCatPort)) kcPorts.Add(s.KenwoodCatPort);
+            var kcPort = new ComboBox { ItemsSource = kcPorts, MinWidth = 160, SelectedItem = s.KenwoodCatPort.Length > 0 ? s.KenwoodCatPort : kcPorts.FirstOrDefault() };
+            var kcModel = new ComboBox { ItemsSource = IpTrxCtrl.Rig.KenwoodCatEmu.Models, MinWidth = 180, SelectedIndex = Math.Clamp(s.KenwoodCatModel, 0, IpTrxCtrl.Rig.KenwoodCatEmu.Models.Length - 1) };
+            var kcNote = Ui.Sub((OperatingSystem.IsWindows()
+                ? "Serve un'altra coppia com0com, diversa da quella del WinKeyer (per esempio COM12 e COM13): qui una delle due, nel programma di log l'altra, con la radio scelta qui sotto e 57600 baud."
+                : "«virtuale» crea una porta seriale finta: nel programma di log indica il percorso «kenwood-cat» nella cartella delle impostazioni (" + AppSettings.Folder + "/kenwood-cat).")
+                + " TX/RX del programma usano il PTT di IP-TRX-CTRL (con i suoi controlli); il CW si manda col WinKeyer qui sopra o col comando KY.", 12);
+            kcNote.TextWrapping = TextWrapping.Wrap;
 
             var save = Ui.Btn("Salva", true);
             var cancel = Ui.Btn("Annulla");
@@ -839,7 +864,7 @@ namespace IpTrxCtrl.UI
                 DebugLog.Enabled = s.VerboseLog;
                 // finestra principale
                 s.ShowBands = optBands.IsChecked == true; s.ShowRadioControls = optCtl.IsChecked == true; s.ShowMemories = optMem.IsChecked == true;
-                s.ShowAlc = optAlc.IsChecked == true; s.ShowPanadapter = optPan.IsChecked == true; s.CheckUpdates = optUpd.IsChecked == true; if (selfUpd) s.AutoUpdate = optAuto.IsChecked == true;
+                s.ShowAlc = optAlc.IsChecked == true; s.ShowPanadapter = optPan.IsChecked == true; s.WideBandMode = Math.Max(0, wbMode.SelectedIndex); s.CheckUpdates = optUpd.IsChecked == true; if (selfUpd) s.AutoUpdate = optAuto.IsChecked == true;
                 if (srvRole)
                 {
                     // sicurezza in trasmissione
@@ -874,6 +899,9 @@ namespace IpTrxCtrl.UI
                 if (opusRate.SelectedIndex >= 0) s.OpusBitrate = rates[opusRate.SelectedIndex];
                 s.WinKeyerEnabled = wkOn.IsChecked == true;
                 s.WinKeyerPort = wkPort.SelectedItem as string ?? "";
+                s.KenwoodCatEnabled = kcOn.IsChecked == true;
+                s.KenwoodCatPort = kcPort.SelectedItem as string ?? "";
+                s.KenwoodCatModel = Math.Max(0, kcModel.SelectedIndex);
                 s.Ipv6Direct = v6On.IsChecked == true;
                 s.PcpEnabled = pcpOn.IsChecked == true;
                 if (srvRole) s.EchoTxToListeners = echoOn.IsChecked == true;
@@ -890,6 +918,8 @@ namespace IpTrxCtrl.UI
                 s.QsoUdpHost = string.IsNullOrWhiteSpace(qHost.Text) ? "127.0.0.1" : qHost.Text.Trim();
                 if (int.TryParse(qPort.Text, out int qp) && qp > 0 && qp < 65536) s.QsoUdpPort = qp;
                 s.MyGrid = (qGrid.Text ?? "").Trim().ToUpperInvariant();
+                s.QLogDbEnabled = qlOn.IsChecked == true;
+                s.QLogDbPath = (qlPath.Text ?? "").Trim();
                 bool oldIc = s.IcomLan; string oldIcHost = s.IcomLanHost, oldIcUser = s.IcomLanUser, oldIcModel = s.IcomLanModel; int oldIcPort = s.IcomLanPort;
                 bool icPassChanged = (icPass.Text ?? "") != IcomLanLink.LoadPassword();
                 if (srvRole || directRole)
@@ -924,11 +954,22 @@ namespace IpTrxCtrl.UI
                 s.Role = newRole;
                 s.DirectLan = newRole == NodeRole.Client && newDirect;
                 if (newDirect && !directRole) { s.PanEnabled = true; s.TciServerEnabled = true; }
+                string newLang = Lang.Languages[Math.Max(0, lang.SelectedIndex)][0];
+                bool langChanged = newLang != Lang.Code;
+                s.Language = newLang;
                 s.Save();
+                if (langChanged) SessionLog.Write($"LINGUA scelta: {newLang} (dal prossimo avvio)");
+                bool realRoleChange = roleChanged;
+                if (langChanged && !roleChanged
+                    && await Dialogs.YesNo(this, "La lingua cambia al riavvio del programma. Riavvio adesso? / The language changes when the program restarts. Restart now?"))
+                    roleChanged = true;   // stesso riavvio del cambio di ruolo
                 if (roleChanged)
                 {
-                    SessionLog.Write($"RUOLO cambiato a mano: ora {newRole}");
-                    await Dialogs.Info(this, "Il programma si riavvia con il nuovo ruolo.");
+                    if (realRoleChange)
+                    {
+                        SessionLog.Write($"RUOLO cambiato a mano: ora {newRole}");
+                        await Dialogs.Info(this, "Il programma si riavvia con il nuovo ruolo.");
+                    }
                     string? exe = Environment.ProcessPath;
                     if (exe != null) Process.Start(new ProcessStartInfo(exe) { UseShellExecute = false });
                     Environment.Exit(0);
@@ -946,7 +987,8 @@ namespace IpTrxCtrl.UI
                 Children =
                 {
                     Ui.H1("Impostazioni"),
-                    Ui.Panel(Ui.Col(10, Ui.H2("STAZIONE"), Ui.Col(0, Ui.Lbl("Nominativo"), call), Ui.Col(0, Ui.Lbl("Ruolo di questo PC"), role))),
+                    Ui.Panel(Ui.Col(10, Ui.H2("STAZIONE"), Ui.Col(0, Ui.Lbl("Nominativo"), call), Ui.Col(0, Ui.Lbl("Ruolo di questo PC"), role),
+                        Ui.Col(0, Ui.Lbl("Lingua · Language"), lang))),
                     Ui.Panel(Ui.Col(10, Ui.H2("RADIO (SERVER)"), radio.Build(),
                         Ui.Col(0, Ui.Lbl("Percorso di rigctld (vuoto = automatico)"), hamlibRow),
                         Ui.Col(0, Ui.Lbl("Livello Hamlib per il guadagno TX (es. MICGAIN)"), gain),
@@ -973,8 +1015,10 @@ namespace IpTrxCtrl.UI
                         sqOn, Ui.Row(8, Ui.Sub("tenuta dello squelch", 13), sqHold, Ui.Sub("ms", 13)),
                         recQso, Ui.Row(8, Ui.Sub("Audio Opus", 13), opusRate), voxNote)),
                     Ui.Panel(Ui.Col(10, Ui.H2("WINKEYER PER I PROGRAMMI DI LOG (CLIENT)"), wkOn, Ui.Row(8, Ui.Sub("Porta", 13), wkPort), wkNote)),
+                    Ui.Panel(Ui.Col(10, Ui.H2("CAT KENWOOD PER I PROGRAMMI DI LOG (CLIENT)"), kcOn, Ui.Row(8, Ui.Sub("Porta", 13), kcPort, Ui.Sub("Radio", 13), kcModel), kcNote)),
                     Ui.Panel(Ui.Col(10, Ui.H2("REGISTRO DEI QSO"), qOn,
                         Ui.Row(10, Ui.Col(0, Ui.Lbl("Indirizzo"), qHost), Ui.Col(0, Ui.Lbl("Porta UDP"), qPort), Ui.Col(0, Ui.Lbl("Il mio locatore"), qGrid)),
+                        qlOn, Ui.Col(0, Ui.Lbl("Database di QLog"), qlPath), qlNote,
                         qNote)),
                     Ui.Panel(Ui.Col(10, Ui.H2("PEDALE PTT E TASTO CW (CLIENT)"),
                         Ui.Sub("Porta seriale del client letta come ingresso: un pedale tra RTS e CTS, un tasto verticale tra DTR e DSR. Va bene anche la porta virtuale di un altro programma (su Windows una coppia com0com).", 13),
@@ -991,7 +1035,7 @@ namespace IpTrxCtrl.UI
                         : new Control(),
                     Ui.Panel(Ui.Col(8, Ui.H2("FINESTRA PRINCIPALE"),
                         Ui.Sub("Le parti nuove si possono nascondere per tenere la finestra più piccola.", 12),
-                        optBands, optCtl, optMem, optAlc, optPan, optUpd, optAuto, optUpdNote)),
+                        optBands, optCtl, optMem, optAlc, optPan, wbMode, optUpd, optAuto, optUpdNote)),
                     srvRole
                         ? Ui.Panel(Ui.Col(8, Ui.H2("SICUREZZA IN TRASMISSIONE (SERVER)"),
                             Ui.Row(8, totOn, totSec, Ui.Sub("secondi", 13)), qsyLock, Ui.Row(8, locOn, locMin, Ui.Sub("minuti", 13)), fixRx, listen, echoOn, safeNote))
@@ -1152,6 +1196,9 @@ namespace IpTrxCtrl.UI
             sb.AppendLine("Foundation. È distribuito nella speranza che sia utile, ma SENZA ALCUNA GARANZIA; senza neppure la");
             sb.AppendLine("garanzia implicita di COMMERCIABILITÀ o IDONEITÀ PER UN PARTICOLARE SCOPO. Il testo completo è in fondo.");
             sb.AppendLine("Sorgenti: https://github.com/ic8tem/IP-TRX-CTRL");
+            // 0.6.0: ringraziamenti chiesti da IC8TEM
+            sb.AppendLine("Ringraziamenti per gli sviluppi della 0.6.0: IV3FSG Elvira; KR4RLU Robert (revisione della traduzione inglese);");
+            sb.AppendLine("S55OO Goran (CAT e WinKeyer per N1MM+ e i contest dal client).");
             string hv = Hamlib.Version(s);
             sb.AppendLine("Hamlib: " + (hv.Length > 0 ? hv : "non trovato") + (OperatingSystem.IsWindows() && Hamlib.IsEmbedded ? " (incluso nel programma)" : " (installato nel sistema)"));
             sb.AppendLine();
@@ -1452,7 +1499,7 @@ Server e client devono avere versioni dello stesso «protocollo». La versione d
   Versioni          Protocollo   Compatibili con
   0.1.0 – 0.1.3     1            solo 0.1.x
   0.2.0 – 0.2.8     2            tutte le 0.2.x
-  0.3.0 - 0.4.0     3            solo 0.3.x (numero a 10 cifre, codice fisso, più client, sicurezza TX, panadapter; 0.3.1 browser;
+  0.3.0 - 0.6.0     3            solo 0.3.x (numero a 10 cifre, codice fisso, più client, sicurezza TX, panadapter; 0.3.1 browser;
                                  0.3.2 aggiornamenti automatici)
 Dentro la serie 0.2 alcune funzioni servono su tutti e due i PC:
   scelta delle schede audio del server dal client ......... 0.2.1 o successiva
@@ -1522,6 +1569,14 @@ ERRORI E REGISTRI
 Impostazioni › «Apri cartella dati»: errori.log (errori imprevisti) e sessioni.log (collegamenti e abbinamento).
 Windows: %APPDATA%\IP-TRX-CTRL · Linux, Raspberry Pi e macOS: ~/.config/IP-TRX-CTRL";
 
+        /// <summary>0.6.0: la guida si traduce un paragrafo alla volta (paragrafi separati da una riga vuota; ogni paragrafo è una chiave).</summary>
+        private static string Translated()
+        {
+            string[] paras = Text.Replace("\r\n", "\n").Split("\n\n");
+            for (int i = 0; i < paras.Length; i++) paras[i] = Lang.T(paras[i]);
+            return string.Join("\n\n", paras);
+        }
+
         public HelpWindow()
         {
             Title = "Help";
@@ -1530,7 +1585,7 @@ Windows: %APPDATA%\IP-TRX-CTRL · Linux, Raspberry Pi e macOS: ~/.config/IP-TRX-
             WindowStartupLocation = WindowStartupLocation.CenterOwner;
             Content = new ScrollViewer
             {
-                Content = new SelectableTextBlock { Text = Text, Margin = new Thickness(24), FontSize = 14, TextWrapping = TextWrapping.Wrap }
+                Content = new SelectableTextBlock { Text = Translated(), Margin = new Thickness(24), FontSize = 14, TextWrapping = TextWrapping.Wrap }
             };
         }
     }

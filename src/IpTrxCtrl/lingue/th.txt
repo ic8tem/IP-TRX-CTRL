@@ -1,0 +1,1133 @@
+# IP-TRX-CTRL - ไทย (th) translation of the user interface. UTF-8. Same method as YA-NEC.
+# One entry per line: <Italian key><TAB><translation>. Keys are listed in chiavi.txt (same folder).
+# In both columns the two characters \n mean a line break. Keep the placeholders {MYCALL}, {CALL}, {NR}, {RST}.
+# Keys that start or end with a space or punctuation are pieces of longer sentences: keep those spaces.
+# Lines starting with # are comments. Missing entries are shown in English.
+\n\nIn alternativa: attivare UPnP sul router principale, mettere in DMZ il PC 	\n\nหรือ: เปิด UPnP ที่เราเตอร์หลัก หรือตั้งคอมพิวเตอร์เครื่องนี้ไว้ใน DMZ 
+\n\nPorte da aprire sul router principale verso questo PC (	\n\nพอร์ตที่ต้องฟอร์เวิร์ดในเราเตอร์หลักมายังคอมพิวเตอร์เครื่องนี้ (
+\n\nQueste porte cambiano a ogni avvio: per inoltrarle a mano scegline due fisse in Impostazioni › PORTE APERTE SUL ROUTER.	\n\nพอร์ตเหล่านี้เปลี่ยนทุกครั้งที่เริ่มโปรแกรม: หากต้องการฟอร์เวิร์ดเอง ให้เลือกพอร์ตคงที่สองพอร์ตใน การตั้งค่า › พอร์ตที่เปิดในเราเตอร์
+\n\nSono le porte che hai scelto: controlla che l'inoltro sul router punti a questo PC.	\n\nนี่คือพอร์ตที่คุณเลือก: ตรวจสอบว่าการฟอร์เวิร์ดในเราเตอร์ชี้มาที่คอมพิวเตอร์เครื่องนี้
+\nIP pubblico 	\nIP สาธารณะ 
+\nRete di questo PC: 	\nเครือข่ายของคอมพิวเตอร์เครื่องนี้: 
+  (si gestisce nelle Impostazioni)	  (จัดการในการตั้งค่า)
+  HELLO cifrato	  HELLO ที่เข้ารหัส
+  · in coda: 	  · ในคิว: 
+ (aperte anche con UPnP)	 (เปิดด้วย UPnP ด้วย)
+ (atteso: il server ha verificato che da internet non si entra)	 (ตามคาด: เซิร์ฟเวอร์ตรวจแล้วว่าไม่มีใครเข้ามาจากอินเทอร์เน็ตได้)
+ (funziona con DMZ, inoltro manuale sul router o sulla stessa rete locale)	 (ใช้ได้กับ DMZ การฟอร์เวิร์ดเองในเราเตอร์ หรือจากเครือข่ายภายในเดียวกัน)
+ (inoltro manuale sul router)	 (ฟอร์เวิร์ดเองในเราเตอร์)
+ (molti router non permettono di rientrare dal proprio IP pubblico)	 (เราเตอร์หลายรุ่นไม่ยอมให้วนกลับผ่าน IP สาธารณะของตัวเอง)
+ (normale se questo PC non è sulla rete di casa del server)	 (ปกติ หากคอมพิวเตอร์เครื่องนี้ไม่ได้อยู่ในเครือข่ายบ้านของเซิร์ฟเวอร์)
+ (pedale / tasto) non apribile: 	 (แป้นเหยียบ / คีย์) เปิดไม่ได้: 
+ (porta del PC 	 (พอร์ตของคอมพิวเตอร์ 
+ (prima 	 (ก่อน 
+ (protocollo 	 (โปรโตคอล 
+ (questa è la 	 (คือ 
+ (serve DMZ o inoltro manuale)	 (ต้องใช้ DMZ หรือฟอร์เวิร์ดเอง)
+ (soglia di blocco 	 (เกณฑ์การบล็อก 
+ (sorgente 	 (แหล่งที่มา 
+ (spesso è l'IP condiviso dell'operatore, CGNAT).	 (มักเป็น IP ที่ใช้ร่วมกันของผู้ให้บริการ, CGNAT)
+ (tentativo 	 (ครั้งที่ 
+ (una porta nuova per lato a ogni giro)…	 (พอร์ตใหม่ทั้งสองฝั่งในแต่ละรอบ)…
+ (vale in rete locale, con DMZ o inoltro manuale)	 (ใช้ได้ในเครือข่ายภายใน พร้อม DMZ หรือฟอร์เวิร์ดเอง)
+ (vale in rete locale, con DMZ o inoltro manuale; da fuori serve il collegamento inverso)	 (ใช้ได้ในเครือข่ายภายใน พร้อม DMZ หรือฟอร์เวิร์ดเอง; จากภายนอกต้องใช้การเชื่อมต่อย้อนกลับ)
+ aperta sul router	 เปิดในเราเตอร์
+ aperta sul router con 	 เปิดในเราเตอร์ด้วย 
+ aperta sul router verso la porta 	 เปิดในเราเตอร์ไปยังพอร์ต 
+ broker ok	 broker ปกติ
+ broker. Impronta del certificato: 	 broker ลายนิ้วมือของใบรับรอง: 
+ caratteri, come nel menu della radio (Icom Network User 16, Kenwood KNS 32).	 ตัวอักษร ตามเมนูของวิทยุ (Icom Network User 16, Kenwood KNS 32)
+ CAT tramite rigctld con il modello Hamlib scelto sopra (vuoto: quello della radio riconosciuta). Salva, riapri le Impostazioni e come scheda audio del server scegli «	 CAT ผ่าน rigctld ด้วยรุ่น Hamlib ที่เลือกด้านบน (เว้นว่าง: ใช้รุ่นของวิทยุที่ตรวจพบ) บันทึก แล้วเปิดการตั้งค่าอีกครั้งและเลือกการ์ดเสียงของเซิร์ฟเวอร์เป็น «
+ cavi virtuali: usa un cavo per direzione.	 สายเสมือน: ใช้สายหนึ่งเส้นต่อหนึ่งทิศทาง
+ chiede di invertire i ruoli. Accetti?	 ขอสลับบทบาท คุณยอมรับหรือไม่?
+ chiusa sul router	 ปิดในเราเตอร์
+ cifre, o 	 หลัก หรือ 
+ client abbinati	 ไคลเอนต์ที่จับคู่แล้ว
+ collegato	 เชื่อมต่อแล้ว
+ collegato con TLS (certificato verificato)	 เชื่อมต่อด้วย TLS แล้ว (ยืนยันใบรับรองแล้ว)
+ collegato, attendo lo stato della radio	 เชื่อมต่อแล้ว กำลังรอสถานะวิทยุ
+ con 	 ด้วย 
+ con il protocollo UDP di WSJT-X (GridTracker, JTAlert, Log4OM, N1MM…). Si cambia in Impostazioni › REGISTRO DEI QSO.	 ด้วยโปรโตคอล UDP ของ WSJT-X (GridTracker, JTAlert, Log4OM, N1MM…) เปลี่ยนได้ที่ การตั้งค่า › บันทึก QSO
+ con passo 	 ด้วยขั้น 
+ dal server (sparisce per tutti i client)?	 ออกจากเซิร์ฟเวอร์ (จะหายไปจากทุกไคลเอนต์)?
+ del client	 ของไคลเอนต์
+ del PC	 ของคอมพิวเตอร์
+ del server precedente, salto	 จากเซิร์ฟเวอร์ก่อนหน้า ข้ามไป
+ diverso da quello visto da internet: CGNAT o doppio NAT	 ต่างจากที่เห็นจากอินเทอร์เน็ต: CGNAT หรือ NAT ซ้อน
+ e altri 	 และอื่น ๆ 
+ e fermato messaggi WAV e CW: la radio non trasmette finché non sblocchi.\n\n	 และหยุดข้อความ WAV และ CW แล้ว: วิทยุจะไม่ส่งจนกว่าคุณจะปลดล็อก\n\n
+ e viene scollegato subito	 และตัดการเชื่อมต่อทันที
+ giri né il server né il client hanno aperto una porta raggiungibile	 รอบที่ทั้งเซิร์ฟเวอร์และไคลเอนต์ไม่ได้เปิดพอร์ตที่เข้าถึงได้
+ Hz, ricampionato a 	 Hz แปลงอัตราสุ่มเป็น 
+ Il CAT passa da rigctld con il modello Hamlib della radio (scelto qui o riconosciuto dall'indirizzo CI-V), l'audio della radio arriva al microfono e all'altoparlante di questo PC, PTT e CW via CAT, panadapter dallo scopio della radio. La password resta cifrata su questo PC.	 CAT ผ่าน rigctld ด้วยรุ่น Hamlib ของวิทยุ (เลือกที่นี่หรือรู้จำจากที่อยู่ CI-V) เสียงวิทยุออกทางไมโครโฟนและลำโพงของคอมพิวเตอร์เครื่องนี้ PTT และ CW ผ่าน CAT, panadapter จากหน้าจอวิทยุ รหัสผ่านถูกเข้ารหัสเก็บไว้ในคอมพิวเตอร์เครื่องนี้
+ in 10 minuti, ultimo: 	 ใน 10 นาที ล่าสุด: 
+ in rete (	 บนเครือข่าย (
+ in uso	 กำลังใช้งาน
+ kHz (torna all'ultima frequenza usata sulla banda)	 kHz (กลับไปที่ความถี่ล่าสุดที่ใช้ในย่านนี้)
+ NON aperta sul router	 ไม่ได้เปิดในเราเตอร์
+ non apribile o chiusa: 	 เปิดไม่ได้หรือปิดอยู่: 
+ non apribile: 	 เปิดไม่ได้: 
+ non raggiungibile da internet: provo la successiva	 เข้าถึงจากอินเทอร์เน็ตไม่ได้: ลองพอร์ตถัดไป
+ non raggiungibile: 	 เข้าถึงไม่ได้: 
+ non riuscita: 	 ล้มเหลว: 
+ non riuscito: 	 ล้มเหลว: 
+ non è raggiungibile da internet; la tengo per la rete locale	 เข้าถึงจากอินเทอร์เน็ตไม่ได้; เก็บไว้ใช้ในเครือข่ายภายใน
+ occupata (	 ไม่ว่าง (
+ per il codice fisso del server.	 ไปยังรหัสถาวรของเซิร์ฟเวอร์
+ perso dopo 12 tentativi	 หายไปหลังจากลอง 12 ครั้ง
+ programma/i collegato/i	 โปรแกรมที่เชื่อมต่อ
+ pronta	 พร้อม
+ QSO. Il file ADIF va bene per LoTW (TQSL), QRZ, Club Log e gli altri programmi di log.	 QSO ไฟล์ ADIF ใช้ได้กับ LoTW (TQSL), QRZ, Club Log และโปรแกรมบันทึกอื่น ๆ
+ Ricorda di aggiornare anche l'altro PC.	 อย่าลืมอัปเดตคอมพิวเตอร์อีกเครื่องด้วย
+ rifiutata dal router (	 ถูกเราเตอร์ปฏิเสธ (
+ s): ho tolto il PTT. Rilascialo e premilo di nuovo per trasmettere ancora.	 วินาที): ปล่อย PTT แล้ว ปล่อยแล้วกดใหม่เพื่อส่งอีกครั้ง
+ sulla porta del CAT: lo comanda rigctld	 บนพอร์ต CAT: rigctld เป็นผู้จัดการ
+ tasti già usati da altri programmi	 ปุ่มที่โปรแกรมอื่นใช้อยู่แล้ว
+ tasti non registrati	 ปุ่มที่ลงทะเบียนไม่ได้
+ TCP (controllo)	 TCP (ควบคุม)
+ TCP (controllo)\n• 	 TCP (ควบคุม)\n• 
+ TCP e UDP (audio)	 TCP และ UDP (เสียง)
+ tentativi	 ครั้ง
+ usa la 	 ใช้ 
+ usa la versione 	 ใช้เวอร์ชัน 
+ usa una versione precedente alla 0.2.3: funziona, ma non dice la sua versione. 	 ใช้เวอร์ชันเก่ากว่า 0.2.3: ทำงานได้ แต่ไม่แจ้งเวอร์ชันของตัวเอง 
+ · abbinato il 	 · จับคู่แล้ว 
+ · aperte con PCP	 · เปิดด้วย PCP
+ · ascoltano 	 · ผู้ฟัง: 
+ · audio cifrato AES-256	 · เสียงเข้ารหัส AES-256
+ · audio LPCM 16 bit a 	 · เสียง LPCM 16 บิตที่ 
+ · client del server di 	 · ไคลเอนต์ของเซิร์ฟเวอร์ที่ 
+ · client diretto alla radio 	 · ไคลเอนต์ตรงของวิทยุ 
+ · Codice di accesso: 	 · รหัสผ่าน: 
+ · coincide	 · ตรงกัน
+ · COLLEGAMENTO DIRETTO	 · การเชื่อมต่อโดยตรง
+ · collegamento diretto	 · การเชื่อมต่อโดยตรง
+ · collegamento inverso sulla porta 	 · การเชื่อมต่อย้อนกลับที่พอร์ต 
+ · collegamento inverso sulle porte del client 	 · การเชื่อมต่อย้อนกลับที่พอร์ตของไคลเอนต์ 
+ · COLLEGATO ORA	 · เชื่อมต่ออยู่ตอนนี้
+ · compatibili	 · เข้ากันได้
+ · controllato ogni 60 s	 · ตรวจทุก 60 วินาที
+ · da internet NON raggiungibili: controlla l'inoltro sul router verso 	 · เข้าถึงจากอินเทอร์เน็ตไม่ได้: ตรวจการฟอร์เวิร์ดในเราเตอร์ไปยัง 
+ · dal programma: 	 · ของโปรแกรม: 
+ · dalla sua rete escono solo le porte 	 · จากเครือข่ายของเขาออกได้เฉพาะพอร์ตเหล่านี้: 
+ · Esc interrompe	 · Esc หยุด
+ · frequenze RX 	 · ความถี่ RX 
+ · in ascolto: 	 · รอฟังที่: 
+ · IN USO	 · กำลังใช้งาน
+ · indirizzo 	 · ที่อยู่ 
+ · IP esterno 	 · IP ภายนอก 
+ · IP esterno dichiarato dal router: 	 · IP ภายนอกที่เราเตอร์แจ้ง: 
+ · la sua rete fa uscire solo le porte 	 · เครือข่ายของเขาให้ออกได้เฉพาะพอร์ตเหล่านี้: 
+ · le comunico al broker MQTT	 · ประกาศไว้บน MQTT broker
+ · massimo 	 · สูงสุด 
+ · modello non riconosciuto	 · ไม่รู้จักรุ่น
+ · NON coincide con quello del router: probabile CGNAT o doppio NAT	 · ไม่ตรงกับของเราเตอร์: น่าจะเป็น CGNAT หรือ NAT ซ้อน
+ · offset: passo 	 · การเลื่อน: ขั้น 
+ · PCP non riuscito: firewall IPv6 da aprire a mano	 · PCP ล้มเหลว: ต้องเปิดไฟร์วอลล์ IPv6 เอง
+ · porte 	 · พอร์ต 
+ · porte NON raggiungibili da internet	 · พอร์ตเข้าถึงจากอินเทอร์เน็ตไม่ได้
+ · profilo 	 · โปรไฟล์ 
+ · QSO iniziato alle 	 · QSO เริ่มเมื่อ 
+ · raggiungibili da internet	 · เข้าถึงได้จากอินเทอร์เน็ต
+ · rete locale 	 · เครือข่ายภายใน 
+ · server: la radio è collegata qui · audio cifrato AES-256	 · เซิร์ฟเวอร์: วิทยุต่ออยู่ที่นี่ · เสียงเข้ารหัส AES-256
+ · SOLO ASCOLTO	 · ฟังอย่างเดียว
+ · tu sei in solo ascolto	 · คุณกำลังฟังอย่างเดียว
+ · uguale a quello del server: siete sulla stessa rete, provo prima la rete locale	 · เหมือนของเซิร์ฟเวอร์: คุณอยู่เครือข่ายเดียวกัน ลองเครือข่ายภายในก่อน
+ · ultimo uso 	 · ใช้ล่าสุด 
+ · verifica da internet: 	 · ตรวจจากอินเทอร์เน็ต: 
+ · versione 	 · เวอร์ชัน 
+ è aperta sul router ma non è raggiungibile da internet: la chiudo e ne provo un'altra (	 เปิดในเราเตอร์แล้วแต่เข้าถึงจากอินเทอร์เน็ตไม่ได้: ปิดแล้วลองพอร์ตอื่น (
+ è chiusa)	 ปิดอยู่)
+ è pronta: si installa da sola e il programma si riavvia appena finisce la sessione.	 พร้อมแล้ว: จะติดตั้งเองและเริ่มโปรแกรมใหม่ทันทีที่เซสชันจบ
+ è raggiungibile da internet	 เข้าถึงได้จากอินเทอร์เน็ต
+ è raggiungibile: ora è la porta di controllo del server (la 	 เข้าถึงได้: ตอนนี้เป็นพอร์ตควบคุมของเซิร์ฟเวอร์ (คือ 
+ → il PC server scarta le connessioni: quasi certamente il firewall di Windows sul server (Impostazioni › Rete › «Consenti nel firewall»)	 → คอมพิวเตอร์เซิร์ฟเวอร์ปฏิเสธการเชื่อมต่อ: เกือบแน่นอนว่าเป็นไฟร์วอลล์ Windows บนเซิร์ฟเวอร์ (การตั้งค่า › เครือข่าย › «อนุญาตในไฟร์วอลล์»)
+(file assente)\n	(ไม่มีไฟล์)\n
+(nessuna radio)	(ไม่มีวิทยุ)
+(nessuna)	(ไม่มี)
+(non leggibile: 	(อ่านไม่ได้: 
+(protezione disattivata 	(ปิดการป้องกันอยู่ 
+(stessa porta del CAT)	(พอร์ตเดียวกับ CAT)
+(stessa porta del PTT)	(พอร์ตเดียวกับ PTT)
+(… solo l'ultima parte: 	(… เฉพาะส่วนสุดท้าย: 
+) al tentativo 	) ในครั้งที่ 
+) non è scrivibile con il tuo utente: installa la versione nuova a mano	) ผู้ใช้ของคุณเขียนไม่ได้: ติดตั้งเวอร์ชันใหม่เอง
+) · Ctrl+Alt+F1..F8 da altri programmi · Esc interrompe	) · Ctrl+Alt+F1..F8 จากโปรแกรมอื่น · Esc หยุด
+) · IP esterno 	) · IP ภายนอก 
+) · le comunico al broker MQTT	) · ประกาศไว้บน MQTT broker
+) · senza server	) · ไม่มีเซิร์ฟเวอร์
+), non dal router principale: non lo considero	) ไม่ใช่จากเราเตอร์หลัก: ข้ามไป
+), non il router che porta a internet: le porte aperte lì non arrivano da fuori. Cerco un altro router UPnP…	) ไม่ใช่เราเตอร์ที่ออกอินเทอร์เน็ต: พอร์ตที่เปิดที่นั่นไม่ให้เข้าจากภายนอก กำลังหาเราเตอร์ UPnP ตัวอื่น…
+), non sul router principale	) ไม่ได้อยู่ในเราเตอร์หลัก
+), questo PC la 	) คอมพิวเตอร์เครื่องนี้ 
+): abbinamenti e accessi dal browser sospesi per 15 minuti. I client già abbinati si collegano normalmente.	): การจับคู่และการเข้าผ่านเบราว์เซอร์ถูกบล็อก 15 นาที ไคลเอนต์ที่จับคู่แล้วเชื่อมต่อได้ตามปกติ
+): chiudi ARCP-890 o un altro programma KNS; il CAT funziona, l'audio no	): ปิด ARCP-890 หรือโปรแกรม KNS อื่น; CAT ใช้ได้ เสียงใช้ไม่ได้
+): chiudi l'altro programma TCI o cambia porta	): ปิดโปรแกรม TCI อื่นหรือเปลี่ยนพอร์ต
+): chiudi l'altro rigctld o cambia porta	): ปิด rigctld อีกตัวหรือเปลี่ยนพอร์ต
+): la trasmissione remota è bloccata per 	): การส่งระยะไกลถูกบล็อกเป็นเวลา 
+): le chiedo al router come porte esterne	): ขอจากเราเตอร์เป็นพอร์ตภายนอก
+): nessuna risposta	): ไม่มีการตอบกลับ
+): restano quelle di prima.	): ใช้ค่าเดิม
+): se è una VPN, spegnila e riavvia il programma.	): หากเป็น VPN ให้ปิดแล้วเริ่มโปรแกรมใหม่
+): visto come 	): มองเห็นเป็น 
+, audio TCP e UDP 	, เสียง TCP และ UDP 
+, audio TCP/UDP 	, เสียง TCP/UDP 
+, audio UDP 	, เสียง UDP 
+, da −50 a +50 kHz, rotella del mouse = un passo	, ตั้งแต่ −50 ถึง +50 kHz ล้อเมาส์ = หนึ่งขั้น
+, di altre sessioni 	, จากเซสชันอื่น 
+, doppioni 	, ซ้ำ 
+, identificativo 	, ID 
+, in ritardo 	, ปล่อยให้ 
+, internet non raggiungibile)	, เข้าอินเทอร์เน็ตไม่ได้)
+, inviati 	, ส่งแล้ว 
+, oppure attivare UPnP sul router del client (allora apre le porte il client).\n\nDalla stessa rete locale il collegamento funziona comunque.	, หรือเปิด UPnP ในเราเตอร์ของไคลเอนต์ (แล้วไคลเอนต์จะเป็นผู้เปิดพอร์ต)\n\nจากเครือข่ายภายในเดียวกันการเชื่อมต่อใช้ได้เสมอ
+, pronto 	, พร้อม 
+, PTT spostato su 	, ย้าย PTT ไปที่ 
+, verso questo PC 	, มายังคอมพิวเตอร์เครื่องนี้ 
+. Attiva l'UPnP sul router principale (di solito 192.168.1.1 o 192.168.0.1), oppure scegli due porte in Impostazioni › PORTE APERTE SUL ROUTER e inoltrale a mano	. เปิด UPnP ที่เราเตอร์หลัก (ปกติคือ 192.168.1.1 หรือ 192.168.0.1) หรือเลือกสองพอร์ตใน การตั้งค่า › พอร์ตที่เปิดในเราเตอร์ แล้วฟอร์เวิร์ดเอง
+. Clic sulla barra del ROS per sbloccare.	. คลิกแถบ SWR เพื่อปลดล็อก
+. Indirizzi: 	. ที่อยู่: 
+. Per farlo rientrare servirà un nuovo abbinamento.	. หากจะให้เข้าได้อีกต้องจับคู่ใหม่
+. Pubblicati su 	. เผยแพร่เมื่อ 
+. Quando si scollega, il primo che si ricollega prende la radio.	. เมื่อเขาตัดการเชื่อมต่อ คนแรกที่เชื่อมต่อกลับมาจะได้ใช้วิทยุ
+. Riprovo da solo tra 30 secondi.	. จะลองใหม่เองใน 30 วินาที
+. Riprovo più tardi, oppure scaricalo dalla pagina.	. จะลองใหม่ภายหลัง หรือดาวน์โหลดจากหน้าเว็บ
+. Scaricala dalla pagina delle release.	. ดาวน์โหลดจากหน้าเวอร์ชัน
+. Tabella delle versioni compatibili: Aiuto › Versioni compatibili.	. ตารางเวอร์ชันที่เข้ากันได้: วิธีใช้ › เวอร์ชันที่เข้ากันได้
+/2 senza risposta, riprovo	/2 ไม่มีการตอบกลับ กำลังลองใหม่
+/3: router non trovato (	/3: ไม่พบเราเตอร์ (
+0,1 kHz in CW	0.1 kHz ใน CW
+0.2.2 o precedente	0.2.2 หรือเก่ากว่า
+1 kHz in fonia	1 kHz ในโหมดเสียงพูด
+: aggiunto ai candidati	: เพิ่มเป็นตัวเลือกแล้ว
+: avvio…	: กำลังเริ่ม…
+: c'è un operatore alla radio. Clic qui per togliere il blocco.	: มีผู้ใช้อยู่ที่วิทยุ คลิกที่นี่เพื่อยกเลิกการบล็อก
+: chiusura non riuscita (	: ปิดไม่สำเร็จ (
+: doppio NAT (davanti c'è un altro router)	: NAT ซ้อน (มีเราเตอร์อีกตัวอยู่ข้างหน้า)
+: funziona, ma mancano alcune funzioni nuove. Conviene aggiornarlo alla 	: ทำงานได้ แต่ขาดฟีเจอร์ใหม่บางอย่าง ควรอัปเดตเป็น 
+: già usata da un altro programma di questo PC, torno alle porte automatiche	: โปรแกรมอื่นบนคอมพิวเตอร์นี้ใช้อยู่แล้ว กลับไปใช้พอร์ตอัตโนมัติ
+: il programma può aprire da solo le porte. IP esterno dichiarato dal router: 	: โปรแกรมเปิดพอร์ตเองได้ IP ภายนอกที่เราเตอร์แจ้ง: 
+: il router non apre porte, uso la porta del PC 	: เราเตอร์ไม่เปิดพอร์ต ใช้พอร์ตของคอมพิวเตอร์แทน 
+: il router non risponde	: เราเตอร์ไม่ตอบ
+: il router rifiuta tutte le porte	: เราเตอร์ปฏิเสธทุกพอร์ต
+: IP condiviso dell'operatore (CGNAT)	: IP ที่ใช้ร่วมกันของผู้ให้บริการ (CGNAT)
+: la porta 	: พอร์ต 
+: macro vuota (usa il pulsante Macro…)	: แมโครว่าง (ใช้ปุ่ม แมโคร…)
+: nessun dato della cascata (controlla porta, velocità, indirizzo e che la porta sia impostata come CI-V)	: ไม่มีข้อมูล waterfall (ตรวจพอร์ต ความเร็ว ที่อยู่ และพอร์ตตั้งเป็น CI-V หรือไม่)
+: nessun dato della cascata, la riaccendo	: ไม่มีข้อมูล waterfall กำลังเปิดใหม่
+: nessun file assegnato (usa il pulsante File WAV…)	: ยังไม่ได้กำหนดไฟล์ (ใช้ปุ่ม ไฟล์ WAV…)
+: nessun router UPnP, porta non aperta	: ไม่มีเราเตอร์ UPnP ไม่ได้เปิดพอร์ต
+: nessuna in questo momento. Scegli due porte qui sopra (per esempio 47001 e 47002) e inoltrale sul router verso 	: ตอนนี้ยังไม่มี เลือกสองพอร์ตด้านบน (เช่น 47001 และ 47002) แล้วฟอร์เวิร์ดในเราเตอร์ไปยัง 
+: nessuna porta aperta dopo 	: ไม่ได้เปิดพอร์ตหลังจาก 
+: nome non risolto	: แปลงชื่อไม่ได้
+: non disponibile con questa radio (o non ancora letto)	: ใช้กับวิทยุนี้ไม่ได้ (หรือยังไม่ได้อ่าน)
+: panadapter in rete non ancora disponibile	: panadapter ผ่านเครือข่ายยังใช้ไม่ได้
+: porta 	: พอร์ต 
+: porta esterna 	: พอร์ตภายนอก 
+: porta TCP 	: พอร์ต TCP 
+: porta UDP 	: พอร์ต UDP 
+: propongo le mie porte	: เสนอพอร์ตของฉัน
+: provo con 	: กำลังลอง 
+: provo una sola porta (le altre sarebbero bloccate allo stesso modo)	: ลองแค่พอร์ตเดียว (อีกพอร์ตจะถูกบล็อกแบบเดียวกัน)
+: riconosciuta come 	: รู้จำเป็น 
+: rilascia il PTT e riprova.	: ปล่อย PTT แล้วลองใหม่
+: ripetitore o nodo mesh in modo router, decoder, router in cascata), 	: รีพีทเตอร์หรือโหนด mesh ในโหมดเราเตอร์ ตัวถอดรหัส เราเตอร์ต่อซ้อน), 
+: ripetitore, nodo mesh, decoder o router in cascata), quindi le porte non sono state aperte sul router giusto.	: รีพีทเตอร์ โหนด mesh ตัวถอดรหัส หรือเราเตอร์ต่อซ้อน) จึงไม่ได้เปิดพอร์ตในเราเตอร์ที่ถูกต้อง
+: riprovo le porte	: กำลังลองพอร์ตใหม่
+: router senza UPnP, provo la porta locale 	: เราเตอร์ไม่มี UPnP ลองพอร์ตภายใน 
+: router senza UPnP, uso la porta del PC 	: เราเตอร์ไม่มี UPnP ใช้พอร์ตของคอมพิวเตอร์ 
+: se il client non entra, si passa al ciclo delle porte con il collegamento inverso	: หากไคลเอนต์เข้าไม่ได้ จะเปลี่ยนไปใช้วงรอบพอร์ตพร้อมการเชื่อมต่อย้อนกลับ
+: serve UPnP, DMZ o un inoltro manuale sul router di questo PC, oppure i due PC sulla stessa rete	: ต้องใช้ UPnP, DMZ หรือฟอร์เวิร์ดเองในเราเตอร์ของคอมพิวเตอร์เครื่องนี้ หรือให้ทั้งสองเครื่องอยู่ในเครือข่ายเดียวกัน
+: stesso indirizzo 	: ที่อยู่เดียวกัน 
+; le porte IPv6 vanno aperte a mano nel router (firewall IPv6)	; ต้องเปิดพอร์ต IPv6 เองในเราเตอร์ (ไฟร์วอลล์ IPv6)
+a cono (mappatura stabile)	cone (การแมปคงที่)
+Abbina	จับคู่
+Abbina un altro server	จับคู่เซิร์ฟเวอร์อื่น
+Abbina un altro server; quelli già abbinati restano nell'elenco	จับคู่เซิร์ฟเวอร์อื่น; ที่จับคู่แล้วยังอยู่ในรายการ
+Abbina un nuovo client	จับคู่ไคลเอนต์ใหม่
+Abbinamento	การจับคู่
+ABBINAMENTO (una sola volta per server)\nIl server mostra un NUMERO DI 10 CIFRE (es. 482 913 0571), valido 10 minuti e una sola volta: il client lo scrive\ne preme «Abbina». Il numero non contiene l'indirizzo del server: il client lo riceve cifrato (AES-256-GCM) dal\nbroker MQTT, quindi per abbinare serve almeno un broker raggiungibile. Il calcolo della chiave dal numero è\nvolutamente lento (qualche secondo sul client) e cambia ogni 10 minuti: provare tutti i numeri non serve.\nLa finestra mostra il dialogo con i broker MQTT e con il server: ▶ inviato, ◀ ricevuto, ✗ errore, ✓ completato.\n«Copia registro» mette il testo negli appunti.\nSERVER ABBINATI (client): ogni server abbinato resta in un elenco con la sua chiave. Nel riquadro del server della\nfinestra principale si sceglie a quale collegarsi (uno solo per volta: scegliendone un altro il collegamento in\ncorso si chiude); «Abbina nuovo…» aggiunge un server. In Impostazioni › Abbinamento si rinomina o si toglie un\nserver.\nCLIENT ABBINATI (server): anche il server tiene un elenco di client, ognuno con la sua chiave; un abbinamento nuovo\nnon toglie gli altri. Si collega un client per volta: un secondo client trova «server occupato» con il nominativo\ndi chi opera e riprova da solo ogni 30 secondi. In Impostazioni › Abbinamento si rinomina un client o gli si\ntoglie l'accesso (chiave cancellata, scollegato subito se è collegato).\nCODICE FISSO DEL SERVER: opzione delle Impostazioni (disattivata all'installazione). Un codice di 12 cifre che vale\nfinché non lo cambi: chi lo riceve si abbina quando vuole, scrivendolo al posto del numero. Comodo ma meno sicuro\ndel numero temporaneo: dallo solo a persone fidate e cambialo se è circolato troppo. Cambiarlo non toglie\nl'accesso ai client già abbinati.\nINDIRIZZI CIFRATI: l'indirizzo IP del server passa solo cifrato sui broker MQTT (abbinamento e riconnessioni) e\nnei codici di riserva; i nomi dei canali MQTT sono impronte che non rivelano nulla.	การจับคู่ (ครั้งเดียวต่อหนึ่งเซิร์ฟเวอร์)\nเซิร์ฟเวอร์แสดงตัวเลข 10 หลัก (เช่น 482 913 0571) ใช้ได้ 10 นาทีและครั้งเดียว: ไคลเอนต์พิมพ์ตัวเลขนี้\nแล้วกด «จับคู่» ตัวเลขนี้ไม่มีที่อยู่ของเซิร์ฟเวอร์: ไคลเอนต์ได้รับที่อยู่แบบเข้ารหัส (AES-256-GCM) จาก\nMQTT broker จึงต้องมี broker ที่เข้าถึงได้อย่างน้อยหนึ่งตัวสำหรับการจับคู่ การคำนวณกุญแจจากตัวเลข\nช้าโดยตั้งใจ (ไม่กี่วินาทีบนไคลเอนต์) และเปลี่ยนทุก 10 นาที: การลองทุกตัวเลขไม่มีประโยชน์\nหน้าต่างแสดงการสนทนากับ MQTT broker และเซิร์ฟเวอร์: ▶ ส่ง, ◀ รับ, ✗ ข้อผิดพลาด, ✓ เสร็จ\n«คัดลอกบันทึก» คัดลอกข้อความไปยังคลิปบอร์ด\nเซิร์ฟเวอร์ที่จับคู่แล้ว (ไคลเอนต์): เซิร์ฟเวอร์ที่จับคู่แต่ละเครื่องจะอยู่ในรายการพร้อมกุญแจของตัวเอง ในช่องเซิร์ฟเวอร์ของ\nหน้าต่างหลักให้เลือกว่าจะเชื่อมต่อเครื่องใด (ทีละเครื่อง: การเลือกเครื่องอื่นจะปิด\nการเชื่อมต่อปัจจุบัน); «จับคู่ใหม่…» เพิ่มเซิร์ฟเวอร์ ใน การตั้งค่า › การจับคู่ เปลี่ยนชื่อหรือลบ\nเซิร์ฟเวอร์ได้\nไคลเอนต์ที่จับคู่แล้ว (เซิร์ฟเวอร์): เซิร์ฟเวอร์ก็มีรายการไคลเอนต์ แต่ละรายมีกุญแจของตัวเอง; การจับคู่ใหม่\nไม่ลบรายอื่น เชื่อมต่อได้ทีละไคลเอนต์: ไคลเอนต์อื่นจะได้รับ «เซิร์ฟเวอร์ไม่ว่าง» พร้อมนามเรียกขาน\nของผู้ที่ใช้อยู่ และลองใหม่เองทุก 30 วินาที ใน การตั้งค่า › การจับคู่ เปลี่ยนชื่อไคลเอนต์หรือ\nเพิกถอนสิทธิ์ได้ (ลบกุญแจ และตัดการเชื่อมต่อทันทีหากเชื่อมต่ออยู่)\nรหัสถาวรของเซิร์ฟเวอร์: ตัวเลือกในการตั้งค่า (ปิดไว้ตอนติดตั้ง) รหัส 12 หลักที่ใช้ได้\nจนกว่าคุณจะเปลี่ยน: ผู้ที่มีรหัสนี้จับคู่ได้ทุกเมื่อโดยพิมพ์แทนตัวเลข สะดวก แต่ปลอดภัยน้อยกว่า\nตัวเลขชั่วคราว: ให้เฉพาะคนที่ไว้ใจ และเปลี่ยนหากแพร่ไปมากเกินไป การเปลี่ยนรหัสไม่เพิกถอน\nสิทธิ์ของไคลเอนต์ที่จับคู่แล้ว\nที่อยู่ที่เข้ารหัส: ที่อยู่ IP ของเซิร์ฟเวอร์ผ่าน MQTT broker แบบเข้ารหัสเท่านั้น (การจับคู่และการเชื่อมต่อใหม่) และ\nในรหัสสำรอง; ชื่อช่อง MQTT เป็นลายนิ้วมือที่ไม่เปิดเผยอะไรเลย
+Abbinamento completato. Da ora il collegamento è automatico.	จับคู่เสร็จแล้ว จากนี้ไปการเชื่อมต่อจะเกิดขึ้นอัตโนมัติ
+Abbinamento completato: il client è stato aggiunto all'elenco. Da ora il collegamento è automatico.	จับคู่เสร็จแล้ว: เพิ่มไคลเอนต์ในรายการแล้ว จากนี้ไปการเชื่อมต่อจะเกิดขึ้นอัตโนมัติ
+Abbinamento con l'altro PC	จับคู่กับคอมพิวเตอร์อีกเครื่อง
+abbinamento da 	การจับคู่จาก 
+ABBINAMENTO E REGISTRI	การจับคู่และบันทึก
+Abbinamento in corso…	กำลังจับคู่…
+Abbinamento non riuscito dopo il ciclo delle porte (vedi il registro).	การจับคู่ล้มเหลวหลังวงรอบพอร์ต (ดูบันทึก)
+abbinamento precedente	การจับคู่ก่อนหน้า
+Abbina…	จับคู่…
+ACCESSO DAL BROWSER	การเข้าผ่านเบราว์เซอร์
+ACCESSO DAL BROWSER (SERVER)	การเข้าผ่านเบราว์เซอร์ (เซิร์ฟเวอร์)
+ACCESSO DAL BROWSER (server, dalla 0.3.1)\nImpostazioni › Accesso dal browser: il server serve una pagina HTTPS (porta 8443) per telefono, tablet e PC, senza\ninstallare niente. Si entra con il codice fisso del server: il codice non passa in rete (sfida e risposta).\nLa pagina «Trova il server» (Impostazioni › «Salva la pagina…», da tenere come file sul telefono o sul PC) chiede\nl'indirizzo ai broker MQTT con il codice fisso: arriva cifrato insieme all'impronta del certificato. Prova prima\nla VPN, poi la rete di casa, poi l'IP pubblico. Da fuori casa serve una VPN (Tailscale, WireGuard…) o la porta\naperta sul router; dietro CGNAT solo la VPN. La prima volta il browser avvisa del certificato fatto dal server:\nsi confronta l'impronta e si accetta (iPhone: si installa il certificato come profilo). Il browser compare\nnell'elenco dei client come «Browser»: lì si sceglie se può trasmettere. Un operatore per volta, come sempre.	การเข้าผ่านเบราว์เซอร์ (เซิร์ฟเวอร์ ตั้งแต่ 0.3.1)\nการตั้งค่า › การเข้าผ่านเบราว์เซอร์: เซิร์ฟเวอร์มีหน้า HTTPS (พอร์ต 8443) สำหรับโทรศัพท์ แท็บเล็ต และคอมพิวเตอร์ โดยไม่ต้อง\nติดตั้งอะไร เข้าด้วยรหัสถาวรของเซิร์ฟเวอร์: รหัสไม่ผ่านเครือข่าย (ท้าทายและตอบ)\nหน้า «ค้นหาเซิร์ฟเวอร์» (การตั้งค่า › «บันทึกหน้า…» เก็บเป็นไฟล์ในโทรศัพท์หรือคอมพิวเตอร์) ขอที่อยู่จาก\nMQTT broker ด้วยรหัสถาวร: ที่อยู่มาแบบเข้ารหัสพร้อมลายนิ้วมือของใบรับรอง หน้าจะลอง\nVPN ก่อน จากนั้นเครือข่ายบ้าน แล้วจึง IP สาธารณะ นอกบ้านต้องใช้ VPN (Tailscale, WireGuard…) หรือเปิดพอร์ต\nในเราเตอร์; หลัง CGNAT ใช้ได้แค่ VPN ครั้งแรกเบราว์เซอร์จะเตือนเรื่องใบรับรองที่เซิร์ฟเวอร์สร้างเอง:\nเทียบลายนิ้วมือแล้วยอมรับ (iPhone: ติดตั้งใบรับรองเป็นโปรไฟล์) เบราว์เซอร์จะปรากฏ\nในรายการไคลเอนต์เป็น «เบราว์เซอร์»: เลือกที่นั่นว่าให้ส่งได้หรือไม่ ผู้ใช้ทีละคน เหมือนเดิม
+Accesso dal browser: pagina web HTTPS della stazione (si entra con il codice fisso)	การเข้าผ่านเบราว์เซอร์: หน้าเว็บ HTTPS ของสถานี (เข้าด้วยรหัสถาวร)
+accesso rifiutato (nome utente o password): riprovo	ปฏิเสธการเข้า (ชื่อผู้ใช้หรือรหัสผ่าน): กำลังลองใหม่
+accesso rifiutato dalla radio (sessione precedente ancora aperta?): mi ricollego	วิทยุปฏิเสธการเข้า (เซสชันก่อนหน้ายังเปิดอยู่?): กำลังเชื่อมต่อใหม่
+accesso rifiutato, riprovo come 	ปฏิเสธการเข้า กำลังลองใหม่ในฐานะ 
+accesso riuscito	อนุญาตการเข้าแล้ว
+Accetta nuovi client con il codice fisso del server	รับไคลเอนต์ใหม่ด้วยรหัสถาวรของเซิร์ฟเวอร์
+AGC: veloce, medio, lento	AGC: เร็ว กลาง ช้า
+Aggiorna adesso	อัปเดตตอนนี้
+AGGIORNAMENTI AUTOMATICI (dalla 0.3.2)\nSe la release è più nuova, il programma scarica il pacchetto adatto a questo PC, ne controlla dimensione e impronta\nSHA-256 e si riavvia nella versione nuova, solo quando non c'è una sessione in corso e non si trasmette: con la\nsessione aperta la versione nuova resta pronta e si installa appena finisce. Il server riparte da solo con le stesse\nimpostazioni; impostazioni, chiavi, abbinamenti e registri non si toccano.\nSi aggiornano da soli: Setup e zip di Windows, tar.gz portatili (Linux, Raspberry Pi, Alpine), AppImage,\nIP-TRX-CTRL.app sul Mac (in Applicazioni o in un'altra cartella scrivibile).\nNON si aggiornano da soli i pacchetti di sistema .deb, .rpm, Arch e Slackware (installati da root in /opt): compare\nsolo la riga della versione nuova; si installa il pacchetto nuovo con lo stesso comando della prima volta.\nCon gli aggiornamenti automatici spenti (Impostazioni › Finestra principale) resta la riga in alto con «Aggiorna\nadesso». La 0.3.0 e la 0.3.1 non si aggiornano da sole: la 0.3.2 si installa a mano una volta.	การอัปเดตอัตโนมัติ (ตั้งแต่ 0.3.2)\nหากเวอร์ชันใหม่กว่า โปรแกรมจะดาวน์โหลดแพ็กเกจที่เหมาะกับคอมพิวเตอร์นี้ ตรวจขนาดและลายนิ้วมือ SHA-256\nแล้วเริ่มใหม่ด้วยเวอร์ชันใหม่เฉพาะเมื่อไม่มีเซสชันทำงานอยู่และไม่ได้ส่ง: ถ้ามี\nเซสชันเปิดอยู่ เวอร์ชันใหม่จะรอพร้อมและติดตั้งทันทีที่เซสชันจบ เซิร์ฟเวอร์เริ่มใหม่เองด้วย\nการตั้งค่าเดิม; การตั้งค่า กุญแจ การจับคู่ และบันทึกไม่ถูกแตะต้อง\nอัปเดตเองได้: Windows Setup และ zip, tar.gz แบบพกพา (Linux, Raspberry Pi, Alpine), AppImage,\nIP-TRX-CTRL.app บน Mac (ใน Applications หรือโฟลเดอร์อื่นที่เขียนได้)\nไม่อัปเดตเอง: แพ็กเกจระบบ .deb, .rpm, Arch และ Slackware (ติดตั้งโดย root ใน /opt): จะแสดง\nเพียงบรรทัดแจ้งเวอร์ชันใหม่; ติดตั้งแพ็กเกจใหม่ด้วยคำสั่งเดียวกับครั้งแรก\nเมื่อปิดการอัปเดตอัตโนมัติ (การตั้งค่า › หน้าต่างหลัก) บรรทัดจะอยู่ด้านบนพร้อม «อัปเดต\nตอนนี้» 0.3.0 และ 0.3.1 ไม่อัปเดตเอง: ต้องติดตั้ง 0.3.2 เองหนึ่งครั้ง
+Aggiornamenti automatici non disponibili su questo PC: 	การอัปเดตอัตโนมัติใช้ไม่ได้บนคอมพิวเตอร์นี้: 
+Aggiornamenti automatici: scarica e installa da solo la versione nuova e riavvia il programma, solo quando non c'è una sessione in corso e non si trasmette	การอัปเดตอัตโนมัติ: ดาวน์โหลดและติดตั้งเวอร์ชันใหม่เอง และเริ่มโปรแกรมใหม่เฉพาะเมื่อไม่มีเซสชันทำงานอยู่และไม่ได้ส่ง
+aggiornamento	การอัปเดต
+Aggiornamento a 	อัปเดตเป็น 
+alcune porte risultavano raggiungibili ma la connessione non è riuscita: controlla il firewall di Windows su entrambi i PC	บางพอร์ตเข้าถึงได้แต่การเชื่อมต่อล้มเหลว: ตรวจไฟร์วอลล์ Windows ทั้งสองเครื่อง
+All'UPnP non risponde il router che porta a internet ma un altro apparecchio della rete (	ผู้ตอบ UPnP ไม่ใช่เราเตอร์ที่ออกอินเทอร์เน็ต แต่เป็นอุปกรณ์อื่นในเครือข่าย (
+All'UPnP risponde un altro apparecchio della rete (	อุปกรณ์อื่นในเครือข่ายตอบ UPnP (
+ALSA non disponibile: 	ALSA ใช้ไม่ได้: 
+ALSA: formato 8 kHz non accettato da 	ALSA: รูปแบบ 8 kHz ไม่ได้รับการยอมรับโดย 
+ALSA: impossibile aprire 	ALSA: เปิดไม่ได้ 
+Altoparlante (dalla radio)	ลำโพง (จากวิทยุ)
+Altri client e pagine web possono collegarsi in solo ascolto mentre un operatore usa la radio (fino a 8)	ไคลเอนต์และหน้าเว็บอื่นเชื่อมต่อแบบฟังอย่างเดียวได้ขณะที่มีผู้ใช้วิทยุอยู่ (สูงสุด 8)
+amministratore	ผู้ดูแลระบบ
+Anche con la barra spaziatrice	ใช้แป้นเว้นวรรคได้ด้วย
+Annulla	ยกเลิก
+Apertura porte sul router…	เปิดพอร์ตในเราเตอร์…
+Apri cartella dati	เปิดโฟลเดอร์ข้อมูล
+Apri il filtro della radio in CW	เปิดฟิลเตอร์ของวิทยุใน CW
+Apri la pagina	เปิดหน้า
+Apri la pagina delle segnalazioni	เปิดหน้ารายงานปัญหา
+Apri la porta anche sul router (UPnP): accesso da internet senza VPN	เปิดพอร์ตในเราเตอร์ด้วย (UPnP): เข้าจากอินเทอร์เน็ตได้โดยไม่ต้องใช้ VPN
+Ascolto F	ฟัง F
+Attenuatore: ogni clic passa al valore successivo che la radio accetta, poi spento	ตัวลดทอน: แต่ละคลิกไปยังค่าถัดไปที่วิทยุรับได้ แล้วปิด
+Attiva il TCI nel programma della radio (ExpertSDR: Opzioni › TCI, porta 40001 di serie; Thetis: Setup › Network › TCI). Dal TCI arrivano frequenze, modo, split, potenza, S-meter, potenza in uscita e ROS; il PTT «CAT» diventa il PTT TCI. Con l'audio TCI l'audio di ricezione e trasmissione passa dal WebSocket, senza schede né cavi.	เปิด TCI ในโปรแกรมของวิทยุ (ExpertSDR: Options › TCI พอร์ตเริ่มต้น 40001; Thetis: Setup › Network › TCI) ผ่าน TCI จะได้ความถี่ โหมด split กำลังส่ง S-meter กำลังออก และ SWR; PTT «CAT» กลายเป็น TCI PTT เมื่อใช้เสียง TCI เสียงรับและส่งผ่าน WebSocket โดยไม่ต้องใช้การ์ดเสียงหรือสาย
+Attiva il VOX: il PTT parte da solo quando parli e si rilascia dopo la tenuta. Resta attivo finché non lo spegni; alla riapertura del programma è spento. Usa la cuffia. Soglia e tenuta in Impostazioni.	เปิด VOX: PTT จะทำงานเองเมื่อคุณพูดและปล่อยหลังเวลาค้าง เปิดอยู่จนกว่าคุณจะปิด; เมื่อเปิดโปรแกรมใหม่จะปิดอยู่ ใช้หูฟัง เกณฑ์และเวลาค้างอยู่ในการตั้งค่า
+Attiva UPnP almeno su uno dei due router (meglio su tutti e due), controlla che il server sia acceso, poi riavvia il programma. Ogni giro è scritto nel registro sessioni.log (Impostazioni › Apri cartella dati). Guida: Aiuto › Porte e collegamento.	เปิด UPnP ในเราเตอร์อย่างน้อยหนึ่งในสองตัว (ดีที่สุดทั้งสองตัว) ตรวจว่าเซิร์ฟเวอร์เปิดอยู่ แล้วเริ่มโปรแกรมใหม่ แต่ละรอบจะเขียนลงบันทึก sessioni.log (การตั้งค่า › เปิดโฟลเดอร์ข้อมูล) คู่มือ: วิธีใช้ › พอร์ตและการเชื่อมต่อ
+attivo	ใช้งาน
+Attivo sulla porta 	ใช้งานที่พอร์ต 
+AUDIO\nSempre 8 kHz, 16 bit mono, cifrato AES-256-GCM.	เสียง\n8 kHz เสมอ 16 บิต โมโน เข้ารหัสด้วย AES-256-GCM
+Audio (TCP e UDP)	เสียง (TCP และ UDP)
+Audio dal client · verso la radio	เสียงจากไคลเอนต์ · ไปยังวิทยุ
+Audio dal programma (il programma lo usa come USCITA)	เสียงจากโปรแกรม (โปรแกรมใช้เป็นเอาต์พุต)
+Audio della radio via TCI (niente schede audio né cavi virtuali sul server)	เสียงวิทยุผ่าน TCI (ไม่ต้องใช้การ์ดเสียงหรือสายเสมือนบนเซิร์ฟเวอร์)
+Audio della radio · verso il client	เสียงวิทยุ · ไปยังไคลเอนต์
+AUDIO OPUS (dalla 0.3.6)\nTra due programmi 0.3.6 o successivi l'audio viaggia compresso con Opus (16 kbit/s, voce a 8 kHz) invece che PCM:\nmeno banda, correzione degli errori (FEC) e riempimento dei buchi quando un pacchetto si perde. Con versioni\nprecedenti e con la pagina web resta PCM a 8 kHz; non c'è niente da impostare.	เสียง OPUS (ตั้งแต่ 0.3.6)\nระหว่างสองโปรแกรมเวอร์ชัน 0.3.6 ขึ้นไป เสียงจะถูกบีบอัดด้วย Opus (16 kbit/s เสียงพูดที่ 8 kHz) แทน PCM:\nใช้แบนด์วิดท์น้อยลง มีการแก้ข้อผิดพลาด (FEC) และเติมช่องว่างเมื่อแพ็กเก็ตหาย กับเวอร์ชัน\nเก่าและกับหน้าเว็บยังเป็น PCM ที่ 8 kHz; ไม่ต้องตั้งค่าอะไร
+Audio verso il programma (il programma lo usa come INGRESSO)	เสียงไปยังโปรแกรม (โปรแกรมใช้เป็นอินพุต)
+AUDIO · 8 kHz, 16 bit mono · modalità condivisa	เสียง · 8 kHz, 16 บิต โมโน · โหมดใช้ร่วม
+automatico	อัตโนมัติ
+Avvio…	กำลังเริ่ม…
+Avviso da ROS	คำเตือน SWR
+BANDE, PASSO E MEMORIE (dalla 0.3.0)\nBande da 160 m a 70 cm: un clic porta all'ultima frequenza usata su quella banda. Passo di sintonia da 1 Hz a\n25 kHz con ◀ ▶ (anche la rotella sopra i pulsanti). Memorie: «Salva…» le mette in questo PC oppure sul server,\ncomuni a tutti i client; «Vai» (o doppio clic) le richiama.	ย่านความถี่ ขั้น และหน่วยความจำ (ตั้งแต่ 0.3.0)\nย่านตั้งแต่ 160 m ถึง 70 cm: คลิกครั้งเดียวไปยังความถี่ล่าสุดที่ใช้ในย่านนั้น ขั้นการจูนตั้งแต่ 1 Hz ถึง\n25 kHz ด้วย ◀ ▶ (หรือหมุนล้อเมาส์บนปุ่ม) หน่วยความจำ: «บันทึก…» เก็บไว้ในคอมพิวเตอร์นี้หรือบนเซิร์ฟเวอร์\nซึ่งใช้ร่วมกันทุกไคลเอนต์; «ไป» (หรือดับเบิลคลิก) เรียกกลับมา
+Benvenuto in IP-TRX-CTRL	ยินดีต้อนรับสู่ IP-TRX-CTRL
+Blocco da ROS	การล็อกเพราะ SWR
+Blu	น้ำเงิน
+blu	น้ำเงิน
+Boost oltre soglia %	เกนเหนือเกณฑ์ %
+Brevi note tra chi opera e chi ascolta (anche dalla pagina web): «sono sui 40 m in FT8 fino alle 16:30», «dopo il net posso prenderla io?». Restano sul server per un'ora.	บันทึกสั้น ๆ ระหว่างผู้ใช้งานและผู้ฟัง (จากหน้าเว็บก็ได้): «ฉันอยู่ 40 m FT8 ถึง 16:30», «หลังรอบนี้ขอรับช่วงได้ไหม?» เก็บไว้บนเซิร์ฟเวอร์หนึ่งชั่วโมง
+Broker MQTT (uno per riga, host:porta)	MQTT broker (บรรทัดละหนึ่ง, host:port)
+c'è un operatore alla radio (trasmissione remota bloccata ancora 	มีผู้ใช้อยู่ที่วิทยุ (การส่งระยะไกลยังถูกบล็อกเป็นเวลา 
+C'è una sessione in corso: aggiornando, il programma si riavvia e il collegamento si interrompe per qualche secondo. Aggiorno adesso?	มีเซสชันทำงานอยู่: เมื่ออัปเดตโปรแกรมจะเริ่มใหม่และการเชื่อมต่อจะหลุดไม่กี่วินาที อัปเดตตอนนี้หรือไม่?
+Cambia codice	เปลี่ยนรหัส
+cambio scheda…	เปลี่ยนการ์ดเสียง…
+Cartella	คู่มือ
+CAT (keyer della radio, send_morse)	CAT (คีย์เยอร์ของวิทยุ, send_morse)
+CAT del server non disponibile	CAT ของเซิร์ฟเวอร์ใช้ไม่ได้
+CAT non risponde: 	CAT ไม่ตอบ: 
+CAT ok · rigctld	CAT ปกติ · rigctld
+CAT ok · TCI	CAT ปกติ · TCI
+CAT VIA TCI (ExpertSDR, Thetis e altri SDR)\nImpostazioni › Radio (server) › Collegamento CAT: «TCI», con indirizzo e porta del programma della radio (di serie\n127.0.0.1 e 40001). Frequenze, modo, split, potenza, S-meter, potenza in uscita e ROS arrivano dal TCI; il PTT\n«CAT» diventa il PTT TCI e il testo CW parte con il keyer del programma della radio. Con «Audio della radio via\nTCI» anche l'audio di ricezione e trasmissione passa dal TCI: niente schede audio né cavi virtuali sul server.\nI programmi digitali del client funzionano come con Hamlib. Il pitch CW non arriva dal TCI: va regolato uguale\nnel programma e nella radio.\nFonti usate per il protocollo (confrontate tra loro; dove non concordano il programma legge i dati di ogni blocco):\n- Hamlib TCI Audio Sidechannel Protocol: intestazione audio di 64 byte, formati, TX_CHRONO\n  https://raw.githubusercontent.com/jfrancis42/hamlib-tci-sidecar/HEAD/PROTOCOL.md\n- JTDX, interfaccia TCI: tipi di flusso e comandi vfo, modulation, trx, split_enable, drive\n  https://deepwiki.com/jtdx-project/jtdx/4.1-tci-transceiver-interface\n- PE5JW, panoramica del protocollo TCI: comandi audio, sensori (rx_smeter, tx_sensors) e differenze tra programmi\n  https://github.com/pe5jw/tci-protocol-overview	CAT ผ่าน TCI (ExpertSDR, Thetis และ SDR อื่น)\nการตั้งค่า › วิทยุ (เซิร์ฟเวอร์) › การเชื่อมต่อ CAT: «TCI» พร้อมที่อยู่และพอร์ตของโปรแกรมวิทยุ (ค่าเริ่มต้น\n127.0.0.1 และ 40001) ผ่าน TCI จะได้ความถี่ โหมด split กำลังส่ง S-meter กำลังออก และ SWR; PTT\n«CAT» กลายเป็น TCI PTT และข้อความ CW ส่งออกด้วยคีย์เยอร์ของโปรแกรมวิทยุ เมื่อใช้ «เสียงวิทยุผ่าน\nTCI» เสียงรับและส่งก็ผ่าน TCI ด้วย: ไม่ต้องใช้การ์ดเสียงหรือสายเสมือนบนเซิร์ฟเวอร์\nโปรแกรมดิจิทัลของไคลเอนต์ทำงานเหมือนกับ Hamlib ระดับเสียง CW ไม่ได้มาทาง TCI: ตั้งให้เท่ากัน\nทั้งในโปรแกรมและในวิทยุ\nแหล่งที่มาของโปรโตคอล (เทียบกันแล้ว; ส่วนที่ต่างกัน โปรแกรมอ่านข้อมูลในแต่ละบล็อก):\n- Hamlib TCI Audio Sidechannel Protocol: ส่วนหัวเสียง 64 ไบต์ รูปแบบ TX_CHRONO\n  https://raw.githubusercontent.com/jfrancis42/hamlib-tci-sidecar/HEAD/PROTOCOL.md\n- JTDX อินเทอร์เฟซ TCI: ชนิดสตรีมและคำสั่ง vfo, modulation, trx, split_enable, drive\n  https://deepwiki.com/jtdx-project/jtdx/4.1-tci-transceiver-interface\n- PE5JW ภาพรวมโปรโตคอล TCI: คำสั่งเสียง เซนเซอร์ (rx_smeter, tx_sensors) และความต่างระหว่างโปรแกรม\n  https://github.com/pe5jw/tci-protocol-overview
+CAVI creato il cavo virtuale 	สาย สร้างสายเสมือนแล้ว 
+cavi IP-TRX-CTRL RX (il programma ascolta da «Monitor of IP-TRX-CTRL RX») e TX (il programma trasmette su «IP-TRX-CTRL TX»)	สาย IP-TRX-CTRL RX (โปรแกรมฟังจาก «Monitor of IP-TRX-CTRL RX») และ TX (โปรแกรมส่งทาง «IP-TRX-CTRL TX»)
+CAVI pactl non disponibile: 	สาย pactl ใช้ไม่ได้: 
+Cerco il server…	กำลังค้นหาเซิร์ฟเวอร์…
+CGNAT o doppio NAT	CGNAT หรือ NAT ซ้อน
+Chi ascolta sente anche l'operatore che trasmette (utile per i net; non nei modi dati e in CW)	ผู้ฟังจะได้ยินผู้ใช้ที่กำลังส่งด้วย (มีประโยชน์ในการคุยเป็นวง; ไม่ใช้ในโหมดดิจิทัลและ CW)
+Chiaro	สว่าง
+chiaro	สว่าง
+Chiedi al router di aprire le porte IPv6 con PCP (RFC 6887)	ขอให้เราเตอร์เปิดพอร์ต IPv6 ด้วย PCP (RFC 6887)
+Chiudi	ปิด
+Chiudi le Impostazioni: si apre la finestra con il numero di abbinamento per il nuovo client. I client già abbinati restano.	ปิดการตั้งค่า: หน้าต่างตัวเลขจับคู่สำหรับไคลเอนต์ใหม่จะเปิดขึ้น ไคลเอนต์ที่จับคู่แล้วยังอยู่
+Chiudi le Impostazioni: si apre la finestra per il numero del nuovo server.	ปิดการตั้งค่า: หน้าต่างสำหรับตัวเลขของเซิร์ฟเวอร์ใหม่จะเปิดขึ้น
+Ci sono altre schede di rete attive (	มีการ์ดเครือข่ายอื่นที่ใช้งานอยู่ (
+Ciclo delle porte: giro 	วงรอบพอร์ต: รอบที่ 
+Classico	คลาสสิก
+Clic = sintonia sul punto · rotella = un passo di sintonia · linea rossa = frequenza di ricezione, fascia chiara = filtro	คลิก = จูนไปที่นั่น · ล้อ = หนึ่งขั้นการจูน · เส้นแดง = ความถี่รับ, แถบสว่าง = ฟิลเตอร์
+Clic su un segnale nel campo del pitch = pitch su quel segnale · fuori dal pitch = finestra di decodifica in più · F1..F8 mandano le macro CW anche da questa scheda	คลิกสัญญาณในบริเวณระดับเสียง = ตั้งระดับเสียงที่สัญญาณนั้น · นอกระดับเสียง = หน้าต่างถอดรหัสเพิ่ม · F1..F8 ส่งแมโคร CW จากแท็บนี้ได้ด้วย
+CLIENT\ncomando la radio da remoto	ไคลเอนต์\nฉันควบคุมวิทยุจากระยะไกล
+CLIENT (OPERATORE REMOTO)	ไคลเอนต์ (ผู้ใช้ระยะไกล)
+Client (operatore remoto)	ไคลเอนต์ (ผู้ใช้ระยะไกล)
+Client abbinati (ognuno con la sua chiave; si collega uno per volta, gli altri trovano il server occupato)	ไคลเอนต์ที่จับคู่แล้ว (แต่ละรายมีกุญแจ; เชื่อมต่อได้ทีละราย รายอื่นจะพบว่าเซิร์ฟเวอร์ไม่ว่าง)
+CLIENT DIRETTO\nradio in rete (Icom, Kenwood), senza server	ไคลเอนต์ตรง\nวิทยุบนเครือข่าย (Icom, Kenwood) ไม่มีเซิร์ฟเวอร์
+Client diretto (radio Icom o Kenwood in rete, senza server)	ไคลเอนต์ตรง (วิทยุ Icom หรือ Kenwood บนเครือข่าย ไม่มีเซิร์ฟเวอร์)
+Client diretto: dopo il riavvio apri le Impostazioni e scrivi indirizzo, utente e password della radio Icom nel riquadro «Radio Icom in rete».	ไคลเอนต์ตรง: หลังเริ่มใหม่ ให้เปิดการตั้งค่าแล้วพิมพ์ที่อยู่ ผู้ใช้ และรหัสผ่านของวิทยุ Icom ในช่อง «วิทยุ Icom บนเครือข่าย»
+codice 	รหัส 
+Codice accettato, mi collego…	ยอมรับรหัสแล้ว กำลังเชื่อมต่อ…
+Codice di abbinamento errato.	รหัสจับคู่ไม่ถูกต้อง
+Codice di riserva: il punto d'incontro non risponde, dettalo al client	รหัสสำรอง: จุดนัดพบไม่ตอบ อ่านให้ไคลเอนต์ฟัง
+codice fisso	รหัสถาวร
+Codice fisso del server, sempre valido: 	รหัสถาวรของเซิร์ฟเวอร์ ใช้ได้เสมอ: 
+Codice non valido: controlla di averlo scritto bene.	รหัสไม่ถูกต้อง: ตรวจว่าพิมพ์ถูก
+Codice sbagliato.	รหัสผิด
+Collegamento	การเชื่อมต่อ
+collegamento a 	การเชื่อมต่อกับ 
+Collegamento CAT	การเชื่อมต่อ CAT
+collegamento chiuso durante lo scambio	การเชื่อมต่อปิดระหว่างการแลกเปลี่ยน
+collegamento diretto	การเชื่อมต่อโดยตรง
+Collegamento diretto IPv6 quando entrambi i PC hanno IPv6 (passa anche il CGNAT)	การเชื่อมต่อ IPv6 โดยตรงเมื่อทั้งสองเครื่องมี IPv6 (ผ่าน CGNAT ได้ด้วย)
+Collegamento interrotto, riconnessione…	การเชื่อมต่อหลุด กำลังเชื่อมต่อใหม่…
+Collegato	เชื่อมต่อแล้ว
+collegato a 	เชื่อมต่อกับ 
+collegato al TS-890S 	เชื่อมต่อกับ TS-890S 
+Collegato alla radio (diretto)	เชื่อมต่อกับวิทยุ (โดยตรง)
+Collegato da	เชื่อมต่อจาก
+Colori	สี
+COMANDI DELLA RADIO (dalla 0.3.0)\nNR, NB, NOTCH (notch automatico ANF), COMP (compressore della radio): acceso/spento. ATT e PRE: ogni clic passa al\nvalore successivo che la radio accetta, poi spento. AGC: veloce, medio, lento. SQL: squelch 0-100 %. Strumenti\nALC e Po accanto al ROS. Sono comandi standard di Hamlib: un pulsante grigio = la radio non lo fornisce.\nCon il CAT via TCI funzionano NR, NB, NOTCH e SQL.	คำสั่งวิทยุ (ตั้งแต่ 0.3.0)\nNR, NB, NOTCH (notch อัตโนมัติ ANF), COMP (คอมเพรสเซอร์ของวิทยุ): เปิด/ปิด ATT และ PRE: แต่ละคลิกไปยัง\nค่าถัดไปที่วิทยุรับได้ แล้วปิด AGC: เร็ว กลาง ช้า SQL: squelch 0-100 % มิเตอร์\nALC และ Po ข้าง SWR เป็นคำสั่งมาตรฐานของ Hamlib: ปุ่มสีเทา = วิทยุไม่มีฟังก์ชันนี้\nเมื่อใช้ CAT ผ่าน TCI ใช้ NR, NB, NOTCH และ SQL ได้
+Comandi della radio (NR, NB, Notch, ATT, preamplificatore, AGC, compressore, squelch)	คำสั่งวิทยุ (NR, NB, Notch, ATT, พรีแอมป์, AGC, คอมเพรสเซอร์, squelch)
+Comando non riuscito: 	คำสั่งล้มเหลว: 
+Compressore 	คอมเพรสเซอร์ 
+Compressore del microfono della radio (COMP)	คอมเพรสเซอร์ไมโครโฟนของวิทยุ (COMP)
+Compressore del microfono della radio (Hamlib COMP)	คอมเพรสเซอร์ไมโครโฟนของวิทยุ (Hamlib COMP)
+Compressore off	ปิดคอมเพรสเซอร์
+Con IPv6 non c'è NAT: il server ascolta anche sul suo indirizzo IPv6 con le stesse porte e il client prova prima quello. Se il router non ha PCP, le due porte vanno permesse nel firewall IPv6 del router per questo PC; altrimenti si resta su IPv4 senza perdere tempo.	IPv6 ไม่มี NAT: เซิร์ฟเวอร์รอฟังที่ที่อยู่ IPv6 ของตัวเองด้วยพอร์ตเดียวกัน และไคลเอนต์จะลองก่อน หากเราเตอร์ไม่มี PCP ต้องอนุญาตสองพอร์ตสำหรับคอมพิวเตอร์นี้ในไฟร์วอลล์ IPv6 ของเราเตอร์; มิฉะนั้นจะใช้ IPv4 ต่อโดยไม่เสียเวลา
+Conferma di amministratore annullata: la regola del firewall non è stata aggiunta.	ยกเลิกการยืนยันของผู้ดูแลระบบ: ไม่ได้เพิ่มกฎไฟร์วอลล์
+connessione rifiutata (nessun programma in ascolto su quella porta)	ปฏิเสธการเชื่อมต่อ (ไม่มีโปรแกรมรอฟังที่พอร์ตนั้น)
+Connetti	เชื่อมต่อ
+Consenti nel firewall di Windows	อนุญาตในไฟร์วอลล์ Windows
+Continua	ดำเนินการต่อ
+Contrasto	คอนทราสต์
+Controlla se su GitHub c'è una versione nuova (all'avvio e ogni 6 ore)	ตรวจที่ GitHub ว่ามีเวอร์ชันใหม่หรือไม่ (ตอนเริ่มและทุก 6 ชั่วโมง)
+Controllo (TCP)	ควบคุม (TCP)
+Copia codice	คัดลอกรหัส
+Copia l'elenco	คัดลอกรายการ
+Copia nominativo	คัดลอกนามเรียกขาน
+Copia numero	คัดลอกตัวเลข
+Copia registro	คัดลอกบันทึก
+Corrispondente	คู่สถานี
+Cosa è successo, quando, cosa ti aspettavi (facoltativo)	เกิดอะไรขึ้น เมื่อไร คุณคาดหวังอะไร (ไม่บังคับ)
+CTS (contatto con RTS)	CTS (สัมผัสกับ RTS)
+CW KEYER · 8 macro di testo	คีย์ CW · แมโครข้อความ 8 ชุด
+CW non trasmesso: 	ไม่ได้ส่ง CW: 
+CW · cascata e decodifica	CW · waterfall และการถอดรหัส
+Da fuori casa questo server non è raggiungibile	เซิร์ฟเวอร์นี้เข้าถึงจากนอกบ้านไม่ได้
+Dal browser di telefono, tablet o PC, senza installare niente. La pagina «Trova il server» (si salva qui sotto e si tiene come file) chiede l'indirizzo ai broker MQTT con il codice fisso: arriva cifrato. Da fuori casa il browser raggiunge il server con una VPN (Tailscale, WireGuard…) o con la porta aperta sul router; dietro CGNAT solo con la VPN. La prima volta il browser avvisa del certificato: si confronta l'impronta e si accetta. Sulla rete di casa la pagina si scarica anche da https://<indirizzo del server>:<porta>/trova-server.html.	จากเบราว์เซอร์บนโทรศัพท์ แท็บเล็ต หรือคอมพิวเตอร์ โดยไม่ต้องติดตั้งอะไร หน้า «ค้นหาเซิร์ฟเวอร์» (บันทึกด้านล่างแล้วเก็บเป็นไฟล์) ขอที่อยู่จาก MQTT broker ด้วยรหัสถาวร: ที่อยู่มาแบบเข้ารหัส นอกบ้านเบราว์เซอร์เข้าถึงเซิร์ฟเวอร์ผ่าน VPN (Tailscale, WireGuard…) หรือด้วยพอร์ตที่เปิดในเราเตอร์; หลัง CGNAT ได้เฉพาะ VPN ครั้งแรกเบราว์เซอร์จะเตือนเรื่องใบรับรอง: เทียบลายนิ้วมือแล้วยอมรับ ในเครือข่ายบ้านดาวน์โหลดหน้านี้ได้จาก https://<ที่อยู่เซิร์ฟเวอร์>:<พอร์ต>/trova-server.html ด้วย
+dal client	จากไคลเอนต์
+dal server	จากเซิร์ฟเวอร์
+Dalla pagina web non si scambiano i ruoli.	สลับบทบาทจากหน้าเว็บไม่ได้
+dBFS · tenuta	dBFS · ค้าง
+DCD (contatto con DTR)	DCD (สัมผัสกับ DTR)
+Decodifica	การถอดรหัส
+Decodifica · 	การถอดรหัส · 
+DeepCW (rete neurale)	DeepCW (โครงข่ายประสาท)
+DeepCW non disponibile: 	DeepCW ใช้ไม่ได้: 
+DeepCW: rete neurale (modello di deepcw-engine, basato su DeepCW di VE3NEA), legge il CW anche sotto il rumore; la larghezza diventa il campo della sintonia fine automatica. Classico: il decodificatore a soglia delle versioni precedenti (usa velocità e soglia).	DeepCW: โครงข่ายประสาท (โมเดลจาก deepcw-engine อ้างอิง DeepCW ของ VE3NEA) อ่าน CW ได้แม้อยู่ใต้สัญญาณรบกวน; ความกว้างกลายเป็นช่วงของการจูนละเอียดอัตโนมัติ คลาสสิก: ตัวถอดรหัสแบบเกณฑ์ของเวอร์ชันก่อน (ใช้ความเร็วและเกณฑ์)
+del server	ของเซิร์ฟเวอร์
+Destinazione: radio remota, tramite il server (come in locale)	ปลายทาง: วิทยุระยะไกล ผ่านเซิร์ฟเวอร์ (เหมือนใช้ในพื้นที่)
+Detta questo numero a chi usa il client. Vale 10 minuti e una sola volta; non contiene l'indirizzo del server, che il client riceve cifrato. Dopo l'abbinamento chiavi, porte e riconnessioni sono automatiche.	อ่านตัวเลขนี้ให้ผู้ใช้ไคลเอนต์ฟัง ใช้ได้ 10 นาทีและครั้งเดียว; ไม่มีที่อยู่ของเซิร์ฟเวอร์ ซึ่งไคลเอนต์จะได้รับแบบเข้ารหัส หลังจับคู่ กุญแจ พอร์ต และการเชื่อมต่อใหม่จะทำงานอัตโนมัติ
+DIALOGO CON IL SERVER MQTT	การสนทนากับเซิร์ฟเวอร์ MQTT
+Dichiaro che userò il programma per attività radioamatoriale, nel rispetto della mia licenza.	ข้าพเจ้าขอยืนยันว่าใช้โปรแกรมเพื่อกิจกรรมวิทยุสมัครเล่นตามใบอนุญาตของข้าพเจ้า
+DIGITALE 	ดิจิทัล 
+DIGITALE audio avviato con pacat/parec	เริ่มเสียงดิจิทัลด้วย pacat/parec แล้ว
+DIGITALE audio avviato: 	เริ่มเสียงดิจิทัล: 
+DIRETTO	โดยตรง
+disattivato	ปิดใช้งาน
+Disattivi la protezione ROS? Con il ROS alto la radio continuerà a trasmettere e lo stadio finale potrebbe danneggiarsi.	ปิดการป้องกัน SWR หรือไม่? เมื่อ SWR สูง วิทยุจะยังส่งต่อไปและภาคขยายสุดท้ายอาจเสียหาย
+Display X11 non raggiungibile	เข้าถึงจอแสดงผล X11 ไม่ได้
+Dispositivo MIDI	อุปกรณ์ MIDI
+dopo 	หลังจาก 
+dove	ที่ซึ่ง
+DSR (contatto con DTR)	DSR (สัมผัสกับ DTR)
+Elimina	ลบ
+Elimino la memoria «	กำลังลบหน่วยความจำ «
+errore di rete 	ข้อผิดพลาดเครือข่าย 
+Errore di rete: 	ข้อผิดพลาดเครือข่าย: 
+ERRORI E REGISTRI\nImpostazioni › «Apri cartella dati»: errori.log (errori imprevisti) e sessioni.log (collegamenti e abbinamento).\nWindows: %APPDATA%\IP-TRX-CTRL · Linux, Raspberry Pi e macOS: ~/.config/IP-TRX-CTRL	ข้อผิดพลาดและบันทึก\nการตั้งค่า › «เปิดโฟลเดอร์ข้อมูล»: errori.log (ข้อผิดพลาดที่ไม่คาดคิด) และ sessioni.log (การเชื่อมต่อและการจับคู่)\nWindows: %APPDATA%\IP-TRX-CTRL · Linux, Raspberry Pi และ macOS: ~/.config/IP-TRX-CTRL
+es. 482 913 0571  oppure  4829 1305 7712	เช่น 482 913 0571  หรือ  4829 1305 7712
+Esporta ADIF…	ส่งออก ADIF…
+Esporta chiavi e registro per le autorità	ส่งออกกุญแจและบันทึกให้หน่วยงาน
+Esporta chiavi per le autorità	ส่งออกกุญแจให้หน่วยงาน
+Esporta il registro (ADIF)	ส่งออกบันทึกสถานี (ADIF)
+Fatto: il firewall di Windows ora consente le connessioni in arrivo a IP-TRX-CTRL su tutte le reti.	เสร็จแล้ว: ไฟร์วอลล์ Windows อนุญาตการเชื่อมต่อขาเข้ามายัง IP-TRX-CTRL ในทุกเครือข่ายแล้ว
+File esportato. Conservalo in un luogo sicuro: chi lo possiede può decifrare il traffico.	ส่งออกไฟล์แล้ว เก็บไว้ให้ปลอดภัย: ผู้ที่มีไฟล์นี้ถอดรหัสการรับส่งข้อมูลได้
+File WAV	ไฟล์ WAV
+File WAV…	ไฟล์ WAV…
+filtrata: escono solo le porte 	ถูกกรอง: ออกได้เฉพาะพอร์ตเหล่านี้: 
+filtrata: non esce nessuna delle porte provate	ถูกกรอง: ไม่มีพอร์ตที่ทดสอบออกได้เลย
+filtro	ฟิลเตอร์
+Filtro radio: 	ฟิลเตอร์ของวิทยุ: 
+Filtro radio: —	ฟิลเตอร์ของวิทยุ: —
+FINESTRA PRINCIPALE	หน้าต่างหลัก
+FINESTRA PRINCIPALE (dalla 0.3.0)\nPiù piccola: tre colonne in alto (radio · strumenti e PTT · l'altro PC), panadapter se attivo, schede in basso\n(Keyer, CW in modo CW, Audio, Collegamento). Reti, metodo PTT e schede audio del server sono riquadri richiudibili.\nBande, passo, comandi della radio, memorie, ALC, panadapter e controllo della versione nuova si nascondono da\nImpostazioni › Finestra principale.	หน้าต่างหลัก (ตั้งแต่ 0.3.0)\nเล็กลง: สามคอลัมน์ด้านบน (วิทยุ · มิเตอร์และ PTT · คอมพิวเตอร์อีกเครื่อง), panadapter เมื่อเปิด, แท็บด้านล่าง\n(คีย์, CW ในโหมด CW, เสียง, การเชื่อมต่อ) เครือข่าย วิธี PTT และการ์ดเสียงของเซิร์ฟเวอร์เป็นช่องที่พับได้\nย่าน ขั้น คำสั่งวิทยุ หน่วยความจำ ALC, panadapter และการตรวจเวอร์ชันใหม่ซ่อนได้ใน\nการตั้งค่า › หน้าต่างหลัก
+FIREWALL regola non aggiunta (codice 	ไม่ได้เพิ่มกฎไฟร์วอลล์ (รหัส 
+frequenza	ความถี่
+Frequenza della radio non disponibile: la memoria si salva con la radio collegata.	ไม่มีความถี่ของวิทยุ: หน่วยความจำจะบันทึกได้เมื่อวิทยุเชื่อมต่ออยู่
+Frequenza fuori dal campo dello scopio della radio	ความถี่อยู่นอกช่วงหน้าจอของวิทยุ
+FUNZIONI DELLA 0.3.7 (prese da remoteAudio, PiRO, rustyrig, rigcontrol e CAESAR)\n- VOX (client): pulsante «VOX» accanto al PTT. Il PTT parte da solo quando parli e si rilascia dopo la tenuta.\n  Si accende solo con il pulsante ed è spento a ogni avvio. Soglia e tenuta in Impostazioni › VOX, squelch\n  vocale e registrazione. Serve la cuffia.\n- NR neurale (client): scheda Audio › «NR neurale». Rete neurale HamNoise (di e04, la stessa di PiRO) addestrata\n  su segnali HF, con un modello per la fonia (SSB, AM, FM) e uno per il CW; nei modi dati non agisce. Il valore\n  25-100 % dice quanto filtrare: con segnali deboli un valore più basso lascia passare più segnale. ~60 ms di ritardo.\n- Squelch vocale (client): scheda Audio › «Squelch vocale». In SSB, AM e FM toglie il fruscio tra un intervento e\n  l'altro: apre quando riconosce una voce, non con portanti, toni CW o scariche. Nessuna soglia da regolare.\n- Registrazione: scheda Audio › «● Registra» salva un WAV (8 kHz) con ricezione e trasmissione nella cartella\n  «registrazioni»; con l'opzione «Registra l'audio di ogni QSO» parte da sola quando scrivi un nominativo nel\n  Registro e si chiude con «Registra», con il nominativo nel nome del file.\n- Note: scheda «Note». Brevi messaggi tra chi opera e chi ascolta, anche dalla pagina web; restano un'ora.\n- Ascolto della trasmissione: chi è in solo ascolto sente anche l'operatore quando trasmette (net); si toglie in\n  Impostazioni › Sicurezza in trasmissione (server). Non nei modi dati e in CW.\n- Bitrate Opus: da 8 a 32 kbit/s in Impostazioni (16 di serie).\n- IPv6 diretto: se server e client hanno IPv6 pubblico il client prova prima IPv6 (niente NAT, passa il CGNAT).\n  Il server chiede al router con PCP di lasciar passare le sue porte; senza PCP vanno permesse a mano nel firewall\n  IPv6 del router. Se IPv6 non risponde si resta su IPv4.\n- Server senza finestra: «IP-TRX-CTRL --senza-finestra» avvia il server con le impostazioni salvate (Raspberry Pi\n  senza schermo). Con il pacchetto .deb: sudo systemctl enable --now ip-trx-ctrl-server@NOMEUTENTE\n- WinKeyer per i programmi di log (client): Impostazioni › WinKeyer. N1MM, DXLog, TR4W, Win-Test, QLog vedono un\n  WinKeyer e il loro CW parte dalla radio. Windows: coppia di porte com0com; Linux e Mac: porta «virtuale».	ฟีเจอร์ใน 0.3.7 (จาก remoteAudio, PiRO, rustyrig, rigcontrol และ CAESAR)\n- VOX (ไคลเอนต์): ปุ่ม «VOX» ข้าง PTT PTT จะทำงานเองเมื่อคุณพูดและปล่อยหลังเวลาค้าง\n  เปิดได้ด้วยปุ่มเท่านั้นและปิดทุกครั้งที่เริ่ม เกณฑ์และเวลาค้างใน การตั้งค่า › VOX, squelch\n  เสียงพูดและการบันทึกเสียง ต้องใช้หูฟัง\n- NR โครงข่ายประสาท (ไคลเอนต์): แท็บเสียง › «NR โครงข่ายประสาท» โครงข่ายประสาท HamNoise (ของ e04 ตัวเดียวกับ PiRO) ฝึก\n  ด้วยสัญญาณ HF มีโมเดลสำหรับเสียงพูด (SSB, AM, FM) และสำหรับ CW; ในโหมดดิจิทัลไม่ทำอะไร ค่า\n  25-100 % บอกว่ากรองมากแค่ไหน: กับสัญญาณอ่อน ค่าที่ต่ำกว่าจะปล่อยสัญญาณผ่านมากขึ้น หน่วง ~60 ms\n- squelch เสียงพูด (ไคลเอนต์): แท็บเสียง › «squelch เสียงพูด» ใน SSB, AM และ FM ตัดเสียงซ่าระหว่างการส่งสองครั้ง:\n  เปิดเมื่อจำเสียงพูดได้ ไม่เปิดเพราะพาหะ เสียง CW หรือสัญญาณรบกวน ไม่มีเกณฑ์ให้ตั้ง\n- การบันทึกเสียง: แท็บเสียง › «● บันทึกเสียง» บันทึก WAV (8 kHz) ทั้งรับและส่งในโฟลเดอร์\n  «registrazioni»; เมื่อเปิดตัวเลือก «บันทึกเสียงทุก QSO» จะเริ่มเองเมื่อคุณพิมพ์นามเรียกขานใน\n  สมุดบันทึก และหยุดเมื่อกด «ลงบันทึก» โดยมีนามเรียกขานในชื่อไฟล์\n- บันทึกสั้น: แท็บ «บันทึกสั้น» ข้อความสั้น ๆ ระหว่างผู้ใช้งานและผู้ฟัง จากหน้าเว็บก็ได้; เก็บไว้หนึ่งชั่วโมง\n- ฟังขณะส่ง: ผู้ที่ฟังอย่างเดียวจะได้ยินผู้ใช้ขณะส่งด้วย (คุยเป็นวง); ปิดได้ใน\n  การตั้งค่า › ความปลอดภัยในการส่ง (เซิร์ฟเวอร์) ไม่ใช้ในโหมดดิจิทัลและ CW\n- บิตเรต Opus: ตั้งแต่ 8 ถึง 32 kbit/s ในการตั้งค่า (ค่าเริ่มต้น 16)\n- IPv6 โดยตรง: หากเซิร์ฟเวอร์และไคลเอนต์มี IPv6 สาธารณะ ไคลเอนต์จะลอง IPv6 ก่อน (ไม่มี NAT ผ่าน CGNAT ได้)\n  เซิร์ฟเวอร์ขอให้เราเตอร์ปล่อยพอร์ตผ่านด้วย PCP; หากไม่มี PCP ต้องอนุญาตเองใน\n  ไฟร์วอลล์ IPv6 ของเราเตอร์ หาก IPv6 ไม่ตอบ จะใช้ IPv4 ต่อ\n- เซิร์ฟเวอร์ไม่มีหน้าต่าง: «IP-TRX-CTRL --senza-finestra» เริ่มเซิร์ฟเวอร์ด้วยการตั้งค่าที่บันทึกไว้ (Raspberry Pi ไม่มีหน้าจอ)\n  กับแพ็กเกจ .deb: sudo systemctl enable --now ip-trx-ctrl-server@ชื่อผู้ใช้\n- WinKeyer สำหรับโปรแกรมบันทึก (ไคลเอนต์): การตั้งค่า › WinKeyer N1MM, DXLog, TR4W, Win-Test, QLog จะเห็น\n  WinKeyer และ CW ของโปรแกรมเหล่านั้นจะออกทางวิทยุ Windows: คู่พอร์ต com0com; Linux และ Mac: พอร์ต «เสมือน»
+Genero un codice fisso nuovo? Quello attuale smette subito di valere; i client già abbinati restano.	สร้างรหัสถาวรใหม่หรือไม่? รหัสปัจจุบันจะใช้ไม่ได้ทันที; ไคลเอนต์ที่จับคู่แล้วยังอยู่
+Giù di un passo (anche la rotella sul pulsante)	ลดลงหนึ่งขั้น (หรือหมุนล้อเมาส์บนปุ่ม)
+Guadagno TX della radio	เกน TX ของวิทยุ
+Hamlib (porta seriale o rete)	Hamlib (พอร์ตอนุกรมหรือเครือข่าย)
+Hamlib non incluso: imposta il percorso di rigctld.exe nelle Impostazioni.	ไม่ได้รวม Hamlib: ระบุพาธของ rigctld.exe ในการตั้งค่า
+Hamlib non trovato: installalo con «brew install hamlib» oppure imposta il percorso di rigctld.	ไม่พบ Hamlib: ติดตั้งด้วย «brew install hamlib» หรือระบุพาธของ rigctld
+Ho capito	เข้าใจแล้ว
+I client che si abbinano con il codice fisso partono in solo ascolto	ไคลเอนต์ที่จับคู่ด้วยรหัสถาวรจะเริ่มแบบฟังอย่างเดียว
+i VFO	VFO
+Icom in rete · 	Icom บนเครือข่าย · 
+Icom in rete: attendo il collegamento alla radio	Icom บนเครือข่าย: กำลังรอการเชื่อมต่อกับวิทยุ
+ICOM LAN la radio risponde all'indirizzo CI-V 	ICOM LAN วิทยุตอบที่ที่อยู่ CI-V 
+Icom LAN · audio della radio	Icom LAN · เสียงวิทยุ
+Il browser parte in solo ascolto (poi si abilita nell'elenco dei client)	เบราว์เซอร์เริ่มแบบฟังอย่างเดียว (เปิดใช้ภายหลังในรายการไคลเอนต์)
+Il CAT passa dal TCI: il panadapter usa il flusso IQ del programma della radio (ExpertSDR, Thetis…), senza altre impostazioni.	CAT ผ่าน TCI: panadapter ใช้สตรีม IQ ของโปรแกรมวิทยุ (ExpertSDR, Thetis…) โดยไม่ต้องตั้งค่าอื่น
+il client	ไคลเอนต์
+Il client funziona lo stesso se il server ha le porte aperte; senza UPnP però non può proporre le sue porte quando quelle del server non bastano.\n\n	ไคลเอนต์ยังทำงานได้ถ้าเซิร์ฟเวอร์มีพอร์ตเปิด; แต่หากไม่มี UPnP ไคลเอนต์จะเสนอพอร์ตของตัวเองไม่ได้เมื่อพอร์ตของเซิร์ฟเวอร์ใช้ไม่ได้\n\n
+Il client ha cambiato le schede audio: ingresso «	ไคลเอนต์เปลี่ยนการ์ดเสียง: อินพุต «
+Il client le propone al server per il collegamento inverso (il server si collega a questo PC).	ไคลเอนต์เสนอให้เซิร์ฟเวอร์ใช้สำหรับการเชื่อมต่อย้อนกลับ (เซิร์ฟเวอร์เชื่อมต่อมายังคอมพิวเตอร์นี้)
+il codice di abbinamento non corrisponde	รหัสจับคู่ไม่ตรงกัน
+Il codice fisso (12 cifre) vale finché non lo cambi o non disattivi l'opzione: chi lo riceve si abbina quando vuole, anche dopo giorni, e poi entra nell'elenco dei client. È comodo ma meno sicuro del numero temporaneo: chi lo scopre può abbinarsi. Dallo solo a persone fidate, cambialo se è circolato troppo e togli dall'elenco i client che non devono più entrare. Cambiare il codice non toglie l'accesso ai client già abbinati.	รหัสถาวร (12 หลัก) ใช้ได้จนกว่าคุณจะเปลี่ยนหรือปิดตัวเลือก: ผู้ที่มีรหัสนี้จับคู่ได้ทุกเมื่อ แม้หลายวันต่อมา แล้วจะเข้าไปอยู่ในรายการไคลเอนต์ สะดวก แต่ปลอดภัยน้อยกว่าตัวเลขชั่วคราว: ใครที่พบรหัสก็จับคู่ได้ ให้เฉพาะคนที่ไว้ใจ เปลี่ยนเมื่อแพร่ไปมากเกินไป และลบไคลเอนต์ที่ไม่ควรเข้าอีกออกจากรายการ การเปลี่ยนรหัสไม่เพิกถอนสิทธิ์ของไคลเอนต์ที่จับคู่แล้ว
+Il comando non è partito.	คำสั่งไม่เริ่มทำงาน
+Il controllo legge la pagina pubblica delle release (api.github.com) e scarica il pacchetto da GitHub, senza account: GitHub vede l'indirizzo IP di chi chiede, come per qualunque pagina web. Nient'altro viene mandato. Impostazioni, chiavi e abbinamenti non si toccano.	การตรวจจะอ่านหน้าเวอร์ชันสาธารณะ (api.github.com) และดาวน์โหลดแพ็กเกจจาก GitHub โดยไม่ต้องมีบัญชี: GitHub จะเห็นที่อยู่ IP ของผู้ขอ เหมือนหน้าเว็บทั่วไป ไม่มีการส่งอย่างอื่น การตั้งค่า กุญแจ และการจับคู่ไม่ถูกแตะต้อง
+Il dettaglio è nel registro sessioni.log (Impostazioni › Apri cartella dati). Guida: Aiuto › Porte e collegamento.	รายละเอียดอยู่ในบันทึก sessioni.log (การตั้งค่า › เปิดโฟลเดอร์ข้อมูล) คู่มือ: วิธีใช้ › พอร์ตและการเชื่อมต่อ
+Il firewall non ha accettato la regola: prova da Sicurezza di Windows › Firewall e protezione rete › Consenti app attraverso il firewall.	ไฟร์วอลล์ไม่ยอมรับกฎ: ลองที่ ความปลอดภัยของ Windows › ไฟร์วอลล์และการป้องกันเครือข่าย › อนุญาตแอปผ่านไฟร์วอลล์
+Il LED verde «UPnP» in alto lampeggia finché il router continua a rispondere (controllo ogni 60 secondi).	ไฟ «UPnP» สีเขียวด้านบนจะกะพริบตราบที่เราเตอร์ตอบ (ตรวจทุก 60 วินาที)
+Il manipolatore è su questo PC e manda al server i tempi del tasto, come il tasto verticale sulla seriale: il server li ripete con il ritardo fisso impostato qui sopra. Con il tasto in modo tastiera i tasti Ctrl non servono ad altro in questa finestra. Anche nella pagina web funzionano il modo tastiera e il MIDI (Chrome, Edge).	คีย์อยู่บนคอมพิวเตอร์นี้และส่งเวลาการเคาะไปยังเซิร์ฟเวอร์ เหมือนคีย์ตรงบนพอร์ตอนุกรม: เซิร์ฟเวอร์เล่นซ้ำด้วยการหน่วงคงที่ที่ตั้งไว้ด้านบน เมื่อคีย์อยู่ในโหมดแป้นพิมพ์ ปุ่ม Ctrl จะไม่ทำอย่างอื่นในหน้าต่างนี้ ในหน้าเว็บก็ใช้โหมดแป้นพิมพ์และ MIDI ได้ (Chrome, Edge)
+Il mio locatore	โลเคเตอร์ของฉัน
+Il numero è scaduto (vale 10 minuti): premi Riprova per averne uno nuovo.	ตัวเลขหมดอายุ (ใช้ได้ 10 นาที): กด ลองใหม่ เพื่อรับตัวเลขใหม่
+Il peer ha rifiutato lo scambio dei ruoli.	คู่สถานีปฏิเสธการสลับบทบาท
+Il programma continua a riprovare da solo. Intanto puoi chiedere a chi sta al server il codice di riserva.	โปรแกรมจะลองต่อไปเอง ระหว่างนี้คุณขอรหัสสำรองจากผู้ที่อยู่ข้างเซิร์ฟเวอร์ได้
+Il programma ha tolto il PTT	โปรแกรมปล่อย PTT แล้ว
+Il programma si riavvia con il nuovo ruolo.	โปรแกรมจะเริ่มใหม่ด้วยบทบาทใหม่
+Il rapporto raccoglie versione, sistema, impostazioni principali (senza chiavi né codici) e gli ultimi registri errori.log e sessioni.log. Gli indirizzi IP pubblici diventano [IP-1], [IP-2]…; restano solo gli indirizzi di rete locale. Prima di allegarlo puoi aprirlo e leggerlo.	รายงานจะรวบรวมเวอร์ชัน ระบบ การตั้งค่าหลัก (ไม่รวมกุญแจหรือรหัส) และบันทึกล่าสุด errori.log และ sessioni.log ที่อยู่ IP สาธารณะจะกลายเป็น [IP-1], [IP-2]…; เหลือเพียงที่อยู่ในเครือข่ายภายใน ก่อนแนบคุณเปิดอ่านได้
+Il registro si apre con il pulsante «Registro» in alto. Frequenza, banda, modo e orari si prendono dalla radio; il file ADIF esportato va bene per LoTW, QRZ e Club Log. Porta 2237 = quella di WSJT-X: se WSJT-X è aperto sullo stesso PC, nel programma di log aggiungi una seconda porta o usa l'inoltro (multicast 224.0.0.1).	เปิดสมุดบันทึกด้วยปุ่ม «สมุดบันทึก» ด้านบน ความถี่ ย่าน โหมด และเวลาได้จากวิทยุ; ไฟล์ ADIF ที่ส่งออกใช้ได้กับ LoTW, QRZ และ Club Log พอร์ต 2237 = พอร์ตของ WSJT-X: หากเปิด WSJT-X บนคอมพิวเตอร์เดียวกัน ให้เพิ่มพอร์ตอื่นในโปรแกรมบันทึกหรือใช้การส่งต่อ (multicast 224.0.0.1)
+Il registro viene salvato anche nel log delle sessioni.	สมุดบันทึกจะถูกเก็บในบันทึกเซสชันด้วย
+Il registro è il file registro.adi nella cartella dei dati del programma.	สมุดบันทึกคือไฟล์ registro.adi ในโฟลเดอร์ข้อมูลของโปรแกรม
+Il ROS ha raggiunto 	SWR ถึง 
+il router del server non accetta altre porte	เราเตอร์ของเซิร์ฟเวอร์ไม่รับพอร์ตเพิ่มแล้ว
+Il router di questo PC non risponde con UPnP, quindi le porte non sono state aperte.	เราเตอร์ของคอมพิวเตอร์นี้ไม่ตอบ UPnP จึงไม่ได้เปิดพอร์ต
+il router di questo PC non risponde con UPnP: uso porte del PC, che funzionano solo con DMZ o inoltro manuale. Per inoltrarle a mano scegli due porte fisse in Impostazioni › PORTE APERTE SUL ROUTER	เราเตอร์ของคอมพิวเตอร์นี้ไม่ตอบ UPnP: ใช้พอร์ตของคอมพิวเตอร์ ซึ่งใช้ได้เฉพาะกับ DMZ หรือฟอร์เวิร์ดเอง หากต้องการฟอร์เวิร์ดเอง ให้เลือกพอร์ตคงที่สองพอร์ตใน การตั้งค่า › พอร์ตที่เปิดในเราเตอร์
+Il router ha accettato le porte con UPnP, ma da internet non si entra	เราเตอร์รับพอร์ตด้วย UPnP แล้ว แต่เข้าจากอินเทอร์เน็ตไม่ได้
+il router non ha aperto la nuova porta audio (	เราเตอร์ไม่ได้เปิดพอร์ตเสียงใหม่ (
+il router non ha aperto porte raggiungibili da internet (	เราเตอร์ไม่ได้เปิดพอร์ตที่เข้าถึงได้จากอินเทอร์เน็ต (
+il router non può aprire la porta (in uso o politica)	เราเตอร์เปิดพอร์ตไม่ได้ (ใช้อยู่หรือนโยบาย)
+il router non risponde a PCP	เราเตอร์ไม่ตอบ PCP
+il router non risponde con UPnP (	เราเตอร์ไม่ตอบ UPnP (
+il router non risponde più a UPnP: ricomincio la ricerca	เราเตอร์ไม่ตอบ UPnP แล้ว: เริ่มค้นหาใหม่
+il router rifiuta le porte con 	เราเตอร์ปฏิเสธพอร์ตด้วย 
+Il router risponde con 	เราเตอร์ตอบด้วย 
+il server	เซิร์ฟเวอร์
+Il server ha tolto il PTT	เซิร์ฟเวอร์ปล่อย PTT แล้ว
+Il server le usa al posto delle porte automatiche, che cambiano a ogni avvio.	เซิร์ฟเวอร์ใช้พอร์ตเหล่านี้แทนพอร์ตอัตโนมัติที่เปลี่ยนทุกครั้งที่เริ่ม
+Il server sta preparando l'accesso: riprova tra qualche secondo.	เซิร์ฟเวอร์กำลังเตรียมการเข้า: ลองใหม่ในไม่กี่วินาที
+il server ti ha impostato in solo ascolto	เซิร์ฟเวอร์ตั้งให้คุณฟังอย่างเดียว
+Il server userà porte locali: vanno bene dalla stessa rete locale, oppure da fuori con una DMZ o un inoltro manuale sul router.\n\n	เซิร์ฟเวอร์จะใช้พอร์ตภายใน: ใช้ได้จากเครือข่ายภายในเดียวกัน หรือจากภายนอกด้วย DMZ หรือฟอร์เวิร์ดเองในเราเตอร์\n\n
+il server è dietro CGNAT o un firewall e il router di questo PC non apre porte con UPnP	เซิร์ฟเวอร์อยู่หลัง CGNAT หรือไฟร์วอลล์ และเราเตอร์ของคอมพิวเตอร์นี้ไม่เปิดพอร์ตด้วย UPnP
+il server è dietro CGNAT o un firewall e nemmeno le porte di questo PC sono raggiungibili da internet (anche qui CGNAT o firewall)	เซิร์ฟเวอร์อยู่หลัง CGNAT หรือไฟร์วอลล์ และพอร์ตของคอมพิวเตอร์นี้ก็เข้าถึงจากอินเทอร์เน็ตไม่ได้ (ที่นี่ก็มี CGNAT หรือไฟร์วอลล์)
+Il server è occupato: è collegato 	เซิร์ฟเวอร์ไม่ว่าง มีผู้ใช้เชื่อมต่ออยู่: 
+Il tuo operatore sembra usare il CGNAT: il server potrebbe non essere raggiungibile da internet.	ดูเหมือนผู้ให้บริการของคุณใช้ CGNAT: เซิร์ฟเวอร์อาจเข้าถึงจากอินเทอร์เน็ตไม่ได้
+Impossibile aprire l'ingresso audio	เปิดอินพุตเสียงไม่ได้
+Impossibile aprire l'uscita audio	เปิดเอาต์พุตเสียงไม่ได้
+Imposta	ตั้งค่า
+Impostazioni	การตั้งค่า
+Impronta dell'abbinamento	ลายนิ้วมือการจับคู่
+in ascolto su HTTPS porta 	รอฟังที่พอร์ต HTTPS 
+in ascolto su ws://127.0.0.1:	รอฟังที่ ws://127.0.0.1:
+In attesa dei dati del panadapter…	กำลังรอข้อมูล panadapter…
+In attesa del client	กำลังรอไคลเอนต์
+In attesa del client…	กำลังรอไคลเอนต์…
+In attesa dell'abbinamento	กำลังรอการจับคู่
+In avvio…	กำลังเริ่ม…
+In questo PC	บนคอมพิวเตอร์นี้
+In SSB gli stessi tasti tornano messaggi WAV	ใน SSB ปุ่มเดิมจะกลับเป็นข้อความ WAV
+In SSB, AM e FM toglie il fruscio tra un intervento e l'altro: apre solo quando sente una voce, non con portanti o scariche.	ใน SSB, AM และ FM ตัดเสียงซ่าระหว่างการส่งสองครั้ง: เปิดเฉพาะเมื่อได้ยินเสียงพูด ไม่เปิดเพราะพาหะหรือสัญญาณรบกวน
+IN TRASMISSIONE	กำลังส่ง
+In trasmissione da 	ส่งตั้งแต่ 
+In trasmissione non cambio 	ระหว่างส่งจะไม่เปลี่ยน 
+Indirizzo	ที่อยู่
+indirizzo annunciato dalla radio	ที่อยู่ที่วิทยุแจ้ง
+Indirizzo del programma della radio (TCI)	ที่อยู่ของโปรแกรมวิทยุ (TCI)
+indirizzo dell'IC-7300	ที่อยู่ IC-7300
+indirizzo dell'IC-7300MK2	ที่อยู่ IC-7300MK2
+Indirizzo della radio	ที่อยู่ของวิทยุ
+indirizzo di fabbrica	ที่อยู่จากโรงงาน
+indirizzo pubblico	ที่อยู่สาธารณะ
+Informazioni e licenze	เกี่ยวกับและสัญญาอนุญาต
+Ingresso del PTT	อินพุต PTT
+Ingresso del tasto CW	อินพุตคีย์ CW
+ingresso seriale	อินพุตอนุกรม
+Ingresso: audio RX della radio (va al client)	อินพุต: เสียง RX ของวิทยุ (ไปยังไคลเอนต์)
+Inserisci il nominativo.	ป้อนนามเรียกขาน
+installato come Flatpak: per aggiornarlo scarica il file .flatpak nuovo dalla pagina delle versioni e installalo con «flatpak install --user ./IP-TRX-CTRL-…flatpak» (o aprilo con un doppio clic)	ติดตั้งแบบ Flatpak: หากต้องการอัปเดต ให้ดาวน์โหลดไฟล์ .flatpak ใหม่จากหน้าเวอร์ชันแล้วติดตั้งด้วย «flatpak install --user ./IP-TRX-CTRL-…flatpak» (หรือดับเบิลคลิกเปิด)
+installato con il gestore dei pacchetti del sistema: per aggiornarlo installa il pacchetto nuovo allo stesso modo	ติดตั้งด้วยตัวจัดการแพ็กเกจของระบบ: หากต้องการอัปเดต ให้ติดตั้งแพ็กเกจใหม่ด้วยวิธีเดียวกัน
+installato con il pacchetto di Slackware: per aggiornarlo scarica il .txz nuovo e installalo da root con «upgradepkg ip-trx-ctrl-…txz»	ติดตั้งด้วยแพ็กเกจ Slackware: หากต้องการอัปเดต ให้ดาวน์โหลด .txz ใหม่แล้วติดตั้งในฐานะ root ด้วย «upgradepkg ip-trx-ctrl-…txz»
+Installazione di IP-TRX-CTRL 	การติดตั้ง IP-TRX-CTRL 
+Intensità	ความเข้ม
+Intensità cascata	ความเข้มของ waterfall
+Interrotto	หยุด
+Inverti ruoli	สลับบทบาท
+Invia	ส่ง
+Invio ai programmi di log spento: si accende in Impostazioni › REGISTRO DEI QSO.	การส่งไปยังโปรแกรมบันทึกปิดอยู่: เปิดได้ที่ การตั้งค่า › บันทึก QSO
+Invio CW (testo delle macro dal client)	การส่ง CW (ข้อความแมโครจากไคลเอนต์)
+IP pubblico non verificabile dai servizi esterni	ตรวจ IP สาธารณะผ่านบริการภายนอกไม่ได้
+IP pubblico visto da internet: 	ตรวจ IP สาธารณะผ่านบริการภายนอกไม่ได้ 
+IP server	IP สาธารณะที่เห็นจากอินเทอร์เน็ต:
+IP-TRX-CTRL abbinamento	การจับคู่ IP-TRX-CTRL
+IP-TRX-CTRL abbinamento client	การจับคู่ไคลเอนต์ IP-TRX-CTRL
+IP-TRX-CTRL azzurra	IP-TRX-CTRL ฟ้าอ่อน
+IP-TRX-CTRL pagina web	หน้าเว็บ IP-TRX-CTRL
+IP-TRX-CTRL · prima configurazione	IP-TRX-CTRL · การตั้งค่าครั้งแรก
+IP-TRX-CTRL · protezione ROS	IP-TRX-CTRL · การป้องกัน SWR
+IP-TRX-CTRL · versioni	IP-TRX-CTRL · เวอร์ชัน
+IP-TRX-CTRL – GUIDA RAPIDA	IP-TRX-CTRL – คู่มือย่อ
+IP-TRX-CTRL.app è in una cartella in cui non puoi scrivere (o è ancora dentro il .dmg): spostalo in Applicazioni	IP-TRX-CTRL.app อยู่ในโฟลเดอร์ที่คุณเขียนไม่ได้ (หรือยังอยู่ในไฟล์ .dmg): ย้ายไปที่ Applications
+IPv4 sì (	IPv4 ใช่ (
+IPv6 solo locale (	IPv6 เฉพาะภายใน (
+IPv6 sì (	IPv6 ใช่ (
+Jitter buffer (pre-riempimento): 	บัฟเฟอร์ jitter (เติมล่วงหน้า): 
+KEYER (solo client)\nSSB: F1..F8 trasmettono messaggi WAV (pulsante «File WAV…»). Filtro, compressore e volume come in WavPTT.\nCW: F1..F8 trasmettono testi in CW con il keyer interno della radio (pulsante «Macro…»).\nVariabili: {MYCALL} {CALL} {NR} {RST}. Ctrl+Alt+F1..F8 funzionano anche da altri programmi. Esc interrompe.	คีย์ (เฉพาะไคลเอนต์)\nSSB: F1..F8 ส่งข้อความ WAV (ปุ่ม «ไฟล์ WAV…») ฟิลเตอร์ คอมเพรสเซอร์ และระดับเสียงเหมือนใน WavPTT\nCW: F1..F8 ส่งข้อความ CW ด้วยคีย์เยอร์ในตัวของวิทยุ (ปุ่ม «แมโคร…»)\nตัวแปร: {MYCALL} {CALL} {NR} {RST} Ctrl+Alt+F1..F8 ใช้ได้จากโปรแกรมอื่นด้วย Esc หยุด
+keyer della radio via CAT	คีย์เยอร์ของวิทยุผ่าน CAT
+l'altro PC chiede di tornare a TCP	คอมพิวเตอร์อีกเครื่องขอกลับไปใช้ TCP
+L'altro PC ha una versione più vecchia	คอมพิวเตอร์อีกเครื่องมีเวอร์ชันเก่ากว่า
+l'altro PC riceve su UDP	คอมพิวเตอร์อีกเครื่องรับทาง UDP
+l'operatore si è scollegato: il primo che si ricollega trasmette	ผู้ใช้ตัดการเชื่อมต่อแล้ว: ผู้ที่เชื่อมต่อกลับมาก่อนจะได้ส่ง
+l'UPnP l'ha dato un altro apparecchio della rete (	UPnP มาจากอุปกรณ์อื่นในเครือข่าย (
+la cartella del programma (	โฟลเดอร์ของโปรแกรม (
+La chiave del server «	กุญแจของเซิร์ฟเวอร์ «
+la frequenza del VFO B	ความถี่ของ VFO B
+la porta CW coincide con quella del CAT (aperta da rigctld): il CW viene inviato via CAT; scegli la seconda porta seriale della radio o un adattatore	พอร์ต CW เป็นพอร์ตเดียวกับ CAT (rigctld เปิดอยู่): จะส่ง CW ผ่าน CAT; เลือกพอร์ตอนุกรมอีกพอร์ตของวิทยุหรืออะแดปเตอร์
+la radio accetta il collegamento, accesso in corso…	วิทยุรับการเชื่อมต่อ กำลังเข้าสู่ระบบ…
+la radio concede CI-V e audio, apertura dei flussi…	วิทยุให้ CI-V และเสียง กำลังเปิดสตรีม…
+la radio ha chiuso i flussi di CI-V e audio	วิทยุปิดสตรีม CI-V และเสียงแล้ว
+la radio ha chiuso il collegamento	วิทยุปิดการเชื่อมต่อแล้ว
+la radio ha chiuso la sessione: mi ricollego	วิทยุปิดเซสชัน: กำลังเชื่อมต่อใหม่
+la radio ha rifiutato il rinnovo dell'accesso: mi ricollego	วิทยุปฏิเสธการเข้าสู่ระบบใหม่: กำลังเชื่อมต่อใหม่
+la radio ha tolto CI-V e audio (un altro programma?): mi ricollego	วิทยุถอน CI-V และเสียง (โปรแกรมอื่น?): กำลังเชื่อมต่อใหม่
+La radio non accetta testo CW via CAT (send_morse)	วิทยุไม่รับข้อความ CW ผ่าน CAT (send_morse)
+La radio non risponde su nessuna porta: controlla cavo, alimentazione e impostazioni CI-V/CAT.	วิทยุไม่ตอบในพอร์ตใดเลย: ตรวจสาย ไฟเลี้ยง และการตั้งค่า CI-V/CAT
+la radio rifiuta il collegamento: un altro programma (ARCP-890, wfview…) è già collegato, o KNS è spento nel menu	วิทยุปฏิเสธการเชื่อมต่อ: มีโปรแกรมอื่น (ARCP-890, wfview…) เชื่อมต่ออยู่แล้ว หรือปิด KNS ในเมนู
+la radio risponde ma non dà l'identificativo	วิทยุตอบแต่ไม่แจ้ง ID
+la radio risponde, accesso in corso…	วิทยุตอบ กำลังเข้าสู่ระบบ…
+la radio risponde, identificativo 	วิทยุตอบ ID 
+La radio è collegata in rete (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705…; Kenwood TS-890S): niente cavi USB al PC	วิทยุต่อกับเครือข่าย (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705…; Kenwood TS-890S): ไม่ต้องใช้สาย USB ต่อคอมพิวเตอร์
+la radio è in uso da 	วิทยุถูกใช้โดย 
+La rete di Windows è impostata come «Pubblica»: Windows blocca le risposte del router. Impostazioni › Rete e Internet › proprietà della rete › scegli «Privata», poi riavvia il programma.	เครือข่าย Windows ตั้งเป็น «สาธารณะ»: Windows บล็อกการตอบกลับของเราเตอร์ การตั้งค่า › เครือข่ายและอินเทอร์เน็ต › คุณสมบัติเครือข่าย › เลือก «ส่วนตัว» แล้วเริ่มโปรแกรมใหม่
+LAN Icom	Icom LAN
+Larghezza	ความกว้าง
+Lascia bloccata	อนุญาตที่ถูกบล็อก
+Latenza	การหน่วง
+Le impostazioni valgono sul server (è lui che misura il ROS e blocca la trasmissione): vengono mandate al server al salvataggio.	การตั้งค่ามีผลที่เซิร์ฟเวอร์ (เซิร์ฟเวอร์วัด SWR และบล็อกการส่ง): จะส่งไปยังเซิร์ฟเวอร์เมื่อบันทึก
+Le impostazioni valgono sul server. Per cambiarle da qui collega il client a un server 0.2.4 o successivo con la radio in funzione.	การตั้งค่ามีผลที่เซิร์ฟเวอร์ หากต้องการเปลี่ยนจากที่นี่ ให้เชื่อมต่อไคลเอนต์กับเซิร์ฟเวอร์ 0.2.4 ขึ้นไปขณะเปิดวิทยุ
+Le memorie del server le cambia solo un client che può trasmettere (	หน่วยความจำของเซิร์ฟเวอร์เปลี่ยนได้เฉพาะไคลเอนต์ที่ได้รับอนุญาตให้ส่ง (
+Le parti nuove si possono nascondere per tenere la finestra più piccola.	ซ่อนส่วนใหม่ได้เพื่อให้หน้าต่างเล็กลง
+Leggi dalla radio	อ่านจากวิทยุ
+Leggo l'elenco delle radio da Hamlib…	อ่านรายการวิทยุจาก Hamlib…
+libX11 non disponibile: 	libX11 ใช้ไม่ได้: 
+Linux / Raspberry: il programma crea da solo due cavi (IP-TRX-CTRL RX e TX) con pactl.	Linux / Raspberry: โปรแกรมสร้างสายสองเส้น (IP-TRX-CTRL RX และ TX) เองด้วย pactl
+Livello	ระดับ
+Livello audio ricevuto dal client	ระดับเสียงที่รับจากไคลเอนต์
+Livello audio ricevuto dal server	ระดับเสียงที่รับจากเซิร์ฟเวอร์
+Livello audio ricevuto dalla radio	ระดับเสียงที่รับจากวิทยุ
+Livello Hamlib per il guadagno TX (es. MICGAIN)	ระดับ Hamlib สำหรับเกน TX (เช่น MICGAIN)
+lo split	split
+Locatore	โลเคเตอร์
+Macro CW (F1 – F8)	แมโคร CW (F1 – F8)
+Manda ogni QSO ai programmi di log con il protocollo UDP di WSJT-X (GridTracker, JTAlert, Log4OM, N1MM…)	ส่งทุก QSO ไปยังโปรแกรมบันทึกด้วยโปรโตคอล UDP ของ WSJT-X (GridTracker, JTAlert, Log4OM, N1MM…)
+manipolatore CW	คีย์ CW
+Manipolatore iambico, modo A	คีย์ iambic โหมด A
+Manipolatore iambico, modo B	คีย์ iambic โหมด B
+Memorie	หน่วยความจำ
+Memorie (di questo PC e del server)	หน่วยความจำ (ของคอมพิวเตอร์นี้และของเซิร์ฟเวอร์)
+Memorie WAV (F1 – F8)	หน่วยความจำ WAV (F1 – F8)
+messaggio di controllo 	ข้อความควบคุม 
+metodo non permesso	ไม่อนุญาตวิธีนี้
+Metodo PTT e CW	วิธี PTT และ CW
+Metti mute	ปิดเสียง
+Mi scollego da «	กำลังตัดการเชื่อมต่อ «
+Microfono (verso la radio)	ไมโครโฟน (ไปยังวิทยุ)
+Microfono non disponibile (permesso negato?)	ไมโครโฟนใช้ไม่ได้ (ถูกปฏิเสธการเข้าถึง?)
+MIDI non disponibile sul Mac: usa il modo tastiera. 	MIDI ใช้ไม่ได้บน Mac: ใช้โหมดแป้นพิมพ์ 
+minuti	นาที
+Mio IP	IP ของฉัน
+Mio IP (client)	IP ของฉัน (ไคลเอนต์)
+Mio nominativo	นามเรียกขานของฉัน
+Modello (Hamlib)	รุ่น (Hamlib)
+modello e indirizzo dell'IC-7300	รุ่นและที่อยู่ของ IC-7300
+modo	โหมด
+MODO CW\nCascata 0-2000 Hz e decodificatore sul pitch (200-1000 Hz, letto dalla radio). Clic su un segnale nella fascia\ndel pitch per spostare il pitch; clic fuori dalla fascia per aprire una finestra di decodifica in più.\nDecodifica (dalla 0.3.9): «DeepCW (rete neurale)» o «Classico». DeepCW è la rete di deepcw-engine (e04, MIT)\nriscritta in C#: ascolta 25 Hz attorno al segnale e legge anche segnali sotto il rumore; il testo esce con 2-3\nsecondi di ritardo, quando è sicuro. La «Larghezza» diventa il campo in cui la sintonia fine automatica\ncerca il segnale (±25-100 Hz). Il Classico usa soglia e velocità RX come prima.	โหมด CW\nwaterfall 0-2000 Hz และตัวถอดรหัสที่ระดับเสียง (200-1000 Hz อ่านจากวิทยุ) คลิกสัญญาณในแถบระดับ\nเสียงเพื่อย้ายระดับเสียง; คลิกนอกแถบเพื่อเปิดหน้าต่างถอดรหัสเพิ่ม\nการถอดรหัส (ตั้งแต่ 0.3.9): «DeepCW (โครงข่ายประสาท)» หรือ «คลาสสิก» DeepCW คือโครงข่ายจาก deepcw-engine (e04, MIT)\nที่เขียนใหม่ด้วย C#: ฟังรอบสัญญาณ 25 Hz และอ่านสัญญาณใต้สัญญาณรบกวนได้; ข้อความจะมาหลัง 2-3\nวินาที เมื่อมั่นใจแล้ว «ความกว้าง» กลายเป็นบริเวณที่การจูนละเอียดอัตโนมัติ\nค้นหาสัญญาณ (±25-100 Hz) แบบคลาสสิกใช้เกณฑ์และความเร็ว RX เหมือนเดิม
+MODO CW: FILTRO E CASCATA\nEntrando in CW il programma chiede alla radio il filtro largo (3000 Hz di serie, scelta 1200-3600 Hz) così la\ncascata mostra tutta la banda 0-2000 Hz; togli «Filtro largo» per tornare al filtro stretto. Il cursore\n«Intensità» abbassa il colore del rumore e fa risaltare i segnali; dalla 0.3.9, come in SkyRoof di VE3NEA, ci\nsono anche «Contrasto» e «Colori» (le tavolozze di SkyRoof, valide anche per il panadapter), ogni riga è riferita\nal suo rumore e i segnali stretti non spariscono quando la cascata è bassa. Dalla 0.2.5 la cascata scorre 3 volte più\nveloce (una colonna ogni 21 ms circa, circa 14 secondi visibili). A destra lo scostamento dal pitch (000 sul\npitch), a sinistra la QRG reale dei segnali; col mouse sulla cascata si legge la QRG precisa del punto.	โหมด CW: ฟิลเตอร์และ WATERFALL\nเมื่อเปลี่ยนเป็น CW โปรแกรมจะขอฟิลเตอร์กว้างจากวิทยุ (ค่าเริ่มต้น 3000 Hz เลือกได้ 1200-3600 Hz) เพื่อให้\nwaterfall แสดงทั้งแถบ 0-2000 Hz; ยกเลิก «ฟิลเตอร์กว้าง» เพื่อกลับไปใช้ฟิลเตอร์แคบ แถบเลื่อน\n«ความเข้ม» ลดสีของสัญญาณรบกวนและทำให้สัญญาณเด่นขึ้น; ตั้งแต่ 0.3.9 เหมือน SkyRoof ของ VE3NEA มี\n«คอนทราสต์» และ «สี» ด้วย (จานสี SkyRoof ใช้กับ panadapter ด้วย) แต่ละบรรทัดแสดงเทียบกับ\nสัญญาณรบกวนของตัวเอง และสัญญาณแคบไม่หายไปเมื่อ waterfall ต่ำ ตั้งแต่ 0.2.5 waterfall เลื่อนเร็วขึ้น 3\nเท่า (ประมาณหนึ่งคอลัมน์ทุก 21 ms เห็นได้ประมาณ 14 วินาที) ด้านขวาคือค่าเบี่ยงจากระดับเสียง (000 ที่\nระดับเสียง) ด้านซ้ายคือความถี่จริงของสัญญาณ; วางเมาส์บน waterfall เพื่ออ่านความถี่ที่แน่นอนของจุดนั้น
+Mute / inibizione: 	ปิดเสียง / บล็อก: 
+Mute / inibizione: —	ปิดเสียง / บล็อก: —
+Mute dell'ingresso audio del server tolto in automatico.	ยกเลิกการปิดเสียงอินพุตเสียงของเซิร์ฟเวอร์อัตโนมัติแล้ว
+Mute dell'uscita audio del server tolto in automatico.	ยกเลิกการปิดเสียงเอาต์พุตเสียงของเซิร์ฟเวอร์อัตโนมัติแล้ว
+Nel menu della radio: Set › Network › Network Control ON, e un utente in Network User1 (nome e password, al massimo 16 caratteri; IC-705: anche Wi-Fi o rete LAN attiva e collegata). Il programma parla con la radio come RS-BA1, wfview e Hamlib: tre porte UDP (controllo 50001, poi CI-V e audio sulle porte che la radio assegna), audio LPCM 16 bit a 48 kHz ricampionato a 8 kHz. Radio previste: IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705, IC-905. Lascia il modello su «Automatico»: il programma riconosce da solo la radio (dal nome con cui si presenta in rete e dall'identificativo che dà al comando CI-V 19 00) e trova l'indirizzo CI-V che risponde, anche se cambiato nel menu. Kenwood TS-890S: menu KNS acceso con un utente (fino a 32 caratteri), porta 60000; il programma accede con KNS (CAT su TCP 60000, audio VoIP RTP a 16 kHz su UDP 60001) e nel menu della radio l'ingresso audio di trasmissione va messo su LAN. Da fuori casa: VPN (Tailscale, WireGuard) verso la rete della radio, oppure le porte aperte sul router (Icom UDP 50001-50003, Kenwood TCP 60000 e UDP 60001).	ในเมนูวิทยุ: Set › Network › Network Control ON และผู้ใช้หนึ่งรายใน Network User1 (ชื่อและรหัสผ่าน ไม่เกิน 16 ตัวอักษร; IC-705: ต้องเปิดและเชื่อมต่อ Wi-Fi หรือ LAN ด้วย) โปรแกรมคุยกับวิทยุแบบเดียวกับ RS-BA1, wfview และ Hamlib: พอร์ต UDP สามพอร์ต (ควบคุม 50001 แล้ว CI-V และเสียงที่พอร์ตที่วิทยุกำหนด) เสียง LPCM 16 บิตที่ 48 kHz แปลงเป็น 8 kHz วิทยุที่รองรับ: IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705, IC-905 ปล่อยรุ่นเป็น «อัตโนมัติ»: โปรแกรมจะรู้จำวิทยุเอง (จากชื่อที่แสดงบนเครือข่ายและ ID ที่ตอบคำสั่ง CI-V 19 00) และหาที่อยู่ CI-V ที่ตอบ แม้จะเปลี่ยนในเมนูแล้ว Kenwood TS-890S: เปิดเมนู KNS พร้อมผู้ใช้หนึ่งราย (ไม่เกิน 32 ตัวอักษร) พอร์ต 60000; โปรแกรมเข้าสู่ระบบด้วย KNS (CAT ทาง TCP 60000 เสียง VoIP RTP ที่ 16 kHz ทาง UDP 60001) และในเมนูวิทยุต้องตั้งอินพุตเสียงส่งเป็น LAN นอกบ้าน: VPN (Tailscale, WireGuard) ไปยังเครือข่ายของวิทยุ หรือเปิดพอร์ตในเราเตอร์ (Icom UDP 50001-50003, Kenwood TCP 60000 และ UDP 60001)
+Nel programma digitale scegli la radio «TCI Client» (JTDX: Impostazioni › Radio › TCI) con indirizzo 127.0.0.1 e questa porta (di serie 40001): frequenza, modo, split e PTT passano alla radio, l'audio ricevuto arriva al programma e quello che trasmette va alla radio, come per una radio SDR con TCI. Il server ascolta solo su questo PC. Stato: 	ในโปรแกรมดิจิทัลเลือกวิทยุ «TCI Client» (JTDX: Settings › Radio › TCI) ที่อยู่ 127.0.0.1 และพอร์ตนี้ (ค่าเริ่มต้น 40001): ความถี่ โหมด split และ PTT ไปยังวิทยุ เสียงที่รับมาถึงโปรแกรม และสิ่งที่โปรแกรมส่งจะไปยังวิทยุ เหมือนวิทยุ SDR ที่มี TCI เซิร์ฟเวอร์รอฟังเฉพาะบนคอมพิวเตอร์นี้ สถานะ: 
+Nero	ดำ
+nero	ดำ
+nessun abbinamento	ไม่มีการจับคู่
+nessun altro router UPnP: non uso l'apparecchio 	ไม่มีเราเตอร์ UPnP อื่น: ไม่ใช้อุปกรณ์นั้น 
+nessun broker	ไม่มี broker
+Nessun cavo trovato: installa BlackHole 2ch (brew install blackhole-2ch) e riavvia il programma.	ไม่พบสาย: ติดตั้ง BlackHole 2ch (brew install blackhole-2ch) แล้วเริ่มโปรแกรมใหม่
+Nessun cavo trovato: installa VB-CABLE (lo propone l'installatore) e riavvia il PC.	ไม่พบสาย: ติดตั้ง VB-CABLE (ตัวติดตั้งมีให้) แล้วเริ่มคอมพิวเตอร์ใหม่
+Nessun client abbinato.	ไม่มีไคลเอนต์ที่จับคู่
+Nessun dispositivo MIDI trovato. 	ไม่พบอุปกรณ์ MIDI 
+Nessun filtro	ไม่มีฟิลเตอร์
+nessun filtro: escono anche le porte alte	ไม่มีการกรอง: พอร์ตสูงก็ออกได้
+nessun indirizzo del server sul broker	ไม่มีที่อยู่เซิร์ฟเวอร์บน broker
+nessun indirizzo IPv6 pubblico su questo PC	คอมพิวเตอร์นี้ไม่มีที่อยู่ IPv6 สาธารณะ
+nessun pacchetto UDP da 4 s	ไม่มีแพ็กเก็ต UDP ใน 4 วินาที
+nessun server abbinato	ไม่มีเซิร์ฟเวอร์ที่จับคู่
+Nessun server abbinato.	ไม่มีเซิร์ฟเวอร์ที่จับคู่
+Nessun server ha risposto a questo codice fisso (cifre sbagliate, codice fisso disattivato o cambiato, server spento).	ไม่มีเซิร์ฟเวอร์ตอบรหัสถาวรนี้ (ตัวเลขผิด รหัสถาวรปิดหรือเปลี่ยนแล้ว เซิร์ฟเวอร์ปิดอยู่)
+Nessun server ha risposto a questo numero (cifre sbagliate, numero scaduto o broker MQTT irraggiungibili).	ไม่มีเซิร์ฟเวอร์ตอบตัวเลขนี้ (ตัวเลขผิด ตัวเลขหมดอายุ หรือเข้าถึง MQTT broker ไม่ได้)
+nessuna memoria	ไม่มีหน่วยความจำ
+Nessuna porta aperta sul router: aspetto le porte del client	ไม่มีพอร์ตเปิดในเราเตอร์: กำลังรอพอร์ตของไคลเอนต์
+Nessuna porta apribile	เปิดพอร์ตใดไม่ได้เลย
+nessuna porta per il CW: il CW viene inviato via CAT	ไม่มีพอร์ตสำหรับ CW: CW ส่งผ่าน CAT
+Nessuna porta è apribile: io mi spengo perché non riesco a funzionare.	เปิดพอร์ตใดไม่ได้เลย: ปิดโปรแกรมเพราะทำงานไม่ได้
+nessuna porta è risultata raggiungibile da internet su nessuno dei due lati	ไม่มีพอร์ตใดที่พิสูจน์ได้ว่าเข้าถึงได้จากอินเทอร์เน็ตทั้งสองฝั่ง
+nessuna risorsa libera	ไม่มีทรัพยากรว่าง
+nessuna risposta	ไม่มีการตอบกลับ
+nessuna risposta (i pacchetti vengono scartati: firewall, router senza inoltro o CGNAT)	ไม่มีการตอบกลับ (แพ็กเก็ตถูกทิ้ง: ไฟร์วอลล์ เราเตอร์ไม่ได้ฟอร์เวิร์ด หรือ CGNAT)
+Niente cambi di frequenza, modo, filtro e split durante la trasmissione	ไม่เปลี่ยนความถี่ โหมด ฟิลเตอร์ และ split ระหว่างส่ง
+Nome	ชื่อ
+nome del client	ชื่อไคลเอนต์
+nome del server	ชื่อเซิร์ฟเวอร์
+Nome sul tasto	ชื่อปุ่ม
+nome utente (da 1 a 32 caratteri) e password (al massimo 32) dell'utente KNS della radio	ชื่อผู้ใช้ (1 ถึง 32 ตัวอักษร) และรหัสผ่าน (ไม่เกิน 32) ของผู้ใช้ KNS ของวิทยุ
+Nome utente e password della radio: al massimo 	ชื่อผู้ใช้และรหัสผ่านของวิทยุ: ไม่เกิน 
+nome utente e password della radio: al massimo 16 caratteri (come nel menu Network User della radio)	ชื่อผู้ใช้และรหัสผ่านของวิทยุ: ไม่เกิน 16 ตัวอักษร (ตามเมนูวิทยุ Network User)
+nome utente o password della radio sbagliati	ชื่อผู้ใช้หรือรหัสผ่านของวิทยุไม่ถูกต้อง
+nome utente o password KNS sbagliati (provati amministratore e utente): controlla il menu KNS della radio	ชื่อผู้ใช้หรือรหัสผ่าน KNS ไม่ถูกต้อง (ลองทั้งผู้ดูแลและผู้ใช้แล้ว): ตรวจเมนู KNS ของวิทยุ
+Nominativo	นามเรียกขาน
+nominativo	นามเรียกขาน
+non autorizzato (PCP disattivato o vietato per questo PC nel router)	ไม่ได้รับอนุญาต (PCP ปิดหรือถูกห้ามสำหรับคอมพิวเตอร์นี้ในเราเตอร์)
+non avviata: 	ไม่ได้เริ่ม: 
+Non c'è ancora un abbinamento da esportare.	ยังไม่มีการจับคู่ให้ส่งออก
+Non collegato al server	ไม่ได้เชื่อมต่อกับเซิร์ฟเวอร์
+non configurata	ยังไม่ได้ตั้งค่า
+non disponibile su Windows 32 bit	ใช้ไม่ได้บน Windows 32 บิต
+Non disponibile su Windows 32 bit.	ใช้ไม่ได้บน Windows 32 บิต
+non disponibile: 	ใช้ไม่ได้: 
+Non disponibili nella versione per Windows 32 bit.	ใช้ไม่ได้ในเวอร์ชันสำหรับ Windows 32 บิต
+non il router che porta a internet: le porte aperte lì non arrivano da fuori.\nAttiva l'UPnP sul router principale (di solito 192.168.1.1 o 192.168.0.1) e, se puoi, spegnilo sull'altro apparecchio. Oppure scegli due porte in Impostazioni › PORTE APERTE SUL ROUTER e inoltrale a mano verso questo PC.	ไม่ใช่เราเตอร์ที่ออกอินเทอร์เน็ต: พอร์ตที่เปิดที่นั่นไม่ให้เข้าจากภายนอก\nเปิด UPnP ที่เราเตอร์หลัก (ปกติคือ 192.168.1.1 หรือ 192.168.0.1) และถ้าทำได้ให้ปิดที่อุปกรณ์อีกตัว หรือเลือกสองพอร์ตใน การตั้งค่า › พอร์ตที่เปิดในเราเตอร์ แล้วฟอร์เวิร์ดเองมายังคอมพิวเตอร์นี้
+NON raggiungibile	เข้าถึงไม่ได้
+Non riesco a preparare l'abbinamento: il motivo è nell'ultima riga del registro qui sotto. Poi premi Riprova.	เตรียมการจับคู่ไม่ได้: สาเหตุอยู่ในบรรทัดสุดท้ายของบันทึกด้านล่าง จากนั้นกด ลองใหม่
+Non riesco a salvare: 	บันทึกไม่ได้: 
+Non riesco a salvarla: 	บันทึกไม่ได้: 
+Non riesco a salvarlo: 	บันทึกไม่ได้: 
+Non riesco a scrivere il registro: 	เขียนสมุดบันทึกไม่ได้: 
+non risponde	ไม่ตอบ
+non sono compatibili. Aggiorna tutti e due i PC alla stessa versione.	เข้ากันไม่ได้ อัปเดตทั้งสองเครื่องเป็นเวอร์ชันเดียวกัน
+non verificabile	ตรวจไม่ได้
+non verificabile (portquiz.net non risponde)	ตรวจไม่ได้ (portquiz.net ไม่ตอบ)
+non verificabile (servizi esterni non disponibili): la considero buona	ตรวจไม่ได้ (บริการภายนอกใช้ไม่ได้): ถือว่าปกติ
+Notch automatico (ANF)	notch อัตโนมัติ (ANF)
+Notch automatico (Hamlib ANF)	notch อัตโนมัติ (Hamlib ANF)
+Note	บันทึกสั้น
+Note (	บันทึกสั้น (
+Notte	กลางคืน
+notte	กลางคืน
+NOVITÀ DELLA 0.3.9\n- Decodifica CW con la rete neurale DeepCW (scheda CW › «Decodifica»), cascata in stile SkyRoof con «Contrasto»\n  e «Colori»: vedi MODO CW più sotto.\n- Meno RAM: l'eseguibile non è più compresso (26-40 MB in meno mentre il programma è aperto).\n- Ricerca del router (UPnP): il programma chiede prima al router se risponde e solo dopo usa Open.NAT; prima\n  la ricerca poteva occupare fino a tre core per 30 secondi ogni minuto e mezzo.\n- Linux: niente giri a vuoto se la scheda audio USB si stacca.	ใหม่ใน 0.3.9\n- ถอดรหัส CW ด้วยโครงข่ายประสาท DeepCW (แท็บ CW › «การถอดรหัส») waterfall สไตล์ SkyRoof พร้อม «คอนทราสต์»\n  และ «สี»: ดูโหมด CW ด้านล่าง\n- ใช้ RAM น้อยลง: ไฟล์โปรแกรมไม่ถูกบีบอัดอีกต่อไป (ลดลง 26-40 MB ขณะเปิดโปรแกรม)\n- การค้นหาเราเตอร์ (UPnP): โปรแกรมถามก่อนว่าเราเตอร์ตอบหรือไม่ แล้วจึงใช้ Open.NAT; ก่อนหน้านี้\n  การค้นหาอาจใช้ถึงสามคอร์นาน 30 วินาทีทุกหนึ่งนาทีครึ่ง\n- Linux: ไม่มีลูปว่างเมื่อถอดการ์ดเสียง USB
+NOVITÀ DELLA 0.4.0\n- .NET 10: .NET 8 non riceve più correzioni di sicurezza dal 10 novembre 2026 (Windows 7 resta su .NET 6).\n- Aggiornamenti firmati: l'aggiornamento automatico installa solo versioni firmate dall'autore (SHA256SUMS\n  firmato); un file sostituito su GitHub o una versione senza firma non si installano da soli.\n- Flatpak per Linux (x86_64 e ARM64) con Hamlib e i cavi audio virtuali; Homebrew sui Mac; winget su Windows.\n- Audio Opus con meno memoria temporanea (Concentus 2.2).	ใหม่ใน 0.4.0\n- .NET 10: .NET 8 ไม่ได้รับการแก้ไขความปลอดภัยตั้งแต่ 10 พฤศจิกายน 2026 (Windows 7 ยังใช้ .NET 6)\n- การอัปเดตที่มีลายเซ็น: การอัปเดตอัตโนมัติติดตั้งเฉพาะเวอร์ชันที่ผู้พัฒนาลงนาม (SHA256SUMS\n  ที่ลงนาม); ไฟล์ที่ถูกแทนที่บน GitHub หรือเวอร์ชันที่ไม่มีลายเซ็นจะไม่ติดตั้งเอง\n- Flatpak สำหรับ Linux (x86_64 และ ARM64) พร้อม Hamlib และสายเสียงเสมือน; Homebrew บน Mac; winget บน Windows\n- เสียง Opus ใช้หน่วยความจำชั่วคราวน้อยลง (Concentus 2.2)
+NR neurale	NR โครงข่ายประสาท
+NR neurale spento: 	ปิด NR โครงข่ายประสาท: 
+Numero	ตัวเลข
+Numero di abbinamento (10 cifre) mostrato dal server, o codice fisso del server (12 cifre)	ตัวเลขจับคู่ (10 หลัก) ที่เซิร์ฟเวอร์แสดง หรือรหัสถาวรของเซิร์ฟเวอร์ (12 หลัก)
+Numero di abbinamento da dettare al client (10 minuti, una sola volta)	ตัวเลขจับคู่สำหรับอ่านให้ไคลเอนต์ฟัง (10 นาที ครั้งเดียว)
+Numero non valido: servono 	ตัวเลขไม่ถูกต้อง: ต้องมี 
+numero temporaneo	ตัวเลขชั่วคราว
+nuova	ใหม่
+Nuova QRG (Hz)	ความถี่ใหม่ (Hz)
+Ogni QSO va anche a 	ทุก QSO ไปที่ 
+Operatore alla radio (	มีผู้ใช้อยู่ที่วิทยุ (
+pacat/parec non disponibili: 	pacat/parec ใช้ไม่ได้: 
+Pacchetti persi	แพ็กเก็ตที่หาย
+PACCHETTO	แพ็กเก็ต
+pactl non disponibile (installa pulseaudio-utils o pipewire-pulse)	pactl ใช้ไม่ได้ (ติดตั้ง pulseaudio-utils หรือ pipewire-pulse)
+pagina non trovata	ไม่พบหน้า
+pagina web	หน้าเว็บ
+pagina web da 	หน้าเว็บจาก 
+Panadapter dallo scopio della radio (comandi CI-V 27 10 e 27 11 sul flusso di rete)	panadapter จากหน้าจอวิทยุ (คำสั่ง CI-V 27 10 และ 27 11 ผ่านสตรีมเครือข่าย)
+PANADAPTER DELLA RADIO	PANADAPTER ของวิทยุ
+PANADAPTER DELLA RADIO (dalla 0.3.0)\nLo spettro della radio, a scelta: sul server Impostazioni › Panadapter (spento all'installazione), su ogni PC\nImpostazioni › Finestra principale. SDR con CAT via TCI: flusso IQ, niente altro da impostare. Icom con scopio:\nuna porta CI-V che Hamlib non usa (per esempio la seconda porta USB impostata come CI-V), velocità e indirizzo\nCI-V della radio. Clic sullo spettro = sintonia lì, rotella = un passo. Funzione nuova: se resta in attesa dei\ndati, la riga di stato e sessioni.log (righe PANADAPTER) dicono cosa manca.\nFonti: Icom CI-V Reference Guide IC-9700 e IC-7300MK2 (comandi 27 00, 27 10, 27 11)\n  https://www.icomfrance.com/uploads/files/produit/not-IC-9700_ENG_CI-V_1-en.pdf\n  https://icomuk.co.uk/files/icom/PDF/productAdditionalFile/IC-7300MK2_ENG_CI-V_0.pdf\n  Libreria TCI github.com/ftl/tci (iq_start, iq_samplerate, dds, rx_nr_enable, rx_nb_enable, rx_anf_enable, sql_enable)\n  https://pkg.go.dev/github.com/ftl/tci/client\n  Manuale di rigctl (funzioni NR, NB, ANF, COMP; livelli ATT, PREAMP, AGC, SQL, ALC)\n  https://hamlib.sourceforge.net/html/rigctl.1.html	PANADAPTER ของวิทยุ (ตั้งแต่ 0.3.0)\nสเปกตรัมของวิทยุ ไม่บังคับ: บนเซิร์ฟเวอร์ การตั้งค่า › Panadapter (ปิดไว้ตอนติดตั้ง) บนแต่ละคอมพิวเตอร์\nการตั้งค่า › หน้าต่างหลัก SDR ที่ใช้ CAT ผ่าน TCI: สตรีม IQ ไม่ต้องตั้งค่าอื่น Icom ที่มีหน้าจอ:\nพอร์ต CI-V ที่ Hamlib ไม่ได้ใช้ (เช่นพอร์ต USB ที่สองที่ตั้งเป็น CI-V) ความเร็วและที่อยู่ CI-V\nของวิทยุ คลิกบนสเปกตรัม = จูนไปที่นั่น ล้อ = หนึ่งขั้น ใหม่: หากยังรอ\nข้อมูลอยู่ บรรทัดสถานะและ sessioni.log (บรรทัด PANADAPTER) จะบอกว่าขาดอะไร\nแหล่งที่มา: Icom CI-V Reference Guide IC-9700 และ IC-7300MK2 (คำสั่ง 27 00, 27 10, 27 11)\n  https://www.icomfrance.com/uploads/files/produit/not-IC-9700_ENG_CI-V_1-en.pdf\n  https://icomuk.co.uk/files/icom/PDF/productAdditionalFile/IC-7300MK2_ENG_CI-V_0.pdf\n  ไลบรารี TCI github.com/ftl/tci (iq_start, iq_samplerate, dds, rx_nr_enable, rx_nb_enable, rx_anf_enable, sql_enable)\n  https://pkg.go.dev/github.com/ftl/tci/client\n  คู่มือ rigctl (ฟังก์ชัน NR, NB, ANF, COMP; ระดับ ATT, PREAMP, AGC, SQL, ALC)\n  https://hamlib.sourceforge.net/html/rigctl.1.html
+Panadapter della radio (se il server lo fornisce)	panadapter ของวิทยุ (หากเซิร์ฟเวอร์มีให้)
+PANADAPTER DELLA RADIO (SERVER)	PANADAPTER ของวิทยุ (เซิร์ฟเวอร์)
+Panadapter della radio per i client e per questa finestra	panadapter ของวิทยุสำหรับไคลเอนต์และหน้าต่างนี้
+Passo di sintonia	ขั้นการจูน
+PEDALE PTT E TASTO CW (CLIENT)	แป้นเหยียบ PTT และคีย์ CW (ไคลเอนต์)
+PEDALE PTT E TASTO CW (client)\nImpostazioni › «Pedale PTT e tasto CW». Collega un pedale tra RTS e CTS e un tasto verticale tra DTR e DSR di una\nporta seriale (anche adattatore USB): il programma alza RTS e DTR e legge CTS/DSR/DCD ogni millisecondo.\nIl tasto viene ripetuto sul server con un ritardo fisso (250 ms di serie) che assorbe i ritardi di internet.\nVa bene anche la porta virtuale di un altro programma: su Windows una coppia com0com (RTS→CTS, DTR→DSR).	แป้นเหยียบ PTT และคีย์ CW (ไคลเอนต์)\nการตั้งค่า › «แป้นเหยียบ PTT และคีย์ CW» ต่อแป้นเหยียบระหว่าง RTS กับ CTS และคีย์ตรงระหว่าง DTR กับ DSR บน\nพอร์ตอนุกรม (อะแดปเตอร์ USB ก็ได้): โปรแกรมตั้ง RTS และ DTR และอ่าน CTS/DSR/DCD ทุกมิลลิวินาที\nการเคาะจะเล่นซ้ำบนเซิร์ฟเวอร์ด้วยการหน่วงคงที่ (ค่าเริ่มต้น 250 ms) เพื่อดูดซับความหน่วงของอินเทอร์เน็ต\nพอร์ตเสมือนของโปรแกรมอื่นก็ใช้ได้: บน Windows คู่ com0com (RTS→CTS, DTR→DSR)
+Per 20 giri il server e il client si sono scambiati sul broker MQTT le porte aperte con UPnP e hanno provato a collegarsi in tutti e due i versi, senza riuscirci.	ตลอด 20 รอบ เซิร์ฟเวอร์และไคลเอนต์แลกเปลี่ยนพอร์ตที่เปิดด้วย UPnP ผ่าน MQTT broker และลองเชื่อมต่อทั้งสองทิศทางแต่ไม่สำเร็จ
+Per invertire i ruoli i due programmi devono essere collegati.	การสลับบทบาทต้องให้ทั้งสองโปรแกรมเชื่อมต่อกันอยู่
+Per mandare una nota il client dev'essere collegato al server.	การส่งบันทึกสั้นต้องให้ไคลเอนต์เชื่อมต่อกับเซิร์ฟเวอร์
+per questo sistema non c'è un pacchetto che si aggiorna da solo	ระบบนี้ไม่มีแพ็กเกจที่อัปเดตเองได้
+Per usare il programma serve la dichiarazione d'uso radioamatoriale.	การใช้โปรแกรมต้องยืนยันการใช้งานวิทยุสมัครเล่น
+Percorso del programma non disponibile.	ไม่มีพาธของโปรแกรม
+Percorso di rigctld	พาธของ rigctld
+Percorso di rigctld (vuoto = automatico)	พาธของ rigctld (ว่าง = อัตโนมัติ)
+perforazione non riuscita dopo 	hole punching ล้มเหลวหลังจาก 
+perforazione non riuscita: l'audio resta su TCP	hole punching ล้มเหลว: เสียงยังใช้ TCP
+perforazione riuscita in 	hole punching สำเร็จที่ 
+perforazione riuscita verso 	hole punching สำเร็จไปยัง 
+PIÙ ASCOLTATORI (server, dalla 0.3.6)\nImpostazioni › Sicurezza in trasmissione (server) › «Altri client e pagine web possono collegarsi in solo ascolto»\n(attiva di serie). Mentre un operatore usa la radio, fino a 8 altri client abbinati o pagine web si collegano lo\nstesso: sentono l'audio della radio e vedono frequenza e strumenti, ma non trasmettono né cambiano nulla. In alto\ncompare «tu sei in solo ascolto: trasmette X»; sul server il riquadro dell'altro PC mostra gli ascoltatori.\nQuando l'operatore si scollega gli ascoltatori vengono scollegati e il primo che si ricollega diventa operatore.	ผู้ฟังหลายคน (เซิร์ฟเวอร์ ตั้งแต่ 0.3.6)\nการตั้งค่า › ความปลอดภัยในการส่ง (เซิร์ฟเวอร์) › «ไคลเอนต์และหน้าเว็บอื่นเชื่อมต่อแบบฟังอย่างเดียวได้»\n(เปิดเป็นค่าเริ่มต้น) ขณะที่มีผู้ใช้วิทยุอยู่ ไคลเอนต์ที่จับคู่อื่นหรือหน้าเว็บสูงสุด 8 รายยังเชื่อมต่อ\nได้: ได้ยินเสียงวิทยุและเห็นความถี่กับมิเตอร์ แต่ส่งไม่ได้และเปลี่ยนอะไรไม่ได้ ด้านบน\nจะแสดง «คุณกำลังฟังอย่างเดียว: X กำลังส่ง»; บนเซิร์ฟเวอร์ช่องของคอมพิวเตอร์อีกเครื่องจะแสดงผู้ฟัง\nเมื่อผู้ใช้ตัดการเชื่อมต่อ ผู้ฟังจะถูกตัดด้วย และผู้ที่เชื่อมต่อกลับมาก่อนจะเป็นผู้ใช้
+Play: ascolto sull'uscita audio locale, senza PTT.	เล่น: ฟังที่เอาต์พุตเสียงในเครื่อง ไม่ใช้ PTT
+Porta	พอร์ต
+porta 	พอร์ต 
+Porta al pitch (QSY)	ไปที่ระดับเสียง (QSY)
+Porta CI-V	พอร์ต CI-V
+porta CI-V non scelta	ยังไม่ได้เลือกพอร์ต CI-V
+Porta CW 	พอร์ต CW 
+porta del PC occupata	พอร์ตของคอมพิวเตอร์ไม่ว่าง
+Porta di controllo della radio non valida (di solito 50001).	พอร์ตควบคุมของวิทยุไม่ถูกต้อง (ปกติคือ 50001)
+Porta HTTPS	พอร์ต HTTPS
+porta nuova del server	พอร์ตใหม่สำหรับเซิร์ฟเวอร์
+porta nuova in rete locale	พอร์ตใหม่ในเครือข่ายภายใน
+Porta PTT 	พอร์ต PTT 
+Porta seriale	พอร์ตอนุกรม
+Porta seriale 	พอร์ตอนุกรม 
+Porta seriale del client letta come ingresso: un pedale tra RTS e CTS, un tasto verticale tra DTR e DSR. Va bene anche la porta virtuale di un altro programma (su Windows una coppia com0com).	พอร์ตอนุกรมของไคลเอนต์ถูกอ่านเป็นอินพุต: แป้นเหยียบระหว่าง RTS กับ CTS คีย์ตรงระหว่าง DTR กับ DSR พอร์ตเสมือนของโปรแกรมอื่นก็ใช้ได้ (บน Windows คู่ com0com)
+Porta seriale per il CW	พอร์ตอนุกรมสำหรับ CW
+Porta seriale per RTS/DTR	พอร์ตอนุกรมสำหรับ RTS/DTR
+Porta seriale – DTR	พอร์ตอนุกรม – DTR
+Porta seriale – RTS	พอร์ตอนุกรม – RTS
+Porta TCI	พอร์ต TCI
+Porta UDP	พอร์ต UDP
+porta UDP 	พอร์ต UDP 
+PORTE 	พอร์ต 
+Porte 8883 e 8886: collegamento cifrato (TLS) con il certificato verificato; se non riesce il programma usa la 1883 da solo. I messaggi sono comunque cifrati con la chiave dell'abbinamento. Di serie: 	พอร์ต 8883 และ 8886: การเชื่อมต่อเข้ารหัส (TLS) พร้อมใบรับรองที่ยืนยันแล้ว; หากไม่สำเร็จ โปรแกรมจะใช้ 1883 เอง ข้อความยังเข้ารหัสด้วยกุญแจการจับคู่อยู่ดี ค่าเริ่มต้น: 
+PORTE APERTE SUL ROUTER	พอร์ตที่เปิดในเราเตอร์
+Porte automatiche	พอร์ตอัตโนมัติ
+Porte automatiche in uso adesso (cambiano a ogni avvio)	พอร์ตอัตโนมัติที่ใช้อยู่ตอนนี้ (เปลี่ยนทุกครั้งที่เริ่ม)
+PORTE con le porte del client non sono riuscito ad aprirne due: torno alle porte casuali	พอร์ต เปิดสองพอร์ตด้วยพอร์ตของไคลเอนต์ไม่ได้: กลับไปใช้พอร์ตสุ่ม
+porte del server non pronte	พอร์ตของเซิร์ฟเวอร์ยังไม่พร้อม
+PORTE E COLLEGAMENTO\nIl server apre due porte con UPnP (controllo TCP, audio TCP+UDP) e chiede a un server esterno se sono davvero\nraggiungibili da internet; le prime due porte utili vanno sul broker MQTT. Il client le prova; se non riesce apre\nle sue porte, le verifica e le manda al server sul broker MQTT: il server si collega al client (collegamento\ninverso) oppure cambia le sue porte. Il ciclo si ripete per 20 giri; dopo il ventesimo compare «Nessuna porta è\napribile» e il client si chiude con «Exit». Attiva UPnP su almeno uno dei due router.\nRouter senza UPnP: il server usa comunque due porte locali (vanno bene con DMZ o inoltro manuale, e sempre dalla\nstessa rete locale). Se i due PC sono nella stessa casa il client prova anche l'indirizzo locale del server.\nSe le porte del server non sono raggiungibili da internet compare un avviso con le porte da inoltrare.\nA collegamento fatto l'audio prova anche UDP (STUN e perforazione del NAT); se UDP non passa resta su TCP.\nIl percorso in uso compare nella riga della rete dell'altro PC («audio UDP» o «audio TCP»).\nRETI FILTRATE (dalla 0.2.4): all'avvio il client prova quali porte escono dalla sua rete (443, 80, 8443, 8080…).\nSe la rete le filtra (aziende, alberghi, Wi-Fi pubblici) manda l'elenco al server sul broker MQTT e il server\nchiede al router proprio quelle come porte esterne, inoltrate verso porte libere del PC.\nABBINAMENTO CON IL CICLO DELLE PORTE (dalla 0.2.7): il server dice al client se le sue porte sono raggiungibili da\ninternet (e se è dietro CGNAT). Se i due PC escono con lo stesso IP pubblico il client prova prima la rete locale.\nSe il collegamento diretto non riesce partono fino a 20 giri: in ognuno il client apre una porta NUOVA (a giri\nalterni una comune come 443, 80, 8080 o una a caso), la verifica e la propone al server sul broker; il server\nprova a collegarsi a lei (collegamento inverso), poi apre anche lui una porta nuova, la verifica e la comunica;\nil client la prova subito. Nessuna porta viene provata due volte. Una porta del server raggiungibile da internet\ndiventa la sua porta di controllo. Tutto lo scambio compare riga per riga nella finestra di abbinamento.\nROUTER (dalla 0.2.8): il router si cerca prima con UPnP e solo se non risponde con NAT-PMP. Se rifiuta le porte\nil programma prova l'altro protocollo; se le rifiuta comunque usa una porta del PC (rete locale, DMZ, inoltro\nmanuale) e l'abbinamento continua con il ciclo delle porte e il collegamento inverso.\nPORTE APERTE SUL ROUTER (dalla 0.3.4): in Impostazioni si scrivono due porte, controllo (TCP) e audio\n(TCP e UDP), da inoltrare a mano sul router principale verso il PC con lo stesso numero dentro e fuori. Il server\nle usa al posto di quelle casuali; il client le propone per il collegamento inverso. Sotto c'è l'elenco delle due\nporte da aprire, con «Copia l'elenco». Se all'UPnP risponde un altro apparecchio della rete (ripetitore, nodo\nmesh, router in cascata: il suo IP esterno è nella stessa rete del PC) il programma non lo usa e lo scrive nel\nregistro; con doppio NAT o CGNAT prova una sola porta invece di 6.\nFIREWALL DI WINDOWS: l'installatore consente il programma su tutte le reti; con le versioni portatili usa\nImpostazioni › Rete e audio › «Consenti nel firewall di Windows» (serve soprattutto sul server).	พอร์ตและการเชื่อมต่อ\nเซิร์ฟเวอร์เปิดสองพอร์ตด้วย UPnP (ควบคุม TCP, เสียง TCP+UDP) และถามเซิร์ฟเวอร์ภายนอกว่าเข้าถึง\nจากอินเทอร์เน็ตได้จริงหรือไม่; สองพอร์ตแรกที่ใช้ได้จะถูกวางบน MQTT broker ไคลเอนต์ลองใช้; หากไม่สำเร็จจะเปิด\nพอร์ตของตัวเอง ตรวจสอบ และส่งไปยังเซิร์ฟเวอร์ผ่าน MQTT broker: เซิร์ฟเวอร์เชื่อมต่อไปที่ไคลเอนต์ (การเชื่อมต่อ\nย้อนกลับ) หรือเปลี่ยนพอร์ตของตัวเอง วงรอบทำซ้ำ 20 รอบ; หลังรอบที่ยี่สิบจะแสดง «เปิดพอร์ตใด\nไม่ได้เลย» และไคลเอนต์ปิดด้วย «Exit» เปิด UPnP ในเราเตอร์อย่างน้อยหนึ่งในสองตัว\nเราเตอร์ไม่มี UPnP: เซิร์ฟเวอร์ยังใช้พอร์ตภายในสองพอร์ต (ใช้ได้กับ DMZ หรือฟอร์เวิร์ดเอง และใช้ได้เสมอจาก\nเครือข่ายภายในเดียวกัน) หากทั้งสองเครื่องอยู่บ้านเดียวกัน ไคลเอนต์จะลองที่อยู่ภายในของเซิร์ฟเวอร์ด้วย\nหากพอร์ตของเซิร์ฟเวอร์เข้าถึงจากอินเทอร์เน็ตไม่ได้ จะแสดงข้อความพร้อมพอร์ตที่ต้องฟอร์เวิร์ด\nเมื่อเชื่อมต่อแล้ว เสียงจะลอง UDP ด้วย (STUN และ NAT hole punching); หาก UDP ผ่านไม่ได้จะใช้ TCP ต่อ\nเส้นทางที่ใช้ดูได้ที่บรรทัดเครือข่ายของคอมพิวเตอร์อีกเครื่อง («เสียง UDP» หรือ «เสียง TCP»)\nเครือข่ายที่ถูกกรอง (ตั้งแต่ 0.2.4): ตอนเริ่ม ไคลเอนต์ทดสอบว่าพอร์ตใดออกจากเครือข่ายของตนได้ (443, 80, 8443, 8080…)\nหากเครือข่ายกรองไว้ (บริษัท โรงแรม Wi-Fi สาธารณะ) จะส่งรายการไปยังเซิร์ฟเวอร์ผ่าน MQTT broker และเซิร์ฟเวอร์\nขอพอร์ตเหล่านั้นจากเราเตอร์เป็นพอร์ตภายนอก โดยฟอร์เวิร์ดไปยังพอร์ตว่างบนคอมพิวเตอร์\nการจับคู่พร้อมวงรอบพอร์ต (ตั้งแต่ 0.2.7): เซิร์ฟเวอร์บอกไคลเอนต์ว่าพอร์ตของตนเข้าถึงได้จาก\nอินเทอร์เน็ตหรือไม่ (และอยู่หลัง CGNAT หรือไม่) หากทั้งสองเครื่องออกด้วย IP สาธารณะเดียวกัน ไคลเอนต์จะลองเครือข่ายภายในก่อน\nหากการเชื่อมต่อโดยตรงล้มเหลว จะเริ่มสูงสุด 20 รอบ: แต่ละรอบไคลเอนต์เปิดพอร์ตใหม่ (ทุก ๆ สอง\nรอบใช้พอร์ตทั่วไปอย่าง 443, 80, 8080 หรือพอร์ตสุ่ม) ตรวจสอบ แล้วเสนอให้เซิร์ฟเวอร์ผ่าน broker; เซิร์ฟเวอร์\nลองเชื่อมต่อไปที่พอร์ตนั้น (การเชื่อมต่อย้อนกลับ) แล้วเปิดพอร์ตใหม่ของตนเอง ตรวจสอบ และประกาศ;\nไคลเอนต์ลองทันที ไม่มีพอร์ตใดถูกลองสองครั้ง พอร์ตเซิร์ฟเวอร์ที่เข้าถึงได้จากอินเทอร์เน็ต\nจะกลายเป็นพอร์ตควบคุม การแลกเปลี่ยนทั้งหมดแสดงทีละบรรทัดในหน้าต่างจับคู่\nเราเตอร์ (ตั้งแต่ 0.2.8): ค้นหาเราเตอร์ด้วย UPnP ก่อน และใช้ NAT-PMP เฉพาะเมื่อไม่ตอบ หากเราเตอร์ปฏิเสธพอร์ต\nโปรแกรมจะลองอีกโปรโตคอล; หากยังปฏิเสธ จะใช้พอร์ตบนคอมพิวเตอร์ (เครือข่ายภายใน, DMZ, ฟอร์เวิร์ด\nเอง) และการจับคู่ดำเนินต่อด้วยวงรอบพอร์ตและการเชื่อมต่อย้อนกลับ\nพอร์ตที่เปิดในเราเตอร์ (ตั้งแต่ 0.3.4): ในการตั้งค่าให้พิมพ์สองพอร์ต ควบคุม (TCP) และเสียง\n(TCP และ UDP) ซึ่งฟอร์เวิร์ดเองในเราเตอร์หลักมายังคอมพิวเตอร์ด้วยหมายเลขเดียวกันทั้งในและนอก เซิร์ฟเวอร์\nใช้แทนพอร์ตสุ่ม; ไคลเอนต์เสนอสำหรับการเชื่อมต่อย้อนกลับ ด้านล่างคือรายการสอง\nพอร์ตที่ต้องเปิด พร้อม «คัดลอกรายการ» หากอุปกรณ์อื่นในเครือข่ายตอบ UPnP (รีพีทเตอร์ โหนด\nmesh เราเตอร์ต่อซ้อน: IP ภายนอกของมันอยู่ในเครือข่ายเดียวกับคอมพิวเตอร์) โปรแกรมจะไม่ใช้และเขียนไว้ใน\nบันทึก; กับ NAT ซ้อนหรือ CGNAT จะลองเพียงพอร์ตเดียวแทน 6 พอร์ต\nไฟร์วอลล์ WINDOWS: ตัวติดตั้งอนุญาตโปรแกรมในทุกเครือข่าย; สำหรับเวอร์ชันพกพาให้ใช้\nการตั้งค่า › เครือข่ายและเสียง › «อนุญาตในไฟร์วอลล์ Windows» (จำเป็นโดยเฉพาะบนเซิร์ฟเวอร์)
+PORTE ifconfig.co ha provato 	พอร์ต ifconfig.co ลองแล้ว 
+PORTE ifconfig.co non disponibile: 	พอร์ต ifconfig.co ใช้ไม่ได้: 
+PORTE ifconfig.co: risposta 	พอร์ต ifconfig.co: ตอบ 
+PORTE il client esce solo da alcune porte (	พอร์ต ไคลเอนต์ออกได้เฉพาะบางพอร์ต (
+PORTE la porta 	พอร์ต พอร์ต 
+PORTE porta esterna 	พอร์ต พอร์ตภายนอก 
+PORTE porta scelta 	พอร์ต พอร์ตที่เลือก 
+PORTE portchecker.io ha provato la porta 	พอร์ต portchecker.io ลองพอร์ตแล้ว 
+PORTE portchecker.io non disponibile: 	พอร์ต portchecker.io ใช้ไม่ได้: 
+PORTE portchecker.io: risposta 	พอร์ต portchecker.io: ตอบ 
+PORTE porte scelte dall'utente tolte: si torna alle porte automatiche	พอร์ต ลบพอร์ตที่ผู้ใช้เลือกแล้ว: กลับไปใช้พอร์ตอัตโนมัติ
+PORTE porte scelte per il client: controllo 	พอร์ต พอร์ตที่เลือกสำหรับไคลเอนต์: ควบคุม 
+PORTE prime due porte utili del server: controllo TCP 	พอร์ต สองพอร์ตแรกที่ใช้ได้ของเซิร์ฟเวอร์: ควบคุม TCP 
+Porte scelte da aprire sul router	พอร์ตที่เลือกให้เปิดในเราเตอร์
+PORTE uscita del client: 	พอร์ต ทางออกของไคลเอนต์: 
+PORTE uso le porte scelte: controllo TCP 	พอร์ต ใช้พอร์ตที่เลือก: ควบคุม TCP 
+PORTE verifica esterna TCP 	พอร์ต การตรวจ TCP ภายนอก 
+Porte, chiavi e riconnessione sono gestite in automatico.	พอร์ต กุญแจ และการเชื่อมต่อใหม่จัดการโดยอัตโนมัติ
+Potenza	กำลังส่ง
+POTENZA\nCursore da 1 a 100 W se la radio converte in watt, altrimenti da 1 a 100 %.	กำลังส่ง\nแถบเลื่อน 1 ถึง 100 W หากวิทยุแปลงเป็นวัตต์ มิฉะนั้น 1 ถึง 100 %
+Preamplificatore: ogni clic passa al valore successivo, poi spento	พรีแอมป์: แต่ละคลิกไปยังค่าถัดไป แล้วปิด
+Precedenza a chi è alla radio: dopo una trasmissione locale il client non trasmette per	ให้สิทธิ์ผู้ที่อยู่ที่วิทยุก่อน: หลังการส่งในพื้นที่ ไคลเอนต์จะไม่ส่งเป็นเวลา
+predefinito	ค่าเริ่มต้น
+Preparo il numero…	กำลังเตรียมตัวเลข…
+previsione porta: provo 32 porte da 	การทำนายพอร์ต: ลอง 32 พอร์ตเริ่มจาก 
+Prima di sbloccare controlla antenna, cavo e connettori, l'accordatore e che la frequenza sia nella banda dell'antenna.	ก่อนปลดล็อก ตรวจสายอากาศ สายนำสัญญาณและข้อต่อ จูนเนอร์สายอากาศ และว่าความถี่อยู่ในย่านของสายอากาศ
+PROBE ricevuto da 	PROBE ได้รับจาก 
+PROGRAMMI DIGITALI (CLIENT)	โปรแกรมดิจิทัล (ไคลเอนต์)
+PROGRAMMI DIGITALI (client, non su Windows 32 bit)\nImpostazioni › «Programmi digitali». Nel programma (WSJT-X, JTDX, JS8Call, fldigi…) scegli la radio Hamlib\n«NET rigctl», indirizzo 127.0.0.1:4532, PTT «CAT». Audio:\n- Windows 64 bit: VB-CABLE (lo propone l'installatore). Con un cavo il programma usa «CABLE Output» come ingresso\n  e «CABLE Input» come uscita; IP-TRX-CTRL fa il contrario e lavora in semi-duplex. Con due cavi uno per direzione.\n- macOS: BlackHole 2ch (brew install blackhole-2ch).\n- Linux / Raspberry: il programma crea da solo i cavi IPTRX_RX e IPTRX_TX con pactl. Nel programma digitale:\n  ingresso «Monitor of IP-TRX-CTRL_RX», uscita «IP-TRX-CTRL_TX».\nQuando il programma chiede il PTT, IP-TRX-CTRL trasmette con l'audio del programma invece del microfono.	โปรแกรมดิจิทัล (ไคลเอนต์ ไม่รองรับ Windows 32 บิต)\nการตั้งค่า › «โปรแกรมดิจิทัล» ในโปรแกรม (WSJT-X, JTDX, JS8Call, fldigi…) เลือกวิทยุ Hamlib\n«NET rigctl» ที่อยู่ 127.0.0.1:4532, PTT «CAT» เสียง:\n- Windows 64 บิต: VB-CABLE (ตัวติดตั้งมีให้) เมื่อใช้สายเดียว โปรแกรมใช้ «CABLE Output» เป็นอินพุต\n  และ «CABLE Input» เป็นเอาต์พุต; IP-TRX-CTRL ทำกลับกันและทำงานแบบ half duplex เมื่อใช้สองสาย ให้สายละทิศทาง\n- macOS: BlackHole 2ch (brew install blackhole-2ch)\n- Linux / Raspberry: โปรแกรมสร้างสาย IPTRX_RX และ IPTRX_TX เองด้วย pactl ในโปรแกรมดิจิทัล:\n  อินพุต «Monitor of IP-TRX-CTRL_RX» เอาต์พุต «IP-TRX-CTRL_TX»\nเมื่อโปรแกรมขอ PTT, IP-TRX-CTRL จะส่งด้วยเสียงของโปรแกรมแทนไมโครโฟน
+Programmi digitali: 	โปรแกรมดิจิทัล: 
+Programmi digitali: audio non avviato (	โปรแกรมดิจิทัล: เสียงไม่เริ่ม (
+Pronto	พร้อม
+Pronto · F1..F8 (Ctrl+Alt+F1..F8 da altri programmi), Esc interrompe · il microfono è escluso mentre parte un messaggio	พร้อม · F1..F8 (Ctrl+Alt+F1..F8 จากโปรแกรมอื่น), Esc หยุด · ปิดไมโครโฟนขณะเล่นข้อความ
+Pronto · F1..F8 mandano il testo della macro al server, che lo trasmette in CW (	พร้อม · F1..F8 ส่งข้อความแมโครไปยังเซิร์ฟเวอร์ ซึ่งจะส่งเป็น CW (
+PROTEZIONE ROS\nIl server legge il ROS (SWR) della radio mentre trasmette. Con ROS da 1.9 in su la barra del ROS lampeggia in\nrosso (avviso). Con ROS da 2.5 in su per due letture di fila (circa un secondo) il server toglie il PTT, ferma\nmessaggi WAV, CW e audio verso la radio e blocca la trasmissione; sul client (e sul server) compare una finestra.\nLa trasmissione resta bloccata finché non premi «Sblocca la trasmissione»: se hai chiuso la finestra, clic sulla\nbarra del ROS per riaprirla. Controlla antenna, cavi, accordatore e banda prima di sbloccare.\nLa protezione è attiva dall'installazione; si disattiva o si cambiano le soglie in Impostazioni › Radio (server),\nanche dal client quando è collegato. Funziona se la radio fornisce il ROS a Hamlib (livello SWR).	การป้องกัน SWR\nเซิร์ฟเวอร์อ่าน SWR ของวิทยุระหว่างส่ง เมื่อ SWR 1.9 ขึ้นไป แถบ SWR จะกะพริบ\nสีแดง (คำเตือน) เมื่อ SWR 2.5 ขึ้นไปสองครั้งติดกัน (ประมาณหนึ่งวินาที) เซิร์ฟเวอร์จะปล่อย PTT หยุด\nข้อความ WAV, CW และเสียงไปยังวิทยุ และบล็อกการส่ง; บนไคลเอนต์ (และเซิร์ฟเวอร์) จะมีหน้าต่างขึ้น\nการส่งจะถูกบล็อกจนกว่าคุณจะกด «ปลดล็อกการส่ง»: หากปิดหน้าต่างไปแล้ว ให้คลิก\nแถบ SWR เพื่อเปิดอีกครั้ง ก่อนปลดล็อก ตรวจสายอากาศ สาย จูนเนอร์ และย่าน\nการป้องกันเปิดตั้งแต่ติดตั้ง; ปิดหรือเปลี่ยนเกณฑ์ได้ใน การตั้งค่า › วิทยุ (เซิร์ฟเวอร์)\nและจากไคลเอนต์เมื่อเชื่อมต่ออยู่ ใช้ได้หากวิทยุส่ง SWR ให้ Hamlib (ระดับ SWR)
+Protezione ROS (consigliata, attiva dall'installazione)	การป้องกัน SWR (แนะนำ เปิดตั้งแต่ติดตั้ง)
+Prova	ลอง
+Provo 	ลอง 
+PTT\nPulsante «premi e tieni» o barra spaziatrice. Il server manda in trasmissione la radio con il metodo scelto:\nCAT, RTS, DTR, VOX o TCI. Per sicurezza il PTT si rilascia se il collegamento cade o la finestra perde il fuoco.\nLa spia RX/TX lampeggia di rosso quando la radio trasmette. Sotto il PTT una riga dice da quanto dura la\ntrasmissione e il tempo massimo, oppure perché la trasmissione non è permessa.	PTT\nปุ่ม «กดค้าง» หรือแป้นเว้นวรรค เซิร์ฟเวอร์จะให้วิทยุส่งด้วยวิธีที่เลือก:\nCAT, RTS, DTR, VOX หรือ TCI เพื่อความปลอดภัย PTT จะปล่อยเมื่อการเชื่อมต่อหลุดหรือหน้าต่างเสียโฟกัส\nไฟ RX/TX จะกะพริบสีแดงเมื่อวิทยุส่ง ระหว่างกด PTT จะมีบรรทัดแสดงว่า\nส่งมานานเท่าใดและเวลาสูงสุด หรือเหตุผลที่ไม่อนุญาตให้ส่ง
+PTT (PREMI E TIENI)	PTT (กดค้าง)
+PTT attivo, attendo 	PTT ทำงาน รอสักครู่ 
+PTT del programma sul server	PTT ของโปรแกรมบนเซิร์ฟเวอร์
+PTT NON PERMESSO	ไม่อนุญาต PTT
+PTT non riuscito: 	PTT ล้มเหลว: 
+PTT verso la radio	PTT ไปยังวิทยุ
+Pulisci	ล้าง
+Pulsanti delle bande e passo di sintonia	ปุ่มย่านและขั้นการจูน
+PUNCH da indirizzo nuovo 	PUNCH จากที่อยู่ใหม่ 
+PUNCH ricevuto	ได้รับ PUNCH
+PUNCH_ACK ricevuto	ได้รับ PUNCH_ACK
+Punto d'incontro MQTT	จุดนัดพบ MQTT
+può trasmettere	ส่งได้
+Può trasmettere (altrimenti solo ascolto)	ส่งได้ (มิฉะนั้นฟังอย่างเดียว)
+Quanto filtrare: con i segnali deboli un valore più basso lascia passare più segnale	กรองมากแค่ไหน: กับสัญญาณอ่อน ค่าที่ต่ำกว่าจะปล่อยสัญญาณผ่านมากขึ้น
+questo PC	คอมพิวเตอร์นี้
+Questo PC: IP-TRX-CTRL 	คอมพิวเตอร์นี้: IP-TRX-CTRL 
+RADIO (SOLO SERVER)	วิทยุ (เฉพาะเซิร์ฟเวอร์)
+RADIO ICOM IN RETE (SERVER)	วิทยุ ICOM บนเครือข่าย (เซิร์ฟเวอร์)
+RADIO ICOM IN RETE (server, dalla 0.3.6)\nPer IC-7610, IC-9700, IC-705, IC-7300MK2, IC-905 e altre Icom con la rete: il server parla con la radio come\nRS-BA1 e wfview, senza cavi USB e senza un PC accanto alla radio. Sulla radio: Set › Network › Network Control ON\ne un utente in Network User1. Impostazioni › Radio Icom in rete (server): indirizzo della radio, porta 50001,\nutente e password (cifrata su questo PC). Poi: modello Hamlib della radio, PTT «CAT», scheda audio del server\n«Icom LAN · audio della radio» (ricezione e trasmissione a 8 kHz). Il CAT passa da rigctld collegato a un ponte\ninterno verso il flusso CI-V della radio. Protocollo dalle fonti di wfview (GPL 3) e kappanhang.\n  https://gitlab.com/eliggett/wfview   https://github.com/nonoo/kappanhang	วิทยุ ICOM บนเครือข่าย (เซิร์ฟเวอร์ ตั้งแต่ 0.3.6)\nสำหรับ IC-7610, IC-9700, IC-705, IC-7300MK2, IC-905 และ Icom อื่นที่มีเครือข่าย: เซิร์ฟเวอร์คุยกับวิทยุแบบเดียวกับ\nRS-BA1 และ wfview โดยไม่ต้องใช้สาย USB และไม่ต้องมีคอมพิวเตอร์ข้างวิทยุ บนวิทยุ: Set › Network › Network Control ON\nและผู้ใช้หนึ่งรายใน Network User1 การตั้งค่า › วิทยุ Icom บนเครือข่าย (เซิร์ฟเวอร์): ที่อยู่วิทยุ พอร์ต 50001\nผู้ใช้และรหัสผ่าน (เข้ารหัสในคอมพิวเตอร์นี้) จากนั้น: รุ่น Hamlib ของวิทยุ, PTT «CAT», การ์ดเสียงของเซิร์ฟเวอร์\n«Icom LAN · เสียงวิทยุ» (รับและส่งที่ 8 kHz) CAT ผ่าน rigctld ที่ต่อกับสะพานภายใน\nไปยังสตรีม CI-V ของวิทยุ โปรโตคอลจากซอร์สของ wfview (GPL 3) และ kappanhang\n  https://gitlab.com/eliggett/wfview   https://github.com/nonoo/kappanhang
+Radio Icom in rete: indirizzo non impostato (Impostazioni › Radio Icom in rete)	วิทยุ Icom บนเครือข่าย: ยังไม่ได้ระบุที่อยู่ (การตั้งค่า › วิทยุ Icom บนเครือข่าย)
+Radio Icom: serve una porta CI-V che Hamlib non usa, per esempio la seconda porta USB delle radio che la offrono come CI-V, impostata nel menu della radio. Indirizzo CI-V della radio in esadecimale (IC-7300 94, IC-705 A4, IC-9700 A2, IC-7610 98: controlla nel menu della radio). Il programma accende lo scopio e l'uscita dei dati della cascata (comandi CI-V 27 10 e 27 11). Con altre marche, per ora, il panadapter c'è solo via TCI.	วิทยุ Icom: ต้องมีพอร์ต CI-V ที่ Hamlib ไม่ได้ใช้ เช่นพอร์ต USB ที่สองในวิทยุที่มีให้เป็น CI-V ตั้งค่าในเมนูวิทยุ ที่อยู่ CI-V ของวิทยุเป็นเลขฐานสิบหก (IC-7300 94, IC-705 A4, IC-9700 A2, IC-7610 98: ตรวจในเมนูวิทยุ) โปรแกรมจะเปิดหน้าจอและการส่งข้อมูล waterfall (คำสั่ง CI-V 27 10 และ 27 11) สำหรับยี่ห้ออื่น panadapter ตอนนี้ใช้ได้เฉพาะผ่าน TCI
+RADIO IN RETE (CLIENT DIRETTO)	วิทยุบนเครือข่าย (ไคลเอนต์ตรง)
+RADIO IN RETE (COLLEGAMENTO DIRETTO)	วิทยุบนเครือข่าย (เชื่อมต่อโดยตรง)
+RADIO IN RETE · 	วิทยุบนเครือข่าย · 
+Radio in rete: 	วิทยุบนเครือข่าย: 
+Radio in rete: nome utente e password al massimo 	วิทยุบนเครือข่าย: ชื่อผู้ใช้และรหัสผ่านไม่เกิน 
+Radio non configurata	ยังไม่ได้ตั้งค่าวิทยุ
+Radio non configurata (Impostazioni)	ยังไม่ได้ตั้งค่าวิทยุ (การตั้งค่า)
+RADIO REMOTA	วิทยุระยะไกล
+RADIO · IN LOCALE · 	วิทยุ · ในพื้นที่ · 
+Radio: frequenza non ancora nota (la prende dal CAT)	วิทยุ: ยังไม่ทราบความถี่ (มาทาง CAT)
+Radio: — (pitch non letto)	วิทยุ: — (ยังไม่ได้อ่านระดับเสียง)
+RAGGIUNGIBILE	เข้าถึงได้
+raggiungibile	เข้าถึงได้
+Rapporto per segnalare un problema	รายงานสำหรับแจ้งปัญหา
+RAPPORTO PER UN PROBLEMA E VERSIONE NUOVA (dalla 0.3.0)\nImpostazioni › Abbinamento e registri › «Rapporto per un problema…»: salva un file con versione, sistema,\nimpostazioni principali e gli ultimi registri, con gli indirizzi IP pubblici sostituiti da [IP-1], [IP-2]…; poi\n«Apri la pagina delle segnalazioni» apre le Issue su GitHub, dove si allega il file.\nAll'avvio e ogni 6 ore il programma chiede a GitHub l'ultima release (api.github.com, senza account).	รายงานข้อผิดพลาดและเวอร์ชันใหม่ (ตั้งแต่ 0.3.0)\nการตั้งค่า › การจับคู่และบันทึก › «รายงานข้อผิดพลาด…»: บันทึกไฟล์ที่มีเวอร์ชัน ระบบ\nการตั้งค่าหลัก และบันทึกล่าสุด โดยแทนที่ที่อยู่ IP สาธารณะด้วย [IP-1], [IP-2]…; จากนั้น\n«เปิดหน้ารายงานปัญหา» จะเปิด Issues บน GitHub ซึ่งคุณแนบไฟล์ได้\nตอนเริ่มและทุก 6 ชั่วโมง โปรแกรมถาม GitHub ถึงเวอร์ชันล่าสุด (api.github.com ไม่ต้องมีบัญชี)
+Rapporto per un problema…	รายงานข้อผิดพลาด…
+Registra	ลงบันทึก
+Registra l'audio di ogni QSO aperto nel «Registro» (dal nominativo scritto fino a «Registra»)	บันทึกเสียงทุก QSO ที่เปิดใน «สมุดบันทึก» (ตั้งแต่พิมพ์นามเรียกขานจนกด «ลงบันทึก»)
+Registrazione non avviata: 	การบันทึกเสียงไม่เริ่ม: 
+registrazioni WAV nella cartella «registrazioni»	ไฟล์บันทึกเสียง WAV ในโฟลเดอร์ «registrazioni»
+Registro	สมุดบันทึก
+REGISTRO DEI QSO	บันทึก QSO
+Registro dei QSO (ADIF e invio a GridTracker, JTAlert, Log4OM)	บันทึก QSO (ADIF และส่งไปยัง GridTracker, JTAlert, Log4OM)
+REGISTRO DEI QSO (dalla 0.3.6)\nPulsante «Registro» in alto: nominativo, RST, locatore, nome, QTH e note; frequenza, banda, modo e orari arrivano\ndalla radio. «Registra» salva in registro.adi nella cartella delle impostazioni e, se attivo, manda il QSO ai\nprogrammi di log con il protocollo UDP di WSJT-X (messaggi «QSO Logged» e «Logged ADIF», porta 2237 di serie):\nGridTracker, JTAlert, Log4OM, N1MM, HRD e altri lo registrano come un QSO di WSJT-X. «Esporta ADIF…» salva un file\nper LoTW (TQSL), QRZ e Club Log. Impostazioni › Registro dei QSO: indirizzo, porta, il mio locatore.	บันทึก QSO (ตั้งแต่ 0.3.6)\nปุ่ม «สมุดบันทึก» ด้านบน: นามเรียกขาน RST โลเคเตอร์ ชื่อ QTH และหมายเหตุ; ความถี่ ย่าน โหมด และเวลามา\nจากวิทยุ «ลงบันทึก» บันทึกลง registro.adi ในโฟลเดอร์การตั้งค่า และหากเปิดไว้จะส่ง QSO ไปยัง\nโปรแกรมบันทึกด้วยโปรโตคอล UDP ของ WSJT-X (ข้อความ «QSO Logged» และ «Logged ADIF» พอร์ตเริ่มต้น 2237):\nGridTracker, JTAlert, Log4OM, N1MM, HRD และอื่น ๆ จะบันทึกเหมือน QSO จาก WSJT-X «ส่งออก ADIF…» บันทึกไฟล์\nสำหรับ LoTW (TQSL), QRZ และ Club Log การตั้งค่า › บันทึก QSO: ที่อยู่ พอร์ต โลเคเตอร์ของฉัน
+Registro esportato: 	ส่งออกสมุดบันทึกแล้ว: 
+Registro QSO	บันทึก QSO
+registro verboso acceso	เปิดบันทึกละเอียด
+Registro verboso per il debug (debug.log nella cartella dei dati: pacchetti delle radio in rete, CAT, TCI, statistiche dell'audio)	บันทึกละเอียดสำหรับวินิจฉัย (debug.log ในโฟลเดอร์ข้อมูล: แพ็กเก็ตของวิทยุเครือข่าย CAT, TCI สถิติเสียง)
+registro verboso spento	ปิดบันทึกละเอียด
+registro… 	บันทึก… 
+Rete client	เครือข่ายของไคลเอนต์
+RETE E AUDIO	เครือข่ายและเสียง
+Rete filtrata: chiedo al server porte 	เครือข่ายถูกกรอง: ขอพอร์ตจากเซิร์ฟเวอร์ 
+rete locale	เครือข่ายภายใน
+rete locale 	เครือข่ายภายใน 
+rete locale —	เครือข่ายภายใน —
+Rete server	เครือข่ายของเซิร์ฟเวอร์
+Reti dei due PC	เครือข่ายของทั้งสองเครื่อง
+ricerca del router: prima UPnP (2 tentativi da 8 s), poi NAT-PMP…	ค้นหาเราเตอร์: UPnP ก่อน (2 ครั้ง ครั้งละ 8 วินาที) แล้ว NAT-PMP…
+richiesta non valida	คำขอไม่ถูกต้อง
+Riduzione del rumore (Hamlib NR)	ลดสัญญาณรบกวน (Hamlib NR)
+Riduzione del rumore (NR)	ลดสัญญาณรบกวน (NR)
+Riduzione del rumore con la rete neurale HamNoise, addestrata su segnali HF: modello per la fonia in SSB/AM/FM e per il CW. Non agisce nei modi dati. Aggiunge circa 60 ms di ritardo.	ลดสัญญาณรบกวนด้วยโครงข่ายประสาท HamNoise ที่ฝึกด้วยสัญญาณ HF: โมเดลหนึ่งสำหรับเสียงพูดใน SSB/AM/FM และอีกโมเดลสำหรับ CW ไม่ทำอะไรในโหมดดิจิทัล เพิ่มความหน่วงประมาณ 60 ms
+RIGCTL programma digitale collegato (#	RIGCTL โปรแกรมดิจิทัลเชื่อมต่อแล้ว (#
+RIGCTL programma digitale scollegato (#	RIGCTL โปรแกรมดิจิทัลตัดการเชื่อมต่อแล้ว (#
+rigctld esterno: indirizzo e porta	rigctld ภายนอก: ที่อยู่และพอร์ต
+Rileva	รู้จำ
+Rinomina	เปลี่ยนชื่อ
+Riprova	ลองใหม่
+risorse esaurite sul router	ทรัพยากรของเราเตอร์หมด
+ritardo 	การหน่วง 
+Ritardo fisso del tasto sul server (ms): assorbe i ritardi di internet	การหน่วงการเคาะคงที่บนเซิร์ฟเวอร์ (ms): ดูดซับความหน่วงของอินเทอร์เน็ต
+Ritardo PTT (ms)	การหน่วง PTT (ms)
+ROS	SWR
+Rotella del mouse su una cifra: cambia quella cifra	ล้อเมาส์บนตัวเลขหลักใด: เปลี่ยนหลักนั้น
+router con IP 	เราเตอร์ IP 
+router trovato (	พบเราเตอร์ (
+router trovato anche con 	พบเราเตอร์ด้วยอีก 
+router trovato con 	พบเราเตอร์ด้วย 
+router UPnP non trovato: 	ไม่พบเราเตอร์ UPnP: 
+RST dato	RST ที่ให้
+RST ricevuto	RST ที่ได้รับ
+RUOLI\nServer = il PC collegato alla radio (audio, CAT con Hamlib o TCI, PTT).\nClient = il PC dell'operatore. «Inverti ruoli» scambia i ruoli tra i due PC collegati.	บทบาท\nเซิร์ฟเวอร์ = คอมพิวเตอร์ที่ต่อกับวิทยุ (เสียง, CAT ด้วย Hamlib หรือ TCI, PTT)\nไคลเอนต์ = คอมพิวเตอร์ของผู้ใช้ «สลับบทบาท» สลับบทบาทระหว่างสองคอมพิวเตอร์ที่เชื่อมต่อกัน
+Ruoli invertiti: questo PC ora è il CLIENT.	สลับบทบาทแล้ว: คอมพิวเตอร์นี้เป็นไคลเอนต์แล้ว
+Ruoli invertiti: questo PC ora è il SERVER.	สลับบทบาทแล้ว: คอมพิวเตอร์นี้เป็นเซิร์ฟเวอร์แล้ว
+Ruolo di questo PC	บทบาทของคอมพิวเตอร์นี้
+RX · audio ricevuto	RX · เสียงที่รับ
+Salva	บันทึก
+Salva copia i file scelti nella cartella WAV del programma.	การบันทึกจะคัดลอกไฟล์ที่เลือกไปยังโฟลเดอร์ WAV ของโปรแกรม
+Salva il rapporto	บันทึกรายงาน
+Salva il rapporto…	บันทึกรายงาน…
+Salva la frequenza e il modo attuali (in questo PC o sul server, comuni a tutti i client)	บันทึกความถี่และโหมดปัจจุบัน (ในคอมพิวเตอร์นี้หรือบนเซิร์ฟเวอร์ ใช้ร่วมกันทุกไคลเอนต์)
+Salva la pagina «Trova il server»	บันทึกหน้า «ค้นหาเซิร์ฟเวอร์»
+Salva la pagina «Trova il server»…	บันทึกหน้า «ค้นหาเซิร์ฟเวอร์»…
+Salva memoria	บันทึกหน่วยความจำ
+Salvata. Copiala sul telefono o sul PC e aprila con il browser: chiede il codice fisso del server e trova l'indirizzo.	บันทึกแล้ว คัดลอกไปยังโทรศัพท์หรือคอมพิวเตอร์แล้วเปิดด้วยเบราว์เซอร์: หน้าจะขอรหัสถาวรของเซิร์ฟเวอร์และหาที่อยู่ให้
+Salvato. Apri una segnalazione (Issue) su GitHub e allega il file.	บันทึกแล้ว เปิดรายงาน (Issue) บน GitHub แล้วแนบไฟล์
+Salva…	บันทึก…
+Sblocca la trasmissione	ปลดล็อกการส่ง
+scaduto	หมดอายุ
+Scambia punto e linea	สลับจุดกับขีด
+scambio dei ruoli	การสลับบทบาท
+Scarico IP-TRX-CTRL 	ดาวน์โหลด IP-TRX-CTRL 
+Scegli i cavi in automatico	เลือกสายอัตโนมัติ
+scegli i due cavi nelle impostazioni	เลือกสายสองเส้นในการตั้งค่า
+Scegli il file WAV per F	เลือกไฟล์ WAV สำหรับ F
+Scegli il ruolo di questo PC. I ruoli si possono invertire in seguito con «Inverti ruoli». Client diretto: questo PC comanda da solo una radio con la presa di rete (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705; Kenwood TS-890S), senza un server in mezzo.	เลือกบทบาทของคอมพิวเตอร์นี้ สลับบทบาทภายหลังได้ด้วย «สลับบทบาท» ไคลเอนต์ตรง: คอมพิวเตอร์นี้ควบคุมวิทยุที่มีพอร์ตเครือข่ายได้เอง (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705; Kenwood TS-890S) โดยไม่มีเซิร์ฟเวอร์คั่นกลาง
+Scegli prima il modello di radio.	เลือกรุ่นวิทยุก่อน
+Scheda d'ingresso del server (audio della radio)	การ์ดเสียงอินพุตของเซิร์ฟเวอร์ (เสียงวิทยุ)
+Scheda d'uscita del server (audio verso la radio)	การ์ดเสียงเอาต์พุตของเซิร์ฟเวอร์ (เสียงไปยังวิทยุ)
+Schede audio del server	การ์ดเสียงของเซิร์ฟเวอร์
+SCHEDE AUDIO DEL SERVER\nIl client vede se le schede del server sono silenziate dal sistema operativo e può togliere il mute.\nDal riquadro «Schede audio del server» il client sceglie anche quali schede usa il server (ingresso = audio della\nradio, uscita = audio verso la radio): il server riavvia l'audio sulle schede nuove e, se non si aprono, torna a\nquelle di prima e lo segnala. La scelta resta salvata sul server.	การ์ดเสียงของเซิร์ฟเวอร์\nไคลเอนต์เห็นว่าการ์ดของเซิร์ฟเวอร์ถูกระบบปฏิบัติการปิดเสียงหรือไม่ และยกเลิกการปิดเสียงได้\nจากช่อง «การ์ดเสียงของเซิร์ฟเวอร์» ไคลเอนต์ยังเลือกได้ว่าเซิร์ฟเวอร์จะใช้การ์ดใด (อินพุต = เสียง\nวิทยุ เอาต์พุต = เสียงไปยังวิทยุ): เซิร์ฟเวอร์จะเริ่มเสียงใหม่บนการ์ดใหม่ และหากเปิดไม่ได้จะกลับไปใช้\nการ์ดเดิมและแจ้ง การเลือกจะถูกบันทึกบนเซิร์ฟเวอร์
+Schede audio del server non apribili (	เปิดการ์ดเสียงของเซิร์ฟเวอร์ไม่ได้ (
+sconosciuto (un solo server STUN)	ไม่ทราบ (มีเซิร์ฟเวอร์ STUN เพียงตัวเดียว)
+Scrivi due porte diverse tra 1024 e 65535: la prima per il controllo (TCP), la seconda per l'audio (TCP e UDP).	พิมพ์สองพอร์ตที่ต่างกันระหว่าง 1024 ถึง 65535: พอร์ตแรกสำหรับควบคุม (TCP) พอร์ตที่สองสำหรับเสียง (TCP และ UDP)
+Scrivi il nome utente impostato nella radio (Network User1).	พิมพ์ชื่อผู้ใช้ที่ตั้งในวิทยุ (Network User1)
+Scrivi il nominativo del corrispondente.	พิมพ์นามเรียกขานของคู่สถานี
+Scrivi il numero di 10 cifre che compare sul server (vale 10 minuti) oppure il codice fisso del server (12 cifre). Ogni server abbinato resta nell'elenco del client: dopo si sceglie da lì, senza numero.	พิมพ์ตัวเลข 10 หลักที่แสดงบนเซิร์ฟเวอร์ (ใช้ได้ 10 นาที) หรือรหัสถาวรของเซิร์ฟเวอร์ (12 หลัก) เซิร์ฟเวอร์ที่จับคู่แต่ละเครื่องจะอยู่ในรายการของไคลเอนต์: ครั้งต่อไปเลือกจากที่นั่นได้โดยไม่ต้องใช้ตัวเลข
+Scrivi l'indirizzo della radio (quello che mostra il menu Network della radio).	พิมพ์ที่อยู่ของวิทยุ (ที่แสดงในเมนู Network ของวิทยุ)
+Scrivi la frequenza in Hz, per esempio 14025000.	พิมพ์ความถี่เป็น Hz เช่น 14025000
+Scrivi una nota e premi Invio	เขียนบันทึกสั้นแล้วกด Enter
+Se non è questo, UPnP è spento sul router: entra nella pagina del router (di solito 192.168.1.1 o 192.168.0.1), cerca la voce «UPnP» (spesso in Rete, NAT, Avanzate o Servizi) e attivala. Sul FRITZ!Box va abilitata anche per il singolo PC (Internet › Abilitazioni, «abilitazione porte automatica»).	หากไม่ใช่สาเหตุนี้ แสดงว่า UPnP ในเราเตอร์ปิดอยู่: เปิดหน้าเราเตอร์ (ปกติคือ 192.168.1.1 หรือ 192.168.0.1) หารายการ «UPnP» (มักอยู่ใต้ เครือข่าย, NAT, ขั้นสูง หรือ บริการ) แล้วเปิดใช้ บน FRITZ!Box ต้องอนุญาตสำหรับคอมพิวเตอร์นั้นด้วย (Internet › Permit Access, «เปิดพอร์ตอัตโนมัติ»)
+Se è la 0.2.0 mancano la scelta delle schede audio del server (0.2.1) e il collegamento sulla rete locale (0.2.2). Conviene aggiornarlo.	หากเป็น 0.2.0 จะไม่มีการเลือกการ์ดเสียงของเซิร์ฟเวอร์ (0.2.1) และการเชื่อมต่อในเครือข่ายภายใน (0.2.2) ควรอัปเดต
+secondi	วินาที
+Sei in solo ascolto: trasmette 	คุณกำลังฟังอย่างเดียว · กำลังส่ง: 
+sei in solo ascolto: trasmette 	คุณกำลังฟังอย่างเดียว · กำลังส่ง: 
+SERVER\nla radio è collegata a questo PC	เซิร์ฟเวอร์\nวิทยุต่อกับคอมพิวเตอร์นี้
+Server (la radio è collegata qui)	เซิร์ฟเวอร์ (วิทยุต่ออยู่ที่นี่)
+SERVER (STAZIONE RADIO)	เซิร์ฟเวอร์ (สถานีวิทยุ)
+Server abbinati (il client si collega a uno per volta: si sceglie nella finestra principale)	เซิร์ฟเวอร์ที่จับคู่แล้ว (ไคลเอนต์เชื่อมต่อทีละเครื่อง: เลือกในหน้าต่างหลัก)
+Server abbinati: scegliendone un altro, il collegamento in corso si chiude	เซิร์ฟเวอร์ที่จับคู่แล้ว: การเลือกเครื่องอื่นจะปิดการเชื่อมต่อปัจจุบัน
+Server non raggiungibile	เข้าถึงเซิร์ฟเวอร์ไม่ได้
+Server non raggiungibile · giro 	เข้าถึงเซิร์ฟเวอร์ไม่ได้ · รอบที่ 
+Server non raggiungibile, riprovo…	เข้าถึงเซิร์ฟเวอร์ไม่ได้ กำลังลองใหม่…
+Server TCI	เซิร์ฟเวอร์ TCI
+SERVER TCI PER JTDX (CLIENT)	เซิร์ฟเวอร์ TCI สำหรับ JTDX (ไคลเอนต์)
+Server TCI per JTDX, WSJT-X improved, MSHV e gli altri programmi TCI (CAT e audio senza cavi virtuali)	เซิร์ฟเวอร์ TCI สำหรับ JTDX, WSJT-X improved, MSHV และโปรแกรม TCI อื่น (CAT และเสียงโดยไม่ต้องใช้สายเสมือน)
+Servono quando il router non apre le porte da solo (UPnP spento, doppio NAT, ripetitore o nodo mesh che risponde al posto del router): inoltra sul router principale queste due porte verso questo PC, stesso numero dentro e fuori, poi premi «Usa queste porte». 	จำเป็นเมื่อเราเตอร์ไม่เปิดพอร์ตเอง (UPnP ปิด, NAT ซ้อน, รีพีทเตอร์หรือโหนด mesh ที่ตอบแทนเราเตอร์): ฟอร์เวิร์ดสองพอร์ตนี้ในเราเตอร์หลักมายังคอมพิวเตอร์นี้ ด้วยหมายเลขเดียวกันทั้งในและนอก แล้วกด «ใช้พอร์ตเหล่านี้» 
+Sessione con la radio interrotta, riapro…	เซสชันกับวิทยุขาดตอน กำลังเปิดใหม่…
+Si attiva sul server. Da qui puoi salvare la pagina «Trova il server» da tenere sul telefono o su un altro PC.	เปิดใช้บนเซิร์ฟเวอร์ จากที่นี่คุณบันทึกหน้า «ค้นหาเซิร์ฟเวอร์» ไว้ในโทรศัพท์หรือคอมพิวเตอร์อื่นได้
+SICUREZZA DELLA 0.3.8\n- Broker cifrati: il collegamento ai broker usa TLS (broker.hivemq.com:8883, test.mosquitto.org:8886,\n  broker.emqx.io:8883) con il certificato verificato dalle autorità del sistema; se una rete o un PC vecchio non ci\n  riescono si torna da soli alla 1883. I programmi in chiaro e quelli cifrati si trovano lo stesso.\n- Segretezza futura: tra due programmi 0.3.8 ogni sessione ha chiavi effimere (ECDH P-256) oltre alla chiave\n  dell'abbinamento; chi la rubasse un giorno non potrebbe decifrare il traffico registrato prima. Con le versioni\n  precedenti resta l'handshake di prima.\n- Codici: oltre al blocco per indirizzo, dopo 30 codici sbagliati in 10 minuti da qualunque indirizzo abbinamenti\n  e accessi dal browser si sospendono per 15 minuti; i client già abbinati si collegano normalmente.	ความปลอดภัยใน 0.3.8\n- broker ที่เข้ารหัส: การเชื่อมต่อกับ broker ใช้ TLS (broker.hivemq.com:8883, test.mosquitto.org:8886,\n  broker.emqx.io:8883) พร้อมใบรับรองที่ยืนยันโดยผู้ออกใบรับรองของระบบ; หากเครือข่ายหรือคอมพิวเตอร์เก่า\n  ไม่รองรับ จะกลับไปใช้ 1883 เอง โปรแกรมที่เข้ารหัสและไม่เข้ารหัสยังหากันเจอ\n- ความลับล่วงหน้า: ระหว่างสองโปรแกรม 0.3.8 แต่ละเซสชันมีกุญแจชั่วคราว (ECDH P-256) นอกเหนือจาก\n  กุญแจการจับคู่; ผู้ที่ขโมยกุญแจได้ในวันหนึ่งจะถอดรหัสการรับส่งที่บันทึกไว้ก่อนไม่ได้ กับเวอร์ชัน\n  เก่ากว่ายังใช้การจับมือแบบเดิม\n- รหัส: นอกจากการบล็อกตามที่อยู่ การจับคู่และการเข้าผ่านเบราว์เซอร์จะถูกบล็อก 15 นาทีหลังรหัสผิด 30 ครั้ง\n  ใน 10 นาทีจากที่อยู่ใดก็ตาม; ไคลเอนต์ที่จับคู่แล้วเชื่อมต่อได้ตามปกติ
+SICUREZZA IN TRASMISSIONE	ความปลอดภัยในการส่ง
+SICUREZZA IN TRASMISSIONE (SERVER)	ความปลอดภัยในการส่ง (เซิร์ฟเวอร์)
+SICUREZZA IN TRASMISSIONE (server, dalla 0.3.0)\nImpostazioni › Sicurezza in trasmissione (server), valgono per tutti i client:\n- Tempo massimo di una trasmissione (attivo, 180 s; da 30 a 600): allo scadere il PTT si toglie e resta tolto\n  finché non lo rilasci. 15 secondi prima la riga sotto il PTT diventa rossa.\n- Niente cambi di frequenza, modo, filtro, VFO B e split mentre la radio trasmette (attivo).\n- Precedenza a chi è alla radio (attiva, 3 minuti; da 1 a 30): se la radio trasmette senza che il programma l'abbia\n  comandata, o se si preme il PTT del programma sul server, il client non trasmette per quei minuti. Sul server un\n  clic sulla riga sotto il PTT toglie il blocco. Serve una radio che dica via CAT quando trasmette.\n- Solo ascolto: in Impostazioni › Abbinamento il server sceglie per ogni client «Può trasmettere» o no. Chi si\n  abbina con il codice fisso parte in solo ascolto (opzione attiva di serie).	ความปลอดภัยในการส่ง (เซิร์ฟเวอร์ ตั้งแต่ 0.3.0)\nการตั้งค่า › ความปลอดภัยในการส่ง (เซิร์ฟเวอร์) มีผลกับทุกไคลเอนต์:\n- เวลาสูงสุดของการส่งแต่ละครั้ง (เปิด 180 วินาที; 30 ถึง 600): เมื่อครบ PTT จะปล่อยและค้างไว้\n  จนกว่าคุณจะปล่อย 15 วินาทีก่อนครบ บรรทัดใต้ PTT จะเป็นสีแดง\n- ไม่เปลี่ยนความถี่ โหมด ฟิลเตอร์ VFO B และ split ขณะวิทยุส่ง (เปิด)\n- ให้สิทธิ์ผู้ที่อยู่ที่วิทยุก่อน (เปิด 3 นาที; 1 ถึง 30): หากวิทยุส่งโดยที่โปรแกรมไม่ได้\n  สั่ง หรือมีการกด PTT ของโปรแกรมบนเซิร์ฟเวอร์ ไคลเอนต์จะไม่ส่งในช่วงนั้น บนเซิร์ฟเวอร์\n  คลิกบรรทัดใต้ PTT เพื่อยกเลิกการบล็อก ต้องใช้วิทยุที่แจ้งผ่าน CAT เมื่อกำลังส่ง\n- ฟังอย่างเดียว: ใน การตั้งค่า › การจับคู่ เซิร์ฟเวอร์เลือกให้แต่ละไคลเอนต์ «ส่งได้» หรือไม่ ผู้ที่\n  จับคู่ด้วยรหัสถาวรจะเริ่มแบบฟังอย่างเดียว (ตัวเลือกเปิดเป็นค่าเริ่มต้น)
+simmetrico (porte 	สมมาตร (พอร์ต 
+SINTONIA CON LA ROTELLA\nMouse su una cifra della QRG (VFO A o VFO B) e rotella: quella cifra sale o scende di uno, con riporto sulle\ncifre a sinistra (sulle centinaia di Hz un passo = 100 Hz, sui kHz = 1 kHz…). La radio riceve la frequenza\nmentre giri; il numero mostrato è quello scelto finché la radio non conferma.	จูนด้วยล้อเมาส์\nวางเมาส์บนหลักของความถี่ (VFO A หรือ VFO B) แล้วหมุนล้อ: หลักนั้นจะเพิ่มหรือลดหนึ่ง พร้อมทดไปยัง\nหลักทางซ้าย (ที่หลักร้อย Hz หนึ่งขั้น = 100 Hz ที่ kHz = 1 kHz…) วิทยุรับความถี่\nขณะที่คุณหมุน; ตัวเลขที่แสดงคือค่าที่เลือกจนกว่าวิทยุจะยืนยัน
+SkyRoof chiara	SkyRoof สว่าง
+SkyRoof classica	SkyRoof คลาสสิก
+SkyRoof fuoco	SkyRoof ไฟ
+SkyRoof spettro	SkyRoof สเปกตรัม
+SkyRoof verde	SkyRoof เขียว
+SkyRoof viola	SkyRoof ม่วง
+Soglia	เกณฑ์
+Soglie e attivazione: Impostazioni › Radio (server) › Protezione ROS. Ogni blocco è scritto in sessioni.log.	เกณฑ์และการเปิดใช้: การตั้งค่า › วิทยุ (เซิร์ฟเวอร์) › การป้องกัน SWR ทุกการบล็อกจะเขียนลง sessioni.log
+solo ascolto	ฟังอย่างเดียว
+Sopra la soglia di avviso la barra del ROS lampeggia; sopra la soglia di blocco, per due letture di fila, il PTT si toglie, i messaggi e il CW si fermano e la trasmissione resta bloccata finché l'operatore non la sblocca dalla finestra che compare sul client (e qui).	เมื่อเกินเกณฑ์เตือน แถบ SWR จะกะพริบ; เมื่อเกินเกณฑ์บล็อกสองครั้งติดกัน PTT จะปล่อย ข้อความและ CW หยุด และการส่งจะถูกบล็อกจนกว่าผู้ใช้จะปลดล็อกในหน้าต่างที่ขึ้นบนไคลเอนต์ (และที่นี่)
+spento	ปิด
+spento (Impostazioni › Panadapter)	ปิด (การตั้งค่า › Panadapter)
+spento nelle Impostazioni	ปิดในการตั้งค่า
+SPLIT\nVFO B = VFO A + offset, da −50 a +50 kHz; passo 1 kHz in fonia, 0,1 kHz in CW.	SPLIT\nVFO B = VFO A + การเลื่อน ตั้งแต่ −50 ถึง +50 kHz; ขั้น 1 kHz ในโหมดเสียงพูด 0.1 kHz ใน CW
+SPLIT attivo · RX su VFO A, TX su VFO B	SPLIT เปิด · RX ที่ VFO A, TX ที่ VFO B
+Squelch vocale	squelch เสียงพูด
+Squelch vocale in SSB, AM e FM: apre solo con la voce, non con portanti o scariche	squelch เสียงพูดใน SSB, AM และ FM: เปิดเฉพาะเมื่อมีเสียงพูด ไม่เปิดเพราะพาหะหรือสัญญาณรบกวน
+statistiche audio: pacchetti ricevuti 	สถิติเสียง: แพ็กเก็ตที่ได้รับ 
+Stato	สถานะ
+stato sconosciuto	สถานะไม่ทราบ
+STAZIONE	สถานี
+stessa porta per PTT e CW: CW su 	พอร์ตเดียวกันสำหรับ PTT และ CW: CW ที่ 
+Sto cercando il router: attendi qualche secondo.	กำลังค้นหาเราเตอร์: รอสักครู่
+STRUMENTI	มิเตอร์
+Strumento ALC	มิเตอร์ ALC
+Su di un passo	เพิ่มขึ้นหนึ่งขั้น
+Su Windows serve una coppia di porte virtuali com0com (per esempio COM10 e COM11): qui scegli una delle due, nel programma di log l'altra come porta del WinKeyer.	บน Windows ต้องใช้คู่พอร์ตเสมือน com0com (เช่น COM10 และ COM11): เลือกหนึ่งพอร์ตที่นี่ และอีกพอร์ตในโปรแกรมบันทึกเป็นพอร์ต WinKeyer
+Sul server (comune a tutti i client)	บนเซิร์ฟเวอร์ (ใช้ร่วมกันทุกไคลเอนต์)
+Tasti globali non disponibili senza X11 (Wayland)	ปุ่มลัดส่วนกลางใช้ไม่ได้หากไม่มี X11 (Wayland)
+Tasti globali non disponibili: 	ปุ่มลัดส่วนกลางใช้ไม่ได้: 
+tasto CW manuale	คีย์ CW แบบมือ
+Tasto CW manuale: sul server imposta l'invio CW su una linea DTR o RTS	คีย์ CW แบบมือ: ตั้งการส่ง CW บนเซิร์ฟเวอร์ที่สาย DTR หรือ RTS
+TASTO CW USB E MIDI	คีย์ CW แบบ USB และ MIDI
+TASTO CW USB E MIDI (client, dalla 0.3.6)\nImpostazioni › Tasto CW USB e MIDI. Modo tastiera (VBand, Vail e simili): Ctrl sinistro = punto, Ctrl destro =\nlinea. Manipolatore iambico modo A o B, oppure tasto verticale; velocità 5-60 WPM, scambio punto/linea, tono di\nascolto sul PC al pitch CW. MIDI (Vail in modo MIDI, TinyMIDI): Do = verticale, Do# = punto, Re = linea; Windows\ne Linux (gruppo «audio»), non sul Mac. Il manipolatore è sul client e manda i tempi del tasto al server, che li\nripete con il ritardo fisso del tasto CW. Nella pagina web: Impostazioni › Tasto CW (tastiera; MIDI con Chrome/Edge).	คีย์ CW แบบ USB และ MIDI (ไคลเอนต์ ตั้งแต่ 0.3.6)\nการตั้งค่า › คีย์ CW แบบ USB และ MIDI โหมดแป้นพิมพ์ (VBand, Vail และที่คล้ายกัน): Ctrl ซ้าย = จุด, Ctrl ขวา =\nขีด คีย์ iambic โหมด A หรือ B หรือคีย์ตรง; ความเร็ว 5-60 WPM สลับจุด/ขีด เสียง\nมอนิเตอร์บนคอมพิวเตอร์ด้วยระดับเสียง CW, MIDI (Vail ในโหมด MIDI, TinyMIDI): C = คีย์ตรง, C# = จุด, D = ขีด; Windows\nและ Linux (กลุ่ม «audio») ไม่รองรับ Mac คีย์อยู่บนไคลเอนต์และส่งเวลาการเคาะไปยังเซิร์ฟเวอร์ ซึ่ง\nเล่นซ้ำด้วยการหน่วงคงที่ของคีย์ CW บนหน้าเว็บ: การตั้งค่า › คีย์ CW (แป้นพิมพ์; MIDI กับ Chrome/Edge)
+Tasto MIDI (Vail in modo MIDI, TinyMIDI): nota Do = verticale, Do# = punto, Re = linea	คีย์ MIDI (Vail ในโหมด MIDI, TinyMIDI): โน้ต C = คีย์ตรง, C# = จุด, D = ขีด
+Tasto MIDI non disponibile: 	คีย์ MIDI ใช้ไม่ได้: 
+Tasto su linea DTR	เคาะที่สาย DTR
+Tasto su linea RTS	เคาะที่สาย RTS
+tasto su porta seriale	เคาะที่พอร์ตอนุกรม
+Tasto USB in modo tastiera (VBand, Vail): Ctrl sinistro = punto, Ctrl destro = linea	คีย์ USB ในโหมดแป้นพิมพ์ (VBand, Vail): Ctrl ซ้าย = จุด, Ctrl ขวา = ขีด
+Tasto verticale	คีย์ตรง
+Tavolozze di SkyRoof (VE3NEA) o quella originale; valgono anche per il panadapter.	จานสีของ SkyRoof (VE3NEA) หรือแบบเดิม; ใช้กับ panadapter ด้วย
+TCI (ExpertSDR, Thetis e altri SDR)	TCI (ExpertSDR, Thetis และ SDR อื่น)
+TCI non collegato	TCI ไม่ได้เชื่อมต่อ
+TCI · audio della radio	TCI · เสียงวิทยุ
+TCI · flusso IQ	TCI · สตรีม IQ
+TCI: collegamento in corso	TCI: กำลังเชื่อมต่อ
+Tempo massimo (da 30 a 600 s): conta le trasmissioni comandate dal programma (PTT, messaggi, tasto CW su linea seriale, programmi digitali); allo scadere il PTT si toglie e resta tolto finché l'operatore non lo rilascia. Precedenza: se la radio trasmette senza che il programma l'abbia comandata (microfono o PTT della radio), o se si preme il PTT di questo programma sul server, la trasmissione del client si blocca per i minuti scelti (da 1 a 30); funziona con le radio che dicono via CAT quando sono in trasmissione. Il blocco si toglie prima con un clic sulla riga sotto il PTT.	เวลาสูงสุด (30 ถึง 600 วินาที): นับการส่งที่โปรแกรมสั่ง (PTT ข้อความ คีย์ CW บนสายอนุกรม โปรแกรมดิจิทัล); เมื่อครบ PTT จะปล่อยและค้างไว้จนกว่าผู้ใช้จะปล่อย การให้สิทธิ์ก่อน: หากวิทยุส่งโดยที่โปรแกรมไม่ได้สั่ง (ไมโครโฟนหรือ PTT ของวิทยุ) หรือมีการกด PTT ของโปรแกรมนี้บนเซิร์ฟเวอร์ การส่งของไคลเอนต์จะถูกบล็อกตามจำนวนนาทีที่เลือก (1 ถึง 30); ใช้กับวิทยุที่แจ้งผ่าน CAT เมื่อกำลังส่ง ยกเลิกการบล็อกก่อนกำหนดได้ด้วยการคลิกบรรทัดใต้ PTT
+Tempo massimo di trasmissione (	เวลาส่งสูงสุด (
+Tempo massimo di trasmissione raggiunto: rilascia il PTT per trasmettere di nuovo.	ถึงเวลาส่งสูงสุดแล้ว: ปล่อย PTT เพื่อส่งอีกครั้ง
+Tempo massimo di trasmissione, blocco dei cambi di frequenza in trasmissione, precedenza a chi è alla radio e solo ascolto si impostano sul server: valgono per tutti i client.	เวลาส่งสูงสุด การบล็อกการเปลี่ยนความถี่ระหว่างส่ง การให้สิทธิ์ผู้ที่อยู่ที่วิทยุก่อน และการฟังอย่างเดียว ตั้งค่าบนเซิร์ฟเวอร์: มีผลกับทุกไคลเอนต์
+Tempo massimo di una trasmissione	เวลาสูงสุดของการส่งแต่ละครั้ง
+tentativo 	ครั้ง 
+tenuta dello squelch	เวลาค้างของ squelch
+Testo da trasmettere	ข้อความที่จะส่ง
+Togli accesso	เพิกถอนสิทธิ์
+Togli dall'elenco	ลบออกจากรายการ
+Togli il mute da solo	ยกเลิกการปิดเสียงอัตโนมัติ
+Togli mute	ยกเลิกการปิดเสียง
+Toglie i blocchi del firewall di Windows per questo programma (anche quelli creati premendo «Annulla» alla prima richiesta di Windows) e consente le connessioni in arrivo su tutte le reti. Chiede la conferma di amministratore.	ลบการบล็อกของไฟร์วอลล์ Windows สำหรับโปรแกรมนี้ (รวมถึงที่เกิดจากการกด «ยกเลิก» ในคำถามแรกของ Windows) และอนุญาตการเชื่อมต่อขาเข้าในทุกเครือข่าย ต้องยืนยันโดยผู้ดูแลระบบ
+Tolgo il blocco della trasmissione remota? Il client potrà trasmettere subito.	ยกเลิกการบล็อกการส่งระยะไกลหรือไม่? ไคลเอนต์จะส่งได้ทันที
+Tolgo l'accesso a «	กำลังเพิกถอนสิทธิ์ของ «
+Tolgo «	กำลังลบ «
+Tono di ascolto qui (al pitch CW del programma)	เสียงมอนิเตอร์ที่นี่ (ด้วยระดับเสียง CW ของโปรแกรม)
+Trasmissione bloccata per ROS alto: testo CW non inviato	การส่งถูกบล็อกเพราะ SWR สูง: ไม่ได้ส่งข้อความ CW
+Trasmissione bloccata: ROS 	การส่งถูกบล็อก: SWR 
+trasmissione dalla radio	การส่งจากวิทยุ
+Trasmissione del client bloccata per 	การส่งของไคลเอนต์ถูกบล็อกเป็นเวลา 
+Trasmissione non permessa: 	ไม่อนุญาตให้ส่ง: 
+Trasmissione sbloccata.	ปลดล็อกการส่งแล้ว
+Trasmissione sbloccata: controlla antenna e cavi prima di trasmettere	ปลดล็อกการส่งแล้ว: ตรวจสายอากาศและสายก่อนส่ง
+Troppi codici sbagliati (	รหัสผิดมากเกินไป (
+Troppi tentativi sbagliati: riprova tra qualche minuto.	ลองผิดมากเกินไป: ลองใหม่ในอีกไม่กี่นาที
+Trovata su 	พบที่ 
+Trovati 	พบแล้ว 
+trovato il router giusto con UPnP · IP esterno dichiarato: 	พบเราเตอร์ที่ถูกต้องด้วย UPnP · IP ภายนอกที่แจ้ง: 
+Trovato un cavo virtuale: funziona in semi-duplex (ricezione e trasmissione si alternano sullo stesso cavo).	พบสายเสมือนเพียงเส้นเดียว: ทำงานแบบ half duplex (รับและส่งสลับกันบนสายเดียวกัน)
+TX e RX su VFO A	TX และ RX ที่ VFO A
+TX · audio inviato	TX · เสียงที่ส่ง
+TX · MESSAGGIO	TX · ข้อความ
+UDP bloccato o STUN non raggiungibile	UDP ถูกบล็อกหรือเข้าถึง STUN ไม่ได้
+ULTIMI QSO	QSO ล่าสุด
+Un client in solo ascolto non può cambiare la protezione ROS.	ไคลเอนต์ที่ฟังอย่างเดียวเปลี่ยนการป้องกัน SWR ไม่ได้
+Un client in solo ascolto non può chiedere lo scambio dei ruoli.	ไคลเอนต์ที่ฟังอย่างเดียวขอสลับบทบาทไม่ได้
+Un client in solo ascolto non può sbloccare la trasmissione.	ไคลเอนต์ที่ฟังอย่างเดียวปลดล็อกการส่งไม่ได้
+UPnP attivo (	UPnP เปิดอยู่ (
+UPnP attivo sul router (	UPnP เปิดอยู่ในเราเตอร์ (
+UPnP da un apparecchio della rete (	UPnP จากอุปกรณ์ในเครือข่าย (
+UPNP E LED\nAll'avvio (server e client) una finestra dice se il router ha UPnP attivo e, se manca, la causa probabile e cosa\nfare. Il LED «UPnP» in alto è verde lampeggiante finché il router risponde (controllo ogni 60 s), rosso se manca,\ngrigio durante la ricerca. Clic sul LED per riaprire la finestra.	UPNP และไฟแสดงสถานะ\nตอนเริ่ม (เซิร์ฟเวอร์และไคลเอนต์) หน้าต่างจะแสดงว่าเราเตอร์เปิด UPnP หรือไม่ และหากไม่มี จะบอกสาเหตุที่เป็นไปได้และวิธี\nแก้ ไฟ «UPnP» ด้านบนกะพริบสีเขียวตราบที่เราเตอร์ตอบ (ตรวจทุก 60 วินาที) สีแดงหากไม่มี\nสีเทาระหว่างค้นหา คลิกไฟเพื่อเปิดหน้าต่างอีกครั้ง
+UPnP era attivo ma il router ha smesso di rispondere.\n\n	UPnP เคยเปิดอยู่แต่เราเตอร์หยุดตอบแล้ว\n\n
+UPnP non disponibile · 	UPnP ใช้ไม่ได้ · 
+UPnP non disponibile: 	UPnP ใช้ไม่ได้: 
+UPnP non risponde: provo NAT-PMP	UPnP ไม่ตอบ: ลอง NAT-PMP
+UPnP non trovato sul router (	ไม่พบ UPnP ในเราเตอร์ (
+UPnP non trovato sul router: clic per i dettagli	ไม่พบ UPnP ในเราเตอร์: คลิกเพื่อดูรายละเอียด
+UPnP solo su un altro apparecchio della rete (	UPnP มีเฉพาะในอุปกรณ์อื่นในเครือข่าย (
+UPnP sul router: ricerca in corso	UPnP ในเราเตอร์: กำลังค้นหา
+UPnP: ricerca in corso	UPnP: กำลังค้นหา
+UPnP: tentativo 	UPnP: ครั้งที่ 
+Usa programmi digitali (WSJT-X, JTDX, JS8Call, fldigi…) con questo client	ใช้โปรแกรมดิจิทัล (WSJT-X, JTDX, JS8Call, fldigi…) กับไคลเอนต์นี้
+Usa queste porte	ใช้พอร์ตเหล่านี้
+Usa un rigctld esterno già avviato	ใช้ rigctld ภายนอกที่ทำงานอยู่แล้ว
+Uscita: verso l'ingresso TX della radio	เอาต์พุต: ไปยังอินพุต TX ของวิทยุ
+Utente	ผู้ใช้
+utente	ผู้ใช้
+Vai	ไป
+Variabili: {MYCALL} mio nominativo · {CALL} corrispondente · {NR} numero progressivo · {RST} rapporto. Prova = ascolto in sidetone locale, senza trasmettere. In trasmissione il testo è inviato con il keyer interno della radio (send_morse).	ตัวแปร: {MYCALL} นามเรียกขานของฉัน · {CALL} คู่สถานี · {NR} หมายเลขลำดับ · {RST} รายงาน ลอง = ฟังด้วยเสียงมอนิเตอร์ในเครื่อง โดยไม่ส่ง เมื่อส่ง ข้อความจะส่งด้วยคีย์เยอร์ในตัวของวิทยุ (send_morse)
+Velocità	ความเร็ว
+velocità	ความเร็ว
+Velocità RX	ความเร็ว RX
+Velocità TX	ความเร็ว TX
+Verde	เขียว
+verde	เขียว
+verifico IPv4 / IPv6…	กำลังตรวจ IPv4 / IPv6…
+versione non supportata	ไม่รองรับเวอร์ชันนี้
+VERSIONI COMPATIBILI\nServer e client devono avere versioni dello stesso «protocollo». La versione di questo PC è nella finestra «Informazioni e licenze».\n  Versioni          Protocollo   Compatibili con\n  0.1.0 – 0.1.3     1            solo 0.1.x\n  0.2.0 – 0.2.8     2            tutte le 0.2.x\n  0.3.0 - 0.6.0     3            solo 0.3.x (numero a 10 cifre, codice fisso, più client, sicurezza TX, panadapter; 0.3.1 browser;\n                                 0.3.2 aggiornamenti automatici)\nDentro la serie 0.2 alcune funzioni servono su tutti e due i PC:\n  scelta delle schede audio del server dal client ......... 0.2.1 o successiva\n  server senza UPnP e collegamento sulla rete locale ...... 0.2.2 o successiva\n  scambio della versione e controllo automatico ........... 0.2.3 o successiva\n  porte in uscita del client comunicate al server ......... 0.2.4 o successiva\n  protezione ROS (avviso e blocco della trasmissione) ..... 0.2.4 o successiva\n  CAT e audio del server via TCI ......................... 0.2.5 sul server\n  ciclo delle porte anche nell'abbinamento ............... 0.2.7 su entrambi i PC\n  numero a 10 cifre ed elenco dei server sul client ....... 0.3.0 su entrambi i PC\n  più client sul server e codice fisso del server ......... 0.3.0 su entrambi i PC\n  sicurezza in trasmissione, comandi radio, panadapter .... 0.3.0 su entrambi i PC\n  accesso dal browser (pagina web HTTPS) .................. 0.3.1 sul server\n  aggiornamenti automatici ............................... 0.3.2 su ciascun PC (ognuno si aggiorna per sé)\nDalla 0.2.3 i due PC si scambiano la versione (sul broker MQTT durante l'abbinamento e all'inizio di ogni\ncollegamento). Se il protocollo è diverso l'abbinamento si ferma e compare una finestra; se l'altro PC è\npiù vecchio compare un avviso. La versione dell'altro PC si vede nella riga della sua rete.	เวอร์ชันที่เข้ากันได้\nเซิร์ฟเวอร์และไคลเอนต์ต้องมีเวอร์ชันของ «โปรโตคอล» เดียวกัน เวอร์ชันของคอมพิวเตอร์นี้อยู่ในหน้าต่าง «เกี่ยวกับและสัญญาอนุญาต»\n  เวอร์ชัน          โปรโตคอล     เข้ากันได้กับ\n  0.1.0 – 0.1.3     1            เฉพาะ 0.1.x\n  0.2.0 – 0.2.8     2            0.2.x ทั้งหมด\n  0.3.0 - 0.6.0     3            เฉพาะ 0.3.x (ตัวเลข 10 หลัก, รหัสถาวร, หลายไคลเอนต์, ความปลอดภัยในการส่ง, panadapter; 0.3.1 เบราว์เซอร์;\n                                 0.3.2 การอัปเดตอัตโนมัติ)\nในชุด 0.2 บางฟีเจอร์ต้องมีทั้งสองเครื่อง:\n  เลือกการ์ดเสียงของเซิร์ฟเวอร์จากไคลเอนต์ ..... 0.2.1 ขึ้นไป\n  เซิร์ฟเวอร์ไม่มี UPnP และเชื่อมต่อในเครือข่ายภายใน 0.2.2 ขึ้นไป\n  แลกเปลี่ยนเวอร์ชันและตรวจอัตโนมัติ .......... 0.2.3 ขึ้นไป\n  แจ้งพอร์ตขาออกของไคลเอนต์ให้เซิร์ฟเวอร์ ...... 0.2.4 ขึ้นไป\n  การป้องกัน SWR (เตือนและบล็อกการส่ง) ......... 0.2.4 ขึ้นไป\n  CAT และเสียงของเซิร์ฟเวอร์ผ่าน TCI ............ 0.2.5 บนเซิร์ฟเวอร์\n  วงรอบพอร์ตในการจับคู่ด้วย .................. 0.2.7 ทั้งสองเครื่อง\n  ตัวเลข 10 หลักและรายการเซิร์ฟเวอร์บนไคลเอนต์ . 0.3.0 ทั้งสองเครื่อง\n  หลายไคลเอนต์บนเซิร์ฟเวอร์และรหัสถาวร ......... 0.3.0 ทั้งสองเครื่อง\n  ความปลอดภัยในการส่ง คำสั่งวิทยุ panadapter ..... 0.3.0 ทั้งสองเครื่อง\n  การเข้าผ่านเบราว์เซอร์ (หน้าเว็บ HTTPS) ......... 0.3.1 บนเซิร์ฟเวอร์\n  การอัปเดตอัตโนมัติ ......................... 0.3.2 ทุกเครื่อง (แต่ละเครื่องอัปเดตตัวเอง)\nตั้งแต่ 0.2.3 ทั้งสองเครื่องแลกเปลี่ยนเวอร์ชันกัน (ผ่าน MQTT broker ตอนจับคู่และตอนเริ่มการเชื่อมต่อทุกครั้ง)\nหากโปรโตคอลต่างกัน การจับคู่จะหยุดและมีหน้าต่างขึ้น; หากคอมพิวเตอร์อีกเครื่อง\nเก่ากว่า จะมีคำเตือน เวอร์ชันของคอมพิวเตอร์อีกเครื่องดูได้ที่บรรทัดเครือข่ายของเครื่องนั้น
+Versioni non compatibili	เวอร์ชันเข้ากันไม่ได้
+verso il programma: 	ไปยังโปรแกรม: 
+Viola	ม่วง
+viola	ม่วง
+virtuale	เสมือน
+VOICE KEYER · 8 messaggi WAV	คีย์เสียงพูด · ข้อความ WAV 8 ชุด
+Vol. ingr.	ระดับเข้า
+Vol. usc.	ระดับออก
+VOX (nessun comando)	VOX (ไม่มีคำสั่ง)
+VOX (si accende solo con il pulsante «VOX» accanto al PTT del client, ed è spento a ogni avvio): soglia in dBFS sul microfono (più bassa = più sensibile, di solito tra -40 e -25) e tenuta in millisecondi dopo l'ultima parola. Serve la cuffia: con l'altoparlante il VOX si accenderebbe con l'audio della radio (il programma prova a riconoscerlo e lo ignora). Opus: banda dell'audio compresso in ciascun verso; 16 kbit/s va bene quasi sempre, 8 kbit/s per il telefono in giro, 24-32 per la musica dei net.	VOX (เปิดได้เฉพาะด้วยปุ่ม «VOX» ข้าง PTT ของไคลเอนต์ และปิดทุกครั้งที่เริ่ม): เกณฑ์เป็น dBFS ที่ไมโครโฟน (ต่ำ = ไวขึ้น ปกติระหว่าง -40 ถึง -25) และเวลาค้างเป็นมิลลิวินาทีหลังคำสุดท้าย ต้องใช้หูฟัง: หากใช้ลำโพง VOX จะทำงานเพราะเสียงวิทยุ (โปรแกรมพยายามรู้จำและไม่สนใจ) Opus: แบนด์วิดท์ของเสียงที่บีบอัดในแต่ละทิศทาง; 16 kbit/s เพียงพอเกือบทุกกรณี 8 kbit/s สำหรับโทรศัพท์ขณะเดินทาง 24-32 สำหรับเพลงในการคุยเป็นวง
+VOX, SQUELCH VOCALE E REGISTRAZIONE	VOX, SQUELCH เสียงพูด และการบันทึกเสียง
+VOX: soglia	VOX: เกณฑ์
+Vuoi chiedere al peer di invertire i ruoli? Il server diventerà client e viceversa.	ขอให้คู่สถานีสลับบทบาทหรือไม่? เซิร์ฟเวอร์จะเป็นไคลเอนต์และกลับกัน
+WEB porta 	พอร์ต WEB 
+Windows nega l'accesso al microfono: sbloccalo in Impostazioni › Privacy › Microfono sul server.	Windows ปฏิเสธการเข้าถึงไมโครโฟน: อนุญาตบนเซิร์ฟเวอร์ใน การตั้งค่า › ความเป็นส่วนตัว › ไมโครโฟน
+WinKeyer non avviato: 	WinKeyer ไม่เริ่ม: 
+WINKEYER PER I PROGRAMMI DI LOG (CLIENT)	WINKEYER สำหรับโปรแกรมบันทึก (ไคลเอนต์)
+WinKeyer per i programmi di log (N1MM, DXLog, TR4W, Win-Test, QLog…): il CW che mandano parte dalla radio	WinKeyer สำหรับโปรแกรมบันทึก (N1MM, DXLog, TR4W, Win-Test, QLog…): CW ที่โปรแกรมเหล่านี้ส่งจะออกทางวิทยุ
+«Aggiorna adesso» la installa e riavvia il programma.	«อัปเดตตอนนี้» ติดตั้งและเริ่มโปรแกรมใหม่
+«Porta al pitch» sposta il VFO A perché questo segnale cada sul pitch del decodificatore principale.	«ไปที่ระดับเสียง» เลื่อน VFO A ให้สัญญาณนี้ตรงกับระดับเสียงของตัวถอดรหัสหลัก
+«virtuale» crea una porta seriale finta: nel programma di log indica come porta del WinKeyer il percorso «winkeyer» nella cartella delle impostazioni (	«เสมือน» สร้างพอร์ตอนุกรมจำลอง: ในโปรแกรมบันทึกให้ระบุพาธ «winkeyer» ในโฟลเดอร์การตั้งค่าเป็นพอร์ต WinKeyer (
+»  · Esc interrompe	»  · Esc หยุด
+» dall'elenco e cancello la sua chiave? Per usarlo di nuovo servirà un nuovo numero di abbinamento.	» ออกจากรายการและลบกุญแจหรือไม่? หากจะใช้อีกต้องมีตัวเลขจับคู่ใหม่
+» e come PTT «CAT». Non serve la porta seriale. La password resta cifrata su questo PC.	» และ PTT เป็น «CAT» ไม่ต้องใช้พอร์ตอนุกรม รหัสผ่านถูกเข้ารหัสเก็บไว้ในคอมพิวเตอร์นี้
+» e mi collego a «	» และเชื่อมต่อกับ «
+» non si legge: abbinalo di nuovo.	» อ่านไม่ได้: จับคู่ใหม่
+», uscita «	», เอาต์พุต «
+»? Cancello la sua chiave: non potrà più collegarsi	»? จะลบกุญแจ: จะเชื่อมต่อไม่ได้อีก
+È disponibile IP-TRX-CTRL 	มีให้ใช้: IP-TRX-CTRL 
+■ Ferma	■ หยุด
+▶ inviato · ◀ ricevuto	▶ ส่ง · ◀ รับ
+● Registra	● บันทึกเสียง
+Lingua dell'interfaccia. Le scritte non ancora tradotte si vedono in inglese (in italiano per l'inglese). Cambia al riavvio del programma.	ภาษาของอินเทอร์เฟซ ข้อความที่ยังไม่ได้แปลจะแสดงเป็นภาษาอังกฤษ การเปลี่ยนแปลงมีผลเมื่อเริ่มโปรแกรมใหม่
+Ingr.	เข้า
+Porta 	พอร์ต 
+Motivo: 	สาเหตุ: 
+Stato: 	สถานะ: 
+Nominativo: 	นามเรียกขาน: 
+Memoria: 	หน่วยความจำ: 

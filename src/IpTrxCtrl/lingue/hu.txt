@@ -1,0 +1,1133 @@
+# IP-TRX-CTRL - Magyar (hu) translation of the user interface. UTF-8. Same method as YA-NEC.
+# One entry per line: <Italian key><TAB><translation>. Keys are listed in chiavi.txt (same folder).
+# In both columns the two characters \n mean a line break. Keep the placeholders {MYCALL}, {CALL}, {NR}, {RST}.
+# Keys that start or end with a space or punctuation are pieces of longer sentences: keep those spaces.
+# Lines starting with # are comments. Missing entries are shown in English.
+\n\nIn alternativa: attivare UPnP sul router principale, mettere in DMZ il PC 	\n\nVagy: kapcsold be az UPnP-t a fő routerben, tedd ezt a gépet DMZ-be 
+\n\nPorte da aprire sul router principale verso questo PC (	\n\nA fő routerben erre a gépre továbbítandó portok (
+\n\nQueste porte cambiano a ogni avvio: per inoltrarle a mano scegline due fisse in Impostazioni › PORTE APERTE SUL ROUTER.	\n\nEzek a portok minden indításkor változnak: kézi továbbításhoz válassz két rögzítettet a Beállítások › ROUTERBEN NYITOTT PORTOK részben.
+\n\nSono le porte che hai scelto: controlla che l'inoltro sul router punti a questo PC.	\n\nEzeket a portokat választottad: ellenőrizd, hogy a routerben a továbbítás erre a gépre mutat.
+\nIP pubblico 	\nNyilvános IP 
+\nRete di questo PC: 	\nEnnek a gépnek a hálózata: 
+  (si gestisce nelle Impostazioni)	  (a Beállításokban kezelve)
+  HELLO cifrato	  titkosított HELLO
+  · in coda: 	  · sorban: 
+ (aperte anche con UPnP)	 (UPnP-vel is megnyitva)
+ (atteso: il server ha verificato che da internet non si entra)	 (várható: a szerver ellenőrizte, hogy az internetről senki sem jut be)
+ (funziona con DMZ, inoltro manuale sul router o sulla stessa rete locale)	 (DMZ-vel, a router kézi továbbításával vagy ugyanazon a helyi hálózaton működik)
+ (inoltro manuale sul router)	 (kézi továbbítás a routerben)
+ (molti router non permettono di rientrare dal proprio IP pubblico)	 (sok router nem enged vissza a saját nyilvános IP-jén keresztül)
+ (normale se questo PC non è sulla rete di casa del server)	 (normális, ha ez a gép nincs a szerver otthoni hálózatán)
+ (pedale / tasto) non apribile: 	 (pedál / billentyű) nem nyitható meg: 
+ (porta del PC 	 (a gép portja 
+ (prima 	 (előtte 
+ (protocollo 	 (protokoll 
+ (questa è la 	 (ez 
+ (serve DMZ o inoltro manuale)	 (DMZ vagy kézi továbbítás kell)
+ (soglia di blocco 	 (tiltási küszöb 
+ (sorgente 	 (forrás 
+ (spesso è l'IP condiviso dell'operatore, CGNAT).	 (gyakran a szolgáltató megosztott IP-je, CGNAT).
+ (tentativo 	 (próba 
+ (una porta nuova per lato a ogni giro)…	 (minden körben új port mindkét oldalon)…
+ (vale in rete locale, con DMZ o inoltro manuale)	 (helyi hálózaton, DMZ-vel vagy kézi továbbítással érvényes)
+ (vale in rete locale, con DMZ o inoltro manuale; da fuori serve il collegamento inverso)	 (helyi hálózaton, DMZ-vel vagy kézi továbbítással érvényes; kívülről fordított kapcsolat kell)
+ aperta sul router	 nyitva a routerben
+ aperta sul router con 	 nyitva a routerben ezzel: 
+ aperta sul router verso la porta 	 nyitva a routerben a következő portra: 
+ broker ok	 bróker OK
+ broker. Impronta del certificato: 	 bróker. Tanúsítvány ujjlenyomata: 
+ caratteri, come nel menu della radio (Icom Network User 16, Kenwood KNS 32).	 karakter, mint az állomás menüjében (Icom Network User 16, Kenwood KNS 32).
+ CAT tramite rigctld con il modello Hamlib scelto sopra (vuoto: quello della radio riconosciuta). Salva, riapri le Impostazioni e come scheda audio del server scegli «	 CAT rigctld-n keresztül a fent választott Hamlib modellel (üres: a felismert állomásé). Mentsd, nyisd meg újra a Beállításokat, és válaszd a szerver hangkártyájának: «
+ cavi virtuali: usa un cavo per direzione.	 virtuális kábelek: irányonként egy kábelt használj.
+ chiede di invertire i ruoli. Accetti?	 szerepcserét kér. Elfogadod?
+ chiusa sul router	 zárva a routerben
+ cifre, o 	 számjegy, vagy 
+ client abbinati	 párosított kliensek
+ collegato	 csatlakozva
+ collegato con TLS (certificato verificato)	 csatlakozva TLS-sel (tanúsítvány ellenőrizve)
+ collegato, attendo lo stato della radio	 csatlakozva, várom az állomás állapotát
+ con 	 ezzel: 
+ con il protocollo UDP di WSJT-X (GridTracker, JTAlert, Log4OM, N1MM…). Si cambia in Impostazioni › REGISTRO DEI QSO.	 a WSJT-X UDP protokolljával (GridTracker, JTAlert, Log4OM, N1MM…). A Beállítások › QSO NAPLÓ részben módosítható.
+ con passo 	 lépésközzel 
+ dal server (sparisce per tutti i client)?	 a szerverről (minden kliens számára eltűnik)?
+ del client	 kliens
+ del PC	 gép
+ del server precedente, salto	 az előző szerveré, kihagyom
+ diverso da quello visto da internet: CGNAT o doppio NAT	 eltér az internetről láthatótól: CGNAT vagy kettős NAT
+ e altri 	 és mások 
+ e fermato messaggi WAV e CW: la radio non trasmette finché non sblocchi.\n\n	 és leállítottam a WAV üzeneteket és a CW-t: az állomás nem ad, amíg fel nem oldod.\n\n
+ e viene scollegato subito	 és azonnal bontja a kapcsolatot
+ giri né il server né il client hanno aperto una porta raggiungibile	 kör alatt sem a szerver, sem a kliens nem nyitott elérhető portot
+ Hz, ricampionato a 	 Hz, újramintavételezve: 
+ Il CAT passa da rigctld con il modello Hamlib della radio (scelto qui o riconosciuto dall'indirizzo CI-V), l'audio della radio arriva al microfono e all'altoparlante di questo PC, PTT e CW via CAT, panadapter dallo scopio della radio. La password resta cifrata su questo PC.	 A CAT rigctld-n keresztül megy az állomás Hamlib modelljével (itt választva vagy a CI-V címből felismerve), az állomás hangja ennek a gépnek a mikrofonjába és hangszórójába jut, PTT és CW CAT-on keresztül, panadapter az állomás kijelzőjéről. A jelszó titkosítva marad ezen a gépen.
+ in 10 minuti, ultimo: 	 10 perc alatt, utolsó: 
+ in rete (	 a hálózaton (
+ in uso	 használatban
+ kHz (torna all'ultima frequenza usata sulla banda)	 kHz (visszaáll a sávon utoljára használt frekvenciára)
+ NON aperta sul router	 NINCS nyitva a routerben
+ non apribile o chiusa: 	 nem nyitható meg vagy zárva: 
+ non apribile: 	 nem nyitható meg: 
+ non raggiungibile da internet: provo la successiva	 nem érhető el az internetről: próbálom a következőt
+ non raggiungibile: 	 nem érhető el: 
+ non riuscita: 	 sikertelen: 
+ non riuscito: 	 sikertelen: 
+ non è raggiungibile da internet; la tengo per la rete locale	 nem érhető el az internetről; megtartom a helyi hálózathoz
+ occupata (	 foglalt (
+ per il codice fisso del server.	 a szerver rögzített kódjára.
+ perso dopo 12 tentativi	 elveszett 12 próbálkozás után
+ programma/i collegato/i	 program csatlakozva
+ pronta	 kész
+ QSO. Il file ADIF va bene per LoTW (TQSL), QRZ, Club Log e gli altri programmi di log.	 QSO. Az ADIF fájl jó a LoTW (TQSL), QRZ, Club Log és más naplóprogramok számára.
+ Ricorda di aggiornare anche l'altro PC.	 Ne felejtsd el a másik gépet is frissíteni.
+ rifiutata dal router (	 a router elutasította (
+ s): ho tolto il PTT. Rilascialo e premilo di nuovo per trasmettere ancora.	 s): elengedtem a PTT-t. Engedd el, és nyomd meg újra az újabb adáshoz.
+ sulla porta del CAT: lo comanda rigctld	 a CAT porton: a rigctld kezeli
+ tasti già usati da altri programmi	 a billentyűket már más programok használják
+ tasti non registrati	 billentyűk nincsenek regisztrálva
+ TCP (controllo)	 TCP (vezérlés)
+ TCP (controllo)\n• 	 TCP (vezérlés)\n• 
+ TCP e UDP (audio)	 TCP és UDP (hang)
+ tentativi	 próbálkozás
+ usa la 	 használja 
+ usa la versione 	 ezt a verziót használja: 
+ usa una versione precedente alla 0.2.3: funziona, ma non dice la sua versione. 	 0.2.3-nál régebbi verziót használ: működik, de nem jelzi a verzióját. 
+ · abbinato il 	 · párosította 
+ · aperte con PCP	 · PCP-vel megnyitva
+ · ascoltano 	 · hallgató: 
+ · audio cifrato AES-256	 · AES-256 titkosított hang
+ · audio LPCM 16 bit a 	 · LPCM hang 16 bit, 
+ · client del server di 	 · szerver kliense itt: 
+ · client diretto alla radio 	 · az állomás közvetlen kliense 
+ · Codice di accesso: 	 · Jelszó: 
+ · coincide	 · egyeznek
+ · COLLEGAMENTO DIRETTO	 · KÖZVETLEN KAPCSOLAT
+ · collegamento diretto	 · közvetlen kapcsolat
+ · collegamento inverso sulla porta 	 · fordított kapcsolat a porton 
+ · collegamento inverso sulle porte del client 	 · fordított kapcsolat a kliens portjain 
+ · COLLEGATO ORA	 · MOST CSATLAKOZVA
+ · compatibili	 · kompatibilisek
+ · controllato ogni 60 s	 · 60 mp-enként ellenőrizve
+ · da internet NON raggiungibili: controlla l'inoltro sul router verso 	 · NEM érhető el az internetről: ellenőrizd a router továbbítását ide: 
+ · dal programma: 	 · a programtól: 
+ · dalla sua rete escono solo le porte 	 · a hálózatából csak ezek a portok mennek ki: 
+ · Esc interrompe	 · Esc megszakít
+ · frequenze RX 	 · RX frekvenciák 
+ · in ascolto: 	 · figyel: 
+ · IN USO	 · HASZNÁLATBAN
+ · indirizzo 	 · cím 
+ · IP esterno 	 · külső IP 
+ · IP esterno dichiarato dal router: 	 · a router által jelzett külső IP: 
+ · la sua rete fa uscire solo le porte 	 · a hálózata csak ezeket a portokat engedi ki: 
+ · le comunico al broker MQTT	 · jelzem őket az MQTT brókernek
+ · massimo 	 · legfeljebb 
+ · modello non riconosciuto	 · a modell nincs felismerve
+ · NON coincide con quello del router: probabile CGNAT o doppio NAT	 · NEM egyezik a routerével: valószínűleg CGNAT vagy kettős NAT
+ · offset: passo 	 · eltolás: lépés 
+ · PCP non riuscito: firewall IPv6 da aprire a mano	 · a PCP sikertelen: az IPv6 tűzfalat kézzel kell megnyitni
+ · porte 	 · portok 
+ · porte NON raggiungibili da internet	 · az internetről NEM elérhető portok
+ · profilo 	 · profil 
+ · QSO iniziato alle 	 · a QSO kezdete: 
+ · raggiungibili da internet	 · elérhető az internetről
+ · rete locale 	 · helyi hálózat 
+ · server: la radio è collegata qui · audio cifrato AES-256	 · szerver: az állomás itt csatlakozik · AES-256 titkosított hang
+ · SOLO ASCOLTO	 · CSAK HALLGATÁS
+ · tu sei in solo ascolto	 · csak hallgatsz
+ · uguale a quello del server: siete sulla stessa rete, provo prima la rete locale	 · ugyanaz, mint a szerveré: egy hálózaton vagytok, először a helyi hálózatot próbálom
+ · ultimo uso 	 · utoljára használt 
+ · verifica da internet: 	 · ellenőrzés az internetről: 
+ · versione 	 · verzió 
+ è aperta sul router ma non è raggiungibile da internet: la chiudo e ne provo un'altra (	 nyitva van a routerben, de nem érhető el az internetről: bezárom és mást próbálok (
+ è chiusa)	 zárva)
+ è pronta: si installa da sola e il programma si riavvia appena finisce la sessione.	 kész: magától települ, és a program újraindul, amint a munkamenet véget ér.
+ è raggiungibile da internet	 elérhető az internetről
+ è raggiungibile: ora è la porta di controllo del server (la 	 elérhető: mostantól ez a szerver vezérlőportja (a 
+ → il PC server scarta le connessioni: quasi certamente il firewall di Windows sul server (Impostazioni › Rete › «Consenti nel firewall»)	 → a szervergép elutasítja a kapcsolatokat: szinte biztosan a Windows tűzfal a szerveren (Beállítások › Hálózat › «Engedélyezés a tűzfalban»)
+(file assente)\n	(hiányzó fájl)\n
+(nessuna radio)	(nincs állomás)
+(nessuna)	(nincs)
+(non leggibile: 	(olvashatatlan: 
+(protezione disattivata 	(védelem kikapcsolva 
+(stessa porta del CAT)	(ugyanaz a port, mint a CAT)
+(stessa porta del PTT)	(ugyanaz a port, mint a PTT)
+(… solo l'ultima parte: 	(… csak az utolsó rész: 
+) al tentativo 	) a következő próbálkozásnál: 
+) non è scrivibile con il tuo utente: installa la versione nuova a mano	) nem írható a felhasználód számára: telepítsd kézzel az új verziót
+) · Ctrl+Alt+F1..F8 da altri programmi · Esc interrompe	) · Ctrl+Alt+F1..F8 más programokból · Esc megszakít
+) · IP esterno 	) · külső IP 
+) · le comunico al broker MQTT	) · jelzem őket az MQTT brókernek
+) · senza server	) · szerver nélkül
+), non dal router principale: non lo considero	), nem a fő routertől: figyelmen kívül hagyom
+), non il router che porta a internet: le porte aperte lì non arrivano da fuori. Cerco un altro router UPnP…	), nem az internet felé néző router: az ott megnyitott portok kívülről nem engednek be. Másik UPnP routert keresek…
+), non sul router principale	), nem a fő routerben
+), questo PC la 	), ez a gép 
+): abbinamenti e accessi dal browser sospesi per 15 minuti. I client già abbinati si collegano normalmente.	): a párosítás és a böngészős elérés 15 percre letiltva. A már párosított kliensek a szokásos módon csatlakoznak.
+): chiudi ARCP-890 o un altro programma KNS; il CAT funziona, l'audio no	): zárd be az ARCP-890-et vagy más KNS programot; a CAT működik, a hang nem
+): chiudi l'altro programma TCI o cambia porta	): zárd be a másik TCI programot, vagy válts portot
+): chiudi l'altro rigctld o cambia porta	): zárd be a másik rigctld-t, vagy válts portot
+): la trasmissione remota è bloccata per 	): a távoli adás letiltva még 
+): le chiedo al router come porte esterne	): külső portként kérem őket a routertől
+): nessuna risposta	): nincs válasz
+): restano quelle di prima.	): a korábbiak megmaradnak.
+): se è una VPN, spegnila e riavvia il programma.	): ha ez VPN, kapcsold ki, és indítsd újra a programot.
+): visto come 	): így látszik: 
+, audio TCP e UDP 	, hang TCP és UDP 
+, audio TCP/UDP 	, hang TCP/UDP 
+, audio UDP 	, hang UDP 
+, da −50 a +50 kHz, rotella del mouse = un passo	, −50 és +50 kHz között, egérgörgő = egy lépés
+, di altre sessioni 	, más munkamenetekből 
+, doppioni 	, ismétlődők 
+, identificativo 	, ID 
+, in ritardo 	, késve érkezettek 
+, internet non raggiungibile)	, az internet nem érhető el)
+, inviati 	, elküldve 
+, oppure attivare UPnP sul router del client (allora apre le porte il client).\n\nDalla stessa rete locale il collegamento funziona comunque.	, vagy kapcsold be az UPnP-t a kliens routerében (akkor a kliens nyitja meg a portokat).\n\nUgyanarról a helyi hálózatról a kapcsolat így is működik.
+, pronto 	, kész 
+, PTT spostato su 	, PTT áthelyezve ide: 
+, verso questo PC 	, erre a gépre 
+. Attiva l'UPnP sul router principale (di solito 192.168.1.1 o 192.168.0.1), oppure scegli due porte in Impostazioni › PORTE APERTE SUL ROUTER e inoltrale a mano	. Kapcsold be az UPnP-t a fő routerben (általában 192.168.1.1 vagy 192.168.0.1), vagy válassz két portot a Beállítások › ROUTERBEN NYITOTT PORTOK részben, és továbbítsd őket kézzel
+. Clic sulla barra del ROS per sbloccare.	. Kattints az SWR sávra a feloldáshoz.
+. Indirizzi: 	. Címek: 
+. Per farlo rientrare servirà un nuovo abbinamento.	. Az újbóli beengedéséhez új párosítás kell.
+. Pubblicati su 	. Megjelent: 
+. Quando si scollega, il primo che si ricollega prende la radio.	. Amikor kilép, az állomást az veszi át, aki elsőként csatlakozik újra.
+. Riprovo da solo tra 30 secondi.	. 30 másodperc múlva magam próbálom újra.
+. Riprovo più tardi, oppure scaricalo dalla pagina.	. Később újra próbálom, vagy töltsd le az oldalról.
+. Scaricala dalla pagina delle release.	. Töltsd le a verziók oldaláról.
+. Tabella delle versioni compatibili: Aiuto › Versioni compatibili.	. Kompatibilis verziók táblázata: Súgó › Kompatibilis verziók.
+/2 senza risposta, riprovo	/2 válasz nélkül, újrapróbálom
+/3: router non trovato (	/3: a router nem található (
+0,1 kHz in CW	0,1 kHz CW-ben
+0.2.2 o precedente	0.2.2 vagy régebbi
+1 kHz in fonia	1 kHz beszédben
+: aggiunto ai candidati	: hozzáadva a jelöltekhez
+: avvio…	: indul…
+: c'è un operatore alla radio. Clic qui per togliere il blocco.	: operátor van az állomásnál. Kattints ide a tiltás feloldásához.
+: chiusura non riuscita (	: a bezárás sikertelen (
+: doppio NAT (davanti c'è un altro router)	: kettős NAT (van előtte még egy router)
+: funziona, ma mancano alcune funzioni nuove. Conviene aggiornarlo alla 	: működik, de néhány új funkció hiányzik. Jobb frissíteni erre: 
+: già usata da un altro programma di questo PC, torno alle porte automatiche	: már egy másik program használja ezen a gépen, visszatérek az automatikus portokhoz
+: il programma può aprire da solo le porte. IP esterno dichiarato dal router: 	: a program maga is meg tudja nyitni a portokat. A router által jelzett külső IP: 
+: il router non apre porte, uso la porta del PC 	: a router nem nyit portot, a gép portját használom 
+: il router non risponde	: a router nem válaszol
+: il router rifiuta tutte le porte	: a router minden portot elutasít
+: IP condiviso dell'operatore (CGNAT)	: a szolgáltató megosztott IP-je (CGNAT)
+: la porta 	: port 
+: macro vuota (usa il pulsante Macro…)	: üres makró (használd a Makró… gombot)
+: nessun dato della cascata (controlla porta, velocità, indirizzo e che la porta sia impostata come CI-V)	: nincs vízesés adat (ellenőrizd a portot, a sebességet, a címet, és hogy a port CI-V-re van-e állítva)
+: nessun dato della cascata, la riaccendo	: nincs vízesés adat, újra bekapcsolom
+: nessun file assegnato (usa il pulsante File WAV…)	: nincs hozzárendelt fájl (használd a WAV fájlok… gombot)
+: nessun router UPnP, porta non aperta	: nincs UPnP router, a port nincs megnyitva
+: nessuna in questo momento. Scegli due porte qui sopra (per esempio 47001 e 47002) e inoltrale sul router verso 	: egyelőre nincs. Válassz itt fent két portot (például 47001 és 47002), és továbbítsd őket a routerben ide: 
+: nessuna porta aperta dopo 	: nem nyílt meg port ennyi után: 
+: nome non risolto	: a név nem oldható fel
+: non disponibile con questa radio (o non ancora letto)	: ezzel az állomással nem elérhető (vagy még nincs beolvasva)
+: panadapter in rete non ancora disponibile	: a hálózati panadapter még nem elérhető
+: porta 	: port 
+: porta esterna 	: külső port 
+: porta TCP 	: TCP port 
+: porta UDP 	: UDP port 
+: propongo le mie porte	: felajánlom a portjaimat
+: provo con 	: próbálom 
+: provo una sola porta (le altre sarebbero bloccate allo stesso modo)	: csak egy portot próbálok (a többit ugyanúgy blokkolnák)
+: riconosciuta come 	: felismerve mint 
+: rilascia il PTT e riprova.	: engedd el a PTT-t, és próbáld újra.
+: ripetitore o nodo mesh in modo router, decoder, router in cascata), 	: jelismétlő vagy mesh csomópont router módban, dekóder, kaszkádolt routerek), 
+: ripetitore, nodo mesh, decoder o router in cascata), quindi le porte non sono state aperte sul router giusto.	: jelismétlő, mesh csomópont, dekóder vagy kaszkádolt router), így a portok nem a megfelelő routerben nyíltak meg.
+: riprovo le porte	: újrapróbálom a portokat
+: router senza UPnP, provo la porta locale 	: UPnP nélküli router, a helyi portot próbálom 
+: router senza UPnP, uso la porta del PC 	: UPnP nélküli router, a gép portját használom 
+: se il client non entra, si passa al ciclo delle porte con il collegamento inverso	: ha a kliens nem jut be, a fordított kapcsolatos portciklussal folytatódik
+: serve UPnP, DMZ o un inoltro manuale sul router di questo PC, oppure i due PC sulla stessa rete	: UPnP, DMZ vagy kézi továbbítás kell ennek a gépnek a routerében, vagy mindkét gép ugyanazon a hálózaton
+: stesso indirizzo 	: ugyanaz a cím 
+; le porte IPv6 vanno aperte a mano nel router (firewall IPv6)	; az IPv6 portokat kézzel kell megnyitni a routerben (IPv6 tűzfal)
+a cono (mappatura stabile)	kúp (stabil kiosztás)
+Abbina	Párosítás
+Abbina un altro server	Másik szerver párosítása
+Abbina un altro server; quelli già abbinati restano nell'elenco	Másik szerver párosítása; a már párosítottak a listán maradnak
+Abbina un nuovo client	Új kliens párosítása
+Abbinamento	Párosítás
+ABBINAMENTO (una sola volta per server)\nIl server mostra un NUMERO DI 10 CIFRE (es. 482 913 0571), valido 10 minuti e una sola volta: il client lo scrive\ne preme «Abbina». Il numero non contiene l'indirizzo del server: il client lo riceve cifrato (AES-256-GCM) dal\nbroker MQTT, quindi per abbinare serve almeno un broker raggiungibile. Il calcolo della chiave dal numero è\nvolutamente lento (qualche secondo sul client) e cambia ogni 10 minuti: provare tutti i numeri non serve.\nLa finestra mostra il dialogo con i broker MQTT e con il server: ▶ inviato, ◀ ricevuto, ✗ errore, ✓ completato.\n«Copia registro» mette il testo negli appunti.\nSERVER ABBINATI (client): ogni server abbinato resta in un elenco con la sua chiave. Nel riquadro del server della\nfinestra principale si sceglie a quale collegarsi (uno solo per volta: scegliendone un altro il collegamento in\ncorso si chiude); «Abbina nuovo…» aggiunge un server. In Impostazioni › Abbinamento si rinomina o si toglie un\nserver.\nCLIENT ABBINATI (server): anche il server tiene un elenco di client, ognuno con la sua chiave; un abbinamento nuovo\nnon toglie gli altri. Si collega un client per volta: un secondo client trova «server occupato» con il nominativo\ndi chi opera e riprova da solo ogni 30 secondi. In Impostazioni › Abbinamento si rinomina un client o gli si\ntoglie l'accesso (chiave cancellata, scollegato subito se è collegato).\nCODICE FISSO DEL SERVER: opzione delle Impostazioni (disattivata all'installazione). Un codice di 12 cifre che vale\nfinché non lo cambi: chi lo riceve si abbina quando vuole, scrivendolo al posto del numero. Comodo ma meno sicuro\ndel numero temporaneo: dallo solo a persone fidate e cambialo se è circolato troppo. Cambiarlo non toglie\nl'accesso ai client già abbinati.\nINDIRIZZI CIFRATI: l'indirizzo IP del server passa solo cifrato sui broker MQTT (abbinamento e riconnessioni) e\nnei codici di riserva; i nomi dei canali MQTT sono impronte che non rivelano nulla.	PÁROSÍTÁS (szerverenként csak egyszer)\nA szerver egy 10 JEGYŰ SZÁMOT mutat (pl. 482 913 0571), 10 percig és csak egyszer érvényes: a kliens beírja,\nés megnyomja a «Párosítás» gombot. A szám nem tartalmazza a szerver címét: a kliens titkosítva (AES-256-GCM) kapja meg az\nMQTT brókertől, így a párosításhoz legalább egy elérhető bróker kell. A kulcs kiszámítása a számból\nszándékosan lassú (néhány másodperc a kliensen), és 10 percenként változik: minden szám kipróbálása értelmetlen.\nAz ablak mutatja a párbeszédet az MQTT brókerekkel és a szerverrel: ▶ elküldve, ◀ fogadva, ✗ hiba, ✓ kész.\nA «Napló másolása» a vágólapra teszi a szöveget.\nPÁROSÍTOTT SZERVEREK (kliens): minden párosított szerver saját kulccsal a listán marad. A főablak\nszerver mezőjében választod ki, melyikhez csatlakozz (egyszerre egyhez: másik választása bezárja\naz aktuális kapcsolatot); az «Új párosítása…» szervert ad hozzá. A Beállítások › Párosítás részben átnevezed vagy\neltávolítod a szervert.\nPÁROSÍTOTT KLIENSEK (szerver): a szervernek is van klienslistája, mindegyik saját kulccsal; egy új párosítás\nnem távolítja el a többit. Egyszerre egy kliens csatlakozik: egy másik kliens «a szerver foglalt» üzenetet kap a\nhasználó hívójelével, és 30 másodpercenként magától újra próbálja. A Beállítások › Párosítás részben átnevezed a klienst, vagy\nelveszed a hozzáférését (kulcs törölve, ha csatlakozik, azonnal lecsatlakoztatva).\nA SZERVER RÖGZÍTETT KÓDJA: opció a Beállításokban (telepítéskor kikapcsolva). 12 jegyű kód, érvényes,\namíg meg nem változtatod: aki megkapja, akkor párosít, amikor akar, a szám helyett beírva. Kényelmes, de kevésbé biztonságos,\nmint az ideiglenes szám: csak megbízható embereknek add meg, és változtasd meg, ha túlságosan elterjedt. A változtatás nem veszi el\na már párosított kliensek hozzáférését.\nTITKOSÍTOTT CÍMEK: a szerver IP-címe csak titkosítva megy az MQTT brókereken át (párosítás és újracsatlakozás), valamint\na tartalék kódokban; az MQTT csatornák nevei ujjlenyomatok, amelyek semmit sem árulnak el.
+Abbinamento completato. Da ora il collegamento è automatico.	Párosítás kész. Mostantól a kapcsolat automatikusan jön létre.
+Abbinamento completato: il client è stato aggiunto all'elenco. Da ora il collegamento è automatico.	Párosítás kész: a kliens felkerült a listára. Mostantól a kapcsolat automatikusan jön létre.
+Abbinamento con l'altro PC	Párosítás a másik géppel
+abbinamento da 	párosítás innen: 
+ABBINAMENTO E REGISTRI	PÁROSÍTÁS ÉS NAPLÓK
+Abbinamento in corso…	Párosítás folyamatban…
+Abbinamento non riuscito dopo il ciclo delle porte (vedi il registro).	A párosítás a portciklus után sikertelen (lásd a naplót).
+abbinamento precedente	előző párosítás
+Abbina…	Párosítás…
+ACCESSO DAL BROWSER	BÖNGÉSZŐS ELÉRÉS
+ACCESSO DAL BROWSER (SERVER)	BÖNGÉSZŐS ELÉRÉS (SZERVER)
+ACCESSO DAL BROWSER (server, dalla 0.3.1)\nImpostazioni › Accesso dal browser: il server serve una pagina HTTPS (porta 8443) per telefono, tablet e PC, senza\ninstallare niente. Si entra con il codice fisso del server: il codice non passa in rete (sfida e risposta).\nLa pagina «Trova il server» (Impostazioni › «Salva la pagina…», da tenere come file sul telefono o sul PC) chiede\nl'indirizzo ai broker MQTT con il codice fisso: arriva cifrato insieme all'impronta del certificato. Prova prima\nla VPN, poi la rete di casa, poi l'IP pubblico. Da fuori casa serve una VPN (Tailscale, WireGuard…) o la porta\naperta sul router; dietro CGNAT solo la VPN. La prima volta il browser avvisa del certificato fatto dal server:\nsi confronta l'impronta e si accetta (iPhone: si installa il certificato come profilo). Il browser compare\nnell'elenco dei client come «Browser»: lì si sceglie se può trasmettere. Un operatore per volta, come sempre.	BÖNGÉSZŐS ELÉRÉS (szerver, 0.3.1 óta)\nBeállítások › Böngészős elérés: a szerver HTTPS oldalt kínál (8443-as port) telefonra, táblagépre és számítógépre,\nsemmit sem kell telepíteni. A belépés a szerver rögzített kódjával történik: a kód nem megy át a hálózaton (kihívás és válasz).\nA «Szerver keresése» oldal (Beállítások › «Oldal mentése…», fájlként tárolható a telefonon vagy a gépen) a rögzített\nkóddal kéri a címet az MQTT brókerektől: titkosítva érkezik a tanúsítvány ujjlenyomatával együtt. Először a\nVPN-t próbálja, aztán az otthoni hálózatot, aztán a nyilvános IP-t. Otthonon kívül VPN (Tailscale, WireGuard…) vagy\na routerben nyitott port kell; CGNAT mögött csak VPN. Először a böngésző figyelmeztet a szerver által készített tanúsítványra:\nhasonlítsd össze az ujjlenyomatot, és fogadd el (iPhone: telepítsd a tanúsítványt profilként). A böngésző\n«Böngésző» néven jelenik meg a klienslistán: ott döntöd el, adhat-e. Egyszerre egy operátor, mint mindig.
+Accesso dal browser: pagina web HTTPS della stazione (si entra con il codice fisso)	Böngészős elérés: az állomás HTTPS weboldala (belépés rögzített kóddal)
+accesso rifiutato (nome utente o password): riprovo	hozzáférés megtagadva (felhasználónév vagy jelszó): újrapróbálom
+accesso rifiutato dalla radio (sessione precedente ancora aperta?): mi ricollego	az állomás megtagadta a hozzáférést (az előző munkamenet még nyitva?): újracsatlakozom
+accesso rifiutato, riprovo come 	hozzáférés megtagadva, újrapróbálom így: 
+accesso riuscito	hozzáférés megadva
+Accetta nuovi client con il codice fisso del server	Új kliensek fogadása a szerver rögzített kódjával
+AGC: veloce, medio, lento	AGC: gyors, közepes, lassú
+Aggiorna adesso	Frissítés most
+AGGIORNAMENTI AUTOMATICI (dalla 0.3.2)\nSe la release è più nuova, il programma scarica il pacchetto adatto a questo PC, ne controlla dimensione e impronta\nSHA-256 e si riavvia nella versione nuova, solo quando non c'è una sessione in corso e non si trasmette: con la\nsessione aperta la versione nuova resta pronta e si installa appena finisce. Il server riparte da solo con le stesse\nimpostazioni; impostazioni, chiavi, abbinamenti e registri non si toccano.\nSi aggiornano da soli: Setup e zip di Windows, tar.gz portatili (Linux, Raspberry Pi, Alpine), AppImage,\nIP-TRX-CTRL.app sul Mac (in Applicazioni o in un'altra cartella scrivibile).\nNON si aggiornano da soli i pacchetti di sistema .deb, .rpm, Arch e Slackware (installati da root in /opt): compare\nsolo la riga della versione nuova; si installa il pacchetto nuovo con lo stesso comando della prima volta.\nCon gli aggiornamenti automatici spenti (Impostazioni › Finestra principale) resta la riga in alto con «Aggiorna\nadesso». La 0.3.0 e la 0.3.1 non si aggiornano da sole: la 0.3.2 si installa a mano una volta.	AUTOMATIKUS FRISSÍTÉSEK (0.3.2 óta)\nHa a verzió újabb, a program letölti az ehhez a géphez illő csomagot, ellenőrzi a méretet és az SHA-256\nujjlenyomatot, és csak akkor indul újra az új verzióban, ha nincs munkamenet és nincs adás:\nnyitott munkamenet esetén az új verzió készen vár, és a munkamenet végén települ. A szerver ugyanazokkal a beállításokkal\nindul újra magától; a beállítások, kulcsok, párosítások és naplók érintetlenek maradnak.\nMagától frissül: Windows Setup és zip, hordozható tar.gz (Linux, Raspberry Pi, Alpine), AppImage,\nIP-TRX-CTRL.app Macen (az Alkalmazások vagy más írható mappában).\nNEM frissül magától: a .deb, .rpm, Arch és Slackware rendszercsomagok (root telepíti az /opt alá): csak az\núj verzió sora jelenik meg; az új csomagot ugyanazzal a paranccsal telepíted, mint először.\nKikapcsolt automatikus frissítéssel (Beállítások › Főablak) fent marad a sor a «Frissítés\nmost» gombbal. A 0.3.0 és 0.3.1 nem frissül magától: a 0.3.2-t egyszer kézzel kell telepíteni.
+Aggiornamenti automatici non disponibili su questo PC: 	Az automatikus frissítés ezen a gépen nem elérhető: 
+Aggiornamenti automatici: scarica e installa da solo la versione nuova e riavvia il programma, solo quando non c'è una sessione in corso e non si trasmette	Automatikus frissítés: magától letölti és telepíti az új verziót, és csak akkor indítja újra a programot, ha nincs munkamenet és nincs adás
+aggiornamento	frissítés
+Aggiornamento a 	Frissítés erre: 
+alcune porte risultavano raggiungibili ma la connessione non è riuscita: controlla il firewall di Windows su entrambi i PC	néhány port elérhető volt, de a kapcsolat sikertelen: ellenőrizd a Windows tűzfalat mindkét gépen
+All'UPnP non risponde il router che porta a internet ma un altro apparecchio della rete (	Az UPnP-re nem az internet felé néző router válaszol, hanem egy másik eszköz a hálózaton (
+All'UPnP risponde un altro apparecchio della rete (	Egy másik eszköz a hálózaton válaszol az UPnP-re (
+ALSA non disponibile: 	Az ALSA nem elérhető: 
+ALSA: formato 8 kHz non accettato da 	ALSA: a 8 kHz-es formátumot nem fogadja el 
+ALSA: impossibile aprire 	ALSA: nem nyitható meg 
+Altoparlante (dalla radio)	Hangszóró (az állomásról)
+Altri client e pagine web possono collegarsi in solo ascolto mentre un operatore usa la radio (fino a 8)	Más kliensek és weboldalak csak hallgatásra csatlakozhatnak, amíg egy operátor használja az állomást (legfeljebb 8)
+amministratore	rendszergazda
+Anche con la barra spaziatrice	A szóköz billentyűvel is
+Annulla	Mégse
+Apertura porte sul router…	Portok megnyitása a routerben…
+Apri cartella dati	Adatmappa megnyitása
+Apri il filtro della radio in CW	Az állomás szűrőjének megnyitása CW-ben
+Apri la pagina	Oldal megnyitása
+Apri la pagina delle segnalazioni	Hibabejelentő oldal megnyitása
+Apri la porta anche sul router (UPnP): accesso da internet senza VPN	A port megnyitása a routerben is (UPnP): elérés az internetről VPN nélkül
+Ascolto F	Meghallgatás F
+Attenuatore: ogni clic passa al valore successivo che la radio accetta, poi spento	Csillapító: minden kattintás az állomás által elfogadott következő értékre lép, aztán ki
+Attiva il TCI nel programma della radio (ExpertSDR: Opzioni › TCI, porta 40001 di serie; Thetis: Setup › Network › TCI). Dal TCI arrivano frequenze, modo, split, potenza, S-meter, potenza in uscita e ROS; il PTT «CAT» diventa il PTT TCI. Con l'audio TCI l'audio di ricezione e trasmissione passa dal WebSocket, senza schede né cavi.	Kapcsold be a TCI-t az állomás programjában (ExpertSDR: Options › TCI, alapértelmezett port 40001; Thetis: Setup › Network › TCI). TCI-n keresztül jön a frekvencia, üzemmód, split, teljesítmény, S-mérő, kimenő teljesítmény és SWR; a «CAT» PTT TCI PTT-vé válik. TCI hanggal a vételi és adási hang WebSocketen megy, hangkártyák és kábelek nélkül.
+Attiva il VOX: il PTT parte da solo quando parli e si rilascia dopo la tenuta. Resta attivo finché non lo spegni; alla riapertura del programma è spento. Usa la cuffia. Soglia e tenuta in Impostazioni.	Kapcsold be a VOX-ot: a PTT magától bekapcsol, amikor beszélsz, és a tartási idő után elenged. Bekapcsolva marad, amíg ki nem kapcsolod; a program újranyitásakor ki van kapcsolva. Használj fejhallgatót. Küszöb és tartás a Beállításokban.
+Attiva UPnP almeno su uno dei due router (meglio su tutti e due), controlla che il server sia acceso, poi riavvia il programma. Ogni giro è scritto nel registro sessioni.log (Impostazioni › Apri cartella dati). Guida: Aiuto › Porte e collegamento.	Kapcsold be az UPnP-t legalább az egyik routerben (inkább mindkettőben), ellenőrizd, hogy a szerver fut, majd indítsd újra a programot. Minden kör a sessioni.log naplóba kerül (Beállítások › Adatmappa megnyitása). Útmutató: Súgó › Portok és kapcsolat.
+attivo	aktív
+Attivo sulla porta 	Aktív a porton 
+AUDIO\nSempre 8 kHz, 16 bit mono, cifrato AES-256-GCM.	HANG\nMindig 8 kHz, 16 bit mono, AES-256-GCM titkosítással.
+Audio (TCP e UDP)	Hang (TCP és UDP)
+Audio dal client · verso la radio	Hang a klienstől · az állomásra
+Audio dal programma (il programma lo usa come USCITA)	Hang a programtól (a program KIMENETKÉNT használja)
+Audio della radio via TCI (niente schede audio né cavi virtuali sul server)	Az állomás hangja TCI-n (a szerveren nincs hangkártya vagy virtuális kábel)
+Audio della radio · verso il client	Az állomás hangja · a kliensnek
+AUDIO OPUS (dalla 0.3.6)\nTra due programmi 0.3.6 o successivi l'audio viaggia compresso con Opus (16 kbit/s, voce a 8 kHz) invece che PCM:\nmeno banda, correzione degli errori (FEC) e riempimento dei buchi quando un pacchetto si perde. Con versioni\nprecedenti e con la pagina web resta PCM a 8 kHz; non c'è niente da impostare.	OPUS HANG (0.3.6 óta)\nKét 0.3.6-os vagy újabb program között a hang Opusszal tömörítve megy (16 kbit/s, beszéd 8 kHz-en) PCM helyett:\nkisebb sávszélesség, hibajavítás (FEC) és hézagkitöltés, ha egy csomag elvész. Régebbi\nverziókkal és a weboldallal 8 kHz-es PCM marad; semmit sem kell beállítani.
+Audio verso il programma (il programma lo usa come INGRESSO)	Hang a programnak (a program BEMENETKÉNT használja)
+AUDIO · 8 kHz, 16 bit mono · modalità condivisa	HANG · 8 kHz, 16 bit mono · megosztott mód
+automatico	automatikus
+Avvio…	Indítás…
+Avviso da ROS	SWR figyelmeztetés
+BANDE, PASSO E MEMORIE (dalla 0.3.0)\nBande da 160 m a 70 cm: un clic porta all'ultima frequenza usata su quella banda. Passo di sintonia da 1 Hz a\n25 kHz con ◀ ▶ (anche la rotella sopra i pulsanti). Memorie: «Salva…» le mette in questo PC oppure sul server,\ncomuni a tutti i client; «Vai» (o doppio clic) le richiama.	SÁVOK, LÉPÉSEK ÉS MEMÓRIÁK (0.3.0 óta)\nSávok 160 m-től 70 cm-ig: egy kattintás a sávon utoljára használt frekvenciára visz. Hangolási lépés 1 Hz-től\n25 kHz-ig a ◀ ▶ gombokkal (a gombok fölött az egérgörgővel is). Memóriák: a «Mentés…» erre a gépre vagy a szerverre teszi őket,\nminden kliens számára közösen; az «Ugrás» (vagy dupla kattintás) előhívja őket.
+Benvenuto in IP-TRX-CTRL	Üdvözöl az IP-TRX-CTRL
+Blocco da ROS	SWR tiltás
+Blu	Kék
+blu	kék
+Boost oltre soglia %	Erősítés a küszöb felett %
+Brevi note tra chi opera e chi ascolta (anche dalla pagina web): «sono sui 40 m in FT8 fino alle 16:30», «dopo il net posso prenderla io?». Restano sul server per un'ora.	Rövid jegyzetek a kezelő és a hallgatók között (a weboldalról is): «40 m FT8-on vagyok 16:30-ig», «átvehetem a kör után?». Egy óráig maradnak a szerveren.
+Broker MQTT (uno per riga, host:porta)	MQTT brókerek (soronként egy, gép:port)
+c'è un operatore alla radio (trasmissione remota bloccata ancora 	operátor van az állomásnál (a távoli adás még tiltva 
+C'è una sessione in corso: aggiornando, il programma si riavvia e il collegamento si interrompe per qualche secondo. Aggiorno adesso?	Munkamenet folyik: frissítéskor a program újraindul, és a kapcsolat néhány másodpercre megszakad. Frissítsek most?
+Cambia codice	Kód módosítása
+cambio scheda…	hangkártyák váltása…
+Cartella	Mappa
+CAT (keyer della radio, send_morse)	CAT (az állomás billentyűzője, send_morse)
+CAT del server non disponibile	A szerver CAT-ja nem elérhető
+CAT non risponde: 	A CAT nem válaszol: 
+CAT ok · rigctld	CAT OK · rigctld
+CAT ok · TCI	CAT OK · TCI
+CAT VIA TCI (ExpertSDR, Thetis e altri SDR)\nImpostazioni › Radio (server) › Collegamento CAT: «TCI», con indirizzo e porta del programma della radio (di serie\n127.0.0.1 e 40001). Frequenze, modo, split, potenza, S-meter, potenza in uscita e ROS arrivano dal TCI; il PTT\n«CAT» diventa il PTT TCI e il testo CW parte con il keyer del programma della radio. Con «Audio della radio via\nTCI» anche l'audio di ricezione e trasmissione passa dal TCI: niente schede audio né cavi virtuali sul server.\nI programmi digitali del client funzionano come con Hamlib. Il pitch CW non arriva dal TCI: va regolato uguale\nnel programma e nella radio.\nFonti usate per il protocollo (confrontate tra loro; dove non concordano il programma legge i dati di ogni blocco):\n- Hamlib TCI Audio Sidechannel Protocol: intestazione audio di 64 byte, formati, TX_CHRONO\n  https://raw.githubusercontent.com/jfrancis42/hamlib-tci-sidecar/HEAD/PROTOCOL.md\n- JTDX, interfaccia TCI: tipi di flusso e comandi vfo, modulation, trx, split_enable, drive\n  https://deepwiki.com/jtdx-project/jtdx/4.1-tci-transceiver-interface\n- PE5JW, panoramica del protocollo TCI: comandi audio, sensori (rx_smeter, tx_sensors) e differenze tra programmi\n  https://github.com/pe5jw/tci-protocol-overview	CAT TCI-N KERESZTÜL (ExpertSDR, Thetis és más SDR-ek)\nBeállítások › Állomás (szerver) › CAT kapcsolat: «TCI», az állomás programjának címével és portjával (alapértelmezés\n127.0.0.1 és 40001). A frekvencia, üzemmód, split, teljesítmény, S-mérő, kimenő teljesítmény és SWR TCI-n jön; a «CAT»\nPTT TCI PTT-vé válik, a CW szöveg pedig az állomás programjának billentyűzőjével megy ki. Az «Az állomás hangja\nTCI-n» opcióval a vételi és adási hang is TCI-n megy: a szerveren nincs hangkártya vagy virtuális kábel.\nA kliens digitális programjai úgy működnek, mint Hamlibbal. A CW hangmagasság nem jön TCI-n: állítsd be ugyanúgy\na programban és az állomáson.\nA protokoll forrásai (egymással összevetve; ahol eltérnek, a program minden blokkban beolvassa az adatokat):\n- Hamlib TCI Audio Sidechannel Protocol: 64 bájtos hangfejléc, formátumok, TX_CHRONO\n  https://raw.githubusercontent.com/jfrancis42/hamlib-tci-sidecar/HEAD/PROTOCOL.md\n- JTDX, TCI interfész: folyamtípusok és a vfo, modulation, trx, split_enable, drive parancsok\n  https://deepwiki.com/jtdx-project/jtdx/4.1-tci-transceiver-interface\n- PE5JW, a TCI protokoll áttekintése: hangparancsok, érzékelők (rx_smeter, tx_sensors) és a programok közti eltérések\n  https://github.com/pe5jw/tci-protocol-overview
+CAVI creato il cavo virtuale 	KÁBELEK létrehozta a virtuális kábelt 
+cavi IP-TRX-CTRL RX (il programma ascolta da «Monitor of IP-TRX-CTRL RX») e TX (il programma trasmette su «IP-TRX-CTRL TX»)	kábelek IP-TRX-CTRL RX (a program a «Monitor of IP-TRX-CTRL RX» forrásról hallgat) és TX (a program az «IP-TRX-CTRL TX»-re ad)
+CAVI pactl non disponibile: 	KÁBELEK a pactl nem elérhető: 
+Cerco il server…	Szerver keresése…
+CGNAT o doppio NAT	CGNAT vagy kettős NAT
+Chi ascolta sente anche l'operatore che trasmette (utile per i net; non nei modi dati e in CW)	A hallgatók az adó operátort is hallják (hasznos körökben; digitális üzemmódokban és CW-ben nem)
+Chiaro	Világos
+chiaro	világos
+Chiedi al router di aprire le porte IPv6 con PCP (RFC 6887)	Az IPv6 portok megnyitásának kérése a routertől PCP-vel (RFC 6887)
+Chiudi	Bezárás
+Chiudi le Impostazioni: si apre la finestra con il numero di abbinamento per il nuovo client. I client già abbinati restano.	Zárd be a Beállításokat: megnyílik az ablak az új kliens párosítási számával. A már párosított kliensek megmaradnak.
+Chiudi le Impostazioni: si apre la finestra per il numero del nuovo server.	Zárd be a Beállításokat: megnyílik az ablak az új szerver számához.
+Ci sono altre schede di rete attive (	Más aktív hálózati kártyák is vannak (
+Ciclo delle porte: giro 	Portciklus: kör 
+Classico	Klasszikus
+Clic = sintonia sul punto · rotella = un passo di sintonia · linea rossa = frequenza di ricezione, fascia chiara = filtro	Kattintás = hangolás oda · görgő = egy hangolási lépés · piros vonal = vételi frekvencia, világos sáv = szűrő
+Clic su un segnale nel campo del pitch = pitch su quel segnale · fuori dal pitch = finestra di decodifica in più · F1..F8 mandano le macro CW anche da questa scheda	Kattintás egy jelre a hangmagasság-sávban = hangmagasság arra a jelre · a sávon kívül = további dekódoló ablak · F1..F8 erről a lapról is küldi a CW makrókat
+CLIENT\ncomando la radio da remoto	KLIENS\ntávolról vezérlem az állomást
+CLIENT (OPERATORE REMOTO)	KLIENS (TÁVOLI OPERÁTOR)
+Client (operatore remoto)	Kliens (távoli operátor)
+Client abbinati (ognuno con la sua chiave; si collega uno per volta, gli altri trovano il server occupato)	Párosított kliensek (mindegyik saját kulccsal; egyszerre egy csatlakozik, a többiek foglaltnak találják a szervert)
+CLIENT DIRETTO\nradio in rete (Icom, Kenwood), senza server	KÖZVETLEN KLIENS\nállomás a hálózaton (Icom, Kenwood), szerver nélkül
+Client diretto (radio Icom o Kenwood in rete, senza server)	Közvetlen kliens (Icom vagy Kenwood állomás a hálózaton, szerver nélkül)
+Client diretto: dopo il riavvio apri le Impostazioni e scrivi indirizzo, utente e password della radio Icom nel riquadro «Radio Icom in rete».	Közvetlen kliens: újraindítás után nyisd meg a Beállításokat, és az «Icom állomás a hálózaton» mezőben add meg az Icom állomás címét, felhasználóját és jelszavát.
+codice 	kód 
+Codice accettato, mi collego…	Kód elfogadva, csatlakozás…
+Codice di abbinamento errato.	Hibás párosítási kód.
+Codice di riserva: il punto d'incontro non risponde, dettalo al client	Tartalék kód: a találkozási pont nem válaszol, olvasd fel a kliensnek
+codice fisso	rögzített kód
+Codice fisso del server, sempre valido: 	A szerver rögzített kódja, mindig érvényes: 
+Codice non valido: controlla di averlo scritto bene.	Érvénytelen kód: ellenőrizd, hogy helyesen írtad-e be.
+Codice sbagliato.	Hibás kód.
+Collegamento	Kapcsolat
+collegamento a 	kapcsolat ezzel: 
+Collegamento CAT	CAT kapcsolat
+collegamento chiuso durante lo scambio	a kapcsolat a csere közben megszakadt
+collegamento diretto	közvetlen kapcsolat
+Collegamento diretto IPv6 quando entrambi i PC hanno IPv6 (passa anche il CGNAT)	Közvetlen IPv6 kapcsolat, ha mindkét gépnek van IPv6-ja (CGNAT-on is átmegy)
+Collegamento interrotto, riconnessione…	A kapcsolat megszakadt, újracsatlakozás…
+Collegato	Csatlakozva
+collegato a 	csatlakozva ehhez: 
+collegato al TS-890S 	csatlakozva a TS-890S-hez 
+Collegato alla radio (diretto)	Csatlakozva az állomáshoz (közvetlenül)
+Collegato da	Csatlakozva innen:
+Colori	Színek
+COMANDI DELLA RADIO (dalla 0.3.0)\nNR, NB, NOTCH (notch automatico ANF), COMP (compressore della radio): acceso/spento. ATT e PRE: ogni clic passa al\nvalore successivo che la radio accetta, poi spento. AGC: veloce, medio, lento. SQL: squelch 0-100 %. Strumenti\nALC e Po accanto al ROS. Sono comandi standard di Hamlib: un pulsante grigio = la radio non lo fornisce.\nCon il CAT via TCI funzionano NR, NB, NOTCH e SQL.	ÁLLOMÁSPARANCSOK (0.3.0 óta)\nNR, NB, NOTCH (automatikus notch ANF), COMP (az állomás kompresszora): be/ki. ATT és PRE: minden kattintás az\nállomás által elfogadott következő értékre lép, aztán ki. AGC: gyors, közepes, lassú. SQL: zajzár 0-100 %. Az ALC és Po\nmérők az SWR mellett. Ezek szabványos Hamlib parancsok: szürke gomb = az állomás nem kínálja.\nTCI-s CAT-tal az NR, NB, NOTCH és SQL működik.
+Comandi della radio (NR, NB, Notch, ATT, preamplificatore, AGC, compressore, squelch)	Állomásparancsok (NR, NB, Notch, ATT, előerősítő, AGC, kompresszor, zajzár)
+Comando non riuscito: 	A parancs sikertelen: 
+Compressore 	Kompresszor 
+Compressore del microfono della radio (COMP)	Az állomás mikrofonkompresszora (COMP)
+Compressore del microfono della radio (Hamlib COMP)	Az állomás mikrofonkompresszora (Hamlib COMP)
+Compressore off	Kompresszor ki
+Con IPv6 non c'è NAT: il server ascolta anche sul suo indirizzo IPv6 con le stesse porte e il client prova prima quello. Se il router non ha PCP, le due porte vanno permesse nel firewall IPv6 del router per questo PC; altrimenti si resta su IPv4 senza perdere tempo.	IPv6 esetén nincs NAT: a szerver az IPv6 címén is figyel ugyanazokkal a portokkal, és a kliens azt próbálja először. Ha a routernek nincs PCP-je, a két portot engedélyezni kell erre a gépre a router IPv6 tűzfalában; különben IPv4 marad, időveszteség nélkül.
+Conferma di amministratore annullata: la regola del firewall non è stata aggiunta.	A rendszergazdai megerősítés megszakítva: a tűzfalszabály nem lett hozzáadva.
+connessione rifiutata (nessun programma in ascolto su quella porta)	kapcsolat elutasítva (egy program sem figyel ezen a porton)
+Connetti	Csatlakozás
+Consenti nel firewall di Windows	Engedélyezés a Windows tűzfalban
+Continua	Folytatás
+Contrasto	Kontraszt
+Controlla se su GitHub c'è una versione nuova (all'avvio e ogni 6 ore)	Új verzió keresése a GitHubon (indításkor és 6 óránként)
+Controllo (TCP)	Vezérlés (TCP)
+Copia codice	Kód másolása
+Copia l'elenco	Lista másolása
+Copia nominativo	Hívójel másolása
+Copia numero	Szám másolása
+Copia registro	Napló másolása
+Corrispondente	Ellenállomás
+Cosa è successo, quando, cosa ti aspettavi (facoltativo)	Mi történt, mikor, mire számítottál (nem kötelező)
+CTS (contatto con RTS)	CTS (érintkező az RTS-sel)
+CW KEYER · 8 macro di testo	CW BILLENTYŰZÉS · 8 szövegmakró
+CW non trasmesso: 	CW nem lett elküldve: 
+CW · cascata e decodifica	CW · vízesés és dekódolás
+Da fuori casa questo server non è raggiungibile	Ez a szerver otthonon kívülről nem érhető el
+Dal browser di telefono, tablet o PC, senza installare niente. La pagina «Trova il server» (si salva qui sotto e si tiene come file) chiede l'indirizzo ai broker MQTT con il codice fisso: arriva cifrato. Da fuori casa il browser raggiunge il server con una VPN (Tailscale, WireGuard…) o con la porta aperta sul router; dietro CGNAT solo con la VPN. La prima volta il browser avvisa del certificato: si confronta l'impronta e si accetta. Sulla rete di casa la pagina si scarica anche da https://<indirizzo del server>:<porta>/trova-server.html.	Telefon, táblagép vagy számítógép böngészőjéből, semmit sem kell telepíteni. A «Szerver keresése» oldal (lent menthető, fájlként tárolható) a rögzített kóddal kéri a címet az MQTT brókerektől: titkosítva érkezik. Otthonon kívül a böngésző VPN-en (Tailscale, WireGuard…) vagy a routerben nyitott porttal éri el a szervert; CGNAT mögött csak VPN-nel. Először a böngésző figyelmeztet a tanúsítványra: hasonlítsd össze az ujjlenyomatot, és fogadd el. Az otthoni hálózaton az oldal innen is letölthető: https://<szerver címe>:<port>/trova-server.html.
+dal client	a klienstől
+dal server	a szervertől
+Dalla pagina web non si scambiano i ruoli.	A weboldalról nem lehet szerepet cserélni.
+dBFS · tenuta	dBFS · tartás
+DCD (contatto con DTR)	DCD (érintkező a DTR-rel)
+Decodifica	Dekódolás
+Decodifica · 	Dekódolás · 
+DeepCW (rete neurale)	DeepCW (neurális hálózat)
+DeepCW non disponibile: 	A DeepCW nem elérhető: 
+DeepCW: rete neurale (modello di deepcw-engine, basato su DeepCW di VE3NEA), legge il CW anche sotto il rumore; la larghezza diventa il campo della sintonia fine automatica. Classico: il decodificatore a soglia delle versioni precedenti (usa velocità e soglia).	DeepCW: neurális hálózat (a deepcw-engine modellje, VE3NEA DeepCW-je alapján), a zaj alatt is olvassa a CW-t; a szélesség az automatikus finomhangolás tartománya lesz. Klasszikus: a korábbi verziók küszöbdekódere (sebességet és küszöböt használ).
+del server	a szerveré
+Destinazione: radio remota, tramite il server (come in locale)	Cél: távoli állomás, a szerveren keresztül (mintha helyi lenne)
+Detta questo numero a chi usa il client. Vale 10 minuti e una sola volta; non contiene l'indirizzo del server, che il client riceve cifrato. Dopo l'abbinamento chiavi, porte e riconnessioni sono automatiche.	Olvasd fel ezt a számot annak, aki a klienst használja. 10 percig és csak egyszer érvényes; nem tartalmazza a szerver címét, amelyet a kliens titkosítva kap meg. A párosítás után a kulcsok, portok és újracsatlakozások automatikusak.
+DIALOGO CON IL SERVER MQTT	PÁRBESZÉD AZ MQTT SZERVERREL
+Dichiaro che userò il programma per attività radioamatoriale, nel rispetto della mia licenza.	Kijelentem, hogy a programot rádióamatőr tevékenységre használom, az engedélyemnek megfelelően.
+DIGITALE 	DIGITÁLIS 
+DIGITALE audio avviato con pacat/parec	DIGITÁLIS hang elindítva pacat/parec-kel
+DIGITALE audio avviato: 	DIGITÁLIS hang elindítva: 
+DIRETTO	KÖZVETLEN
+disattivato	kikapcsolva
+Disattivi la protezione ROS? Con il ROS alto la radio continuerà a trasmettere e lo stadio finale potrebbe danneggiarsi.	Kikapcsolod az SWR védelmet? Magas SWR mellett az állomás tovább ad, és a végfok károsodhat.
+Display X11 non raggiungibile	Az X11 kijelző nem érhető el
+Dispositivo MIDI	MIDI eszköz
+dopo 	után 
+dove	hol
+DSR (contatto con DTR)	DSR (érintkező a DTR-rel)
+Elimina	Törlés
+Elimino la memoria «	Törlöm a memóriát: «
+errore di rete 	hálózati hiba 
+Errore di rete: 	Hálózati hiba: 
+ERRORI E REGISTRI\nImpostazioni › «Apri cartella dati»: errori.log (errori imprevisti) e sessioni.log (collegamenti e abbinamento).\nWindows: %APPDATA%\IP-TRX-CTRL · Linux, Raspberry Pi e macOS: ~/.config/IP-TRX-CTRL	HIBÁK ÉS NAPLÓK\nBeállítások › «Adatmappa megnyitása»: errori.log (váratlan hibák) és sessioni.log (kapcsolatok és párosítás).\nWindows: %APPDATA%\IP-TRX-CTRL · Linux, Raspberry Pi és macOS: ~/.config/IP-TRX-CTRL
+es. 482 913 0571  oppure  4829 1305 7712	pl. 482 913 0571  vagy  4829 1305 7712
+Esporta ADIF…	ADIF exportálása…
+Esporta chiavi e registro per le autorità	Kulcsok és napló exportálása a hatóságoknak
+Esporta chiavi per le autorità	Kulcsok exportálása a hatóságoknak
+Esporta il registro (ADIF)	Napló exportálása (ADIF)
+Fatto: il firewall di Windows ora consente le connessioni in arrivo a IP-TRX-CTRL su tutte le reti.	Kész: a Windows tűzfal most minden hálózaton engedi a bejövő kapcsolatokat az IP-TRX-CTRL felé.
+File esportato. Conservalo in un luogo sicuro: chi lo possiede può decifrare il traffico.	Fájl exportálva. Tartsd biztonságos helyen: akinél megvan, visszafejtheti a forgalmat.
+File WAV	WAV fájlok
+File WAV…	WAV fájlok…
+filtrata: escono solo le porte 	szűrt: csak ezek a portok mennek ki: 
+filtrata: non esce nessuna delle porte provate	szűrt: egyik kipróbált port sem megy ki
+filtro	szűrő
+Filtro radio: 	Állomás szűrője: 
+Filtro radio: —	Állomás szűrője: —
+FINESTRA PRINCIPALE	FŐABLAK
+FINESTRA PRINCIPALE (dalla 0.3.0)\nPiù piccola: tre colonne in alto (radio · strumenti e PTT · l'altro PC), panadapter se attivo, schede in basso\n(Keyer, CW in modo CW, Audio, Collegamento). Reti, metodo PTT e schede audio del server sono riquadri richiudibili.\nBande, passo, comandi della radio, memorie, ALC, panadapter e controllo della versione nuova si nascondono da\nImpostazioni › Finestra principale.	FŐABLAK (0.3.0 óta)\nKisebb: három oszlop fent (állomás · mérők és PTT · a másik gép), panadapter ha be van kapcsolva, lapok lent\n(Billentyűzés, CW CW üzemmódban, Hang, Kapcsolat). A hálózat, a PTT módszer és a szerver hangkártyái összecsukható mezők.\nA sávok, lépések, állomásparancsok, memóriák, ALC, panadapter és az új verzió ellenőrzése elrejthető a\nBeállítások › Főablak részben.
+FIREWALL regola non aggiunta (codice 	TŰZFAL szabály nem lett hozzáadva (kód 
+frequenza	frekvencia
+Frequenza della radio non disponibile: la memoria si salva con la radio collegata.	Az állomás frekvenciája nem elérhető: a memória csatlakoztatott állomással menthető.
+Frequenza fuori dal campo dello scopio della radio	A frekvencia kívül esik az állomás kijelzőjének tartományán
+FUNZIONI DELLA 0.3.7 (prese da remoteAudio, PiRO, rustyrig, rigcontrol e CAESAR)\n- VOX (client): pulsante «VOX» accanto al PTT. Il PTT parte da solo quando parli e si rilascia dopo la tenuta.\n  Si accende solo con il pulsante ed è spento a ogni avvio. Soglia e tenuta in Impostazioni › VOX, squelch\n  vocale e registrazione. Serve la cuffia.\n- NR neurale (client): scheda Audio › «NR neurale». Rete neurale HamNoise (di e04, la stessa di PiRO) addestrata\n  su segnali HF, con un modello per la fonia (SSB, AM, FM) e uno per il CW; nei modi dati non agisce. Il valore\n  25-100 % dice quanto filtrare: con segnali deboli un valore più basso lascia passare più segnale. ~60 ms di ritardo.\n- Squelch vocale (client): scheda Audio › «Squelch vocale». In SSB, AM e FM toglie il fruscio tra un intervento e\n  l'altro: apre quando riconosce una voce, non con portanti, toni CW o scariche. Nessuna soglia da regolare.\n- Registrazione: scheda Audio › «● Registra» salva un WAV (8 kHz) con ricezione e trasmissione nella cartella\n  «registrazioni»; con l'opzione «Registra l'audio di ogni QSO» parte da sola quando scrivi un nominativo nel\n  Registro e si chiude con «Registra», con il nominativo nel nome del file.\n- Note: scheda «Note». Brevi messaggi tra chi opera e chi ascolta, anche dalla pagina web; restano un'ora.\n- Ascolto della trasmissione: chi è in solo ascolto sente anche l'operatore quando trasmette (net); si toglie in\n  Impostazioni › Sicurezza in trasmissione (server). Non nei modi dati e in CW.\n- Bitrate Opus: da 8 a 32 kbit/s in Impostazioni (16 di serie).\n- IPv6 diretto: se server e client hanno IPv6 pubblico il client prova prima IPv6 (niente NAT, passa il CGNAT).\n  Il server chiede al router con PCP di lasciar passare le sue porte; senza PCP vanno permesse a mano nel firewall\n  IPv6 del router. Se IPv6 non risponde si resta su IPv4.\n- Server senza finestra: «IP-TRX-CTRL --senza-finestra» avvia il server con le impostazioni salvate (Raspberry Pi\n  senza schermo). Con il pacchetto .deb: sudo systemctl enable --now ip-trx-ctrl-server@NOMEUTENTE\n- WinKeyer per i programmi di log (client): Impostazioni › WinKeyer. N1MM, DXLog, TR4W, Win-Test, QLog vedono un\n  WinKeyer e il loro CW parte dalla radio. Windows: coppia di porte com0com; Linux e Mac: porta «virtuale».	A 0.3.7 FUNKCIÓI (a remoteAudio, PiRO, rustyrig, rigcontrol és CAESAR alapján)\n- VOX (kliens): «VOX» gomb a PTT mellett. A PTT magától bekapcsol, amikor beszélsz, és a tartási idő után elenged.\n  Csak a gombbal kapcsol be, és minden indításkor ki van kapcsolva. Küszöb és tartás a Beállítások › VOX, beszéd-\n  zajzár és felvétel részben. Fejhallgató kell.\n- Neurális NR (kliens): Hang lap › «Neurális NR». A HamNoise neurális hálózat (e04-től, ugyanaz, mint a PiRO-é), HF jeleken\n  tanítva, egy modellel beszédhez (SSB, AM, FM) és eggyel CW-hez; digitális üzemmódokban nem csinál semmit. A\n  25-100 % érték a szűrés mértéke: gyenge jeleknél alacsonyabb érték több jelet enged át. ~60 ms késleltetés.\n- Beszéd-zajzár (kliens): Hang lap › «Beszéd-zajzár». SSB-ben, AM-ben és FM-ben eltávolítja a zúgást két adás között:\n  hang felismerésekor nyit, nem vivőre, CW hangokra vagy zajra. Nincs beállítandó küszöb.\n- Felvétel: Hang lap › «● Felvétel» WAV-ot (8 kHz) ment a vétellel és adással a\n  «registrazioni» mappába; a «Minden QSO hangjának felvétele» opcióval magától indul, amikor hívójelet írsz a\n  Naplóba, és a «Rögzítés»-nél áll le, a hívójellel a fájlnévben.\n- Jegyzetek: «Jegyzetek» lap. Rövid üzenetek a kezelő és a hallgatók között, a weboldalról is; egy óráig maradnak.\n- Adás meghallgatása: aki csak hallgat, az operátort is hallja, amikor ad (körök); kikapcsolható a\n  Beállítások › Adásbiztonság (szerver) részben. Digitális üzemmódokban és CW-ben nem.\n- Opus bitráta: 8 és 32 kbit/s között a Beállításokban (alapértelmezés 16).\n- Közvetlen IPv6: ha a szervernek és a kliensnek is van nyilvános IPv6-ja, a kliens először IPv6-ot próbál (nincs NAT, CGNAT-on is átmegy).\n  A szerver PCP-vel kéri a routert, hogy engedje át a portjait; PCP nélkül kézzel kell engedélyezni őket a router\n  IPv6 tűzfalában. Ha az IPv6 nem válaszol, IPv4 marad.\n- Ablak nélküli szerver: az «IP-TRX-CTRL --senza-finestra» a mentett beállításokkal indítja a szervert (képernyő nélküli Raspberry Pi).\n  A .deb csomaggal: sudo systemctl enable --now ip-trx-ctrl-server@FELHASZNÁLÓNÉV\n- WinKeyer naplóprogramokhoz (kliens): Beállítások › WinKeyer. Az N1MM, DXLog, TR4W, Win-Test, QLog\n  WinKeyert lát, és a CW-jük az állomásról megy ki. Windows: com0com portpár; Linux és Mac: «virtuális» port.
+Genero un codice fisso nuovo? Quello attuale smette subito di valere; i client già abbinati restano.	Új rögzített kódot hozol létre? A jelenlegi azonnal érvényét veszti; a már párosított kliensek megmaradnak.
+Giù di un passo (anche la rotella sul pulsante)	Egy lépés lefelé (a gombon az egérgörgővel is)
+Guadagno TX della radio	Az állomás TX erősítése
+Hamlib (porta seriale o rete)	Hamlib (soros port vagy hálózat)
+Hamlib non incluso: imposta il percorso di rigctld.exe nelle Impostazioni.	A Hamlib nincs mellékelve: add meg a rigctld.exe elérési útját a Beállításokban.
+Hamlib non trovato: installalo con «brew install hamlib» oppure imposta il percorso di rigctld.	A Hamlib nem található: telepítsd a «brew install hamlib» paranccsal, vagy add meg a rigctld elérési útját.
+Ho capito	Értem
+I client che si abbinano con il codice fisso partono in solo ascolto	A rögzített kóddal párosító kliensek csak hallgatással indulnak
+i VFO	a VFO-kat
+Icom in rete · 	Icom a hálózaton · 
+Icom in rete: attendo il collegamento alla radio	Icom a hálózaton: várom a kapcsolatot az állomással
+ICOM LAN la radio risponde all'indirizzo CI-V 	ICOM LAN az állomás a CI-V címen válaszol 
+Icom LAN · audio della radio	Icom LAN · az állomás hangja
+Il browser parte in solo ascolto (poi si abilita nell'elenco dei client)	A böngésző csak hallgatással indul (később a klienslistán engedélyezhető)
+Il CAT passa dal TCI: il panadapter usa il flusso IQ del programma della radio (ExpertSDR, Thetis…), senza altre impostazioni.	A CAT TCI-n megy: a panadapter az állomás programjának IQ folyamát használja (ExpertSDR, Thetis…), más beállítás nélkül.
+il client	a kliens
+Il client funziona lo stesso se il server ha le porte aperte; senza UPnP però non può proporre le sue porte quando quelle del server non bastano.\n\n	A kliens így is működik, ha a szervernek vannak nyitott portjai; UPnP nélkül azonban nem tud saját portokat felajánlani, ha a szerveréi nem válnak be.\n\n
+Il client ha cambiato le schede audio: ingresso «	A kliens hangkártyát váltott: bemenet «
+Il client le propone al server per il collegamento inverso (il server si collega a questo PC).	A kliens felajánlja őket a szervernek a fordított kapcsolathoz (a szerver csatlakozik ehhez a géphez).
+il codice di abbinamento non corrisponde	a párosítási kód nem egyezik
+Il codice fisso (12 cifre) vale finché non lo cambi o non disattivi l'opzione: chi lo riceve si abbina quando vuole, anche dopo giorni, e poi entra nell'elenco dei client. È comodo ma meno sicuro del numero temporaneo: chi lo scopre può abbinarsi. Dallo solo a persone fidate, cambialo se è circolato troppo e togli dall'elenco i client che non devono più entrare. Cambiare il codice non toglie l'accesso ai client già abbinati.	A rögzített kód (12 jegy) addig érvényes, amíg meg nem változtatod vagy ki nem kapcsolod az opciót: aki megkapja, akkor párosít, amikor akar, napokkal később is, és akkor felkerül a klienslistára. Kényelmes, de kevésbé biztonságos, mint az ideiglenes szám: aki megtalálja, párosíthat. Csak megbízható embereknek add meg, változtasd meg, ha túlságosan elterjedt, és távolítsd el a listáról azokat a klienseket, akiknek már nem kell bejutniuk. A kód megváltoztatása nem veszi el a már párosított kliensek hozzáférését.
+Il comando non è partito.	A parancs nem indult el.
+Il controllo legge la pagina pubblica delle release (api.github.com) e scarica il pacchetto da GitHub, senza account: GitHub vede l'indirizzo IP di chi chiede, come per qualunque pagina web. Nient'altro viene mandato. Impostazioni, chiavi e abbinamenti non si toccano.	Az ellenőrzés a nyilvános verzióoldalt olvassa (api.github.com), és a GitHubról tölti le a csomagot, fiók nélkül: a GitHub látja a kérő IP-címét, mint bármely weboldalnál. Más nem kerül elküldésre. A beállítások, kulcsok és párosítások érintetlenek maradnak.
+Il dettaglio è nel registro sessioni.log (Impostazioni › Apri cartella dati). Guida: Aiuto › Porte e collegamento.	A részletek a sessioni.log naplóban (Beállítások › Adatmappa megnyitása). Útmutató: Súgó › Portok és kapcsolat.
+Il firewall non ha accettato la regola: prova da Sicurezza di Windows › Firewall e protezione rete › Consenti app attraverso il firewall.	A tűzfal nem fogadta el a szabályt: próbáld a Windows biztonság › Tűzfal és hálózatvédelem › Alkalmazás engedélyezése a tűzfalon keresztül útvonalon.
+Il LED verde «UPnP» in alto lampeggia finché il router continua a rispondere (controllo ogni 60 secondi).	A fenti zöld «UPnP» jelzőfény villog, amíg a router válaszol (60 másodpercenkénti ellenőrzés).
+Il manipolatore è su questo PC e manda al server i tempi del tasto, come il tasto verticale sulla seriale: il server li ripete con il ritardo fisso impostato qui sopra. Con il tasto in modo tastiera i tasti Ctrl non servono ad altro in questa finestra. Anche nella pagina web funzionano il modo tastiera e il MIDI (Chrome, Edge).	A billentyű ezen a gépen van, és a billentyűzési időket küldi a szervernek, mint egy egyenes billentyű a soros porton: a szerver a fent beállított rögzített késleltetéssel ismétli őket. Billentyűzet módban a Ctrl billentyűk ebben az ablakban mást nem csinálnak. A weboldalon is működik a billentyűzet mód és a MIDI (Chrome, Edge).
+Il mio locatore	Saját lokátorom
+Il numero è scaduto (vale 10 minuti): premi Riprova per averne uno nuovo.	A szám lejárt (10 percig érvényes): nyomd meg az Újra gombot egy újért.
+Il peer ha rifiutato lo scambio dei ruoli.	Az ellenállomás elutasította a szerepcserét.
+Il programma continua a riprovare da solo. Intanto puoi chiedere a chi sta al server il codice di riserva.	A program magától tovább próbálkozik. Közben elkérheted a tartalék kódot attól, aki a szervernél van.
+Il programma ha tolto il PTT	A program elengedte a PTT-t
+Il programma si riavvia con il nuovo ruolo.	A program az új szereppel indul újra.
+Il rapporto raccoglie versione, sistema, impostazioni principali (senza chiavi né codici) e gli ultimi registri errori.log e sessioni.log. Gli indirizzi IP pubblici diventano [IP-1], [IP-2]…; restano solo gli indirizzi di rete locale. Prima di allegarlo puoi aprirlo e leggerlo.	A jelentés tartalmazza a verziót, a rendszert, a fő beállításokat (kulcsok és kódok nélkül), valamint a legutóbbi errori.log és sessioni.log naplókat. A nyilvános IP-címekből [IP-1], [IP-2]… lesz; csak a helyi hálózati címek maradnak. Csatolás előtt megnyithatod és elolvashatod.
+Il registro si apre con il pulsante «Registro» in alto. Frequenza, banda, modo e orari si prendono dalla radio; il file ADIF esportato va bene per LoTW, QRZ e Club Log. Porta 2237 = quella di WSJT-X: se WSJT-X è aperto sullo stesso PC, nel programma di log aggiungi una seconda porta o usa l'inoltro (multicast 224.0.0.1).	A napló a fenti «Napló» gombbal nyílik. A frekvencia, sáv, üzemmód és időpontok az állomásról jönnek; az exportált ADIF fájl jó a LoTW, QRZ és Club Log számára. A 2237-es port = a WSJT-X-é: ha a WSJT-X ugyanazon a gépen nyitva van, adj meg másik portot a naplóprogramban, vagy használj továbbítást (multicast 224.0.0.1).
+Il registro viene salvato anche nel log delle sessioni.	A napló a munkamenet-naplóba is mentésre kerül.
+Il registro è il file registro.adi nella cartella dei dati del programma.	A napló a program adatmappájában lévő registro.adi fájl.
+Il ROS ha raggiunto 	Az SWR elérte: 
+il router del server non accetta altre porte	a szerver routere nem fogad el több portot
+Il router di questo PC non risponde con UPnP, quindi le porte non sono state aperte.	Ennek a gépnek a routere nem válaszol az UPnP-re, így a portok nem nyíltak meg.
+il router di questo PC non risponde con UPnP: uso porte del PC, che funzionano solo con DMZ o inoltro manuale. Per inoltrarle a mano scegli due porte fisse in Impostazioni › PORTE APERTE SUL ROUTER	ennek a gépnek a routere nem válaszol az UPnP-re: a gép portjait használom, amelyek csak DMZ-vel vagy kézi továbbítással működnek. Kézi továbbításhoz válassz két rögzített portot a Beállítások › ROUTERBEN NYITOTT PORTOK részben
+Il router ha accettato le porte con UPnP, ma da internet non si entra	A router UPnP-vel elfogadta a portokat, de az internetről nem lehet bejutni
+il router non ha aperto la nuova porta audio (	a router nem nyitotta meg az új hangportot (
+il router non ha aperto porte raggiungibili da internet (	a router nem nyitott meg internetről elérhető portot (
+il router non può aprire la porta (in uso o politica)	a router nem tudja megnyitni a portot (használatban vagy szabály)
+il router non risponde a PCP	a router nem válaszol a PCP-re
+il router non risponde con UPnP (	a router nem válaszol az UPnP-re (
+il router non risponde più a UPnP: ricomincio la ricerca	a router már nem válaszol az UPnP-re: elölről kezdem a keresést
+il router rifiuta le porte con 	a router elutasítja a portokat ezzel: 
+Il router risponde con 	A router ezzel válaszol: 
+il server	a szerver
+Il server ha tolto il PTT	A szerver elengedte a PTT-t
+Il server le usa al posto delle porte automatiche, che cambiano a ogni avvio.	A szerver ezeket használja a minden indításkor változó automatikus portok helyett.
+Il server sta preparando l'accesso: riprova tra qualche secondo.	A szerver előkészíti a hozzáférést: próbáld újra néhány másodperc múlva.
+il server ti ha impostato in solo ascolto	a szerver csak hallgatásra állított
+Il server userà porte locali: vanno bene dalla stessa rete locale, oppure da fuori con una DMZ o un inoltro manuale sul router.\n\n	A szerver helyi portokat fog használni: ugyanarról a helyi hálózatról vagy kívülről DMZ-vel, illetve a router kézi továbbításával működnek.\n\n
+il server è dietro CGNAT o un firewall e il router di questo PC non apre porte con UPnP	a szerver CGNAT vagy tűzfal mögött van, és ennek a gépnek a routere nem nyit portot UPnP-vel
+il server è dietro CGNAT o un firewall e nemmeno le porte di questo PC sono raggiungibili da internet (anche qui CGNAT o firewall)	a szerver CGNAT vagy tűzfal mögött van, és ennek a gépnek a portjai sem érhetők el az internetről (itt is CGNAT vagy tűzfal)
+Il server è occupato: è collegato 	A szerver foglalt, csatlakozott operátor: 
+Il tuo operatore sembra usare il CGNAT: il server potrebbe non essere raggiungibile da internet.	Úgy tűnik, a szolgáltatód CGNAT-ot használ: a szerver lehet, hogy nem érhető el az internetről.
+Impossibile aprire l'ingresso audio	A hangbemenet nem nyitható meg
+Impossibile aprire l'uscita audio	A hangkimenet nem nyitható meg
+Imposta	Beállítás
+Impostazioni	Beállítások
+Impronta dell'abbinamento	Párosítás ujjlenyomata
+in ascolto su HTTPS porta 	figyel a HTTPS porton 
+in ascolto su ws://127.0.0.1:	figyel itt: ws://127.0.0.1:
+In attesa dei dati del panadapter…	Várom a panadapter adatait…
+In attesa del client	Várom a klienst
+In attesa del client…	Várom a klienst…
+In attesa dell'abbinamento	Várom a párosítást
+In avvio…	Indul…
+In questo PC	Ezen a gépen
+In SSB gli stessi tasti tornano messaggi WAV	SSB-ben ugyanezek a billentyűk ismét WAV üzenetek lesznek
+In SSB, AM e FM toglie il fruscio tra un intervento e l'altro: apre solo quando sente una voce, non con portanti o scariche.	SSB-ben, AM-ben és FM-ben eltávolítja a zúgást két adás között: csak akkor nyit, ha hangot hall, vivőre vagy zajra nem.
+IN TRASMISSIONE	ADÁS
+In trasmissione da 	Ad ennyi ideje: 
+In trasmissione non cambio 	Adás közben nem változtatom 
+Indirizzo	Cím
+indirizzo annunciato dalla radio	az állomás által jelzett cím
+Indirizzo del programma della radio (TCI)	Az állomás programjának címe (TCI)
+indirizzo dell'IC-7300	Az IC-7300 címe
+indirizzo dell'IC-7300MK2	Az IC-7300MK2 címe
+Indirizzo della radio	Az állomás címe
+indirizzo di fabbrica	gyári cím
+indirizzo pubblico	nyilvános cím
+Informazioni e licenze	Névjegy és licencek
+Ingresso del PTT	PTT bemenet
+Ingresso del tasto CW	CW billentyű bemenete
+ingresso seriale	soros bemenet
+Ingresso: audio RX della radio (va al client)	Bemenet: az állomás RX hangja (a kliensnek megy)
+Inserisci il nominativo.	Írd be a hívójelet.
+installato come Flatpak: per aggiornarlo scarica il file .flatpak nuovo dalla pagina delle versioni e installalo con «flatpak install --user ./IP-TRX-CTRL-…flatpak» (o aprilo con un doppio clic)	Flatpakként telepítve: frissítéshez töltsd le az új .flatpak fájlt a verziók oldaláról, és telepítsd a «flatpak install --user ./IP-TRX-CTRL-…flatpak» paranccsal (vagy nyisd meg dupla kattintással)
+installato con il gestore dei pacchetti del sistema: per aggiornarlo installa il pacchetto nuovo allo stesso modo	a rendszer csomagkezelőjével telepítve: frissítéshez ugyanígy telepítsd az új csomagot
+installato con il pacchetto di Slackware: per aggiornarlo scarica il .txz nuovo e installalo da root con «upgradepkg ip-trx-ctrl-…txz»	Slackware csomaggal telepítve: frissítéshez töltsd le az új .txz-t, és rootként telepítsd az «upgradepkg ip-trx-ctrl-…txz» paranccsal
+Installazione di IP-TRX-CTRL 	Az IP-TRX-CTRL telepítése 
+Intensità	Intenzitás
+Intensità cascata	A vízesés intenzitása
+Interrotto	Megszakítva
+Inverti ruoli	Szerepcsere
+Invia	Küldés
+Invio ai programmi di log spento: si accende in Impostazioni › REGISTRO DEI QSO.	A naplóprogramoknak küldés ki van kapcsolva: kapcsold be a Beállítások › QSO NAPLÓ részben.
+Invio CW (testo delle macro dal client)	CW küldés (makrószöveg a klienstől)
+IP pubblico non verificabile dai servizi esterni	A nyilvános IP külső szolgáltatásokkal nem ellenőrizhető
+IP pubblico visto da internet: 	A nyilvános IP külső szolgáltatásokkal nem ellenőrizhető 
+IP server	Az internetről látható nyilvános IP:
+IP-TRX-CTRL abbinamento	IP-TRX-CTRL párosítás
+IP-TRX-CTRL abbinamento client	IP-TRX-CTRL kliens párosítása
+IP-TRX-CTRL azzurra	IP-TRX-CTRL világoskék
+IP-TRX-CTRL pagina web	IP-TRX-CTRL weboldal
+IP-TRX-CTRL · prima configurazione	IP-TRX-CTRL · első beállítás
+IP-TRX-CTRL · protezione ROS	IP-TRX-CTRL · SWR védelem
+IP-TRX-CTRL · versioni	IP-TRX-CTRL · verziók
+IP-TRX-CTRL – GUIDA RAPIDA	IP-TRX-CTRL – RÖVID ÚTMUTATÓ
+IP-TRX-CTRL.app è in una cartella in cui non puoi scrivere (o è ancora dentro il .dmg): spostalo in Applicazioni	Az IP-TRX-CTRL.app olyan mappában van, amelybe nem írhatsz (vagy még a .dmg fájlban): helyezd át az Alkalmazások mappába
+IPv4 sì (	IPv4 igen (
+IPv6 solo locale (	IPv6 csak helyi (
+IPv6 sì (	IPv6 igen (
+Jitter buffer (pre-riempimento): 	Jitter puffer (előtöltés): 
+KEYER (solo client)\nSSB: F1..F8 trasmettono messaggi WAV (pulsante «File WAV…»). Filtro, compressore e volume come in WavPTT.\nCW: F1..F8 trasmettono testi in CW con il keyer interno della radio (pulsante «Macro…»).\nVariabili: {MYCALL} {CALL} {NR} {RST}. Ctrl+Alt+F1..F8 funzionano anche da altri programmi. Esc interrompe.	BILLENTYŰZÉS (csak kliens)\nSSB: F1..F8 WAV üzeneteket küld («WAV fájlok…» gomb). Szűrő, kompresszor és hangerő, mint a WavPTT-ben.\nCW: F1..F8 CW szövegeket küld az állomás beépített billentyűzőjével («Makró…» gomb).\nVáltozók: {MYCALL} {CALL} {NR} {RST}. A Ctrl+Alt+F1..F8 más programokból is működik. Esc megszakít.
+keyer della radio via CAT	az állomás billentyűzője CAT-on keresztül
+l'altro PC chiede di tornare a TCP	a másik gép a TCP-re való visszatérést kéri
+L'altro PC ha una versione più vecchia	A másik gépen régebbi verzió van
+l'altro PC riceve su UDP	a másik gép UDP-n vesz
+l'operatore si è scollegato: il primo che si ricollega trasmette	az operátor kilépett: aki elsőként csatlakozik újra, az ad
+l'UPnP l'ha dato un altro apparecchio della rete (	az UPnP egy másik hálózati eszköztől jött (
+la cartella del programma (	a program mappája (
+La chiave del server «	A szerver kulcsa: «
+la frequenza del VFO B	A VFO B frekvenciája
+la porta CW coincide con quella del CAT (aperta da rigctld): il CW viene inviato via CAT; scegli la seconda porta seriale della radio o un adattatore	A CW port ugyanaz, mint a CAT port (a rigctld nyitotta meg): a CW CAT-on keresztül megy; válaszd az állomás másik soros portját vagy egy adaptert
+la radio accetta il collegamento, accesso in corso…	az állomás elfogadja a kapcsolatot, bejelentkezés…
+la radio concede CI-V e audio, apertura dei flussi…	az állomás CI-V-t és hangot ad, megnyitom a folyamokat…
+la radio ha chiuso i flussi di CI-V e audio	az állomás lezárta a CI-V és hang folyamokat
+la radio ha chiuso il collegamento	az állomás bontotta a kapcsolatot
+la radio ha chiuso la sessione: mi ricollego	az állomás lezárta a munkamenetet: újracsatlakozom
+la radio ha rifiutato il rinnovo dell'accesso: mi ricollego	az állomás elutasította az újbóli bejelentkezést: újracsatlakozom
+la radio ha tolto CI-V e audio (un altro programma?): mi ricollego	az állomás visszavonta a CI-V-t és a hangot (másik program?): újracsatlakozom
+La radio non accetta testo CW via CAT (send_morse)	Az állomás nem fogad CW szöveget CAT-on (send_morse)
+La radio non risponde su nessuna porta: controlla cavo, alimentazione e impostazioni CI-V/CAT.	Az állomás egyik porton sem válaszol: ellenőrizd a kábelt, a tápellátást és a CI-V/CAT beállításokat.
+la radio rifiuta il collegamento: un altro programma (ARCP-890, wfview…) è già collegato, o KNS è spento nel menu	az állomás elutasítja a kapcsolatot: már csatlakozik egy másik program (ARCP-890, wfview…), vagy a KNS ki van kapcsolva a menüben
+la radio risponde ma non dà l'identificativo	az állomás válaszol, de nem ad meg ID-t
+la radio risponde, accesso in corso…	az állomás válaszol, bejelentkezés…
+la radio risponde, identificativo 	az állomás válaszol, ID 
+La radio è collegata in rete (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705…; Kenwood TS-890S): niente cavi USB al PC	Az állomás a hálózatra csatlakozik (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705…; Kenwood TS-890S): nincs USB kábel a géphez
+la radio è in uso da 	az állomást használja: 
+La rete di Windows è impostata come «Pubblica»: Windows blocca le risposte del router. Impostazioni › Rete e Internet › proprietà della rete › scegli «Privata», poi riavvia il programma.	A Windows hálózat «Nyilvános»-ra van állítva: a Windows blokkolja a router válaszait. Beállítások › Hálózat és internet › a hálózat tulajdonságai › válaszd a «Magánhálózat»-ot, majd indítsd újra a programot.
+LAN Icom	Icom LAN
+Larghezza	Szélesség
+Lascia bloccata	Maradjon tiltva
+Latenza	Késleltetés
+Le impostazioni valgono sul server (è lui che misura il ROS e blocca la trasmissione): vengono mandate al server al salvataggio.	A beállítások a szerveren érvényesek (az méri az SWR-t és tiltja az adást): mentéskor a szerverre kerülnek.
+Le impostazioni valgono sul server. Per cambiarle da qui collega il client a un server 0.2.4 o successivo con la radio in funzione.	A beállítások a szerveren érvényesek. Innen való módosításukhoz csatlakoztasd a klienst egy 0.2.4-es vagy újabb szerverhez bekapcsolt állomással.
+Le memorie del server le cambia solo un client che può trasmettere (	A szerver memóriáit csak adásra jogosult kliens módosíthatja (
+Le parti nuove si possono nascondere per tenere la finestra più piccola.	Az új részek elrejthetők, hogy az ablak kisebb legyen.
+Leggi dalla radio	Beolvasás az állomásról
+Leggo l'elenco delle radio da Hamlib…	Az állomások listájának beolvasása a Hamlibből…
+libX11 non disponibile: 	A libX11 nem elérhető: 
+Linux / Raspberry: il programma crea da solo due cavi (IP-TRX-CTRL RX e TX) con pactl.	Linux / Raspberry: a program maga hoz létre két kábelt (IP-TRX-CTRL RX és TX) a pactl-lal.
+Livello	Szint
+Livello audio ricevuto dal client	A klienstől érkező hang szintje
+Livello audio ricevuto dal server	A szervertől érkező hang szintje
+Livello audio ricevuto dalla radio	Az állomástól érkező hang szintje
+Livello Hamlib per il guadagno TX (es. MICGAIN)	A TX erősítés Hamlib szintje (pl. MICGAIN)
+lo split	split
+Locatore	Lokátor
+Macro CW (F1 – F8)	CW makrók (F1 – F8)
+Manda ogni QSO ai programmi di log con il protocollo UDP di WSJT-X (GridTracker, JTAlert, Log4OM, N1MM…)	Minden QSO küldése a naplóprogramoknak a WSJT-X UDP protokolljával (GridTracker, JTAlert, Log4OM, N1MM…)
+manipolatore CW	CW billentyű
+Manipolatore iambico, modo A	Jambikus billentyű, A mód
+Manipolatore iambico, modo B	Jambikus billentyű, B mód
+Memorie	Memóriák
+Memorie (di questo PC e del server)	Memóriák (ennek a gépnek és a szervernek)
+Memorie WAV (F1 – F8)	WAV memóriák (F1 – F8)
+messaggio di controllo 	vezérlő üzenet 
+metodo non permesso	a módszer nem engedélyezett
+Metodo PTT e CW	PTT és CW módszer
+Metti mute	Némítás
+Mi scollego da «	Lecsatlakozom innen: «
+Microfono (verso la radio)	Mikrofon (az állomásra)
+Microfono non disponibile (permesso negato?)	A mikrofon nem elérhető (hozzáférés megtagadva?)
+MIDI non disponibile sul Mac: usa il modo tastiera. 	A MIDI Macen nem elérhető: használd a billentyűzet módot. 
+minuti	perc
+Mio IP	Saját IP
+Mio IP (client)	Saját IP (kliens)
+Mio nominativo	Saját hívójel
+Modello (Hamlib)	Modell (Hamlib)
+modello e indirizzo dell'IC-7300	Az IC-7300 modellje és címe
+modo	üzemmód
+MODO CW\nCascata 0-2000 Hz e decodificatore sul pitch (200-1000 Hz, letto dalla radio). Clic su un segnale nella fascia\ndel pitch per spostare il pitch; clic fuori dalla fascia per aprire una finestra di decodifica in più.\nDecodifica (dalla 0.3.9): «DeepCW (rete neurale)» o «Classico». DeepCW è la rete di deepcw-engine (e04, MIT)\nriscritta in C#: ascolta 25 Hz attorno al segnale e legge anche segnali sotto il rumore; il testo esce con 2-3\nsecondi di ritardo, quando è sicuro. La «Larghezza» diventa il campo in cui la sintonia fine automatica\ncerca il segnale (±25-100 Hz). Il Classico usa soglia e velocità RX come prima.	CW ÜZEMMÓD\nVízesés 0-2000 Hz és dekóder a hangmagasságon (200-1000 Hz, az állomásról beolvasva). Kattints egy jelre a hangmagasság-\nsávban a hangmagasság áthelyezéséhez; kattints a sávon kívül egy további dekódoló ablak megnyitásához.\nDekódolás (0.3.9 óta): «DeepCW (neurális hálózat)» vagy «Klasszikus». A DeepCW a deepcw-engine hálózata (e04, MIT)\nC#-ban újraírva: 25 Hz-et hallgat a jel körül, és a zaj alatti jeleket is olvassa; a szöveg 2-3\nmásodperccel később jön, amikor biztos. A «Szélesség» lesz az a terület, ahol az automatikus finomhangolás\na jelet keresi (±25-100 Hz). A Klasszikus a küszöböt és az RX sebességet használja, mint eddig.
+MODO CW: FILTRO E CASCATA\nEntrando in CW il programma chiede alla radio il filtro largo (3000 Hz di serie, scelta 1200-3600 Hz) così la\ncascata mostra tutta la banda 0-2000 Hz; togli «Filtro largo» per tornare al filtro stretto. Il cursore\n«Intensità» abbassa il colore del rumore e fa risaltare i segnali; dalla 0.3.9, come in SkyRoof di VE3NEA, ci\nsono anche «Contrasto» e «Colori» (le tavolozze di SkyRoof, valide anche per il panadapter), ogni riga è riferita\nal suo rumore e i segnali stretti non spariscono quando la cascata è bassa. Dalla 0.2.5 la cascata scorre 3 volte più\nveloce (una colonna ogni 21 ms circa, circa 14 secondi visibili). A destra lo scostamento dal pitch (000 sul\npitch), a sinistra la QRG reale dei segnali; col mouse sulla cascata si legge la QRG precisa del punto.	CW ÜZEMMÓD: SZŰRŐ ÉS VÍZESÉS\nCW-re váltáskor a program a széles szűrőt kéri az állomástól (alapértelmezés 3000 Hz, választható 1200-3600 Hz), hogy a\nvízesés a teljes 0-2000 Hz-es sávot mutassa; vedd ki a pipát a «Széles szűrő» elől a keskeny szűrőhöz való visszatéréshez. Az\n«Intenzitás» csúszka csökkenti a zaj színét, és kiemeli a jeleket; 0.3.9 óta, mint VE3NEA SkyRoofjában,\nvan «Kontraszt» és «Színek» is (SkyRoof paletták, a panadapterre is érvényesek), minden sor a saját zajához\nviszonyítva látszik, és a keskeny jelek nem tűnnek el, ha a vízesés alacsony. 0.2.5 óta a vízesés háromszor\ngyorsabban gördül (kb. 21 ms-onként egy oszlop, kb. 14 másodperc látható). Jobbra az eltérés a hangmagasságtól (000 a\nhangmagasságon), balra a jelek valós frekvenciája; az egérrel a vízesésen a pont pontos frekvenciáját olvasod le.
+Mute / inibizione: 	Némítás / tiltás: 
+Mute / inibizione: —	Némítás / tiltás: —
+Mute dell'ingresso audio del server tolto in automatico.	A szerver hangbemenetének némítása automatikusan feloldva.
+Mute dell'uscita audio del server tolto in automatico.	A szerver hangkimenetének némítása automatikusan feloldva.
+Nel menu della radio: Set › Network › Network Control ON, e un utente in Network User1 (nome e password, al massimo 16 caratteri; IC-705: anche Wi-Fi o rete LAN attiva e collegata). Il programma parla con la radio come RS-BA1, wfview e Hamlib: tre porte UDP (controllo 50001, poi CI-V e audio sulle porte che la radio assegna), audio LPCM 16 bit a 48 kHz ricampionato a 8 kHz. Radio previste: IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705, IC-905. Lascia il modello su «Automatico»: il programma riconosce da solo la radio (dal nome con cui si presenta in rete e dall'identificativo che dà al comando CI-V 19 00) e trova l'indirizzo CI-V che risponde, anche se cambiato nel menu. Kenwood TS-890S: menu KNS acceso con un utente (fino a 32 caratteri), porta 60000; il programma accede con KNS (CAT su TCP 60000, audio VoIP RTP a 16 kHz su UDP 60001) e nel menu della radio l'ingresso audio di trasmissione va messo su LAN. Da fuori casa: VPN (Tailscale, WireGuard) verso la rete della radio, oppure le porte aperte sul router (Icom UDP 50001-50003, Kenwood TCP 60000 e UDP 60001).	Az állomás menüjében: Set › Network › Network Control ON és egy felhasználó a Network User1-ben (név és jelszó, legfeljebb 16 karakter; IC-705: a Wi-Fi vagy LAN is legyen aktív és csatlakoztatva). A program úgy beszél az állomással, mint az RS-BA1, a wfview és a Hamlib: három UDP port (vezérlés 50001, aztán CI-V és hang az állomás által kiosztott portokon), 16 bites LPCM hang 48 kHz-en, 8 kHz-re újramintavételezve. Támogatott állomások: IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705, IC-905. Hagyd a modellt «Automatikus»-on: a program maga ismeri fel az állomást (a hálózaton mutatott neve és a 19 00 CI-V parancsra adott ID alapján), és megtalálja a válaszoló CI-V címet, akkor is, ha a menüben megváltoztatták. Kenwood TS-890S: a KNS menü bekapcsolva egy felhasználóval (legfeljebb 32 karakter), port 60000; a program KNS-sel jelentkezik be (CAT TCP 60000-en, VoIP hang RTP 16 kHz-en UDP 60001-en), és az állomás menüjében az adási hangbemenetet LAN-ra kell állítani. Otthonon kívül: VPN (Tailscale, WireGuard) az állomás hálózatára, vagy a routerben nyitott portok (Icom UDP 50001-50003, Kenwood TCP 60000 és UDP 60001).
+Nel programma digitale scegli la radio «TCI Client» (JTDX: Impostazioni › Radio › TCI) con indirizzo 127.0.0.1 e questa porta (di serie 40001): frequenza, modo, split e PTT passano alla radio, l'audio ricevuto arriva al programma e quello che trasmette va alla radio, come per una radio SDR con TCI. Il server ascolta solo su questo PC. Stato: 	A digitális programban válaszd a «TCI Client» állomást (JTDX: Settings › Radio › TCI) a 127.0.0.1 címmel és ezzel a porttal (alapértelmezés 40001): a frekvencia, üzemmód, split és PTT az állomáshoz megy, a vett hang a programba jön, és amit a program ad, az állomáshoz megy, mint egy TCI-s SDR állomásnál. A szerver csak ezen a gépen figyel. Állapot: 
+Nero	Fekete
+nero	fekete
+nessun abbinamento	nincs párosítás
+nessun altro router UPnP: non uso l'apparecchio 	nincs másik UPnP router: az eszközt nem használom 
+nessun broker	nincs bróker
+Nessun cavo trovato: installa BlackHole 2ch (brew install blackhole-2ch) e riavvia il programma.	Nem található kábel: telepítsd a BlackHole 2ch-t (brew install blackhole-2ch), és indítsd újra a programot.
+Nessun cavo trovato: installa VB-CABLE (lo propone l'installatore) e riavvia il PC.	Nem található kábel: telepítsd a VB-CABLE-t (a telepítő felajánlja), és indítsd újra a gépet.
+Nessun client abbinato.	Nincs párosított kliens.
+Nessun dispositivo MIDI trovato. 	Nem található MIDI eszköz. 
+Nessun filtro	Nincs szűrő
+nessun filtro: escono anche le porte alte	nincs szűrő: a magas portok is kimennek
+nessun indirizzo del server sul broker	nincs szervercím a brókeren
+nessun indirizzo IPv6 pubblico su questo PC	ennek a gépnek nincs nyilvános IPv6 címe
+nessun pacchetto UDP da 4 s	4 mp alatt nem jött UDP csomag
+nessun server abbinato	nincs párosított szerver
+Nessun server abbinato.	Nincs párosított szerver.
+Nessun server ha risposto a questo codice fisso (cifre sbagliate, codice fisso disattivato o cambiato, server spento).	Erre a rögzített kódra egy szerver sem válaszolt (hibás számjegyek, a rögzített kód kikapcsolva vagy megváltoztatva, a szerver kikapcsolva).
+Nessun server ha risposto a questo numero (cifre sbagliate, numero scaduto o broker MQTT irraggiungibili).	Erre a számra egy szerver sem válaszolt (hibás számjegyek, a szám lejárt, vagy az MQTT brókerek nem érhetők el).
+nessuna memoria	nincsenek memóriák
+Nessuna porta aperta sul router: aspetto le porte del client	Nincs nyitott port a routerben: várom a kliens portjait
+Nessuna porta apribile	Egyetlen port sem nyitható meg
+nessuna porta per il CW: il CW viene inviato via CAT	nincs port a CW-hez: a CW CAT-on keresztül megy
+Nessuna porta è apribile: io mi spengo perché non riesco a funzionare.	Egyetlen port sem nyitható meg: kikapcsolok, mert nem tudok működni.
+nessuna porta è risultata raggiungibile da internet su nessuno dei due lati	egyik oldalon sem bizonyult egy port sem elérhetőnek az internetről
+nessuna risorsa libera	nincsenek szabad erőforrások
+nessuna risposta	nincs válasz
+nessuna risposta (i pacchetti vengono scartati: firewall, router senza inoltro o CGNAT)	nincs válasz (a csomagokat eldobják: tűzfal, továbbítás nélküli router vagy CGNAT)
+Niente cambi di frequenza, modo, filtro e split durante la trasmissione	Adás közben nincs frekvencia-, üzemmód-, szűrő- és splitváltás
+Nome	Név
+nome del client	a kliens neve
+nome del server	a szerver neve
+Nome sul tasto	A gomb neve
+nome utente (da 1 a 32 caratteri) e password (al massimo 32) dell'utente KNS della radio	az állomás KNS felhasználójának neve (1-32 karakter) és jelszava (legfeljebb 32)
+Nome utente e password della radio: al massimo 	Az állomás felhasználóneve és jelszava: legfeljebb 
+nome utente e password della radio: al massimo 16 caratteri (come nel menu Network User della radio)	az állomás felhasználóneve és jelszava: legfeljebb 16 karakter (mint az állomás Network User menüjében)
+nome utente o password della radio sbagliati	hibás felhasználónév vagy jelszó az állomáson
+nome utente o password KNS sbagliati (provati amministratore e utente): controlla il menu KNS della radio	hibás KNS felhasználónév vagy jelszó (rendszergazda és felhasználó is kipróbálva): ellenőrizd az állomás KNS menüjét
+Nominativo	Hívójel
+nominativo	hívójel
+non autorizzato (PCP disattivato o vietato per questo PC nel router)	nem engedélyezett (a PCP ki van kapcsolva vagy tiltva ennek a gépnek a routerben)
+non avviata: 	nem indult el: 
+Non c'è ancora un abbinamento da esportare.	Még nincs exportálható párosítás.
+Non collegato al server	Nincs kapcsolat a szerverrel
+non configurata	nincs beállítva
+non disponibile su Windows 32 bit	32 bites Windowson nem elérhető
+Non disponibile su Windows 32 bit.	32 bites Windowson nem elérhető.
+non disponibile: 	nem elérhető: 
+Non disponibili nella versione per Windows 32 bit.	A 32 bites Windows verzióban nem elérhetők.
+non il router che porta a internet: le porte aperte lì non arrivano da fuori.\nAttiva l'UPnP sul router principale (di solito 192.168.1.1 o 192.168.0.1) e, se puoi, spegnilo sull'altro apparecchio. Oppure scegli due porte in Impostazioni › PORTE APERTE SUL ROUTER e inoltrale a mano verso questo PC.	nem az internet felé néző router: az ott megnyitott portok kívülről nem engednek be.\nKapcsold be az UPnP-t a fő routerben (általában 192.168.1.1 vagy 192.168.0.1), és ha lehet, kapcsold ki a másik eszközön. Vagy válassz két portot a Beállítások › ROUTERBEN NYITOTT PORTOK részben, és továbbítsd őket kézzel erre a gépre.
+NON raggiungibile	NEM érhető el
+Non riesco a preparare l'abbinamento: il motivo è nell'ultima riga del registro qui sotto. Poi premi Riprova.	Nem tudom előkészíteni a párosítást: az ok a lenti napló utolsó sorában. Aztán nyomd meg az Újra gombot.
+Non riesco a salvare: 	Nem menthető: 
+Non riesco a salvarla: 	Nem menthető: 
+Non riesco a salvarlo: 	Nem menthető: 
+Non riesco a scrivere il registro: 	A napló nem írható: 
+non risponde	nem válaszol
+non sono compatibili. Aggiorna tutti e due i PC alla stessa versione.	nem kompatibilisek. Frissítsd mindkét gépet ugyanarra a verzióra.
+non verificabile	nem ellenőrizhető
+non verificabile (portquiz.net non risponde)	nem ellenőrizhető (a portquiz.net nem válaszol)
+non verificabile (servizi esterni non disponibili): la considero buona	nem ellenőrizhető (a külső szolgáltatások nem elérhetők): jónak tekintem
+Notch automatico (ANF)	Automatikus notch (ANF)
+Notch automatico (Hamlib ANF)	Automatikus notch (Hamlib ANF)
+Note	Jegyzetek
+Note (	Jegyzetek (
+Notte	Éjszaka
+notte	éjszaka
+NOVITÀ DELLA 0.3.9\n- Decodifica CW con la rete neurale DeepCW (scheda CW › «Decodifica»), cascata in stile SkyRoof con «Contrasto»\n  e «Colori»: vedi MODO CW più sotto.\n- Meno RAM: l'eseguibile non è più compresso (26-40 MB in meno mentre il programma è aperto).\n- Ricerca del router (UPnP): il programma chiede prima al router se risponde e solo dopo usa Open.NAT; prima\n  la ricerca poteva occupare fino a tre core per 30 secondi ogni minuto e mezzo.\n- Linux: niente giri a vuoto se la scheda audio USB si stacca.	ÚJDONSÁGOK A 0.3.9-BEN\n- CW dekódolás a DeepCW neurális hálózattal (CW lap › «Dekódolás»), SkyRoof stílusú vízesés «Kontraszt»-tal\n  és «Színek»-kel: lásd lent a CW ÜZEMMÓD részt.\n- Kevesebb RAM: a programfájl már nincs tömörítve (26-40 MB-tal kevesebb, amíg a program nyitva van).\n- Routerkeresés (UPnP): a program előbb megkérdezi, válaszol-e a router, és csak utána használja az Open.NAT-ot; korábban\n  a keresés akár három magot is terhelhetett 30 másodpercig másfél percenként.\n- Linux: nincs üresjárati ciklus, ha az USB hangkártyát kihúzzák.
+NOVITÀ DELLA 0.4.0\n- .NET 10: .NET 8 non riceve più correzioni di sicurezza dal 10 novembre 2026 (Windows 7 resta su .NET 6).\n- Aggiornamenti firmati: l'aggiornamento automatico installa solo versioni firmate dall'autore (SHA256SUMS\n  firmato); un file sostituito su GitHub o una versione senza firma non si installano da soli.\n- Flatpak per Linux (x86_64 e ARM64) con Hamlib e i cavi audio virtuali; Homebrew sui Mac; winget su Windows.\n- Audio Opus con meno memoria temporanea (Concentus 2.2).	ÚJDONSÁGOK A 0.4.0-BAN\n- .NET 10: a .NET 8 2026. november 10. óta nem kap biztonsági javításokat (a Windows 7 a .NET 6-on marad).\n- Aláírt frissítések: az automatikus frissítés csak a szerző által aláírt verziókat telepíti (aláírt\n  SHA256SUMS); a GitHubon kicserélt fájlt vagy aláírás nélküli verziót nem telepíti magától.\n- Flatpak Linuxra (x86_64 és ARM64) Hamlibbal és a virtuális hangkábelekkel; Homebrew Macen; winget Windowson.\n- Opus hang kevesebb ideiglenes memóriával (Concentus 2.2).
+NR neurale	Neurális NR
+NR neurale spento: 	Neurális NR ki: 
+Numero	Szám
+Numero di abbinamento (10 cifre) mostrato dal server, o codice fisso del server (12 cifre)	A szerver által mutatott párosítási szám (10 jegy), vagy a szerver rögzített kódja (12 jegy)
+Numero di abbinamento da dettare al client (10 minuti, una sola volta)	A kliensnek felolvasandó párosítási szám (10 perc, csak egyszer)
+Numero non valido: servono 	Érvénytelen szám: ennyi kell: 
+numero temporaneo	ideiglenes szám
+nuova	új
+Nuova QRG (Hz)	Új frekvencia (Hz)
+Ogni QSO va anche a 	Minden QSO ide is megy: 
+Operatore alla radio (	Operátor az állomásnál (
+pacat/parec non disponibili: 	A pacat/parec nem elérhető: 
+Pacchetti persi	Elveszett csomagok
+PACCHETTO	CSOMAG
+pactl non disponibile (installa pulseaudio-utils o pipewire-pulse)	A pactl nem elérhető (telepítsd a pulseaudio-utils vagy pipewire-pulse csomagot)
+pagina non trovata	az oldal nem található
+pagina web	weboldal
+pagina web da 	weboldal innen: 
+Panadapter dallo scopio della radio (comandi CI-V 27 10 e 27 11 sul flusso di rete)	Panadapter az állomás kijelzőjéről (27 10 és 27 11 CI-V parancsok a hálózati folyamon)
+PANADAPTER DELLA RADIO	AZ ÁLLOMÁS PANADAPTERE
+PANADAPTER DELLA RADIO (dalla 0.3.0)\nLo spettro della radio, a scelta: sul server Impostazioni › Panadapter (spento all'installazione), su ogni PC\nImpostazioni › Finestra principale. SDR con CAT via TCI: flusso IQ, niente altro da impostare. Icom con scopio:\nuna porta CI-V che Hamlib non usa (per esempio la seconda porta USB impostata come CI-V), velocità e indirizzo\nCI-V della radio. Clic sullo spettro = sintonia lì, rotella = un passo. Funzione nuova: se resta in attesa dei\ndati, la riga di stato e sessioni.log (righe PANADAPTER) dicono cosa manca.\nFonti: Icom CI-V Reference Guide IC-9700 e IC-7300MK2 (comandi 27 00, 27 10, 27 11)\n  https://www.icomfrance.com/uploads/files/produit/not-IC-9700_ENG_CI-V_1-en.pdf\n  https://icomuk.co.uk/files/icom/PDF/productAdditionalFile/IC-7300MK2_ENG_CI-V_0.pdf\n  Libreria TCI github.com/ftl/tci (iq_start, iq_samplerate, dds, rx_nr_enable, rx_nb_enable, rx_anf_enable, sql_enable)\n  https://pkg.go.dev/github.com/ftl/tci/client\n  Manuale di rigctl (funzioni NR, NB, ANF, COMP; livelli ATT, PREAMP, AGC, SQL, ALC)\n  https://hamlib.sourceforge.net/html/rigctl.1.html	AZ ÁLLOMÁS PANADAPTERE (0.3.0 óta)\nAz állomás spektruma, opcionális: a szerveren Beállítások › Panadapter (telepítéskor kikapcsolva), minden gépen\nBeállítások › Főablak. SDR TCI-s CAT-tal: IQ folyam, semmi mást nem kell beállítani. Kijelzős Icom:\na Hamlib által nem használt CI-V port (például a második USB port CI-V-re állítva), az állomás sebessége és CI-V\ncíme. Kattintás a spektrumra = hangolás oda, görgő = egy lépés. Újdonság: ha továbbra is adatokra\nvár, az állapotsor és a sessioni.log (PANADAPTER sorok) megmondja, mi hiányzik.\nForrások: Icom CI-V Reference Guide IC-9700 és IC-7300MK2 (27 00, 27 10, 27 11 parancsok)\n  https://www.icomfrance.com/uploads/files/produit/not-IC-9700_ENG_CI-V_1-en.pdf\n  https://icomuk.co.uk/files/icom/PDF/productAdditionalFile/IC-7300MK2_ENG_CI-V_0.pdf\n  TCI könyvtár github.com/ftl/tci (iq_start, iq_samplerate, dds, rx_nr_enable, rx_nb_enable, rx_anf_enable, sql_enable)\n  https://pkg.go.dev/github.com/ftl/tci/client\n  a rigctl kézikönyve (NR, NB, ANF, COMP funkciók; ATT, PREAMP, AGC, SQL, ALC szintek)\n  https://hamlib.sourceforge.net/html/rigctl.1.html
+Panadapter della radio (se il server lo fornisce)	Az állomás panadaptere (ha a szerver kínálja)
+PANADAPTER DELLA RADIO (SERVER)	AZ ÁLLOMÁS PANADAPTERE (SZERVER)
+Panadapter della radio per i client e per questa finestra	Az állomás panadaptere a kliensek és ez az ablak számára
+Passo di sintonia	Hangolási lépés
+PEDALE PTT E TASTO CW (CLIENT)	PTT PEDÁL ÉS CW BILLENTYŰ (KLIENS)
+PEDALE PTT E TASTO CW (client)\nImpostazioni › «Pedale PTT e tasto CW». Collega un pedale tra RTS e CTS e un tasto verticale tra DTR e DSR di una\nporta seriale (anche adattatore USB): il programma alza RTS e DTR e legge CTS/DSR/DCD ogni millisecondo.\nIl tasto viene ripetuto sul server con un ritardo fisso (250 ms di serie) che assorbe i ritardi di internet.\nVa bene anche la porta virtuale di un altro programma: su Windows una coppia com0com (RTS→CTS, DTR→DSR).	PTT PEDÁL ÉS CW BILLENTYŰ (kliens)\nBeállítások › «PTT pedál és CW billentyű». Köss egy pedált az RTS és CTS közé, és egy egyenes billentyűt a DTR és DSR közé egy\nsoros porton (USB adapter is jó): a program beállítja az RTS-t és DTR-t, és milliszekundumonként olvassa a CTS/DSR/DCD-t.\nA billentyűzést a szerver rögzített késleltetéssel ismétli (alapértelmezés 250 ms), amely elnyeli az internet késéseit.\nEgy másik program virtuális portja is működik: Windowson egy com0com pár (RTS→CTS, DTR→DSR).
+Per 20 giri il server e il client si sono scambiati sul broker MQTT le porte aperte con UPnP e hanno provato a collegarsi in tutti e due i versi, senza riuscirci.	20 kör alatt a szerver és a kliens az MQTT brókeren át cserélte az UPnP-vel megnyitott portokat, és mindkét irányban sikertelenül próbált csatlakozni.
+Per invertire i ruoli i due programmi devono essere collegati.	A szerepcseréhez a két programnak csatlakoznia kell.
+Per mandare una nota il client dev'essere collegato al server.	Jegyzet küldéséhez a kliensnek csatlakoznia kell a szerverhez.
+per questo sistema non c'è un pacchetto che si aggiorna da solo	ehhez a rendszerhez nincs magától frissülő csomag
+Per usare il programma serve la dichiarazione d'uso radioamatoriale.	A program használatához rádióamatőr használati nyilatkozat szükséges.
+Percorso del programma non disponibile.	A program elérési útja nem elérhető.
+Percorso di rigctld	A rigctld elérési útja
+Percorso di rigctld (vuoto = automatico)	A rigctld elérési útja (üres = automatikus)
+perforazione non riuscita dopo 	a hole punching sikertelen ennyi után: 
+perforazione non riuscita: l'audio resta su TCP	a hole punching sikertelen: a hang TCP-n marad
+perforazione riuscita in 	a hole punching sikeres itt: 
+perforazione riuscita verso 	a hole punching sikeres ide: 
+PIÙ ASCOLTATORI (server, dalla 0.3.6)\nImpostazioni › Sicurezza in trasmissione (server) › «Altri client e pagine web possono collegarsi in solo ascolto»\n(attiva di serie). Mentre un operatore usa la radio, fino a 8 altri client abbinati o pagine web si collegano lo\nstesso: sentono l'audio della radio e vedono frequenza e strumenti, ma non trasmettono né cambiano nulla. In alto\ncompare «tu sei in solo ascolto: trasmette X»; sul server il riquadro dell'altro PC mostra gli ascoltatori.\nQuando l'operatore si scollega gli ascoltatori vengono scollegati e il primo che si ricollega diventa operatore.	TÖBB HALLGATÓ (szerver, 0.3.6 óta)\nBeállítások › Adásbiztonság (szerver) › «Más kliensek és weboldalak csak hallgatásra csatlakozhatnak»\n(alapértelmezés szerint bekapcsolva). Amíg egy operátor használja az állomást, legfeljebb 8 másik párosított kliens vagy weboldal így is\ncsatlakozhat: hallják az állomás hangját, és látják a frekvenciát és a mérőket, de nem adnak és semmit sem változtatnak. Fent\nmegjelenik: «csak hallgatsz: X ad»; a szerveren a másik gép mezője mutatja a hallgatókat.\nAmikor az operátor kilép, a hallgatók is lecsatlakoznak, és aki elsőként csatlakozik újra, az lesz az operátor.
+Play: ascolto sull'uscita audio locale, senza PTT.	Lejátszás: meghallgatás a helyi hangkimeneten, PTT nélkül.
+Porta	Port
+porta 	port 
+Porta al pitch (QSY)	A hangmagasságra (QSY)
+Porta CI-V	CI-V port
+porta CI-V non scelta	Nincs CI-V port kiválasztva
+Porta CW 	CW port 
+porta del PC occupata	a gép portja foglalt
+Porta di controllo della radio non valida (di solito 50001).	Érvénytelen állomásvezérlő port (általában 50001).
+Porta HTTPS	HTTPS port
+porta nuova del server	új port a szervernek
+porta nuova in rete locale	új port a helyi hálózaton
+Porta PTT 	PTT port 
+Porta seriale	Soros port
+Porta seriale 	Soros port 
+Porta seriale del client letta come ingresso: un pedale tra RTS e CTS, un tasto verticale tra DTR e DSR. Va bene anche la porta virtuale di un altro programma (su Windows una coppia com0com).	A kliens soros portja bemenetként olvasva: pedál az RTS és CTS között, egyenes billentyű a DTR és DSR között. Egy másik program virtuális portja is működik (Windowson egy com0com pár).
+Porta seriale per il CW	Soros port a CW-hez
+Porta seriale per RTS/DTR	Soros port az RTS/DTR-hez
+Porta seriale – DTR	Soros port – DTR
+Porta seriale – RTS	Soros port – RTS
+Porta TCI	TCI port
+Porta UDP	UDP port
+porta UDP 	UDP port 
+PORTE 	PORTOK 
+Porte 8883 e 8886: collegamento cifrato (TLS) con il certificato verificato; se non riesce il programma usa la 1883 da solo. I messaggi sono comunque cifrati con la chiave dell'abbinamento. Di serie: 	8883-as és 8886-os port: titkosított kapcsolat (TLS) ellenőrzött tanúsítvánnyal; ha nem sikerül, a program maga használja az 1883-at. Az üzenetek mindenképpen a párosítási kulccsal titkosítottak. Alapértelmezés: 
+PORTE APERTE SUL ROUTER	ROUTERBEN NYITOTT PORTOK
+Porte automatiche	Automatikus portok
+Porte automatiche in uso adesso (cambiano a ogni avvio)	Most használt automatikus portok (minden indításkor változnak)
+PORTE con le porte del client non sono riuscito ad aprirne due: torno alle porte casuali	PORTOK a kliens portjaival nem sikerült kettőt megnyitni: visszatérek a véletlen portokhoz
+porte del server non pronte	a szerver portjai nem állnak készen
+PORTE E COLLEGAMENTO\nIl server apre due porte con UPnP (controllo TCP, audio TCP+UDP) e chiede a un server esterno se sono davvero\nraggiungibili da internet; le prime due porte utili vanno sul broker MQTT. Il client le prova; se non riesce apre\nle sue porte, le verifica e le manda al server sul broker MQTT: il server si collega al client (collegamento\ninverso) oppure cambia le sue porte. Il ciclo si ripete per 20 giri; dopo il ventesimo compare «Nessuna porta è\napribile» e il client si chiude con «Exit». Attiva UPnP su almeno uno dei due router.\nRouter senza UPnP: il server usa comunque due porte locali (vanno bene con DMZ o inoltro manuale, e sempre dalla\nstessa rete locale). Se i due PC sono nella stessa casa il client prova anche l'indirizzo locale del server.\nSe le porte del server non sono raggiungibili da internet compare un avviso con le porte da inoltrare.\nA collegamento fatto l'audio prova anche UDP (STUN e perforazione del NAT); se UDP non passa resta su TCP.\nIl percorso in uso compare nella riga della rete dell'altro PC («audio UDP» o «audio TCP»).\nRETI FILTRATE (dalla 0.2.4): all'avvio il client prova quali porte escono dalla sua rete (443, 80, 8443, 8080…).\nSe la rete le filtra (aziende, alberghi, Wi-Fi pubblici) manda l'elenco al server sul broker MQTT e il server\nchiede al router proprio quelle come porte esterne, inoltrate verso porte libere del PC.\nABBINAMENTO CON IL CICLO DELLE PORTE (dalla 0.2.7): il server dice al client se le sue porte sono raggiungibili da\ninternet (e se è dietro CGNAT). Se i due PC escono con lo stesso IP pubblico il client prova prima la rete locale.\nSe il collegamento diretto non riesce partono fino a 20 giri: in ognuno il client apre una porta NUOVA (a giri\nalterni una comune come 443, 80, 8080 o una a caso), la verifica e la propone al server sul broker; il server\nprova a collegarsi a lei (collegamento inverso), poi apre anche lui una porta nuova, la verifica e la comunica;\nil client la prova subito. Nessuna porta viene provata due volte. Una porta del server raggiungibile da internet\ndiventa la sua porta di controllo. Tutto lo scambio compare riga per riga nella finestra di abbinamento.\nROUTER (dalla 0.2.8): il router si cerca prima con UPnP e solo se non risponde con NAT-PMP. Se rifiuta le porte\nil programma prova l'altro protocollo; se le rifiuta comunque usa una porta del PC (rete locale, DMZ, inoltro\nmanuale) e l'abbinamento continua con il ciclo delle porte e il collegamento inverso.\nPORTE APERTE SUL ROUTER (dalla 0.3.4): in Impostazioni si scrivono due porte, controllo (TCP) e audio\n(TCP e UDP), da inoltrare a mano sul router principale verso il PC con lo stesso numero dentro e fuori. Il server\nle usa al posto di quelle casuali; il client le propone per il collegamento inverso. Sotto c'è l'elenco delle due\nporte da aprire, con «Copia l'elenco». Se all'UPnP risponde un altro apparecchio della rete (ripetitore, nodo\nmesh, router in cascata: il suo IP esterno è nella stessa rete del PC) il programma non lo usa e lo scrive nel\nregistro; con doppio NAT o CGNAT prova una sola porta invece di 6.\nFIREWALL DI WINDOWS: l'installatore consente il programma su tutte le reti; con le versioni portatili usa\nImpostazioni › Rete e audio › «Consenti nel firewall di Windows» (serve soprattutto sul server).	PORTOK ÉS KAPCSOLAT\nA szerver UPnP-vel két portot nyit (vezérlés TCP, hang TCP+UDP), és megkérdez egy külső szervert, valóban\nelérhetők-e az internetről; az első két használható port az MQTT brókerre kerül. A kliens kipróbálja őket; ha nem sikerül, megnyitja a\nsaját portjait, ellenőrzi és az MQTT brókeren át elküldi őket a szervernek: a szerver csatlakozik a klienshez (fordított\nkapcsolat), vagy portot vált. A ciklus 20 körig ismétlődik; a huszadik után megjelenik az «Egyetlen port sem nyitható\nmeg», és a kliens az «Exit»-tel bezárul. Kapcsold be az UPnP-t legalább az egyik routerben.\nUPnP nélküli router: a szerver így is két helyi portot használ (DMZ-vel vagy kézi továbbítással, és mindig\nugyanarról a helyi hálózatról működnek). Ha a két gép ugyanabban a házban van, a kliens a szerver helyi címét is próbálja.\nHa a szerver portjai nem érhetők el az internetről, üzenet jelenik meg a továbbítandó portokkal.\nA kapcsolat létrejötte után a hang UDP-t is próbál (STUN és NAT hole punching); ha az UDP nem jut át, TCP-n marad.\nA használt út a másik gép hálózati során látszik («hang UDP» vagy «hang TCP»).\nSZŰRT HÁLÓZATOK (0.2.4 óta): indításkor a kliens kipróbálja, mely portok mennek ki a hálózatából (443, 80, 8443, 8080…).\nHa a hálózat szűri őket (cégek, szállodák, nyilvános Wi-Fi), az MQTT brókeren át elküldi a listát a szervernek, a szerver pedig\npontosan ezeket kéri külső portként a routertől, a gép szabad portjaira továbbítva.\nPÁROSÍTÁS PORTCIKLUSSAL (0.2.7 óta): a szerver közli a klienssel, elérhetők-e a portjai az\ninternetről (és CGNAT mögött van-e). Ha mindkét gép ugyanazzal a nyilvános IP-vel megy ki, a kliens először a helyi hálózatot próbálja.\nHa a közvetlen kapcsolat nem sikerül, legfeljebb 20 kör kezdődik: minden körben a kliens ÚJ portot nyit (minden második\nkörben egy gyakorit, mint a 443, 80, 8080, vagy egy véletlent), ellenőrzi, és a brókeren át felajánlja a szervernek; a szerver\nmegpróbál csatlakozni hozzá (fordított kapcsolat), aztán maga nyit új portot, ellenőrzi és jelzi;\na kliens azonnal kipróbálja. Egy portot sem próbál kétszer. Az internetről elérhető szerverport\nlesz a vezérlőportja. Az egész csere soronként látszik a párosítási ablakban.\nROUTER (0.2.8 óta): a routert először UPnP-vel keresi, és csak ha nem válaszol, NAT-PMP-vel. Ha elutasítja a portokat,\na program a másik protokollt próbálja; ha így is elutasítja, a gép egy portját használja (helyi hálózat, DMZ, kézi\ntovábbítás), és a párosítás a portciklussal és a fordított kapcsolattal folytatódik.\nROUTERBEN NYITOTT PORTOK (0.3.4 óta): a Beállításokban két portot adsz meg, vezérlés (TCP) és hang\n(TCP és UDP), amelyeket a fő routerben kézzel továbbítasz a gépre, belül és kívül ugyanazzal a számmal. A szerver\nezeket használja a véletlenek helyett; a kliens felajánlja őket a fordított kapcsolathoz. Lent a két megnyitandó\nport listája, «Lista másolása» gombbal. Ha egy másik hálózati eszköz válaszol az UPnP-re (jelismétlő, mesh\ncsomópont, kaszkádolt router: a külső IP-je ugyanazon a hálózaton van, mint a gép), a program nem használja, és beírja a\nnaplóba; kettős NAT vagy CGNAT esetén 6 helyett csak egy portot próbál.\nWINDOWS TŰZFAL: a telepítő minden hálózaton engedélyezi a programot; a hordozható verzióknál használd a\nBeállítások › Hálózat és hang › «Engedélyezés a Windows tűzfalban» lehetőséget (főleg a szerveren szükséges).
+PORTE ifconfig.co ha provato 	PORTOK az ifconfig.co kipróbálta 
+PORTE ifconfig.co non disponibile: 	PORTOK az ifconfig.co nem elérhető: 
+PORTE ifconfig.co: risposta 	PORTOK ifconfig.co: válasz 
+PORTE il client esce solo da alcune porte (	PORTOK a kliens csak néhány porton megy ki (
+PORTE la porta 	PORTOK a port 
+PORTE porta esterna 	PORTOK külső port 
+PORTE porta scelta 	PORTOK választott port 
+PORTE portchecker.io ha provato la porta 	PORTOK a portchecker.io kipróbálta a portot 
+PORTE portchecker.io non disponibile: 	PORTOK a portchecker.io nem elérhető: 
+PORTE portchecker.io: risposta 	PORTOK portchecker.io: válasz 
+PORTE porte scelte dall'utente tolte: si torna alle porte automatiche	PORTOK a felhasználó által választott portok eltávolítva: vissza az automatikus portokhoz
+PORTE porte scelte per il client: controllo 	PORTOK a kliensnek választott portok: vezérlés 
+PORTE prime due porte utili del server: controllo TCP 	PORTOK a szerver első két használható portja: vezérlés TCP 
+Porte scelte da aprire sul router	A routerben megnyitandó választott portok
+PORTE uscita del client: 	PORTOK a kliens kimenete: 
+PORTE uso le porte scelte: controllo TCP 	PORTOK a választott portokat használom: vezérlés TCP 
+PORTE verifica esterna TCP 	PORTOK külső TCP ellenőrzés 
+Porte, chiavi e riconnessione sono gestite in automatico.	A portok, kulcsok és az újracsatlakozás automatikusan kezelődnek.
+Potenza	Teljesítmény
+POTENZA\nCursore da 1 a 100 W se la radio converte in watt, altrimenti da 1 a 100 %.	TELJESÍTMÉNY\nCsúszka 1-től 100 W-ig, ha az állomás wattra számol át, különben 1-től 100 %-ig.
+Preamplificatore: ogni clic passa al valore successivo, poi spento	Előerősítő: minden kattintás a következő értékre lép, aztán ki
+Precedenza a chi è alla radio: dopo una trasmissione locale il client non trasmette per	Elsőbbség annak, aki az állomásnál van: helyi adás után a kliens nem ad ennyi ideig:
+predefinito	alapértelmezett
+Preparo il numero…	A szám előkészítése…
+previsione porta: provo 32 porte da 	portelőrejelzés: 32 portot próbálok innen: 
+Prima di sbloccare controlla antenna, cavo e connettori, l'accordatore e che la frequenza sia nella banda dell'antenna.	Feloldás előtt ellenőrizd az antennát, a kábelt és a csatlakozókat, az antennaillesztőt, és hogy a frekvencia az antenna sávjában van-e.
+PROBE ricevuto da 	PROBE érkezett innen: 
+PROGRAMMI DIGITALI (CLIENT)	DIGITÁLIS PROGRAMOK (KLIENS)
+PROGRAMMI DIGITALI (client, non su Windows 32 bit)\nImpostazioni › «Programmi digitali». Nel programma (WSJT-X, JTDX, JS8Call, fldigi…) scegli la radio Hamlib\n«NET rigctl», indirizzo 127.0.0.1:4532, PTT «CAT». Audio:\n- Windows 64 bit: VB-CABLE (lo propone l'installatore). Con un cavo il programma usa «CABLE Output» come ingresso\n  e «CABLE Input» come uscita; IP-TRX-CTRL fa il contrario e lavora in semi-duplex. Con due cavi uno per direzione.\n- macOS: BlackHole 2ch (brew install blackhole-2ch).\n- Linux / Raspberry: il programma crea da solo i cavi IPTRX_RX e IPTRX_TX con pactl. Nel programma digitale:\n  ingresso «Monitor of IP-TRX-CTRL_RX», uscita «IP-TRX-CTRL_TX».\nQuando il programma chiede il PTT, IP-TRX-CTRL trasmette con l'audio del programma invece del microfono.	DIGITÁLIS PROGRAMOK (kliens, 32 bites Windowson nem)\nBeállítások › «Digitális programok». A programban (WSJT-X, JTDX, JS8Call, fldigi…) válaszd a\n«NET rigctl» Hamlib állomást, cím 127.0.0.1:4532, PTT «CAT». Hang:\n- 64 bites Windows: VB-CABLE (a telepítő felajánlja). Egy kábellel a program a «CABLE Output»-ot használja bemenetként\n  és a «CABLE Input»-ot kimenetként; az IP-TRX-CTRL fordítva, félduplexben működik. Két kábellel irányonként egy.\n- macOS: BlackHole 2ch (brew install blackhole-2ch).\n- Linux / Raspberry: a program maga hozza létre az IPTRX_RX és IPTRX_TX kábeleket a pactl-lal. A digitális programban:\n  bemenet «Monitor of IP-TRX-CTRL_RX», kimenet «IP-TRX-CTRL_TX».\nAmikor a program PTT-t kér, az IP-TRX-CTRL a mikrofon helyett a program hangjával ad.
+Programmi digitali: 	Digitális programok: 
+Programmi digitali: audio non avviato (	Digitális programok: a hang nem indult el (
+Pronto	Kész
+Pronto · F1..F8 (Ctrl+Alt+F1..F8 da altri programmi), Esc interrompe · il microfono è escluso mentre parte un messaggio	Kész · F1..F8 (Ctrl+Alt+F1..F8 más programokból), Esc megszakít · a mikrofon némítva van, amíg üzenet szól
+Pronto · F1..F8 mandano il testo della macro al server, che lo trasmette in CW (	Kész · F1..F8 a makrószöveget a szervernek küldi, amely CW-ben adja (
+PROTEZIONE ROS\nIl server legge il ROS (SWR) della radio mentre trasmette. Con ROS da 1.9 in su la barra del ROS lampeggia in\nrosso (avviso). Con ROS da 2.5 in su per due letture di fila (circa un secondo) il server toglie il PTT, ferma\nmessaggi WAV, CW e audio verso la radio e blocca la trasmissione; sul client (e sul server) compare una finestra.\nLa trasmissione resta bloccata finché non premi «Sblocca la trasmissione»: se hai chiuso la finestra, clic sulla\nbarra del ROS per riaprirla. Controlla antenna, cavi, accordatore e banda prima di sbloccare.\nLa protezione è attiva dall'installazione; si disattiva o si cambiano le soglie in Impostazioni › Radio (server),\nanche dal client quando è collegato. Funziona se la radio fornisce il ROS a Hamlib (livello SWR).	SWR VÉDELEM\nA szerver adás közben olvassa az állomás SWR-jét. 1,9-es vagy nagyobb SWR-nél az SWR sáv\npirosan villog (figyelmeztetés). 2,5-ös vagy nagyobb SWR-nél két egymást követő olvasáskor (kb. egy másodperc) a szerver elengedi a PTT-t, leállítja\na WAV üzeneteket, a CW-t és az állomásra menő hangot, és letiltja az adást; a kliensen (és a szerveren) ablak jelenik meg.\nAz adás tiltva marad, amíg meg nem nyomod az «Adás feloldása» gombot: ha bezártad az ablakot, kattints az\nSWR sávra az újbóli megnyitásához. Feloldás előtt ellenőrizd az antennát, a kábeleket, az illesztőt és a sávot.\nA védelem a telepítés óta be van kapcsolva; kikapcsolható, vagy a küszöbök módosíthatók a Beállítások › Állomás (szerver) részben,\na kliensről is, ha csatlakozik. Akkor működik, ha az állomás SWR-t ad a Hamlibnek (SWR szint).
+Protezione ROS (consigliata, attiva dall'installazione)	SWR védelem (ajánlott, telepítés óta bekapcsolva)
+Prova	Próba
+Provo 	Próba 
+PTT\nPulsante «premi e tieni» o barra spaziatrice. Il server manda in trasmissione la radio con il metodo scelto:\nCAT, RTS, DTR, VOX o TCI. Per sicurezza il PTT si rilascia se il collegamento cade o la finestra perde il fuoco.\nLa spia RX/TX lampeggia di rosso quando la radio trasmette. Sotto il PTT una riga dice da quanto dura la\ntrasmissione e il tempo massimo, oppure perché la trasmissione non è permessa.	PTT\nA «nyomd és tartsd» gomb vagy a szóköz. A szerver a választott módszerrel adásba kapcsolja az állomást:\nCAT, RTS, DTR, VOX vagy TCI. Biztonsági okból a PTT elenged, ha a kapcsolat megszakad, vagy az ablak elveszti a fókuszt.\nAz RX/TX jelzőfény pirosan villog, amikor az állomás ad. PTT közben egy sor mutatja, mióta tart\naz adás és a maximális időt, vagy hogy miért nem engedélyezett az adás.
+PTT (PREMI E TIENI)	PTT (NYOMD ÉS TARTSD)
+PTT attivo, attendo 	PTT bekapcsolva, várok 
+PTT del programma sul server	A program PTT-je a szerveren
+PTT NON PERMESSO	PTT NEM ENGEDÉLYEZETT
+PTT non riuscito: 	A PTT sikertelen: 
+PTT verso la radio	PTT az állomásra
+Pulisci	Törlés
+Pulsanti delle bande e passo di sintonia	Sávgombok és hangolási lépés
+PUNCH da indirizzo nuovo 	PUNCH új címről 
+PUNCH ricevuto	PUNCH érkezett
+PUNCH_ACK ricevuto	PUNCH_ACK érkezett
+Punto d'incontro MQTT	MQTT találkozási pont
+può trasmettere	adhat
+Può trasmettere (altrimenti solo ascolto)	Adhat (különben csak hallgatás)
+Quanto filtrare: con i segnali deboli un valore più basso lascia passare più segnale	A szűrés mértéke: gyenge jeleknél alacsonyabb érték több jelet enged át
+questo PC	ez a gép
+Questo PC: IP-TRX-CTRL 	Ez a gép: IP-TRX-CTRL 
+RADIO (SOLO SERVER)	ÁLLOMÁS (CSAK SZERVER)
+RADIO ICOM IN RETE (SERVER)	ICOM ÁLLOMÁS A HÁLÓZATON (SZERVER)
+RADIO ICOM IN RETE (server, dalla 0.3.6)\nPer IC-7610, IC-9700, IC-705, IC-7300MK2, IC-905 e altre Icom con la rete: il server parla con la radio come\nRS-BA1 e wfview, senza cavi USB e senza un PC accanto alla radio. Sulla radio: Set › Network › Network Control ON\ne un utente in Network User1. Impostazioni › Radio Icom in rete (server): indirizzo della radio, porta 50001,\nutente e password (cifrata su questo PC). Poi: modello Hamlib della radio, PTT «CAT», scheda audio del server\n«Icom LAN · audio della radio» (ricezione e trasmissione a 8 kHz). Il CAT passa da rigctld collegato a un ponte\ninterno verso il flusso CI-V della radio. Protocollo dalle fonti di wfview (GPL 3) e kappanhang.\n  https://gitlab.com/eliggett/wfview   https://github.com/nonoo/kappanhang	ICOM ÁLLOMÁS A HÁLÓZATON (szerver, 0.3.6 óta)\nAz IC-7610, IC-9700, IC-705, IC-7300MK2, IC-905 és más hálózatos Icomok számára: a szerver úgy beszél az állomással, mint az\nRS-BA1 és a wfview, USB kábelek nélkül és gép nélkül az állomás mellett. Az állomáson: Set › Network › Network Control ON\nés egy felhasználó a Network User1-ben. Beállítások › Icom állomás a hálózaton (szerver): az állomás címe, port 50001,\nfelhasználó és jelszó (titkosítva ezen a gépen). Aztán: az állomás Hamlib modellje, PTT «CAT», a szerver hangkártyája\n«Icom LAN · az állomás hangja» (vétel és adás 8 kHz-en). A CAT egy belső hídhoz kapcsolt rigctld-n megy\naz állomás CI-V folyama felé. A protokoll a wfview (GPL 3) és a kappanhang forrásaiból.\n  https://gitlab.com/eliggett/wfview   https://github.com/nonoo/kappanhang
+Radio Icom in rete: indirizzo non impostato (Impostazioni › Radio Icom in rete)	Icom állomás a hálózaton: nincs megadva cím (Beállítások › Icom állomás a hálózaton)
+Radio Icom: serve una porta CI-V che Hamlib non usa, per esempio la seconda porta USB delle radio che la offrono come CI-V, impostata nel menu della radio. Indirizzo CI-V della radio in esadecimale (IC-7300 94, IC-705 A4, IC-9700 A2, IC-7610 98: controlla nel menu della radio). Il programma accende lo scopio e l'uscita dei dati della cascata (comandi CI-V 27 10 e 27 11). Con altre marche, per ora, il panadapter c'è solo via TCI.	Icom állomás: a Hamlib által nem használt CI-V port kell, például a második USB port azoknál az állomásoknál, amelyek CI-V-ként kínálják, az állomás menüjében beállítva. Az állomás CI-V címe hexadecimálisan (IC-7300 94, IC-705 A4, IC-9700 A2, IC-7610 98: ellenőrizd az állomás menüjében). A program bekapcsolja a kijelzőt és a vízesés adatainak küldését (27 10 és 27 11 CI-V parancsok). Más márkáknál a panadapter egyelőre csak TCI-n érhető el.
+RADIO IN RETE (CLIENT DIRETTO)	ÁLLOMÁS A HÁLÓZATON (KÖZVETLEN KLIENS)
+RADIO IN RETE (COLLEGAMENTO DIRETTO)	ÁLLOMÁS A HÁLÓZATON (KÖZVETLEN KAPCSOLAT)
+RADIO IN RETE · 	ÁLLOMÁS A HÁLÓZATON · 
+Radio in rete: 	Állomás a hálózaton: 
+Radio in rete: nome utente e password al massimo 	Állomás a hálózaton: felhasználónév és jelszó legfeljebb 
+Radio non configurata	Az állomás nincs beállítva
+Radio non configurata (Impostazioni)	Az állomás nincs beállítva (Beállítások)
+RADIO REMOTA	TÁVOLI ÁLLOMÁS
+RADIO · IN LOCALE · 	ÁLLOMÁS · HELYI · 
+Radio: frequenza non ancora nota (la prende dal CAT)	Állomás: a frekvencia még ismeretlen (CAT-on jön)
+Radio: — (pitch non letto)	Állomás: — (a hangmagasság nincs beolvasva)
+RAGGIUNGIBILE	ELÉRHETŐ
+raggiungibile	elérhető
+Rapporto per segnalare un problema	Jelentés hiba bejelentéséhez
+RAPPORTO PER UN PROBLEMA E VERSIONE NUOVA (dalla 0.3.0)\nImpostazioni › Abbinamento e registri › «Rapporto per un problema…»: salva un file con versione, sistema,\nimpostazioni principali e gli ultimi registri, con gli indirizzi IP pubblici sostituiti da [IP-1], [IP-2]…; poi\n«Apri la pagina delle segnalazioni» apre le Issue su GitHub, dove si allega il file.\nAll'avvio e ogni 6 ore il programma chiede a GitHub l'ultima release (api.github.com, senza account).	HIBAJELENTÉS ÉS ÚJ VERZIÓ (0.3.0 óta)\nBeállítások › Párosítás és naplók › «Hibajelentés…»: fájlt ment a verzióval, a rendszerrel,\na fő beállításokkal és a legutóbbi naplókkal, a nyilvános IP-címeket [IP-1], [IP-2]… helyettesíti; aztán\na «Hibabejelentő oldal megnyitása» megnyitja a GitHub Issues oldalt, ahol csatolod a fájlt.\nIndításkor és 6 óránként a program megkérdezi a GitHubot a legújabb verzióról (api.github.com, fiók nélkül).
+Rapporto per un problema…	Hibajelentés…
+Registra	Rögzítés
+Registra l'audio di ogni QSO aperto nel «Registro» (dal nominativo scritto fino a «Registra»)	Minden «Naplóban» megnyitott QSO hangjának felvétele (a beírt hívójeltől a «Rögzítés»-ig)
+Registrazione non avviata: 	A felvétel nem indult el: 
+registrazioni WAV nella cartella «registrazioni»	WAV felvételek a «registrazioni» mappában
+Registro	Napló
+REGISTRO DEI QSO	QSO NAPLÓ
+Registro dei QSO (ADIF e invio a GridTracker, JTAlert, Log4OM)	QSO napló (ADIF és küldés a GridTracker, JTAlert, Log4OM felé)
+REGISTRO DEI QSO (dalla 0.3.6)\nPulsante «Registro» in alto: nominativo, RST, locatore, nome, QTH e note; frequenza, banda, modo e orari arrivano\ndalla radio. «Registra» salva in registro.adi nella cartella delle impostazioni e, se attivo, manda il QSO ai\nprogrammi di log con il protocollo UDP di WSJT-X (messaggi «QSO Logged» e «Logged ADIF», porta 2237 di serie):\nGridTracker, JTAlert, Log4OM, N1MM, HRD e altri lo registrano come un QSO di WSJT-X. «Esporta ADIF…» salva un file\nper LoTW (TQSL), QRZ e Club Log. Impostazioni › Registro dei QSO: indirizzo, porta, il mio locatore.	QSO NAPLÓ (0.3.6 óta)\nA fenti «Napló» gomb: hívójel, RST, lokátor, név, QTH és jegyzetek; a frekvencia, sáv, üzemmód és időpontok\naz állomásról jönnek. A «Rögzítés» a beállítások mappájában lévő registro.adi-ba ment, és ha be van kapcsolva, elküldi a QSO-t a\nnaplóprogramoknak a WSJT-X UDP protokolljával («QSO Logged» és «Logged ADIF» üzenetek, alapértelmezett port 2237):\na GridTracker, JTAlert, Log4OM, N1MM, HRD és mások úgy rögzítik, mint egy WSJT-X QSO-t. Az «ADIF exportálása…» fájlt ment\na LoTW (TQSL), QRZ és Club Log számára. Beállítások › QSO napló: cím, port, saját lokátor.
+Registro esportato: 	Napló exportálva: 
+Registro QSO	QSO napló
+registro verboso acceso	részletes napló bekapcsolva
+Registro verboso per il debug (debug.log nella cartella dei dati: pacchetti delle radio in rete, CAT, TCI, statistiche dell'audio)	Részletes napló hibakereséshez (debug.log az adatmappában: hálózati állomások csomagjai, CAT, TCI, hangstatisztika)
+registro verboso spento	részletes napló kikapcsolva
+registro… 	napló… 
+Rete client	A kliens hálózata
+RETE E AUDIO	HÁLÓZAT ÉS HANG
+Rete filtrata: chiedo al server porte 	Szűrt hálózat: portokat kérek a szervertől 
+rete locale	helyi hálózat
+rete locale 	helyi hálózat 
+rete locale —	helyi hálózat —
+Rete server	A szerver hálózata
+Reti dei due PC	A két gép hálózata
+ricerca del router: prima UPnP (2 tentativi da 8 s), poi NAT-PMP…	routerkeresés: először UPnP (2 próba 8 mp-cel), aztán NAT-PMP…
+richiesta non valida	érvénytelen kérés
+Riduzione del rumore (Hamlib NR)	Zajcsökkentés (Hamlib NR)
+Riduzione del rumore (NR)	Zajcsökkentés (NR)
+Riduzione del rumore con la rete neurale HamNoise, addestrata su segnali HF: modello per la fonia in SSB/AM/FM e per il CW. Non agisce nei modi dati. Aggiunge circa 60 ms di ritardo.	Zajcsökkentés a HamNoise neurális hálózattal, HF jeleken tanítva: egy modell beszédhez SSB/AM/FM-ben és egy CW-hez. Digitális üzemmódokban nem csinál semmit. Kb. 60 ms késleltetést ad hozzá.
+RIGCTL programma digitale collegato (#	RIGCTL digitális program csatlakozott (#
+RIGCTL programma digitale scollegato (#	RIGCTL digitális program lecsatlakozott (#
+rigctld esterno: indirizzo e porta	külső rigctld: cím és port
+Rileva	Felismerés
+Rinomina	Átnevezés
+Riprova	Újra
+risorse esaurite sul router	a router erőforrásai kimerültek
+ritardo 	késleltetés 
+Ritardo fisso del tasto sul server (ms): assorbe i ritardi di internet	Rögzített billentyűzési késleltetés a szerveren (ms): elnyeli az internet késéseit
+Ritardo PTT (ms)	PTT késleltetés (ms)
+ROS	SWR
+Rotella del mouse su una cifra: cambia quella cifra	Egérgörgő egy számjegyen: azt a számjegyet változtatja
+router con IP 	router ezzel az IP-vel: 
+router trovato (	router megtalálva (
+router trovato anche con 	router megtalálva ezzel is: 
+router trovato con 	router megtalálva ezzel: 
+router UPnP non trovato: 	UPnP router nem található: 
+RST dato	Adott RST
+RST ricevuto	Kapott RST
+RUOLI\nServer = il PC collegato alla radio (audio, CAT con Hamlib o TCI, PTT).\nClient = il PC dell'operatore. «Inverti ruoli» scambia i ruoli tra i due PC collegati.	SZEREPEK\nSzerver = az állomáshoz csatlakoztatott gép (hang, CAT Hamlibbal vagy TCI-vel, PTT).\nKliens = az operátor gépe. A «Szerepcsere» felcseréli a két csatlakozott gép szerepét.
+Ruoli invertiti: questo PC ora è il CLIENT.	Szerepek felcserélve: ez a gép most a KLIENS.
+Ruoli invertiti: questo PC ora è il SERVER.	Szerepek felcserélve: ez a gép most a SZERVER.
+Ruolo di questo PC	Ennek a gépnek a szerepe
+RX · audio ricevuto	RX · vett hang
+Salva	Mentés
+Salva copia i file scelti nella cartella WAV del programma.	A Mentés a kiválasztott fájlokat a program WAV mappájába másolja.
+Salva il rapporto	Jelentés mentése
+Salva il rapporto…	Jelentés mentése…
+Salva la frequenza e il modo attuali (in questo PC o sul server, comuni a tutti i client)	Az aktuális frekvencia és üzemmód mentése (ezen a gépen vagy a szerveren, minden kliens számára közösen)
+Salva la pagina «Trova il server»	A «Szerver keresése» oldal mentése
+Salva la pagina «Trova il server»…	A «Szerver keresése» oldal mentése…
+Salva memoria	Memória mentése
+Salvata. Copiala sul telefono o sul PC e aprila con il browser: chiede il codice fisso del server e trova l'indirizzo.	Mentve. Másold a telefonra vagy a gépre, és nyisd meg böngészővel: megkérdezi a szerver rögzített kódját, és megtalálja a címet.
+Salvato. Apri una segnalazione (Issue) su GitHub e allega il file.	Mentve. Nyiss hibajegyet (Issue) a GitHubon, és csatold a fájlt.
+Salva…	Mentés…
+Sblocca la trasmissione	Adás feloldása
+scaduto	lejárt
+Scambia punto e linea	Pont és vonás felcserélése
+scambio dei ruoli	szerepcsere
+Scarico IP-TRX-CTRL 	Az IP-TRX-CTRL letöltése 
+Scegli i cavi in automatico	A kábelek automatikus kiválasztása
+scegli i due cavi nelle impostazioni	válaszd ki a két kábelt a Beállításokban
+Scegli il file WAV per F	Válaszd ki a WAV fájlt ehhez: F
+Scegli il ruolo di questo PC. I ruoli si possono invertire in seguito con «Inverti ruoli». Client diretto: questo PC comanda da solo una radio con la presa di rete (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705; Kenwood TS-890S), senza un server in mezzo.	Válaszd ki ennek a gépnek a szerepét. A szerepek később a «Szerepcsere» gombbal felcserélhetők. Közvetlen kliens: ez a gép egyedül vezérel egy hálózati csatlakozós állomást (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705; Kenwood TS-890S), köztes szerver nélkül.
+Scegli prima il modello di radio.	Először válaszd ki az állomás modelljét.
+Scheda d'ingresso del server (audio della radio)	A szerver bemeneti hangkártyája (az állomás hangja)
+Scheda d'uscita del server (audio verso la radio)	A szerver kimeneti hangkártyája (hang az állomásra)
+Schede audio del server	A szerver hangkártyái
+SCHEDE AUDIO DEL SERVER\nIl client vede se le schede del server sono silenziate dal sistema operativo e può togliere il mute.\nDal riquadro «Schede audio del server» il client sceglie anche quali schede usa il server (ingresso = audio della\nradio, uscita = audio verso la radio): il server riavvia l'audio sulle schede nuove e, se non si aprono, torna a\nquelle di prima e lo segnala. La scelta resta salvata sul server.	A SZERVER HANGKÁRTYÁI\nA kliens látja, ha a szerver kártyáit az operációs rendszer némította, és feloldhatja a némítást.\nA «A szerver hangkártyái» mezőből a kliens azt is kiválasztja, mely kártyákat használja a szerver (bemenet = az állomás\nhangja, kimenet = hang az állomásra): a szerver az új kártyákon indítja újra a hangot, és ha nem nyílnak meg, visszatér az\nelőzőkhöz, és jelzi. A választás a szerveren mentve marad.
+Schede audio del server non apribili (	A szerver hangkártyái nem nyithatók meg (
+sconosciuto (un solo server STUN)	ismeretlen (csak egy STUN szerver)
+Scrivi due porte diverse tra 1024 e 65535: la prima per il controllo (TCP), la seconda per l'audio (TCP e UDP).	Adj meg két különböző portot 1024 és 65535 között: az elsőt a vezérléshez (TCP), a másodikat a hanghoz (TCP és UDP).
+Scrivi il nome utente impostato nella radio (Network User1).	Írd be az állomáson beállított felhasználónevet (Network User1).
+Scrivi il nominativo del corrispondente.	Írd be az ellenállomás hívójelét.
+Scrivi il numero di 10 cifre che compare sul server (vale 10 minuti) oppure il codice fisso del server (12 cifre). Ogni server abbinato resta nell'elenco del client: dopo si sceglie da lì, senza numero.	Írd be a szerveren megjelenő 10 jegyű számot (10 percig érvényes), vagy a szerver rögzített kódját (12 jegy). Minden párosított szerver a kliens listáján marad: később ott választod ki, szám nélkül.
+Scrivi l'indirizzo della radio (quello che mostra il menu Network della radio).	Írd be az állomás címét (amit az állomás Network menüje mutat).
+Scrivi la frequenza in Hz, per esempio 14025000.	Írd be a frekvenciát Hz-ben, például 14025000.
+Scrivi una nota e premi Invio	Írj egy jegyzetet, és nyomj Entert
+Se non è questo, UPnP è spento sul router: entra nella pagina del router (di solito 192.168.1.1 o 192.168.0.1), cerca la voce «UPnP» (spesso in Rete, NAT, Avanzate o Servizi) e attivala. Sul FRITZ!Box va abilitata anche per il singolo PC (Internet › Abilitazioni, «abilitazione porte automatica»).	Ha nem ez az, az UPnP ki van kapcsolva a routerben: nyisd meg a router oldalát (általában 192.168.1.1 vagy 192.168.0.1), keresd meg az «UPnP» pontot (gyakran a Hálózat, NAT, Speciális vagy Szolgáltatások alatt), és kapcsold be. FRITZ!Boxon az adott gépre is engedélyezni kell (Internet › Permit Access, «automatikus portmegnyitás»).
+Se è la 0.2.0 mancano la scelta delle schede audio del server (0.2.1) e il collegamento sulla rete locale (0.2.2). Conviene aggiornarlo.	Ha 0.2.0, hiányzik a szerver hangkártyáinak kiválasztása (0.2.1) és a helyi hálózati kapcsolat (0.2.2). Jobb frissíteni.
+secondi	másodperc
+Sei in solo ascolto: trasmette 	Csak hallgatsz · ad: 
+sei in solo ascolto: trasmette 	csak hallgatsz · ad: 
+SERVER\nla radio è collegata a questo PC	SZERVER\naz állomás ehhez a géphez csatlakozik
+Server (la radio è collegata qui)	Szerver (az állomás itt csatlakozik)
+SERVER (STAZIONE RADIO)	SZERVER (RÁDIÓÁLLOMÁS)
+Server abbinati (il client si collega a uno per volta: si sceglie nella finestra principale)	Párosított szerverek (a kliens egyszerre egyhez csatlakozik: a főablakban választható)
+Server abbinati: scegliendone un altro, il collegamento in corso si chiude	Párosított szerverek: másik választása bezárja az aktuális kapcsolatot
+Server non raggiungibile	A szerver nem érhető el
+Server non raggiungibile · giro 	A szerver nem érhető el · kör 
+Server non raggiungibile, riprovo…	A szerver nem érhető el, újrapróbálom…
+Server TCI	TCI szerver
+SERVER TCI PER JTDX (CLIENT)	TCI SZERVER JTDX-HEZ (KLIENS)
+Server TCI per JTDX, WSJT-X improved, MSHV e gli altri programmi TCI (CAT e audio senza cavi virtuali)	TCI szerver a JTDX, WSJT-X improved, MSHV és más TCI programok számára (CAT és hang virtuális kábelek nélkül)
+Servono quando il router non apre le porte da solo (UPnP spento, doppio NAT, ripetitore o nodo mesh che risponde al posto del router): inoltra sul router principale queste due porte verso questo PC, stesso numero dentro e fuori, poi premi «Usa queste porte». 	Akkor kellenek, ha a router magától nem nyit portot (UPnP kikapcsolva, kettős NAT, a router helyett válaszoló jelismétlő vagy mesh csomópont): továbbítsd ezt a két portot a fő routerben erre a gépre, belül és kívül ugyanazzal a számmal, majd nyomd meg a «Ezen portok használata» gombot. 
+Sessione con la radio interrotta, riapro…	A munkamenet az állomással megszakadt, újranyitom…
+Si attiva sul server. Da qui puoi salvare la pagina «Trova il server» da tenere sul telefono o su un altro PC.	A szerveren kapcsolható be. Innen elmentheted a «Szerver keresése» oldalt, hogy a telefonodon vagy egy másik gépen legyen.
+SICUREZZA DELLA 0.3.8\n- Broker cifrati: il collegamento ai broker usa TLS (broker.hivemq.com:8883, test.mosquitto.org:8886,\n  broker.emqx.io:8883) con il certificato verificato dalle autorità del sistema; se una rete o un PC vecchio non ci\n  riescono si torna da soli alla 1883. I programmi in chiaro e quelli cifrati si trovano lo stesso.\n- Segretezza futura: tra due programmi 0.3.8 ogni sessione ha chiavi effimere (ECDH P-256) oltre alla chiave\n  dell'abbinamento; chi la rubasse un giorno non potrebbe decifrare il traffico registrato prima. Con le versioni\n  precedenti resta l'handshake di prima.\n- Codici: oltre al blocco per indirizzo, dopo 30 codici sbagliati in 10 minuti da qualunque indirizzo abbinamenti\n  e accessi dal browser si sospendono per 15 minuti; i client già abbinati si collegano normalmente.	BIZTONSÁG A 0.3.8-BAN\n- Titkosított brókerek: a brókerekkel való kapcsolat TLS-t használ (broker.hivemq.com:8883, test.mosquitto.org:8886,\n  broker.emqx.io:8883) a rendszer kiadói által ellenőrzött tanúsítvánnyal; ha egy hálózat vagy régi gép\n  nem boldogul vele, magától visszatér az 1883-hoz. A titkosítatlan és titkosított programok így is megtalálják egymást.\n- Előremutató titkosság: két 0.3.8-as program között minden munkamenet rövid életű kulcsokat kap (ECDH P-256) a\n  párosítási kulcs mellé; aki egyszer ellopja, nem tudja visszafejteni a korábban rögzített forgalmat. Régebbi\n  verziókkal a korábbi kézfogás marad.\n- Kódok: a címenkénti tiltáson túl a párosítás és a böngészős elérés 15 percre letiltódik 30 hibás kód után\n  10 percen belül bármely címről; a már párosított kliensek a szokásos módon csatlakoznak.
+SICUREZZA IN TRASMISSIONE	ADÁSBIZTONSÁG
+SICUREZZA IN TRASMISSIONE (SERVER)	ADÁSBIZTONSÁG (SZERVER)
+SICUREZZA IN TRASMISSIONE (server, dalla 0.3.0)\nImpostazioni › Sicurezza in trasmissione (server), valgono per tutti i client:\n- Tempo massimo di una trasmissione (attivo, 180 s; da 30 a 600): allo scadere il PTT si toglie e resta tolto\n  finché non lo rilasci. 15 secondi prima la riga sotto il PTT diventa rossa.\n- Niente cambi di frequenza, modo, filtro, VFO B e split mentre la radio trasmette (attivo).\n- Precedenza a chi è alla radio (attiva, 3 minuti; da 1 a 30): se la radio trasmette senza che il programma l'abbia\n  comandata, o se si preme il PTT del programma sul server, il client non trasmette per quei minuti. Sul server un\n  clic sulla riga sotto il PTT toglie il blocco. Serve una radio che dica via CAT quando trasmette.\n- Solo ascolto: in Impostazioni › Abbinamento il server sceglie per ogni client «Può trasmettere» o no. Chi si\n  abbina con il codice fisso parte in solo ascolto (opzione attiva di serie).	ADÁSBIZTONSÁG (szerver, 0.3.0 óta)\nBeállítások › Adásbiztonság (szerver), minden kliensre érvényes:\n- Egy adás maximális ideje (bekapcsolva, 180 mp; 30 és 600 között): lejártakor a PTT elenged, és elengedve marad,\n  amíg el nem engeded. 15 másodperccel előtte a PTT alatti sor pirosra vált.\n- Nincs frekvencia-, üzemmód-, szűrő-, VFO B- és splitváltás, amíg az állomás ad (bekapcsolva).\n- Elsőbbség annak, aki az állomásnál van (bekapcsolva, 3 perc; 1 és 30 között): ha az állomás úgy ad, hogy a program nem\n  kapcsolta be, vagy ha a szerveren megnyomják a program PTT-jét, a kliens ennyi percig nem ad. A szerveren a PTT alatti\n  sorra kattintás feloldja a tiltást. Olyan állomás kell, amely CAT-on jelzi, mikor ad.\n- Csak hallgatás: a Beállítások › Párosítás részben a szerver minden kliensre kiválasztja, hogy «Adhat» vagy sem. Aki\n  rögzített kóddal párosít, csak hallgatással indul (az opció alapértelmezés szerint bekapcsolva).
+simmetrico (porte 	szimmetrikus (portok 
+SINTONIA CON LA ROTELLA\nMouse su una cifra della QRG (VFO A o VFO B) e rotella: quella cifra sale o scende di uno, con riporto sulle\ncifre a sinistra (sulle centinaia di Hz un passo = 100 Hz, sui kHz = 1 kHz…). La radio riceve la frequenza\nmentre giri; il numero mostrato è quello scelto finché la radio non conferma.	HANGOLÁS GÖRGŐVEL\nAz egér a frekvencia egy számjegyén (VFO A vagy VFO B) és a görgő: az a számjegy eggyel nő vagy csökken, átvitellel a\nbal oldali számjegyekre (a százas Hz-en egy lépés = 100 Hz, a kHz-en = 1 kHz…). Az állomás forgatás közben\nkapja a frekvenciát; a mutatott szám a választott, amíg az állomás meg nem erősíti.
+SkyRoof chiara	SkyRoof világos
+SkyRoof classica	SkyRoof klasszikus
+SkyRoof fuoco	SkyRoof tűz
+SkyRoof spettro	SkyRoof spektrum
+SkyRoof verde	SkyRoof zöld
+SkyRoof viola	SkyRoof lila
+Soglia	Küszöb
+Soglie e attivazione: Impostazioni › Radio (server) › Protezione ROS. Ogni blocco è scritto in sessioni.log.	Küszöbök és bekapcsolás: Beállítások › Állomás (szerver) › SWR védelem. Minden tiltás bekerül a sessioni.log-ba.
+solo ascolto	csak hallgatás
+Sopra la soglia di avviso la barra del ROS lampeggia; sopra la soglia di blocco, per due letture di fila, il PTT si toglie, i messaggi e il CW si fermano e la trasmissione resta bloccata finché l'operatore non la sblocca dalla finestra che compare sul client (e qui).	A figyelmeztetési küszöb felett az SWR sáv villog; a tiltási küszöb felett két egymást követő olvasáskor a PTT elenged, az üzenetek és a CW leállnak, és az adás tiltva marad, amíg az operátor fel nem oldja a kliensen (és itt) megjelenő ablakban.
+spento	ki
+spento (Impostazioni › Panadapter)	ki (Beállítások › Panadapter)
+spento nelle Impostazioni	kikapcsolva a Beállításokban
+SPLIT\nVFO B = VFO A + offset, da −50 a +50 kHz; passo 1 kHz in fonia, 0,1 kHz in CW.	SPLIT\nVFO B = VFO A + eltolás, −50 és +50 kHz között; lépés 1 kHz beszédben, 0,1 kHz CW-ben.
+SPLIT attivo · RX su VFO A, TX su VFO B	SPLIT be · RX a VFO A-n, TX a VFO B-n
+Squelch vocale	Beszéd-zajzár
+Squelch vocale in SSB, AM e FM: apre solo con la voce, non con portanti o scariche	Beszéd-zajzár SSB-ben, AM-ben és FM-ben: csak beszédre nyit, vivőre vagy zajra nem
+statistiche audio: pacchetti ricevuti 	hangstatisztika: fogadott csomagok 
+Stato	Állapot
+stato sconosciuto	ismeretlen állapot
+STAZIONE	ÁLLOMÁS
+stessa porta per PTT e CW: CW su 	ugyanaz a port a PTT-nek és a CW-nek: CW itt: 
+Sto cercando il router: attendi qualche secondo.	Routert keresek: várj néhány másodpercet.
+STRUMENTI	MÉRŐK
+Strumento ALC	ALC mérő
+Su di un passo	Egy lépés felfelé
+Su Windows serve una coppia di porte virtuali com0com (per esempio COM10 e COM11): qui scegli una delle due, nel programma di log l'altra come porta del WinKeyer.	Windowson egy com0com virtuális portpár kell (például COM10 és COM11): az egyiket itt válaszd, a másikat a naplóprogramban WinKeyer portként.
+Sul server (comune a tutti i client)	A szerveren (minden kliens számára közösen)
+Tasti globali non disponibili senza X11 (Wayland)	A globális gyorsbillentyűk X11 nélkül (Wayland) nem elérhetők
+Tasti globali non disponibili: 	A globális gyorsbillentyűk nem elérhetők: 
+tasto CW manuale	kézi CW billentyű
+Tasto CW manuale: sul server imposta l'invio CW su una linea DTR o RTS	Kézi CW billentyű: állítsd a szerveren a CW küldést egy DTR vagy RTS vonalra
+TASTO CW USB E MIDI	USB ÉS MIDI CW BILLENTYŰ
+TASTO CW USB E MIDI (client, dalla 0.3.6)\nImpostazioni › Tasto CW USB e MIDI. Modo tastiera (VBand, Vail e simili): Ctrl sinistro = punto, Ctrl destro =\nlinea. Manipolatore iambico modo A o B, oppure tasto verticale; velocità 5-60 WPM, scambio punto/linea, tono di\nascolto sul PC al pitch CW. MIDI (Vail in modo MIDI, TinyMIDI): Do = verticale, Do# = punto, Re = linea; Windows\ne Linux (gruppo «audio»), non sul Mac. Il manipolatore è sul client e manda i tempi del tasto al server, che li\nripete con il ritardo fisso del tasto CW. Nella pagina web: Impostazioni › Tasto CW (tastiera; MIDI con Chrome/Edge).	USB ÉS MIDI CW BILLENTYŰ (kliens, 0.3.6 óta)\nBeállítások › USB és MIDI CW billentyű. Billentyűzet mód (VBand, Vail és hasonlók): bal Ctrl = pont, jobb Ctrl =\nvonás. Jambikus billentyű A vagy B módban, vagy egyenes billentyű; sebesség 5-60 WPM, pont/vonás csere, ellenőrző\nhang a gépen a CW hangmagasságával. MIDI (Vail MIDI módban, TinyMIDI): C = egyenes, C# = pont, D = vonás; Windows\nés Linux (az «audio» csoport), Macen nem. A billentyű a kliensen van, és a billentyűzési időket a szervernek küldi, amely\na CW billentyű rögzített késleltetésével ismétli őket. A weboldalon: Beállítások › CW billentyű (billentyűzet; MIDI Chrome/Edge böngészővel).
+Tasto MIDI (Vail in modo MIDI, TinyMIDI): nota Do = verticale, Do# = punto, Re = linea	MIDI billentyű (Vail MIDI módban, TinyMIDI): C hang = egyenes, C# = pont, D = vonás
+Tasto MIDI non disponibile: 	A MIDI billentyű nem elérhető: 
+Tasto su linea DTR	Billentyű a DTR vonalon
+Tasto su linea RTS	Billentyű az RTS vonalon
+tasto su porta seriale	billentyű a soros porton
+Tasto USB in modo tastiera (VBand, Vail): Ctrl sinistro = punto, Ctrl destro = linea	USB billentyű billentyűzet módban (VBand, Vail): bal Ctrl = pont, jobb Ctrl = vonás
+Tasto verticale	Egyenes billentyű
+Tavolozze di SkyRoof (VE3NEA) o quella originale; valgono anche per il panadapter.	A SkyRoof (VE3NEA) palettái vagy az eredeti; a panadapterre is érvényesek.
+TCI (ExpertSDR, Thetis e altri SDR)	TCI (ExpertSDR, Thetis és más SDR-ek)
+TCI non collegato	TCI nincs csatlakoztatva
+TCI · audio della radio	TCI · az állomás hangja
+TCI · flusso IQ	TCI · IQ folyam
+TCI: collegamento in corso	TCI: csatlakozás
+Tempo massimo (da 30 a 600 s): conta le trasmissioni comandate dal programma (PTT, messaggi, tasto CW su linea seriale, programmi digitali); allo scadere il PTT si toglie e resta tolto finché l'operatore non lo rilascia. Precedenza: se la radio trasmette senza che il programma l'abbia comandata (microfono o PTT della radio), o se si preme il PTT di questo programma sul server, la trasmissione del client si blocca per i minuti scelti (da 1 a 30); funziona con le radio che dicono via CAT quando sono in trasmissione. Il blocco si toglie prima con un clic sulla riga sotto il PTT.	Maximális idő (30 és 600 mp között): a program által bekapcsolt adásokat számolja (PTT, üzenetek, CW billentyű soros vonalon, digitális programok); lejártakor a PTT elenged, és elengedve marad, amíg az operátor el nem engedi. Elsőbbség: ha az állomás úgy ad, hogy a program nem kapcsolta be (az állomás mikrofonja vagy PTT-je), vagy ha a szerveren megnyomják ennek a programnak a PTT-jét, a kliens adása a választott percekre tiltva lesz (1 és 30 között); olyan állomásokkal működik, amelyek CAT-on jelzik, mikor adnak. A tiltás korábban feloldható a PTT alatti sorra kattintva.
+Tempo massimo di trasmissione (	Maximális adásidő (
+Tempo massimo di trasmissione raggiunto: rilascia il PTT per trasmettere di nuovo.	Elérted a maximális adásidőt: engedd el a PTT-t az újabb adáshoz.
+Tempo massimo di trasmissione, blocco dei cambi di frequenza in trasmissione, precedenza a chi è alla radio e solo ascolto si impostano sul server: valgono per tutti i client.	A maximális adásidő, az adás közbeni frekvenciaváltás tiltása, az állomásnál lévő elsőbbsége és a csak hallgatás a szerveren állítható: minden kliensre érvényesek.
+Tempo massimo di una trasmissione	Egy adás maximális ideje
+tentativo 	próbálkozás 
+tenuta dello squelch	a zajzár tartása
+Testo da trasmettere	Küldendő szöveg
+Togli accesso	Hozzáférés elvétele
+Togli dall'elenco	Eltávolítás a listáról
+Togli il mute da solo	Némítás automatikus feloldása
+Togli mute	Némítás feloldása
+Toglie i blocchi del firewall di Windows per questo programma (anche quelli creati premendo «Annulla» alla prima richiesta di Windows) e consente le connessioni in arrivo su tutte le reti. Chiede la conferma di amministratore.	Eltávolítja a Windows tűzfal tiltásait ennél a programnál (azokat is, amelyek a Windows első kérdésénél a «Mégse» megnyomásával jöttek létre), és minden hálózaton engedélyezi a bejövő kapcsolatokat. Rendszergazdai megerősítést kér.
+Tolgo il blocco della trasmissione remota? Il client potrà trasmettere subito.	Feloldod a távoli adás tiltását? A kliens azonnal adhat.
+Tolgo l'accesso a «	Elveszem a hozzáférést: «
+Tolgo «	Eltávolítom: «
+Tono di ascolto qui (al pitch CW del programma)	Ellenőrző hang itt (a program CW hangmagasságával)
+Trasmissione bloccata per ROS alto: testo CW non inviato	Adás tiltva magas SWR miatt: a CW szöveg nem lett elküldve
+Trasmissione bloccata: ROS 	Adás tiltva: SWR 
+trasmissione dalla radio	adás az állomásról
+Trasmissione del client bloccata per 	A kliens adása tiltva még 
+Trasmissione non permessa: 	Adás nem engedélyezett: 
+Trasmissione sbloccata.	Adás feloldva.
+Trasmissione sbloccata: controlla antenna e cavi prima di trasmettere	Adás feloldva: adás előtt ellenőrizd az antennát és a kábeleket
+Troppi codici sbagliati (	Túl sok hibás kód (
+Troppi tentativi sbagliati: riprova tra qualche minuto.	Túl sok hibás próbálkozás: próbáld újra néhány perc múlva.
+Trovata su 	Megtalálva itt: 
+Trovati 	Találtam 
+trovato il router giusto con UPnP · IP esterno dichiarato: 	megtaláltam a megfelelő routert UPnP-vel · jelzett külső IP: 
+Trovato un cavo virtuale: funziona in semi-duplex (ricezione e trasmissione si alternano sullo stesso cavo).	Egy virtuális kábelt találtam: félduplexben működik (a vétel és az adás felváltva megy ugyanazon a kábelen).
+TX e RX su VFO A	TX és RX a VFO A-n
+TX · audio inviato	TX · adott hang
+TX · MESSAGGIO	TX · ÜZENET
+UDP bloccato o STUN non raggiungibile	UDP blokkolva vagy a STUN nem érhető el
+ULTIMI QSO	UTOLSÓ QSO-K
+Un client in solo ascolto non può cambiare la protezione ROS.	Csak hallgató kliens nem módosíthatja az SWR védelmet.
+Un client in solo ascolto non può chiedere lo scambio dei ruoli.	Csak hallgató kliens nem kérhet szerepcserét.
+Un client in solo ascolto non può sbloccare la trasmissione.	Csak hallgató kliens nem oldhatja fel az adást.
+UPnP attivo (	UPnP bekapcsolva (
+UPnP attivo sul router (	UPnP bekapcsolva a routerben (
+UPnP da un apparecchio della rete (	UPnP egy hálózati eszköztől (
+UPNP E LED\nAll'avvio (server e client) una finestra dice se il router ha UPnP attivo e, se manca, la causa probabile e cosa\nfare. Il LED «UPnP» in alto è verde lampeggiante finché il router risponde (controllo ogni 60 s), rosso se manca,\ngrigio durante la ricerca. Clic sul LED per riaprire la finestra.	UPNP ÉS JELZŐFÉNY\nIndításkor (szerver és kliens) egy ablak mutatja, be van-e kapcsolva az UPnP a routerben, és ha nincs, a valószínű okot és a\nteendőt. A fenti «UPnP» jelzőfény zölden villog, amíg a router válaszol (60 mp-enkénti ellenőrzés), pirosan, ha hiányzik,\nszürkén keresés közben. Kattints a jelzőfényre az ablak újbóli megnyitásához.
+UPnP era attivo ma il router ha smesso di rispondere.\n\n	Az UPnP be volt kapcsolva, de a router már nem válaszol.\n\n
+UPnP non disponibile · 	UPnP nem elérhető · 
+UPnP non disponibile: 	UPnP nem elérhető: 
+UPnP non risponde: provo NAT-PMP	Az UPnP nem válaszol: NAT-PMP-t próbálok
+UPnP non trovato sul router (	UPnP nem található a routerben (
+UPnP non trovato sul router: clic per i dettagli	UPnP nem található a routerben: kattints a részletekért
+UPnP solo su un altro apparecchio della rete (	UPnP csak egy másik hálózati eszközben (
+UPnP sul router: ricerca in corso	UPnP a routerben: keresés
+UPnP: ricerca in corso	UPnP: keresés
+UPnP: tentativo 	UPnP: próba 
+Usa programmi digitali (WSJT-X, JTDX, JS8Call, fldigi…) con questo client	Digitális programok (WSJT-X, JTDX, JS8Call, fldigi…) használata ezzel a klienssel
+Usa queste porte	Ezen portok használata
+Usa un rigctld esterno già avviato	Már futó külső rigctld használata
+Uscita: verso l'ingresso TX della radio	Kimenet: az állomás TX bemenetére
+Utente	Felhasználó
+utente	felhasználó
+Vai	Ugrás
+Variabili: {MYCALL} mio nominativo · {CALL} corrispondente · {NR} numero progressivo · {RST} rapporto. Prova = ascolto in sidetone locale, senza trasmettere. In trasmissione il testo è inviato con il keyer interno della radio (send_morse).	Változók: {MYCALL} saját hívójel · {CALL} ellenállomás · {NR} sorszám · {RST} riport. Próba = meghallgatás helyi ellenőrző hanggal, adás nélkül. Adáskor a szöveg az állomás beépített billentyűzőjével megy ki (send_morse).
+Velocità	Sebesség
+velocità	sebesség
+Velocità RX	RX sebesség
+Velocità TX	TX sebesség
+Verde	Zöld
+verde	zöld
+verifico IPv4 / IPv6…	IPv4 / IPv6 ellenőrzése…
+versione non supportata	nem támogatott verzió
+VERSIONI COMPATIBILI\nServer e client devono avere versioni dello stesso «protocollo». La versione di questo PC è nella finestra «Informazioni e licenze».\n  Versioni          Protocollo   Compatibili con\n  0.1.0 – 0.1.3     1            solo 0.1.x\n  0.2.0 – 0.2.8     2            tutte le 0.2.x\n  0.3.0 - 0.6.0     3            solo 0.3.x (numero a 10 cifre, codice fisso, più client, sicurezza TX, panadapter; 0.3.1 browser;\n                                 0.3.2 aggiornamenti automatici)\nDentro la serie 0.2 alcune funzioni servono su tutti e due i PC:\n  scelta delle schede audio del server dal client ......... 0.2.1 o successiva\n  server senza UPnP e collegamento sulla rete locale ...... 0.2.2 o successiva\n  scambio della versione e controllo automatico ........... 0.2.3 o successiva\n  porte in uscita del client comunicate al server ......... 0.2.4 o successiva\n  protezione ROS (avviso e blocco della trasmissione) ..... 0.2.4 o successiva\n  CAT e audio del server via TCI ......................... 0.2.5 sul server\n  ciclo delle porte anche nell'abbinamento ............... 0.2.7 su entrambi i PC\n  numero a 10 cifre ed elenco dei server sul client ....... 0.3.0 su entrambi i PC\n  più client sul server e codice fisso del server ......... 0.3.0 su entrambi i PC\n  sicurezza in trasmissione, comandi radio, panadapter .... 0.3.0 su entrambi i PC\n  accesso dal browser (pagina web HTTPS) .................. 0.3.1 sul server\n  aggiornamenti automatici ............................... 0.3.2 su ciascun PC (ognuno si aggiorna per sé)\nDalla 0.2.3 i due PC si scambiano la versione (sul broker MQTT durante l'abbinamento e all'inizio di ogni\ncollegamento). Se il protocollo è diverso l'abbinamento si ferma e compare una finestra; se l'altro PC è\npiù vecchio compare un avviso. La versione dell'altro PC si vede nella riga della sua rete.	KOMPATIBILIS VERZIÓK\nA szervernek és a kliensnek ugyanannak a «protokollnak» a verzióit kell használnia. Ennek a gépnek a verziója a «Névjegy és licencek» ablakban.\n  Verziók           Protokoll    Kompatibilis\n  0.1.0 – 0.1.3     1            csak 0.1.x\n  0.2.0 – 0.2.8     2            minden 0.2.x\n  0.3.0 - 0.6.0     3            csak 0.3.x (10 jegyű szám, rögzített kód, több kliens, adásbiztonság, panadapter; 0.3.1 böngésző;\n                                 0.3.2 automatikus frissítések)\nA 0.2-es sorozatban néhány funkció mindkét gépen kell:\n  a szerver hangkártyáinak kiválasztása a kliensről ...... 0.2.1 vagy újabb\n  UPnP nélküli szerver és helyi hálózati kapcsolat ....... 0.2.2 vagy újabb\n  verziócsere és automatikus ellenőrzés .................. 0.2.3 vagy újabb\n  a kliens kimenő portjai a szervernek jelezve ........... 0.2.4 vagy újabb\n  SWR védelem (figyelmeztetés és adástiltás) ............. 0.2.4 vagy újabb\n  a szerver CAT-ja és hangja TCI-n ....................... 0.2.5 a szerveren\n  portciklus párosításkor is ............................. 0.2.7 mindkét gépen\n  10 jegyű szám és szerverlista a kliensen ............... 0.3.0 mindkét gépen\n  több kliens a szerveren és rögzített kód ............... 0.3.0 mindkét gépen\n  adásbiztonság, állomásparancsok, panadapter ............ 0.3.0 mindkét gépen\n  böngészős elérés (HTTPS weboldal) ...................... 0.3.1 a szerveren\n  automatikus frissítések ................................ 0.3.2 minden gépen (mindegyik magát frissíti)\n0.2.3 óta a két gép kicseréli a verzióját (párosításkor és minden kapcsolat elején az MQTT\nbrókeren át). Ha a protokoll eltér, a párosítás leáll, és ablak jelenik meg; ha a másik gép\nrégebbi, figyelmeztetés jelenik meg. A másik gép verziója a hálózati során látszik.
+Versioni non compatibili	A verziók nem kompatibilisek
+verso il programma: 	a programnak: 
+Viola	Lila
+viola	lila
+virtuale	virtuális
+VOICE KEYER · 8 messaggi WAV	HANGBILLENTYŰZÉS · 8 WAV üzenet
+Vol. ingr.	Hang be
+Vol. usc.	Hang ki
+VOX (nessun comando)	VOX (nincs parancs)
+VOX (si accende solo con il pulsante «VOX» accanto al PTT del client, ed è spento a ogni avvio): soglia in dBFS sul microfono (più bassa = più sensibile, di solito tra -40 e -25) e tenuta in millisecondi dopo l'ultima parola. Serve la cuffia: con l'altoparlante il VOX si accenderebbe con l'audio della radio (il programma prova a riconoscerlo e lo ignora). Opus: banda dell'audio compresso in ciascun verso; 16 kbit/s va bene quasi sempre, 8 kbit/s per il telefono in giro, 24-32 per la musica dei net.	VOX (csak a kliens PTT-je melletti «VOX» gombbal kapcsol be, és minden indításkor ki van kapcsolva): küszöb dBFS-ben a mikrofonon (alacsonyabb = érzékenyebb, általában -40 és -25 között) és tartás milliszekundumban az utolsó szó után. Fejhallgató kell: hangszóróval a VOX az állomás hangjára kapcsolna be (a program megpróbálja felismerni és figyelmen kívül hagyni). Opus: a tömörített hang sávszélessége irányonként; 16 kbit/s szinte mindig elég, 8 kbit/s telefonhoz útközben, 24-32 zenéhez körökben.
+VOX, SQUELCH VOCALE E REGISTRAZIONE	VOX, BESZÉD-ZAJZÁR ÉS FELVÉTEL
+VOX: soglia	VOX: küszöb
+Vuoi chiedere al peer di invertire i ruoli? Il server diventerà client e viceversa.	Megkéred az ellenállomást a szerepcserére? A szerverből kliens lesz és fordítva.
+WEB porta 	WEB port 
+Windows nega l'accesso al microfono: sbloccalo in Impostazioni › Privacy › Microfono sul server.	A Windows megtagadja a mikrofon elérését: engedélyezd a szerveren a Beállítások › Adatvédelem › Mikrofon részben.
+WinKeyer non avviato: 	A WinKeyer nem indult el: 
+WINKEYER PER I PROGRAMMI DI LOG (CLIENT)	WINKEYER NAPLÓPROGRAMOKHOZ (KLIENS)
+WinKeyer per i programmi di log (N1MM, DXLog, TR4W, Win-Test, QLog…): il CW che mandano parte dalla radio	WinKeyer naplóprogramokhoz (N1MM, DXLog, TR4W, Win-Test, QLog…): az általuk küldött CW az állomásról megy ki
+«Aggiorna adesso» la installa e riavvia il programma.	A «Frissítés most» telepíti, és újraindítja a programot.
+«Porta al pitch» sposta il VFO A perché questo segnale cada sul pitch del decodificatore principale.	A «A hangmagasságra» úgy mozgatja a VFO A-t, hogy ez a jel a fő dekóder hangmagasságára essen.
+«virtuale» crea una porta seriale finta: nel programma di log indica come porta del WinKeyer il percorso «winkeyer» nella cartella delle impostazioni (	A «virtuális» szimulált soros portot hoz létre: a naplóprogramban WinKeyer portként a beállítások mappájában lévő «winkeyer» útvonalat add meg (
+»  · Esc interrompe	»  · Esc megszakít
+» dall'elenco e cancello la sua chiave? Per usarlo di nuovo servirà un nuovo numero di abbinamento.	» a listáról, és törlöd a kulcsát? Az újbóli használatához új párosítási szám kell.
+» e come PTT «CAT». Non serve la porta seriale. La password resta cifrata su questo PC.	» és PTT-ként «CAT». A soros port nem kell. A jelszó titkosítva marad ezen a gépen.
+» e mi collego a «	» és csatlakozik ehhez: «
+» non si legge: abbinalo di nuovo.	» olvashatatlan: párosítsd újra.
+», uscita «	», kimenet «
+»? Cancello la sua chiave: non potrà più collegarsi	»? Törlöm a kulcsát: többé nem tud csatlakozni
+È disponibile IP-TRX-CTRL 	Elérhető: IP-TRX-CTRL 
+■ Ferma	■ Leállítás
+▶ inviato · ◀ ricevuto	▶ elküldve · ◀ fogadva
+● Registra	● Felvétel
+Lingua dell'interfaccia. Le scritte non ancora tradotte si vedono in inglese (in italiano per l'inglese). Cambia al riavvio del programma.	A felület nyelve. A még le nem fordított szövegek angolul jelennek meg. A módosítás a program újraindítása után lép életbe.
+Ingr.	Be
+Porta 	Port 
+Motivo: 	Ok: 
+Stato: 	Állapot: 
+Nominativo: 	Hívójel: 
+Memoria: 	Memória: 
