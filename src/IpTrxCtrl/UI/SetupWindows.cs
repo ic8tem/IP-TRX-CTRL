@@ -1196,6 +1196,9 @@ namespace IpTrxCtrl.UI
             sb.AppendLine("Foundation. È distribuito nella speranza che sia utile, ma SENZA ALCUNA GARANZIA; senza neppure la");
             sb.AppendLine("garanzia implicita di COMMERCIABILITÀ o IDONEITÀ PER UN PARTICOLARE SCOPO. Il testo completo è in fondo.");
             sb.AppendLine("Sorgenti: https://github.com/ic8tem/IP-TRX-CTRL");
+            // 0.6.0: ringraziamenti chiesti da IC8TEM
+            sb.AppendLine("Ringraziamenti per gli sviluppi della 0.6.0: IV3FSG Elvira; KR4RLU Robert (revisione della traduzione inglese);");
+            sb.AppendLine("S55OO Goran (CAT e WinKeyer per N1MM+ e i contest dal client).");
             string hv = Hamlib.Version(s);
             sb.AppendLine("Hamlib: " + (hv.Length > 0 ? hv : "non trovato") + (OperatingSystem.IsWindows() && Hamlib.IsEmbedded ? " (incluso nel programma)" : " (installato nel sistema)"));
             sb.AppendLine();
@@ -1496,7 +1499,7 @@ Server e client devono avere versioni dello stesso «protocollo». La versione d
   Versioni          Protocollo   Compatibili con
   0.1.0 – 0.1.3     1            solo 0.1.x
   0.2.0 – 0.2.8     2            tutte le 0.2.x
-  0.3.0 - 0.4.0     3            solo 0.3.x (numero a 10 cifre, codice fisso, più client, sicurezza TX, panadapter; 0.3.1 browser;
+  0.3.0 - 0.6.0     3            solo 0.3.x (numero a 10 cifre, codice fisso, più client, sicurezza TX, panadapter; 0.3.1 browser;
                                  0.3.2 aggiornamenti automatici)
 Dentro la serie 0.2 alcune funzioni servono su tutti e due i PC:
   scelta delle schede audio del server dal client ......... 0.2.1 o successiva

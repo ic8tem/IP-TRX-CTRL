@@ -2,7 +2,7 @@
 # One entry per line: <Italian key><TAB><translation>. Keys are listed in chiavi.txt (same folder).
 # In both columns the two characters \n mean a line break. Keep the placeholders {0}, {MYCALL}, {CALL}, {NR}, {RST}.
 # Keys that start or end with a space or punctuation are pieces of longer sentences: keep those spaces.
-# Lines starting with # are comments. Missing entries are shown in English (in en.txt: in Italian).
+# Lines starting with # are comments. Anything not yet translated is shown in English (in the English file, in Italian).
 \n\nIn alternativa: attivare UPnP sul router principale, mettere in DMZ il PC 	\n\nAlternatively: enable UPnP on the main router, put this PC in the DMZ 
 \n\nPorte da aprire sul router principale verso questo PC (	\n\nPorts to forward on the main router to this PC (
 \n\nQueste porte cambiano a ogni avvio: per inoltrarle a mano scegline due fisse in Impostazioni › PORTE APERTE SUL ROUTER.	\n\nThese ports change at every start: to forward them by hand, choose two fixed ones in Settings › PORTS OPENED ON THE ROUTER.
@@ -71,7 +71,7 @@
  non raggiungibile: 	 not reachable: 
  non riuscita: 	 failed: 
  non riuscito: 	 failed: 
- non è raggiungibile da internet; la tengo per la rete locale	 is not reachable from the internet; I keep it for the local network
+ non è raggiungibile da internet; la tengo per la rete locale	 is not reachable from the internet; kept for the local network
  occupata (	 busy (
  per il codice fisso del server.	 for the server's fixed code.
  perso dopo 12 tentativi	 lost after 12 attempts
@@ -80,7 +80,7 @@
  QSO. Il file ADIF va bene per LoTW (TQSL), QRZ, Club Log e gli altri programmi di log.	 QSOs. The ADIF file is fine for LoTW (TQSL), QRZ, Club Log and the other logging programs.
  Ricorda di aggiornare anche l'altro PC.	 Remember to update the other PC too.
  rifiutata dal router (	 refused by the router (
- s): ho tolto il PTT. Rilascialo e premilo di nuovo per trasmettere ancora.	 s): I released the PTT. Release it and press it again to transmit again.
+ s): ho tolto il PTT. Rilascialo e premilo di nuovo per trasmettere ancora.	 s): PTT released. Release it and press it again to transmit again.
  sulla porta del CAT: lo comanda rigctld	 on the CAT port: rigctld controls it
  tasti già usati da altri programmi	 keys already used by other programs
  tasti non registrati	 keys not registered
@@ -118,7 +118,7 @@
  · IP esterno 	 · external IP 
  · IP esterno dichiarato dal router: 	 · external IP declared by the router: 
  · la sua rete fa uscire solo le porte 	 · its network lets out only these ports: 
- · le comunico al broker MQTT	 · I tell them to the MQTT broker
+ · le comunico al broker MQTT	 · sent to the MQTT broker
  · massimo 	 · maximum 
  · modello non riconosciuto	 · model not recognized
  · NON coincide con quello del router: probabile CGNAT o doppio NAT	 · does NOT match the router's: probably CGNAT or double NAT
@@ -155,9 +155,9 @@
 ) non è scrivibile con il tuo utente: installa la versione nuova a mano	) is not writable by your user: install the new version by hand
 ) · Ctrl+Alt+F1..F8 da altri programmi · Esc interrompe	) · Ctrl+Alt+F1..F8 from other programs · Esc stops
 ) · IP esterno 	) · external IP 
-) · le comunico al broker MQTT	) · I tell them to the MQTT broker
+) · le comunico al broker MQTT	) · sent to the MQTT broker
 ) · senza server	) · no server
-), non dal router principale: non lo considero	), not from the main router: I ignore it
+), non dal router principale: non lo considero	), not from the main router: ignored
 ), non il router che porta a internet: le porte aperte lì non arrivano da fuori. Cerco un altro router UPnP…	), not the router that leads to the internet: ports opened there do not arrive from outside. Looking for another UPnP router…
 ), non sul router principale	), not on the main router
 ), questo PC la 	), this PC the 
@@ -166,7 +166,7 @@
 ): chiudi l'altro programma TCI o cambia porta	): close the other TCI program or change port
 ): chiudi l'altro rigctld o cambia porta	): close the other rigctld or change port
 ): la trasmissione remota è bloccata per 	): remote transmission is locked for 
-): le chiedo al router come porte esterne	): I ask the router for them as external ports
+): le chiedo al router come porte esterne	): requested from the router as external ports
 ): nessuna risposta	): no answer
 ): restano quelle di prima.	): the previous ones stay.
 ): se è una VPN, spegnila e riavvia il programma.	): if it is a VPN, turn it off and restart the program.
@@ -191,8 +191,8 @@
 . Per farlo rientrare servirà un nuovo abbinamento.	. To let it back in, a new pairing will be needed.
 . Pubblicati su 	. Published on 
 . Quando si scollega, il primo che si ricollega prende la radio.	. When they disconnect, the first one to reconnect takes the radio.
-. Riprovo da solo tra 30 secondi.	. I will try again by myself in 30 seconds.
-. Riprovo più tardi, oppure scaricalo dalla pagina.	. I will try again later, or download it from the page.
+. Riprovo da solo tra 30 secondi.	. Retrying in 30 seconds.
+. Riprovo più tardi, oppure scaricalo dalla pagina.	. Will retry later, or download it from the releases page.
 . Scaricala dalla pagina delle release.	. Download it from the releases page.
 . Tabella delle versioni compatibili: Aiuto › Versioni compatibili.	. Table of compatible versions: Help › Compatible versions.
 /2 senza risposta, riprovo	/2 no answer, retrying
@@ -227,9 +227,9 @@
 : porta esterna 	: external port 
 : porta TCP 	: TCP port 
 : porta UDP 	: UDP port 
-: propongo le mie porte	: I propose my ports
+: propongo le mie porte	: proposing my ports
 : provo con 	: trying 
-: provo una sola porta (le altre sarebbero bloccate allo stesso modo)	: I try only one port (the others would be blocked the same way)
+: provo una sola porta (le altre sarebbero bloccate allo stesso modo)	: trying only one port (the others would be blocked the same way)
 : riconosciuta come 	: recognized as 
 : rilascia il PTT e riprova.	: release the PTT and try again.
 : ripetitore o nodo mesh in modo router, decoder, router in cascata), 	: repeater or mesh node in router mode, decoder, cascaded routers), 
@@ -290,7 +290,7 @@ Apri il filtro della radio in CW	Open the radio's filter in CW
 Apri la pagina	Open the page
 Apri la pagina delle segnalazioni	Open the issues page
 Apri la porta anche sul router (UPnP): accesso da internet senza VPN	Also open the port on the router (UPnP): access from the internet without VPN
-Ascolto F	Listen F
+Ascolto F	Play F
 Attenuatore: ogni clic passa al valore successivo che la radio accetta, poi spento	Attenuator: each click goes to the next value the radio accepts, then off
 Attiva il TCI nel programma della radio (ExpertSDR: Opzioni › TCI, porta 40001 di serie; Thetis: Setup › Network › TCI). Dal TCI arrivano frequenze, modo, split, potenza, S-meter, potenza in uscita e ROS; il PTT «CAT» diventa il PTT TCI. Con l'audio TCI l'audio di ricezione e trasmissione passa dal WebSocket, senza schede né cavi.	Enable TCI in the radio's program (ExpertSDR: Options › TCI, port 40001 by default; Thetis: Setup › Network › TCI). TCI provides frequency, mode, split, power, S-meter, output power and SWR; the «CAT» PTT becomes the TCI PTT. With TCI audio, receive and transmit audio go through the WebSocket, with no sound cards or cables.
 Attiva il VOX: il PTT parte da solo quando parli e si rilascia dopo la tenuta. Resta attivo finché non lo spegni; alla riapertura del programma è spento. Usa la cuffia. Soglia e tenuta in Impostazioni.	Turn on VOX: the PTT keys by itself when you speak and releases after the hang time. It stays on until you turn it off; when the program is reopened it is off. Use headphones. Threshold and hang time in Settings.
@@ -416,20 +416,20 @@ del server	of the server
 Destinazione: radio remota, tramite il server (come in locale)	Destination: remote radio, through the server (as if local)
 Detta questo numero a chi usa il client. Vale 10 minuti e una sola volta; non contiene l'indirizzo del server, che il client riceve cifrato. Dopo l'abbinamento chiavi, porte e riconnessioni sono automatiche.	Read this number out to the client user. It is valid for 10 minutes and only once; it does not contain the server's address, which the client receives encrypted. After pairing, keys, ports and reconnections are automatic.
 DIALOGO CON IL SERVER MQTT	DIALOGUE WITH THE MQTT SERVER
-Dichiaro che userò il programma per attività radioamatoriale, nel rispetto della mia licenza.	I declare that I will use the program for amateur radio activity, in compliance with my license.
+Dichiaro che userò il programma per attività radioamatoriale, nel rispetto della mia licenza.	I will use this program only for amateur radio, within the privileges of my license.
 DIGITALE 	DIGITAL 
 DIGITALE audio avviato con pacat/parec	DIGITAL audio started with pacat/parec
 DIGITALE audio avviato: 	DIGITAL audio started: 
 DIRETTO	DIRECT
 disattivato	off
-Disattivi la protezione ROS? Con il ROS alto la radio continuerà a trasmettere e lo stadio finale potrebbe danneggiarsi.	Turn off SWR protection? With high SWR the radio will keep transmitting and the final stage could be damaged.
+Disattivi la protezione ROS? Con il ROS alto la radio continuerà a trasmettere e lo stadio finale potrebbe danneggiarsi.	Turn off SWR protection? With high SWR the radio will keep transmitting and the final amplifier (the finals) could be damaged.
 Display X11 non raggiungibile	X11 display not reachable
 Dispositivo MIDI	MIDI device
 dopo 	after 
 dove	where
 DSR (contatto con DTR)	DSR (contact with DTR)
 Elimina	Delete
-Elimino la memoria «	I delete the memory «
+Elimino la memoria «	Delete the memory «
 errore di rete 	network error 
 Errore di rete: 	Network error: 
 ERRORI E REGISTRI\nImpostazioni › «Apri cartella dati»: errori.log (errori imprevisti) e sessioni.log (collegamenti e abbinamento).\nWindows: %APPDATA%\IP-TRX-CTRL · Linux, Raspberry Pi e macOS: ~/.config/IP-TRX-CTRL	ERRORS AND LOGS\nSettings › «Open data folder»: errori.log (unexpected errors) and sessioni.log (connections and pairing).\nWindows: %APPDATA%\IP-TRX-CTRL · Linux, Raspberry Pi and macOS: ~/.config/IP-TRX-CTRL
@@ -481,7 +481,7 @@ Il dettaglio è nel registro sessioni.log (Impostazioni › Apri cartella dati).
 Il firewall non ha accettato la regola: prova da Sicurezza di Windows › Firewall e protezione rete › Consenti app attraverso il firewall.	The firewall did not accept the rule: try from Windows Security › Firewall & network protection › Allow an app through firewall.
 Il LED verde «UPnP» in alto lampeggia finché il router continua a rispondere (controllo ogni 60 secondi).	The green «UPnP» LED at the top blinks as long as the router keeps answering (checked every 60 seconds).
 Il manipolatore è su questo PC e manda al server i tempi del tasto, come il tasto verticale sulla seriale: il server li ripete con il ritardo fisso impostato qui sopra. Con il tasto in modo tastiera i tasti Ctrl non servono ad altro in questa finestra. Anche nella pagina web funzionano il modo tastiera e il MIDI (Chrome, Edge).	The paddle is on this PC and sends the key timing to the server, like the straight key on the serial port: the server repeats it with the fixed delay set above. With the key in keyboard mode the Ctrl keys do nothing else in this window. Keyboard mode and MIDI also work in the web page (Chrome, Edge).
-Il mio locatore	My locator
+Il mio locatore	My grid square
 Il numero è scaduto (vale 10 minuti): premi Riprova per averne uno nuovo.	The number has expired (it is valid for 10 minutes): press Retry to get a new one.
 Il peer ha rifiutato lo scambio dei ruoli.	The peer refused to swap roles.
 Il programma continua a riprovare da solo. Intanto puoi chiedere a chi sta al server il codice di riserva.	The program keeps retrying by itself. Meanwhile you can ask the person at the server for the backup code.
@@ -531,14 +531,14 @@ In SSB gli stessi tasti tornano messaggi WAV	In SSB the same keys go back to WAV
 In SSB, AM e FM toglie il fruscio tra un intervento e l'altro: apre solo quando sente una voce, non con portanti o scariche.	In SSB, AM and FM it removes the hiss between one transmission and the next: it opens only when it hears a voice, not with carriers or static.
 IN TRASMISSIONE	TRANSMITTING
 In trasmissione da 	Transmitting for 
-In trasmissione non cambio 	While transmitting I do not change 
+In trasmissione non cambio 	Transmitting, cannot change 
 Indirizzo	Address
 indirizzo annunciato dalla radio	address announced by the radio
 Indirizzo del programma della radio (TCI)	Address of the radio's program (TCI)
 indirizzo dell'IC-7300	IC-7300 address
 indirizzo dell'IC-7300MK2	IC-7300MK2 address
 Indirizzo della radio	Radio address
-indirizzo di fabbrica	factory address
+indirizzo di fabbrica	default address
 indirizzo pubblico	public address
 Informazioni e licenze	About and licenses
 Ingresso del PTT	PTT input
@@ -618,7 +618,7 @@ Livello audio ricevuto dal server	Audio level received from the server
 Livello audio ricevuto dalla radio	Audio level received from the radio
 Livello Hamlib per il guadagno TX (es. MICGAIN)	Hamlib level for TX gain (e.g. MICGAIN)
 lo split	split
-Locatore	Locator
+Locatore	Grid square
 Macro CW (F1 – F8)	CW macros (F1 – F8)
 Manda ogni QSO ai programmi di log con il protocollo UDP di WSJT-X (GridTracker, JTAlert, Log4OM, N1MM…)	Send every QSO to logging programs with the WSJT-X UDP protocol (GridTracker, JTAlert, Log4OM, N1MM…)
 manipolatore CW	CW paddle
@@ -631,7 +631,7 @@ messaggio di controllo 	control message
 metodo non permesso	method not allowed
 Metodo PTT e CW	PTT and CW method
 Metti mute	Mute
-Mi scollego da «	I disconnect from «
+Mi scollego da «	Disconnect from «
 Microfono (verso la radio)	Microphone (to the radio)
 Microfono non disponibile (permesso negato?)	Microphone not available (permission denied?)
 MIDI non disponibile sul Mac: usa il modo tastiera. 	MIDI not available on the Mac: use keyboard mode. 
@@ -653,7 +653,7 @@ Nel programma digitale scegli la radio «TCI Client» (JTDX: Impostazioni › Ra
 Nero	Black
 nero	black
 nessun abbinamento	no pairing
-nessun altro router UPnP: non uso l'apparecchio 	no other UPnP router: I do not use the device 
+nessun altro router UPnP: non uso l'apparecchio 	no other UPnP router: not using the device 
 nessun broker	no broker
 Nessun cavo trovato: installa BlackHole 2ch (brew install blackhole-2ch) e riavvia il programma.	No cable found: install BlackHole 2ch (brew install blackhole-2ch) and restart the program.
 Nessun cavo trovato: installa VB-CABLE (lo propone l'installatore) e riavvia il PC.	No cable found: install VB-CABLE (the installer offers it) and restart the PC.
@@ -672,7 +672,7 @@ nessuna memoria	no memories
 Nessuna porta aperta sul router: aspetto le porte del client	No port open on the router: waiting for the client's ports
 Nessuna porta apribile	No port can be opened
 nessuna porta per il CW: il CW viene inviato via CAT	no port for CW: CW is sent via CAT
-Nessuna porta è apribile: io mi spengo perché non riesco a funzionare.	No port can be opened: I shut down because I cannot work.
+Nessuna porta è apribile: io mi spengo perché non riesco a funzionare.	No port can be opened: shutting down.
 nessuna porta è risultata raggiungibile da internet su nessuno dei due lati	no port turned out reachable from the internet on either side
 nessuna risorsa libera	no free resources
 nessuna risposta	no answer
@@ -700,16 +700,16 @@ non disponibile: 	not available:
 Non disponibili nella versione per Windows 32 bit.	Not available in the 32-bit Windows version.
 non il router che porta a internet: le porte aperte lì non arrivano da fuori.\nAttiva l'UPnP sul router principale (di solito 192.168.1.1 o 192.168.0.1) e, se puoi, spegnilo sull'altro apparecchio. Oppure scegli due porte in Impostazioni › PORTE APERTE SUL ROUTER e inoltrale a mano verso questo PC.	not the router that leads to the internet: ports opened there do not arrive from outside.\nEnable UPnP on the main router (usually 192.168.1.1 or 192.168.0.1) and, if you can, turn it off on the other device. Or choose two ports in Settings › PORTS OPENED ON THE ROUTER and forward them by hand to this PC.
 NON raggiungibile	NOT reachable
-Non riesco a preparare l'abbinamento: il motivo è nell'ultima riga del registro qui sotto. Poi premi Riprova.	I cannot prepare the pairing: the reason is in the last line of the log below. Then press Retry.
-Non riesco a salvare: 	I cannot save: 
-Non riesco a salvarla: 	I cannot save it: 
-Non riesco a salvarlo: 	I cannot save it: 
-Non riesco a scrivere il registro: 	I cannot write the log: 
+Non riesco a preparare l'abbinamento: il motivo è nell'ultima riga del registro qui sotto. Poi premi Riprova.	Cannot prepare the pairing: the reason is in the last line of the log below. Then press Retry.
+Non riesco a salvare: 	Cannot save: 
+Non riesco a salvarla: 	Cannot save it: 
+Non riesco a salvarlo: 	Cannot save it: 
+Non riesco a scrivere il registro: 	Cannot write the log: 
 non risponde	does not answer
 non sono compatibili. Aggiorna tutti e due i PC alla stessa versione.	are not compatible. Update both PCs to the same version.
 non verificabile	not verifiable
 non verificabile (portquiz.net non risponde)	not verifiable (portquiz.net does not answer)
-non verificabile (servizi esterni non disponibili): la considero buona	not verifiable (external services not available): I consider it good
+non verificabile (servizi esterni non disponibili): la considero buona	not verifiable (external services not available): assumed OK
 Notch automatico (ANF)	Automatic notch (ANF)
 Notch automatico (Hamlib ANF)	Automatic notch (Hamlib ANF)
 Note	Notes
@@ -786,7 +786,7 @@ Porte 8883 e 8886: collegamento cifrato (TLS) con il certificato verificato; se 
 PORTE APERTE SUL ROUTER	PORTS OPENED ON THE ROUTER
 Porte automatiche	Automatic ports
 Porte automatiche in uso adesso (cambiano a ogni avvio)	Automatic ports in use now (they change at every start)
-PORTE con le porte del client non sono riuscito ad aprirne due: torno alle porte casuali	PORTS with the client's ports I could not open two: going back to random ports
+PORTE con le porte del client non sono riuscito ad aprirne due: torno alle porte casuali	PORTS two of the client's ports could not be opened: going back to random ports
 porte del server non pronte	server ports not ready
 PORTE E COLLEGAMENTO\nIl server apre due porte con UPnP (controllo TCP, audio TCP+UDP) e chiede a un server esterno se sono davvero\nraggiungibili da internet; le prime due porte utili vanno sul broker MQTT. Il client le prova; se non riesce apre\nle sue porte, le verifica e le manda al server sul broker MQTT: il server si collega al client (collegamento\ninverso) oppure cambia le sue porte. Il ciclo si ripete per 20 giri; dopo il ventesimo compare «Nessuna porta è\napribile» e il client si chiude con «Exit». Attiva UPnP su almeno uno dei due router.\nRouter senza UPnP: il server usa comunque due porte locali (vanno bene con DMZ o inoltro manuale, e sempre dalla\nstessa rete locale). Se i due PC sono nella stessa casa il client prova anche l'indirizzo locale del server.\nSe le porte del server non sono raggiungibili da internet compare un avviso con le porte da inoltrare.\nA collegamento fatto l'audio prova anche UDP (STUN e perforazione del NAT); se UDP non passa resta su TCP.\nIl percorso in uso compare nella riga della rete dell'altro PC («audio UDP» o «audio TCP»).\nRETI FILTRATE (dalla 0.2.4): all'avvio il client prova quali porte escono dalla sua rete (443, 80, 8443, 8080…).\nSe la rete le filtra (aziende, alberghi, Wi-Fi pubblici) manda l'elenco al server sul broker MQTT e il server\nchiede al router proprio quelle come porte esterne, inoltrate verso porte libere del PC.\nABBINAMENTO CON IL CICLO DELLE PORTE (dalla 0.2.7): il server dice al client se le sue porte sono raggiungibili da\ninternet (e se è dietro CGNAT). Se i due PC escono con lo stesso IP pubblico il client prova prima la rete locale.\nSe il collegamento diretto non riesce partono fino a 20 giri: in ognuno il client apre una porta NUOVA (a giri\nalterni una comune come 443, 80, 8080 o una a caso), la verifica e la propone al server sul broker; il server\nprova a collegarsi a lei (collegamento inverso), poi apre anche lui una porta nuova, la verifica e la comunica;\nil client la prova subito. Nessuna porta viene provata due volte. Una porta del server raggiungibile da internet\ndiventa la sua porta di controllo. Tutto lo scambio compare riga per riga nella finestra di abbinamento.\nROUTER (dalla 0.2.8): il router si cerca prima con UPnP e solo se non risponde con NAT-PMP. Se rifiuta le porte\nil programma prova l'altro protocollo; se le rifiuta comunque usa una porta del PC (rete locale, DMZ, inoltro\nmanuale) e l'abbinamento continua con il ciclo delle porte e il collegamento inverso.\nPORTE APERTE SUL ROUTER (dalla 0.3.4): in Impostazioni si scrivono due porte, controllo (TCP) e audio\n(TCP e UDP), da inoltrare a mano sul router principale verso il PC con lo stesso numero dentro e fuori. Il server\nle usa al posto di quelle casuali; il client le propone per il collegamento inverso. Sotto c'è l'elenco delle due\nporte da aprire, con «Copia l'elenco». Se all'UPnP risponde un altro apparecchio della rete (ripetitore, nodo\nmesh, router in cascata: il suo IP esterno è nella stessa rete del PC) il programma non lo usa e lo scrive nel\nregistro; con doppio NAT o CGNAT prova una sola porta invece di 6.\nFIREWALL DI WINDOWS: l'installatore consente il programma su tutte le reti; con le versioni portatili usa\nImpostazioni › Rete e audio › «Consenti nel firewall di Windows» (serve soprattutto sul server).	PORTS AND CONNECTION\nThe server opens two ports with UPnP (TCP control, TCP+UDP audio) and asks an external server whether they are really\nreachable from the internet; the first two useful ports go on the MQTT broker. The client tries them; if it fails it opens\nits own ports, checks them and sends them to the server on the MQTT broker: the server connects to the client (reverse\nconnection) or changes its ports. The cycle repeats for 20 rounds; after the twentieth «No port can be\nopened» appears and the client closes with «Exit». Enable UPnP on at least one of the two routers.\nRouter without UPnP: the server uses two local ports anyway (fine with DMZ or manual forwarding, and always from the\nsame local network). If the two PCs are in the same house the client also tries the server's local address.\nIf the server's ports are not reachable from the internet a warning appears with the ports to forward.\nOnce connected the audio also tries UDP (STUN and NAT hole punching); if UDP does not get through it stays on TCP.\nThe path in use appears in the network line of the other PC («UDP audio» or «TCP audio»).\nFILTERED NETWORKS (since 0.2.4): at start the client tries which ports go out from its network (443, 80, 8443, 8080…).\nIf the network filters them (companies, hotels, public Wi-Fi) it sends the list to the server on the MQTT broker and the server\nasks the router for exactly those as external ports, forwarded to free ports of the PC.\nPAIRING WITH THE PORT CYCLE (since 0.2.7): the server tells the client whether its ports are reachable from the\ninternet (and whether it is behind CGNAT). If the two PCs go out with the same public IP the client tries the local network first.\nIf the direct connection fails up to 20 rounds start: in each one the client opens a NEW port (in alternate\nrounds a common one like 443, 80, 8080 or a random one), checks it and proposes it to the server on the broker; the server\ntries to connect to it (reverse connection), then it also opens a new port, checks it and announces it;\nthe client tries it immediately. No port is tried twice. A server port reachable from the internet\nbecomes its control port. The whole exchange appears line by line in the pairing window.\nROUTER (since 0.2.8): the router is looked for first with UPnP and only if it does not answer with NAT-PMP. If it refuses the ports\nthe program tries the other protocol; if it still refuses them it uses a PC port (local network, DMZ, manual\nforwarding) and pairing goes on with the port cycle and the reverse connection.\nPORTS OPENED ON THE ROUTER (since 0.3.4): in Settings you enter two ports, control (TCP) and audio\n(TCP and UDP), to forward by hand on the main router to the PC with the same number inside and outside. The server\nuses them instead of the random ones; the client proposes them for the reverse connection. Below is the list of the two\nports to open, with «Copy the list». If another device on the network answers UPnP (repeater, mesh\nnode, cascaded router: its external IP is on the same network as the PC) the program does not use it and writes it in the\nlog; with double NAT or CGNAT it tries only one port instead of 6.\nWINDOWS FIREWALL: the installer allows the program on all networks; with the portable versions use\nSettings › Network and audio › «Allow in the Windows firewall» (needed above all on the server).
 PORTE ifconfig.co ha provato 	PORTS ifconfig.co tried 
@@ -873,7 +873,7 @@ registrazioni WAV nella cartella «registrazioni»	WAV recordings in the «regis
 Registro	Log
 REGISTRO DEI QSO	QSO LOG
 Registro dei QSO (ADIF e invio a GridTracker, JTAlert, Log4OM)	QSO log (ADIF and sending to GridTracker, JTAlert, Log4OM)
-REGISTRO DEI QSO (dalla 0.3.6)\nPulsante «Registro» in alto: nominativo, RST, locatore, nome, QTH e note; frequenza, banda, modo e orari arrivano\ndalla radio. «Registra» salva in registro.adi nella cartella delle impostazioni e, se attivo, manda il QSO ai\nprogrammi di log con il protocollo UDP di WSJT-X (messaggi «QSO Logged» e «Logged ADIF», porta 2237 di serie):\nGridTracker, JTAlert, Log4OM, N1MM, HRD e altri lo registrano come un QSO di WSJT-X. «Esporta ADIF…» salva un file\nper LoTW (TQSL), QRZ e Club Log. Impostazioni › Registro dei QSO: indirizzo, porta, il mio locatore.	QSO LOG (since 0.3.6)\n«Log» button at the top: callsign, RST, locator, name, QTH and notes; frequency, band, mode and times come\nfrom the radio. «Log it» saves to registro.adi in the settings folder and, if enabled, sends the QSO to\nlogging programs with the WSJT-X UDP protocol («QSO Logged» and «Logged ADIF» messages, port 2237 by default):\nGridTracker, JTAlert, Log4OM, N1MM, HRD and others log it as a WSJT-X QSO. «Export ADIF…» saves a file\nfor LoTW (TQSL), QRZ and Club Log. Settings › QSO log: address, port, my locator.
+REGISTRO DEI QSO (dalla 0.3.6)\nPulsante «Registro» in alto: nominativo, RST, locatore, nome, QTH e note; frequenza, banda, modo e orari arrivano\ndalla radio. «Registra» salva in registro.adi nella cartella delle impostazioni e, se attivo, manda il QSO ai\nprogrammi di log con il protocollo UDP di WSJT-X (messaggi «QSO Logged» e «Logged ADIF», porta 2237 di serie):\nGridTracker, JTAlert, Log4OM, N1MM, HRD e altri lo registrano come un QSO di WSJT-X. «Esporta ADIF…» salva un file\nper LoTW (TQSL), QRZ e Club Log. Impostazioni › Registro dei QSO: indirizzo, porta, il mio locatore.	QSO LOG (since 0.3.6)\n«Log» button at the top: callsign, RST, grid, name, QTH and notes; frequency, band, mode and times come\nfrom the radio. «Log it» saves to registro.adi in the settings folder and, if enabled, sends the QSO to\nlogging programs with the WSJT-X UDP protocol («QSO Logged» and «Logged ADIF» messages, port 2237 by default):\nGridTracker, JTAlert, Log4OM, N1MM, HRD and others log it as a WSJT-X QSO. «Export ADIF…» saves a file\nfor LoTW (TQSL), QRZ and Club Log. Settings › QSO log: address, port, my grid square.
 Registro esportato: 	Log exported: 
 Registro QSO	QSO log
 registro verboso acceso	verbose log on
@@ -1037,8 +1037,8 @@ Togli il mute da solo	Unmute by itself
 Togli mute	Unmute
 Toglie i blocchi del firewall di Windows per questo programma (anche quelli creati premendo «Annulla» alla prima richiesta di Windows) e consente le connessioni in arrivo su tutte le reti. Chiede la conferma di amministratore.	Removes the Windows firewall blocks for this program (including those created by pressing «Cancel» at Windows' first request) and allows incoming connections on all networks. It asks for administrator confirmation.
 Tolgo il blocco della trasmissione remota? Il client potrà trasmettere subito.	Remove the remote transmission lock? The client will be able to transmit immediately.
-Tolgo l'accesso a «	I remove access for «
-Tolgo «	I remove «
+Tolgo l'accesso a «	Remove access for «
+Tolgo «	Remove «
 Tono di ascolto qui (al pitch CW del programma)	Sidetone here (at the program's CW pitch)
 Trasmissione bloccata per ROS alto: testo CW non inviato	Transmission locked for high SWR: CW text not sent
 Trasmissione bloccata: ROS 	Transmission locked: SWR 
@@ -1091,7 +1091,7 @@ Verde	Green
 verde	green
 verifico IPv4 / IPv6…	checking IPv4 / IPv6…
 versione non supportata	unsupported version
-VERSIONI COMPATIBILI\nServer e client devono avere versioni dello stesso «protocollo». La versione di questo PC è nella finestra «Informazioni e licenze».\n  Versioni          Protocollo   Compatibili con\n  0.1.0 – 0.1.3     1            solo 0.1.x\n  0.2.0 – 0.2.8     2            tutte le 0.2.x\n  0.3.0 - 0.4.0     3            solo 0.3.x (numero a 10 cifre, codice fisso, più client, sicurezza TX, panadapter; 0.3.1 browser;\n                                 0.3.2 aggiornamenti automatici)\nDentro la serie 0.2 alcune funzioni servono su tutti e due i PC:\n  scelta delle schede audio del server dal client ......... 0.2.1 o successiva\n  server senza UPnP e collegamento sulla rete locale ...... 0.2.2 o successiva\n  scambio della versione e controllo automatico ........... 0.2.3 o successiva\n  porte in uscita del client comunicate al server ......... 0.2.4 o successiva\n  protezione ROS (avviso e blocco della trasmissione) ..... 0.2.4 o successiva\n  CAT e audio del server via TCI ......................... 0.2.5 sul server\n  ciclo delle porte anche nell'abbinamento ............... 0.2.7 su entrambi i PC\n  numero a 10 cifre ed elenco dei server sul client ....... 0.3.0 su entrambi i PC\n  più client sul server e codice fisso del server ......... 0.3.0 su entrambi i PC\n  sicurezza in trasmissione, comandi radio, panadapter .... 0.3.0 su entrambi i PC\n  accesso dal browser (pagina web HTTPS) .................. 0.3.1 sul server\n  aggiornamenti automatici ............................... 0.3.2 su ciascun PC (ognuno si aggiorna per sé)\nDalla 0.2.3 i due PC si scambiano la versione (sul broker MQTT durante l'abbinamento e all'inizio di ogni\ncollegamento). Se il protocollo è diverso l'abbinamento si ferma e compare una finestra; se l'altro PC è\npiù vecchio compare un avviso. La versione dell'altro PC si vede nella riga della sua rete.	COMPATIBLE VERSIONS\nServer and client must have versions of the same «protocol». This PC's version is in the «About and licenses» window.\n  Versions          Protocol     Compatible with\n  0.1.0 – 0.1.3     1            only 0.1.x\n  0.2.0 – 0.2.8     2            all 0.2.x\n  0.3.0 - 0.4.0     3            only 0.3.x (10-digit number, fixed code, more clients, TX safety, panadapter; 0.3.1 browser;\n                                 0.3.2 automatic updates)\nWithin the 0.2 series some functions are needed on both PCs:\n  choice of the server's sound cards from the client ...... 0.2.1 or later\n  server without UPnP and local network connection ........ 0.2.2 or later\n  version exchange and automatic check ................... 0.2.3 or later\n  client's outgoing ports sent to the server ............. 0.2.4 or later\n  SWR protection (warning and transmit lock) ............. 0.2.4 or later\n  server CAT and audio via TCI ........................... 0.2.5 on the server\n  port cycle also during pairing ......................... 0.2.7 on both PCs\n  10-digit number and list of servers on the client ...... 0.3.0 on both PCs\n  more clients on the server and server fixed code ....... 0.3.0 on both PCs\n  transmit safety, radio controls, panadapter ............ 0.3.0 on both PCs\n  browser access (HTTPS web page) ........................ 0.3.1 on the server\n  automatic updates ...................................... 0.3.2 on each PC (each one updates itself)\nSince 0.2.3 the two PCs exchange their version (on the MQTT broker during pairing and at the start of every\nconnection). If the protocol is different pairing stops and a window appears; if the other PC is\nolder a warning appears. The other PC's version is shown in its network line.
+VERSIONI COMPATIBILI\nServer e client devono avere versioni dello stesso «protocollo». La versione di questo PC è nella finestra «Informazioni e licenze».\n  Versioni          Protocollo   Compatibili con\n  0.1.0 – 0.1.3     1            solo 0.1.x\n  0.2.0 – 0.2.8     2            tutte le 0.2.x\n  0.3.0 - 0.6.0     3            solo 0.3.x (numero a 10 cifre, codice fisso, più client, sicurezza TX, panadapter; 0.3.1 browser;\n                                 0.3.2 aggiornamenti automatici)\nDentro la serie 0.2 alcune funzioni servono su tutti e due i PC:\n  scelta delle schede audio del server dal client ......... 0.2.1 o successiva\n  server senza UPnP e collegamento sulla rete locale ...... 0.2.2 o successiva\n  scambio della versione e controllo automatico ........... 0.2.3 o successiva\n  porte in uscita del client comunicate al server ......... 0.2.4 o successiva\n  protezione ROS (avviso e blocco della trasmissione) ..... 0.2.4 o successiva\n  CAT e audio del server via TCI ......................... 0.2.5 sul server\n  ciclo delle porte anche nell'abbinamento ............... 0.2.7 su entrambi i PC\n  numero a 10 cifre ed elenco dei server sul client ....... 0.3.0 su entrambi i PC\n  più client sul server e codice fisso del server ......... 0.3.0 su entrambi i PC\n  sicurezza in trasmissione, comandi radio, panadapter .... 0.3.0 su entrambi i PC\n  accesso dal browser (pagina web HTTPS) .................. 0.3.1 sul server\n  aggiornamenti automatici ............................... 0.3.2 su ciascun PC (ognuno si aggiorna per sé)\nDalla 0.2.3 i due PC si scambiano la versione (sul broker MQTT durante l'abbinamento e all'inizio di ogni\ncollegamento). Se il protocollo è diverso l'abbinamento si ferma e compare una finestra; se l'altro PC è\npiù vecchio compare un avviso. La versione dell'altro PC si vede nella riga della sua rete.	COMPATIBLE VERSIONS\nServer and client must have versions of the same «protocol». This PC's version is in the «About and licenses» window.\n  Versions          Protocol     Compatible with\n  0.1.0 – 0.1.3     1            only 0.1.x\n  0.2.0 – 0.2.8     2            all 0.2.x\n  0.3.0 - 0.6.0     3            only 0.3.x (10-digit number, fixed code, more clients, TX safety, panadapter; 0.3.1 browser;\n                                 0.3.2 automatic updates)\nWithin the 0.2 series some functions are needed on both PCs:\n  choice of the server's sound cards from the client ...... 0.2.1 or later\n  server without UPnP and local network connection ........ 0.2.2 or later\n  version exchange and automatic check ................... 0.2.3 or later\n  client's outgoing ports sent to the server ............. 0.2.4 or later\n  SWR protection (warning and transmit lock) ............. 0.2.4 or later\n  server CAT and audio via TCI ........................... 0.2.5 on the server\n  port cycle also during pairing ......................... 0.2.7 on both PCs\n  10-digit number and list of servers on the client ...... 0.3.0 on both PCs\n  more clients on the server and server fixed code ....... 0.3.0 on both PCs\n  transmit safety, radio controls, panadapter ............ 0.3.0 on both PCs\n  browser access (HTTPS web page) ........................ 0.3.1 on the server\n  automatic updates ...................................... 0.3.2 on each PC (each one updates itself)\nSince 0.2.3 the two PCs exchange their version (on the MQTT broker during pairing and at the start of every\nconnection). If the protocol is different pairing stops and a window appears; if the other PC is\nolder a warning appears. The other PC's version is shown in its network line.
 Versioni non compatibili	Incompatible versions
 verso il programma: 	to the program: 
 Viola	Violet
@@ -1116,15 +1116,15 @@ WinKeyer per i programmi di log (N1MM, DXLog, TR4W, Win-Test, QLog…): il CW ch
 »  · Esc interrompe	»  · Esc stops
 » dall'elenco e cancello la sua chiave? Per usarlo di nuovo servirà un nuovo numero di abbinamento.	» from the list and delete its key? To use it again a new pairing number will be needed.
 » e come PTT «CAT». Non serve la porta seriale. La password resta cifrata su questo PC.	» and as PTT «CAT». The serial port is not needed. The password stays encrypted on this PC.
-» e mi collego a «	» and I connect to «
+» e mi collego a «	» and connect to «
 » non si legge: abbinalo di nuovo.	» cannot be read: pair it again.
 », uscita «	», output «
-»? Cancello la sua chiave: non potrà più collegarsi	»? I delete its key: it will no longer be able to connect
+»? Cancello la sua chiave: non potrà più collegarsi	»? Its key will be deleted and it will no longer be able to connect
 È disponibile IP-TRX-CTRL 	Available: IP-TRX-CTRL 
 ■ Ferma	■ Stop
 ▶ inviato · ◀ ricevuto	▶ sent · ◀ received
 ● Registra	● Record
-Lingua dell'interfaccia. Le scritte non ancora tradotte si vedono in inglese (in italiano per l'inglese). Cambia al riavvio del programma.	Interface language. Texts not yet translated are shown in English (in Italian for English). It changes when the program restarts.
+Lingua dell'interfaccia. Le scritte non ancora tradotte si vedono in inglese (in italiano per l'inglese). Cambia al riavvio del programma.	Interface language. Anything not yet translated is shown in English (in the English file, in Italian). The change takes effect when the program restarts.
 Ingr.	In
 Porta 	Port 
 Motivo: 	Reason: 

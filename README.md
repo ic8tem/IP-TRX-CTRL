@@ -68,6 +68,10 @@ Server e client devono avere versioni dello stesso protocollo:
 
 Dettagli e controllo automatico: [docs/Versioni-compatibili.md](docs/Versioni-compatibili.md).
 
+## Ringraziamenti
+
+Grazie a **IV3FSG Elvira**, **KR4RLU Robert** (revisione della traduzione inglese) e **S55OO Goran** (CAT e WinKeyer per N1MM+ e i contest dal client) per gli sviluppi della 0.6.0.
+
 ## Sostieni il progetto
 
 IP-TRX-CTRL è gratuito. Se ti è utile e vuoi sostenerne lo sviluppo: [ko-fi.com/ic8tem](https://ko-fi.com/ic8tem).

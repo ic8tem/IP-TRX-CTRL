@@ -8,15 +8,15 @@ quello sembra essere GhostLink (vedi HRS_Installer), che non è pubblico.
 
 | Repository | Contenuto | Licenza | Uso per noi |
 |---|---|---|---|
-| DxLogCustomBMap | DLL di bandmap per VFO B (SO2R) + script C# ToggleActiveVfo | GPL-3.0 | idee; codice riusabile solo con GPL |
-| RotateIt | programma Python/PyQt5 per rotore (GS-232, UDP N1MM) | GPL-3.0 | idee; codice riusabile solo con GPL |
+| DxLogCustomBMap | DLL di bandmap per VFO B (SO2R) + script C# ToggleActiveVfo | GPL-3.0 | riusabile (compatibile con la nostra AGPL-3.0) |
+| RotateIt | programma Python/PyQt5 per rotore (GS-232, UDP N1MM) | GPL-3.0 | riusabile (compatibile con la nostra AGPL-3.0) |
 | SO2RMINI | commutatore audio SO2R (KiCad + sketch Arduino Nano) | CC0 | liberamente riusabile |
 | DxLogLinearAmp | solo DLL compilata + README (ACOM 2000A) | nessuna | solo idee |
 | DxLogRotorController | solo DLL compilata + README | nessuna | solo idee |
 | StationLinkRelease | solo firmware ESP32 compilato (.bin) | nessuna | solo idee |
 | HRS_Installer | solo README dell'installatore per Raspberry Pi | nessuna | solo idee |
 
-IP-TRX-CTRL è MIT: il codice GPL-3.0 NON va copiato; si reimplementano le idee.
+IP-TRX-CTRL è AGPL-3.0-or-later: il codice GPL-3.0 (RotateIt, DxLogCustomBMap) si può riusare, citando l'autore e tenendo la licenza; quello senza licenza no (solo idee).
 
 ## Idee utili per IP-TRX-CTRL
 
