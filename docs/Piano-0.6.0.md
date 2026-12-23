@@ -1,5 +1,7 @@
 # Piano della 0.6.0 (decisioni di IC8TEM, 17 dicembre 2026)
 
+**23/12/2026: IC8TEM ha deciso di pubblicare subito la 0.6.0 con quanto pronto (37 lingue, CAT Kenwood per N1MM+, banda larga facoltativa, QSO in QLog, impostazioni protette). Il resto di questo piano passa alla versione successiva.**
+
 Una sola uscita, la 0.6.0, con tutto quanto segue (confermato il 23 dicembre 2026, anche con FlexRadio, app Android e le 37 lingue).
 
 ## Già uscito nella 0.5.4
