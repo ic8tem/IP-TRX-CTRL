@@ -1,0 +1,1133 @@
+# IP-TRX-CTRL - Latviešu (lv) translation of the user interface. UTF-8. Same method as YA-NEC.
+# One entry per line: <Italian key><TAB><translation>. Keys are listed in chiavi.txt (same folder).
+# In both columns the two characters \n mean a line break. Keep the placeholders {MYCALL}, {CALL}, {NR}, {RST}.
+# Keys that start or end with a space or punctuation are pieces of longer sentences: keep those spaces.
+# Lines starting with # are comments. Missing entries are shown in English.
+\n\nIn alternativa: attivare UPnP sul router principale, mettere in DMZ il PC 	\n\nAlternatīvi: ieslēdz UPnP galvenajā maršrutētājā, ievieto šo datoru DMZ 
+\n\nPorte da aprire sul router principale verso questo PC (	\n\nPorti, kas galvenajā maršrutētājā jāpārsūta uz šo datoru (
+\n\nQueste porte cambiano a ogni avvio: per inoltrarle a mano scegline due fisse in Impostazioni › PORTE APERTE SUL ROUTER.	\n\nŠie porti mainās katrā palaišanā: lai tos pārsūtītu manuāli, izvēlies divus fiksētus sadaļā Iestatījumi › MARŠRUTĒTĀJĀ ATVĒRTIE PORTI.
+\n\nSono le porte che hai scelto: controlla che l'inoltro sul router punti a questo PC.	\n\nŠie ir tevis izvēlētie porti: pārbaudi, vai pārsūtīšana maršrutētājā norāda uz šo datoru.
+\nIP pubblico 	\nPubliskā IP 
+\nRete di questo PC: 	\nŠī datora tīkls: 
+  (si gestisce nelle Impostazioni)	  (pārvalda Iestatījumos)
+  HELLO cifrato	  šifrēts HELLO
+  · in coda: 	  · rindā: 
+ (aperte anche con UPnP)	 (atvērts arī ar UPnP)
+ (atteso: il server ha verificato che da internet non si entra)	 (sagaidāms: serveris pārbaudīja, ka no interneta neviens nevar ienākt)
+ (funziona con DMZ, inoltro manuale sul router o sulla stessa rete locale)	 (darbojas ar DMZ, manuālu pārsūtīšanu maršrutētājā vai tajā pašā lokālajā tīklā)
+ (inoltro manuale sul router)	 (manuāla pārsūtīšana maršrutētājā)
+ (molti router non permettono di rientrare dal proprio IP pubblico)	 (daudzi maršrutētāji neļauj ienākt atpakaļ caur savu publisko IP)
+ (normale se questo PC non è sulla rete di casa del server)	 (normāli, ja šis dators nav servera mājas tīklā)
+ (pedale / tasto) non apribile: 	 (pedālis / taustiņš) nevar atvērt: 
+ (porta del PC 	 (datora ports 
+ (prima 	 (pirms 
+ (protocollo 	 (protokols 
+ (questa è la 	 (tas ir 
+ (serve DMZ o inoltro manuale)	 (nepieciešams DMZ vai manuāla pārsūtīšana)
+ (soglia di blocco 	 (bloķēšanas slieksnis 
+ (sorgente 	 (avots 
+ (spesso è l'IP condiviso dell'operatore, CGNAT).	 (bieži pakalpojumu sniedzēja koplietota IP, CGNAT).
+ (tentativo 	 (mēģinājums 
+ (una porta nuova per lato a ogni giro)…	 (jauns ports katrā pusē katrā kārtā)…
+ (vale in rete locale, con DMZ o inoltro manuale)	 (derīgs lokālajā tīklā, ar DMZ vai manuālu pārsūtīšanu)
+ (vale in rete locale, con DMZ o inoltro manuale; da fuori serve il collegamento inverso)	 (derīgs lokālajā tīklā, ar DMZ vai manuālu pārsūtīšanu; no ārpuses vajag apgriezto savienojumu)
+ aperta sul router	 atvērts maršrutētājā
+ aperta sul router con 	 atvērts maršrutētājā ar 
+ aperta sul router verso la porta 	 atvērts maršrutētājā uz portu 
+ broker ok	 brokeris OK
+ broker. Impronta del certificato: 	 brokeris. Sertifikāta pirkstu nospiedums: 
+ caratteri, come nel menu della radio (Icom Network User 16, Kenwood KNS 32).	 rakstzīmes, kā stacijas izvēlnē (Icom Network User 16, Kenwood KNS 32).
+ CAT tramite rigctld con il modello Hamlib scelto sopra (vuoto: quello della radio riconosciuta). Salva, riapri le Impostazioni e come scheda audio del server scegli «	 CAT caur rigctld ar augstāk izvēlēto Hamlib modeli (tukšs: atpazītās stacijas). Saglabā, atver Iestatījumus vēlreiz un izvēlies kā servera skaņas karti «
+ cavi virtuali: usa un cavo per direzione.	 virtuālie kabeļi: izmanto vienu kabeli katram virzienam.
+ chiede di invertire i ruoli. Accetti?	 lūdz apmainīties lomām. Vai piekrīti?
+ chiusa sul router	 aizvērts maršrutētājā
+ cifre, o 	 cipari vai 
+ client abbinati	 sapārotie klienti
+ collegato	 savienots
+ collegato con TLS (certificato verificato)	 savienots ar TLS (sertifikāts pārbaudīts)
+ collegato, attendo lo stato della radio	 savienots, gaidu stacijas stāvokli
+ con 	 ar 
+ con il protocollo UDP di WSJT-X (GridTracker, JTAlert, Log4OM, N1MM…). Si cambia in Impostazioni › REGISTRO DEI QSO.	 ar WSJT-X UDP protokolu (GridTracker, JTAlert, Log4OM, N1MM…). Maina sadaļā Iestatījumi › QSO ŽURNĀLS.
+ con passo 	 ar soli 
+ dal server (sparisce per tutti i client)?	 no servera (pazūd visiem klientiem)?
+ del client	 klienta
+ del PC	 datora
+ del server precedente, salto	 iepriekšējā servera, izlaižu
+ diverso da quello visto da internet: CGNAT o doppio NAT	 atšķirīga no interneta redzamās: CGNAT vai dubults NAT
+ e altri 	 un citi 
+ e fermato messaggi WAV e CW: la radio non trasmette finché non sblocchi.\n\n	 un apturēju WAV ziņojumus un CW: stacija neraida, kamēr neatbloķēsi.\n\n
+ e viene scollegato subito	 un uzreiz atvienojas
+ giri né il server né il client hanno aperto una porta raggiungibile	 kārtās ne serveris, ne klients nav atvēruši sasniedzamu portu
+ Hz, ricampionato a 	 Hz, pārdiskretizēts uz 
+ Il CAT passa da rigctld con il modello Hamlib della radio (scelto qui o riconosciuto dall'indirizzo CI-V), l'audio della radio arriva al microfono e all'altoparlante di questo PC, PTT e CW via CAT, panadapter dallo scopio della radio. La password resta cifrata su questo PC.	 CAT iet caur rigctld ar stacijas Hamlib modeli (izvēlēts šeit vai atpazīts pēc CI-V adreses), stacijas skaņa nonāk šī datora mikrofonā un skaļrunī, PTT un CW caur CAT, panadapteris no stacijas ekrāna. Parole paliek šifrēta šajā datorā.
+ in 10 minuti, ultimo: 	 10 minūtēs, pēdējais: 
+ in rete (	 tīklā (
+ in uso	 lietošanā
+ kHz (torna all'ultima frequenza usata sulla banda)	 kHz (atgriežas uz pēdējo joslā izmantoto frekvenci)
+ NON aperta sul router	 NAV atvērts maršrutētājā
+ non apribile o chiusa: 	 nevar atvērt vai ir aizvērts: 
+ non apribile: 	 nevar atvērt: 
+ non raggiungibile da internet: provo la successiva	 nav sasniedzams no interneta: mēģinu nākamo
+ non raggiungibile: 	 nav sasniedzams: 
+ non riuscita: 	 neizdevās: 
+ non riuscito: 	 neizdevās: 
+ non è raggiungibile da internet; la tengo per la rete locale	 nav sasniedzams no interneta; paturu to lokālajam tīklam
+ occupata (	 aizņemts (
+ per il codice fisso del server.	 kā servera fiksēto kodu.
+ perso dopo 12 tentativi	 zaudēts pēc 12 mēģinājumiem
+ programma/i collegato/i	 programma(s) savienota(s)
+ pronta	 gatavs
+ QSO. Il file ADIF va bene per LoTW (TQSL), QRZ, Club Log e gli altri programmi di log.	 QSO. ADIF fails der LoTW (TQSL), QRZ, Club Log un citām žurnālu programmām.
+ Ricorda di aggiornare anche l'altro PC.	 Neaizmirsti atjaunināt arī otru datoru.
+ rifiutata dal router (	 maršrutētājs atteica (
+ s): ho tolto il PTT. Rilascialo e premilo di nuovo per trasmettere ancora.	 s): atlaidu PTT. Atlaid un nospied vēlreiz, lai raidītu atkal.
+ sulla porta del CAT: lo comanda rigctld	 CAT portā: to pārvalda rigctld
+ tasti già usati da altri programmi	 taustiņi jau tiek izmantoti citās programmās
+ tasti non registrati	 taustiņi nav reģistrēti
+ TCP (controllo)	 TCP (vadība)
+ TCP (controllo)\n• 	 TCP (vadība)\n• 
+ TCP e UDP (audio)	 TCP un UDP (audio)
+ tentativi	 mēģinājumi
+ usa la 	 izmanto 
+ usa la versione 	 izmanto versiju 
+ usa una versione precedente alla 0.2.3: funziona, ma non dice la sua versione. 	 izmanto versiju, kas vecāka par 0.2.3: tā darbojas, bet nepaziņo savu versiju. 
+ · abbinato il 	 · sapāroja to 
+ · aperte con PCP	 · atvērts ar PCP
+ · ascoltano 	 · klausītājs: 
+ · audio cifrato AES-256	 · AES-256 šifrēts audio
+ · audio LPCM 16 bit a 	 · LPCM audio 16 biti ar 
+ · client del server di 	 · servera klients pie 
+ · client diretto alla radio 	 · tiešais klients stacijai 
+ · Codice di accesso: 	 · Parole: 
+ · coincide	 · sakrīt
+ · COLLEGAMENTO DIRETTO	 · TIEŠAIS SAVIENOJUMS
+ · collegamento diretto	 · tiešais savienojums
+ · collegamento inverso sulla porta 	 · apgrieztais savienojums portā 
+ · collegamento inverso sulle porte del client 	 · apgrieztais savienojums klienta portos 
+ · COLLEGATO ORA	 · SAVIENOTS TAGAD
+ · compatibili	 · saderīgas
+ · controllato ogni 60 s	 · pārbauda ik pēc 60 s
+ · da internet NON raggiungibili: controlla l'inoltro sul router verso 	 · NAV sasniedzams no interneta: pārbaudi maršrutētāja pārsūtīšanu uz 
+ · dal programma: 	 · no programmas: 
+ · dalla sua rete escono solo le porte 	 · no tā tīkla iziet tikai šie porti: 
+ · Esc interrompe	 · Esc pārtrauc
+ · frequenze RX 	 · RX frekvences 
+ · in ascolto: 	 · klausās: 
+ · IN USO	 · LIETOŠANĀ
+ · indirizzo 	 · adrese 
+ · IP esterno 	 · ārējā IP 
+ · IP esterno dichiarato dal router: 	 · maršrutētāja paziņotā ārējā IP: 
+ · la sua rete fa uscire solo le porte 	 · tā tīkls izlaiž tikai šos portus: 
+ · le comunico al broker MQTT	 · paziņoju tos MQTT brokerim
+ · massimo 	 · ne vairāk kā 
+ · modello non riconosciuto	 · modelis nav atpazīts
+ · NON coincide con quello del router: probabile CGNAT o doppio NAT	 · NESAKRĪT ar maršrutētāja: visticamāk CGNAT vai dubults NAT
+ · offset: passo 	 · nobīde: solis 
+ · PCP non riuscito: firewall IPv6 da aprire a mano	 · PCP neizdevās: IPv6 ugunsmūris jāatver manuāli
+ · porte 	 · porti 
+ · porte NON raggiungibili da internet	 · porti, kas NAV sasniedzami no interneta
+ · profilo 	 · profils 
+ · QSO iniziato alle 	 · QSO sākts plkst. 
+ · raggiungibili da internet	 · sasniedzams no interneta
+ · rete locale 	 · lokālais tīkls 
+ · server: la radio è collegata qui · audio cifrato AES-256	 · serveris: stacija pievienota šeit · AES-256 šifrēts audio
+ · SOLO ASCOLTO	 · TIKAI KLAUSĪŠANĀS
+ · tu sei in solo ascolto	 · tu tikai klausies
+ · uguale a quello del server: siete sulla stessa rete, provo prima la rete locale	 · tāda pati kā serverim: esat vienā tīklā, vispirms mēģinu lokālo tīklu
+ · ultimo uso 	 · pēdējoreiz izmantots 
+ · verifica da internet: 	 · pārbaude no interneta: 
+ · versione 	 · versija 
+ è aperta sul router ma non è raggiungibile da internet: la chiudo e ne provo un'altra (	 ir atvērts maršrutētājā, bet nav sasniedzams no interneta: aizveru to un mēģinu citu (
+ è chiusa)	 ir aizvērts)
+ è pronta: si installa da sola e il programma si riavvia appena finisce la sessione.	 ir gatava: tā instalēsies pati, un programma restartēsies, tiklīdz sesija beigsies.
+ è raggiungibile da internet	 sasniedzams no interneta
+ è raggiungibile: ora è la porta di controllo del server (la 	 sasniedzams: tagad tas ir servera vadības ports (tas 
+ → il PC server scarta le connessioni: quasi certamente il firewall di Windows sul server (Impostazioni › Rete › «Consenti nel firewall»)	 → servera dators noraida savienojumus: gandrīz noteikti Windows ugunsmūris serverī (Iestatījumi › Tīkls › «Atļaut ugunsmūrī»)
+(file assente)\n	(trūkst faila)\n
+(nessuna radio)	(nav stacijas)
+(nessuna)	(nav)
+(non leggibile: 	(nelasāms: 
+(protezione disattivata 	(aizsardzība izslēgta 
+(stessa porta del CAT)	(tas pats ports, kas CAT)
+(stessa porta del PTT)	(tas pats ports, kas PTT)
+(… solo l'ultima parte: 	(… tikai pēdējā daļa: 
+) al tentativo 	) mēģinājumā 
+) non è scrivibile con il tuo utente: installa la versione nuova a mano	) tavam lietotājam nav rakstāma: instalē jauno versiju manuāli
+) · Ctrl+Alt+F1..F8 da altri programmi · Esc interrompe	) · Ctrl+Alt+F1..F8 no citām programmām · Esc pārtrauc
+) · IP esterno 	) · ārējā IP 
+) · le comunico al broker MQTT	) · paziņoju tos MQTT brokerim
+) · senza server	) · bez servera
+), non dal router principale: non lo considero	), nevis no galvenā maršrutētāja: ignorēju to
+), non il router che porta a internet: le porte aperte lì non arrivano da fuori. Cerco un altro router UPnP…	), nevis interneta maršrutētājs: tur atvērtie porti neielaiž no ārpuses. Meklēju citu UPnP maršrutētāju…
+), non sul router principale	), nevis galvenajā maršrutētājā
+), questo PC la 	), šis dators 
+): abbinamenti e accessi dal browser sospesi per 15 minuti. I client già abbinati si collegano normalmente.	): sapārošana un piekļuve caur pārlūku bloķēta uz 15 minūtēm. Jau sapārotie klienti savienojas kā parasti.
+): chiudi ARCP-890 o un altro programma KNS; il CAT funziona, l'audio no	): aizver ARCP-890 vai citu KNS programmu; CAT darbojas, audio ne
+): chiudi l'altro programma TCI o cambia porta	): aizver otru TCI programmu vai maini portu
+): chiudi l'altro rigctld o cambia porta	): aizver otru rigctld vai maini portu
+): la trasmissione remota è bloccata per 	): attālā raidīšana bloķēta uz 
+): le chiedo al router come porte esterne	): lūdzu maršrutētājam tos kā ārējos portus
+): nessuna risposta	): nav atbildes
+): restano quelle di prima.	): iepriekšējie paliek.
+): se è una VPN, spegnila e riavvia il programma.	): ja tas ir VPN, izslēdz to un restartē programmu.
+): visto come 	): redzēts kā 
+, audio TCP e UDP 	, audio TCP un UDP 
+, audio TCP/UDP 	, audio TCP/UDP 
+, audio UDP 	, audio UDP 
+, da −50 a +50 kHz, rotella del mouse = un passo	, no −50 līdz +50 kHz, peles ritenis = viens solis
+, di altre sessioni 	, no citām sesijām 
+, doppioni 	, dublikāti 
+, identificativo 	, ID 
+, in ritardo 	, aizkavēti 
+, internet non raggiungibile)	, internets nav sasniedzams)
+, inviati 	, nosūtīts 
+, oppure attivare UPnP sul router del client (allora apre le porte il client).\n\nDalla stessa rete locale il collegamento funziona comunque.	, vai ieslēdz UPnP klienta maršrutētājā (tad portus atver klients).\n\nNo tā paša lokālā tīkla savienojums tik un tā darbojas.
+, pronto 	, gatavs 
+, PTT spostato su 	, PTT pārcelts uz 
+, verso questo PC 	, uz šo datoru 
+. Attiva l'UPnP sul router principale (di solito 192.168.1.1 o 192.168.0.1), oppure scegli due porte in Impostazioni › PORTE APERTE SUL ROUTER e inoltrale a mano	. Ieslēdz UPnP galvenajā maršrutētājā (parasti 192.168.1.1 vai 192.168.0.1) vai izvēlies divus portus sadaļā Iestatījumi › MARŠRUTĒTĀJĀ ATVĒRTIE PORTI un pārsūti tos manuāli
+. Clic sulla barra del ROS per sbloccare.	. Noklikšķini uz SWR joslas, lai atbloķētu.
+. Indirizzi: 	. Adreses: 
+. Per farlo rientrare servirà un nuovo abbinamento.	. Lai to atkal ielaistu, vajag jaunu sapārošanu.
+. Pubblicati su 	. Publicēta 
+. Quando si scollega, il primo che si ricollega prende la radio.	. Kad tas atvienojas, staciju pārņem pirmais, kas pievienojas atkal.
+. Riprovo da solo tra 30 secondi.	. Mēģināšu pats vēlreiz pēc 30 sekundēm.
+. Riprovo più tardi, oppure scaricalo dalla pagina.	. Mēģināšu vēlāk vēlreiz, vai lejupielādē to no lapas.
+. Scaricala dalla pagina delle release.	. Lejupielādē to no versiju lapas.
+. Tabella delle versioni compatibili: Aiuto › Versioni compatibili.	. Saderīgo versiju tabula: Palīdzība › Saderīgās versijas.
+/2 senza risposta, riprovo	/2 bez atbildes, mēģinu vēlreiz
+/3: router non trovato (	/3: maršrutētājs nav atrasts (
+0,1 kHz in CW	0,1 kHz CW režīmā
+0.2.2 o precedente	0.2.2 vai vecāka
+1 kHz in fonia	1 kHz runā
+: aggiunto ai candidati	: pievienots kandidātiem
+: avvio…	: palaižas…
+: c'è un operatore alla radio. Clic qui per togliere il blocco.	: pie stacijas ir operators. Noklikšķini šeit, lai noņemtu bloķēšanu.
+: chiusura non riuscita (	: aizvēršana neizdevās (
+: doppio NAT (davanti c'è un altro router)	: dubults NAT (priekšā ir vēl viens maršrutētājs)
+: funziona, ma mancano alcune funzioni nuove. Conviene aggiornarlo alla 	: darbojas, bet dažu jauno funkciju trūkst. Labāk atjaunināt uz 
+: già usata da un altro programma di questo PC, torno alle porte automatiche	: jau tiek izmantots citā programmā šajā datorā, atgriežos pie automātiskajiem portiem
+: il programma può aprire da solo le porte. IP esterno dichiarato dal router: 	: programma var pati atvērt portus. Maršrutētāja paziņotā ārējā IP: 
+: il router non apre porte, uso la porta del PC 	: maršrutētājs neatver portus, izmantoju datora portu 
+: il router non risponde	: maršrutētājs neatbild
+: il router rifiuta tutte le porte	: maršrutētājs atsaka visus portus
+: IP condiviso dell'operatore (CGNAT)	: pakalpojumu sniedzēja koplietota IP (CGNAT)
+: la porta 	: ports 
+: macro vuota (usa il pulsante Macro…)	: tukšs makro (izmanto pogu Makro…)
+: nessun dato della cascata (controlla porta, velocità, indirizzo e che la porta sia impostata come CI-V)	: nav ūdenskrituma datu (pārbaudi portu, ātrumu, adresi un vai ports iestatīts kā CI-V)
+: nessun dato della cascata, la riaccendo	: nav ūdenskrituma datu, ieslēdzu atkal
+: nessun file assegnato (usa il pulsante File WAV…)	: nav piešķirts fails (izmanto pogu WAV faili…)
+: nessun router UPnP, porta non aperta	: nav UPnP maršrutētāja, ports nav atvērts
+: nessuna in questo momento. Scegli due porte qui sopra (per esempio 47001 e 47002) e inoltrale sul router verso 	: pagaidām nav. Izvēlies šeit augšā divus portus (piemēram, 47001 un 47002) un pārsūti tos maršrutētājā uz 
+: nessuna porta aperta dopo 	: neviens ports nav atvērts pēc 
+: nome non risolto	: vārdu neizdevās atrisināt
+: non disponibile con questa radio (o non ancora letto)	: nav pieejams ar šo staciju (vai vēl nav nolasīts)
+: panadapter in rete non ancora disponibile	: tīkla panadapteris vēl nav pieejams
+: porta 	: ports 
+: porta esterna 	: ārējais ports 
+: porta TCP 	: TCP ports 
+: porta UDP 	: UDP ports 
+: propongo le mie porte	: piedāvāju savus portus
+: provo con 	: mēģinu 
+: provo una sola porta (le altre sarebbero bloccate allo stesso modo)	: mēģinu tikai vienu portu (pārējie tiktu bloķēti tāpat)
+: riconosciuta come 	: atpazīts kā 
+: rilascia il PTT e riprova.	: atlaid PTT un mēģini vēlreiz.
+: ripetitore o nodo mesh in modo router, decoder, router in cascata), 	: atkārtotājs vai mesh mezgls maršrutētāja režīmā, dekoderis, maršrutētāji kaskādē), 
+: ripetitore, nodo mesh, decoder o router in cascata), quindi le porte non sono state aperte sul router giusto.	: atkārtotājs, mesh mezgls, dekoderis vai maršrutētājs kaskādē), tāpēc porti netika atvērti pareizajā maršrutētājā.
+: riprovo le porte	: mēģinu portus vēlreiz
+: router senza UPnP, provo la porta locale 	: maršrutētājs bez UPnP, mēģinu lokālo portu 
+: router senza UPnP, uso la porta del PC 	: maršrutētājs bez UPnP, izmantoju datora portu 
+: se il client non entra, si passa al ciclo delle porte con il collegamento inverso	: ja klients netiek iekšā, pāriet uz portu ciklu ar apgriezto savienojumu
+: serve UPnP, DMZ o un inoltro manuale sul router di questo PC, oppure i due PC sulla stessa rete	: nepieciešams UPnP, DMZ vai manuāla pārsūtīšana šī datora maršrutētājā, vai abi datori vienā tīklā
+: stesso indirizzo 	: tā pati adrese 
+; le porte IPv6 vanno aperte a mano nel router (firewall IPv6)	; IPv6 porti jāatver maršrutētājā manuāli (IPv6 ugunsmūris)
+a cono (mappatura stabile)	konuss (stabila piešķiršana)
+Abbina	Sapārot
+Abbina un altro server	Sapārot citu serveri
+Abbina un altro server; quelli già abbinati restano nell'elenco	Sapārot citu serveri; jau sapārotie paliek sarakstā
+Abbina un nuovo client	Sapārot jaunu klientu
+Abbinamento	Sapārošana
+ABBINAMENTO (una sola volta per server)\nIl server mostra un NUMERO DI 10 CIFRE (es. 482 913 0571), valido 10 minuti e una sola volta: il client lo scrive\ne preme «Abbina». Il numero non contiene l'indirizzo del server: il client lo riceve cifrato (AES-256-GCM) dal\nbroker MQTT, quindi per abbinare serve almeno un broker raggiungibile. Il calcolo della chiave dal numero è\nvolutamente lento (qualche secondo sul client) e cambia ogni 10 minuti: provare tutti i numeri non serve.\nLa finestra mostra il dialogo con i broker MQTT e con il server: ▶ inviato, ◀ ricevuto, ✗ errore, ✓ completato.\n«Copia registro» mette il testo negli appunti.\nSERVER ABBINATI (client): ogni server abbinato resta in un elenco con la sua chiave. Nel riquadro del server della\nfinestra principale si sceglie a quale collegarsi (uno solo per volta: scegliendone un altro il collegamento in\ncorso si chiude); «Abbina nuovo…» aggiunge un server. In Impostazioni › Abbinamento si rinomina o si toglie un\nserver.\nCLIENT ABBINATI (server): anche il server tiene un elenco di client, ognuno con la sua chiave; un abbinamento nuovo\nnon toglie gli altri. Si collega un client per volta: un secondo client trova «server occupato» con il nominativo\ndi chi opera e riprova da solo ogni 30 secondi. In Impostazioni › Abbinamento si rinomina un client o gli si\ntoglie l'accesso (chiave cancellata, scollegato subito se è collegato).\nCODICE FISSO DEL SERVER: opzione delle Impostazioni (disattivata all'installazione). Un codice di 12 cifre che vale\nfinché non lo cambi: chi lo riceve si abbina quando vuole, scrivendolo al posto del numero. Comodo ma meno sicuro\ndel numero temporaneo: dallo solo a persone fidate e cambialo se è circolato troppo. Cambiarlo non toglie\nl'accesso ai client già abbinati.\nINDIRIZZI CIFRATI: l'indirizzo IP del server passa solo cifrato sui broker MQTT (abbinamento e riconnessioni) e\nnei codici di riserva; i nomi dei canali MQTT sono impronte che non rivelano nulla.	SAPĀROŠANA (tikai vienreiz katram serverim)\nServeris parāda 10 CIPARU NUMURU (piem., 482 913 0571), derīgu 10 minūtes un tikai vienreiz: klients to ievada\nun nospiež «Sapārot». Numurs nesatur servera adresi: klients to saņem šifrētu (AES-256-GCM) no\nMQTT brokera, tāpēc sapārošanai vajag vismaz vienu sasniedzamu brokeri. Atslēgas aprēķins no numura ir\napzināti lēns (dažas sekundes klientā) un mainās ik pēc 10 minūtēm: izmēģināt visus numurus nav jēgas.\nLogs rāda dialogu ar MQTT brokeriem un serveri: ▶ nosūtīts, ◀ saņemts, ✗ kļūda, ✓ pabeigts.\n«Kopēt žurnālu» ieliek tekstu starpliktuvē.\nSAPĀROTIE SERVERI (klients): katrs sapārotais serveris paliek sarakstā ar savu atslēgu. Galvenā loga\nservera laukā izvēlas, ar kuru savienoties (vienu vienlaikus: izvēloties citu, tiek aizvērts\npašreizējais savienojums); «Sapārot jaunu…» pievieno serveri. Sadaļā Iestatījumi › Sapārošana serveri pārdēvē vai\nnoņem.\nSAPĀROTIE KLIENTI (serveris): arī serverim ir klientu saraksts, katram sava atslēga; jauna sapārošana\nnenoņem pārējos. Vienlaikus savienojas viens klients: cits klients saņem «serveris ir aizņemts» ar\nlietotāja izsaukuma signālu un pats mēģina vēlreiz ik pēc 30 sekundēm. Sadaļā Iestatījumi › Sapārošana klientu pārdēvē vai\nnoņem tā piekļuvi (atslēga dzēsta, ja savienots — atvienots uzreiz).\nSERVERA FIKSĒTAIS KODS: opcija Iestatījumos (instalējot izslēgta). 12 ciparu kods, derīgs,\nlīdz to nomaini: kas to saņem, sapāro, kad grib, ievadot to numura vietā. Ērti, bet mazāk droši\nnekā pagaidu numurs: dod to tikai uzticamiem cilvēkiem un nomaini, ja tas izplatījies par daudz. Nomaiņa nenoņem\njau sapāroto klientu piekļuvi.\nŠIFRĒTAS ADRESES: servera IP adrese iet tikai šifrēta caur MQTT brokeriem (sapārošana un atkārtoti savienojumi) un\nrezerves kodos; MQTT kanālu nosaukumi ir pirkstu nospiedumi, kas neko neatklāj.
+Abbinamento completato. Da ora il collegamento è automatico.	Sapārošana pabeigta. Turpmāk savienojums notiek automātiski.
+Abbinamento completato: il client è stato aggiunto all'elenco. Da ora il collegamento è automatico.	Sapārošana pabeigta: klients pievienots sarakstam. Turpmāk savienojums notiek automātiski.
+Abbinamento con l'altro PC	Sapārošana ar otru datoru
+abbinamento da 	sapārošana no 
+ABBINAMENTO E REGISTRI	SAPĀROŠANA UN ŽURNĀLI
+Abbinamento in corso…	Notiek sapārošana…
+Abbinamento non riuscito dopo il ciclo delle porte (vedi il registro).	Sapārošana neizdevās pēc portu cikla (skat. žurnālu).
+abbinamento precedente	iepriekšējā sapārošana
+Abbina…	Sapārot…
+ACCESSO DAL BROWSER	PIEKĻUVE CAUR PĀRLŪKU
+ACCESSO DAL BROWSER (SERVER)	PIEKĻUVE CAUR PĀRLŪKU (SERVERIS)
+ACCESSO DAL BROWSER (server, dalla 0.3.1)\nImpostazioni › Accesso dal browser: il server serve una pagina HTTPS (porta 8443) per telefono, tablet e PC, senza\ninstallare niente. Si entra con il codice fisso del server: il codice non passa in rete (sfida e risposta).\nLa pagina «Trova il server» (Impostazioni › «Salva la pagina…», da tenere come file sul telefono o sul PC) chiede\nl'indirizzo ai broker MQTT con il codice fisso: arriva cifrato insieme all'impronta del certificato. Prova prima\nla VPN, poi la rete di casa, poi l'IP pubblico. Da fuori casa serve una VPN (Tailscale, WireGuard…) o la porta\naperta sul router; dietro CGNAT solo la VPN. La prima volta il browser avvisa del certificato fatto dal server:\nsi confronta l'impronta e si accetta (iPhone: si installa il certificato come profilo). Il browser compare\nnell'elenco dei client come «Browser»: lì si sceglie se può trasmettere. Un operatore per volta, come sempre.	PIEKĻUVE CAUR PĀRLŪKU (serveris, kopš 0.3.1)\nIestatījumi › Piekļuve caur pārlūku: serveris nodrošina HTTPS lapu (ports 8443) tālrunim, planšetei un datoram, neko\nneinstalējot. Pieslēdzas ar servera fiksēto kodu: kods neiet pa tīklu (izaicinājums un atbilde).\nLapa «Atrast serveri» (Iestatījumi › «Saglabāt lapu…», glabājama kā fails tālrunī vai datorā) jautā\nMQTT brokeriem adresi ar fiksēto kodu: tā pienāk šifrēta kopā ar sertifikāta pirkstu nospiedumu. Vispirms tā mēģina\nVPN, tad mājas tīklu, tad publisko IP. Ārpus mājām vajag VPN (Tailscale, WireGuard…) vai portu\natvērtu maršrutētājā; aiz CGNAT tikai VPN. Pirmajā reizē pārlūks brīdina par servera izveidoto sertifikātu:\nsalīdzini pirkstu nospiedumu un piekrīti (iPhone: instalē sertifikātu kā profilu). Pārlūks parādās\nklientu sarakstā kā «Pārlūks»: tur izvēlies, vai tas drīkst raidīt. Viens operators vienlaikus, kā vienmēr.
+Accesso dal browser: pagina web HTTPS della stazione (si entra con il codice fisso)	Piekļuve caur pārlūku: stacijas HTTPS tīmekļa lapa (pieslēgšanās ar fiksēto kodu)
+accesso rifiutato (nome utente o password): riprovo	piekļuve liegta (lietotājvārds vai parole): mēģinu vēlreiz
+accesso rifiutato dalla radio (sessione precedente ancora aperta?): mi ricollego	stacija liedza piekļuvi (iepriekšējā sesija vēl atvērta?): savienojos vēlreiz
+accesso rifiutato, riprovo come 	piekļuve liegta, mēģinu vēlreiz kā 
+accesso riuscito	piekļuve piešķirta
+Accetta nuovi client con il codice fisso del server	Pieņemt jaunus klientus ar servera fiksēto kodu
+AGC: veloce, medio, lento	AGC: ātrs, vidējs, lēns
+Aggiorna adesso	Atjaunināt tagad
+AGGIORNAMENTI AUTOMATICI (dalla 0.3.2)\nSe la release è più nuova, il programma scarica il pacchetto adatto a questo PC, ne controlla dimensione e impronta\nSHA-256 e si riavvia nella versione nuova, solo quando non c'è una sessione in corso e non si trasmette: con la\nsessione aperta la versione nuova resta pronta e si installa appena finisce. Il server riparte da solo con le stesse\nimpostazioni; impostazioni, chiavi, abbinamenti e registri non si toccano.\nSi aggiornano da soli: Setup e zip di Windows, tar.gz portatili (Linux, Raspberry Pi, Alpine), AppImage,\nIP-TRX-CTRL.app sul Mac (in Applicazioni o in un'altra cartella scrivibile).\nNON si aggiornano da soli i pacchetti di sistema .deb, .rpm, Arch e Slackware (installati da root in /opt): compare\nsolo la riga della versione nuova; si installa il pacchetto nuovo con lo stesso comando della prima volta.\nCon gli aggiornamenti automatici spenti (Impostazioni › Finestra principale) resta la riga in alto con «Aggiorna\nadesso». La 0.3.0 e la 0.3.1 non si aggiornano da sole: la 0.3.2 si installa a mano una volta.	AUTOMĀTISKA ATJAUNINĀŠANA (kopš 0.3.2)\nJa versija ir jaunāka, programma lejupielādē šim datoram piemēroto pakotni, pārbauda izmēru un SHA-256\npirkstu nospiedumu un restartējas jaunajā versijā tikai tad, kad nenotiek neviena sesija un netiek raidīts: ar\natvērtu sesiju jaunā versija gaida gatava un tiek instalēta, tiklīdz sesija beidzas. Serveris restartējas pats ar tiem pašiem\niestatījumiem; iestatījumi, atslēgas, sapārošanas un žurnāli netiek skarti.\nAtjauninās pašas: Windows Setup un zip, pārnēsājamie tar.gz (Linux, Raspberry Pi, Alpine), AppImage,\nIP-TRX-CTRL.app Mac datorā (mapē Lietotnes vai citā rakstāmā mapē).\nNEatjauninās pašas: sistēmas pakotnes .deb, .rpm, Arch un Slackware (root instalētas /opt): parādās tikai\nrinda par jauno versiju; jauno pakotni instalē ar to pašu komandu kā pirmajā reizē.\nJa automātiskā atjaunināšana izslēgta (Iestatījumi › Galvenais logs), augšā paliek rinda ar «Atjaunināt\ntagad». 0.3.0 un 0.3.1 neatjauninās pašas: 0.3.2 jāinstalē manuāli vienreiz.
+Aggiornamenti automatici non disponibili su questo PC: 	Automātiskā atjaunināšana šajā datorā nav pieejama: 
+Aggiornamenti automatici: scarica e installa da solo la versione nuova e riavvia il programma, solo quando non c'è una sessione in corso e non si trasmette	Automātiskā atjaunināšana: pati lejupielādē un instalē jauno versiju un restartē programmu tikai tad, kad nenotiek neviena sesija un netiek raidīts
+aggiornamento	atjauninājums
+Aggiornamento a 	Atjauninājums uz 
+alcune porte risultavano raggiungibili ma la connessione non è riuscita: controlla il firewall di Windows su entrambi i PC	daži porti bija sasniedzami, bet savienojums neizdevās: pārbaudi Windows ugunsmūri abos datoros
+All'UPnP non risponde il router che porta a internet ma un altro apparecchio della rete (	UPnP atbild nevis interneta maršrutētājs, bet cita ierīce tīklā (
+All'UPnP risponde un altro apparecchio della rete (	Cita ierīce tīklā atbild uz UPnP (
+ALSA non disponibile: 	ALSA nav pieejams: 
+ALSA: formato 8 kHz non accettato da 	ALSA: 8 kHz formātu nepieņem 
+ALSA: impossibile aprire 	ALSA: nevar atvērt 
+Altoparlante (dalla radio)	Skaļrunis (no stacijas)
+Altri client e pagine web possono collegarsi in solo ascolto mentre un operatore usa la radio (fino a 8)	Citi klienti un tīmekļa lapas var pievienoties tikai klausīšanās režīmā, kamēr operators izmanto staciju (līdz 8)
+amministratore	administrators
+Anche con la barra spaziatrice	Arī ar atstarpes taustiņu
+Annulla	Atcelt
+Apertura porte sul router…	Atveru portus maršrutētājā…
+Apri cartella dati	Atvērt datu mapi
+Apri il filtro della radio in CW	Atvērt stacijas filtru CW režīmā
+Apri la pagina	Atvērt lapu
+Apri la pagina delle segnalazioni	Atvērt kļūdu ziņošanas lapu
+Apri la porta anche sul router (UPnP): accesso da internet senza VPN	Atvērt portu arī maršrutētājā (UPnP): piekļuve no interneta bez VPN
+Ascolto F	Klausīties F
+Attenuatore: ogni clic passa al valore successivo che la radio accetta, poi spento	Vājinātājs: katrs klikšķis pāriet uz nākamo stacijas pieņemto vērtību, tad izslēgts
+Attiva il TCI nel programma della radio (ExpertSDR: Opzioni › TCI, porta 40001 di serie; Thetis: Setup › Network › TCI). Dal TCI arrivano frequenze, modo, split, potenza, S-meter, potenza in uscita e ROS; il PTT «CAT» diventa il PTT TCI. Con l'audio TCI l'audio di ricezione e trasmissione passa dal WebSocket, senza schede né cavi.	Ieslēdz TCI stacijas programmā (ExpertSDR: Options › TCI, noklusējuma ports 40001; Thetis: Setup › Network › TCI). Caur TCI nāk frekvence, režīms, split, jauda, S-metrs, izejas jauda un SWR; PTT «CAT» kļūst par TCI PTT. Ar TCI audio uztveršanas un raidīšanas skaņa iet caur WebSocket, bez skaņas kartēm un kabeļiem.
+Attiva il VOX: il PTT parte da solo quando parli e si rilascia dopo la tenuta. Resta attivo finché non lo spegni; alla riapertura del programma è spento. Usa la cuffia. Soglia e tenuta in Impostazioni.	Ieslēdz VOX: PTT ieslēdzas pats, kad runā, un atlaižas pēc aiztures laika. Tas paliek ieslēgts, līdz to izslēdz; atverot programmu no jauna, tas ir izslēgts. Lieto austiņas. Slieksnis un aizture Iestatījumos.
+Attiva UPnP almeno su uno dei due router (meglio su tutti e due), controlla che il server sia acceso, poi riavvia il programma. Ogni giro è scritto nel registro sessioni.log (Impostazioni › Apri cartella dati). Guida: Aiuto › Porte e collegamento.	Ieslēdz UPnP vismaz vienā no abiem maršrutētājiem (labāk abos), pārbaudi, vai serveris darbojas, tad restartē programmu. Katra kārta tiek ierakstīta žurnālā sessioni.log (Iestatījumi › Atvērt datu mapi). Ceļvedis: Palīdzība › Porti un savienojums.
+attivo	aktīvs
+Attivo sulla porta 	Aktīvs portā 
+AUDIO\nSempre 8 kHz, 16 bit mono, cifrato AES-256-GCM.	AUDIO\nVienmēr 8 kHz, 16 biti mono, šifrēts ar AES-256-GCM.
+Audio (TCP e UDP)	Audio (TCP un UDP)
+Audio dal client · verso la radio	Audio no klienta · uz staciju
+Audio dal programma (il programma lo usa come USCITA)	Audio no programmas (programma to izmanto kā IZEJU)
+Audio della radio via TCI (niente schede audio né cavi virtuali sul server)	Stacijas audio caur TCI (serverī nav skaņas karšu vai virtuālo kabeļu)
+Audio della radio · verso il client	Stacijas audio · uz klientu
+AUDIO OPUS (dalla 0.3.6)\nTra due programmi 0.3.6 o successivi l'audio viaggia compresso con Opus (16 kbit/s, voce a 8 kHz) invece che PCM:\nmeno banda, correzione degli errori (FEC) e riempimento dei buchi quando un pacchetto si perde. Con versioni\nprecedenti e con la pagina web resta PCM a 8 kHz; non c'è niente da impostare.	OPUS AUDIO (kopš 0.3.6)\nStarp divām programmām 0.3.6 vai jaunākām audio iet saspiests ar Opus (16 kbit/s, runa 8 kHz) PCM vietā:\nmazāks joslas platums, kļūdu labošana (FEC) un caurumu aizpildīšana, ja pakete pazūd. Ar vecākām\nversijām un tīmekļa lapu paliek PCM 8 kHz; nekas nav jāiestata.
+Audio verso il programma (il programma lo usa come INGRESSO)	Audio uz programmu (programma to izmanto kā IEEJU)
+AUDIO · 8 kHz, 16 bit mono · modalità condivisa	AUDIO · 8 kHz, 16 biti mono · koplietots režīms
+automatico	automātiski
+Avvio…	Palaižu…
+Avviso da ROS	SWR brīdinājums
+BANDE, PASSO E MEMORIE (dalla 0.3.0)\nBande da 160 m a 70 cm: un clic porta all'ultima frequenza usata su quella banda. Passo di sintonia da 1 Hz a\n25 kHz con ◀ ▶ (anche la rotella sopra i pulsanti). Memorie: «Salva…» le mette in questo PC oppure sul server,\ncomuni a tutti i client; «Vai» (o doppio clic) le richiama.	JOSLAS, SOĻI UN ATMIŅAS (kopš 0.3.0)\nJoslas no 160 m līdz 70 cm: viens klikšķis aizved uz pēdējo joslā izmantoto frekvenci. Skaņošanas solis no 1 Hz līdz\n25 kHz ar ◀ ▶ (arī peles ritenis virs pogām). Atmiņas: «Saglabāt…» ieliek tās šajā datorā vai serverī,\nkopīgas visiem klientiem; «Iet» (vai dubultklikšķis) tās izsauc.
+Benvenuto in IP-TRX-CTRL	Laipni lūdzam IP-TRX-CTRL
+Blocco da ROS	SWR bloķēšana
+Blu	Zils
+blu	zils
+Boost oltre soglia %	Pastiprinājums virs sliekšņa %
+Brevi note tra chi opera e chi ascolta (anche dalla pagina web): «sono sui 40 m in FT8 fino alle 16:30», «dopo il net posso prenderla io?». Restano sul server per un'ora.	Īsas piezīmes starp vadītāju un klausītājiem (arī no tīmekļa lapas): «esmu 40 m FT8 līdz 16:30», «vai varu pārņemt pēc kārtas?». Tās paliek serverī vienu stundu.
+Broker MQTT (uno per riga, host:porta)	MQTT brokeri (pa vienam rindā, resursdators:ports)
+c'è un operatore alla radio (trasmissione remota bloccata ancora 	pie stacijas ir operators (attālā raidīšana vēl bloķēta uz 
+C'è una sessione in corso: aggiornando, il programma si riavvia e il collegamento si interrompe per qualche secondo. Aggiorno adesso?	Notiek sesija: atjauninot programma restartēsies un savienojums uz dažām sekundēm pārtrūks. Atjaunināt tagad?
+Cambia codice	Mainīt kodu
+cambio scheda…	mainu skaņas kartes…
+Cartella	Mape
+CAT (keyer della radio, send_morse)	CAT (stacijas manipulators, send_morse)
+CAT del server non disponibile	Servera CAT nav pieejams
+CAT non risponde: 	CAT neatbild: 
+CAT ok · rigctld	CAT OK · rigctld
+CAT ok · TCI	CAT OK · TCI
+CAT VIA TCI (ExpertSDR, Thetis e altri SDR)\nImpostazioni › Radio (server) › Collegamento CAT: «TCI», con indirizzo e porta del programma della radio (di serie\n127.0.0.1 e 40001). Frequenze, modo, split, potenza, S-meter, potenza in uscita e ROS arrivano dal TCI; il PTT\n«CAT» diventa il PTT TCI e il testo CW parte con il keyer del programma della radio. Con «Audio della radio via\nTCI» anche l'audio di ricezione e trasmissione passa dal TCI: niente schede audio né cavi virtuali sul server.\nI programmi digitali del client funzionano come con Hamlib. Il pitch CW non arriva dal TCI: va regolato uguale\nnel programma e nella radio.\nFonti usate per il protocollo (confrontate tra loro; dove non concordano il programma legge i dati di ogni blocco):\n- Hamlib TCI Audio Sidechannel Protocol: intestazione audio di 64 byte, formati, TX_CHRONO\n  https://raw.githubusercontent.com/jfrancis42/hamlib-tci-sidecar/HEAD/PROTOCOL.md\n- JTDX, interfaccia TCI: tipi di flusso e comandi vfo, modulation, trx, split_enable, drive\n  https://deepwiki.com/jtdx-project/jtdx/4.1-tci-transceiver-interface\n- PE5JW, panoramica del protocollo TCI: comandi audio, sensori (rx_smeter, tx_sensors) e differenze tra programmi\n  https://github.com/pe5jw/tci-protocol-overview	CAT CAUR TCI (ExpertSDR, Thetis un citi SDR)\nIestatījumi › Stacija (serveris) › CAT savienojums: «TCI», ar stacijas programmas adresi un portu (noklusējums\n127.0.0.1 un 40001). Frekvence, režīms, split, jauda, S-metrs, izejas jauda un SWR nāk caur TCI; PTT\n«CAT» kļūst par TCI PTT, un CW teksts iziet ar stacijas programmas manipulatoru. Ar «Stacijas audio caur\nTCI» arī uztveršanas un raidīšanas audio iet caur TCI: serverī nav skaņas karšu vai virtuālo kabeļu.\nKlienta digitālās programmas darbojas kā ar Hamlib. CW toņa augstums caur TCI nenāk: iestati to vienādi\nprogrammā un stacijā.\nProtokola avoti (salīdzināti savā starpā; kur tie atšķiras, programma nolasa datus katrā blokā):\n- Hamlib TCI Audio Sidechannel Protocol: 64 baitu audio galvene, formāti, TX_CHRONO\n  https://raw.githubusercontent.com/jfrancis42/hamlib-tci-sidecar/HEAD/PROTOCOL.md\n- JTDX, TCI saskarne: plūsmu veidi un komandas vfo, modulation, trx, split_enable, drive\n  https://deepwiki.com/jtdx-project/jtdx/4.1-tci-transceiver-interface\n- PE5JW, TCI protokola pārskats: audio komandas, sensori (rx_smeter, tx_sensors) un atšķirības starp programmām\n  https://github.com/pe5jw/tci-protocol-overview
+CAVI creato il cavo virtuale 	KABEĻI izveidoja virtuālo kabeli 
+cavi IP-TRX-CTRL RX (il programma ascolta da «Monitor of IP-TRX-CTRL RX») e TX (il programma trasmette su «IP-TRX-CTRL TX»)	kabeļi IP-TRX-CTRL RX (programma klausās no «Monitor of IP-TRX-CTRL RX») un TX (programma raida uz «IP-TRX-CTRL TX»)
+CAVI pactl non disponibile: 	KABEĻI pactl nav pieejams: 
+Cerco il server…	Meklēju serveri…
+CGNAT o doppio NAT	CGNAT vai dubults NAT
+Chi ascolta sente anche l'operatore che trasmette (utile per i net; non nei modi dati e in CW)	Klausītāji dzird arī raidošo operatoru (noderīgi apļos; ne digitālajos režīmos un CW)
+Chiaro	Gaišs
+chiaro	gaišs
+Chiedi al router di aprire le porte IPv6 con PCP (RFC 6887)	Lūgt maršrutētājam atvērt IPv6 portus ar PCP (RFC 6887)
+Chiudi	Aizvērt
+Chiudi le Impostazioni: si apre la finestra con il numero di abbinamento per il nuovo client. I client già abbinati restano.	Aizver Iestatījumus: atvērsies logs ar jaunā klienta sapārošanas numuru. Jau sapārotie klienti paliek.
+Chiudi le Impostazioni: si apre la finestra per il numero del nuovo server.	Aizver Iestatījumus: atvērsies logs jaunā servera numuram.
+Ci sono altre schede di rete attive (	Ir citas aktīvas tīkla kartes (
+Ciclo delle porte: giro 	Portu cikls: kārta 
+Classico	Klasisks
+Clic = sintonia sul punto · rotella = un passo di sintonia · linea rossa = frequenza di ricezione, fascia chiara = filtro	Klikšķis = noskaņot tur · ritenis = viens skaņošanas solis · sarkana līnija = uztveršanas frekvence, gaiša josla = filtrs
+Clic su un segnale nel campo del pitch = pitch su quel segnale · fuori dal pitch = finestra di decodifica in più · F1..F8 mandano le macro CW anche da questa scheda	Klikšķis uz signāla toņa zonā = tonis uz šo signālu · ārpus toņa = papildu dekodēšanas logs · F1..F8 sūta CW makro arī no šīs cilnes
+CLIENT\ncomando la radio da remoto	KLIENTS\nvadu staciju attālināti
+CLIENT (OPERATORE REMOTO)	KLIENTS (ATTĀLAIS OPERATORS)
+Client (operatore remoto)	Klients (attālais operators)
+Client abbinati (ognuno con la sua chiave; si collega uno per volta, gli altri trovano il server occupato)	Sapārotie klienti (katram sava atslēga; vienlaikus savienojas viens, pārējie atrod serveri aizņemtu)
+CLIENT DIRETTO\nradio in rete (Icom, Kenwood), senza server	TIEŠAIS KLIENTS\nstacija tīklā (Icom, Kenwood), bez servera
+Client diretto (radio Icom o Kenwood in rete, senza server)	Tiešais klients (Icom vai Kenwood stacija tīklā, bez servera)
+Client diretto: dopo il riavvio apri le Impostazioni e scrivi indirizzo, utente e password della radio Icom nel riquadro «Radio Icom in rete».	Tiešais klients: pēc restarta atver Iestatījumus un laukā «Icom stacija tīklā» ievadi Icom stacijas adresi, lietotāju un paroli.
+codice 	kods 
+Codice accettato, mi collego…	Kods pieņemts, savienojos…
+Codice di abbinamento errato.	Nepareizs sapārošanas kods.
+Codice di riserva: il punto d'incontro non risponde, dettalo al client	Rezerves kods: tikšanās vieta neatbild, nolasi to klientam
+codice fisso	fiksētais kods
+Codice fisso del server, sempre valido: 	Servera fiksētais kods, vienmēr derīgs: 
+Codice non valido: controlla di averlo scritto bene.	Nederīgs kods: pārbaudi, vai ievadīji to pareizi.
+Codice sbagliato.	Nepareizs kods.
+Collegamento	Savienojums
+collegamento a 	savienojums ar 
+Collegamento CAT	CAT savienojums
+collegamento chiuso durante lo scambio	savienojums aizvērts apmaiņas laikā
+collegamento diretto	tiešais savienojums
+Collegamento diretto IPv6 quando entrambi i PC hanno IPv6 (passa anche il CGNAT)	Tiešais IPv6 savienojums, ja abiem datoriem ir IPv6 (iziet arī cauri CGNAT)
+Collegamento interrotto, riconnessione…	Savienojums zaudēts, savienojos vēlreiz…
+Collegato	Savienots
+collegato a 	savienots ar 
+collegato al TS-890S 	savienots ar TS-890S 
+Collegato alla radio (diretto)	Savienots ar staciju (tieši)
+Collegato da	Savienots no
+Colori	Krāsas
+COMANDI DELLA RADIO (dalla 0.3.0)\nNR, NB, NOTCH (notch automatico ANF), COMP (compressore della radio): acceso/spento. ATT e PRE: ogni clic passa al\nvalore successivo che la radio accetta, poi spento. AGC: veloce, medio, lento. SQL: squelch 0-100 %. Strumenti\nALC e Po accanto al ROS. Sono comandi standard di Hamlib: un pulsante grigio = la radio non lo fornisce.\nCon il CAT via TCI funzionano NR, NB, NOTCH e SQL.	STACIJAS KOMANDAS (kopš 0.3.0)\nNR, NB, NOTCH (automātiskais notch ANF), COMP (stacijas kompresors): ieslēgts/izslēgts. ATT un PRE: katrs klikšķis pāriet uz\nnākamo stacijas pieņemto vērtību, tad izslēgts. AGC: ātrs, vidējs, lēns. SQL: trokšņu slāpētājs 0-100 %. Mērinstrumenti\nALC un Po blakus SWR. Tās ir standarta Hamlib komandas: pelēka poga = stacija to nepiedāvā.\nAr CAT caur TCI darbojas NR, NB, NOTCH un SQL.
+Comandi della radio (NR, NB, Notch, ATT, preamplificatore, AGC, compressore, squelch)	Stacijas komandas (NR, NB, Notch, ATT, priekšpastiprinātājs, AGC, kompresors, trokšņu slāpētājs)
+Comando non riuscito: 	Komanda neizdevās: 
+Compressore 	Kompresors 
+Compressore del microfono della radio (COMP)	Stacijas mikrofona kompresors (COMP)
+Compressore del microfono della radio (Hamlib COMP)	Stacijas mikrofona kompresors (Hamlib COMP)
+Compressore off	Kompresors izslēgts
+Con IPv6 non c'è NAT: il server ascolta anche sul suo indirizzo IPv6 con le stesse porte e il client prova prima quello. Se il router non ha PCP, le due porte vanno permesse nel firewall IPv6 del router per questo PC; altrimenti si resta su IPv4 senza perdere tempo.	Ar IPv6 nav NAT: serveris klausās arī savā IPv6 adresē ar tiem pašiem portiem, un klients to mēģina vispirms. Ja maršrutētājam nav PCP, abi porti šim datoram jāatļauj maršrutētāja IPv6 ugunsmūrī; citādi paliek IPv4, bez laika zuduma.
+Conferma di amministratore annullata: la regola del firewall non è stata aggiunta.	Administratora apstiprinājums atcelts: ugunsmūra noteikums netika pievienots.
+connessione rifiutata (nessun programma in ascolto su quella porta)	savienojums atteikts (šajā portā neklausās neviena programma)
+Connetti	Savienot
+Consenti nel firewall di Windows	Atļaut Windows ugunsmūrī
+Continua	Turpināt
+Contrasto	Kontrasts
+Controlla se su GitHub c'è una versione nuova (all'avvio e ogni 6 ore)	Pārbaudīt GitHub, vai ir jauna versija (palaižot un ik pēc 6 stundām)
+Controllo (TCP)	Vadība (TCP)
+Copia codice	Kopēt kodu
+Copia l'elenco	Kopēt sarakstu
+Copia nominativo	Kopēt izsaukuma signālu
+Copia numero	Kopēt numuru
+Copia registro	Kopēt žurnālu
+Corrispondente	Korespondents
+Cosa è successo, quando, cosa ti aspettavi (facoltativo)	Kas notika, kad, ko gaidīji (pēc izvēles)
+CTS (contatto con RTS)	CTS (kontakts ar RTS)
+CW KEYER · 8 macro di testo	CW MANIPULATORS · 8 teksta makro
+CW non trasmesso: 	CW nav nosūtīts: 
+CW · cascata e decodifica	CW · ūdenskritums un dekodēšana
+Da fuori casa questo server non è raggiungibile	Šis serveris nav sasniedzams ārpus mājām
+Dal browser di telefono, tablet o PC, senza installare niente. La pagina «Trova il server» (si salva qui sotto e si tiene come file) chiede l'indirizzo ai broker MQTT con il codice fisso: arriva cifrato. Da fuori casa il browser raggiunge il server con una VPN (Tailscale, WireGuard…) o con la porta aperta sul router; dietro CGNAT solo con la VPN. La prima volta il browser avvisa del certificato: si confronta l'impronta e si accetta. Sulla rete di casa la pagina si scarica anche da https://<indirizzo del server>:<porta>/trova-server.html.	No pārlūka tālrunī, planšetē vai datorā, neko neinstalējot. Lapa «Atrast serveri» (saglabājama zemāk un glabājama kā fails) jautā MQTT brokeriem adresi ar fiksēto kodu: tā pienāk šifrēta. Ārpus mājām pārlūks sasniedz serveri caur VPN (Tailscale, WireGuard…) vai ar portu atvērtu maršrutētājā; aiz CGNAT tikai ar VPN. Pirmajā reizē pārlūks brīdina par sertifikātu: salīdzini pirkstu nospiedumu un piekrīti. Mājas tīklā lapu var lejupielādēt arī no https://<servera adrese>:<ports>/trova-server.html.
+dal client	no klienta
+dal server	no servera
+Dalla pagina web non si scambiano i ruoli.	No tīmekļa lapas nevar apmainīties lomām.
+dBFS · tenuta	dBFS · aizture
+DCD (contatto con DTR)	DCD (kontakts ar DTR)
+Decodifica	Dekodēšana
+Decodifica · 	Dekodēšana · 
+DeepCW (rete neurale)	DeepCW (neironu tīkls)
+DeepCW non disponibile: 	DeepCW nav pieejams: 
+DeepCW: rete neurale (modello di deepcw-engine, basato su DeepCW di VE3NEA), legge il CW anche sotto il rumore; la larghezza diventa il campo della sintonia fine automatica. Classico: il decodificatore a soglia delle versioni precedenti (usa velocità e soglia).	DeepCW: neironu tīkls (modelis no deepcw-engine, balstīts uz VE3NEA DeepCW), lasa CW pat zem trokšņa; platums kļūst par automātiskās precīzās skaņošanas diapazonu. Klasisks: iepriekšējo versiju sliekšņa dekoderis (izmanto ātrumu un slieksni).
+del server	servera
+Destinazione: radio remota, tramite il server (come in locale)	Mērķis: attālā stacija, caur serveri (kā lokāli)
+Detta questo numero a chi usa il client. Vale 10 minuti e una sola volta; non contiene l'indirizzo del server, che il client riceve cifrato. Dopo l'abbinamento chiavi, porte e riconnessioni sono automatiche.	Nolasi šo numuru klienta lietotājam. Tas ir derīgs 10 minūtes un tikai vienreiz; tas nesatur servera adresi, ko klients saņem šifrētu. Pēc sapārošanas atslēgas, porti un atkārtoti savienojumi notiek automātiski.
+DIALOGO CON IL SERVER MQTT	DIALOGS AR MQTT SERVERI
+Dichiaro che userò il programma per attività radioamatoriale, nel rispetto della mia licenza.	Apliecinu, ka izmantoju programmu radioamatieru darbībai saskaņā ar savu licenci.
+DIGITALE 	DIGITĀLAIS 
+DIGITALE audio avviato con pacat/parec	DIGITĀLAIS audio palaists ar pacat/parec
+DIGITALE audio avviato: 	DIGITĀLAIS audio palaists: 
+DIRETTO	TIEŠI
+disattivato	izslēgts
+Disattivi la protezione ROS? Con il ROS alto la radio continuerà a trasmettere e lo stadio finale potrebbe danneggiarsi.	Izslēgt SWR aizsardzību? Ar augstu SWR stacija turpinās raidīt un gala pakāpe var tikt bojāta.
+Display X11 non raggiungibile	X11 displejs nav sasniedzams
+Dispositivo MIDI	MIDI ierīce
+dopo 	pēc 
+dove	kur
+DSR (contatto con DTR)	DSR (kontakts ar DTR)
+Elimina	Dzēst
+Elimino la memoria «	Dzēšu atmiņu «
+errore di rete 	tīkla kļūda 
+Errore di rete: 	Tīkla kļūda: 
+ERRORI E REGISTRI\nImpostazioni › «Apri cartella dati»: errori.log (errori imprevisti) e sessioni.log (collegamenti e abbinamento).\nWindows: %APPDATA%\IP-TRX-CTRL · Linux, Raspberry Pi e macOS: ~/.config/IP-TRX-CTRL	KĻŪDAS UN ŽURNĀLI\nIestatījumi › «Atvērt datu mapi»: errori.log (negaidītas kļūdas) un sessioni.log (savienojumi un sapārošana).\nWindows: %APPDATA%\IP-TRX-CTRL · Linux, Raspberry Pi un macOS: ~/.config/IP-TRX-CTRL
+es. 482 913 0571  oppure  4829 1305 7712	piem., 482 913 0571  vai  4829 1305 7712
+Esporta ADIF…	Eksportēt ADIF…
+Esporta chiavi e registro per le autorità	Eksportēt atslēgas un žurnālu iestādēm
+Esporta chiavi per le autorità	Eksportēt atslēgas iestādēm
+Esporta il registro (ADIF)	Eksportēt žurnālu (ADIF)
+Fatto: il firewall di Windows ora consente le connessioni in arrivo a IP-TRX-CTRL su tutte le reti.	Gatavs: Windows ugunsmūris tagad atļauj ienākošos savienojumus ar IP-TRX-CTRL visos tīklos.
+File esportato. Conservalo in un luogo sicuro: chi lo possiede può decifrare il traffico.	Fails eksportēts. Glabā to drošā vietā: kam tas ir, tas var atšifrēt datplūsmu.
+File WAV	WAV faili
+File WAV…	WAV faili…
+filtrata: escono solo le porte 	filtrēts: iziet tikai šie porti: 
+filtrata: non esce nessuna delle porte provate	filtrēts: neviens no pārbaudītajiem portiem neiziet
+filtro	filtrs
+Filtro radio: 	Stacijas filtrs: 
+Filtro radio: —	Stacijas filtrs: —
+FINESTRA PRINCIPALE	GALVENAIS LOGS
+FINESTRA PRINCIPALE (dalla 0.3.0)\nPiù piccola: tre colonne in alto (radio · strumenti e PTT · l'altro PC), panadapter se attivo, schede in basso\n(Keyer, CW in modo CW, Audio, Collegamento). Reti, metodo PTT e schede audio del server sono riquadri richiudibili.\nBande, passo, comandi della radio, memorie, ALC, panadapter e controllo della versione nuova si nascondono da\nImpostazioni › Finestra principale.	GALVENAIS LOGS (kopš 0.3.0)\nMazāks: trīs kolonnas augšā (stacija · mērinstrumenti un PTT · otrs dators), panadapteris, ja ieslēgts, cilnes apakšā\n(Manipulators, CW CW režīmā, Audio, Savienojums). Tīkls, PTT metode un servera skaņas kartes ir sakļaujami lauki.\nJoslas, soļus, stacijas komandas, atmiņas, ALC, panadapteri un jaunas versijas pārbaudi var paslēpt sadaļā\nIestatījumi › Galvenais logs.
+FIREWALL regola non aggiunta (codice 	UGUNSMŪRA noteikums nav pievienots (kods 
+frequenza	frekvence
+Frequenza della radio non disponibile: la memoria si salva con la radio collegata.	Stacijas frekvence nav pieejama: atmiņa tiek saglabāta ar savienotu staciju.
+Frequenza fuori dal campo dello scopio della radio	Frekvence ir ārpus stacijas ekrāna diapazona
+FUNZIONI DELLA 0.3.7 (prese da remoteAudio, PiRO, rustyrig, rigcontrol e CAESAR)\n- VOX (client): pulsante «VOX» accanto al PTT. Il PTT parte da solo quando parli e si rilascia dopo la tenuta.\n  Si accende solo con il pulsante ed è spento a ogni avvio. Soglia e tenuta in Impostazioni › VOX, squelch\n  vocale e registrazione. Serve la cuffia.\n- NR neurale (client): scheda Audio › «NR neurale». Rete neurale HamNoise (di e04, la stessa di PiRO) addestrata\n  su segnali HF, con un modello per la fonia (SSB, AM, FM) e uno per il CW; nei modi dati non agisce. Il valore\n  25-100 % dice quanto filtrare: con segnali deboli un valore più basso lascia passare più segnale. ~60 ms di ritardo.\n- Squelch vocale (client): scheda Audio › «Squelch vocale». In SSB, AM e FM toglie il fruscio tra un intervento e\n  l'altro: apre quando riconosce una voce, non con portanti, toni CW o scariche. Nessuna soglia da regolare.\n- Registrazione: scheda Audio › «● Registra» salva un WAV (8 kHz) con ricezione e trasmissione nella cartella\n  «registrazioni»; con l'opzione «Registra l'audio di ogni QSO» parte da sola quando scrivi un nominativo nel\n  Registro e si chiude con «Registra», con il nominativo nel nome del file.\n- Note: scheda «Note». Brevi messaggi tra chi opera e chi ascolta, anche dalla pagina web; restano un'ora.\n- Ascolto della trasmissione: chi è in solo ascolto sente anche l'operatore quando trasmette (net); si toglie in\n  Impostazioni › Sicurezza in trasmissione (server). Non nei modi dati e in CW.\n- Bitrate Opus: da 8 a 32 kbit/s in Impostazioni (16 di serie).\n- IPv6 diretto: se server e client hanno IPv6 pubblico il client prova prima IPv6 (niente NAT, passa il CGNAT).\n  Il server chiede al router con PCP di lasciar passare le sue porte; senza PCP vanno permesse a mano nel firewall\n  IPv6 del router. Se IPv6 non risponde si resta su IPv4.\n- Server senza finestra: «IP-TRX-CTRL --senza-finestra» avvia il server con le impostazioni salvate (Raspberry Pi\n  senza schermo). Con il pacchetto .deb: sudo systemctl enable --now ip-trx-ctrl-server@NOMEUTENTE\n- WinKeyer per i programmi di log (client): Impostazioni › WinKeyer. N1MM, DXLog, TR4W, Win-Test, QLog vedono un\n  WinKeyer e il loro CW parte dalla radio. Windows: coppia di porte com0com; Linux e Mac: porta «virtuale».	FUNKCIJAS 0.3.7 (ņemtas no remoteAudio, PiRO, rustyrig, rigcontrol un CAESAR)\n- VOX (klients): poga «VOX» blakus PTT. PTT ieslēdzas pats, kad runā, un atlaižas pēc aiztures laika.\n  Ieslēdzas tikai ar pogu un katrā palaišanā ir izslēgts. Slieksnis un aizture sadaļā Iestatījumi › VOX, runas\n  slāpētājs un ierakstīšana. Nepieciešamas austiņas.\n- Neironu NR (klients): cilne Audio › «Neironu NR». Neironu tīkls HamNoise (no e04, tas pats, kas PiRO) apmācīts\n  uz HF signāliem, ar vienu modeli runai (SSB, AM, FM) un vienu CW; digitālajos režīmos neko nedara. Vērtība\n  25-100 % nosaka, cik daudz filtrē: ar vājiem signāliem mazāka vērtība izlaiž vairāk signāla. ~60 ms aizture.\n- Runas slāpētājs (klients): cilne Audio › «Runas slāpētājs». SSB, AM un FM noņem šņākoņu starp divām pārraidēm:\n  atveras, kad atpazīst balsi, nevis uz nesējiem, CW toņiem vai troksni. Nav sliekšņa, ko iestatīt.\n- Ierakstīšana: cilne Audio › «● Ierakstīt» saglabā WAV (8 kHz) ar uztveršanu un raidīšanu mapē\n  «registrazioni»; ar opciju «Ierakstīt katra QSO audio» tā sākas pati, kad ievadi izsaukuma signālu\n  Žurnālā, un apstājas ar «Reģistrēt», izsaukuma signāls faila nosaukumā.\n- Piezīmes: cilne «Piezīmes». Īsi ziņojumi starp vadītāju un klausītājiem, arī no tīmekļa lapas; paliek vienu stundu.\n- Raidījuma noklausīšanās: tikai klausītāji dzird arī operatoru, kad tas raida (apļi); izslēdz sadaļā\n  Iestatījumi › Raidīšanas drošība (serveris). Ne digitālajos režīmos un CW.\n- Opus bitu pārraides ātrums: no 8 līdz 32 kbit/s Iestatījumos (noklusējums 16).\n- Tiešais IPv6: ja serverim un klientam ir publiska IPv6, klients vispirms mēģina IPv6 (nav NAT, iziet cauri CGNAT).\n  Serveris ar PCP lūdz maršrutētājam izlaist tā portus; bez PCP tie manuāli jāatļauj maršrutētāja\n  IPv6 ugunsmūrī. Ja IPv6 neatbild, paliek IPv4.\n- Serveris bez loga: «IP-TRX-CTRL --senza-finestra» palaiž serveri ar saglabātajiem iestatījumiem (Raspberry Pi bez ekrāna).\n  Ar .deb pakotni: sudo systemctl enable --now ip-trx-ctrl-server@LIETOTĀJVĀRDS\n- WinKeyer žurnālu programmām (klients): Iestatījumi › WinKeyer. N1MM, DXLog, TR4W, Win-Test, QLog redz\n  WinKeyer, un to CW iziet no stacijas. Windows: com0com portu pāris; Linux un Mac: «virtuāls» ports.
+Genero un codice fisso nuovo? Quello attuale smette subito di valere; i client già abbinati restano.	Izveidot jaunu fiksēto kodu? Pašreizējais uzreiz zaudē derīgumu; jau sapārotie klienti paliek.
+Giù di un passo (anche la rotella sul pulsante)	Viens solis uz leju (arī peles ritenis uz pogas)
+Guadagno TX della radio	Stacijas TX pastiprinājums
+Hamlib (porta seriale o rete)	Hamlib (seriālais ports vai tīkls)
+Hamlib non incluso: imposta il percorso di rigctld.exe nelle Impostazioni.	Hamlib nav iekļauts: norādi rigctld.exe ceļu Iestatījumos.
+Hamlib non trovato: installalo con «brew install hamlib» oppure imposta il percorso di rigctld.	Hamlib nav atrasts: instalē to ar «brew install hamlib» vai norādi rigctld ceļu.
+Ho capito	Sapratu
+I client che si abbinano con il codice fisso partono in solo ascolto	Klienti, kas sapāro ar fiksēto kodu, sāk tikai klausīšanās režīmā
+i VFO	VFO
+Icom in rete · 	Icom tīklā · 
+Icom in rete: attendo il collegamento alla radio	Icom tīklā: gaidu savienojumu ar staciju
+ICOM LAN la radio risponde all'indirizzo CI-V 	ICOM LAN stacija atbild CI-V adresē 
+Icom LAN · audio della radio	Icom LAN · stacijas audio
+Il browser parte in solo ascolto (poi si abilita nell'elenco dei client)	Pārlūks sāk tikai klausīšanās režīmā (vēlāk to atļauj klientu sarakstā)
+Il CAT passa dal TCI: il panadapter usa il flusso IQ del programma della radio (ExpertSDR, Thetis…), senza altre impostazioni.	CAT iet caur TCI: panadapteris izmanto IQ plūsmu no stacijas programmas (ExpertSDR, Thetis…), bez citiem iestatījumiem.
+il client	klients
+Il client funziona lo stesso se il server ha le porte aperte; senza UPnP però non può proporre le sue porte quando quelle del server non bastano.\n\n	Klients tik un tā darbojas, ja serverim ir atvērti porti; bez UPnP tas tomēr nevar piedāvāt savus portus, kad servera porti nederēs.\n\n
+Il client ha cambiato le schede audio: ingresso «	Klients nomainīja skaņas kartes: ieeja «
+Il client le propone al server per il collegamento inverso (il server si collega a questo PC).	Klients tos piedāvā serverim apgrieztajam savienojumam (serveris savienojas ar šo datoru).
+il codice di abbinamento non corrisponde	sapārošanas kods nesakrīt
+Il codice fisso (12 cifre) vale finché non lo cambi o non disattivi l'opzione: chi lo riceve si abbina quando vuole, anche dopo giorni, e poi entra nell'elenco dei client. È comodo ma meno sicuro del numero temporaneo: chi lo scopre può abbinarsi. Dallo solo a persone fidate, cambialo se è circolato troppo e togli dall'elenco i client che non devono più entrare. Cambiare il codice non toglie l'accesso ai client già abbinati.	Fiksētais kods (12 cipari) ir derīgs, līdz to nomaini vai izslēdz opciju: kas to saņem, sapāro, kad grib, arī pēc dienām, un tad nonāk klientu sarakstā. Ērti, bet mazāk droši nekā pagaidu numurs: kas to atrod, var sapārot. Dod to tikai uzticamiem cilvēkiem, nomaini, ja tas izplatījies par daudz, un noņem no saraksta klientus, kam vairs nav jāienāk. Koda nomaiņa nenoņem jau sapāroto klientu piekļuvi.
+Il comando non è partito.	Komanda netika palaista.
+Il controllo legge la pagina pubblica delle release (api.github.com) e scarica il pacchetto da GitHub, senza account: GitHub vede l'indirizzo IP di chi chiede, come per qualunque pagina web. Nient'altro viene mandato. Impostazioni, chiavi e abbinamenti non si toccano.	Pārbaude nolasa publisko versiju lapu (api.github.com) un lejupielādē pakotni no GitHub, bez konta: GitHub redz pieprasītāja IP adresi, kā jebkurā tīmekļa lapā. Nekas cits netiek sūtīts. Iestatījumi, atslēgas un sapārošanas netiek skartas.
+Il dettaglio è nel registro sessioni.log (Impostazioni › Apri cartella dati). Guida: Aiuto › Porte e collegamento.	Sīkāka informācija žurnālā sessioni.log (Iestatījumi › Atvērt datu mapi). Ceļvedis: Palīdzība › Porti un savienojums.
+Il firewall non ha accettato la regola: prova da Sicurezza di Windows › Firewall e protezione rete › Consenti app attraverso il firewall.	Ugunsmūris nepieņēma noteikumu: mēģini caur Windows drošība › Ugunsmūris un tīkla aizsardzība › Atļaut lietotni caur ugunsmūri.
+Il LED verde «UPnP» in alto lampeggia finché il router continua a rispondere (controllo ogni 60 secondi).	Zaļā lampiņa «UPnP» augšā mirgo, kamēr maršrutētājs atbild (pārbaude ik pēc 60 sekundēm).
+Il manipolatore è su questo PC e manda al server i tempi del tasto, come il tasto verticale sulla seriale: il server li ripete con il ritardo fisso impostato qui sopra. Con il tasto in modo tastiera i tasti Ctrl non servono ad altro in questa finestra. Anche nella pagina web funzionano il modo tastiera e il MIDI (Chrome, Edge).	Taustiņš ir šajā datorā un sūta manipulācijas laikus serverim, kā taisns taustiņš seriālajā portā: serveris tos atkārto ar augstāk iestatīto fiksēto aizturi. Ar taustiņu tastatūras režīmā Ctrl taustiņi šajā logā neko citu nedara. Arī tīmekļa lapā darbojas tastatūras režīms un MIDI (Chrome, Edge).
+Il mio locatore	Mans lokators
+Il numero è scaduto (vale 10 minuti): premi Riprova per averne uno nuovo.	Numura derīgums beidzies (tas ir derīgs 10 minūtes): nospied Mēģināt vēlreiz, lai saņemtu jaunu.
+Il peer ha rifiutato lo scambio dei ruoli.	Korespondents atteica lomu maiņu.
+Il programma continua a riprovare da solo. Intanto puoi chiedere a chi sta al server il codice di riserva.	Programma turpina mēģināt pati. Pa to laiku vari lūgt tam, kurš ir pie servera, rezerves kodu.
+Il programma ha tolto il PTT	Programma atlaida PTT
+Il programma si riavvia con il nuovo ruolo.	Programma restartējas ar jauno lomu.
+Il rapporto raccoglie versione, sistema, impostazioni principali (senza chiavi né codici) e gli ultimi registri errori.log e sessioni.log. Gli indirizzi IP pubblici diventano [IP-1], [IP-2]…; restano solo gli indirizzi di rete locale. Prima di allegarlo puoi aprirlo e leggerlo.	Atskaite apkopo versiju, sistēmu, galvenos iestatījumus (bez atslēgām vai kodiem) un pēdējos žurnālus errori.log un sessioni.log. Publiskās IP adreses kļūst par [IP-1], [IP-2]…; paliek tikai lokālā tīkla adreses. Pirms pievienošanas vari to atvērt un izlasīt.
+Il registro si apre con il pulsante «Registro» in alto. Frequenza, banda, modo e orari si prendono dalla radio; il file ADIF esportato va bene per LoTW, QRZ e Club Log. Porta 2237 = quella di WSJT-X: se WSJT-X è aperto sullo stesso PC, nel programma di log aggiungi una seconda porta o usa l'inoltro (multicast 224.0.0.1).	Žurnāls atveras ar pogu «Žurnāls» augšā. Frekvence, josla, režīms un laiki tiek ņemti no stacijas; eksportētais ADIF fails der LoTW, QRZ un Club Log. Ports 2237 = WSJT-X ports: ja WSJT-X ir atvērts tajā pašā datorā, pievieno žurnālu programmā citu portu vai izmanto pārsūtīšanu (multicast 224.0.0.1).
+Il registro viene salvato anche nel log delle sessioni.	Žurnāls tiek saglabāts arī sesijas žurnālā.
+Il registro è il file registro.adi nella cartella dei dati del programma.	Žurnāls ir fails registro.adi programmas datu mapē.
+Il ROS ha raggiunto 	SWR sasniedza 
+il router del server non accetta altre porte	servera maršrutētājs nepieņem vairāk portu
+Il router di questo PC non risponde con UPnP, quindi le porte non sono state aperte.	Šī datora maršrutētājs neatbild uz UPnP, tāpēc porti netika atvērti.
+il router di questo PC non risponde con UPnP: uso porte del PC, che funzionano solo con DMZ o inoltro manuale. Per inoltrarle a mano scegli due porte fisse in Impostazioni › PORTE APERTE SUL ROUTER	šī datora maršrutētājs neatbild uz UPnP: izmantoju datora portus, kas darbojas tikai ar DMZ vai manuālu pārsūtīšanu. Lai tos pārsūtītu manuāli, izvēlies divus fiksētus portus sadaļā Iestatījumi › MARŠRUTĒTĀJĀ ATVĒRTIE PORTI
+Il router ha accettato le porte con UPnP, ma da internet non si entra	Maršrutētājs pieņēma portus ar UPnP, bet no interneta nevar ienākt
+il router non ha aperto la nuova porta audio (	maršrutētājs neatvēra jauno audio portu (
+il router non ha aperto porte raggiungibili da internet (	maršrutētājs neatvēra nevienu no interneta sasniedzamu portu (
+il router non può aprire la porta (in uso o politica)	maršrutētājs nevar atvērt portu (lietošanā vai politika)
+il router non risponde a PCP	maršrutētājs neatbild uz PCP
+il router non risponde con UPnP (	maršrutētājs neatbild uz UPnP (
+il router non risponde più a UPnP: ricomincio la ricerca	maršrutētājs vairs neatbild uz UPnP: sāku meklēšanu no jauna
+il router rifiuta le porte con 	maršrutētājs atsaka portus ar 
+Il router risponde con 	Maršrutētājs atbild ar 
+il server	serveris
+Il server ha tolto il PTT	Serveris atlaida PTT
+Il server le usa al posto delle porte automatiche, che cambiano a ogni avvio.	Serveris tos izmanto automātisko portu vietā, kas mainās katrā palaišanā.
+Il server sta preparando l'accesso: riprova tra qualche secondo.	Serveris sagatavo piekļuvi: mēģini vēlreiz pēc dažām sekundēm.
+il server ti ha impostato in solo ascolto	serveris tevi ielika tikai klausīšanās režīmā
+Il server userà porte locali: vanno bene dalla stessa rete locale, oppure da fuori con una DMZ o un inoltro manuale sul router.\n\n	Serveris izmantos lokālos portus: tie darbojas no tā paša lokālā tīkla vai no ārpuses ar DMZ vai manuālu pārsūtīšanu maršrutētājā.\n\n
+il server è dietro CGNAT o un firewall e il router di questo PC non apre porte con UPnP	serveris ir aiz CGNAT vai ugunsmūra, un šī datora maršrutētājs neatver portus ar UPnP
+il server è dietro CGNAT o un firewall e nemmeno le porte di questo PC sono raggiungibili da internet (anche qui CGNAT o firewall)	serveris ir aiz CGNAT vai ugunsmūra, un arī šī datora porti nav sasniedzami no interneta (arī šeit CGNAT vai ugunsmūris)
+Il server è occupato: è collegato 	Serveris aizņemts, operators savienots: 
+Il tuo operatore sembra usare il CGNAT: il server potrebbe non essere raggiungibile da internet.	Šķiet, ka tavs pakalpojumu sniedzējs izmanto CGNAT: serveris var nebūt sasniedzams no interneta.
+Impossibile aprire l'ingresso audio	Nevar atvērt audio ieeju
+Impossibile aprire l'uscita audio	Nevar atvērt audio izeju
+Imposta	Iestatīt
+Impostazioni	Iestatījumi
+Impronta dell'abbinamento	Sapārošanas pirkstu nospiedums
+in ascolto su HTTPS porta 	klausās HTTPS portā 
+in ascolto su ws://127.0.0.1:	klausās ws://127.0.0.1:
+In attesa dei dati del panadapter…	Gaidu panadaptera datus…
+In attesa del client	Gaidu klientu
+In attesa del client…	Gaidu klientu…
+In attesa dell'abbinamento	Gaidu sapārošanu
+In avvio…	Palaižas…
+In questo PC	Šajā datorā
+In SSB gli stessi tasti tornano messaggi WAV	SSB režīmā tie paši taustiņi atkal kļūst par WAV ziņojumiem
+In SSB, AM e FM toglie il fruscio tra un intervento e l'altro: apre solo quando sente una voce, non con portanti o scariche.	SSB, AM un FM noņem šņākoņu starp divām pārraidēm: atveras tikai, kad dzird balsi, nevis uz nesējiem vai troksni.
+IN TRASMISSIONE	RAIDĪŠANA
+In trasmissione da 	Raida kopš 
+In trasmissione non cambio 	Raidīšanas laikā es nemainu 
+Indirizzo	Adrese
+indirizzo annunciato dalla radio	stacijas paziņotā adrese
+Indirizzo del programma della radio (TCI)	Stacijas programmas adrese (TCI)
+indirizzo dell'IC-7300	IC-7300 adrese
+indirizzo dell'IC-7300MK2	IC-7300MK2 adrese
+Indirizzo della radio	Stacijas adrese
+indirizzo di fabbrica	rūpnīcas adrese
+indirizzo pubblico	publiskā adrese
+Informazioni e licenze	Par programmu un licences
+Ingresso del PTT	PTT ieeja
+Ingresso del tasto CW	CW taustiņa ieeja
+ingresso seriale	seriālā ieeja
+Ingresso: audio RX della radio (va al client)	Ieeja: stacijas RX audio (iet uz klientu)
+Inserisci il nominativo.	Ievadi izsaukuma signālu.
+installato come Flatpak: per aggiornarlo scarica il file .flatpak nuovo dalla pagina delle versioni e installalo con «flatpak install --user ./IP-TRX-CTRL-…flatpak» (o aprilo con un doppio clic)	instalēts kā Flatpak: lai atjauninātu, lejupielādē jauno .flatpak failu no versiju lapas un instalē to ar «flatpak install --user ./IP-TRX-CTRL-…flatpak» (vai atver ar dubultklikšķi)
+installato con il gestore dei pacchetti del sistema: per aggiornarlo installa il pacchetto nuovo allo stesso modo	instalēts ar sistēmas pakotņu pārvaldnieku: lai atjauninātu, instalē jauno pakotni tādā pašā veidā
+installato con il pacchetto di Slackware: per aggiornarlo scarica il .txz nuovo e installalo da root con «upgradepkg ip-trx-ctrl-…txz»	instalēts ar Slackware pakotni: lai atjauninātu, lejupielādē jauno .txz un instalē to kā root ar «upgradepkg ip-trx-ctrl-…txz»
+Installazione di IP-TRX-CTRL 	IP-TRX-CTRL instalēšana 
+Intensità	Intensitāte
+Intensità cascata	Ūdenskrituma intensitāte
+Interrotto	Pārtraukts
+Inverti ruoli	Apmainīt lomas
+Invia	Nosūtīt
+Invio ai programmi di log spento: si accende in Impostazioni › REGISTRO DEI QSO.	Sūtīšana uz žurnālu programmām ir izslēgta: ieslēdz to sadaļā Iestatījumi › QSO ŽURNĀLS.
+Invio CW (testo delle macro dal client)	CW sūtīšana (makro teksts no klienta)
+IP pubblico non verificabile dai servizi esterni	Publisko IP nevar pārbaudīt ar ārējiem pakalpojumiem
+IP pubblico visto da internet: 	Publisko IP nevar pārbaudīt ar ārējiem pakalpojumiem 
+IP server	Publiskā IP, kā redzama no interneta:
+IP-TRX-CTRL abbinamento	IP-TRX-CTRL sapārošana
+IP-TRX-CTRL abbinamento client	IP-TRX-CTRL klienta sapārošana
+IP-TRX-CTRL azzurra	IP-TRX-CTRL gaiši zils
+IP-TRX-CTRL pagina web	IP-TRX-CTRL tīmekļa lapa
+IP-TRX-CTRL · prima configurazione	IP-TRX-CTRL · pirmā iestatīšana
+IP-TRX-CTRL · protezione ROS	IP-TRX-CTRL · SWR aizsardzība
+IP-TRX-CTRL · versioni	IP-TRX-CTRL · versijas
+IP-TRX-CTRL – GUIDA RAPIDA	IP-TRX-CTRL – ĪSA ROKASGRĀMATA
+IP-TRX-CTRL.app è in una cartella in cui non puoi scrivere (o è ancora dentro il .dmg): spostalo in Applicazioni	IP-TRX-CTRL.app atrodas mapē, kurā nevari rakstīt (vai joprojām .dmg failā): pārvieto to uz Lietotnes
+IPv4 sì (	IPv4 jā (
+IPv6 solo locale (	IPv6 tikai lokāli (
+IPv6 sì (	IPv6 jā (
+Jitter buffer (pre-riempimento): 	Trīces buferis (iepriekšēja aizpilde): 
+KEYER (solo client)\nSSB: F1..F8 trasmettono messaggi WAV (pulsante «File WAV…»). Filtro, compressore e volume come in WavPTT.\nCW: F1..F8 trasmettono testi in CW con il keyer interno della radio (pulsante «Macro…»).\nVariabili: {MYCALL} {CALL} {NR} {RST}. Ctrl+Alt+F1..F8 funzionano anche da altri programmi. Esc interrompe.	MANIPULATORS (tikai klients)\nSSB: F1..F8 sūta WAV ziņojumus (poga «WAV faili…»). Filtrs, kompresors un skaļums kā WavPTT.\nCW: F1..F8 sūta CW tekstus ar stacijas iebūvēto manipulatoru (poga «Makro…»).\nMainīgie: {MYCALL} {CALL} {NR} {RST}. Ctrl+Alt+F1..F8 darbojas arī no citām programmām. Esc pārtrauc.
+keyer della radio via CAT	stacijas manipulators caur CAT
+l'altro PC chiede di tornare a TCP	otrs dators lūdz atgriezties pie TCP
+L'altro PC ha una versione più vecchia	Otram datoram ir vecāka versija
+l'altro PC riceve su UDP	otrs dators uztver UDP
+l'operatore si è scollegato: il primo che si ricollega trasmette	operators atvienojās: raida tas, kurš pirmais pievienojas atkal
+l'UPnP l'ha dato un altro apparecchio della rete (	UPnP nāca no citas ierīces tīklā (
+la cartella del programma (	programmas mape (
+La chiave del server «	Servera atslēga «
+la frequenza del VFO B	VFO B frekvence
+la porta CW coincide con quella del CAT (aperta da rigctld): il CW viene inviato via CAT; scegli la seconda porta seriale della radio o un adattatore	CW ports ir tas pats, kas CAT ports (atvēris rigctld): CW tiek sūtīts caur CAT; izvēlies stacijas otru seriālo portu vai adapteri
+la radio accetta il collegamento, accesso in corso…	stacija pieņem savienojumu, piesakās…
+la radio concede CI-V e audio, apertura dei flussi…	stacija piešķir CI-V un audio, atveru plūsmas…
+la radio ha chiuso i flussi di CI-V e audio	stacija aizvēra CI-V un audio plūsmas
+la radio ha chiuso il collegamento	stacija aizvēra savienojumu
+la radio ha chiuso la sessione: mi ricollego	stacija aizvēra sesiju: savienojos vēlreiz
+la radio ha rifiutato il rinnovo dell'accesso: mi ricollego	stacija atteica atkārtotu pieteikšanos: savienojos vēlreiz
+la radio ha tolto CI-V e audio (un altro programma?): mi ricollego	stacija atsauca CI-V un audio (cita programma?): savienojos vēlreiz
+La radio non accetta testo CW via CAT (send_morse)	Stacija nepieņem CW tekstu caur CAT (send_morse)
+La radio non risponde su nessuna porta: controlla cavo, alimentazione e impostazioni CI-V/CAT.	Stacija neatbild nevienā portā: pārbaudi kabeli, barošanu un CI-V/CAT iestatījumus.
+la radio rifiuta il collegamento: un altro programma (ARCP-890, wfview…) è già collegato, o KNS è spento nel menu	stacija atsaka savienojumu: cita programma (ARCP-890, wfview…) jau ir savienota, vai KNS izvēlnē izslēgts
+la radio risponde ma non dà l'identificativo	stacija atbild, bet nepaziņo ID
+la radio risponde, accesso in corso…	stacija atbild, piesakās…
+la radio risponde, identificativo 	stacija atbild, ID 
+La radio è collegata in rete (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705…; Kenwood TS-890S): niente cavi USB al PC	Stacija ir pievienota tīklam (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705…; Kenwood TS-890S): nav USB kabeļu uz datoru
+la radio è in uso da 	staciju izmanto 
+La rete di Windows è impostata come «Pubblica»: Windows blocca le risposte del router. Impostazioni › Rete e Internet › proprietà della rete › scegli «Privata», poi riavvia il programma.	Windows tīkls iestatīts kā «Publisks»: Windows bloķē maršrutētāja atbildes. Iestatījumi › Tīkls un internets › tīkla rekvizīti › izvēlies «Privāts», tad restartē programmu.
+LAN Icom	Icom LAN
+Larghezza	Platums
+Lascia bloccata	Atstāt bloķētu
+Latenza	Aizture
+Le impostazioni valgono sul server (è lui che misura il ROS e blocca la trasmissione): vengono mandate al server al salvataggio.	Iestatījumi darbojas serverī (tas mēra SWR un bloķē raidīšanu): saglabājot tie tiek nosūtīti serverim.
+Le impostazioni valgono sul server. Per cambiarle da qui collega il client a un server 0.2.4 o successivo con la radio in funzione.	Iestatījumi darbojas serverī. Lai tos mainītu no šejienes, savieno klientu ar serveri 0.2.4 vai jaunāku ar ieslēgtu staciju.
+Le memorie del server le cambia solo un client che può trasmettere (	Servera atmiņas var mainīt tikai klients, kuram atļauts raidīt (
+Le parti nuove si possono nascondere per tenere la finestra più piccola.	Jaunās daļas var paslēpt, lai logs būtu mazāks.
+Leggi dalla radio	Nolasīt no stacijas
+Leggo l'elenco delle radio da Hamlib…	Nolasu staciju sarakstu no Hamlib…
+libX11 non disponibile: 	libX11 nav pieejams: 
+Linux / Raspberry: il programma crea da solo due cavi (IP-TRX-CTRL RX e TX) con pactl.	Linux / Raspberry: programma pati izveido divus kabeļus (IP-TRX-CTRL RX un TX) ar pactl.
+Livello	Līmenis
+Livello audio ricevuto dal client	No klienta saņemtais audio līmenis
+Livello audio ricevuto dal server	No servera saņemtais audio līmenis
+Livello audio ricevuto dalla radio	No stacijas saņemtais audio līmenis
+Livello Hamlib per il guadagno TX (es. MICGAIN)	TX pastiprinājuma Hamlib līmenis (piem., MICGAIN)
+lo split	split
+Locatore	Lokators
+Macro CW (F1 – F8)	CW makro (F1 – F8)
+Manda ogni QSO ai programmi di log con il protocollo UDP di WSJT-X (GridTracker, JTAlert, Log4OM, N1MM…)	Sūtīt katru QSO žurnālu programmām ar WSJT-X UDP protokolu (GridTracker, JTAlert, Log4OM, N1MM…)
+manipolatore CW	CW taustiņš
+Manipolatore iambico, modo A	Jambiskais taustiņš, režīms A
+Manipolatore iambico, modo B	Jambiskais taustiņš, režīms B
+Memorie	Atmiņas
+Memorie (di questo PC e del server)	Atmiņas (šī datora un servera)
+Memorie WAV (F1 – F8)	WAV atmiņas (F1 – F8)
+messaggio di controllo 	vadības ziņojums 
+metodo non permesso	metode nav atļauta
+Metodo PTT e CW	PTT un CW metode
+Metti mute	Apklusināt
+Mi scollego da «	Atvienojos no «
+Microfono (verso la radio)	Mikrofons (uz staciju)
+Microfono non disponibile (permesso negato?)	Mikrofons nav pieejams (piekļuve liegta?)
+MIDI non disponibile sul Mac: usa il modo tastiera. 	MIDI nav pieejams Mac datorā: izmanto tastatūras režīmu. 
+minuti	minūtes
+Mio IP	Mana IP
+Mio IP (client)	Mana IP (klients)
+Mio nominativo	Mans izsaukuma signāls
+Modello (Hamlib)	Modelis (Hamlib)
+modello e indirizzo dell'IC-7300	IC-7300 modelis un adrese
+modo	režīms
+MODO CW\nCascata 0-2000 Hz e decodificatore sul pitch (200-1000 Hz, letto dalla radio). Clic su un segnale nella fascia\ndel pitch per spostare il pitch; clic fuori dalla fascia per aprire una finestra di decodifica in più.\nDecodifica (dalla 0.3.9): «DeepCW (rete neurale)» o «Classico». DeepCW è la rete di deepcw-engine (e04, MIT)\nriscritta in C#: ascolta 25 Hz attorno al segnale e legge anche segnali sotto il rumore; il testo esce con 2-3\nsecondi di ritardo, quando è sicuro. La «Larghezza» diventa il campo in cui la sintonia fine automatica\ncerca il segnale (±25-100 Hz). Il Classico usa soglia e velocità RX come prima.	CW REŽĪMS\nŪdenskritums 0-2000 Hz un dekoderis uz toņa (200-1000 Hz, nolasīts no stacijas). Noklikšķini uz signāla toņa\njoslā, lai pārvietotu toni; noklikšķini ārpus joslas, lai atvērtu papildu dekodēšanas logu.\nDekodēšana (kopš 0.3.9): «DeepCW (neironu tīkls)» vai «Klasisks». DeepCW ir deepcw-engine tīkls (e04, MIT)\npārrakstīts C#: tas klausās 25 Hz ap signālu un lasa arī signālus zem trokšņa; teksts pienāk 2-3\nsekundes vēlāk, kad tas ir drošs. «Platums» kļūst par zonu, kurā automātiskā precīzā skaņošana\nmeklē signālu (±25-100 Hz). Klasisks izmanto slieksni un RX ātrumu kā iepriekš.
+MODO CW: FILTRO E CASCATA\nEntrando in CW il programma chiede alla radio il filtro largo (3000 Hz di serie, scelta 1200-3600 Hz) così la\ncascata mostra tutta la banda 0-2000 Hz; togli «Filtro largo» per tornare al filtro stretto. Il cursore\n«Intensità» abbassa il colore del rumore e fa risaltare i segnali; dalla 0.3.9, come in SkyRoof di VE3NEA, ci\nsono anche «Contrasto» e «Colori» (le tavolozze di SkyRoof, valide anche per il panadapter), ogni riga è riferita\nal suo rumore e i segnali stretti non spariscono quando la cascata è bassa. Dalla 0.2.5 la cascata scorre 3 volte più\nveloce (una colonna ogni 21 ms circa, circa 14 secondi visibili). A destra lo scostamento dal pitch (000 sul\npitch), a sinistra la QRG reale dei segnali; col mouse sulla cascata si legge la QRG precisa del punto.	CW REŽĪMS: FILTRS UN ŪDENSKRITUMS\nPārslēdzoties uz CW, programma lūdz stacijai plato filtru (noklusējums 3000 Hz, izvēle 1200-3600 Hz), lai\nūdenskritums rādītu visu joslu 0-2000 Hz; noņem atzīmi «Plats filtrs», lai atgrieztos pie šaurā filtra. Slīdnis\n«Intensitāte» pazemina trokšņa krāsu un izceļ signālus; kopš 0.3.9 ir, kā VE3NEA SkyRoof,\narī «Kontrasts» un «Krāsas» (SkyRoof paletes, darbojas arī panadapterim), katra rinda redzama attiecībā\npret savu troksni, un šauri signāli nepazūd, kad ūdenskritums ir zems. Kopš 0.2.5 ūdenskritums ritinās 3 reizes\nātrāk (kolonna apmēram ik pēc 21 ms, redzamas apmēram 14 sekundes). Pa labi novirze no toņa (000 uz\ntoņa), pa kreisi signālu reālā frekvence; ar peli uz ūdenskrituma nolasa punkta precīzu frekvenci.
+Mute / inibizione: 	Apklusināšana / bloķēšana: 
+Mute / inibizione: —	Apklusināšana / bloķēšana: —
+Mute dell'ingresso audio del server tolto in automatico.	Servera audio ieejas apklusināšana noņemta automātiski.
+Mute dell'uscita audio del server tolto in automatico.	Servera audio izejas apklusināšana noņemta automātiski.
+Nel menu della radio: Set › Network › Network Control ON, e un utente in Network User1 (nome e password, al massimo 16 caratteri; IC-705: anche Wi-Fi o rete LAN attiva e collegata). Il programma parla con la radio come RS-BA1, wfview e Hamlib: tre porte UDP (controllo 50001, poi CI-V e audio sulle porte che la radio assegna), audio LPCM 16 bit a 48 kHz ricampionato a 8 kHz. Radio previste: IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705, IC-905. Lascia il modello su «Automatico»: il programma riconosce da solo la radio (dal nome con cui si presenta in rete e dall'identificativo che dà al comando CI-V 19 00) e trova l'indirizzo CI-V che risponde, anche se cambiato nel menu. Kenwood TS-890S: menu KNS acceso con un utente (fino a 32 caratteri), porta 60000; il programma accede con KNS (CAT su TCP 60000, audio VoIP RTP a 16 kHz su UDP 60001) e nel menu della radio l'ingresso audio di trasmissione va messo su LAN. Da fuori casa: VPN (Tailscale, WireGuard) verso la rete della radio, oppure le porte aperte sul router (Icom UDP 50001-50003, Kenwood TCP 60000 e UDP 60001).	Stacijas izvēlnē: Set › Network › Network Control ON un lietotājs laukā Network User1 (vārds un parole, ne vairāk kā 16 rakstzīmes; IC-705: arī Wi-Fi vai LAN aktīvs un savienots). Programma sazinās ar staciju kā RS-BA1, wfview un Hamlib: trīs UDP porti (vadība 50001, tad CI-V un audio stacijas piešķirtajos portos), LPCM audio 16 biti 48 kHz pārdiskretizēts uz 8 kHz. Atbalstītās stacijas: IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705, IC-905. Atstāj modeli «Automātiski»: programma pati atpazīst staciju (pēc nosaukuma, ko tā rāda tīklā, un ID, ko tā sniedz uz CI-V komandu 19 00) un atrod atbildošo CI-V adresi, arī ja tā izvēlnē mainīta. Kenwood TS-890S: KNS izvēlne ieslēgta ar lietotāju (līdz 32 rakstzīmēm), ports 60000; programma piesakās ar KNS (CAT TCP 60000, VoIP audio RTP 16 kHz UDP 60001), un stacijas izvēlnē raidīšanas audio ieejai jābūt iestatītai uz LAN. Ārpus mājām: VPN (Tailscale, WireGuard) uz stacijas tīklu vai porti atvērti maršrutētājā (Icom UDP 50001-50003, Kenwood TCP 60000 un UDP 60001).
+Nel programma digitale scegli la radio «TCI Client» (JTDX: Impostazioni › Radio › TCI) con indirizzo 127.0.0.1 e questa porta (di serie 40001): frequenza, modo, split e PTT passano alla radio, l'audio ricevuto arriva al programma e quello che trasmette va alla radio, come per una radio SDR con TCI. Il server ascolta solo su questo PC. Stato: 	Digitālajā programmā izvēlies staciju «TCI Client» (JTDX: Settings › Radio › TCI) ar adresi 127.0.0.1 un šo portu (noklusējums 40001): frekvence, režīms, split un PTT iet uz staciju, uztvertais audio nāk programmā, un tas, ko programma raida, iet uz staciju, kā SDR stacijai ar TCI. Serveris klausās tikai šajā datorā. Stāvoklis: 
+Nero	Melns
+nero	melns
+nessun abbinamento	nav sapārošanas
+nessun altro router UPnP: non uso l'apparecchio 	nav cita UPnP maršrutētāja: ierīci neizmantoju 
+nessun broker	nav brokera
+Nessun cavo trovato: installa BlackHole 2ch (brew install blackhole-2ch) e riavvia il programma.	Kabelis nav atrasts: instalē BlackHole 2ch (brew install blackhole-2ch) un restartē programmu.
+Nessun cavo trovato: installa VB-CABLE (lo propone l'installatore) e riavvia il PC.	Kabelis nav atrasts: instalē VB-CABLE (instalētājs to piedāvā) un restartē datoru.
+Nessun client abbinato.	Nav sapārotu klientu.
+Nessun dispositivo MIDI trovato. 	MIDI ierīce nav atrasta. 
+Nessun filtro	Nav filtra
+nessun filtro: escono anche le porte alte	nav filtra: iziet arī augstie porti
+nessun indirizzo del server sul broker	brokerī nav servera adreses
+nessun indirizzo IPv6 pubblico su questo PC	šim datoram nav publiskas IPv6 adreses
+nessun pacchetto UDP da 4 s	4 s nav UDP paketes
+nessun server abbinato	nav sapārota servera
+Nessun server abbinato.	Nav sapārota servera.
+Nessun server ha risposto a questo codice fisso (cifre sbagliate, codice fisso disattivato o cambiato, server spento).	Neviens serveris neatbildēja uz šo fiksēto kodu (nepareizi cipari, fiksētais kods izslēgts vai mainīts, serveris izslēgts).
+Nessun server ha risposto a questo numero (cifre sbagliate, numero scaduto o broker MQTT irraggiungibili).	Neviens serveris neatbildēja uz šo numuru (nepareizi cipari, numura derīgums beidzies vai MQTT brokeri nav sasniedzami).
+nessuna memoria	nav atmiņu
+Nessuna porta aperta sul router: aspetto le porte del client	Maršrutētājā nav atvērta porta: gaidu klienta portus
+Nessuna porta apribile	Nevienu portu nevar atvērt
+nessuna porta per il CW: il CW viene inviato via CAT	nav porta CW: CW tiek sūtīts caur CAT
+Nessuna porta è apribile: io mi spengo perché non riesco a funzionare.	Nevienu portu nevar atvērt: izslēdzos, jo nevaru darboties.
+nessuna porta è risultata raggiungibile da internet su nessuno dei due lati	neviens ports nevienā pusē neizrādījās sasniedzams no interneta
+nessuna risorsa libera	nav brīvu resursu
+nessuna risposta	nav atbildes
+nessuna risposta (i pacchetti vengono scartati: firewall, router senza inoltro o CGNAT)	nav atbildes (paketes tiek izmestas: ugunsmūris, maršrutētājs bez pārsūtīšanas vai CGNAT)
+Niente cambi di frequenza, modo, filtro e split durante la trasmissione	Raidīšanas laikā nemaina frekvenci, režīmu, filtru un split
+Nome	Vārds
+nome del client	klienta nosaukums
+nome del server	servera nosaukums
+Nome sul tasto	Pogas nosaukums
+nome utente (da 1 a 32 caratteri) e password (al massimo 32) dell'utente KNS della radio	stacijas KNS lietotāja lietotājvārds (1 līdz 32 rakstzīmes) un parole (ne vairāk kā 32)
+Nome utente e password della radio: al massimo 	Stacijas lietotājvārds un parole: ne vairāk kā 
+nome utente e password della radio: al massimo 16 caratteri (come nel menu Network User della radio)	stacijas lietotājvārds un parole: ne vairāk kā 16 rakstzīmes (kā stacijas izvēlnē Network User)
+nome utente o password della radio sbagliati	nepareizs stacijas lietotājvārds vai parole
+nome utente o password KNS sbagliati (provati amministratore e utente): controlla il menu KNS della radio	nepareizs KNS lietotājvārds vai parole (izmēģināti administrators un lietotājs): pārbaudi stacijas KNS izvēlni
+Nominativo	Izsaukuma signāls
+nominativo	izsaukuma signāls
+non autorizzato (PCP disattivato o vietato per questo PC nel router)	nav atļauts (PCP maršrutētājā izslēgts vai aizliegts šim datoram)
+non avviata: 	netika palaists: 
+Non c'è ancora un abbinamento da esportare.	Vēl nav sapārošanas, ko eksportēt.
+Non collegato al server	Nav savienots ar serveri
+non configurata	nav konfigurēts
+non disponibile su Windows 32 bit	nav pieejams 32 bitu Windows
+Non disponibile su Windows 32 bit.	Nav pieejams 32 bitu Windows.
+non disponibile: 	nav pieejams: 
+Non disponibili nella versione per Windows 32 bit.	Nav pieejami 32 bitu Windows versijā.
+non il router che porta a internet: le porte aperte lì non arrivano da fuori.\nAttiva l'UPnP sul router principale (di solito 192.168.1.1 o 192.168.0.1) e, se puoi, spegnilo sull'altro apparecchio. Oppure scegli due porte in Impostazioni › PORTE APERTE SUL ROUTER e inoltrale a mano verso questo PC.	nevis interneta maršrutētājs: tur atvērtie porti neielaiž no ārpuses.\nIeslēdz UPnP galvenajā maršrutētājā (parasti 192.168.1.1 vai 192.168.0.1) un, ja iespējams, izslēdz to otrā ierīcē. Vai izvēlies divus portus sadaļā Iestatījumi › MARŠRUTĒTĀJĀ ATVĒRTIE PORTI un pārsūti tos manuāli uz šo datoru.
+NON raggiungibile	NAV sasniedzams
+Non riesco a preparare l'abbinamento: il motivo è nell'ultima riga del registro qui sotto. Poi premi Riprova.	Nevaru sagatavot sapārošanu: iemesls ir zemāk žurnāla pēdējā rindā. Pēc tam nospied Mēģināt vēlreiz.
+Non riesco a salvare: 	Nevar saglabāt: 
+Non riesco a salvarla: 	Nevar to saglabāt: 
+Non riesco a salvarlo: 	Nevar to saglabāt: 
+Non riesco a scrivere il registro: 	Nevar ierakstīt žurnālā: 
+non risponde	neatbild
+non sono compatibili. Aggiorna tutti e due i PC alla stessa versione.	nav saderīgas. Atjaunini abus datorus uz to pašu versiju.
+non verificabile	nav pārbaudāms
+non verificabile (portquiz.net non risponde)	nav pārbaudāms (portquiz.net neatbild)
+non verificabile (servizi esterni non disponibili): la considero buona	nav pārbaudāms (ārējie pakalpojumi nav pieejami): uzskatu to par derīgu
+Notch automatico (ANF)	Automātiskais notch (ANF)
+Notch automatico (Hamlib ANF)	Automātiskais notch (Hamlib ANF)
+Note	Piezīmes
+Note (	Piezīmes (
+Notte	Nakts
+notte	nakts
+NOVITÀ DELLA 0.3.9\n- Decodifica CW con la rete neurale DeepCW (scheda CW › «Decodifica»), cascata in stile SkyRoof con «Contrasto»\n  e «Colori»: vedi MODO CW più sotto.\n- Meno RAM: l'eseguibile non è più compresso (26-40 MB in meno mentre il programma è aperto).\n- Ricerca del router (UPnP): il programma chiede prima al router se risponde e solo dopo usa Open.NAT; prima\n  la ricerca poteva occupare fino a tre core per 30 secondi ogni minuto e mezzo.\n- Linux: niente giri a vuoto se la scheda audio USB si stacca.	JAUNUMI 0.3.9\n- CW dekodēšana ar neironu tīklu DeepCW (cilne CW › «Dekodēšana»), SkyRoof stila ūdenskritums ar «Kontrastu»\n  un «Krāsām»: skat. zemāk CW REŽĪMS.\n- Mazāk RAM: programmas fails vairs nav saspiests (par 26-40 MB mazāk, kamēr programma ir atvērta).\n- Maršrutētāja meklēšana (UPnP): programma vispirms jautā, vai maršrutētājs atbild, un tikai tad izmanto Open.NAT; agrāk\n  meklēšana varēja noslogot līdz trim kodoliem 30 sekundes ik pēc pusotras minūtes.\n- Linux: nav tukšu ciklu, ja USB skaņas karte tiek atvienota.
+NOVITÀ DELLA 0.4.0\n- .NET 10: .NET 8 non riceve più correzioni di sicurezza dal 10 novembre 2026 (Windows 7 resta su .NET 6).\n- Aggiornamenti firmati: l'aggiornamento automatico installa solo versioni firmate dall'autore (SHA256SUMS\n  firmato); un file sostituito su GitHub o una versione senza firma non si installano da soli.\n- Flatpak per Linux (x86_64 e ARM64) con Hamlib e i cavi audio virtuali; Homebrew sui Mac; winget su Windows.\n- Audio Opus con meno memoria temporanea (Concentus 2.2).	JAUNUMI 0.4.0\n- .NET 10: .NET 8 kopš 2026. gada 10. novembra nesaņem drošības labojumus (Windows 7 paliek uz .NET 6).\n- Parakstīti atjauninājumi: automātiskā atjaunināšana instalē tikai autora parakstītas versijas (parakstīts\n  SHA256SUMS); GitHub nomainīts fails vai versija bez paraksta netiek instalēta automātiski.\n- Flatpak Linux (x86_64 un ARM64) ar Hamlib un virtuālajiem audio kabeļiem; Homebrew Mac; winget Windows.\n- Opus audio ar mazāku pagaidu atmiņu (Concentus 2.2).
+NR neurale	Neironu NR
+NR neurale spento: 	Neironu NR izslēgts: 
+Numero	Numurs
+Numero di abbinamento (10 cifre) mostrato dal server, o codice fisso del server (12 cifre)	Servera rādītais sapārošanas numurs (10 cipari) vai servera fiksētais kods (12 cipari)
+Numero di abbinamento da dettare al client (10 minuti, una sola volta)	Sapārošanas numurs, ko nolasīt klientam (10 minūtes, tikai vienreiz)
+Numero non valido: servono 	Nederīgs numurs: vajag 
+numero temporaneo	pagaidu numurs
+nuova	jauns
+Nuova QRG (Hz)	Jaunā frekvence (Hz)
+Ogni QSO va anche a 	Katrs QSO iet arī uz 
+Operatore alla radio (	Operators pie stacijas (
+pacat/parec non disponibili: 	pacat/parec nav pieejami: 
+Pacchetti persi	Zaudētās paketes
+PACCHETTO	PAKETE
+pactl non disponibile (installa pulseaudio-utils o pipewire-pulse)	pactl nav pieejams (instalē pulseaudio-utils vai pipewire-pulse)
+pagina non trovata	lapa nav atrasta
+pagina web	tīmekļa lapa
+pagina web da 	tīmekļa lapa no 
+Panadapter dallo scopio della radio (comandi CI-V 27 10 e 27 11 sul flusso di rete)	Panadapteris no stacijas ekrāna (CI-V komandas 27 10 un 27 11 caur tīkla plūsmu)
+PANADAPTER DELLA RADIO	STACIJAS PANADAPTERIS
+PANADAPTER DELLA RADIO (dalla 0.3.0)\nLo spettro della radio, a scelta: sul server Impostazioni › Panadapter (spento all'installazione), su ogni PC\nImpostazioni › Finestra principale. SDR con CAT via TCI: flusso IQ, niente altro da impostare. Icom con scopio:\nuna porta CI-V che Hamlib non usa (per esempio la seconda porta USB impostata come CI-V), velocità e indirizzo\nCI-V della radio. Clic sullo spettro = sintonia lì, rotella = un passo. Funzione nuova: se resta in attesa dei\ndati, la riga di stato e sessioni.log (righe PANADAPTER) dicono cosa manca.\nFonti: Icom CI-V Reference Guide IC-9700 e IC-7300MK2 (comandi 27 00, 27 10, 27 11)\n  https://www.icomfrance.com/uploads/files/produit/not-IC-9700_ENG_CI-V_1-en.pdf\n  https://icomuk.co.uk/files/icom/PDF/productAdditionalFile/IC-7300MK2_ENG_CI-V_0.pdf\n  Libreria TCI github.com/ftl/tci (iq_start, iq_samplerate, dds, rx_nr_enable, rx_nb_enable, rx_anf_enable, sql_enable)\n  https://pkg.go.dev/github.com/ftl/tci/client\n  Manuale di rigctl (funzioni NR, NB, ANF, COMP; livelli ATT, PREAMP, AGC, SQL, ALC)\n  https://hamlib.sourceforge.net/html/rigctl.1.html	STACIJAS PANADAPTERIS (kopš 0.3.0)\nStacijas spektrs, pēc izvēles: serverī Iestatījumi › Panadapteris (instalējot izslēgts), katrā datorā\nIestatījumi › Galvenais logs. SDR ar CAT caur TCI: IQ plūsma, nekas cits nav jāiestata. Icom ar ekrānu:\nCI-V ports, ko Hamlib neizmanto (piemēram, otrs USB ports, iestatīts kā CI-V), stacijas ātrums un CI-V\nadrese. Klikšķis uz spektra = noskaņot tur, ritenis = viens solis. Jaunums: ja tas turpina gaidīt\ndatus, stāvokļa rinda un sessioni.log (rindas PANADAPTER) pasaka, kas trūkst.\nAvoti: Icom CI-V Reference Guide IC-9700 un IC-7300MK2 (komandas 27 00, 27 10, 27 11)\n  https://www.icomfrance.com/uploads/files/produit/not-IC-9700_ENG_CI-V_1-en.pdf\n  https://icomuk.co.uk/files/icom/PDF/productAdditionalFile/IC-7300MK2_ENG_CI-V_0.pdf\n  TCI bibliotēka github.com/ftl/tci (iq_start, iq_samplerate, dds, rx_nr_enable, rx_nb_enable, rx_anf_enable, sql_enable)\n  https://pkg.go.dev/github.com/ftl/tci/client\n  rigctl rokasgrāmata (funkcijas NR, NB, ANF, COMP; līmeņi ATT, PREAMP, AGC, SQL, ALC)\n  https://hamlib.sourceforge.net/html/rigctl.1.html
+Panadapter della radio (se il server lo fornisce)	Stacijas panadapteris (ja serveris to piedāvā)
+PANADAPTER DELLA RADIO (SERVER)	STACIJAS PANADAPTERIS (SERVERIS)
+Panadapter della radio per i client e per questa finestra	Stacijas panadapteris klientiem un šim logam
+Passo di sintonia	Skaņošanas solis
+PEDALE PTT E TASTO CW (CLIENT)	PTT PEDĀLIS UN CW TAUSTIŅŠ (KLIENTS)
+PEDALE PTT E TASTO CW (client)\nImpostazioni › «Pedale PTT e tasto CW». Collega un pedale tra RTS e CTS e un tasto verticale tra DTR e DSR di una\nporta seriale (anche adattatore USB): il programma alza RTS e DTR e legge CTS/DSR/DCD ogni millisecondo.\nIl tasto viene ripetuto sul server con un ritardo fisso (250 ms di serie) che assorbe i ritardi di internet.\nVa bene anche la porta virtuale di un altro programma: su Windows una coppia com0com (RTS→CTS, DTR→DSR).	PTT PEDĀLIS UN CW TAUSTIŅŠ (klients)\nIestatījumi › «PTT pedālis un CW taustiņš». Pievieno pedāli starp RTS un CTS un taisnu taustiņu starp DTR un DSR\nseriālajā portā (arī USB adapterī): programma iestata RTS un DTR un nolasa CTS/DSR/DCD katru milisekundi.\nManipulācija tiek atkārtota serverī ar fiksētu aizturi (noklusējums 250 ms), kas absorbē interneta aizkaves.\nDarbojas arī citas programmas virtuālais ports: Windows com0com pāris (RTS→CTS, DTR→DSR).
+Per 20 giri il server e il client si sono scambiati sul broker MQTT le porte aperte con UPnP e hanno provato a collegarsi in tutti e due i versi, senza riuscirci.	20 kārtās serveris un klients caur MQTT brokeri apmainījās ar UPnP atvērtiem portiem un mēģināja savienoties abos virzienos bez panākumiem.
+Per invertire i ruoli i due programmi devono essere collegati.	Lai apmainītos lomām, abām programmām jābūt savienotām.
+Per mandare una nota il client dev'essere collegato al server.	Lai nosūtītu piezīmi, klientam jābūt savienotam ar serveri.
+per questo sistema non c'è un pacchetto che si aggiorna da solo	šai sistēmai nav pakotnes, kas atjauninātos pati
+Per usare il programma serve la dichiarazione d'uso radioamatoriale.	Lai izmantotu programmu, nepieciešama radioamatieru lietošanas deklarācija.
+Percorso del programma non disponibile.	Programmas ceļš nav pieejams.
+Percorso di rigctld	rigctld ceļš
+Percorso di rigctld (vuoto = automatico)	rigctld ceļš (tukšs = automātiski)
+perforazione non riuscita dopo 	caurumu izsišana neizdevās pēc 
+perforazione non riuscita: l'audio resta su TCP	caurumu izsišana neizdevās: audio paliek uz TCP
+perforazione riuscita in 	caurumu izsišana izdevās portā 
+perforazione riuscita verso 	caurumu izsišana izdevās uz 
+PIÙ ASCOLTATORI (server, dalla 0.3.6)\nImpostazioni › Sicurezza in trasmissione (server) › «Altri client e pagine web possono collegarsi in solo ascolto»\n(attiva di serie). Mentre un operatore usa la radio, fino a 8 altri client abbinati o pagine web si collegano lo\nstesso: sentono l'audio della radio e vedono frequenza e strumenti, ma non trasmettono né cambiano nulla. In alto\ncompare «tu sei in solo ascolto: trasmette X»; sul server il riquadro dell'altro PC mostra gli ascoltatori.\nQuando l'operatore si scollega gli ascoltatori vengono scollegati e il primo che si ricollega diventa operatore.	VAIRĀKI KLAUSĪTĀJI (serveris, kopš 0.3.6)\nIestatījumi › Raidīšanas drošība (serveris) › «Citi klienti un tīmekļa lapas var pievienoties tikai klausīšanās režīmā»\n(pēc noklusējuma ieslēgts). Kamēr operators izmanto staciju, līdz 8 citiem sapārotiem klientiem vai tīmekļa lapām var tik un tā\npievienoties: tie dzird stacijas audio un redz frekvenci un mērinstrumentus, bet neraida un neko nemaina. Augšā\nparādās «tu tikai klausies: X raida»; serverī otra datora lauks rāda klausītājus.\nKad operators atvienojas, klausītāji tiek atvienoti, un tas, kurš pirmais pievienojas atkal, kļūst par operatoru.
+Play: ascolto sull'uscita audio locale, senza PTT.	Atskaņot: klausīties lokālajā audio izejā, bez PTT.
+Porta	Ports
+porta 	ports 
+Porta al pitch (QSY)	Uz toni (QSY)
+Porta CI-V	CI-V ports
+porta CI-V non scelta	CI-V ports nav izvēlēts
+Porta CW 	CW ports 
+porta del PC occupata	datora ports aizņemts
+Porta di controllo della radio non valida (di solito 50001).	Nederīgs stacijas vadības ports (parasti 50001).
+Porta HTTPS	HTTPS ports
+porta nuova del server	jauns ports serverim
+porta nuova in rete locale	jauns ports lokālajā tīklā
+Porta PTT 	PTT ports 
+Porta seriale	Seriālais ports
+Porta seriale 	Seriālais ports 
+Porta seriale del client letta come ingresso: un pedale tra RTS e CTS, un tasto verticale tra DTR e DSR. Va bene anche la porta virtuale di un altro programma (su Windows una coppia com0com).	Klienta seriālais ports nolasīts kā ieeja: pedālis starp RTS un CTS, taisns taustiņš starp DTR un DSR. Darbojas arī citas programmas virtuālais ports (Windows com0com pāris).
+Porta seriale per il CW	Seriālais ports CW
+Porta seriale per RTS/DTR	Seriālais ports RTS/DTR
+Porta seriale – DTR	Seriālais ports – DTR
+Porta seriale – RTS	Seriālais ports – RTS
+Porta TCI	TCI ports
+Porta UDP	UDP ports
+porta UDP 	UDP ports 
+PORTE 	PORTI 
+Porte 8883 e 8886: collegamento cifrato (TLS) con il certificato verificato; se non riesce il programma usa la 1883 da solo. I messaggi sono comunque cifrati con la chiave dell'abbinamento. Di serie: 	Porti 8883 un 8886: šifrēts savienojums (TLS) ar pārbaudītu sertifikātu; ja tas neizdodas, programma pati izmanto 1883. Ziņojumi jebkurā gadījumā ir šifrēti ar sapārošanas atslēgu. Noklusējums: 
+PORTE APERTE SUL ROUTER	MARŠRUTĒTĀJĀ ATVĒRTIE PORTI
+Porte automatiche	Automātiskie porti
+Porte automatiche in uso adesso (cambiano a ogni avvio)	Automātiskie porti, kas tagad tiek izmantoti (mainās katrā palaišanā)
+PORTE con le porte del client non sono riuscito ad aprirne due: torno alle porte casuali	PORTI ar klienta portiem nevarēju atvērt divus: atgriežos pie nejaušiem portiem
+porte del server non pronte	servera porti nav gatavi
+PORTE E COLLEGAMENTO\nIl server apre due porte con UPnP (controllo TCP, audio TCP+UDP) e chiede a un server esterno se sono davvero\nraggiungibili da internet; le prime due porte utili vanno sul broker MQTT. Il client le prova; se non riesce apre\nle sue porte, le verifica e le manda al server sul broker MQTT: il server si collega al client (collegamento\ninverso) oppure cambia le sue porte. Il ciclo si ripete per 20 giri; dopo il ventesimo compare «Nessuna porta è\napribile» e il client si chiude con «Exit». Attiva UPnP su almeno uno dei due router.\nRouter senza UPnP: il server usa comunque due porte locali (vanno bene con DMZ o inoltro manuale, e sempre dalla\nstessa rete locale). Se i due PC sono nella stessa casa il client prova anche l'indirizzo locale del server.\nSe le porte del server non sono raggiungibili da internet compare un avviso con le porte da inoltrare.\nA collegamento fatto l'audio prova anche UDP (STUN e perforazione del NAT); se UDP non passa resta su TCP.\nIl percorso in uso compare nella riga della rete dell'altro PC («audio UDP» o «audio TCP»).\nRETI FILTRATE (dalla 0.2.4): all'avvio il client prova quali porte escono dalla sua rete (443, 80, 8443, 8080…).\nSe la rete le filtra (aziende, alberghi, Wi-Fi pubblici) manda l'elenco al server sul broker MQTT e il server\nchiede al router proprio quelle come porte esterne, inoltrate verso porte libere del PC.\nABBINAMENTO CON IL CICLO DELLE PORTE (dalla 0.2.7): il server dice al client se le sue porte sono raggiungibili da\ninternet (e se è dietro CGNAT). Se i due PC escono con lo stesso IP pubblico il client prova prima la rete locale.\nSe il collegamento diretto non riesce partono fino a 20 giri: in ognuno il client apre una porta NUOVA (a giri\nalterni una comune come 443, 80, 8080 o una a caso), la verifica e la propone al server sul broker; il server\nprova a collegarsi a lei (collegamento inverso), poi apre anche lui una porta nuova, la verifica e la comunica;\nil client la prova subito. Nessuna porta viene provata due volte. Una porta del server raggiungibile da internet\ndiventa la sua porta di controllo. Tutto lo scambio compare riga per riga nella finestra di abbinamento.\nROUTER (dalla 0.2.8): il router si cerca prima con UPnP e solo se non risponde con NAT-PMP. Se rifiuta le porte\nil programma prova l'altro protocollo; se le rifiuta comunque usa una porta del PC (rete locale, DMZ, inoltro\nmanuale) e l'abbinamento continua con il ciclo delle porte e il collegamento inverso.\nPORTE APERTE SUL ROUTER (dalla 0.3.4): in Impostazioni si scrivono due porte, controllo (TCP) e audio\n(TCP e UDP), da inoltrare a mano sul router principale verso il PC con lo stesso numero dentro e fuori. Il server\nle usa al posto di quelle casuali; il client le propone per il collegamento inverso. Sotto c'è l'elenco delle due\nporte da aprire, con «Copia l'elenco». Se all'UPnP risponde un altro apparecchio della rete (ripetitore, nodo\nmesh, router in cascata: il suo IP esterno è nella stessa rete del PC) il programma non lo usa e lo scrive nel\nregistro; con doppio NAT o CGNAT prova una sola porta invece di 6.\nFIREWALL DI WINDOWS: l'installatore consente il programma su tutte le reti; con le versioni portatili usa\nImpostazioni › Rete e audio › «Consenti nel firewall di Windows» (serve soprattutto sul server).	PORTI UN SAVIENOJUMS\nServeris ar UPnP atver divus portus (vadība TCP, audio TCP+UDP) un jautā ārējam serverim, vai tie tiešām ir\nsasniedzami no interneta; pirmie divi izmantojamie porti tiek ielikti MQTT brokerī. Klients tos mēģina; ja neizdodas, tas atver\nsavus portus, pārbauda tos un caur MQTT brokeri nosūta serverim: serveris savienojas ar klientu (apgrieztais\nsavienojums) vai maina savus portus. Cikls atkārtojas 20 kārtas; pēc divdesmitās parādās «Nevienu portu nevar\natvērt», un klients tiek aizvērts ar «Exit». Ieslēdz UPnP vismaz vienā no abiem maršrutētājiem.\nMaršrutētājs bez UPnP: serveris tik un tā izmanto divus lokālos portus (darbojas ar DMZ vai manuālu pārsūtīšanu un vienmēr no\ntā paša lokālā tīkla). Ja abi datori ir vienā mājā, klients mēģina arī servera lokālo adresi.\nJa servera porti nav sasniedzami no interneta, parādās ziņojums ar pārsūtāmajiem portiem.\nKad savienojums izveidots, audio mēģina arī UDP (STUN un NAT caurumu izsišana); ja UDP neiziet cauri, paliek uz TCP.\nIzmantotais ceļš redzams otra datora tīkla rindā («audio UDP» vai «audio TCP»).\nFILTRĒTI TĪKLI (kopš 0.2.4): palaižot klients pārbauda, kuri porti iziet no tā tīkla (443, 80, 8443, 8080…).\nJa tīkls tos filtrē (uzņēmumi, viesnīcas, publisks Wi-Fi), tas caur MQTT brokeri nosūta sarakstu serverim, un serveris\nlūdz maršrutētājam tieši šos portus kā ārējos portus, pārsūtītus uz brīviem datora portiem.\nSAPĀROŠANA AR PORTU CIKLU (kopš 0.2.7): serveris pasaka klientam, vai tā porti ir sasniedzami no\ninterneta (un vai tas ir aiz CGNAT). Ja abi datori iziet ar to pašu publisko IP, klients vispirms mēģina lokālo tīklu.\nJa tiešais savienojums neizdodas, sākas līdz 20 kārtām: katrā kārtā klients atver JAUNU portu (katrā otrajā\nkārtā izplatītu, piemēram, 443, 80, 8080, vai nejaušu), pārbauda to un caur brokeri piedāvā serverim; serveris\nmēģina ar to savienoties (apgrieztais savienojums), tad pats atver jaunu portu, pārbauda to un paziņo;\nklients to uzreiz mēģina. Neviens ports netiek mēģināts divreiz. No interneta sasniedzams servera ports\nkļūst par tā vadības portu. Visa apmaiņa tiek rādīta sapārošanas logā rindu pa rindai.\nMARŠRUTĒTĀJS (kopš 0.2.8): maršrutētāju vispirms meklē ar UPnP un tikai tad, ja tas neatbild, ar NAT-PMP. Ja tas atsaka portus,\nprogramma mēģina otru protokolu; ja tas tik un tā atsaka, tā izmanto datora portu (lokālais tīkls, DMZ, manuāla\npārsūtīšana), un sapārošana turpinās ar portu ciklu un apgriezto savienojumu.\nMARŠRUTĒTĀJĀ ATVĒRTIE PORTI (kopš 0.3.4): Iestatījumos ievada divus portus, vadību (TCP) un audio\n(TCP un UDP), ko galvenajā maršrutētājā manuāli pārsūta uz datoru ar to pašu numuru iekšā un ārā. Serveris\ntos izmanto nejaušo vietā; klients tos piedāvā apgrieztajam savienojumam. Zemāk ir divu atveramo\nportu saraksts ar «Kopēt sarakstu». Ja cita ierīce tīklā atbild uz UPnP (atkārtotājs, mesh\nmezgls, maršrutētājs kaskādē: tās ārējā IP ir tajā pašā tīklā, kur dators), programma to neizmanto un ieraksta\nžurnālā; ar dubultu NAT vai CGNAT tā mēģina tikai vienu portu 6 vietā.\nWINDOWS UGUNSMŪRIS: instalētājs atļauj programmu visos tīklos; ar pārnēsājamajām versijām izmanto\nIestatījumi › Tīkls un audio › «Atļaut Windows ugunsmūrī» (īpaši vajadzīgs serverī).
+PORTE ifconfig.co ha provato 	PORTI ifconfig.co pārbaudīja 
+PORTE ifconfig.co non disponibile: 	PORTI ifconfig.co nav pieejams: 
+PORTE ifconfig.co: risposta 	PORTI ifconfig.co: atbilde 
+PORTE il client esce solo da alcune porte (	PORTI klients iziet tikai caur dažiem portiem (
+PORTE la porta 	PORTI ports 
+PORTE porta esterna 	PORTI ārējais ports 
+PORTE porta scelta 	PORTI izvēlētais ports 
+PORTE portchecker.io ha provato la porta 	PORTI portchecker.io pārbaudīja portu 
+PORTE portchecker.io non disponibile: 	PORTI portchecker.io nav pieejams: 
+PORTE portchecker.io: risposta 	PORTI portchecker.io: atbilde 
+PORTE porte scelte dall'utente tolte: si torna alle porte automatiche	PORTI lietotāja izvēlētie porti noņemti: atpakaļ pie automātiskajiem portiem
+PORTE porte scelte per il client: controllo 	PORTI klientam izvēlētie porti: vadība 
+PORTE prime due porte utili del server: controllo TCP 	PORTI servera pirmie divi izmantojamie porti: vadība TCP 
+Porte scelte da aprire sul router	Maršrutētājā atveramie izvēlētie porti
+PORTE uscita del client: 	PORTI klienta izeja: 
+PORTE uso le porte scelte: controllo TCP 	PORTI izmantoju izvēlētos portus: vadība TCP 
+PORTE verifica esterna TCP 	PORTI ārējā TCP pārbaude 
+Porte, chiavi e riconnessione sono gestite in automatico.	Porti, atslēgas un atkārtots savienojums tiek pārvaldīti automātiski.
+Potenza	Jauda
+POTENZA\nCursore da 1 a 100 W se la radio converte in watt, altrimenti da 1 a 100 %.	JAUDA\nSlīdnis no 1 līdz 100 W, ja stacija pārrēķina vatos, citādi no 1 līdz 100 %.
+Preamplificatore: ogni clic passa al valore successivo, poi spento	Priekšpastiprinātājs: katrs klikšķis pāriet uz nākamo vērtību, tad izslēgts
+Precedenza a chi è alla radio: dopo una trasmissione locale il client non trasmette per	Priekšroka tam, kurš ir pie stacijas: pēc lokālas raidīšanas klients neraida
+predefinito	noklusējums
+Preparo il numero…	Sagatavoju numuru…
+previsione porta: provo 32 porte da 	portu prognozēšana: mēģinu 32 portus no 
+Prima di sbloccare controlla antenna, cavo e connettori, l'accordatore e che la frequenza sia nella banda dell'antenna.	Pirms atbloķēšanas pārbaudi antenu, kabeli un savienotājus, antenas skaņotāju un vai frekvence ir antenas joslā.
+PROBE ricevuto da 	PROBE saņemts no 
+PROGRAMMI DIGITALI (CLIENT)	DIGITĀLĀS PROGRAMMAS (KLIENTS)
+PROGRAMMI DIGITALI (client, non su Windows 32 bit)\nImpostazioni › «Programmi digitali». Nel programma (WSJT-X, JTDX, JS8Call, fldigi…) scegli la radio Hamlib\n«NET rigctl», indirizzo 127.0.0.1:4532, PTT «CAT». Audio:\n- Windows 64 bit: VB-CABLE (lo propone l'installatore). Con un cavo il programma usa «CABLE Output» come ingresso\n  e «CABLE Input» come uscita; IP-TRX-CTRL fa il contrario e lavora in semi-duplex. Con due cavi uno per direzione.\n- macOS: BlackHole 2ch (brew install blackhole-2ch).\n- Linux / Raspberry: il programma crea da solo i cavi IPTRX_RX e IPTRX_TX con pactl. Nel programma digitale:\n  ingresso «Monitor of IP-TRX-CTRL_RX», uscita «IP-TRX-CTRL_TX».\nQuando il programma chiede il PTT, IP-TRX-CTRL trasmette con l'audio del programma invece del microfono.	DIGITĀLĀS PROGRAMMAS (klients, ne 32 bitu Windows)\nIestatījumi › «Digitālās programmas». Programmā (WSJT-X, JTDX, JS8Call, fldigi…) izvēlies Hamlib staciju\n«NET rigctl», adrese 127.0.0.1:4532, PTT «CAT». Audio:\n- 64 bitu Windows: VB-CABLE (instalētājs to piedāvā). Ar vienu kabeli programma izmanto «CABLE Output» kā ieeju\n  un «CABLE Input» kā izeju; IP-TRX-CTRL dara pretēji un strādā pusdupleksā. Ar diviem kabeļiem, pa vienam katram virzienam.\n- macOS: BlackHole 2ch (brew install blackhole-2ch).\n- Linux / Raspberry: programma pati izveido kabeļus IPTRX_RX un IPTRX_TX ar pactl. Digitālajā programmā:\n  ieeja «Monitor of IP-TRX-CTRL_RX», izeja «IP-TRX-CTRL_TX».\nKad programma pieprasa PTT, IP-TRX-CTRL raida ar programmas audio mikrofona vietā.
+Programmi digitali: 	Digitālās programmas: 
+Programmi digitali: audio non avviato (	Digitālās programmas: audio nav palaists (
+Pronto	Gatavs
+Pronto · F1..F8 (Ctrl+Alt+F1..F8 da altri programmi), Esc interrompe · il microfono è escluso mentre parte un messaggio	Gatavs · F1..F8 (Ctrl+Alt+F1..F8 no citām programmām), Esc pārtrauc · mikrofons ir apklusināts, kamēr skan ziņojums
+Pronto · F1..F8 mandano il testo della macro al server, che lo trasmette in CW (	Gatavs · F1..F8 sūta makro tekstu serverim, kas to raida CW (
+PROTEZIONE ROS\nIl server legge il ROS (SWR) della radio mentre trasmette. Con ROS da 1.9 in su la barra del ROS lampeggia in\nrosso (avviso). Con ROS da 2.5 in su per due letture di fila (circa un secondo) il server toglie il PTT, ferma\nmessaggi WAV, CW e audio verso la radio e blocca la trasmissione; sul client (e sul server) compare una finestra.\nLa trasmissione resta bloccata finché non premi «Sblocca la trasmissione»: se hai chiuso la finestra, clic sulla\nbarra del ROS per riaprirla. Controlla antenna, cavi, accordatore e banda prima di sbloccare.\nLa protezione è attiva dall'installazione; si disattiva o si cambiano le soglie in Impostazioni › Radio (server),\nanche dal client quando è collegato. Funziona se la radio fornisce il ROS a Hamlib (livello SWR).	SWR AIZSARDZĪBA\nServeris raidīšanas laikā nolasa stacijas SWR. Pie SWR 1,9 vai vairāk SWR josla mirgo\nsarkanā krāsā (brīdinājums). Pie SWR 2,5 vai vairāk divos secīgos nolasījumos (apmēram sekunde) serveris atlaiž PTT, aptur\nWAV ziņojumus, CW un audio uz staciju un bloķē raidīšanu; klientā (un serverī) parādās logs.\nRaidīšana paliek bloķēta, līdz nospied «Atbloķēt raidīšanu»: ja aizvēri logu, noklikšķini uz\nSWR joslas, lai to atvērtu atkal. Pirms atbloķēšanas pārbaudi antenu, kabeļus, skaņotāju un joslu.\nAizsardzība ir ieslēgta kopš instalēšanas; to izslēdz vai sliekšņus maina sadaļā Iestatījumi › Stacija (serveris),\narī no klienta, kad tas ir savienots. Tā darbojas, ja stacija sniedz SWR Hamlib (līmenis SWR).
+Protezione ROS (consigliata, attiva dall'installazione)	SWR aizsardzība (ieteicama, ieslēgta kopš instalēšanas)
+Prova	Izmēģināt
+Provo 	Izmēģināt 
+PTT\nPulsante «premi e tieni» o barra spaziatrice. Il server manda in trasmissione la radio con il metodo scelto:\nCAT, RTS, DTR, VOX o TCI. Per sicurezza il PTT si rilascia se il collegamento cade o la finestra perde il fuoco.\nLa spia RX/TX lampeggia di rosso quando la radio trasmette. Sotto il PTT una riga dice da quanto dura la\ntrasmissione e il tempo massimo, oppure perché la trasmissione non è permessa.	PTT\nPoga «nospiest un turēt» vai atstarpe. Serveris pārslēdz staciju raidīšanā ar izvēlēto metodi:\nCAT, RTS, DTR, VOX vai TCI. Drošības nolūkos PTT atlaižas, ja savienojums pārtrūkst vai logs zaudē fokusu.\nRX/TX lampiņa mirgo sarkanā krāsā, kad stacija raida. PTT laikā rinda rāda, cik ilgi\nraidījums ilgst un maksimālo laiku, vai kāpēc raidīšana nav atļauta.
+PTT (PREMI E TIENI)	PTT (NOSPIEST UN TURĒT)
+PTT attivo, attendo 	PTT ieslēgts, gaidu 
+PTT del programma sul server	Programmas PTT serverī
+PTT NON PERMESSO	PTT NAV ATĻAUTS
+PTT non riuscito: 	PTT neizdevās: 
+PTT verso la radio	PTT uz staciju
+Pulisci	Notīrīt
+Pulsanti delle bande e passo di sintonia	Joslu pogas un skaņošanas solis
+PUNCH da indirizzo nuovo 	PUNCH no jaunas adreses 
+PUNCH ricevuto	PUNCH saņemts
+PUNCH_ACK ricevuto	PUNCH_ACK saņemts
+Punto d'incontro MQTT	MQTT tikšanās vieta
+può trasmettere	drīkst raidīt
+Può trasmettere (altrimenti solo ascolto)	Drīkst raidīt (citādi tikai klausīšanās)
+Quanto filtrare: con i segnali deboli un valore più basso lascia passare più segnale	Cik daudz filtrē: ar vājiem signāliem mazāka vērtība izlaiž vairāk signāla
+questo PC	šis dators
+Questo PC: IP-TRX-CTRL 	Šis dators: IP-TRX-CTRL 
+RADIO (SOLO SERVER)	STACIJA (TIKAI SERVERIS)
+RADIO ICOM IN RETE (SERVER)	ICOM STACIJA TĪKLĀ (SERVERIS)
+RADIO ICOM IN RETE (server, dalla 0.3.6)\nPer IC-7610, IC-9700, IC-705, IC-7300MK2, IC-905 e altre Icom con la rete: il server parla con la radio come\nRS-BA1 e wfview, senza cavi USB e senza un PC accanto alla radio. Sulla radio: Set › Network › Network Control ON\ne un utente in Network User1. Impostazioni › Radio Icom in rete (server): indirizzo della radio, porta 50001,\nutente e password (cifrata su questo PC). Poi: modello Hamlib della radio, PTT «CAT», scheda audio del server\n«Icom LAN · audio della radio» (ricezione e trasmissione a 8 kHz). Il CAT passa da rigctld collegato a un ponte\ninterno verso il flusso CI-V della radio. Protocollo dalle fonti di wfview (GPL 3) e kappanhang.\n  https://gitlab.com/eliggett/wfview   https://github.com/nonoo/kappanhang	ICOM STACIJA TĪKLĀ (serveris, kopš 0.3.6)\nIC-7610, IC-9700, IC-705, IC-7300MK2, IC-905 un citām Icom ar tīklu: serveris sazinās ar staciju kā\nRS-BA1 un wfview, bez USB kabeļiem un bez datora blakus stacijai. Stacijā: Set › Network › Network Control ON\nun lietotājs laukā Network User1. Iestatījumi › Icom stacija tīklā (serveris): stacijas adrese, ports 50001,\nlietotājs un parole (šifrēti šajā datorā). Tad: stacijas Hamlib modelis, PTT «CAT», servera skaņas karte\n«Icom LAN · stacijas audio» (uztveršana un raidīšana 8 kHz). CAT iet caur rigctld, kas savienots ar iekšēju\ntiltu uz stacijas CI-V plūsmu. Protokols no wfview (GPL 3) un kappanhang avotiem.\n  https://gitlab.com/eliggett/wfview   https://github.com/nonoo/kappanhang
+Radio Icom in rete: indirizzo non impostato (Impostazioni › Radio Icom in rete)	Icom stacija tīklā: adrese nav norādīta (Iestatījumi › Icom stacija tīklā)
+Radio Icom: serve una porta CI-V che Hamlib non usa, per esempio la seconda porta USB delle radio che la offrono come CI-V, impostata nel menu della radio. Indirizzo CI-V della radio in esadecimale (IC-7300 94, IC-705 A4, IC-9700 A2, IC-7610 98: controlla nel menu della radio). Il programma accende lo scopio e l'uscita dei dati della cascata (comandi CI-V 27 10 e 27 11). Con altre marche, per ora, il panadapter c'è solo via TCI.	Icom stacija: vajag CI-V portu, ko Hamlib neizmanto, piemēram, otru USB portu stacijām, kas to piedāvā kā CI-V, iestatītu stacijas izvēlnē. Stacijas CI-V adrese heksadecimāli (IC-7300 94, IC-705 A4, IC-9700 A2, IC-7610 98: pārbaudi stacijas izvēlnē). Programma ieslēdz ekrānu un ūdenskrituma datu pārraidi (CI-V komandas 27 10 un 27 11). Ar citiem ražotājiem panadapteris pagaidām ir tikai caur TCI.
+RADIO IN RETE (CLIENT DIRETTO)	STACIJA TĪKLĀ (TIEŠAIS KLIENTS)
+RADIO IN RETE (COLLEGAMENTO DIRETTO)	STACIJA TĪKLĀ (TIEŠAIS SAVIENOJUMS)
+RADIO IN RETE · 	STACIJA TĪKLĀ · 
+Radio in rete: 	Stacija tīklā: 
+Radio in rete: nome utente e password al massimo 	Stacija tīklā: lietotājvārds un parole ne vairāk kā 
+Radio non configurata	Stacija nav konfigurēta
+Radio non configurata (Impostazioni)	Stacija nav konfigurēta (Iestatījumi)
+RADIO REMOTA	ATTĀLĀ STACIJA
+RADIO · IN LOCALE · 	STACIJA · LOKĀLĀ · 
+Radio: frequenza non ancora nota (la prende dal CAT)	Stacija: frekvence vēl nav zināma (nāk caur CAT)
+Radio: — (pitch non letto)	Stacija: — (tonis nav nolasīts)
+RAGGIUNGIBILE	SASNIEDZAMS
+raggiungibile	sasniedzams
+Rapporto per segnalare un problema	Atskaite problēmas ziņošanai
+RAPPORTO PER UN PROBLEMA E VERSIONE NUOVA (dalla 0.3.0)\nImpostazioni › Abbinamento e registri › «Rapporto per un problema…»: salva un file con versione, sistema,\nimpostazioni principali e gli ultimi registri, con gli indirizzi IP pubblici sostituiti da [IP-1], [IP-2]…; poi\n«Apri la pagina delle segnalazioni» apre le Issue su GitHub, dove si allega il file.\nAll'avvio e ogni 6 ore il programma chiede a GitHub l'ultima release (api.github.com, senza account).	KĻŪDU ATSKAITE UN JAUNA VERSIJA (kopš 0.3.0)\nIestatījumi › Sapārošana un žurnāli › «Kļūdu atskaite…»: saglabā failu ar versiju, sistēmu,\ngalvenajiem iestatījumiem un pēdējiem žurnāliem, publiskās IP adreses aizstātas ar [IP-1], [IP-2]…; tad\n«Atvērt kļūdu ziņošanas lapu» atver GitHub Issues, kur pievieno failu.\nPalaižot un ik pēc 6 stundām programma jautā GitHub par jaunāko versiju (api.github.com, bez konta).
+Rapporto per un problema…	Kļūdu atskaite…
+Registra	Reģistrēt
+Registra l'audio di ogni QSO aperto nel «Registro» (dal nominativo scritto fino a «Registra»)	Ierakstīt katra «Žurnālā» atvērtā QSO audio (no ievadītā izsaukuma signāla līdz «Reģistrēt»)
+Registrazione non avviata: 	Ierakstīšana nav sākta: 
+registrazioni WAV nella cartella «registrazioni»	WAV ieraksti mapē «registrazioni»
+Registro	Žurnāls
+REGISTRO DEI QSO	QSO ŽURNĀLS
+Registro dei QSO (ADIF e invio a GridTracker, JTAlert, Log4OM)	QSO žurnāls (ADIF un sūtīšana uz GridTracker, JTAlert, Log4OM)
+REGISTRO DEI QSO (dalla 0.3.6)\nPulsante «Registro» in alto: nominativo, RST, locatore, nome, QTH e note; frequenza, banda, modo e orari arrivano\ndalla radio. «Registra» salva in registro.adi nella cartella delle impostazioni e, se attivo, manda il QSO ai\nprogrammi di log con il protocollo UDP di WSJT-X (messaggi «QSO Logged» e «Logged ADIF», porta 2237 di serie):\nGridTracker, JTAlert, Log4OM, N1MM, HRD e altri lo registrano come un QSO di WSJT-X. «Esporta ADIF…» salva un file\nper LoTW (TQSL), QRZ e Club Log. Impostazioni › Registro dei QSO: indirizzo, porta, il mio locatore.	QSO ŽURNĀLS (kopš 0.3.6)\nPoga «Žurnāls» augšā: izsaukuma signāls, RST, lokators, vārds, QTH un piezīmes; frekvence, josla, režīms un laiki nāk\nno stacijas. «Reģistrēt» saglabā iestatījumu mapē registro.adi un, ja ieslēgts, sūta QSO\nžurnālu programmām ar WSJT-X UDP protokolu (ziņojumi «QSO Logged» un «Logged ADIF», noklusējuma ports 2237):\nGridTracker, JTAlert, Log4OM, N1MM, HRD un citas to reģistrē kā WSJT-X QSO. «Eksportēt ADIF…» saglabā failu\nLoTW (TQSL), QRZ un Club Log. Iestatījumi › QSO žurnāls: adrese, ports, mans lokators.
+Registro esportato: 	Žurnāls eksportēts: 
+Registro QSO	QSO žurnāls
+registro verboso acceso	detalizēts žurnāls ieslēgts
+Registro verboso per il debug (debug.log nella cartella dei dati: pacchetti delle radio in rete, CAT, TCI, statistiche dell'audio)	Detalizēts žurnāls diagnostikai (debug.log datu mapē: tīkla staciju paketes, CAT, TCI, audio statistika)
+registro verboso spento	detalizēts žurnāls izslēgts
+registro… 	žurnāls… 
+Rete client	Klienta tīkls
+RETE E AUDIO	TĪKLS UN AUDIO
+Rete filtrata: chiedo al server porte 	Filtrēts tīkls: lūdzu serverim portus 
+rete locale	lokālais tīkls
+rete locale 	lokālais tīkls 
+rete locale —	lokālais tīkls —
+Rete server	Servera tīkls
+Reti dei due PC	Abu datoru tīkls
+ricerca del router: prima UPnP (2 tentativi da 8 s), poi NAT-PMP…	maršrutētāja meklēšana: vispirms UPnP (2 mēģinājumi pa 8 s), tad NAT-PMP…
+richiesta non valida	nederīgs pieprasījums
+Riduzione del rumore (Hamlib NR)	Trokšņu samazināšana (Hamlib NR)
+Riduzione del rumore (NR)	Trokšņu samazināšana (NR)
+Riduzione del rumore con la rete neurale HamNoise, addestrata su segnali HF: modello per la fonia in SSB/AM/FM e per il CW. Non agisce nei modi dati. Aggiunge circa 60 ms di ritardo.	Trokšņu samazināšana ar neironu tīklu HamNoise, apmācītu uz HF signāliem: viens modelis runai SSB/AM/FM un viens CW. Digitālajos režīmos neko nedara. Pievieno apmēram 60 ms aizturi.
+RIGCTL programma digitale collegato (#	RIGCTL digitālā programma savienota (#
+RIGCTL programma digitale scollegato (#	RIGCTL digitālā programma atvienota (#
+rigctld esterno: indirizzo e porta	ārējais rigctld: adrese un ports
+Rileva	Atpazīt
+Rinomina	Pārdēvēt
+Riprova	Mēģināt vēlreiz
+risorse esaurite sul router	maršrutētāja resursi izsmelti
+ritardo 	aizture 
+Ritardo fisso del tasto sul server (ms): assorbe i ritardi di internet	Fiksēta manipulācijas aizture serverī (ms): absorbē interneta aizkaves
+Ritardo PTT (ms)	PTT aizture (ms)
+ROS	SWR
+Rotella del mouse su una cifra: cambia quella cifra	Peles ritenis uz cipara: maina šo ciparu
+router con IP 	maršrutētājs ar IP 
+router trovato (	maršrutētājs atrasts (
+router trovato anche con 	maršrutētājs atrasts arī ar 
+router trovato con 	maršrutētājs atrasts ar 
+router UPnP non trovato: 	UPnP maršrutētājs nav atrasts: 
+RST dato	Dotais RST
+RST ricevuto	Saņemtais RST
+RUOLI\nServer = il PC collegato alla radio (audio, CAT con Hamlib o TCI, PTT).\nClient = il PC dell'operatore. «Inverti ruoli» scambia i ruoli tra i due PC collegati.	LOMAS\nServeris = dators, kas pievienots stacijai (audio, CAT ar Hamlib vai TCI, PTT).\nKlients = operatora dators. «Apmainīt lomas» apmaina lomas starp abiem savienotajiem datoriem.
+Ruoli invertiti: questo PC ora è il CLIENT.	Lomas apmainītas: šis dators tagad ir KLIENTS.
+Ruoli invertiti: questo PC ora è il SERVER.	Lomas apmainītas: šis dators tagad ir SERVERIS.
+Ruolo di questo PC	Šī datora loma
+RX · audio ricevuto	RX · uztvertais audio
+Salva	Saglabāt
+Salva copia i file scelti nella cartella WAV del programma.	Saglabāt kopē izvēlētos failus programmas WAV mapē.
+Salva il rapporto	Saglabāt atskaiti
+Salva il rapporto…	Saglabāt atskaiti…
+Salva la frequenza e il modo attuali (in questo PC o sul server, comuni a tutti i client)	Saglabāt pašreizējo frekvenci un režīmu (šajā datorā vai serverī, kopīgi visiem klientiem)
+Salva la pagina «Trova il server»	Saglabāt lapu «Atrast serveri»
+Salva la pagina «Trova il server»…	Saglabāt lapu «Atrast serveri»…
+Salva memoria	Saglabāt atmiņu
+Salvata. Copiala sul telefono o sul PC e aprila con il browser: chiede il codice fisso del server e trova l'indirizzo.	Saglabāts. Nokopē to uz tālruni vai datoru un atver ar pārlūku: tas jautās servera fiksēto kodu un atradīs adresi.
+Salvato. Apri una segnalazione (Issue) su GitHub e allega il file.	Saglabāts. Atver kļūdas ziņojumu (Issue) GitHub un pievieno failu.
+Salva…	Saglabāt…
+Sblocca la trasmissione	Atbloķēt raidīšanu
+scaduto	derīgums beidzies
+Scambia punto e linea	Apmainīt punktu un svītru
+scambio dei ruoli	lomu maiņa
+Scarico IP-TRX-CTRL 	Lejupielādēju IP-TRX-CTRL 
+Scegli i cavi in automatico	Izvēlēties kabeļus automātiski
+scegli i due cavi nelle impostazioni	izvēlies abus kabeļus Iestatījumos
+Scegli il file WAV per F	Izvēlies WAV failu taustiņam F
+Scegli il ruolo di questo PC. I ruoli si possono invertire in seguito con «Inverti ruoli». Client diretto: questo PC comanda da solo una radio con la presa di rete (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705; Kenwood TS-890S), senza un server in mezzo.	Izvēlies šī datora lomu. Lomas vēlāk var apmainīt ar «Apmainīt lomas». Tiešais klients: šis dators viens pats vada staciju ar tīkla ligzdu (Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705; Kenwood TS-890S), bez servera starpā.
+Scegli prima il modello di radio.	Vispirms izvēlies stacijas modeli.
+Scheda d'ingresso del server (audio della radio)	Servera ieejas skaņas karte (stacijas audio)
+Scheda d'uscita del server (audio verso la radio)	Servera izejas skaņas karte (audio uz staciju)
+Schede audio del server	Servera skaņas kartes
+SCHEDE AUDIO DEL SERVER\nIl client vede se le schede del server sono silenziate dal sistema operativo e può togliere il mute.\nDal riquadro «Schede audio del server» il client sceglie anche quali schede usa il server (ingresso = audio della\nradio, uscita = audio verso la radio): il server riavvia l'audio sulle schede nuove e, se non si aprono, torna a\nquelle di prima e lo segnala. La scelta resta salvata sul server.	SERVERA SKAŅAS KARTES\nKlients redz, vai operētājsistēma ir apklusinājusi servera kartes, un var noņemt apklusināšanu.\nNo lauka «Servera skaņas kartes» klients arī izvēlas, kuras kartes serveris izmanto (ieeja = stacijas\naudio, izeja = audio uz staciju): serveris restartē audio jaunajās kartēs un, ja tās neatveras, atgriežas pie\niepriekšējām un par to paziņo. Izvēle paliek saglabāta serverī.
+Schede audio del server non apribili (	Servera skaņas kartes nevar atvērt (
+sconosciuto (un solo server STUN)	nezināms (tikai viens STUN serveris)
+Scrivi due porte diverse tra 1024 e 65535: la prima per il controllo (TCP), la seconda per l'audio (TCP e UDP).	Ievadi divus dažādus portus no 1024 līdz 65535: pirmo vadībai (TCP), otro audio (TCP un UDP).
+Scrivi il nome utente impostato nella radio (Network User1).	Ievadi stacijā iestatīto lietotājvārdu (Network User1).
+Scrivi il nominativo del corrispondente.	Ievadi korespondenta izsaukuma signālu.
+Scrivi il numero di 10 cifre che compare sul server (vale 10 minuti) oppure il codice fisso del server (12 cifre). Ogni server abbinato resta nell'elenco del client: dopo si sceglie da lì, senza numero.	Ievadi serverī rādīto 10 ciparu numuru (derīgs 10 minūtes) vai servera fiksēto kodu (12 cipari). Katrs sapārotais serveris paliek klienta sarakstā: vēlāk to izvēlies tur, bez numura.
+Scrivi l'indirizzo della radio (quello che mostra il menu Network della radio).	Ievadi stacijas adresi (to, ko rāda stacijas Network izvēlne).
+Scrivi la frequenza in Hz, per esempio 14025000.	Ievadi frekvenci hercos, piemēram, 14025000.
+Scrivi una nota e premi Invio	Uzraksti piezīmi un nospied Enter
+Se non è questo, UPnP è spento sul router: entra nella pagina del router (di solito 192.168.1.1 o 192.168.0.1), cerca la voce «UPnP» (spesso in Rete, NAT, Avanzate o Servizi) e attivala. Sul FRITZ!Box va abilitata anche per il singolo PC (Internet › Abilitazioni, «abilitazione porte automatica»).	Ja tas nav šis, UPnP maršrutētājā ir izslēgts: atver maršrutētāja lapu (parasti 192.168.1.1 vai 192.168.0.1), atrodi punktu «UPnP» (bieži sadaļā Tīkls, NAT, Papildu vai Pakalpojumi) un ieslēdz to. FRITZ!Box tas jāatļauj arī konkrētajam datoram (Internet › Permit Access, «automātiska portu atvēršana»).
+Se è la 0.2.0 mancano la scelta delle schede audio del server (0.2.1) e il collegamento sulla rete locale (0.2.2). Conviene aggiornarlo.	Ja tā ir 0.2.0, trūkst servera skaņas karšu izvēles (0.2.1) un savienojuma lokālajā tīklā (0.2.2). Labāk atjaunināt.
+secondi	sekundes
+Sei in solo ascolto: trasmette 	Tu tikai klausies · raida: 
+sei in solo ascolto: trasmette 	tu tikai klausies · raida: 
+SERVER\nla radio è collegata a questo PC	SERVERIS\nstacija pievienota šim datoram
+Server (la radio è collegata qui)	Serveris (stacija pievienota šeit)
+SERVER (STAZIONE RADIO)	SERVERIS (RADIOSTACIJA)
+Server abbinati (il client si collega a uno per volta: si sceglie nella finestra principale)	Sapārotie serveri (klients savienojas ar vienu vienlaikus: izvēlas galvenajā logā)
+Server abbinati: scegliendone un altro, il collegamento in corso si chiude	Sapārotie serveri: izvēloties citu, tiek aizvērts pašreizējais savienojums
+Server non raggiungibile	Serveris nav sasniedzams
+Server non raggiungibile · giro 	Serveris nav sasniedzams · kārta 
+Server non raggiungibile, riprovo…	Serveris nav sasniedzams, mēģinu vēlreiz…
+Server TCI	TCI serveris
+SERVER TCI PER JTDX (CLIENT)	TCI SERVERIS JTDX (KLIENTS)
+Server TCI per JTDX, WSJT-X improved, MSHV e gli altri programmi TCI (CAT e audio senza cavi virtuali)	TCI serveris JTDX, WSJT-X improved, MSHV un citām TCI programmām (CAT un audio bez virtuālajiem kabeļiem)
+Servono quando il router non apre le porte da solo (UPnP spento, doppio NAT, ripetitore o nodo mesh che risponde al posto del router): inoltra sul router principale queste due porte verso questo PC, stesso numero dentro e fuori, poi premi «Usa queste porte». 	Tie vajadzīgi, ja maršrutētājs pats neatver portus (UPnP izslēgts, dubults NAT, atkārtotājs vai mesh mezgls, kas atbild maršrutētāja vietā): pārsūti šos divus portus galvenajā maršrutētājā uz šo datoru, to pašu numuru iekšā un ārā, tad nospied «Izmantot šos portus». 
+Sessione con la radio interrotta, riapro…	Sesija ar staciju pārtrūka, atveru atkal…
+Si attiva sul server. Da qui puoi salvare la pagina «Trova il server» da tenere sul telefono o su un altro PC.	Ieslēdz serverī. No šejienes vari saglabāt lapu «Atrast serveri», lai tā būtu tālrunī vai citā datorā.
+SICUREZZA DELLA 0.3.8\n- Broker cifrati: il collegamento ai broker usa TLS (broker.hivemq.com:8883, test.mosquitto.org:8886,\n  broker.emqx.io:8883) con il certificato verificato dalle autorità del sistema; se una rete o un PC vecchio non ci\n  riescono si torna da soli alla 1883. I programmi in chiaro e quelli cifrati si trovano lo stesso.\n- Segretezza futura: tra due programmi 0.3.8 ogni sessione ha chiavi effimere (ECDH P-256) oltre alla chiave\n  dell'abbinamento; chi la rubasse un giorno non potrebbe decifrare il traffico registrato prima. Con le versioni\n  precedenti resta l'handshake di prima.\n- Codici: oltre al blocco per indirizzo, dopo 30 codici sbagliati in 10 minuti da qualunque indirizzo abbinamenti\n  e accessi dal browser si sospendono per 15 minuti; i client già abbinati si collegano normalmente.	DROŠĪBA 0.3.8\n- Šifrēti brokeri: savienojums ar brokeriem izmanto TLS (broker.hivemq.com:8883, test.mosquitto.org:8886,\n  broker.emqx.io:8883) ar sistēmas izdevēju pārbaudītu sertifikātu; ja tīkls vai vecs dators\n  to netiek galā, tas pats atgriežas pie 1883. Nešifrētas un šifrētas programmas tik un tā atrod viena otru.\n- Tiešā slepenība: starp divām programmām 0.3.8 katrai sesijai ir īslaicīgas atslēgas (ECDH P-256) papildus\n  sapārošanas atslēgai; kas to kādu dienu nozog, nevar atšifrēt agrāk ierakstītu datplūsmu. Ar vecākām\n  versijām paliek iepriekšējā rokasspiediena procedūra.\n- Kodi: papildus bloķēšanai pēc adreses sapārošana un piekļuve caur pārlūku tiek bloķētas uz 15 minūtēm pēc 30 nepareiziem kodiem\n  10 minūtēs no jebkuras adreses; jau sapārotie klienti savienojas kā parasti.
+SICUREZZA IN TRASMISSIONE	RAIDĪŠANAS DROŠĪBA
+SICUREZZA IN TRASMISSIONE (SERVER)	RAIDĪŠANAS DROŠĪBA (SERVERIS)
+SICUREZZA IN TRASMISSIONE (server, dalla 0.3.0)\nImpostazioni › Sicurezza in trasmissione (server), valgono per tutti i client:\n- Tempo massimo di una trasmissione (attivo, 180 s; da 30 a 600): allo scadere il PTT si toglie e resta tolto\n  finché non lo rilasci. 15 secondi prima la riga sotto il PTT diventa rossa.\n- Niente cambi di frequenza, modo, filtro, VFO B e split mentre la radio trasmette (attivo).\n- Precedenza a chi è alla radio (attiva, 3 minuti; da 1 a 30): se la radio trasmette senza che il programma l'abbia\n  comandata, o se si preme il PTT del programma sul server, il client non trasmette per quei minuti. Sul server un\n  clic sulla riga sotto il PTT toglie il blocco. Serve una radio che dica via CAT quando trasmette.\n- Solo ascolto: in Impostazioni › Abbinamento il server sceglie per ogni client «Può trasmettere» o no. Chi si\n  abbina con il codice fisso parte in solo ascolto (opzione attiva di serie).	RAIDĪŠANAS DROŠĪBA (serveris, kopš 0.3.0)\nIestatījumi › Raidīšanas drošība (serveris), darbojas visiem klientiem:\n- Raidījuma maksimālais laiks (ieslēgts, 180 s; no 30 līdz 600): kad tas beidzas, PTT atlaižas un paliek atlaists,\n  līdz tu atlaid. 15 sekundes pirms tam rinda zem PTT kļūst sarkana.\n- Nemaina frekvenci, režīmu, filtru, VFO B un split, kamēr stacija raida (ieslēgts).\n- Priekšroka tam, kurš ir pie stacijas (ieslēgts, 3 minūtes; no 1 līdz 30): ja stacija raida, programmai to\n  neieslēdzot, vai ja serverī nospiež programmas PTT, klients šīs minūtes neraida. Serverī\n  klikšķis uz rindas zem PTT noņem bloķēšanu. Nepieciešama stacija, kas caur CAT paziņo, kad raida.\n- Tikai klausīšanās: sadaļā Iestatījumi › Sapārošana serveris katram klientam izvēlas «Drīkst raidīt» vai ne. Kas\n  sapāro ar fiksēto kodu, sāk tikai klausīšanās režīmā (opcija pēc noklusējuma ieslēgta).
+simmetrico (porte 	simetrisks (porti 
+SINTONIA CON LA ROTELLA\nMouse su una cifra della QRG (VFO A o VFO B) e rotella: quella cifra sale o scende di uno, con riporto sulle\ncifre a sinistra (sulle centinaia di Hz un passo = 100 Hz, sui kHz = 1 kHz…). La radio riceve la frequenza\nmentre giri; il numero mostrato è quello scelto finché la radio non conferma.	SKAŅOŠANA AR RITENI\nPele uz frekvences cipara (VFO A vai VFO B) un ritenis: šis cipars palielinās vai samazinās par vienu, ar pārnesi\nuz cipariem pa kreisi (simtos Hz viens solis = 100 Hz, kHz = 1 kHz…). Stacija saņem frekvenci,\nkamēr griez; rādītais skaitlis ir izvēlētais, līdz stacija apstiprina.
+SkyRoof chiara	SkyRoof gaišs
+SkyRoof classica	SkyRoof klasisks
+SkyRoof fuoco	SkyRoof uguns
+SkyRoof spettro	SkyRoof spektrs
+SkyRoof verde	SkyRoof zaļš
+SkyRoof viola	SkyRoof violets
+Soglia	Slieksnis
+Soglie e attivazione: Impostazioni › Radio (server) › Protezione ROS. Ogni blocco è scritto in sessioni.log.	Sliekšņi un aktivizēšana: Iestatījumi › Stacija (serveris) › SWR aizsardzība. Katra bloķēšana tiek ierakstīta sessioni.log.
+solo ascolto	tikai klausīšanās
+Sopra la soglia di avviso la barra del ROS lampeggia; sopra la soglia di blocco, per due letture di fila, il PTT si toglie, i messaggi e il CW si fermano e la trasmissione resta bloccata finché l'operatore non la sblocca dalla finestra che compare sul client (e qui).	Virs brīdinājuma sliekšņa SWR josla mirgo; virs bloķēšanas sliekšņa divos secīgos nolasījumos PTT atlaižas, ziņojumi un CW apstājas, un raidīšana paliek bloķēta, līdz operators to atbloķē logā, kas parādās klientā (un šeit).
+spento	izslēgts
+spento (Impostazioni › Panadapter)	izslēgts (Iestatījumi › Panadapteris)
+spento nelle Impostazioni	izslēgts Iestatījumos
+SPLIT\nVFO B = VFO A + offset, da −50 a +50 kHz; passo 1 kHz in fonia, 0,1 kHz in CW.	SPLIT\nVFO B = VFO A + nobīde, no −50 līdz +50 kHz; solis 1 kHz runā, 0,1 kHz CW.
+SPLIT attivo · RX su VFO A, TX su VFO B	SPLIT ieslēgts · RX uz VFO A, TX uz VFO B
+Squelch vocale	Runas slāpētājs
+Squelch vocale in SSB, AM e FM: apre solo con la voce, non con portanti o scariche	Runas slāpētājs SSB, AM un FM: atveras tikai uz runu, nevis uz nesējiem vai troksni
+statistiche audio: pacchetti ricevuti 	audio statistika: saņemtās paketes 
+Stato	Stāvoklis
+stato sconosciuto	nezināms stāvoklis
+STAZIONE	STACIJA
+stessa porta per PTT e CW: CW su 	tas pats ports PTT un CW: CW uz 
+Sto cercando il router: attendi qualche secondo.	Meklēju maršrutētāju: pagaidi dažas sekundes.
+STRUMENTI	MĒRINSTRUMENTI
+Strumento ALC	ALC mērinstruments
+Su di un passo	Viens solis uz augšu
+Su Windows serve una coppia di porte virtuali com0com (per esempio COM10 e COM11): qui scegli una delle due, nel programma di log l'altra come porta del WinKeyer.	Windows vajag com0com virtuālo portu pāri (piemēram, COM10 un COM11): izvēlies vienu šeit un otru žurnālu programmā kā WinKeyer portu.
+Sul server (comune a tutti i client)	Serverī (kopīgi visiem klientiem)
+Tasti globali non disponibili senza X11 (Wayland)	Globālie īsinājumtaustiņi nav pieejami bez X11 (Wayland)
+Tasti globali non disponibili: 	Globālie īsinājumtaustiņi nav pieejami: 
+tasto CW manuale	manuāls CW taustiņš
+Tasto CW manuale: sul server imposta l'invio CW su una linea DTR o RTS	Manuāls CW taustiņš: iestati CW sūtīšanu serverī uz DTR vai RTS līniju
+TASTO CW USB E MIDI	USB UN MIDI CW TAUSTIŅŠ
+TASTO CW USB E MIDI (client, dalla 0.3.6)\nImpostazioni › Tasto CW USB e MIDI. Modo tastiera (VBand, Vail e simili): Ctrl sinistro = punto, Ctrl destro =\nlinea. Manipolatore iambico modo A o B, oppure tasto verticale; velocità 5-60 WPM, scambio punto/linea, tono di\nascolto sul PC al pitch CW. MIDI (Vail in modo MIDI, TinyMIDI): Do = verticale, Do# = punto, Re = linea; Windows\ne Linux (gruppo «audio»), non sul Mac. Il manipolatore è sul client e manda i tempi del tasto al server, che li\nripete con il ritardo fisso del tasto CW. Nella pagina web: Impostazioni › Tasto CW (tastiera; MIDI con Chrome/Edge).	USB UN MIDI CW TAUSTIŅŠ (klients, kopš 0.3.6)\nIestatījumi › USB un MIDI CW taustiņš. Tastatūras režīms (VBand, Vail un līdzīgi): kreisais Ctrl = punkts, labais Ctrl =\nsvītra. Jambiskais taustiņš režīms A vai B, vai taisns taustiņš; ātrums 5-60 WPM, punkta/svītras apmaiņa, kontroles\ntonis datorā ar CW toņa augstumu. MIDI (Vail MIDI režīmā, TinyMIDI): C = taisns, C# = punkts, D = svītra; Windows\nun Linux (grupa «audio»), ne Mac. Taustiņš ir klientā un sūta manipulācijas laikus serverim, kas\ntos atkārto ar CW taustiņa fiksēto aizturi. Tīmekļa lapā: Iestatījumi › CW taustiņš (tastatūra; MIDI ar Chrome/Edge).
+Tasto MIDI (Vail in modo MIDI, TinyMIDI): nota Do = verticale, Do# = punto, Re = linea	MIDI taustiņš (Vail MIDI režīmā, TinyMIDI): nots C = taisns, C# = punkts, D = svītra
+Tasto MIDI non disponibile: 	MIDI taustiņš nav pieejams: 
+Tasto su linea DTR	Taustiņš uz DTR līnijas
+Tasto su linea RTS	Taustiņš uz RTS līnijas
+tasto su porta seriale	taustiņš seriālajā portā
+Tasto USB in modo tastiera (VBand, Vail): Ctrl sinistro = punto, Ctrl destro = linea	USB taustiņš tastatūras režīmā (VBand, Vail): kreisais Ctrl = punkts, labais Ctrl = svītra
+Tasto verticale	Taisns taustiņš
+Tavolozze di SkyRoof (VE3NEA) o quella originale; valgono anche per il panadapter.	SkyRoof (VE3NEA) paletes vai oriģinālā; tās darbojas arī panadapterim.
+TCI (ExpertSDR, Thetis e altri SDR)	TCI (ExpertSDR, Thetis un citi SDR)
+TCI non collegato	TCI nav savienots
+TCI · audio della radio	TCI · stacijas audio
+TCI · flusso IQ	TCI · IQ plūsma
+TCI: collegamento in corso	TCI: savienojos
+Tempo massimo (da 30 a 600 s): conta le trasmissioni comandate dal programma (PTT, messaggi, tasto CW su linea seriale, programmi digitali); allo scadere il PTT si toglie e resta tolto finché l'operatore non lo rilascia. Precedenza: se la radio trasmette senza che il programma l'abbia comandata (microfono o PTT della radio), o se si preme il PTT di questo programma sul server, la trasmissione del client si blocca per i minuti scelti (da 1 a 30); funziona con le radio che dicono via CAT quando sono in trasmissione. Il blocco si toglie prima con un clic sulla riga sotto il PTT.	Maksimālais laiks (no 30 līdz 600 s): skaita programmas ieslēgtos raidījumus (PTT, ziņojumi, CW taustiņš uz seriālās līnijas, digitālās programmas); kad tas beidzas, PTT atlaižas un paliek atlaists, līdz operators atlaiž. Priekšroka: ja stacija raida, programmai to neieslēdzot (stacijas mikrofons vai PTT), vai ja serverī nospiež šīs programmas PTT, klienta raidīšana tiek bloķēta uz izvēlētajām minūtēm (no 1 līdz 30); darbojas ar stacijām, kas caur CAT paziņo, kad raida. Bloķēšanu noņem agrāk ar klikšķi uz rindas zem PTT.
+Tempo massimo di trasmissione (	Maksimālais raidīšanas laiks (
+Tempo massimo di trasmissione raggiunto: rilascia il PTT per trasmettere di nuovo.	Sasniegts maksimālais raidīšanas laiks: atlaid PTT, lai raidītu atkal.
+Tempo massimo di trasmissione, blocco dei cambi di frequenza in trasmissione, precedenza a chi è alla radio e solo ascolto si impostano sul server: valgono per tutti i client.	Maksimālais raidīšanas laiks, frekvences maiņu bloķēšana raidīšanas laikā, priekšroka tam, kurš ir pie stacijas, un tikai klausīšanās tiek iestatīti serverī: tie darbojas visiem klientiem.
+Tempo massimo di una trasmissione	Raidījuma maksimālais laiks
+tentativo 	mēģinājumi 
+tenuta dello squelch	slāpētāja aizture
+Testo da trasmettere	Raidāmais teksts
+Togli accesso	Noņemt piekļuvi
+Togli dall'elenco	Noņemt no saraksta
+Togli il mute da solo	Noņemt apklusināšanu automātiski
+Togli mute	Noņemt apklusināšanu
+Toglie i blocchi del firewall di Windows per questo programma (anche quelli creati premendo «Annulla» alla prima richiesta di Windows) e consente le connessioni in arrivo su tutte le reti. Chiede la conferma di amministratore.	Noņem Windows ugunsmūra bloķējumus šai programmai (arī tos, kas radās, nospiežot «Atcelt» pie pirmā Windows jautājuma) un atļauj ienākošos savienojumus visos tīklos. Prasa administratora apstiprinājumu.
+Tolgo il blocco della trasmissione remota? Il client potrà trasmettere subito.	Noņemt attālās raidīšanas bloķēšanu? Klients varēs raidīt uzreiz.
+Tolgo l'accesso a «	Noņemu piekļuvi «
+Tolgo «	Noņemu «
+Tono di ascolto qui (al pitch CW del programma)	Kontroles tonis šeit (ar programmas CW toņa augstumu)
+Trasmissione bloccata per ROS alto: testo CW non inviato	Raidīšana bloķēta augsta SWR dēļ: CW teksts nav nosūtīts
+Trasmissione bloccata: ROS 	Raidīšana bloķēta: SWR 
+trasmissione dalla radio	raidīšana no stacijas
+Trasmissione del client bloccata per 	Klienta raidīšana bloķēta uz 
+Trasmissione non permessa: 	Raidīšana nav atļauta: 
+Trasmissione sbloccata.	Raidīšana atbloķēta.
+Trasmissione sbloccata: controlla antenna e cavi prima di trasmettere	Raidīšana atbloķēta: pirms raidīšanas pārbaudi antenu un kabeļus
+Troppi codici sbagliati (	Pārāk daudz nepareizu kodu (
+Troppi tentativi sbagliati: riprova tra qualche minuto.	Pārāk daudz nepareizu mēģinājumu: mēģini vēlreiz pēc dažām minūtēm.
+Trovata su 	Atrasts portā 
+Trovati 	Atrasts 
+trovato il router giusto con UPnP · IP esterno dichiarato: 	atradu pareizo maršrutētāju ar UPnP · paziņotā ārējā IP: 
+Trovato un cavo virtuale: funziona in semi-duplex (ricezione e trasmissione si alternano sullo stesso cavo).	Atradu vienu virtuālo kabeli: tas darbojas pusdupleksā (uztveršana un raidīšana mainās tajā pašā kabelī).
+TX e RX su VFO A	TX un RX uz VFO A
+TX · audio inviato	TX · raidītais audio
+TX · MESSAGGIO	TX · ZIŅOJUMS
+UDP bloccato o STUN non raggiungibile	UDP bloķēts vai STUN nav sasniedzams
+ULTIMI QSO	PĒDĒJIE QSO
+Un client in solo ascolto non può cambiare la protezione ROS.	Klients tikai klausīšanās režīmā nevar mainīt SWR aizsardzību.
+Un client in solo ascolto non può chiedere lo scambio dei ruoli.	Klients tikai klausīšanās režīmā nevar lūgt lomu maiņu.
+Un client in solo ascolto non può sbloccare la trasmissione.	Klients tikai klausīšanās režīmā nevar atbloķēt raidīšanu.
+UPnP attivo (	UPnP ieslēgts (
+UPnP attivo sul router (	UPnP ieslēgts maršrutētājā (
+UPnP da un apparecchio della rete (	UPnP no ierīces tīklā (
+UPNP E LED\nAll'avvio (server e client) una finestra dice se il router ha UPnP attivo e, se manca, la causa probabile e cosa\nfare. Il LED «UPnP» in alto è verde lampeggiante finché il router risponde (controllo ogni 60 s), rosso se manca,\ngrigio durante la ricerca. Clic sul LED per riaprire la finestra.	UPNP UN LAMPIŅA\nPalaižot (serveris un klients) logs rāda, vai maršrutētājam ir ieslēgts UPnP, un, ja trūkst, iespējamo iemeslu un ko\ndarīt. Lampiņa «UPnP» augšā mirgo zaļā krāsā, kamēr maršrutētājs atbild (pārbaude ik pēc 60 s), sarkanā, ja trūkst,\npelēkā meklēšanas laikā. Noklikšķini uz lampiņas, lai atvērtu logu vēlreiz.
+UPnP era attivo ma il router ha smesso di rispondere.\n\n	UPnP bija ieslēgts, bet maršrutētājs pārstāja atbildēt.\n\n
+UPnP non disponibile · 	UPnP nav pieejams · 
+UPnP non disponibile: 	UPnP nav pieejams: 
+UPnP non risponde: provo NAT-PMP	UPnP neatbild: mēģinu NAT-PMP
+UPnP non trovato sul router (	UPnP maršrutētājā nav atrasts (
+UPnP non trovato sul router: clic per i dettagli	UPnP maršrutētājā nav atrasts: noklikšķini, lai redzētu sīkāk
+UPnP solo su un altro apparecchio della rete (	UPnP tikai citā ierīcē tīklā (
+UPnP sul router: ricerca in corso	UPnP maršrutētājā: meklēju
+UPnP: ricerca in corso	UPnP: meklēju
+UPnP: tentativo 	UPnP: mēģinājums 
+Usa programmi digitali (WSJT-X, JTDX, JS8Call, fldigi…) con questo client	Izmantot digitālās programmas (WSJT-X, JTDX, JS8Call, fldigi…) ar šo klientu
+Usa queste porte	Izmantot šos portus
+Usa un rigctld esterno già avviato	Izmantot jau darbojošos ārējo rigctld
+Uscita: verso l'ingresso TX della radio	Izeja: uz stacijas TX ieeju
+Utente	Lietotājs
+utente	lietotājs
+Vai	Iet
+Variabili: {MYCALL} mio nominativo · {CALL} corrispondente · {NR} numero progressivo · {RST} rapporto. Prova = ascolto in sidetone locale, senza trasmettere. In trasmissione il testo è inviato con il keyer interno della radio (send_morse).	Mainīgie: {MYCALL} mans izsaukuma signāls · {CALL} korespondents · {NR} kārtas numurs · {RST} atskaite. Izmēģināt = klausīties ar lokālu kontroles toni, neraidot. Raidot teksts tiek sūtīts ar stacijas iebūvēto manipulatoru (send_morse).
+Velocità	Ātrums
+velocità	ātrums
+Velocità RX	RX ātrums
+Velocità TX	TX ātrums
+Verde	Zaļš
+verde	zaļš
+verifico IPv4 / IPv6…	pārbaudu IPv4 / IPv6…
+versione non supportata	versija netiek atbalstīta
+VERSIONI COMPATIBILI\nServer e client devono avere versioni dello stesso «protocollo». La versione di questo PC è nella finestra «Informazioni e licenze».\n  Versioni          Protocollo   Compatibili con\n  0.1.0 – 0.1.3     1            solo 0.1.x\n  0.2.0 – 0.2.8     2            tutte le 0.2.x\n  0.3.0 - 0.4.0     3            solo 0.3.x (numero a 10 cifre, codice fisso, più client, sicurezza TX, panadapter; 0.3.1 browser;\n                                 0.3.2 aggiornamenti automatici)\nDentro la serie 0.2 alcune funzioni servono su tutti e due i PC:\n  scelta delle schede audio del server dal client ......... 0.2.1 o successiva\n  server senza UPnP e collegamento sulla rete locale ...... 0.2.2 o successiva\n  scambio della versione e controllo automatico ........... 0.2.3 o successiva\n  porte in uscita del client comunicate al server ......... 0.2.4 o successiva\n  protezione ROS (avviso e blocco della trasmissione) ..... 0.2.4 o successiva\n  CAT e audio del server via TCI ......................... 0.2.5 sul server\n  ciclo delle porte anche nell'abbinamento ............... 0.2.7 su entrambi i PC\n  numero a 10 cifre ed elenco dei server sul client ....... 0.3.0 su entrambi i PC\n  più client sul server e codice fisso del server ......... 0.3.0 su entrambi i PC\n  sicurezza in trasmissione, comandi radio, panadapter .... 0.3.0 su entrambi i PC\n  accesso dal browser (pagina web HTTPS) .................. 0.3.1 sul server\n  aggiornamenti automatici ............................... 0.3.2 su ciascun PC (ognuno si aggiorna per sé)\nDalla 0.2.3 i due PC si scambiano la versione (sul broker MQTT durante l'abbinamento e all'inizio di ogni\ncollegamento). Se il protocollo è diverso l'abbinamento si ferma e compare una finestra; se l'altro PC è\npiù vecchio compare un avviso. La versione dell'altro PC si vede nella riga della sua rete.	SADERĪGĀS VERSIJAS\nServerim un klientam jābūt tā paša «protokola» versijām. Šī datora versija ir logā «Par programmu un licences».\n  Versijas          Protokols    Saderīgas ar\n  0.1.0 – 0.1.3     1            tikai 0.1.x\n  0.2.0 – 0.2.8     2            visām 0.2.x\n  0.3.0 - 0.4.0     3            tikai 0.3.x (10 ciparu numurs, fiksētais kods, vairāki klienti, raidīšanas drošība, panadapteris; 0.3.1 pārlūks;\n                                 0.3.2 automātiska atjaunināšana)\n0.2 sērijā dažām funkcijām jābūt abos datoros:\n  servera skaņas karšu izvēle no klienta ................ 0.2.1 vai jaunāka\n  serveris bez UPnP un savienojums lokālajā tīklā ....... 0.2.2 vai jaunāka\n  versiju apmaiņa un automātiska pārbaude ............... 0.2.3 vai jaunāka\n  klienta izejošie porti paziņoti serverim .............. 0.2.4 vai jaunāka\n  SWR aizsardzība (brīdinājums un raidīšanas bloķēšana) . 0.2.4 vai jaunāka\n  servera CAT un audio caur TCI ......................... 0.2.5 serverī\n  portu cikls arī sapārošanā ............................ 0.2.7 abos datoros\n  10 ciparu numurs un serveru saraksts klientā .......... 0.3.0 abos datoros\n  vairāki klienti serverī un fiksētais kods ............. 0.3.0 abos datoros\n  raidīšanas drošība, stacijas komandas, panadapteris ... 0.3.0 abos datoros\n  piekļuve caur pārlūku (HTTPS tīmekļa lapa) ............ 0.3.1 serverī\n  automātiska atjaunināšana ............................. 0.3.2 katrā datorā (katrs atjaunina sevi)\nKopš 0.2.3 abi datori apmainās ar savām versijām (caur MQTT brokeri sapārošanā un katra\nsavienojuma sākumā). Ja protokols atšķiras, sapārošana apstājas un parādās logs; ja otrs dators ir\nvecāks, parādās brīdinājums. Otra datora versija redzama tā tīkla rindā.
+Versioni non compatibili	Versijas nav saderīgas
+verso il programma: 	uz programmu: 
+Viola	Violets
+viola	violets
+virtuale	virtuāls
+VOICE KEYER · 8 messaggi WAV	BALSS MANIPULATORS · 8 WAV ziņojumi
+Vol. ingr.	Skaļ. iek.
+Vol. usc.	Skaļ. ār.
+VOX (nessun comando)	VOX (nav komandas)
+VOX (si accende solo con il pulsante «VOX» accanto al PTT del client, ed è spento a ogni avvio): soglia in dBFS sul microfono (più bassa = più sensibile, di solito tra -40 e -25) e tenuta in millisecondi dopo l'ultima parola. Serve la cuffia: con l'altoparlante il VOX si accenderebbe con l'audio della radio (il programma prova a riconoscerlo e lo ignora). Opus: banda dell'audio compresso in ciascun verso; 16 kbit/s va bene quasi sempre, 8 kbit/s per il telefono in giro, 24-32 per la musica dei net.	VOX (ieslēdzas tikai ar pogu «VOX» blakus klienta PTT un katrā palaišanā ir izslēgts): mikrofona slieksnis dBFS (zemāks = jutīgāks, parasti no -40 līdz -25) un aizture milisekundēs pēc pēdējā vārda. Nepieciešamas austiņas: ar skaļruni VOX ieslēgtos uz stacijas audio (programma mēģina to atpazīt un ignorēt). Opus: saspiestā audio joslas platums katrā virzienā; 16 kbit/s gandrīz vienmēr pietiek, 8 kbit/s tālrunim ceļā, 24-32 mūzikai apļos.
+VOX, SQUELCH VOCALE E REGISTRAZIONE	VOX, RUNAS SLĀPĒTĀJS UN IERAKSTĪŠANA
+VOX: soglia	VOX: slieksnis
+Vuoi chiedere al peer di invertire i ruoli? Il server diventerà client e viceversa.	Lūgt korespondentam apmainīties lomām? Serveris kļūs par klientu un otrādi.
+WEB porta 	WEB ports 
+Windows nega l'accesso al microfono: sbloccalo in Impostazioni › Privacy › Microfono sul server.	Windows liedz piekļuvi mikrofonam: atļauj to serverī sadaļā Iestatījumi › Konfidencialitāte › Mikrofons.
+WinKeyer non avviato: 	WinKeyer netika palaists: 
+WINKEYER PER I PROGRAMMI DI LOG (CLIENT)	WINKEYER ŽURNĀLU PROGRAMMĀM (KLIENTS)
+WinKeyer per i programmi di log (N1MM, DXLog, TR4W, Win-Test, QLog…): il CW che mandano parte dalla radio	WinKeyer žurnālu programmām (N1MM, DXLog, TR4W, Win-Test, QLog…): to sūtītais CW iziet no stacijas
+«Aggiorna adesso» la installa e riavvia il programma.	«Atjaunināt tagad» to instalē un restartē programmu.
+«Porta al pitch» sposta il VFO A perché questo segnale cada sul pitch del decodificatore principale.	«Uz toni» pārvieto VFO A tā, lai šis signāls nonāktu uz galvenā dekodera toņa.
+«virtuale» crea una porta seriale finta: nel programma di log indica come porta del WinKeyer il percorso «winkeyer» nella cartella delle impostazioni (	«virtuāls» izveido simulētu seriālo portu: žurnālu programmā kā WinKeyer portu norādi ceļu «winkeyer» iestatījumu mapē (
+»  · Esc interrompe	»  · Esc pārtrauc
+» dall'elenco e cancello la sua chiave? Per usarlo di nuovo servirà un nuovo numero di abbinamento.	» no saraksta un dzēst tā atslēgu? Lai to izmantotu atkal, vajag jaunu sapārošanas numuru.
+» e come PTT «CAT». Non serve la porta seriale. La password resta cifrata su questo PC.	» un kā PTT «CAT». Seriālais ports nav vajadzīgs. Parole paliek šifrēta šajā datorā.
+» e mi collego a «	» un savienojas ar «
+» non si legge: abbinalo di nuovo.	» ir nelasāma: sapāro to vēlreiz.
+», uscita «	», izeja «
+»? Cancello la sua chiave: non potrà più collegarsi	»? Dzēšu tā atslēgu: tas vairs nevarēs savienoties
+È disponibile IP-TRX-CTRL 	Pieejams: IP-TRX-CTRL 
+■ Ferma	■ Apturēt
+▶ inviato · ◀ ricevuto	▶ nosūtīts · ◀ saņemts
+● Registra	● Ierakstīt
+Lingua dell'interfaccia. Le scritte non ancora tradotte si vedono in inglese (in italiano per l'inglese). Cambia al riavvio del programma.	Saskarnes valoda. Vēl netulkotie teksti tiek rādīti angliski. Izmaiņas stājas spēkā pēc programmas restartēšanas.
+Ingr.	Iek.
+Porta 	Ports 
+Motivo: 	Iemesls: 
+Stato: 	Stāvoklis: 
+Nominativo: 	Izsaukuma signāls: 
+Memoria: 	Atmiņa: 
