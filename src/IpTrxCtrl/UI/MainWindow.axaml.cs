@@ -332,6 +332,8 @@ namespace IpTrxCtrl.UI
                     _node.RequestSwap();
             };
             BtnHelp.Click += async (_, _) => await new HelpWindow().ShowDialog(this);
+            BtnGithub.Click += (_, _) => OpenUrl("https://github.com/" + Support.Repo);
+            BtnKofi.Click += (_, _) => OpenUrl("https://ko-fi.com/ic8tem");
 
             BtnSetQrg.Click += (_, _) => SendQrg();
             // server abbinati (client): scelta, uno per volta

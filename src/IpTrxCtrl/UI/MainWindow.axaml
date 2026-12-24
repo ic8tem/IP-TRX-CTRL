@@ -345,6 +345,7 @@
 
       <!-- ===================== Schede: keyer · CW · audio · collegamento ===================== -->
       <Border Classes="panel" Padding="8,4,8,8">
+        <Panel>
         <TabControl x:Name="Tabs" Padding="0,6,0,0">
 
           <TabItem x:Name="TabKeyer" Header="Keyer">
@@ -519,6 +520,12 @@
             </StackPanel>
           </TabItem>
         </TabControl>
+          <!-- GitHub e Ko-fi: a destra nella riga delle schede (l'intestazione è già piena) -->
+          <StackPanel Orientation="Horizontal" Spacing="6" HorizontalAlignment="Right" VerticalAlignment="Top" Margin="0,2,0,0">
+            <Button x:Name="BtnGithub" Classes="small" Content="GitHub" ToolTip.Tip="https://github.com/ic8tem/IP-TRX-CTRL" />
+            <Button x:Name="BtnKofi" Classes="small" Content="♥ Ko-fi" ToolTip.Tip="https://ko-fi.com/ic8tem" />
+          </StackPanel>
+        </Panel>
       </Border>
 
       <!-- server non raggiungibile (client): resta sempre in vista -->
