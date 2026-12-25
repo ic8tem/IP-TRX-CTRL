@@ -558,8 +558,8 @@ Invia	إرسال
 Invio ai programmi di log spento: si accende in Impostazioni › REGISTRO DEI QSO.	الإرسال إلى برامج السجل معطّل: فعّله في الإعدادات › سجل QSO.
 Invio CW (testo delle macro dal client)	إرسال CW (نص ماكرو من العميل)
 IP pubblico non verificabile dai servizi esterni	IP العام غير قابل للتحقق عبر خدمات خارجية
-IP pubblico visto da internet: 	IP العام غير قابل للتحقق عبر خدمات خارجية 
-IP server	IP العام كما يُرى من الإنترنت:
+IP pubblico visto da internet: 	IP العام كما يُرى من الإنترنت: 
+IP server	IP الخادم
 IP-TRX-CTRL abbinamento	اقتران IP-TRX-CTRL
 IP-TRX-CTRL abbinamento client	اقتران عميل IP-TRX-CTRL
 IP-TRX-CTRL azzurra	IP-TRX-CTRL أزرق فاتح

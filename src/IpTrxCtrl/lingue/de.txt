@@ -558,8 +558,8 @@ Invia	Senden
 Invio ai programmi di log spento: si accende in Impostazioni › REGISTRO DEI QSO.	Senden an Logprogramme ist aus: einschalten unter Einstellungen › QSO-LOGBUCH.
 Invio CW (testo delle macro dal client)	CW-Senden (Makrotext vom Client)
 IP pubblico non verificabile dai servizi esterni	Öffentliche IP von externen Diensten nicht prüfbar
-IP pubblico visto da internet: 	Öffentliche IP von externen Diensten nicht prüfbar 
-IP server	Aus dem Internet gesehene öffentliche IP:
+IP pubblico visto da internet: 	Aus dem Internet gesehene öffentliche IP: 
+IP server	Server-IP
 IP-TRX-CTRL abbinamento	IP-TRX-CTRL Kopplung
 IP-TRX-CTRL abbinamento client	IP-TRX-CTRL Kopplung des Clients
 IP-TRX-CTRL azzurra	IP-TRX-CTRL hellblau

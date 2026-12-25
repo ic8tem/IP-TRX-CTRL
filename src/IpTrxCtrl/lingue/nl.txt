@@ -558,8 +558,8 @@ Invia	Verzenden
 Invio ai programmi di log spento: si accende in Impostazioni › REGISTRO DEI QSO.	Verzenden naar logprogramma's staat uit: aanzetten in Instellingen › QSO-LOGBOEK.
 Invio CW (testo delle macro dal client)	CW verzenden (macrotekst vanaf de client)
 IP pubblico non verificabile dai servizi esterni	Publiek IP niet controleerbaar door externe diensten
-IP pubblico visto da internet: 	Publiek IP niet controleerbaar door externe diensten 
-IP server	Publiek IP gezien vanaf internet:
+IP pubblico visto da internet: 	Publiek IP gezien vanaf internet: 
+IP server	Server-IP
 IP-TRX-CTRL abbinamento	IP-TRX-CTRL koppeling
 IP-TRX-CTRL abbinamento client	IP-TRX-CTRL koppeling van de client
 IP-TRX-CTRL azzurra	IP-TRX-CTRL lichtblauw

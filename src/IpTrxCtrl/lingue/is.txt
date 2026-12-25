@@ -558,8 +558,8 @@ Invia	Senda
 Invio ai programmi di log spento: si accende in Impostazioni › REGISTRO DEI QSO.	Sending til dagbókarforrita er óvirk: kveiktu á henni í Stillingum › QSO-DAGBÓK.
 Invio CW (testo delle macro dal client)	CW-sending (fjölvatexti frá biðlaranum)
 IP pubblico non verificabile dai servizi esterni	Opinber IP ekki prófanleg af ytri þjónustum
-IP pubblico visto da internet: 	Opinber IP ekki prófanleg af ytri þjónustum 
-IP server	Opinber IP séð af netinu:
+IP pubblico visto da internet: 	Opinber IP séð af netinu: 
+IP server	IP þjóns
 IP-TRX-CTRL abbinamento	IP-TRX-CTRL pörun
 IP-TRX-CTRL abbinamento client	IP-TRX-CTRL pörun biðlara
 IP-TRX-CTRL azzurra	IP-TRX-CTRL ljósblátt

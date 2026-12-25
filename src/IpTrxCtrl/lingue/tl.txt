@@ -558,8 +558,8 @@ Invia	Ipadala
 Invio ai programmi di log spento: si accende in Impostazioni › REGISTRO DEI QSO.	Naka-off ang pagpapadala sa mga log program: i-on ito sa Mga Setting › QSO LOG.
 Invio CW (testo delle macro dal client)	Pagpapadala ng CW (macro na teksto mula sa client)
 IP pubblico non verificabile dai servizi esterni	Hindi mabe-verify ang pampublikong IP gamit ang external na serbisyo
-IP pubblico visto da internet: 	Hindi mabe-verify ang pampublikong IP gamit ang external na serbisyo 
-IP server	Pampublikong IP ayon sa nakikita mula sa internet:
+IP pubblico visto da internet: 	Pampublikong IP ayon sa nakikita mula sa internet: 
+IP server	IP ng server
 IP-TRX-CTRL abbinamento	Pag-pair ng IP-TRX-CTRL
 IP-TRX-CTRL abbinamento client	Pag-pair ng client ng IP-TRX-CTRL
 IP-TRX-CTRL azzurra	IP-TRX-CTRL mapusyaw na asul

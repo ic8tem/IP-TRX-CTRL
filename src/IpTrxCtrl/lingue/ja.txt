@@ -558,8 +558,8 @@ Invia	送信
 Invio ai programmi di log spento: si accende in Impostazioni › REGISTRO DEI QSO.	ログソフトへの送信はオフです：設定 › QSO ログ で有効にしてください。
 Invio CW (testo delle macro dal client)	CW 送信（クライアントからのマクロテキスト）
 IP pubblico non verificabile dai servizi esterni	外部サービスでグローバル IP を確認できません
-IP pubblico visto da internet: 	外部サービスでグローバル IP を確認できません 
-IP server	インターネットから見たグローバル IP：
+IP pubblico visto da internet: 	インターネットから見たグローバル IP： 
+IP server	サーバー IP
 IP-TRX-CTRL abbinamento	IP-TRX-CTRL ペアリング
 IP-TRX-CTRL abbinamento client	IP-TRX-CTRL クライアントのペアリング
 IP-TRX-CTRL azzurra	IP-TRX-CTRL ライトブルー

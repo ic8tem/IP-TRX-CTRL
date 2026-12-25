@@ -558,8 +558,8 @@ Invia	Odeslat
 Invio ai programmi di log spento: si accende in Impostazioni › REGISTRO DEI QSO.	Odesílání do deníkových programů je vypnuto: zapni ho v Nastavení › DENÍK QSO.
 Invio CW (testo delle macro dal client)	Odesílání CW (text makra od klienta)
 IP pubblico non verificabile dai servizi esterni	Veřejnou IP nelze ověřit externími službami
-IP pubblico visto da internet: 	Veřejnou IP nelze ověřit externími službami 
-IP server	Veřejná IP viděná z internetu:
+IP pubblico visto da internet: 	Veřejná IP viděná z internetu: 
+IP server	IP serveru
 IP-TRX-CTRL abbinamento	Párování IP-TRX-CTRL
 IP-TRX-CTRL abbinamento client	Párování klienta IP-TRX-CTRL
 IP-TRX-CTRL azzurra	IP-TRX-CTRL světle modrá

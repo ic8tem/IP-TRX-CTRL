@@ -558,8 +558,8 @@ Invia	Αποστολή
 Invio ai programmi di log spento: si accende in Impostazioni › REGISTRO DEI QSO.	Η αποστολή σε προγράμματα ημερολογίου είναι απενεργοποιημένη: ενεργοποίησέ τη στις Ρυθμίσεις › ΗΜΕΡΟΛΟΓΙΟ QSO.
 Invio CW (testo delle macro dal client)	Αποστολή CW (κείμενο μακροεντολής από τον πελάτη)
 IP pubblico non verificabile dai servizi esterni	Η δημόσια IP δεν μπορεί να ελεγχθεί από εξωτερικές υπηρεσίες
-IP pubblico visto da internet: 	Η δημόσια IP δεν μπορεί να ελεγχθεί από εξωτερικές υπηρεσίες 
-IP server	Δημόσια IP όπως φαίνεται από το διαδίκτυο:
+IP pubblico visto da internet: 	Δημόσια IP όπως φαίνεται από το διαδίκτυο: 
+IP server	IP διακομιστή
 IP-TRX-CTRL abbinamento	Σύζευξη IP-TRX-CTRL
 IP-TRX-CTRL abbinamento client	Σύζευξη πελάτη IP-TRX-CTRL
 IP-TRX-CTRL azzurra	IP-TRX-CTRL γαλάζιο

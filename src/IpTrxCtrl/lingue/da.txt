@@ -558,8 +558,8 @@ Invia	Send
 Invio ai programmi di log spento: si accende in Impostazioni › REGISTRO DEI QSO.	Afsendelse til logprogrammer er slået fra: slå den til i Indstillinger › QSO-LOG.
 Invio CW (testo delle macro dal client)	CW-afsendelse (makrotekst fra klienten)
 IP pubblico non verificabile dai servizi esterni	Offentlig IP kan ikke kontrolleres af eksterne tjenester
-IP pubblico visto da internet: 	Offentlig IP kan ikke kontrolleres af eksterne tjenester 
-IP server	Offentlig IP set fra internettet:
+IP pubblico visto da internet: 	Offentlig IP set fra internettet: 
+IP server	Server-IP
 IP-TRX-CTRL abbinamento	IP-TRX-CTRL parring
 IP-TRX-CTRL abbinamento client	IP-TRX-CTRL klientparring
 IP-TRX-CTRL azzurra	IP-TRX-CTRL lyseblå

@@ -558,8 +558,8 @@ Invia	Send
 Invio ai programmi di log spento: si accende in Impostazioni › REGISTRO DEI QSO.	Sending to logging programs is off: turn it on in Settings › QSO LOG.
 Invio CW (testo delle macro dal client)	CW sending (macro text from the client)
 IP pubblico non verificabile dai servizi esterni	Public IP not verifiable by external services
-IP pubblico visto da internet: 	Public IP not verifiable by external services 
-IP server	Public IP seen from the internet:
+IP pubblico visto da internet: 	Public IP seen from the internet: 
+IP server	Server IP
 IP-TRX-CTRL abbinamento	IP-TRX-CTRL pairing
 IP-TRX-CTRL abbinamento client	IP-TRX-CTRL client pairing
 IP-TRX-CTRL azzurra	IP-TRX-CTRL light blue

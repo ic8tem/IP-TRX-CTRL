@@ -558,8 +558,8 @@ Invia	Отправить
 Invio ai programmi di log spento: si accende in Impostazioni › REGISTRO DEI QSO.	Отправка в программы журнала отключена: включи её в Настройки › ЖУРНАЛ QSO.
 Invio CW (testo delle macro dal client)	Отправка CW (текст макроса от клиента)
 IP pubblico non verificabile dai servizi esterni	Публичный IP нельзя проверить внешними сервисами
-IP pubblico visto da internet: 	Публичный IP нельзя проверить внешними сервисами 
-IP server	Публичный IP, видимый из интернета:
+IP pubblico visto da internet: 	Публичный IP, видимый из интернета: 
+IP server	IP сервера
 IP-TRX-CTRL abbinamento	Сопряжение IP-TRX-CTRL
 IP-TRX-CTRL abbinamento client	Сопряжение клиента IP-TRX-CTRL
 IP-TRX-CTRL azzurra	IP-TRX-CTRL голубая

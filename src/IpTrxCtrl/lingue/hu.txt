@@ -558,8 +558,8 @@ Invia	Küldés
 Invio ai programmi di log spento: si accende in Impostazioni › REGISTRO DEI QSO.	A naplóprogramoknak küldés ki van kapcsolva: kapcsold be a Beállítások › QSO NAPLÓ részben.
 Invio CW (testo delle macro dal client)	CW küldés (makrószöveg a klienstől)
 IP pubblico non verificabile dai servizi esterni	A nyilvános IP külső szolgáltatásokkal nem ellenőrizhető
-IP pubblico visto da internet: 	A nyilvános IP külső szolgáltatásokkal nem ellenőrizhető 
-IP server	Az internetről látható nyilvános IP:
+IP pubblico visto da internet: 	Az internetről látható nyilvános IP: 
+IP server	Szerver IP
 IP-TRX-CTRL abbinamento	IP-TRX-CTRL párosítás
 IP-TRX-CTRL abbinamento client	IP-TRX-CTRL kliens párosítása
 IP-TRX-CTRL azzurra	IP-TRX-CTRL világoskék

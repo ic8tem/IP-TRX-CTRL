@@ -558,8 +558,8 @@ Invia	发送
 Invio ai programmi di log spento: si accende in Impostazioni › REGISTRO DEI QSO.	发送到日志程序已关闭：请在 设置 › QSO 日志 中启用。
 Invio CW (testo delle macro dal client)	CW 发送（来自客户端的宏文本）
 IP pubblico non verificabile dai servizi esterni	无法通过外部服务验证公网 IP
-IP pubblico visto da internet: 	无法通过外部服务验证公网 IP 
-IP server	从互联网看到的公网 IP：
+IP pubblico visto da internet: 	从互联网看到的公网 IP： 
+IP server	服务器 IP
 IP-TRX-CTRL abbinamento	IP-TRX-CTRL 配对
 IP-TRX-CTRL abbinamento client	IP-TRX-CTRL 客户端配对
 IP-TRX-CTRL azzurra	IP-TRX-CTRL 浅蓝

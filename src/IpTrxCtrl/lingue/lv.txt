@@ -558,8 +558,8 @@ Invia	Nosūtīt
 Invio ai programmi di log spento: si accende in Impostazioni › REGISTRO DEI QSO.	Sūtīšana uz žurnālu programmām ir izslēgta: ieslēdz to sadaļā Iestatījumi › QSO ŽURNĀLS.
 Invio CW (testo delle macro dal client)	CW sūtīšana (makro teksts no klienta)
 IP pubblico non verificabile dai servizi esterni	Publisko IP nevar pārbaudīt ar ārējiem pakalpojumiem
-IP pubblico visto da internet: 	Publisko IP nevar pārbaudīt ar ārējiem pakalpojumiem 
-IP server	Publiskā IP, kā redzama no interneta:
+IP pubblico visto da internet: 	Publiskā IP, kā redzama no interneta: 
+IP server	Servera IP
 IP-TRX-CTRL abbinamento	IP-TRX-CTRL sapārošana
 IP-TRX-CTRL abbinamento client	IP-TRX-CTRL klienta sapārošana
 IP-TRX-CTRL azzurra	IP-TRX-CTRL gaiši zils

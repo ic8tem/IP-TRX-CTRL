@@ -558,8 +558,8 @@ Invia	Gönder
 Invio ai programmi di log spento: si accende in Impostazioni › REGISTRO DEI QSO.	Kayıt programlarına gönderim kapalı: Ayarlar › QSO KAYDI bölümünden aç.
 Invio CW (testo delle macro dal client)	CW gönderimi (istemciden makro metni)
 IP pubblico non verificabile dai servizi esterni	Genel IP dış hizmetlerle doğrulanamıyor
-IP pubblico visto da internet: 	Genel IP dış hizmetlerle doğrulanamıyor 
-IP server	İnternetten görülen genel IP:
+IP pubblico visto da internet: 	İnternetten görülen genel IP: 
+IP server	Sunucu IP'si
 IP-TRX-CTRL abbinamento	IP-TRX-CTRL eşleştirme
 IP-TRX-CTRL abbinamento client	IP-TRX-CTRL istemci eşleştirmesi
 IP-TRX-CTRL azzurra	IP-TRX-CTRL açık mavi

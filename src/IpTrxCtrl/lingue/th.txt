@@ -558,8 +558,8 @@ Invia	ส่ง
 Invio ai programmi di log spento: si accende in Impostazioni › REGISTRO DEI QSO.	การส่งไปยังโปรแกรมบันทึกปิดอยู่: เปิดได้ที่ การตั้งค่า › บันทึก QSO
 Invio CW (testo delle macro dal client)	การส่ง CW (ข้อความแมโครจากไคลเอนต์)
 IP pubblico non verificabile dai servizi esterni	ตรวจ IP สาธารณะผ่านบริการภายนอกไม่ได้
-IP pubblico visto da internet: 	ตรวจ IP สาธารณะผ่านบริการภายนอกไม่ได้ 
-IP server	IP สาธารณะที่เห็นจากอินเทอร์เน็ต:
+IP pubblico visto da internet: 	IP สาธารณะที่เห็นจากอินเทอร์เน็ต: 
+IP server	IP เซิร์ฟเวอร์
 IP-TRX-CTRL abbinamento	การจับคู่ IP-TRX-CTRL
 IP-TRX-CTRL abbinamento client	การจับคู่ไคลเอนต์ IP-TRX-CTRL
 IP-TRX-CTRL azzurra	IP-TRX-CTRL ฟ้าอ่อน

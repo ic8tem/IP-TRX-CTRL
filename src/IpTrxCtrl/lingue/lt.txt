@@ -558,8 +558,8 @@ Invia	Siųsti
 Invio ai programmi di log spento: si accende in Impostazioni › REGISTRO DEI QSO.	Siuntimas į žurnalų programas išjungtas: įjunk jį skiltyje Nustatymai › QSO ŽURNALAS.
 Invio CW (testo delle macro dal client)	CW siuntimas (makrokomandos tekstas iš kliento)
 IP pubblico non verificabile dai servizi esterni	Viešo IP negalima patikrinti išorinėmis paslaugomis
-IP pubblico visto da internet: 	Viešo IP negalima patikrinti išorinėmis paslaugomis 
-IP server	Viešas IP, matomas iš interneto:
+IP pubblico visto da internet: 	Viešas IP, matomas iš interneto: 
+IP server	Serverio IP
 IP-TRX-CTRL abbinamento	IP-TRX-CTRL susiejimas
 IP-TRX-CTRL abbinamento client	IP-TRX-CTRL kliento susiejimas
 IP-TRX-CTRL azzurra	IP-TRX-CTRL šviesiai mėlyna

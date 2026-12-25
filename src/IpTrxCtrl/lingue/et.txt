@@ -558,8 +558,8 @@ Invia	Saada
 Invio ai programmi di log spento: si accende in Impostazioni › REGISTRO DEI QSO.	Saatmine logiprogrammidele on välja lülitatud: lülita see sisse menüüs Seaded › QSO LOGI.
 Invio CW (testo delle macro dal client)	CW-saade (makrotekst kliendilt)
 IP pubblico non verificabile dai servizi esterni	Avalikku IP-d ei saa välisteenustega kontrollida
-IP pubblico visto da internet: 	Avalikku IP-d ei saa välisteenustega kontrollida 
-IP server	Avalik IP internetist nähtuna:
+IP pubblico visto da internet: 	Avalik IP internetist nähtuna: 
+IP server	Serveri IP
 IP-TRX-CTRL abbinamento	IP-TRX-CTRL sidumine
 IP-TRX-CTRL abbinamento client	IP-TRX-CTRL kliendi sidumine
 IP-TRX-CTRL azzurra	IP-TRX-CTRL helesinine

@@ -558,8 +558,8 @@ Invia	Envoyer
 Invio ai programmi di log spento: si accende in Impostazioni › REGISTRO DEI QSO.	L'envoi aux logiciels de log est désactivé : il s'active dans Paramètres › CARNET DE TRAFIC.
 Invio CW (testo delle macro dal client)	Envoi CW (texte des macros depuis le client)
 IP pubblico non verificabile dai servizi esterni	IP publique non vérifiable par les services externes
-IP pubblico visto da internet: 	IP publique non vérifiable par les services externes 
-IP server	IP publique vue depuis internet :
+IP pubblico visto da internet: 	IP publique vue depuis internet : 
+IP server	IP du serveur
 IP-TRX-CTRL abbinamento	IP-TRX-CTRL appairage
 IP-TRX-CTRL abbinamento client	IP-TRX-CTRL appairage du client
 IP-TRX-CTRL azzurra	IP-TRX-CTRL bleu ciel

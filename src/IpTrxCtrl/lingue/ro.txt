@@ -558,8 +558,8 @@ Invia	Trimite
 Invio ai programmi di log spento: si accende in Impostazioni › REGISTRO DEI QSO.	Trimiterea către programele de jurnal e dezactivată: activeaz-o în Setări › JURNAL QSO.
 Invio CW (testo delle macro dal client)	Trimitere CW (text macro de la client)
 IP pubblico non verificabile dai servizi esterni	IP public neverificabil de servicii externe
-IP pubblico visto da internet: 	IP public neverificabil de servicii externe 
-IP server	IP public văzut din internet:
+IP pubblico visto da internet: 	IP public văzut din internet: 
+IP server	IP server
 IP-TRX-CTRL abbinamento	Asociere IP-TRX-CTRL
 IP-TRX-CTRL abbinamento client	Asociere client IP-TRX-CTRL
 IP-TRX-CTRL azzurra	IP-TRX-CTRL albastru deschis

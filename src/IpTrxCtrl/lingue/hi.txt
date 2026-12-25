@@ -558,8 +558,8 @@ Invia	भेजें
 Invio ai programmi di log spento: si accende in Impostazioni › REGISTRO DEI QSO.	लॉग प्रोग्राम को भेजना बंद है: सेटिंग्स › QSO लॉग में चालू करें।
 Invio CW (testo delle macro dal client)	CW ट्रांसमिशन (क्लाइंट से मैक्रो पाठ)
 IP pubblico non verificabile dai servizi esterni	सार्वजनिक IP बाहरी सेवाओं से सत्यापित नहीं हो सकता
-IP pubblico visto da internet: 	सार्वजनिक IP बाहरी सेवाओं से सत्यापित नहीं हो सकता 
-IP server	इंटरनेट से दिखने वाला सार्वजनिक IP:
+IP pubblico visto da internet: 	इंटरनेट से दिखने वाला सार्वजनिक IP: 
+IP server	सर्वर IP
 IP-TRX-CTRL abbinamento	IP-TRX-CTRL जोड़ना
 IP-TRX-CTRL abbinamento client	IP-TRX-CTRL क्लाइंट जोड़ना
 IP-TRX-CTRL azzurra	IP-TRX-CTRL हल्का नीला
