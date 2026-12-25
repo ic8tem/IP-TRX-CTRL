@@ -5,10 +5,11 @@
 # Uso: packaging/linux/make-rpm.sh <rid> <versione> <file .deb> <cartella di uscita>
 set -euo pipefail
 RID="$1"; VERSION="$2"; DEB="$3"; OUT="$4"
+# LIB: librerie richieste con il nome della libreria, uguale in Fedora e openSUSE (i nomi dei pacchetti sono diversi)
 case "$RID" in
-  linux-x64)   ARCH=x86_64 ;;
-  linux-arm64) ARCH=aarch64 ;;
-  linux-arm)   ARCH=armv7hl ;;
+  linux-x64)   ARCH=x86_64;  LIB="()(64bit)" ;;
+  linux-arm64) ARCH=aarch64; LIB="()(64bit)" ;;
+  linux-arm)   ARCH=armv7hl; LIB="" ;;
   *) echo "rid non gestito: $RID"; exit 1 ;;
 esac
 TOP="$(mktemp -d)"
@@ -27,7 +28,7 @@ License:        AGPL-3.0-or-later
 URL:            https://github.com/ic8tem/IP-TRX-CTRL
 Packager:       ic8tem <ic8tem@users.noreply.github.com>
 AutoReqProv:    no
-Requires:       fontconfig, libX11, libICE, libSM, alsa-lib
+Requires:       fontconfig, libX11.so.6${LIB}, libICE.so.6${LIB}, libSM.so.6${LIB}, libasound.so.2${LIB}
 Recommends:     hamlib, alsa-utils
 %global debug_package %{nil}
 %global __strip /bin/true
