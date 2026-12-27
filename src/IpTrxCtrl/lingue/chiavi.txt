@@ -1537,3 +1537,10 @@ Scrivi ogni QSO direttamente nel database di QLog (qlog.db), con DXCC, paese e z
 Database di QLog
 Vuoto = percorso predefinito di QLog. QLog può restare aperto: il QSO compare quando aggiorna la lista. Se QLog riceve già i QSO via UDP (WSJT-X), lascia attivo uno solo dei due modi, altrimenti il QSO arriva due volte (i doppioni entro 30 minuti vengono comunque scartati).
 CAT Kenwood non avviato: 
+Accordatore d'antenna della radio (Hamlib TUNER): acceso / spento
+Avvia l'accordatura: la radio trasmette una portante per qualche secondo (Hamlib TUNE)
+Filtro della radio: larghezza di banda in Hz (nel modo attuale)
+Accordatore d'antenna della radio (TUNER)
+Accordatura rifiutata: trasmissione bloccata per ROS alto. Controlla l'antenna e sblocca la trasmissione.
+Accordatura non avviata: la radio non accetta il comando TUNE da Hamlib.
+Accordatura non permessa: 

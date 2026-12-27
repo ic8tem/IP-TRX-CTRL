@@ -97,6 +97,18 @@ namespace IpTrxCtrl.UI
             BtnNb.Click += (_, _) => CtlToggle("NB", BtnNb);
             BtnAnf.Click += (_, _) => CtlToggle("ANF", BtnAnf);
             BtnComp.Click += (_, _) => CtlToggle("COMP", BtnComp);
+            // 0.6.1 (richiesta di S55OO): accordatore d'antenna e filtro della radio
+            BtnAtu.Click += (_, _) => CtlToggle("TUNER", BtnAtu);
+            BtnTune.Click += (_, _) => { _ctlClickedAt = DateTime.UtcNow; _node.SetRadioCtl("TUNE", 1); };
+            CmbFil.SelectionChanged += (_, _) =>
+            {
+                if (_filFilling || CmbFil.SelectedItem is not string sel) return;
+                if (int.TryParse(sel.Split(' ')[0], NumberStyles.Integer, CultureInfo.InvariantCulture, out int hz) && !string.IsNullOrEmpty(_tel.Mode))
+                {
+                    _filChosenAt = DateTime.UtcNow;
+                    _node.SetPassband(_tel.Mode, hz);
+                }
+            };
             BtnAtt.Click += (_, _) => { _ctlClickedAt = DateTime.UtcNow; _node.SetRadioCtl("ATT", -1); };
             BtnPre.Click += (_, _) => { _ctlClickedAt = DateTime.UtcNow; _node.SetRadioCtl("PREAMP", -1); };
             BtnAgc.Click += (_, _) => { _ctlClickedAt = DateTime.UtcNow; _node.SetRadioCtl("AGC", -1); };
@@ -210,6 +222,41 @@ namespace IpTrxCtrl.UI
             _node.SetFreqMode(hz, mode);
         }
 
+        // ---- 0.6.1 (richiesta di S55OO): filtro della radio scelto dal pannello dei comandi
+        private bool _filFilling;
+        private DateTime _filChosenAt = DateTime.MinValue;
+        private string _filKind = "";
+        private static readonly int[] FilCw = { 50, 100, 200, 250, 300, 400, 500, 600, 800, 1000, 1200, 1800, 2400, 3000, 3600 };
+        private static readonly int[] FilVoice = { 1800, 2100, 2400, 2700, 3000, 3600, 4000 };
+        private static readonly int[] FilData = { 500, 1000, 2000, 2400, 2700, 3000, 3600 };
+        private static readonly int[] FilAm = { 3000, 4000, 6000, 8000, 9000 };
+
+        private void RefreshFilterChoices(RigTelemetry t)
+        {
+            string m = (t.Mode ?? "").ToUpperInvariant();
+            int[] list = m.StartsWith("CW") ? FilCw : m.StartsWith("PKT") || m.StartsWith("RTTY") || m.StartsWith("DATA") ? FilData
+                       : m is "AM" or "FM" or "WFM" ? FilAm : FilVoice;
+            string kind = m.StartsWith("CW") ? "cw" : list == FilData ? "data" : list == FilAm ? "am" : "voice";
+            _filFilling = true;
+            try
+            {
+                if (kind != _filKind)
+                {
+                    _filKind = kind;
+                    CmbFil.ItemsSource = list.Select(h => h.ToString(CultureInfo.InvariantCulture) + " Hz").ToList();
+                }
+                CmbFil.IsEnabled = t.CatOk && !string.IsNullOrEmpty(t.Mode);
+                // mostra la larghezza letta dalla radio (non mentre l'utente ha appena scelto)
+                if (DateTime.UtcNow - _filChosenAt > TimeSpan.FromSeconds(3))
+                {
+                    int i = t.PassbandHz > 0 ? Array.IndexOf(list, t.PassbandHz) : -1;
+                    CmbFil.SelectedIndex = i;
+                    CmbFil.PlaceholderText = t.PassbandHz > 0 ? t.PassbandHz.ToString(CultureInfo.InvariantCulture) + " Hz" : "—";
+                }
+            }
+            finally { _filFilling = false; }
+        }
+
         private void CtlToggle(string name, Avalonia.Controls.Primitives.ToggleButton b)
         {
             _ctlClickedAt = DateTime.UtcNow;
@@ -306,6 +353,9 @@ namespace IpTrxCtrl.UI
             Tog(BtnNb, t.Nb, "Noise blanker (NB)");
             Tog(BtnAnf, t.Anf, "Notch automatico (ANF)");
             Tog(BtnComp, t.Comp, "Compressore del microfono della radio (COMP)");
+            Tog(BtnAtu, t.Tuner, "Accordatore d'antenna della radio (TUNER)");   // 0.6.1
+            BtnTune.IsEnabled = t.CatOk && !(IsClient && _node.Connected && !t.TxAllowed) && !t.Transmitting;
+            RefreshFilterChoices(t);
             BtnAtt.Content = "ATT " + (t.Att < 0 ? "—" : t.Att == 0 ? "OFF" : t.Att.ToString(CultureInfo.InvariantCulture));
             BtnPre.Content = "PRE " + (t.Preamp < 0 ? "—" : t.Preamp == 0 ? "OFF" : t.Preamp.ToString(CultureInfo.InvariantCulture));
             BtnAgc.Content = "AGC " + RigTelemetry.AgcName(t.Agc);

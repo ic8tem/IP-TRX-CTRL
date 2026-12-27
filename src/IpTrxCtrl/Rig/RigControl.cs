@@ -568,6 +568,7 @@ namespace IpTrxCtrl.Rig
                 t.Nb = FuncOn(await GetAsync("u NB", ct));
                 t.Anf = FuncOn(await GetAsync("u ANF", ct));
                 t.Comp = FuncOn(await GetAsync("u COMP", ct));
+                t.Tuner = FuncOn(await GetAsync("u TUNER", ct));   // 0.6.1 (S55OO): accordatore d'antenna
                 t.Att = LevelInt(await GetAsync("l ATT", ct));
                 t.Preamp = LevelInt(await GetAsync("l PREAMP", ct));
                 t.Agc = LevelInt(await GetAsync("l AGC", ct));
@@ -767,8 +768,15 @@ namespace IpTrxCtrl.Rig
             var t = Telemetry;
             switch (name)
             {
-                case "NR": case "NB": case "ANF": case "COMP":
+                case "NR": case "NB": case "ANF": case "COMP": case "TUNER":
                     await SetAsync($"U {name} {(value > 0.5f ? 1 : 0)}");
+                    break;
+                case "TUNE":
+                    // 0.6.1 (richiesta di S55OO): avvia l'accordatura (Hamlib vfo_op TUNE): la radio trasmette una portante
+                    // per qualche secondo. Rifiutata con la trasmissione bloccata per ROS alto: prima si controlla e si sblocca.
+                    if (_txBlocked) { Notice?.Invoke("Accordatura rifiutata: trasmissione bloccata per ROS alto. Controlla l'antenna e sblocca la trasmissione."); return; }
+                    if (!await SetAsync("G TUNE")) { Notice?.Invoke("Accordatura non avviata: la radio non accetta il comando TUNE da Hamlib."); return; }
+                    if (Telemetry.Tuner == 0) await SetAsync("U TUNER 1");   // alcune radio accordano solo con l'accordatore acceso
                     break;
                 case "SQL":
                     await SetAsync("L SQL " + Inv(Math.Round(Math.Clamp(value, 0f, 1f), 2)));
@@ -802,7 +810,7 @@ namespace IpTrxCtrl.Rig
                 default: return;
             }
             SessionLog.Write($"RADIO comando {name} {(value < 0 ? "passo successivo" : value.ToString("0.##", CultureInfo.InvariantCulture))}");
-            _unsupported.Remove(name is "NR" or "NB" or "ANF" or "COMP" ? "u " + name : "l " + name);
+            _unsupported.Remove(name is "NR" or "NB" or "ANF" or "COMP" or "TUNER" or "TUNE" ? "u " + (name == "TUNE" ? "TUNER" : name) : "l " + name);
             _ctlRefresh = true;
         }
 

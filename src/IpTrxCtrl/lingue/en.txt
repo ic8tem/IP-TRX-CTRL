@@ -1146,3 +1146,10 @@ Database di QLog	QLog database
 Vuoto = percorso predefinito di QLog. QLog può restare aperto: il QSO compare quando aggiorna la lista. Se QLog riceve già i QSO via UDP (WSJT-X), lascia attivo uno solo dei due modi, altrimenti il QSO arriva due volte (i doppioni entro 30 minuti vengono comunque scartati).	Empty = QLog's default path. QLog can stay open: the QSO appears when it refreshes the list. If QLog already receives QSOs via UDP (WSJT-X), keep only one of the two ways enabled, otherwise the QSO arrives twice (duplicates within 30 minutes are discarded anyway).
 CAT Kenwood non avviato: 	Kenwood CAT not started: 
 Radio	Radio
+Accordatore d'antenna della radio (Hamlib TUNER): acceso / spento	Radio's antenna tuner (Hamlib TUNER): on / off
+Avvia l'accordatura: la radio trasmette una portante per qualche secondo (Hamlib TUNE)	Start tuning: the radio transmits a carrier for a few seconds (Hamlib TUNE)
+Filtro della radio: larghezza di banda in Hz (nel modo attuale)	Radio filter: bandwidth in Hz (in the current mode)
+Accordatore d'antenna della radio (TUNER)	Radio's antenna tuner (TUNER)
+Accordatura rifiutata: trasmissione bloccata per ROS alto. Controlla l'antenna e sblocca la trasmissione.	Tuning refused: transmission locked for high SWR. Check the antenna and unlock transmission.
+Accordatura non avviata: la radio non accetta il comando TUNE da Hamlib.	Tuning not started: the radio does not accept the TUNE command from Hamlib.
+Accordatura non permessa: 	Tuning not allowed: 

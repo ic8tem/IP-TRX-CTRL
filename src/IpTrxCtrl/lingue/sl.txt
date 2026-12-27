@@ -1146,3 +1146,10 @@ Database di QLog	Baza QLog
 Vuoto = percorso predefinito di QLog. QLog può restare aperto: il QSO compare quando aggiorna la lista. Se QLog riceve già i QSO via UDP (WSJT-X), lascia attivo uno solo dei due modi, altrimenti il QSO arriva due volte (i doppioni entro 30 minuti vengono comunque scartati).	Prazno = privzeta pot QLoga. QLog lahko ostane odprt: zveza se pojavi, ko osveži seznam. Če QLog zveze že prejema prek UDP (WSJT-X), pustite vklopljen samo enega od obeh načinov, sicer zveza pride dvakrat (podvojene v 30 minutah se vseeno zavržejo).
 CAT Kenwood non avviato: 	Kenwood CAT ni zagnan: 
 Radio	Postaja
+Accordatore d'antenna della radio (Hamlib TUNER): acceso / spento	Antenski prilagodilnik postaje (Hamlib TUNER): vklop / izklop
+Avvia l'accordatura: la radio trasmette una portante per qualche secondo (Hamlib TUNE)	Začni prilagajanje: postaja nekaj sekund oddaja nosilec (Hamlib TUNE)
+Filtro della radio: larghezza di banda in Hz (nel modo attuale)	Filter postaje: pasovna širina v Hz (v trenutnem načinu dela)
+Accordatore d'antenna della radio (TUNER)	Antenski prilagodilnik postaje (TUNER)
+Accordatura rifiutata: trasmissione bloccata per ROS alto. Controlla l'antenna e sblocca la trasmissione.	Prilagajanje zavrnjeno: oddaja je zaklenjena zaradi visokega SWR. Preverite anteno in odklenite oddajo.
+Accordatura non avviata: la radio non accetta il comando TUNE da Hamlib.	Prilagajanje ni zagnano: postaja ne sprejema ukaza TUNE iz Hamliba.
+Accordatura non permessa: 	Prilagajanje ni dovoljeno: 

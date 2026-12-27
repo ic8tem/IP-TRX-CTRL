@@ -128,6 +128,7 @@ namespace IpTrxCtrl.Net
         public float TxBlockedSwr = float.NaN;  // ROS che ha fatto scattare il blocco
         // comandi della radio (-1 = sconosciuto o non disponibile con questa radio)
         public int Nr = -1, Nb = -1, Anf = -1, Comp = -1;   // 0 / 1
+        public int Tuner = -1;   // 0.6.1 (richiesta di S55OO): accordatore d'antenna della radio, 0 / 1, -1 = non disponibile
         public int Att = -1, Preamp = -1;                    // dB (o livello Hamlib), 0 = spento
         public int Agc = -1;                                 // valore Hamlib (2 FAST, 5 MID, 3 SLOW…)
         public float Sql = float.NaN;                        // 0..1
@@ -155,9 +156,18 @@ namespace IpTrxCtrl.Net
             .Bool(SwrProtect).F32(SwrWarnAt).F32(SwrTripAt).Bool(TxBlocked).F32(TxBlockedSwr)
             .I32(Nr).I32(Nb).I32(Anf).I32(Comp).I32(Att).I32(Preamp).I32(Agc).F32(Sql).F32(Alc)
             .I32(TxSeconds).I32(TxLimit).Bool(TxTimedOut).I32(LocalLockSec).Bool(QsyLock).Bool(TxAllowed).Str(TxDenied)
-            .Bool(PanAvailable).Str(PanStatus).Build();
+            .Bool(PanAvailable).Str(PanStatus)
+            .I32(Tuner)   // 0.6.1: in coda, le versioni precedenti lo ignorano
+            .Build();
 
-        public static RigTelemetry Decode(MsgReader r) => new()
+        public static RigTelemetry Decode(MsgReader r)
+        {
+            var t = DecodeBase(r);
+            if (!r.AtEnd) t.Tuner = r.I32();   // 0.6.1: assente se l'altro PC ha una versione precedente
+            return t;
+        }
+
+        private static RigTelemetry DecodeBase(MsgReader r) => new()
         {
             // gli inizializzatori sono valutati nell'ordine scritto: è lo stesso ordine di Encode
             FreqHz = r.I64(), Mode = r.Str(), FreqBHz = r.I64(), Split = r.Bool(),
