@@ -2194,7 +2194,13 @@ namespace IpTrxCtrl.Core
                             if (!IsServer) Notice?.Invoke(r.Str());
                             break;
                         case Msg.SetRadioCtl:
-                            if (IsServer) { string name = r.Str(); float v = r.F32(); _ = Rig.SetRadioCtlAsync(name, v); }
+                            if (IsServer)
+                            {
+                                string name = r.Str(); float v = r.F32();
+                                // 0.6.1: TUNE manda in trasmissione la radio: stesse regole del PTT (solo ascolto, operatore alla radio)
+                                if (name == "TUNE" && !SessionCanTransmit(out string whyTune)) { SendNotice("Accordatura non permessa: " + whyTune + "."); break; }
+                                _ = Rig.SetRadioCtlAsync(name, v);
+                            }
                             break;
                         case Msg.Memories:
                             if (!IsServer)

@@ -159,6 +159,13 @@
               <ToggleButton x:Name="BtnNb" Classes="small" Content="NB" Margin="0,0,4,4" ToolTip.Tip="Noise blanker (Hamlib NB)" />
               <ToggleButton x:Name="BtnAnf" Classes="small" Content="NOTCH" Margin="0,0,4,4" ToolTip.Tip="Notch automatico (Hamlib ANF)" />
               <ToggleButton x:Name="BtnComp" Classes="small" Content="COMP" Margin="0,0,10,4" ToolTip.Tip="Compressore del microfono della radio (Hamlib COMP)" />
+              <!-- 0.6.1 (richiesta di S55OO): accordatore d'antenna e filtro della radio -->
+              <ToggleButton x:Name="BtnAtu" Classes="small" Content="ATU" Margin="0,0,4,4" ToolTip.Tip="Accordatore d'antenna della radio (Hamlib TUNER): acceso / spento" />
+              <Button x:Name="BtnTune" Classes="small" Content="TUNE" Margin="0,0,10,4" ToolTip.Tip="Avvia l'accordatura: la radio trasmette una portante per qualche secondo (Hamlib TUNE)" />
+              <StackPanel Orientation="Horizontal" Spacing="4" Margin="0,0,10,4">
+                <TextBlock Text="FIL" FontSize="12" FontWeight="Bold" VerticalAlignment="Center" />
+                <ComboBox x:Name="CmbFil" Width="92" MinHeight="28" FontSize="11" ToolTip.Tip="Filtro della radio: larghezza di banda in Hz (nel modo attuale)" />
+              </StackPanel>
               <Button x:Name="BtnAtt" Classes="small" Content="ATT —" Margin="0,0,4,4" ToolTip.Tip="Attenuatore: ogni clic passa al valore successivo che la radio accetta, poi spento" />
               <Button x:Name="BtnPre" Classes="small" Content="PRE —" Margin="0,0,4,4" ToolTip.Tip="Preamplificatore: ogni clic passa al valore successivo, poi spento" />
               <Button x:Name="BtnAgc" Classes="small" Content="AGC —" Margin="0,0,10,4" ToolTip.Tip="AGC: veloce, medio, lento" />

@@ -104,3 +104,4 @@ Sul ramo `sviluppo/0.6.0`, oltre a questo piano, c'è finora una sola modifica d
 
 - Note della release 0.6.0: ringraziare IV3FSG Elvira, KR4RLU Robert (revisione dell'inglese) e S55OO Goran (N1MM+ e contest). Già nel README e in «Informazioni e licenze».
 - Traduzione inglese rivista da KR4RLU il 23/12/2026 (grid square, messaggi senza «I …», ecc.): applicata.
+- 27/12/2026: S55OO conferma che CAT Kenwood ed emulazione K1EL funzionano con N1MM+; chiede filtro CW e accordatore d'antenna. Fatti nella **0.6.3** (pre-release): pulsanti ATU e TUNE, scelta FIL del filtro; stato TUNER in coda alla telemetria (compatibile).

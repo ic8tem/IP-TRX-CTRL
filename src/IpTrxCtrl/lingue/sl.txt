@@ -1131,3 +1131,25 @@ Motivo: 	Razlog:
 Stato: 	Stanje: 
 Nominativo: 	Klicni znak: 
 Memoria: 	Pomnilnik: 
+Banda larga: automatica (solo con collegamento stabile)	Širokopasovni tok: samodejno (samo pri stabilni povezavi)
+Banda larga: sempre	Širokopasovni tok: vedno
+Banda larga: mai (solo comandi e audio in cuffia)	Širokopasovni tok: nikoli (samo ukazi in zvok v slušalkah)
+banda larga disattivata (solo comandi e audio)	širokopasovni tok izklopljen (samo ukazi in zvok)
+banda larga sospesa: collegamento instabile (solo comandi e audio)	širokopasovni tok začasno ustavljen: nestabilna povezava (samo ukazi in zvok)
+CAT KENWOOD PER I PROGRAMMI DI LOG (CLIENT)	KENWOOD CAT ZA DNEVNIŠKE PROGRAME (ODJEMALEC)
+CAT per i programmi di log (N1MM+, DXLog, Win-Test, TR4W…): vedono una radio Kenwood e comandano la radio remota	CAT za dnevniške programe (N1MM+, DXLog, Win-Test, TR4W…): vidijo postajo Kenwood in upravljajo oddaljeno postajo
+Serve un'altra coppia com0com, diversa da quella del WinKeyer (per esempio COM12 e COM13): qui una delle due, nel programma di log l'altra, con la radio scelta qui sotto e 57600 baud.	Potreben je drug par com0com, drugačen od tistega za WinKeyer (na primer COM12 in COM13): ena vrata tukaj, druga v dnevniškem programu, s spodaj izbrano postajo in 57600 baudov.
+«virtuale» crea una porta seriale finta: nel programma di log indica il percorso «kenwood-cat» nella cartella delle impostazioni (	«navidezna» ustvari lažna serijska vrata: v dnevniškem programu vpišite pot «kenwood-cat» v mapi z nastavitvami (
+ TX/RX del programma usano il PTT di IP-TRX-CTRL (con i suoi controlli); il CW si manda col WinKeyer qui sopra o col comando KY.	 TX/RX iz programa uporabljata PTT programa IP-TRX-CTRL (z vsemi njegovimi kontrolami); CW se pošlje z zgornjim WinKeyerjem ali z ukazom KY.
+Scrivi ogni QSO direttamente nel database di QLog (qlog.db), con DXCC, paese e zone presi da QLog stesso	Vsako zvezo zapiši neposredno v bazo QLog (qlog.db), z DXCC, državo in conami iz samega QLoga
+Database di QLog	Baza QLog
+Vuoto = percorso predefinito di QLog. QLog può restare aperto: il QSO compare quando aggiorna la lista. Se QLog riceve già i QSO via UDP (WSJT-X), lascia attivo uno solo dei due modi, altrimenti il QSO arriva due volte (i doppioni entro 30 minuti vengono comunque scartati).	Prazno = privzeta pot QLoga. QLog lahko ostane odprt: zveza se pojavi, ko osveži seznam. Če QLog zveze že prejema prek UDP (WSJT-X), pustite vklopljen samo enega od obeh načinov, sicer zveza pride dvakrat (podvojene v 30 minutah se vseeno zavržejo).
+CAT Kenwood non avviato: 	Kenwood CAT ni zagnan: 
+Radio	Postaja
+Accordatore d'antenna della radio (Hamlib TUNER): acceso / spento	Antenski prilagodilnik postaje (Hamlib TUNER): vklop / izklop
+Avvia l'accordatura: la radio trasmette una portante per qualche secondo (Hamlib TUNE)	Začni prilagajanje: postaja nekaj sekund oddaja nosilec (Hamlib TUNE)
+Filtro della radio: larghezza di banda in Hz (nel modo attuale)	Filter postaje: pasovna širina v Hz (v trenutnem načinu dela)
+Accordatore d'antenna della radio (TUNER)	Antenski prilagodilnik postaje (TUNER)
+Accordatura rifiutata: trasmissione bloccata per ROS alto. Controlla l'antenna e sblocca la trasmissione.	Prilagajanje zavrnjeno: oddaja je zaklenjena zaradi visokega SWR. Preverite anteno in odklenite oddajo.
+Accordatura non avviata: la radio non accetta il comando TUNE da Hamlib.	Prilagajanje ni zagnano: postaja ne sprejema ukaza TUNE iz Hamliba.
+Accordatura non permessa: 	Prilagajanje ni dovoljeno: 

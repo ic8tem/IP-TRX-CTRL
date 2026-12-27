@@ -33,6 +33,8 @@ I collegamenti portano solo ai file di questa release su github.com; gli stessi 
 
 ## Novità
 
+Novità della 0.6.3 (**pre-release** come le precedenti 0.6.x): **accordatore d'antenna** dal client (pulsante «ATU» acceso/spento e «TUNE» per accordare, con le regole del PTT e rifiutato con la trasmissione bloccata per ROS) e **filtro della radio** scelto dal pannello dei comandi («FIL», da 50 Hz in CW a 9 kHz in AM). I testi nuovi della 0.6.0 (CAT Kenwood, banda larga, QLog) e della 0.6.3 ora sono tradotti in inglese e sloveno. Richieste di S55OO Goran, che ha confermato che CAT Kenwood ed emulazione WinKeyer funzionano con N1MM+. *New: antenna tuner from the client («ATU» on/off and «TUNE», with the PTT rules, refused while transmission is locked for high SWR) and radio filter from the controls panel («FIL», 50 Hz in CW up to 9 kHz in AM). Requested by S55OO Goran, who confirmed that the Kenwood CAT and the WinKeyer emulation work with N1MM+.*
+
 Novità della 0.6.2 (**pre-release** come la 0.6.0 e la 0.6.1): pulsanti GitHub (la pagina del programma) e Ko-fi nella finestra principale. *New: GitHub and Ko-fi buttons in the main window.*
 
 Novità della 0.6.1 (**pre-release** come la 0.6.0: l'aggiornamento automatico non la installa finché non diventa una release normale): interfaccia anche in sloveno (Slovenščina), 38 lingue in tutto. *New: the interface is now in Slovenian too (38 languages in all).*
