@@ -1153,3 +1153,4 @@ Accordatore d'antenna della radio (TUNER)	Radio's antenna tuner (TUNER)
 Accordatura rifiutata: trasmissione bloccata per ROS alto. Controlla l'antenna e sblocca la trasmissione.	Tuning refused: transmission locked for high SWR. Check the antenna and unlock transmission.
 Accordatura non avviata: la radio non accetta il comando TUNE da Hamlib.	Tuning not started: the radio does not accept the TUNE command from Hamlib.
 Accordatura non permessa: 	Tuning not allowed: 
+Accordatura rifiutata: la radio sta già trasmettendo. Rilascia il PTT e riprova.	Tuning refused: the radio is already transmitting. Release the PTT and try again.

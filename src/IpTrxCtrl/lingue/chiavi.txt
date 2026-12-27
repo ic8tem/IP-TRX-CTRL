@@ -1544,3 +1544,4 @@ Accordatore d'antenna della radio (TUNER)
 Accordatura rifiutata: trasmissione bloccata per ROS alto. Controlla l'antenna e sblocca la trasmissione.
 Accordatura non avviata: la radio non accetta il comando TUNE da Hamlib.
 Accordatura non permessa: 
+Accordatura rifiutata: la radio sta già trasmettendo. Rilascia il PTT e riprova.

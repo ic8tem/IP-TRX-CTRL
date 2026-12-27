@@ -246,8 +246,9 @@ namespace IpTrxCtrl.UI
                     CmbFil.ItemsSource = list.Select(h => h.ToString(CultureInfo.InvariantCulture) + " Hz").ToList();
                 }
                 CmbFil.IsEnabled = t.CatOk && !string.IsNullOrEmpty(t.Mode);
-                // mostra la larghezza letta dalla radio (non mentre l'utente ha appena scelto)
-                if (DateTime.UtcNow - _filChosenAt > TimeSpan.FromSeconds(3))
+                // mostra la larghezza letta dalla radio (non mentre l'utente ha appena scelto, né col menu aperto:
+                // 0.6.4, verifica dei blocchi: prima la telemetria cambiava la scelta mentre si scorreva il menu)
+                if (DateTime.UtcNow - _filChosenAt > TimeSpan.FromSeconds(3) && !CmbFil.IsDropDownOpen)
                 {
                     int i = t.PassbandHz > 0 ? Array.IndexOf(list, t.PassbandHz) : -1;
                     CmbFil.SelectedIndex = i;

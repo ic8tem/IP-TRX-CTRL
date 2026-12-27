@@ -60,6 +60,13 @@ namespace IpTrxCtrl.Rig
         private bool _txWasOn;
         // precedenza a chi è alla radio: trasmissioni che il programma non ha comandato bloccano quella remota
         private DateTime _ownTxUntil = DateTime.MinValue;    // fino a qui una trasmissione della radio è «nostra»
+        // 0.6.4 (Claude, verifica dei blocchi chiesta da IC8TEM): durante l'accordatura (TUNE) la radio trasmette da sola.
+        // Senza questa finestra la «precedenza a chi è alla radio» la scambiava per un operatore locale (trasmissione remota
+        // bloccata per minuti) e la protezione ROS poteva bloccare la trasmissione per il ROS alto di inizio accordatura.
+        // La finestra finisce quando la radio smette di trasmettere, quando si preme il PTT, o al più dopo 30 s.
+        private DateTime _tuneUntil = DateTime.MinValue;
+        private bool _tuneSawTx;
+        private bool Tuning => DateTime.UtcNow < _tuneUntil;
         private DateTime _localLockUntil = DateTime.MinValue;
         // comandi della radio: letti ogni 4 s e subito dopo un comando
         private volatile bool _ctlRefresh = true;
@@ -389,7 +396,7 @@ namespace IpTrxCtrl.Rig
         }
 
         /// <summary>Invia un comando e legge le righe. Null se rigctld risponde con errore (RPRT negativo).</summary>
-        private async Task<List<string>?> CommandAsync(string cmd, int valueLines, CancellationToken ct)
+        private async Task<List<string>?> CommandAsync(string cmd, int valueLines, CancellationToken ct, int timeoutMs = 3000)
         {
             await _io.WaitAsync(ct);
             try
@@ -398,7 +405,7 @@ namespace IpTrxCtrl.Rig
                 await _writer.WriteLineAsync(cmd);
                 var lines = new List<string>();
                 using var t = CancellationTokenSource.CreateLinkedTokenSource(ct);
-                t.CancelAfter(3000);
+                t.CancelAfter(timeoutMs);
                 for (int i = 0; i < Math.Max(1, valueLines); i++)
                 {
                     string? line = await _reader.ReadLineAsync(t.Token);
@@ -423,12 +430,12 @@ namespace IpTrxCtrl.Rig
             return string.Join("\n", r);
         }
 
-        private async Task<bool> SetAsync(string cmd)
+        private async Task<bool> SetAsync(string cmd, int timeoutMs = 3000)
         {
             try
             {
                 var ct = _cts?.Token ?? CancellationToken.None;
-                return await CommandAsync(cmd, 1, ct) != null;
+                return await CommandAsync(cmd, 1, ct, timeoutMs) != null;
             }
             catch (Exception ex)
             {
@@ -551,7 +558,7 @@ namespace IpTrxCtrl.Rig
             if (txNow || slow)
             {
                 t.Swr = ParseF(await GetAsync("l SWR", ct));
-                if (txNow) CheckSwr(t.Swr); else _highSwrCount = 0;
+                if (txNow && !Tuning) CheckSwr(t.Swr); else _highSwrCount = 0;   // 0.6.4: non durante l'accordatura
                 if (_wattsMeter != false)
                 {
                     float w = ParseF(await GetAsync("l RFPOWER_METER_WATTS", ct));
@@ -647,6 +654,13 @@ namespace IpTrxCtrl.Rig
         {
             var now = DateTime.UtcNow;
             if (_pttActual || _cwPtt) _ownTxUntil = now.AddSeconds(4);
+            if (now < _tuneUntil)   // 0.6.4: accordatura in corso, la trasmissione della radio è «nostra»
+            {
+                if (_pttActual || _cwPtt) _tuneUntil = now;                 // PTT premuto: torna tutto normale (anche il ROS)
+                else if (t.Transmitting) { _tuneSawTx = true; _ownTxUntil = now.AddSeconds(4); }
+                else if (_tuneSawTx) { _tuneUntil = now; _ownTxUntil = now.AddSeconds(4); SessionLog.Write("ACCORDATURA finita"); }
+                else _ownTxUntil = now.AddSeconds(4);                       // la radio non è ancora partita
+            }
             if (_s.LocalPriority && t.Transmitting && now > _ownTxUntil) NoteLocalOperator("trasmissione dalla radio");
         }
 
@@ -775,7 +789,12 @@ namespace IpTrxCtrl.Rig
                     // 0.6.1 (richiesta di S55OO): avvia l'accordatura (Hamlib vfo_op TUNE): la radio trasmette una portante
                     // per qualche secondo. Rifiutata con la trasmissione bloccata per ROS alto: prima si controlla e si sblocca.
                     if (_txBlocked) { Notice?.Invoke("Accordatura rifiutata: trasmissione bloccata per ROS alto. Controlla l'antenna e sblocca la trasmissione."); return; }
-                    if (!await SetAsync("G TUNE")) { Notice?.Invoke("Accordatura non avviata: la radio non accetta il comando TUNE da Hamlib."); return; }
+                    if (TransmittingNow) { Notice?.Invoke("Accordatura rifiutata: la radio sta già trasmettendo. Rilascia il PTT e riprova."); return; }   // 0.6.4
+                    _tuneSawTx = false; _tuneUntil = DateTime.UtcNow.AddSeconds(30); _ownTxUntil = _tuneUntil;   // 0.6.4
+                    // 0.6.4: alcune radio rispondono a G TUNE solo a fine accordatura: attesa più lunga dei soliti 3 s,
+                    // altrimenti la risposta arriverebbe dopo e sfaserebbe tutte le risposte successive di rigctld
+                    if (!await SetAsync("G TUNE", 30000)) { _tuneUntil = DateTime.MinValue; _ownTxUntil = DateTime.UtcNow; Notice?.Invoke("Accordatura non avviata: la radio non accetta il comando TUNE da Hamlib."); return; }
+                    SessionLog.Write("ACCORDATURA avviata (TUNE)");
                     if (Telemetry.Tuner == 0) await SetAsync("U TUNER 1");   // alcune radio accordano solo con l'accordatore acceso
                     break;
                 case "SQL":
