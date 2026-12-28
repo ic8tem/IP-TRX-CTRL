@@ -135,6 +135,12 @@ namespace IpTrxCtrl.UI
                 else { _s.Memories.RemoveAll(x => x.Id == m.E.Id); _s.Save(); FillMemories(); }
             };
             _node.MemoriesChanged += () => Dispatcher.UIThread.Post(FillMemories);
+            // 0.6.5: rotori d'antenna
+            _node.RotorsChanged += () => Dispatcher.UIThread.Post(RefreshRotors);
+            BtnRotAll.Click += (_, _) => { if (TryDeg(TxtRotAll.Text, out double a)) _node.RotorGoto(-1, a); };
+            TxtRotAll.KeyDown += (_, e) => { if (e.Key == Avalonia.Input.Key.Enter && TryDeg(TxtRotAll.Text, out double a)) _node.RotorGoto(-1, a); };
+            BtnRotStopAll.Click += (_, _) => _node.RotorStop(-1);
+            RefreshRotors();
             FillMemories();
 
             // panadapter
@@ -220,6 +226,68 @@ namespace IpTrxCtrl.UI
             if (_s.BandLast.TryGetValue(b.Name, out var last) && last.FreqHz >= b.Lo && last.FreqHz <= b.Hi) { hz = last.FreqHz; mode = last.Mode; }
             _s.Save();
             _node.SetFreqMode(hz, mode);
+        }
+
+        // ---- 0.6.5 (richiesta di IC8TEM e S55OO): scheda «Rotori», una riga per rotore
+        private sealed class RotorRow { public TextBlock Az = null!, Target = null!, Err = null!; public TextBox Deg = null!; }
+        private readonly List<RotorRow> _rotRows = new();
+        private string _rotKey = "";
+
+        private static bool TryDeg(string? t, out double a)
+        {
+            a = double.NaN;
+            return double.TryParse((t ?? "").Trim().Replace(',', '.'), NumberStyles.Float, CultureInfo.InvariantCulture, out a) && a >= -360 && a <= 720;
+        }
+
+        private static string Deg(float v) => float.IsNaN(v) ? "—" : ((int)Math.Round(v)).ToString(CultureInfo.InvariantCulture) + "°";
+
+        private void RefreshRotors()
+        {
+            var st = _node.RotorStates;
+            TabRotors.IsVisible = st.Count > 0;
+            string key = string.Join("|", st.Select(x => x.Name + x.Color));
+            if (key != _rotKey)
+            {
+                _rotKey = key;
+                PanelRotors.Children.Clear();
+                _rotRows.Clear();
+                for (int i = 0; i < st.Count; i++)
+                {
+                    int idx = i;
+                    IBrush col;
+                    try { col = Brush.Parse(st[i].Color); } catch { col = Brushes.Orange; }
+                    var row = new RotorRow
+                    {
+                        Az = new TextBlock { FontSize = 18, FontWeight = FontWeight.Bold, Width = 64, VerticalAlignment = Avalonia.Layout.VerticalAlignment.Center },
+                        Target = new TextBlock { FontSize = 12, Width = 90, VerticalAlignment = Avalonia.Layout.VerticalAlignment.Center },
+                        Err = new TextBlock { FontSize = 11, Foreground = Brushes.IndianRed, VerticalAlignment = Avalonia.Layout.VerticalAlignment.Center, TextWrapping = TextWrapping.Wrap, MaxWidth = 260 },
+                        Deg = new TextBox { Width = 70, MinHeight = 28, Watermark = "gradi" },
+                    };
+                    var go = new Button { Content = "Gira", Classes = { "small" } };
+                    var stop = new Button { Content = "STOP", Classes = { "small" }, Foreground = new SolidColorBrush(Color.Parse("#E05252")) };
+                    go.Click += (_, _) => { if (TryDeg(row.Deg.Text, out double a)) _node.RotorGoto(idx, a); };
+                    row.Deg.KeyDown += (_, e) => { if (e.Key == Avalonia.Input.Key.Enter && TryDeg(row.Deg.Text, out double a)) _node.RotorGoto(idx, a); };
+                    stop.Click += (_, _) => _node.RotorStop(idx);
+                    var name = new StackPanel { Orientation = Avalonia.Layout.Orientation.Horizontal, Spacing = 6, Width = 90, VerticalAlignment = Avalonia.Layout.VerticalAlignment.Center };
+                    name.Children.Add(new Border { Width = 10, Height = 10, CornerRadius = new CornerRadius(5), Background = col, VerticalAlignment = Avalonia.Layout.VerticalAlignment.Center });
+                    name.Children.Add(new TextBlock { Text = st[i].Name, FontWeight = FontWeight.Bold, VerticalAlignment = Avalonia.Layout.VerticalAlignment.Center });
+                    var line = new StackPanel { Orientation = Avalonia.Layout.Orientation.Horizontal, Spacing = 6 };
+                    line.Children.Add(name); line.Children.Add(row.Az); line.Children.Add(row.Target);
+                    line.Children.Add(row.Deg); line.Children.Add(go); line.Children.Add(stop); line.Children.Add(row.Err);
+                    PanelRotors.Children.Add(line);
+                    _rotRows.Add(row);
+                }
+            }
+            for (int i = 0; i < st.Count && i < _rotRows.Count; i++)
+            {
+                var x = st[i]; var r = _rotRows[i];
+                r.Az.Text = Deg(x.Az) + (x.HasElevation && !float.IsNaN(x.El) ? " / " + Deg(x.El) : "");
+                r.Target.Text = float.IsNaN(x.Target) ? "" : (x.Moving ? "→ " : "✓ ") + Deg(x.Target);
+                r.Err.Text = x.Error;
+            }
+            TxtRotInfo.Text = st.Count == 0 ? "" : IsClient && !_tel.TxAllowed && _node.Connected
+                ? "Sei in solo ascolto: puoi solo fermare i rotori."
+                : "Rotori della stazione: comandati dal programma che li gestisce (YA-ROT, PstRotator…), con i suoi settori vietati e lo stop di sicurezza.";
         }
 
         // ---- 0.6.1 (richiesta di S55OO): filtro della radio scelto dal pannello dei comandi

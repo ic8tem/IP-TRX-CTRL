@@ -45,7 +45,12 @@ namespace IpTrxCtrl.Net
         public const byte RigTunnelData = 0x61;    // i32 id | dati
         public const byte RigTunnelClose = 0x62;   // i32 id
         public const byte UdpOffer = 0x70;         // candidati UDP: str elenco "ip:porta;ip:porta" | i32 passo NAT simmetrico
-        public const byte UdpAudioOn = 0x71;       // u8: audio su UDP attivo
+        public const byte UdpAudioOn = 0x71;
+        // 0.6.5 (richiesta di IC8TEM e S55OO): rotori d'antenna della stazione remota. Chi non li conosce li ignora.
+        public const byte RotorList = 0x80;        // server -> client: i32 n | n × (str nome | str colore | u8 elevazione)
+        public const byte RotorStatus = 0x81;      // server -> client: i32 n | n × (f32 az | f32 el | f32 destinazione | u8 in movimento | str errore)
+        public const byte RotorGoto = 0x82;        // client -> server: i32 indice (-1 = tutti, ognuno col suo scostamento) | f32 az | f32 el (NaN = niente)
+        public const byte RotorStop = 0x83;        // client -> server: i32 indice (-1 = tutti); accettato anche da chi è in solo ascolto       // u8: audio su UDP attivo
         public const byte AudioUnreachable = 0x30; // client -> server
         public const byte NewAudioPort = 0x31;     // server -> client
         public const byte SwapRequest = 0x40;

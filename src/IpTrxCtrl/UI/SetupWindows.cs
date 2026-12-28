@@ -342,6 +342,7 @@ namespace IpTrxCtrl.UI
         public bool SerialInputChanged { get; private set; }
         public bool PanChanged { get; private set; }
         public bool WebChanged { get; private set; }
+        public bool RotorsChanged { get; private set; }   // 0.6.5
         /// <summary>0.5.0: cambiate le impostazioni del collegamento diretto alla radio Icom (si riapre).</summary>
         public bool DirectChanged { get; private set; }
         /// <summary>0.5.0: cambiato il server TCI del client (si riavvia).</summary>
@@ -686,6 +687,23 @@ namespace IpTrxCtrl.UI
             panRows.IsVisible = !s.CatViaTci;
 
             // ---- accesso dal browser (server) e pagina «Trova il server» (tutti)
+            // 0.6.5 (Claude, richiesta di IC8TEM e S55OO): rotori d'antenna della stazione (server) e loro emulazione (client)
+            var rotLines = new TextBox { Text = string.Join(Environment.NewLine, s.RotorLines ?? new List<string>()), AcceptsReturn = true, Height = 96, FontFamily = new Avalonia.Media.FontFamily("monospace"),
+                Watermark = "R1; rotctld; 127.0.0.1:4533; 0; #E8A33D\nR2; pst; 192.168.1.20:12000; 180" };
+            var rotNote = Ui.Sub("Un rotore per riga (fino a 4): nome; tipo; host:porta; scostamento in gradi; colore. "
+                + "Tipo «rotctld»: YA-ROT in modo server (4533 per il rotore principale, 4534, 4535, 4536 per gli altri) o rotctld di Hamlib. "
+                + "Tipo «pst»: UDP compatibile PstRotator (PstRotator, YA-ROT, Node-RED), con la risposta sulla porta+1. "
+                + "Lo scostamento si aggiunge quando si girano tutti insieme (180 = antenna posteriore). Settori vietati, overlap e stop di sicurezza restano al programma del rotore. "
+                + "Chi è in solo ascolto può solo fermarli.", 12);
+            rotNote.TextWrapping = TextWrapping.Wrap;
+            var rotUdpOn = new CheckBox { Content = "Rotori remoti visti dai programmi di log come PstRotator e come rotore N1MM (UDP su questo PC)", IsChecked = s.RotorUdpEnabled };
+            var rotPst = new TextBox { Text = s.RotorPstPort.ToString(CultureInfo.InvariantCulture), Width = 80 };
+            var rotN1 = new TextBox { Text = s.RotorN1mmPort.ToString(CultureInfo.InvariantCulture), Width = 80 };
+            var rotTargets = new[] { "tutti", "1", "2", "3", "4" };
+            var rotTarget = new ComboBox { ItemsSource = rotTargets, SelectedIndex = Math.Clamp(s.RotorUdpTarget + 1, 0, 4), MinWidth = 80 };
+            var rotUdpNote = Ui.Sub("PstRotator: <PST><AZIMUTH>az</AZIMUTH></PST>, <STOP>, richieste AZ? ed EL? con risposta sulla porta+1. N1MM: <N1MMRotor> con <rotor>nome</rotor> e <goazi>. "
+                + "I messaggi senza nome del rotore vanno al rotore scelto qui. Se sul PC gira già PstRotator o YA-ROT, cambia le porte.", 12);
+            rotUdpNote.TextWrapping = TextWrapping.Wrap;
             var webOn = new CheckBox { Content = "Accesso dal browser: pagina web HTTPS della stazione (si entra con il codice fisso)", IsChecked = s.WebEnabled };
             var webPort = new TextBox { Text = s.WebPort.ToString(CultureInfo.InvariantCulture), Width = 80 };
             var webRouter = new CheckBox { Content = "Apri la porta anche sul router (UPnP): accesso da internet senza VPN", IsChecked = s.WebOpenRouter };
@@ -888,6 +906,10 @@ namespace IpTrxCtrl.UI
                     int wp = int.TryParse(webPort.Text, out int wpp) ? Math.Clamp(wpp, 1024, 65535) : s.WebPort;
                     WebChanged = (webOn.IsChecked == true) != s.WebEnabled || wp != s.WebPort || (webRouter.IsChecked == true) != s.WebOpenRouter;
                     s.WebEnabled = webOn.IsChecked == true; s.WebPort = wp; s.WebOpenRouter = webRouter.IsChecked == true; s.WebRxOnly = webRx.IsChecked == true;
+                    // 0.6.5: rotori della stazione
+                    var rl = (rotLines.Text ?? "").Split('\n').Select(x => x.Trim('\r', ' ')).Where(x => x.Length > 0).Take(8).ToList();
+                    RotorsChanged = !rl.SequenceEqual(s.RotorLines ?? new List<string>());
+                    s.RotorLines = rl;
                     node.Rig.PushTelemetry();
                 }
                 // 0.3.7
@@ -902,6 +924,10 @@ namespace IpTrxCtrl.UI
                 s.KenwoodCatEnabled = kcOn.IsChecked == true;
                 s.KenwoodCatPort = kcPort.SelectedItem as string ?? "";
                 s.KenwoodCatModel = Math.Max(0, kcModel.SelectedIndex);
+                s.RotorUdpEnabled = rotUdpOn.IsChecked == true;   // 0.6.5
+                if (int.TryParse(rotPst.Text, out int rpp) && rpp is >= 1024 and <= 65534) s.RotorPstPort = rpp;
+                if (int.TryParse(rotN1.Text, out int rnp) && rnp is >= 1024 and <= 65535) s.RotorN1mmPort = rnp;
+                s.RotorUdpTarget = Math.Max(0, rotTarget.SelectedIndex) - 1;
                 s.Ipv6Direct = v6On.IsChecked == true;
                 s.PcpEnabled = pcpOn.IsChecked == true;
                 if (srvRole) s.EchoTxToListeners = echoOn.IsChecked == true;
@@ -1016,6 +1042,8 @@ namespace IpTrxCtrl.UI
                         recQso, Ui.Row(8, Ui.Sub("Audio Opus", 13), opusRate), voxNote)),
                     Ui.Panel(Ui.Col(10, Ui.H2("WINKEYER PER I PROGRAMMI DI LOG (CLIENT)"), wkOn, Ui.Row(8, Ui.Sub("Porta", 13), wkPort), wkNote)),
                     Ui.Panel(Ui.Col(10, Ui.H2("CAT KENWOOD PER I PROGRAMMI DI LOG (CLIENT)"), kcOn, Ui.Row(8, Ui.Sub("Porta", 13), kcPort, Ui.Sub("Radio", 13), kcModel), kcNote)),
+                    Ui.Panel(Ui.Col(10, Ui.H2("ROTORI REMOTI PER I PROGRAMMI DI LOG (CLIENT)"), rotUdpOn,
+                        Ui.Row(8, Ui.Sub("PstRotator UDP", 13), rotPst, Ui.Sub("N1MM UDP", 13), rotN1, Ui.Sub("Rotore", 13), rotTarget), rotUdpNote)),
                     Ui.Panel(Ui.Col(10, Ui.H2("REGISTRO DEI QSO"), qOn,
                         Ui.Row(10, Ui.Col(0, Ui.Lbl("Indirizzo"), qHost), Ui.Col(0, Ui.Lbl("Porta UDP"), qPort), Ui.Col(0, Ui.Lbl("Il mio locatore"), qGrid)),
                         qlOn, Ui.Col(0, Ui.Lbl("Database di QLog"), qlPath), qlNote,
@@ -1043,6 +1071,9 @@ namespace IpTrxCtrl.UI
                             Ui.Sub("Tempo massimo di trasmissione, blocco dei cambi di frequenza in trasmissione, precedenza a chi è alla radio e solo ascolto si impostano sul server: valgono per tutti i client.", 13))),
                     srvRole
                         ? Ui.Panel(Ui.Col(8, Ui.H2("PANADAPTER DELLA RADIO (SERVER)"), panOn, panRows, panNote))
+                        : new Control(),
+                    srvRole
+                        ? Ui.Panel(Ui.Col(8, Ui.H2("ROTORI D'ANTENNA (SERVER)"), rotLines, rotNote))
                         : new Control(),
                     srvRole
                         ? Ui.Panel(Ui.Col(8, Ui.H2("ACCESSO DAL BROWSER (SERVER)"), webOn, Ui.Row(8, Ui.Sub("Porta HTTPS", 13), webPort), webRouter, webRx, webInfo, webNote, finder))

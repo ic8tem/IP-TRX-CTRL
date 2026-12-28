@@ -19,7 +19,8 @@ namespace IpTrxCtrl.UI
     {
         private int _unreadNotes;
         private IpTrxCtrl.Rig.WinKeyerEmu? _winkeyer;
-        private IpTrxCtrl.Rig.KenwoodCatEmu? _kenwoodCat;   // 0.6.0 (Claude): CAT Kenwood per i programmi di log
+        private IpTrxCtrl.Rig.KenwoodCatEmu? _kenwoodCat;
+        private IpTrxCtrl.Rig.RotorUdpEmu? _rotorUdp;   // 0.6.5: rotori remoti come PstRotator/N1MM   // 0.6.0 (Claude): CAT Kenwood per i programmi di log
 
         private void InitAdopted()
         {
@@ -128,6 +129,7 @@ namespace IpTrxCtrl.UI
         // ---- emulazione WinKeyer (client)
         private void StartWinKeyer()
         {
+            StartRotorUdp();     // 0.6.5
             StartKenwoodCat();   // 0.6.0 (Claude): parte e riparte insieme al WinKeyer (avvio e Impostazioni salvate)
             _winkeyer?.Dispose();
             _winkeyer = null;
@@ -145,6 +147,15 @@ namespace IpTrxCtrl.UI
         }
 
         // ---- 0.6.0 (Claude, richiesta di S55OO): radio Kenwood finta per il CAT di N1MM+ e degli altri programmi di log (client)
+        private void StartRotorUdp()
+        {
+            _rotorUdp?.Dispose();
+            _rotorUdp = null;
+            if (!IsClient || !_s.RotorUdpEnabled) return;
+            _rotorUdp = new IpTrxCtrl.Rig.RotorUdpEmu(() => _node.RotorStates, (i, az, el) => _node.RotorGoto(i, az, el), i => _node.RotorStop(i), _s.RotorUdpTarget);
+            _rotorUdp.Start(_s.RotorPstPort, _s.RotorN1mmPort);
+        }
+
         private void StartKenwoodCat()
         {
             _kenwoodCat?.Dispose();

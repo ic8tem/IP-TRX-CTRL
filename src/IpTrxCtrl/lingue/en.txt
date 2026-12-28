@@ -1154,3 +1154,20 @@ Accordatura rifiutata: trasmissione bloccata per ROS alto. Controlla l'antenna e
 Accordatura non avviata: la radio non accetta il comando TUNE da Hamlib.	Tuning not started: the radio does not accept the TUNE command from Hamlib.
 Accordatura non permessa: 	Tuning not allowed: 
 Accordatura rifiutata: la radio sta già trasmettendo. Rilascia il PTT e riprova.	Tuning refused: the radio is already transmitting. Release the PTT and try again.
+Rotori	Rotators
+Tutti	All
+gradi	degrees
+Direzione comune: ogni rotore aggiunge il suo scostamento (180 = antenna posteriore)	Common direction: each rotator adds its own offset (180 = rear antenna)
+Gira tutti	Turn all
+STOP tutti	STOP all
+Gira	Turn
+Sei in solo ascolto: puoi solo fermare i rotori.	You are listen-only: you can only stop the rotators.
+Rotori della stazione: comandati dal programma che li gestisce (YA-ROT, PstRotator…), con i suoi settori vietati e lo stop di sicurezza.	Station rotators: driven by the program that manages them (YA-ROT, PstRotator…), with its forbidden sectors and safety stop.
+ROTORI D'ANTENNA (SERVER)	ANTENNA ROTATORS (SERVER)
+Un rotore per riga (fino a 4): nome; tipo; host:porta; scostamento in gradi; colore. Tipo «rotctld»: YA-ROT in modo server (4533 per il rotore principale, 4534, 4535, 4536 per gli altri) o rotctld di Hamlib. Tipo «pst»: UDP compatibile PstRotator (PstRotator, YA-ROT, Node-RED), con la risposta sulla porta+1. Lo scostamento si aggiunge quando si girano tutti insieme (180 = antenna posteriore). Settori vietati, overlap e stop di sicurezza restano al programma del rotore. Chi è in solo ascolto può solo fermarli.	One rotator per line (up to 4): name; type; host:port; offset in degrees; colour. Type «rotctld»: YA-ROT in server mode (4533 for the main rotator, 4534, 4535, 4536 for the others) or Hamlib rotctld. Type «pst»: PstRotator-compatible UDP (PstRotator, YA-ROT, Node-RED), with the reply on port+1. The offset is added when all are turned together (180 = rear antenna). Forbidden sectors, overlap and safety stop stay with the rotator program. Listen-only users can only stop them.
+Rotori remoti visti dai programmi di log come PstRotator e come rotore N1MM (UDP su questo PC)	Remote rotators seen by logging programs as PstRotator and as an N1MM rotator (UDP on this PC)
+ROTORI REMOTI PER I PROGRAMMI DI LOG (CLIENT)	REMOTE ROTATORS FOR LOGGING PROGRAMS (CLIENT)
+Rotore	Rotator
+tutti	all
+PstRotator: <PST><AZIMUTH>az</AZIMUTH></PST>, <STOP>, richieste AZ? ed EL? con risposta sulla porta+1. N1MM: <N1MMRotor> con <rotor>nome</rotor> e <goazi>. I messaggi senza nome del rotore vanno al rotore scelto qui. Se sul PC gira già PstRotator o YA-ROT, cambia le porte.	PstRotator: <PST><AZIMUTH>az</AZIMUTH></PST>, <STOP>, AZ? and EL? requests with the reply on port+1. N1MM: <N1MMRotor> with <rotor>name</rotor> and <goazi>. Messages without a rotator name go to the rotator chosen here. If PstRotator or YA-ROT already runs on this PC, change the ports.
+Rotori: il server ti ha impostato in solo ascolto, puoi solo fermarli.	Rotators: the server set you to listen-only, you can only stop them.

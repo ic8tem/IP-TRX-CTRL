@@ -105,3 +105,4 @@ Sul ramo `sviluppo/0.6.0`, oltre a questo piano, c'è finora una sola modifica d
 - Note della release 0.6.0: ringraziare IV3FSG Elvira, KR4RLU Robert (revisione dell'inglese) e S55OO Goran (N1MM+ e contest). Già nel README e in «Informazioni e licenze».
 - Traduzione inglese rivista da KR4RLU il 23/12/2026 (grid square, messaggi senza «I …», ecc.): applicata.
 - 27/12/2026: S55OO conferma che CAT Kenwood ed emulazione K1EL funzionano con N1MM+; chiede filtro CW e accordatore d'antenna. Fatti nella **0.6.3** (pre-release): pulsanti ATU e TUNE, scelta FIL del filtro; stato TUNER in coda alla telemetria (compatibile).
+- 28/12/2026: **0.6.5** (pronta, non ancora pubblicata): rotori d'antenna della stazione remota (richiesta di S55OO e IC8TEM): ponte verso YA-ROT/rotctld o PstRotator UDP sul server, scheda «Rotori» sul client, emulazione PstRotator (12000/12001) e N1MM (12040) sul client, messaggi 0x80–0x83.

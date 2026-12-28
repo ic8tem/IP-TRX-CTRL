@@ -171,6 +171,7 @@ namespace IpTrxCtrl.Core
             Rig = new RigControl(s);
             Rig.Updated += OnRigUpdated;
             Rig.Notice += OnRigNotice;
+            Rotors.Changed += OnRotorsChanged;   // 0.6.5: rotori d'antenna
             CodeGuard.LockedNow += m => Notice?.Invoke(m);   // 0.3.8: troppi codici sbagliati da più indirizzi
             Pan = new Panadapter(s);
             Pan.Line += OnPanLine;
@@ -324,6 +325,7 @@ namespace IpTrxCtrl.Core
             Stats.ClientEndpoint = "questo PC";
             _ = SendDeviceStateAsync();
             SendServerMemories();
+            SendRotorList();   // 0.6.5
             _spectrumWanted = false;
             _remotePttRefusedNotified = false;
             _ = Task.Run(() => ReceiveLoopAsync(aud, ct));
@@ -354,6 +356,7 @@ namespace IpTrxCtrl.Core
             if (_s.Role == NodeRole.Server)
             {
                 Rig.Start();
+                RestartRotors();   // 0.6.5
                 Pan.Start();
                 _ = StartServerAsync();
             }
@@ -502,6 +505,7 @@ namespace IpTrxCtrl.Core
             StopUdp();
             _tunnelSrv.Dispose();
             Pan.Dispose();
+            Rotors.Dispose();   // 0.6.5
             Task.Run(() => StopServerAsync()).Wait(3000);
             Task.Run(CloseClientPortsAsync).Wait(3000);
             Rig.Stop();
@@ -1384,6 +1388,7 @@ namespace IpTrxCtrl.Core
                 Stats.ClientEndpoint = ShowIp(ch.Remote.Address);
                 _ = SendDeviceStateAsync();
                 SendServerMemories();
+                SendRotorList();   // 0.6.5
                 _ = SendRecentNotesAsync(ch);
                 _spectrumWanted = false;
                 _remotePttRefusedNotified = false;
@@ -2202,6 +2207,42 @@ namespace IpTrxCtrl.Core
                                 _ = Rig.SetRadioCtlAsync(name, v);
                             }
                             break;
+                        case Msg.RotorList:   // 0.6.5
+                            if (!IsServer)
+                            {
+                                int n = Math.Clamp(r.I32(), 0, 8);
+                                var list = new List<global::IpTrxCtrl.Rig.RotorState>(n);
+                                for (int i = 0; i < n; i++) list.Add(new global::IpTrxCtrl.Rig.RotorState { Name = r.Str(), Color = r.Str(), HasElevation = r.Bool() });
+                                lock (_remoteRotorsLock) _remoteRotors = list;
+                                RotorsChanged?.Invoke();
+                            }
+                            break;
+                        case Msg.RotorStatus:
+                            if (!IsServer)
+                            {
+                                int n = Math.Clamp(r.I32(), 0, 8);
+                                lock (_remoteRotorsLock)
+                                {
+                                    for (int i = 0; i < n; i++)
+                                    {
+                                        float az = r.F32(), el = r.F32(), tg = r.F32(); bool mv = r.Bool(); string err = r.Str();
+                                        if (i < _remoteRotors.Count) { var x = _remoteRotors[i]; x.Az = az; x.El = el; x.Target = tg; x.Moving = mv; x.Error = err; }
+                                    }
+                                }
+                                RotorsChanged?.Invoke();
+                            }
+                            break;
+                        case Msg.RotorGoto:
+                            if (IsServer)
+                            {
+                                int ri = r.I32(); float az = r.F32(), el = r.F32();
+                                if (!ClientMayTransmit()) SendNotice("Rotori: il server ti ha impostato in solo ascolto, puoi solo fermarli.");
+                                else Rotors.Goto(ri, az, el);
+                            }
+                            break;
+                        case Msg.RotorStop:
+                            if (IsServer) Rotors.StopRotor(r.I32());
+                            break;
                         case Msg.Memories:
                             if (!IsServer)
                             {
@@ -2470,6 +2511,7 @@ namespace IpTrxCtrl.Core
                 await ch.SendAsync(new MsgWriter(Msg.ListenOnly).Str(op).Build(), ct);
                 await ch.SendAsync(new MsgWriter(Msg.ServerNotice).Str($"Sei in solo ascolto: trasmette {op}. Quando si scollega, il primo che si ricollega prende la radio.").Build(), ct);
                 await SendRecentNotesAsync(ch);
+                if (Rotors.Count > 0) { await ch.SendAsync(RotorListMsg(), ct); await ch.SendAsync(RotorStatusMsg(), ct); }   // 0.6.5
                 OnRigUpdated();
                 while (!ct.IsCancellationRequested)
                 {
@@ -2492,6 +2534,9 @@ namespace IpTrxCtrl.Core
                             await ch.SendAsync(new MsgWriter(Msg.Pong).I64(r.I64()).Build(), ct); break;
                         case Msg.Note:
                             PostNote(l.Call.Length > 0 ? l.Call : ClientName(l.Cid), r.Str()); break;
+                        case Msg.RotorStop:   // 0.6.5: fermare un rotore è sempre permesso, anche a chi ascolta
+                            { int ri = r.I32(); Rotors.StopRotor(ri); SessionLog.Write($"ROTORE STOP da {(l.Call.Length > 0 ? l.Call : ClientName(l.Cid))} (in ascolto)"); }
+                            break;
                         default: break;   // comandi, PTT e audio di chi ascolta non arrivano alla radio
                     }
                 }
@@ -3156,6 +3201,78 @@ namespace IpTrxCtrl.Core
         public List<MemoryEntry> ServerMemoriesSeen { get; private set; } = new();
         public event Action? MemoriesChanged;
 
+        // ================================================================ 0.6.5: rotori d'antenna
+        // Claude (richiesta di IC8TEM e S55OO, 28/12/2026). Sul server il ponte verso YA-ROT/rotctld o PstRotator;
+        // sul client l'elenco ricevuto e i comandi, più l'emulazione PstRotator/N1MM per i programmi di log.
+        public global::IpTrxCtrl.Rig.RotorBridge Rotors { get; } = new();
+        private readonly object _remoteRotorsLock = new();
+        private List<global::IpTrxCtrl.Rig.RotorState> _remoteRotors = new();
+        public event Action? RotorsChanged;
+        private DateTime _rotorSentAt = DateTime.MinValue;
+
+        /// <summary>I rotori: sul server quelli configurati qui, sul client quelli ricevuti dal server.</summary>
+        public IReadOnlyList<global::IpTrxCtrl.Rig.RotorState> RotorStates
+        {
+            get { if (IsServer) return Rotors.States; lock (_remoteRotorsLock) return _remoteRotors.ToList(); }
+        }
+
+        /// <summary>Server: (ri)legge l'elenco dalle Impostazioni e riparte.</summary>
+        public void RestartRotors()
+        {
+            if (!IsServer) { Rotors.Stop(); return; }
+            var defs = (_s.RotorLines ?? new()).Select(global::IpTrxCtrl.Rig.RotorDef.Parse).Where(d => d != null).Cast<global::IpTrxCtrl.Rig.RotorDef>().ToList();
+            Rotors.Start(defs);
+            SendRotorList();
+        }
+
+        public void RotorGoto(int index, double az, double el = double.NaN)
+        {
+            if (IsServer) Rotors.Goto(index, az, el);
+            else Send(new MsgWriter(Msg.RotorGoto).I32(index).F32((float)az).F32((float)el).Build());
+        }
+
+        public void RotorStop(int index)
+        {
+            if (IsServer) Rotors.StopRotor(index);
+            else Send(new MsgWriter(Msg.RotorStop).I32(index).Build());
+        }
+
+        private byte[] RotorListMsg()
+        {
+            var st = Rotors.States;
+            var w = new MsgWriter(Msg.RotorList).I32(st.Count);
+            foreach (var x in st) w.Str(x.Name).Str(x.Color).Bool(x.HasElevation);
+            return w.Build();
+        }
+
+        private byte[] RotorStatusMsg()
+        {
+            var st = Rotors.States;
+            var w = new MsgWriter(Msg.RotorStatus).I32(st.Count);
+            foreach (var x in st) w.F32(x.Az).F32(x.El).F32(x.Target).Bool(x.Moving).Str(x.Error);
+            return w.Build();
+        }
+
+        private void SendRotorList()
+        {
+            if (!IsServer) return;
+            byte[] list = RotorListMsg(), status = RotorStatusMsg();
+            Send(list); Send(status);
+            foreach (var l in ListenerSnapshot()) { _ = l.Ctl.SendAsync(list).ContinueWith(_ => { }, TaskContinuationOptions.OnlyOnFaulted); }
+        }
+
+        private void OnRotorsChanged()
+        {
+            RotorsChanged?.Invoke();
+            if (!IsServer) return;
+            // al massimo 4 volte al secondo: i lettori rispondono ogni secondo, ma più rotori possono cambiare insieme
+            if ((DateTime.UtcNow - _rotorSentAt).TotalMilliseconds < 250) return;
+            _rotorSentAt = DateTime.UtcNow;
+            byte[] status = RotorStatusMsg();
+            Send(status);
+            foreach (var l in ListenerSnapshot()) { _ = l.Ctl.SendAsync(status).ContinueWith(_ => { }, TaskContinuationOptions.OnlyOnFaulted); }
+        }
+
         /// <summary>Memorie del server: sul server quelle salvate qui, sul client quelle ricevute.</summary>
         public IReadOnlyList<MemoryEntry> ServerMemories => IsServer ? _s.ServerMemories : ServerMemoriesSeen;
 
@@ -3412,6 +3529,7 @@ namespace IpTrxCtrl.Core
             if (ReferenceEquals(_control, oldCtl)) Interlocked.CompareExchange(ref _control, null, oldCtl);
             oldCtl?.Dispose();
             Rig.Start();
+            RestartRotors();   // 0.6.5
             SessionLog.Write("RUOLI invertiti: questo PC ora è SERVER");
             RoleChanged?.Invoke();
         }
@@ -3770,6 +3888,7 @@ namespace IpTrxCtrl.Core
         private void OnConnected()
         {
             if (!IsServer) ResetWideBand();   // 0.6.0 (Claude): ogni collegamento riparte fiducioso
+            if (!IsServer) { lock (_remoteRotorsLock) _remoteRotors = new(); RotorsChanged?.Invoke(); }   // 0.6.5: rotori del nuovo server
             if (!IsServer && _spectrumAsked) { _spectrumAsked = false; SpectrumResend?.Invoke(); }
             Stats.Connected = true;
             Stats.ConnectedSince = DateTime.Now;

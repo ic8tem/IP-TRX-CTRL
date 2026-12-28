@@ -526,6 +526,19 @@
               </Grid>
             </StackPanel>
           </TabItem>
+          <!-- 0.6.5 (richiesta di IC8TEM e S55OO): rotori d'antenna della stazione; visibile solo se il server ne ha -->
+          <TabItem x:Name="TabRotors" Header="Rotori" IsVisible="False">
+            <StackPanel Spacing="6">
+              <StackPanel x:Name="PanelRotors" Spacing="4" />
+              <StackPanel Orientation="Horizontal" Spacing="6">
+                <TextBlock Text="Tutti" FontWeight="Bold" VerticalAlignment="Center" Width="90" />
+                <TextBox x:Name="TxtRotAll" Width="70" MinHeight="28" Watermark="gradi" ToolTip.Tip="Direzione comune: ogni rotore aggiunge il suo scostamento (180 = antenna posteriore)" />
+                <Button x:Name="BtnRotAll" Classes="small" Content="Gira tutti" />
+                <Button x:Name="BtnRotStopAll" Classes="small" Content="STOP tutti" Foreground="#E05252" />
+              </StackPanel>
+              <TextBlock x:Name="TxtRotInfo" Classes="sub" FontSize="11" TextWrapping="Wrap" />
+            </StackPanel>
+          </TabItem>
         </TabControl>
           <!-- GitHub e Ko-fi: a destra nella riga delle schede (l'intestazione è già piena) -->
           <StackPanel Orientation="Horizontal" Spacing="6" HorizontalAlignment="Right" VerticalAlignment="Top" Margin="0,2,0,0">

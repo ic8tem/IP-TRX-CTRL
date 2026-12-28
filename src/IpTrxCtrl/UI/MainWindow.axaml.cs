@@ -151,7 +151,7 @@ namespace IpTrxCtrl.UI
             foreach (var w in _decodeWindows.ToList()) w.Close();
             _hotkeys.Dispose();
             _serialIn?.Dispose();
-            _midi?.Dispose(); _paddle?.Dispose(); _winkeyer?.Dispose(); _kenwoodCat?.Dispose(); _node.Recorder.Stop();
+            _midi?.Dispose(); _paddle?.Dispose(); _winkeyer?.Dispose(); _kenwoodCat?.Dispose(); _rotorUdp?.Dispose(); _node.Recorder.Stop();
             _node.Dispose();
             _s.Save();
         }
@@ -627,6 +627,7 @@ namespace IpTrxCtrl.UI
                 ChkSquelch.IsChecked = _s.VoiceSquelch;
                 if ((w.PanChanged || w.RigChanged) && _s.Role == NodeRole.Server) _node.RestartPanadapter();
                 if (w.WebChanged && _s.Role == NodeRole.Server) _node.RestartWeb();
+                if (w.RotorsChanged && _s.Role == NodeRole.Server) _node.RestartRotors();   // 0.6.5
                 ApplyOptionalParts();
                 FillMemories();
                 if (w.PairingReset) ShowPairing();

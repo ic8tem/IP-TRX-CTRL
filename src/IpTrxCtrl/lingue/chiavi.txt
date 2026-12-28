@@ -1545,3 +1545,20 @@ Accordatura rifiutata: trasmissione bloccata per ROS alto. Controlla l'antenna e
 Accordatura non avviata: la radio non accetta il comando TUNE da Hamlib.
 Accordatura non permessa: 
 Accordatura rifiutata: la radio sta già trasmettendo. Rilascia il PTT e riprova.
+Rotori
+Tutti
+gradi
+Direzione comune: ogni rotore aggiunge il suo scostamento (180 = antenna posteriore)
+Gira tutti
+STOP tutti
+Gira
+Sei in solo ascolto: puoi solo fermare i rotori.
+Rotori della stazione: comandati dal programma che li gestisce (YA-ROT, PstRotator…), con i suoi settori vietati e lo stop di sicurezza.
+ROTORI D'ANTENNA (SERVER)
+Un rotore per riga (fino a 4): nome; tipo; host:porta; scostamento in gradi; colore. Tipo «rotctld»: YA-ROT in modo server (4533 per il rotore principale, 4534, 4535, 4536 per gli altri) o rotctld di Hamlib. Tipo «pst»: UDP compatibile PstRotator (PstRotator, YA-ROT, Node-RED), con la risposta sulla porta+1. Lo scostamento si aggiunge quando si girano tutti insieme (180 = antenna posteriore). Settori vietati, overlap e stop di sicurezza restano al programma del rotore. Chi è in solo ascolto può solo fermarli.
+Rotori remoti visti dai programmi di log come PstRotator e come rotore N1MM (UDP su questo PC)
+ROTORI REMOTI PER I PROGRAMMI DI LOG (CLIENT)
+Rotore
+tutti
+PstRotator: <PST><AZIMUTH>az</AZIMUTH></PST>, <STOP>, richieste AZ? ed EL? con risposta sulla porta+1. N1MM: <N1MMRotor> con <rotor>nome</rotor> e <goazi>. I messaggi senza nome del rotore vanno al rotore scelto qui. Se sul PC gira già PstRotator o YA-ROT, cambia le porte.
+Rotori: il server ti ha impostato in solo ascolto, puoi solo fermarli.

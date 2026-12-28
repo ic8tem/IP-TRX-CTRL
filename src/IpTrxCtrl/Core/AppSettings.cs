@@ -138,6 +138,13 @@ namespace IpTrxCtrl.Core
         public int QsoUdpPort { get; set; } = 2237;
         // 0.6.0 (Claude, richiesta di IC8TEM): ogni QSO anche direttamente nel database SQLite di QLog
         public bool QLogDbEnabled { get; set; }
+        // 0.6.5 (Claude, richiesta di IC8TEM e S55OO): rotori d'antenna. Server: elenco dei rotori della stazione,
+        // una riga ciascuno «nome; rotctld|pst; host:porta; scostamento; colore». Client: rotori remoti visti come PstRotator/N1MM.
+        public List<string> RotorLines { get; set; } = new();
+        public bool RotorUdpEnabled { get; set; }
+        public int RotorPstPort { get; set; } = 12000;
+        public int RotorN1mmPort { get; set; } = 12040;
+        public int RotorUdpTarget { get; set; } = -1;        // rotore comandato dai messaggi senza nome: -1 = tutti
         public string QLogDbPath { get; set; } = "";         // vuoto = percorso predefinito di QLog (Core.QLogDb.DefaultPath)
         public string QsoLastRstSent { get; set; } = "59";
         public string MyGrid { get; set; } = "";
