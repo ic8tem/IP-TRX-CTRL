@@ -1562,3 +1562,6 @@ Rotore
 tutti
 PstRotator: <PST><AZIMUTH>az</AZIMUTH></PST>, <STOP>, richieste AZ? ed EL? con risposta sulla porta+1. N1MM: <N1MMRotor> con <rotor>nome</rotor> e <goazi>. I messaggi senza nome del rotore vanno al rotore scelto qui. Se sul PC gira già PstRotator o YA-ROT, cambia le porte.
 Rotori: il server ti ha impostato in solo ascolto, puoi solo fermarli.
+Canale: entrambi (media)
+Canale: solo sinistro
+Canale: solo destro

@@ -106,10 +106,10 @@ namespace IpTrxCtrl.Audio
             return l;
         }
 
-        private static WAVEFORMATEX Format() => new()
+        private static WAVEFORMATEX Format(ushort channels = 1) => new()
         {
-            wFormatTag = 1, nChannels = 1, nSamplesPerSec = AudioEngine.SampleRate,
-            nAvgBytesPerSec = AudioEngine.SampleRate * 2, nBlockAlign = 2, wBitsPerSample = 16, cbSize = 0
+            wFormatTag = 1, nChannels = channels, nSamplesPerSec = AudioEngine.SampleRate,
+            nAvgBytesPerSec = (uint)(AudioEngine.SampleRate * 2 * channels), nBlockAlign = (ushort)(2 * channels), wBitsPerSample = 16, cbSize = 0
         };
 
         public void Start(string input, string output, Action<short[]> onCapture, Action<short[]> fill)
@@ -121,7 +121,12 @@ namespace IpTrxCtrl.Audio
             int outIdx = Outputs().IndexOf(output);
             uint inId = inIdx >= 0 ? (uint)inIdx : WAVE_MAPPER;
             uint outId = outIdx >= 0 ? (uint)outIdx : WAVE_MAPPER;
-            _inThread = new Thread(() => CaptureLoop(inId, onCapture)) { IsBackground = true, Name = "MME in", Priority = ThreadPriority.AboveNormal };
+            // 0.6.6 (Claude): scheda non trovata per nome → si usa quella predefinita di Windows, e ora lo si scrive nel registro
+            if (inIdx < 0) IpTrxCtrl.Core.SessionLog.Write($"AUDIO ingresso «{input}» non trovato tra le schede: uso l'ingresso predefinito di Windows");
+            if (outIdx < 0) IpTrxCtrl.Core.SessionLog.Write($"AUDIO uscita «{output}» non trovata tra le schede: uso l'uscita predefinita di Windows");
+            int channel = AudioEngine.InputChannel;
+            string inName = inIdx >= 0 ? input : "predefinito di Windows";
+            _inThread = new Thread(() => CaptureLoop(inId, inName, channel, onCapture)) { IsBackground = true, Name = "MME in", Priority = ThreadPriority.AboveNormal };
             _outThread = new Thread(() => PlayLoop(outId, fill)) { IsBackground = true, Name = "MME out", Priority = ThreadPriority.AboveNormal };
             _inThread.Start();
             _outThread.Start();
@@ -143,18 +148,33 @@ namespace IpTrxCtrl.Audio
 
         private static uint Flags(IntPtr hdr) => (uint)Marshal.ReadInt32(hdr, Marshal.OffsetOf<WAVEHDR>(nameof(WAVEHDR.dwFlags)).ToInt32());
 
-        private void CaptureLoop(uint id, Action<short[]> onCapture)
+        private void CaptureLoop(uint id, string name, int channel, Action<short[]> onCapture)
         {
-            int bytes = AudioEngine.FrameSamples * 2;
-            var fmt = Format();
+            // 0.6.6 (Claude): con «solo sinistro» o «solo destro» la scheda si apre in stereo e si tiene un canale;
+            // con «entrambi» resta mono e la media dei due canali la fa Windows, come prima
+            ushort ch = (ushort)(channel is 1 or 2 ? 2 : 1);
+            var fmt = Format(ch);
             uint hs = (uint)Marshal.SizeOf<WAVEHDR>();
-            if (waveInOpen(out IntPtr h, id, ref fmt, IntPtr.Zero, IntPtr.Zero, 0) != 0)
+            uint err = waveInOpen(out IntPtr h, id, ref fmt, IntPtr.Zero, IntPtr.Zero, 0);
+            if (err != 0 && ch == 2)
+            {
+                IpTrxCtrl.Core.SessionLog.Write($"AUDIO ingresso «{name}»: non si apre in stereo (errore MME {err}), lo apro mono con la media dei canali");
+                ch = 1; fmt = Format(1);
+                err = waveInOpen(out h, id, ref fmt, IntPtr.Zero, IntPtr.Zero, 0);
+            }
+            if (err != 0)
             {
                 LastError = "Impossibile aprire l'ingresso audio";
+                IpTrxCtrl.Core.SessionLog.Write($"AUDIO ingresso «{name}» NON aperto (errore MME {err}): nessun audio dalla scheda");
                 return;
             }
-            var bufs = AllocHeaders(bytes);
+            string which = ch == 1 ? "mono (media dei canali)" : channel == 1 ? "stereo, tengo il canale sinistro" : "stereo, tengo il canale destro";
+            IpTrxCtrl.Core.SessionLog.Write($"AUDIO ingresso aperto: «{name}» · MME · {AudioEngine.SampleRate} Hz 16 bit · {which}");
+            int samples = AudioEngine.FrameSamples * ch;
+            var bufs = AllocHeaders(samples * 2);
+            var raw = new short[samples];
             var frame = new short[AudioEngine.FrameSamples];
+            int pick = channel == 2 ? 1 : 0;
             try
             {
                 foreach (var b in bufs) { waveInPrepareHeader(h, b.hdr, hs); waveInAddBuffer(h, b.hdr, hs); }
@@ -164,7 +184,12 @@ namespace IpTrxCtrl.Audio
                 {
                     var b = bufs[next];
                     if ((Flags(b.hdr) & WHDR_DONE) == 0) { Thread.Sleep(4); continue; }
-                    Marshal.Copy(b.data, frame, 0, AudioEngine.FrameSamples);
+                    if (ch == 1) Marshal.Copy(b.data, frame, 0, AudioEngine.FrameSamples);
+                    else
+                    {
+                        Marshal.Copy(b.data, raw, 0, samples);
+                        for (int i = 0; i < frame.Length; i++) frame[i] = raw[2 * i + pick];
+                    }
                     try { onCapture(frame); } catch { }
                     waveInAddBuffer(h, b.hdr, hs);
                     next = (next + 1) % Buffers;
@@ -184,9 +209,11 @@ namespace IpTrxCtrl.Audio
             int bytes = AudioEngine.FrameSamples * 2;
             var fmt = Format();
             uint hs = (uint)Marshal.SizeOf<WAVEHDR>();
-            if (waveOutOpen(out IntPtr h, id, ref fmt, IntPtr.Zero, IntPtr.Zero, 0) != 0)
+            uint oerr = waveOutOpen(out IntPtr h, id, ref fmt, IntPtr.Zero, IntPtr.Zero, 0);
+            if (oerr != 0)
             {
                 LastError = "Impossibile aprire l'uscita audio";
+                IpTrxCtrl.Core.SessionLog.Write($"AUDIO uscita NON aperta (errore MME {oerr})");   // 0.6.6 (Claude)
                 return;
             }
             var bufs = AllocHeaders(bytes);

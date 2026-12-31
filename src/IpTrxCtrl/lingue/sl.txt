@@ -1171,3 +1171,6 @@ Rotore	Rotator
 tutti	vsi
 PstRotator: <PST><AZIMUTH>az</AZIMUTH></PST>, <STOP>, richieste AZ? ed EL? con risposta sulla porta+1. N1MM: <N1MMRotor> con <rotor>nome</rotor> e <goazi>. I messaggi senza nome del rotore vanno al rotore scelto qui. Se sul PC gira già PstRotator o YA-ROT, cambia le porte.	PstRotator: <PST><AZIMUTH>az</AZIMUTH></PST>, <STOP>, zahtevi AZ? in EL? z odgovorom na vratih+1. N1MM: <N1MMRotor> z <rotor>ime</rotor> in <goazi>. Sporočila brez imena rotatorja gredo k tukaj izbranemu rotatorju. Če na tem računalniku že teče PstRotator ali YA-ROT, spremenite vrata.
 Rotori: il server ti ha impostato in solo ascolto, puoi solo fermarli.	Rotatorji: strežnik vas je preklopil v način samo poslušanje, lahko jih samo ustavite.
+Canale: entrambi (media)	Kanal: oba (povprečje)
+Canale: solo sinistro	Kanal: samo levi
+Canale: solo destro	Kanal: samo desni

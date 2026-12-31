@@ -193,6 +193,16 @@ namespace IpTrxCtrl.Core
         public string OutputDeviceServer { get; set; } = "";
         public string InputDeviceClient { get; set; } = "";
         public string OutputDeviceClient { get; set; } = "";
+        // 0.6.6 (Claude): canale dell'ingresso stereo · 0 = entrambi (media), 1 = sinistro, 2 = destro
+        public int InputChannelServer { get; set; }
+        public int InputChannelClient { get; set; }
+
+        [JsonIgnore]
+        public int InputChannel
+        {
+            get => Role == NodeRole.Server ? InputChannelServer : InputChannelClient;
+            set { if (Role == NodeRole.Server) InputChannelServer = value; else InputChannelClient = value; }
+        }
 
         [JsonIgnore]
         public string InputDevice

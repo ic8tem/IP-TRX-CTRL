@@ -289,6 +289,9 @@ namespace IpTrxCtrl.UI
             var ins = _node.Audio.Inputs();
             var outs = _node.Audio.Outputs();
             CmbIn.ItemsSource = ins;
+            // 0.6.6 (Claude): canale dell'ingresso stereo
+            CmbInCh.ItemsSource = new[] { "Canale: entrambi (media)", "Canale: solo sinistro", "Canale: solo destro" };
+            CmbInCh.SelectedIndex = Math.Clamp(_s.InputChannel, 0, 2);
             CmbOut.ItemsSource = outs;
             CmbOutCompact.ItemsSource = outs;
             CmbIn.SelectedItem = ins.Contains(_s.InputDevice) ? _s.InputDevice : null;
@@ -392,6 +395,7 @@ namespace IpTrxCtrl.UI
             }
             CmbIn.SelectionChanged += (_, _) => AudioDeviceChanged(CmbIn);
             CmbOut.SelectionChanged += (_, _) => AudioDeviceChanged(CmbOut);
+            CmbInCh.SelectionChanged += (_, _) => AudioDeviceChanged(CmbInCh);   // 0.6.6 (Claude)
             CmbOutCompact.SelectionChanged += (_, _) => AudioDeviceChanged(CmbOutCompact);
 
             // PTT
@@ -1331,6 +1335,7 @@ namespace IpTrxCtrl.UI
             _loading = false;
             _s.InputDevice = CmbIn.SelectedItem as string ?? "";
             _s.OutputDevice = CmbOut.SelectedItem as string ?? "";
+            if (CmbInCh.SelectedIndex >= 0) _s.InputChannel = CmbInCh.SelectedIndex;   // 0.6.6 (Claude)
             _s.Save();
             _node.RestartAudio();
             if (_s.Role == NodeRole.Server) _node.RefreshDeviceState();

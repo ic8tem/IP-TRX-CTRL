@@ -157,10 +157,45 @@ namespace IpTrxCtrl.Audio
 
         public void Stop() { _native.Stop(); _tci.Stop(); _icom.Stop(); }
 
+        /// <summary>0.6.6 (Claude): canale dell'ingresso stereo (0 entrambi, 1 sinistro, 2 destro); lo legge il driver MME.</summary>
+        public static int InputChannel { get; set; }
+
+        // 0.6.6 (Claude): controllo dell'ingresso · picco nel registro verboso ogni 30 s, avviso se resta muto 15 s
+        private int _inFrames, _inSilentFrames;
+        private float _inPeakWindow;
+        private bool _inSilentWarned;
+
+        private void WatchInput(short[] frame)
+        {
+            int max = 0;
+            for (int i = 0; i < frame.Length; i++) { int a = Math.Abs((int)frame[i]); if (a > max) max = a; }
+            float p = max / 32768f;
+            if (p > _inPeakWindow) _inPeakWindow = p;
+            int perSec = Math.Max(1, SampleRate / Math.Max(1, frame.Length));
+            if (max <= 2) _inSilentFrames++;
+            else
+            {
+                if (_inSilentWarned) IpTrxCtrl.Core.SessionLog.Write("AUDIO ingresso: il segnale è tornato");
+                _inSilentFrames = 0; _inSilentWarned = false;
+            }
+            if (!_inSilentWarned && _inSilentFrames >= 15 * perSec)
+            {
+                _inSilentWarned = true;
+                IpTrxCtrl.Core.SessionLog.Write("AUDIO ingresso MUTO da 15 s (solo zeri dalla scheda): controlla di aver scelto la scheda giusta, il canale (sinistro/destro) e il livello in Windows");
+            }
+            if (++_inFrames >= 30 * perSec)
+            {
+                double db = _inPeakWindow > 0 ? 20 * Math.Log10(_inPeakWindow) : -120;
+                IpTrxCtrl.Core.DebugLog.Write("AUDIO", $"ingresso: picco {db:0.0} dBFS negli ultimi 30 s");
+                _inFrames = 0; _inPeakWindow = 0;
+            }
+        }
+
         private void OnCapture(short[] frame)
         {
             byte[] buf = new byte[frame.Length * 2];
             float peak = 0;
+            if (_active == _native) WatchInput(frame);
             if (Keyer.Fill(frame))
             {
                 for (int i = 0; i < frame.Length; i++)
