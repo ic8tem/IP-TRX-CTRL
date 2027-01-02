@@ -196,6 +196,8 @@ namespace IpTrxCtrl.Core
         // 0.6.6 (Claude): canale dell'ingresso stereo · 0 = entrambi (media), 1 = sinistro, 2 = destro
         public int InputChannelServer { get; set; }
         public int InputChannelClient { get; set; }
+        // 0.6.7 (Claude): guadagno automatico dell'ingresso dalla radio sul server (alza solo i livelli bassi)
+        public bool InputAutoGain { get; set; } = true;
 
         [JsonIgnore]
         public int InputChannel

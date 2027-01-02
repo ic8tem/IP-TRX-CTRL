@@ -1174,3 +1174,4 @@ Rotori: il server ti ha impostato in solo ascolto, puoi solo fermarli.	Rotators:
 Canale: entrambi (media)	Channel: both (average)
 Canale: solo sinistro	Channel: left only
 Canale: solo destro	Channel: right only
+Guadagno automatico dell'ingresso dalla radio (server)	Automatic gain on the radio input (server)

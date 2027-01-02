@@ -292,6 +292,8 @@ namespace IpTrxCtrl.UI
             // 0.6.6 (Claude): canale dell'ingresso stereo
             CmbInCh.ItemsSource = new[] { "Canale: entrambi (media)", "Canale: solo sinistro", "Canale: solo destro" };
             CmbInCh.SelectedIndex = Math.Clamp(_s.InputChannel, 0, 2);
+            ChkInAgc.IsChecked = _s.InputAutoGain;   // 0.6.7 (Claude)
+            ChkInAgc.IsVisible = _s.Role == NodeRole.Server;
             CmbOut.ItemsSource = outs;
             CmbOutCompact.ItemsSource = outs;
             CmbIn.SelectedItem = ins.Contains(_s.InputDevice) ? _s.InputDevice : null;
@@ -396,6 +398,12 @@ namespace IpTrxCtrl.UI
             CmbIn.SelectionChanged += (_, _) => AudioDeviceChanged(CmbIn);
             CmbOut.SelectionChanged += (_, _) => AudioDeviceChanged(CmbOut);
             CmbInCh.SelectionChanged += (_, _) => AudioDeviceChanged(CmbInCh);   // 0.6.6 (Claude)
+            ChkInAgc.IsCheckedChanged += (_, _) =>   // 0.6.7 (Claude)
+            {
+                _s.InputAutoGain = ChkInAgc.IsChecked == true;
+                _s.Save();
+                _node.Audio.AutoGain = _s.Role == NodeRole.Server && _s.InputAutoGain;
+            };
             CmbOutCompact.SelectionChanged += (_, _) => AudioDeviceChanged(CmbOutCompact);
 
             // PTT

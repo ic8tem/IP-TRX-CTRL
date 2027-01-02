@@ -160,6 +160,27 @@ namespace IpTrxCtrl.Audio
         /// <summary>0.6.6 (Claude): canale dell'ingresso stereo (0 entrambi, 1 sinistro, 2 destro); lo legge il driver MME.</summary>
         public static int InputChannel { get; set; }
 
+        // 0.6.7 (Claude): guadagno automatico dell'ingresso dalla radio (solo sul server).
+        // Alza i livelli bassi fino a un picco di circa -12 dBFS, al massimo di 40 dB, e non abbassa mai sotto 0 dB:
+        // chi ha già un livello giusto non vede differenze. Attacco immediato (niente saturazione), rilascio lento (~8 s per 40 dB).
+        public volatile bool AutoGain;
+        public float AutoGainDb => 20f * (float)Math.Log10(_agc);
+        private float _agc = 1f;
+        private bool _agcWarned;
+        private const float AgcTarget = 0.25f, AgcMax = 100f, AgcRelease = 1.012f;
+
+        private float NextAgc(short[] frame)
+        {
+            if (!AutoGain) { _agc = 1f; return 1f; }
+            int max = 0;
+            for (int i = 0; i < frame.Length; i++) { int a = Math.Abs((int)frame[i]); if (a > max) max = a; }
+            float want = max > 0 ? AgcTarget * 32768f / max : AgcMax;
+            want = Math.Clamp(want, 1f, AgcMax);
+            if (want < _agc) _agc = want;
+            else _agc = Math.Min(want, _agc * AgcRelease);
+            return _agc;
+        }
+
         // 0.6.6 (Claude): controllo dell'ingresso · picco nel registro verboso ogni 30 s, avviso se resta muto 15 s
         private int _inFrames, _inSilentFrames;
         private float _inPeakWindow;
@@ -186,7 +207,15 @@ namespace IpTrxCtrl.Audio
             if (++_inFrames >= 30 * perSec)
             {
                 double db = _inPeakWindow > 0 ? 20 * Math.Log10(_inPeakWindow) : -120;
-                IpTrxCtrl.Core.DebugLog.Write("AUDIO", $"ingresso: picco {db:0.0} dBFS negli ultimi 30 s");
+                IpTrxCtrl.Core.DebugLog.Write("AUDIO", $"ingresso: picco {db:0.0} dBFS negli ultimi 30 s" + (AutoGain ? $" · guadagno automatico +{AutoGainDb:0} dB" : ""));
+                // 0.6.7 (Claude): ingresso molto basso (es. -60 dBFS: i programmi FT8 decodificano ancora, l'orecchio non sente niente)
+                if (db > -119 && db < -30 && !_agcWarned)
+                {
+                    _agcWarned = true;
+                    IpTrxCtrl.Core.SessionLog.Write(AutoGain
+                        ? $"AUDIO ingresso dalla radio molto basso (picco {db:0} dBFS): il guadagno automatico lo alza di {AutoGainDb:0} dB; per un audio più pulito alza il livello d'uscita della radio o dell'interfaccia"
+                        : $"AUDIO ingresso molto basso (picco {db:0} dBFS): alza il livello d'uscita della radio o dell'interfaccia, oppure attiva il guadagno automatico dell'ingresso");
+                }
                 _inFrames = 0; _inPeakWindow = 0;
             }
         }
@@ -208,7 +237,7 @@ namespace IpTrxCtrl.Audio
             }
             else
             {
-                float g = TxGain;
+                float g = TxGain * NextAgc(frame);   // 0.6.7 (Claude): guadagno automatico sul server
                 for (int i = 0; i < frame.Length; i++)
                 {
                     float v = frame[i] * g;

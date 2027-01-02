@@ -1174,3 +1174,4 @@ Rotori: il server ti ha impostato in solo ascolto, puoi solo fermarli.	Rotatorji
 Canale: entrambi (media)	Kanal: oba (povprečje)
 Canale: solo sinistro	Kanal: samo levi
 Canale: solo destro	Kanal: samo desni
+Guadagno automatico dell'ingresso dalla radio (server)	Samodejno ojačanje vhoda iz radia (strežnik)

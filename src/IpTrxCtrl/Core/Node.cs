@@ -475,6 +475,7 @@ namespace IpTrxCtrl.Core
             Audio.OfferTci = IsServer && _s.CatViaTci;   // «TCI» tra le schede del server
             Audio.OfferIcomLan = IsServer && _s.IcomLan;   // «Icom LAN» tra le schede del server
             AudioEngine.InputChannel = Math.Clamp(_s.InputChannel, 0, 2);   // 0.6.6 (Claude)
+            Audio.AutoGain = IsServer && _s.InputAutoGain;   // 0.6.7 (Claude)
             _devListsAt = DateTime.MinValue;
             Audio.RxGain = AudioEngine.GainFrom(_s.RxVolume, _s.RxBoost);
             Audio.TxGain = AudioEngine.GainFrom(_s.TxVolume, _s.TxBoost);

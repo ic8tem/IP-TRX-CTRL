@@ -1565,3 +1565,4 @@ Rotori: il server ti ha impostato in solo ascolto, puoi solo fermarli.
 Canale: entrambi (media)
 Canale: solo sinistro
 Canale: solo destro
+Guadagno automatico dell'ingresso dalla radio (server)

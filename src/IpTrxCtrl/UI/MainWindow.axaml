@@ -444,6 +444,8 @@
                   <ComboBox x:Name="CmbIn" MinHeight="32" FontSize="12" />
                   <!-- 0.6.6 (Claude): canale dell'ingresso stereo (es. microKEYER: RX principale a sinistra, sub a destra) -->
                   <ComboBox x:Name="CmbInCh" MinHeight="28" FontSize="11" Margin="0,4,0,0" />
+                  <!-- 0.6.7 (Claude): guadagno automatico dell'ingresso dalla radio -->
+                  <CheckBox x:Name="ChkInAgc" FontSize="11" Margin="0,4,0,0" Content="Guadagno automatico dell'ingresso dalla radio (server)" />
                 </StackPanel>
                 <StackPanel Grid.Column="2">
                   <TextBlock x:Name="TxtOutLabel" Classes="lbl" Text="Altoparlante (dalla radio)" />
